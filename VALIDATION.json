@@ -1,9 +1,9 @@
 {
-  "version": "1.9.274",
-  "plugin": "0.79.0",
+  "version": "1.9.275",
+  "plugin": "0.80.0",
   "resourcepack": "1.9.49",
-  "checks": "check_release.py OK; plugin build",
+  "checks": "check_release.py OK; plugin build; test server: br/end disasters break and restore with hardness (17/17), bridge collapse spreads every 0.5s (3 bridges, 1521 blocks), meteor shower rocks visible, sky meteor shower hits under glass dome",
   "runtime": "Not run (smoke test only on request)",
-  "unverified": "Profile/mastery menus and chat without title in game",
-  "notes": "Title system removed (chat prefix and title selection); mastery display kept."
+  "unverified": "Visual flair and break feel in game",
+  "notes": "Hardness-based breaking, void erosion clears all incl. obsidian (spikes kept), progressive bridge collapse, meteor shower visuals, sky roof check ignores glass, geyser 20s."
 }

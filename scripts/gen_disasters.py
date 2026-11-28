@@ -44,7 +44,7 @@ DISASTERS = [
     # 壊した地形はプラグイン disaster/TerrainLog が記録し、試合の終わりに元へ戻す
     dict(k=13, key='giant_meteor', name='巨大隕石', color='red', danger=5, sec=25, weight=8, maps=[0],
          desc='赤い円の中から逃げよう。地面がえぐれる'),
-    dict(k=14, key='geyser', name='炎の間欠泉', color='gold', danger=4, sec=25, weight=8, maps=[1],
+    dict(k=14, key='geyser', name='炎の間欠泉', color='gold', danger=4, sec=20, weight=8, maps=[1],
          desc='煙が出た所は2秒後に爆発する。すぐ離れよう'),
     dict(k=15, key='sculk_wake', name='スカルクの目覚め', color='dark_aqua', danger=3, sec=40, weight=8, maps=[2],
          desc='走る・跳ぶ・戦うと居場所がばれる。しゃがんで静かに'),
