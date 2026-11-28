@@ -1,9 +1,9 @@
 {
-  "version": "1.9.272",
-  "plugin": "0.77.0",
+  "version": "1.9.273",
+  "plugin": "0.78.0",
   "resourcepack": "1.9.49",
   "checks": "check_release.py OK; plugin build",
   "runtime": "Not run (smoke test only on request)",
-  "unverified": "Meteor size/duration feel in game (numeric change only)",
-  "notes": "Giant meteor 20s, crater r8, damage r10."
+  "unverified": "Geyser/meteor feel in game (numeric change only)",
+  "notes": "Geyser r5/hit 5.5/25s, meteor 25s."
 }
