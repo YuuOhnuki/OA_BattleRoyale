@@ -1,9 +1,9 @@
 {
-  "version": "1.9.273",
-  "plugin": "0.78.0",
+  "version": "1.9.274",
+  "plugin": "0.79.0",
   "resourcepack": "1.9.49",
   "checks": "check_release.py OK; plugin build",
   "runtime": "Not run (smoke test only on request)",
-  "unverified": "Geyser/meteor feel in game (numeric change only)",
-  "notes": "Geyser r5/hit 5.5/25s, meteor 25s."
+  "unverified": "Profile/mastery menus and chat without title in game",
+  "notes": "Title system removed (chat prefix and title selection); mastery display kept."
 }
