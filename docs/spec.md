@@ -867,7 +867,7 @@ CTは実装で確認済み。効果の細かい数値は `WEAPONS_JA.md` から�
 | 不具合・感想の報告 `/oafb <内容>`（`plugins/OABattleRoyale/feedback.log` に時刻・場所・試合の状態・版と1行で記録。30秒に1回・200文字まで。管理者は内容なしで最新10件） | **プラグイン**（0.62.0） |
 | 武器ごとの統計（`stats/WeaponTracker`：試合中に持っていた固有武器を1秒ごと、倒した武器をキルログから。SQLite の `match_weapons`。管理メニュー「記録・実績」→「武器の統計」で所持試合数・勝率・平均順位・キル、全期間／直近7日） | **プラグイン**（0.63.0） |
 | 熟練度・見た目のご褒美・`/stats weapon`（`stats/ProgressService`、選択は `player_prefs`） （称号＝チャットの名前の前の表示は1.9.274／プラグイン0.79.0で廃止）| **プラグイン**（0.64.0） |
-| 特別ルール（`match/MatchRules`、`/oarule`、`match-settings.properties`） | **プラグイン**（0.64.0） |
+| 特別ルール（`match/MatchRules`、`/oarule`、`match-settings.properties`） | **プラグイン**（0.64.0）。0.92.0 から複数選択：災害5倍（災害の間隔1/5）・ダメージ2倍（生存者が受けるダメージ）・たやガチャオンリー（開始時に全員へたやゆゆ、会場の固有武器はたやゆゆに置き換え）・全員体力4倍（最大体力80）・巨大隕石の嵐（保護期間のあと、どのマップでも6秒ごとに巨大隕石） |
 | 脱落者の投票（`match/SpectatorVote`。補給の方角 `#sup_vote br.tmp` 1北東2北西3南東4南西、次の災害 `#dis_vote br.tmp`、使用済み `#dis_vote_used`）。選び直し・抽選はデータパック（`br/supply/vote_check`・`disaster/vote_valid`・`vote_apply`） | **両方**（0.64.0／1.9.261） |
 | 脱落者の1v1（`match/DuelService`、ディメンション `oa:duel`、タグ `oa.duel`・`br.gm_override`。救済OFFかつ管理者ONのときだけ） | **プラグイン**（0.64.0） 勝つと本試合に復活（プラグイン0.87.0、`br/rescue/revive` と同じ配置・装備）。 |
 | 信号弾（custom_data `oa_flare`、見た目は打ち上げ花火、consumable で空中の右クリックも届く。上位チェスト4%。使うと花火を打ち上げ、3秒後に樽の補給が上空（最大90ブロック上、天井があればその下）に出て、空中補給と同じく約9秒（180tick）かけて降りる（1.9.270）。中身はその時刻の空中補給と同じグレード・同じ中身（`br/supply/flare_contents` → `br/supply/contents`、1.9.269）。説明欄は「右クリックで空へ打ち上げる」「3秒後、打ち上げた場所へ空から小さな補給が落ちてくる」の2行。使用・補給は `match/FlareService`） | **両方**（0.64.0／1.9.261） |
