@@ -245,7 +245,7 @@ fill ~-125 ~-25 ~2 ~-121 ~-25 ~2 minecraft:stone
 fill ~-133 ~-31 ~2 ~-132 ~-31 ~2 minecraft:cobbled_deepslate
 fill ~-129 ~-31 ~2 ~-128 ~-31 ~2 minecraft:cobbled_deepslate
 fill ~-127 ~-31 ~3 ~-125 ~-31 ~3 minecraft:stone
-fill ~-122 ~-31 ~3 ~-121 ~-31 ~3 minecraft:stone
+fill ~-122 ~-31 ~3 ~-121 ~-30 ~3 minecraft:stone
 fill ~-146 ~-31 ~3 ~-129 ~-31 ~3 minecraft:stone
 fill ~-124 ~-31 ~3 ~-123 ~-31 ~3 minecraft:andesite
 fill ~-128 ~-31 ~3 ~-128 ~-31 ~4 minecraft:tuff
@@ -283,7 +283,8 @@ fill ~-134 ~-31 ~6 ~-128 ~-31 ~6 minecraft:stone
 fill ~-126 ~-31 ~6 ~-124 ~-31 ~6 minecraft:stone
 fill ~-136 ~-31 ~6 ~-135 ~-31 ~6 minecraft:cobbled_deepslate
 fill ~-122 ~-31 ~5 ~-122 ~-31 ~7 minecraft:andesite
-fill ~-121 ~-31 ~5 ~-121 ~-26 ~7 minecraft:stone
+fill ~-121 ~-31 ~5 ~-121 ~-31 ~7 minecraft:stone
+fill ~-121 ~-29 ~5 ~-121 ~-26 ~7 minecraft:stone
 fill ~-136 ~-31 ~7 ~-134 ~-31 ~7 minecraft:stone
 fill ~-129 ~-31 ~7 ~-126 ~-31 ~7 minecraft:stone
 fill ~-133 ~-31 ~7 ~-132 ~-31 ~7 minecraft:tuff
@@ -353,8 +354,9 @@ fill ~-123 ~-30 ~1 ~-121 ~-27 ~2 minecraft:stone
 fill ~-152 ~-30 ~2 ~-138 ~-25 ~2 minecraft:stone
 fill ~-146 ~-30 ~3 ~-139 ~-26 ~3 minecraft:stone
 fill ~-146 ~-23 ~3 ~-139 ~-23 ~3 minecraft:stone
-fill ~-122 ~-30 ~3 ~-121 ~-26 ~4 minecraft:stone
+setblock ~-122 ~-30 ~4 minecraft:redstone_ore
 setblock ~-139 ~-30 ~5 minecraft:chest
+fill ~-121 ~-30 ~4 ~-121 ~-30 ~7 minecraft:stone
 fill ~-140 ~-30 ~5 ~-140 ~-26 ~7 minecraft:stone
 fill ~-152 ~-29 ~-24 ~-146 ~-29 ~-24 minecraft:stone
 fill ~-140 ~-29 ~-24 ~-134 ~-29 ~-24 minecraft:tuff
@@ -407,6 +409,7 @@ fill ~-122 ~-29 ~-1 ~-121 ~-29 ~-1 minecraft:stone
 fill ~-125 ~-29 ~-1 ~-123 ~-29 ~-1 minecraft:tuff
 fill ~-152 ~-29 ~-1 ~-138 ~-29 ~-1 minecraft:stone
 fill ~-137 ~-29 ~-1 ~-135 ~-29 ~-1 minecraft:tuff
+fill ~-122 ~-29 ~3 ~-121 ~-26 ~4 minecraft:stone
 fill ~-140 ~-28 ~-24 ~-133 ~-27 ~-24 minecraft:tuff
 fill ~-132 ~-28 ~-24 ~-122 ~-27 ~-24 minecraft:stone
 fill ~-146 ~-28 ~-24 ~-144 ~-28 ~-24 minecraft:tuff

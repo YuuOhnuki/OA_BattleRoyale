@@ -527,8 +527,9 @@ fill ~55 ~-28 ~-32 ~64 ~-24 ~-32 minecraft:stone
 setblock ~42 ~-28 ~-31 minecraft:coal_ore
 setblock ~50 ~-28 ~-30 minecraft:redstone_ore
 setblock ~42 ~-28 ~-30 minecraft:stone
-fill ~56 ~-28 ~-29 ~68 ~-24 ~-29 minecraft:stone
+fill ~56 ~-28 ~-29 ~67 ~-28 ~-29 minecraft:stone
 setblock ~50 ~-28 ~-29 minecraft:stone
+setblock ~68 ~-28 ~-29 minecraft:redstone_ore
 fill ~42 ~-28 ~-29 ~43 ~-28 ~-28 minecraft:stone
 fill ~56 ~-28 ~-28 ~70 ~-24 ~-28 minecraft:stone
 fill ~59 ~-28 ~-27 ~71 ~-28 ~-27 minecraft:stone
@@ -581,6 +582,7 @@ setblock ~69 ~-27 ~-34 minecraft:glow_lichen[east=true]
 fill ~40 ~-27 ~-34 ~43 ~-27 ~-33 minecraft:tuff
 fill ~40 ~-27 ~-32 ~42 ~-24 ~-30 minecraft:tuff
 fill ~50 ~-27 ~-30 ~50 ~-24 ~-29 minecraft:stone
+fill ~56 ~-27 ~-29 ~68 ~-24 ~-29 minecraft:stone
 setblock ~44 ~-27 ~-29 minecraft:glow_lichen[west=true]
 fill ~40 ~-27 ~-29 ~43 ~-27 ~-27 minecraft:tuff
 fill ~60 ~-27 ~-27 ~71 ~-27 ~-27 minecraft:stone

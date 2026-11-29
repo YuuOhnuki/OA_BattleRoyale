@@ -686,7 +686,11 @@ def reach(x, z):
     return False
 bad_sp = [p for p in sp if (p[0], p[2]) not in seen]
 bad_ch = [c for c in chests + riches if not reach(c[0], c[2])]
-bad_or = [o for o in ores if not reach(o[0], o[2])]
+# 1.9.280：空気に面していない鉱石（岩に埋まった鉱石）も置き直す。鉱脈は「横の列が開いている」だけで見ていて、床や天井の高さでは岩に囲まれることがあった
+def exposed(x, y, z):
+    return any(is_air(x + a, y + b, z + c) or get(x + a, y + b, z + c) == 'minecraft:water' for a, b, c in ((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1)))
+bad_or = [o for o in ores if not reach(o[0], o[2]) or not exposed(o[0], o[1], o[2])]
+print('buried ores', sum(1 for o in ores if not exposed(o[0], o[1], o[2])))
 # 届かない鉱石は岩に戻し、歩ける場所の横に置き直す
 for o in bad_or:
     put(o[0], o[1], o[2], 'minecraft:stone'); ores.remove(o)
@@ -704,6 +708,7 @@ for x, z in cand:
         k = 1 if len(ores) % 9 < 5 else 3
         put(wx, y, wz, 'minecraft:coal_ore' if k == 1 else 'minecraft:redstone_ore'); ores.append((wx, y, wz, k)); break
 ores = [(int(a), int(b), int(c), int(d)) for a, b, c, d in ores]
+assert all(exposed(o[0], o[1], o[2]) for o in ores), [o for o in ores if not exposed(o[0], o[1], o[2])][:5]
 bad_or = [o for o in ores if not reach(o[0], o[2])]
 openwalk = sum(1 for xi, zi in zip(*np.nonzero(OPEN & ~WATER)) if walk(xi - OFF, zi - OFF))
 print('bad_or', [o for o in ores if not reach(o[0], o[2])][:5])

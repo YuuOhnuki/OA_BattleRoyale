@@ -166,12 +166,11 @@ fill ~-34 ~-29 ~19 ~-31 ~-29 ~19 minecraft:stone
 fill ~-28 ~-29 ~19 ~-27 ~-29 ~19 minecraft:stone
 fill ~-30 ~-29 ~19 ~-29 ~-29 ~19 minecraft:gravel
 setblock ~-54 ~-29 ~20 minecraft:gravel
-setblock ~-53 ~-29 ~20 minecraft:redstone_ore
 fill ~-56 ~-29 ~20 ~-55 ~-29 ~20 minecraft:andesite
 fill ~-33 ~-29 ~20 ~-32 ~-29 ~20 minecraft:stone
-fill ~-52 ~-29 ~20 ~-35 ~-29 ~20 minecraft:stone
 setblock ~-34 ~-29 ~20 minecraft:tuff
 setblock ~-31 ~-29 ~20 minecraft:tuff
+fill ~-53 ~-29 ~20 ~-35 ~-29 ~20 minecraft:stone
 fill ~-30 ~-29 ~20 ~-25 ~-28 ~21 minecraft:stone
 fill ~-30 ~-26 ~20 ~-25 ~-23 ~21 minecraft:stone
 setblock ~-32 ~-29 ~21 minecraft:gravel

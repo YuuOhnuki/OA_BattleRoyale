@@ -463,10 +463,9 @@ setblock ~69 ~-28 ~32 minecraft:amethyst_block
 setblock ~69 ~-18 ~32 minecraft:amethyst_block
 setblock ~49 ~-28 ~32 minecraft:stone
 setblock ~48 ~-28 ~32 minecraft:andesite
-setblock ~54 ~-28 ~33 minecraft:redstone_ore
 fill ~69 ~-28 ~33 ~71 ~-28 ~33 minecraft:amethyst_block
+fill ~54 ~-28 ~33 ~68 ~-28 ~33 minecraft:stone
 fill ~51 ~-28 ~33 ~52 ~-28 ~33 minecraft:stone
-fill ~55 ~-28 ~33 ~68 ~-28 ~33 minecraft:stone
 setblock ~53 ~-28 ~33 minecraft:gravel
 fill ~45 ~-28 ~33 ~48 ~-28 ~33 minecraft:stone
 setblock ~49 ~-28 ~33 minecraft:andesite

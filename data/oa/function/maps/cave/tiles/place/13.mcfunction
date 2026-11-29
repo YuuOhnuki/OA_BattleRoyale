@@ -341,12 +341,9 @@ setblock ~-29 ~-33 ~-110 minecraft:tuff
 fill ~-28 ~-33 ~-110 ~-25 ~-33 ~-110 minecraft:stone
 fill ~-36 ~-33 ~-110 ~-36 ~-33 ~-109 minecraft:andesite
 fill ~-53 ~-33 ~-110 ~-37 ~-33 ~-109 minecraft:stone
-fill ~-27 ~-33 ~-109 ~-25 ~-33 ~-109 minecraft:stone
-fill ~-27 ~-31 ~-109 ~-25 ~-31 ~-109 minecraft:stone
-fill ~-31 ~-33 ~-109 ~-29 ~-33 ~-109 minecraft:stone
+fill ~-31 ~-33 ~-109 ~-25 ~-33 ~-109 minecraft:stone
 fill ~-35 ~-33 ~-109 ~-34 ~-33 ~-109 minecraft:stone
 setblock ~-33 ~-33 ~-109 minecraft:gravel
-setblock ~-28 ~-33 ~-109 minecraft:redstone_ore
 fill ~-56 ~-33 ~-109 ~-55 ~-33 ~-109 minecraft:deepslate
 fill ~-54 ~-33 ~-109 ~-54 ~-32 ~-109 minecraft:sculk
 fill ~-54 ~-26 ~-109 ~-54 ~-25 ~-109 minecraft:sculk
@@ -587,6 +584,7 @@ fill ~-55 ~-31 ~-111 ~-53 ~-31 ~-111 minecraft:deepslate
 fill ~-28 ~-31 ~-112 ~-25 ~-31 ~-110 minecraft:stone
 fill ~-51 ~-31 ~-110 ~-35 ~-31 ~-110 minecraft:stone
 fill ~-55 ~-31 ~-110 ~-52 ~-31 ~-110 minecraft:deepslate
+fill ~-27 ~-31 ~-109 ~-25 ~-31 ~-109 minecraft:stone
 setblock ~-55 ~-31 ~-109 minecraft:sculk_vein[down=true]
 fill ~-53 ~-31 ~-109 ~-51 ~-31 ~-109 minecraft:deepslate
 fill ~-53 ~-24 ~-109 ~-51 ~-24 ~-109 minecraft:deepslate

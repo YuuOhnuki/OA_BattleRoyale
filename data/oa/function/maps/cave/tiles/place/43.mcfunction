@@ -452,14 +452,13 @@ fill ~-54 ~-29 ~-8 ~-53 ~-29 ~-8 minecraft:tuff
 fill ~-52 ~-29 ~-8 ~-49 ~-29 ~-8 minecraft:stone
 fill ~-56 ~-29 ~-8 ~-55 ~-29 ~-8 minecraft:stone
 fill ~-51 ~-29 ~-7 ~-48 ~-29 ~-7 minecraft:stone
-setblock ~-56 ~-29 ~-7 minecraft:stone
 setblock ~-52 ~-29 ~-7 minecraft:gravel
 fill ~-55 ~-29 ~-7 ~-53 ~-27 ~-6 minecraft:tuff
+fill ~-56 ~-29 ~-7 ~-56 ~-29 ~-6 minecraft:stone
 fill ~-33 ~-29 ~-6 ~-26 ~-29 ~-6 minecraft:stone
-setblock ~-48 ~-29 ~-6 minecraft:andesite
 fill ~-52 ~-29 ~-6 ~-50 ~-29 ~-6 minecraft:stone
 setblock ~-49 ~-29 ~-6 minecraft:gravel
-setblock ~-56 ~-29 ~-6 minecraft:redstone_ore
+setblock ~-48 ~-29 ~-6 minecraft:andesite
 fill ~-25 ~-29 ~-6 ~-25 ~-25 ~-5 minecraft:deepslate
 fill ~-25 ~-19 ~-6 ~-25 ~-19 ~-5 minecraft:deepslate
 fill ~-54 ~-29 ~-5 ~-53 ~-24 ~-5 minecraft:tuff

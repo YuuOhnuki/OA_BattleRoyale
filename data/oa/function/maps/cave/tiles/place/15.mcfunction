@@ -231,7 +231,8 @@ setblock ~39 ~-30 ~-112 minecraft:stone
 fill ~8 ~-30 ~-112 ~22 ~-30 ~-111 minecraft:stone
 setblock ~23 ~-30 ~-111 minecraft:redstone_ore
 fill ~35 ~-30 ~-110 ~37 ~-26 ~-110 minecraft:stone
-fill ~38 ~-30 ~-110 ~39 ~-26 ~-110 minecraft:deepslate
+fill ~38 ~-30 ~-110 ~39 ~-30 ~-110 minecraft:deepslate
+fill ~38 ~-28 ~-110 ~39 ~-26 ~-110 minecraft:deepslate
 fill ~8 ~-30 ~-110 ~25 ~-29 ~-110 minecraft:stone
 setblock ~37 ~-30 ~-109 minecraft:deepslate
 setblock ~39 ~-30 ~-109 minecraft:deepslate
@@ -343,6 +344,8 @@ setblock ~27 ~-30 ~-89 minecraft:cracked_deepslate_tiles
 fill ~24 ~-30 ~-89 ~26 ~-30 ~-89 minecraft:deepslate_tiles
 fill ~15 ~-29 ~-119 ~19 ~-27 ~-119 minecraft:stone
 fill ~8 ~-29 ~-112 ~22 ~-26 ~-112 minecraft:stone
+setblock ~38 ~-29 ~-110 minecraft:deepslate
+setblock ~39 ~-29 ~-110 minecraft:coal_ore
 setblock ~28 ~-29 ~-110 minecraft:glow_lichen[south=true]
 fill ~37 ~-29 ~-109 ~39 ~-26 ~-109 minecraft:deepslate
 fill ~24 ~-29 ~-109 ~36 ~-29 ~-109 minecraft:stone

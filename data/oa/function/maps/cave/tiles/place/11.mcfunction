@@ -271,10 +271,8 @@ fill ~-96 ~-29 ~-94 ~-90 ~-29 ~-94 minecraft:andesite
 setblock ~-89 ~-29 ~-94 minecraft:stone
 fill ~-120 ~-29 ~-94 ~-97 ~-29 ~-92 minecraft:stone
 fill ~-96 ~-29 ~-93 ~-91 ~-29 ~-92 minecraft:andesite
-fill ~-90 ~-29 ~-93 ~-89 ~-29 ~-91 minecraft:stone
+fill ~-90 ~-29 ~-93 ~-89 ~-29 ~-90 minecraft:stone
 fill ~-95 ~-29 ~-91 ~-91 ~-29 ~-90 minecraft:andesite
-setblock ~-89 ~-29 ~-90 minecraft:coal_ore
-setblock ~-90 ~-29 ~-90 minecraft:stone
 fill ~-120 ~-29 ~-91 ~-96 ~-29 ~-89 minecraft:stone
 fill ~-91 ~-29 ~-89 ~-89 ~-29 ~-89 minecraft:stone
 fill ~-95 ~-29 ~-89 ~-92 ~-29 ~-89 minecraft:andesite

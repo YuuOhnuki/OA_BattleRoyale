@@ -344,15 +344,13 @@ fill ~-50 ~-31 ~64 ~-38 ~-31 ~64 minecraft:stone
 setblock ~-37 ~-31 ~64 minecraft:andesite
 setblock ~-32 ~-31 ~64 minecraft:tuff
 fill ~-56 ~-31 ~64 ~-51 ~-31 ~65 minecraft:tuff
-setblock ~-40 ~-31 ~65 minecraft:stone
 fill ~-37 ~-31 ~65 ~-34 ~-31 ~65 minecraft:stone
 setblock ~-33 ~-31 ~65 minecraft:andesite
 setblock ~-39 ~-31 ~65 minecraft:andesite
 setblock ~-31 ~-31 ~65 minecraft:tuff
 setblock ~-32 ~-31 ~65 minecraft:stone
-setblock ~-41 ~-31 ~65 minecraft:redstone_ore
 setblock ~-38 ~-31 ~65 minecraft:tuff
-fill ~-50 ~-31 ~65 ~-42 ~-31 ~65 minecraft:stone
+fill ~-50 ~-31 ~65 ~-40 ~-31 ~65 minecraft:stone
 fill ~-30 ~-31 ~65 ~-28 ~-31 ~65 minecraft:stone
 setblock ~-34 ~-31 ~66 minecraft:stone
 fill ~-56 ~-31 ~66 ~-54 ~-31 ~66 minecraft:tuff

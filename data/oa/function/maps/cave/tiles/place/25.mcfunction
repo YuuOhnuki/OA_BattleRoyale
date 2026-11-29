@@ -187,11 +187,11 @@ fill ~20 ~-30 ~-78 ~39 ~-30 ~-78 minecraft:polished_deepslate
 setblock ~19 ~-30 ~-78 minecraft:sculk
 setblock ~21 ~-30 ~-77 minecraft:deepslate_tiles
 setblock ~20 ~-30 ~-77 minecraft:cracked_deepslate_tiles
-fill ~8 ~-30 ~-77 ~12 ~-27 ~-77 minecraft:stone
+setblock ~12 ~-30 ~-77 minecraft:coal_ore
 setblock ~19 ~-30 ~-77 minecraft:deepslate_tiles
 fill ~20 ~-30 ~-76 ~21 ~-30 ~-76 minecraft:deepslate_tiles
 setblock ~19 ~-30 ~-76 minecraft:sculk
-fill ~8 ~-30 ~-76 ~11 ~-27 ~-75 minecraft:stone
+fill ~8 ~-30 ~-77 ~11 ~-30 ~-75 minecraft:stone
 setblock ~18 ~-30 ~-75 minecraft:deepslate_tiles
 setblock ~19 ~-30 ~-75 minecraft:cracked_deepslate_tiles
 setblock ~21 ~-30 ~-75 minecraft:cracked_deepslate_tiles
@@ -372,6 +372,7 @@ fill ~34 ~-29 ~-80 ~34 ~-26 ~-80 minecraft:polished_deepslate
 fill ~31 ~-29 ~-79 ~31 ~-28 ~-79 minecraft:polished_deepslate_wall
 fill ~22 ~-29 ~-79 ~22 ~-28 ~-79 minecraft:polished_deepslate_wall
 fill ~33 ~-29 ~-77 ~33 ~-24 ~-77 minecraft:polished_deepslate
+fill ~8 ~-29 ~-77 ~12 ~-27 ~-77 minecraft:stone
 fill ~25 ~-29 ~-77 ~29 ~-28 ~-77 minecraft:deepslate_bricks
 fill ~25 ~-25 ~-77 ~29 ~-25 ~-77 minecraft:deepslate_bricks
 fill ~34 ~-29 ~-77 ~38 ~-29 ~-77 minecraft:deepslate_bricks
@@ -380,6 +381,7 @@ fill ~39 ~-29 ~-77 ~39 ~-24 ~-77 minecraft:polished_deepslate
 fill ~24 ~-29 ~-77 ~24 ~-25 ~-77 minecraft:polished_deepslate
 fill ~30 ~-29 ~-77 ~30 ~-25 ~-77 minecraft:polished_deepslate
 setblock ~33 ~-29 ~-76 minecraft:cracked_deepslate_bricks
+fill ~8 ~-29 ~-76 ~11 ~-27 ~-75 minecraft:stone
 fill ~30 ~-29 ~-76 ~30 ~-28 ~-75 minecraft:deepslate_bricks
 fill ~30 ~-26 ~-76 ~30 ~-26 ~-75 minecraft:deepslate_bricks
 fill ~35 ~-29 ~-75 ~36 ~-29 ~-75 minecraft:sculk_vein[down=true]

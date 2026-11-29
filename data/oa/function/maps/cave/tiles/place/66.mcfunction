@@ -429,7 +429,8 @@ fill ~46 ~-28 ~48 ~47 ~-28 ~48 minecraft:stone
 setblock ~49 ~-28 ~48 minecraft:stone
 fill ~42 ~-28 ~48 ~43 ~-28 ~48 minecraft:stone
 setblock ~45 ~-28 ~48 minecraft:tuff
-fill ~40 ~-28 ~48 ~40 ~-24 ~48 minecraft:stone
+setblock ~40 ~-28 ~48 minecraft:stone
+fill ~40 ~-26 ~48 ~40 ~-24 ~48 minecraft:stone
 fill ~61 ~-28 ~47 ~71 ~-23 ~49 minecraft:tuff
 fill ~48 ~-28 ~48 ~48 ~-28 ~49 minecraft:cobbled_deepslate
 fill ~59 ~-28 ~49 ~60 ~-28 ~49 minecraft:stone
@@ -527,6 +528,7 @@ fill ~42 ~-27 ~44 ~42 ~-24 ~44 minecraft:stone
 fill ~41 ~-27 ~45 ~41 ~-24 ~45 minecraft:stone
 fill ~40 ~-27 ~46 ~41 ~-24 ~47 minecraft:stone
 setblock ~57 ~-27 ~47 minecraft:chest
+setblock ~40 ~-27 ~48 minecraft:coal_ore
 setblock ~53 ~-27 ~48 minecraft:coal_ore
 fill ~54 ~-27 ~48 ~57 ~-27 ~48 minecraft:tuff
 setblock ~58 ~-27 ~49 minecraft:redstone_ore

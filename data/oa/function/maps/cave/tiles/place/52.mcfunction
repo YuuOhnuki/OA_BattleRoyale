@@ -253,7 +253,7 @@ fill ~-60 ~-30 ~21 ~-59 ~-30 ~22 minecraft:stone
 fill ~-58 ~-30 ~22 ~-57 ~-29 ~22 minecraft:dripstone_block
 fill ~-58 ~-23 ~22 ~-57 ~-22 ~22 minecraft:dripstone_block
 fill ~-62 ~-30 ~19 ~-61 ~-30 ~23 minecraft:dripstone_block
-fill ~-60 ~-30 ~23 ~-57 ~-30 ~23 minecraft:stone
+fill ~-60 ~-30 ~23 ~-57 ~-29 ~23 minecraft:stone
 fill ~-61 ~-30 ~24 ~-59 ~-29 ~24 minecraft:stone
 fill ~-61 ~-23 ~24 ~-59 ~-23 ~24 minecraft:stone
 fill ~-58 ~-30 ~24 ~-58 ~-29 ~24 minecraft:dripstone_block
@@ -319,10 +319,7 @@ fill ~-60 ~-29 ~21 ~-59 ~-29 ~21 minecraft:stone
 fill ~-62 ~-29 ~22 ~-60 ~-24 ~22 minecraft:dripstone_block
 setblock ~-59 ~-29 ~22 minecraft:stone
 setblock ~-59 ~-23 ~22 minecraft:stone
-fill ~-58 ~-29 ~23 ~-57 ~-29 ~23 minecraft:stone
-fill ~-60 ~-29 ~23 ~-60 ~-27 ~23 minecraft:stone
 fill ~-62 ~-29 ~23 ~-61 ~-24 ~23 minecraft:dripstone_block
-fill ~-59 ~-29 ~23 ~-59 ~-28 ~23 minecraft:coal_ore
 fill ~-61 ~-29 ~25 ~-58 ~-29 ~25 minecraft:stone
 setblock ~-57 ~-29 ~25 minecraft:andesite
 fill ~-61 ~-29 ~26 ~-57 ~-29 ~26 minecraft:stone
@@ -375,6 +372,8 @@ fill ~-59 ~-22 ~16 ~-58 ~-22 ~16 minecraft:dripstone_block
 fill ~-61 ~-28 ~17 ~-59 ~-24 ~17 minecraft:stone
 fill ~-61 ~-28 ~18 ~-60 ~-24 ~18 minecraft:stone
 fill ~-60 ~-28 ~19 ~-60 ~-24 ~21 minecraft:stone
+fill ~-60 ~-28 ~23 ~-60 ~-27 ~23 minecraft:stone
+setblock ~-59 ~-28 ~23 minecraft:coal_ore
 setblock ~-59 ~-28 ~24 minecraft:redstone_ore
 fill ~-61 ~-28 ~24 ~-60 ~-27 ~24 minecraft:stone
 fill ~-61 ~-28 ~25 ~-59 ~-27 ~25 minecraft:stone

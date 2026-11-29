@@ -336,7 +336,7 @@ setblock ~-55 ~-31 ~-42 minecraft:andesite
 setblock ~-56 ~-31 ~-42 minecraft:stone
 fill ~-55 ~-31 ~-41 ~-54 ~-31 ~-41 minecraft:stone
 setblock ~-56 ~-31 ~-41 minecraft:gravel
-fill ~-47 ~-31 ~-41 ~-47 ~-27 ~-41 minecraft:stone
+setblock ~-47 ~-31 ~-41 minecraft:coal_ore
 fill ~-50 ~-31 ~-41 ~-50 ~-29 ~-40 minecraft:oak_fence
 setblock ~-56 ~-31 ~-40 minecraft:andesite
 fill ~-55 ~-31 ~-40 ~-53 ~-27 ~-40 minecraft:stone
@@ -443,6 +443,7 @@ setblock ~-36 ~-30 ~-45 minecraft:glow_lichen[east=true]
 setblock ~-45 ~-30 ~-41 minecraft:glow_lichen[north=true]
 fill ~-55 ~-30 ~-41 ~-55 ~-28 ~-41 minecraft:oak_fence
 fill ~-54 ~-30 ~-41 ~-54 ~-27 ~-41 minecraft:stone
+fill ~-47 ~-30 ~-41 ~-47 ~-27 ~-41 minecraft:stone
 setblock ~-52 ~-30 ~-38 minecraft:glow_lichen[west=true]
 fill ~-56 ~-30 ~-39 ~-53 ~-27 ~-34 minecraft:stone
 setblock ~-40 ~-30 ~-34 minecraft:glow_lichen[east=true]

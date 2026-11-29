@@ -289,8 +289,10 @@ fill ~-38 ~-29 ~82 ~-35 ~-29 ~82 minecraft:andesite
 fill ~-44 ~-29 ~83 ~-25 ~-25 ~83 minecraft:stone
 fill ~-56 ~-29 ~83 ~-50 ~-25 ~83 minecraft:stone
 fill ~-45 ~-29 ~84 ~-25 ~-25 ~84 minecraft:stone
+fill ~-46 ~-29 ~85 ~-25 ~-29 ~86 minecraft:stone
 fill ~-56 ~-29 ~85 ~-52 ~-25 ~86 minecraft:stone
-fill ~-46 ~-29 ~85 ~-25 ~-25 ~87 minecraft:stone
+setblock ~-46 ~-29 ~87 minecraft:redstone_ore
+fill ~-45 ~-29 ~87 ~-25 ~-29 ~87 minecraft:stone
 fill ~-56 ~-29 ~87 ~-53 ~-25 ~88 minecraft:stone
 fill ~-47 ~-29 ~88 ~-25 ~-25 ~88 minecraft:stone
 fill ~-47 ~-29 ~89 ~-33 ~-27 ~89 minecraft:stone
@@ -389,6 +391,7 @@ fill ~-39 ~-28 ~81 ~-34 ~-28 ~81 minecraft:andesite
 fill ~-33 ~-28 ~81 ~-25 ~-28 ~81 minecraft:stone
 fill ~-42 ~-28 ~81 ~-40 ~-28 ~81 minecraft:stone
 fill ~-43 ~-28 ~82 ~-25 ~-25 ~82 minecraft:stone
+fill ~-46 ~-28 ~85 ~-25 ~-25 ~87 minecraft:stone
 setblock ~-40 ~-28 ~90 minecraft:andesite
 fill ~-47 ~-28 ~90 ~-43 ~-25 ~90 minecraft:stone
 setblock ~-39 ~-28 ~90 minecraft:stone

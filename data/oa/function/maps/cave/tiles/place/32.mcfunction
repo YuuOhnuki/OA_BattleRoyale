@@ -84,7 +84,7 @@ fill ~-57 ~-26 ~-56 ~-57 ~-25 ~-56 minecraft:deepslate
 fill ~-58 ~-34 ~-56 ~-58 ~-33 ~-56 minecraft:sculk
 fill ~-58 ~-27 ~-56 ~-58 ~-26 ~-56 minecraft:sculk
 fill ~-75 ~-34 ~-56 ~-74 ~-34 ~-56 minecraft:cobbled_deepslate
-fill ~-59 ~-34 ~-56 ~-59 ~-32 ~-56 minecraft:deepslate
+fill ~-59 ~-34 ~-56 ~-59 ~-31 ~-56 minecraft:deepslate
 setblock ~-64 ~-34 ~-56 minecraft:sculk
 setblock ~-64 ~-25 ~-56 minecraft:sculk
 fill ~-76 ~-34 ~-56 ~-76 ~-34 ~-55 minecraft:sculk
@@ -253,7 +253,7 @@ fill ~-66 ~-32 ~-34 ~-65 ~-32 ~-34 minecraft:andesite
 fill ~-88 ~-32 ~-33 ~-57 ~-32 ~-25 minecraft:stone
 setblock ~-88 ~-31 ~-56 minecraft:andesite
 fill ~-87 ~-31 ~-56 ~-82 ~-31 ~-56 minecraft:stone
-fill ~-59 ~-31 ~-56 ~-59 ~-27 ~-55 minecraft:deepslate
+setblock ~-59 ~-31 ~-55 minecraft:redstone_ore
 fill ~-82 ~-31 ~-55 ~-81 ~-31 ~-55 minecraft:stone
 fill ~-88 ~-31 ~-55 ~-83 ~-31 ~-55 minecraft:andesite
 fill ~-60 ~-31 ~-54 ~-59 ~-27 ~-54 minecraft:deepslate
@@ -339,6 +339,7 @@ fill ~-88 ~-31 ~-32 ~-57 ~-31 ~-26 minecraft:stone
 fill ~-78 ~-31 ~-25 ~-57 ~-31 ~-25 minecraft:stone
 fill ~-88 ~-31 ~-25 ~-79 ~-31 ~-25 minecraft:tuff
 fill ~-88 ~-30 ~-56 ~-82 ~-28 ~-56 minecraft:stone
+fill ~-59 ~-30 ~-56 ~-59 ~-27 ~-55 minecraft:deepslate
 setblock ~-88 ~-30 ~-55 minecraft:andesite
 fill ~-87 ~-30 ~-55 ~-81 ~-30 ~-55 minecraft:stone
 fill ~-59 ~-30 ~-53 ~-59 ~-27 ~-53 minecraft:deepslate

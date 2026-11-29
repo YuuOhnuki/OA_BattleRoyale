@@ -407,9 +407,6 @@ fill ~134 ~-29 ~33 ~135 ~-26 ~33 minecraft:stone
 fill ~125 ~-29 ~33 ~127 ~-29 ~33 minecraft:stone
 fill ~129 ~-29 ~33 ~132 ~-29 ~33 minecraft:stone
 fill ~104 ~-29 ~33 ~115 ~-29 ~34 minecraft:stone
-setblock ~130 ~-29 ~34 minecraft:redstone_ore
-fill ~131 ~-29 ~34 ~135 ~-29 ~34 minecraft:stone
-fill ~126 ~-29 ~34 ~129 ~-29 ~34 minecraft:stone
 fill ~116 ~-29 ~34 ~118 ~-28 ~34 minecraft:calcite
 fill ~116 ~-22 ~34 ~118 ~-21 ~34 minecraft:calcite
 fill ~122 ~-29 ~34 ~125 ~-29 ~34 minecraft:andesite
@@ -431,7 +428,7 @@ fill ~117 ~-29 ~36 ~119 ~-28 ~37 minecraft:smooth_basalt
 fill ~117 ~-22 ~36 ~119 ~-21 ~37 minecraft:smooth_basalt
 fill ~104 ~-29 ~37 ~114 ~-29 ~37 minecraft:stone
 fill ~115 ~-29 ~37 ~116 ~-29 ~37 minecraft:calcite
-fill ~126 ~-29 ~35 ~135 ~-29 ~38 minecraft:stone
+fill ~126 ~-29 ~34 ~135 ~-29 ~38 minecraft:stone
 fill ~116 ~-29 ~38 ~118 ~-28 ~38 minecraft:smooth_basalt
 fill ~116 ~-22 ~38 ~118 ~-21 ~38 minecraft:smooth_basalt
 fill ~104 ~-29 ~38 ~115 ~-29 ~38 minecraft:stone

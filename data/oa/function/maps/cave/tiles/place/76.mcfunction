@@ -308,7 +308,7 @@ setblock ~68 ~-28 ~92 minecraft:chest
 fill ~48 ~-28 ~93 ~57 ~-28 ~93 minecraft:stone
 setblock ~59 ~-28 ~93 minecraft:chest
 fill ~48 ~-28 ~94 ~64 ~-28 ~94 minecraft:stone
-setblock ~65 ~-28 ~94 minecraft:coal_ore
+setblock ~65 ~-28 ~94 minecraft:redstone_ore
 fill ~66 ~-28 ~94 ~71 ~-28 ~94 minecraft:stone
 fill ~40 ~-28 ~92 ~47 ~-28 ~95 minecraft:tuff
 fill ~48 ~-28 ~95 ~71 ~-28 ~95 minecraft:stone

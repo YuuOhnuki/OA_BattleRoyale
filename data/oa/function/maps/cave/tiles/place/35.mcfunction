@@ -470,7 +470,9 @@ fill ~36 ~-27 ~-55 ~38 ~-27 ~-55 minecraft:deepslate_bricks
 fill ~36 ~-24 ~-55 ~38 ~-23 ~-55 minecraft:deepslate_bricks
 fill ~8 ~-27 ~-54 ~12 ~-25 ~-54 minecraft:stone
 fill ~8 ~-27 ~-53 ~10 ~-24 ~-53 minecraft:stone
-fill ~19 ~-27 ~-53 ~20 ~-23 ~-52 minecraft:tuff
+fill ~19 ~-27 ~-53 ~20 ~-27 ~-53 minecraft:tuff
+setblock ~19 ~-27 ~-52 minecraft:coal_ore
+setblock ~20 ~-27 ~-52 minecraft:tuff
 setblock ~31 ~-27 ~-52 minecraft:soul_lantern
 fill ~8 ~-27 ~-52 ~9 ~-24 ~-51 minecraft:stone
 setblock ~18 ~-27 ~-51 minecraft:stone
@@ -522,6 +524,7 @@ setblock ~39 ~-22 ~-56 minecraft:chiseled_deepslate
 setblock ~35 ~-26 ~-56 minecraft:chiseled_deepslate
 setblock ~35 ~-22 ~-56 minecraft:chiseled_deepslate
 fill ~36 ~-26 ~-55 ~38 ~-26 ~-55 minecraft:chiseled_deepslate
+fill ~19 ~-26 ~-53 ~20 ~-23 ~-52 minecraft:tuff
 fill ~18 ~-26 ~-51 ~21 ~-23 ~-51 minecraft:tuff
 fill ~18 ~-26 ~-50 ~22 ~-26 ~-50 minecraft:tuff
 setblock ~17 ~-26 ~-50 minecraft:stone

@@ -618,9 +618,11 @@ fill ~32 ~-28 ~72 ~39 ~-28 ~74 minecraft:tuff
 fill ~15 ~-28 ~74 ~31 ~-28 ~74 minecraft:stone
 setblock ~10 ~-28 ~74 minecraft:moss_carpet
 setblock ~11 ~-28 ~75 minecraft:moss_carpet
+fill ~16 ~-28 ~75 ~32 ~-28 ~75 minecraft:stone
+setblock ~15 ~-28 ~75 minecraft:coal_ore
 setblock ~8 ~-28 ~75 minecraft:moss_carpet
-fill ~15 ~-28 ~75 ~32 ~-28 ~76 minecraft:stone
 setblock ~12 ~-28 ~76 minecraft:moss_carpet
+fill ~15 ~-28 ~76 ~32 ~-28 ~76 minecraft:stone
 setblock ~10 ~-28 ~76 minecraft:moss_carpet
 fill ~33 ~-28 ~75 ~39 ~-28 ~77 minecraft:tuff
 fill ~16 ~-28 ~77 ~32 ~-28 ~77 minecraft:stone

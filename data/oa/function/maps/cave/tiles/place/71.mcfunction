@@ -178,11 +178,13 @@ setblock ~-93 ~-30 ~72 minecraft:tuff
 fill ~-120 ~-30 ~72 ~-94 ~-30 ~72 minecraft:stone
 fill ~-94 ~-30 ~73 ~-92 ~-30 ~73 minecraft:gravel
 setblock ~-91 ~-30 ~73 minecraft:stone
-fill ~-120 ~-30 ~73 ~-95 ~-27 ~73 minecraft:stone
+fill ~-120 ~-30 ~73 ~-95 ~-30 ~73 minecraft:stone
+fill ~-120 ~-28 ~73 ~-95 ~-27 ~73 minecraft:stone
 fill ~-90 ~-30 ~73 ~-89 ~-30 ~73 minecraft:gravel
 setblock ~-91 ~-30 ~74 minecraft:andesite
 setblock ~-92 ~-30 ~74 minecraft:stone
-fill ~-120 ~-30 ~74 ~-94 ~-26 ~74 minecraft:stone
+fill ~-120 ~-30 ~74 ~-94 ~-30 ~74 minecraft:stone
+fill ~-120 ~-28 ~74 ~-94 ~-26 ~74 minecraft:stone
 setblock ~-93 ~-30 ~74 minecraft:gravel
 fill ~-90 ~-30 ~74 ~-89 ~-30 ~75 minecraft:stone
 setblock ~-92 ~-30 ~75 minecraft:andesite
@@ -247,6 +249,8 @@ fill ~-120 ~-30 ~103 ~-110 ~-30 ~103 minecraft:stone
 fill ~-105 ~-30 ~103 ~-89 ~-30 ~103 minecraft:stone
 setblock ~-109 ~-30 ~103 minecraft:andesite
 fill ~-120 ~-29 ~72 ~-96 ~-28 ~72 minecraft:stone
+fill ~-120 ~-29 ~73 ~-95 ~-29 ~74 minecraft:stone
+setblock ~-94 ~-29 ~74 minecraft:redstone_ore
 fill ~-90 ~-29 ~75 ~-89 ~-29 ~76 minecraft:stone
 fill ~-120 ~-29 ~75 ~-93 ~-26 ~76 minecraft:stone
 setblock ~-91 ~-29 ~76 minecraft:gravel
