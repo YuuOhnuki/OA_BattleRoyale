@@ -5,7 +5,15 @@ execute unless score #map oa.mapid matches 4 run item replace entity @s armor.ch
 execute if score #map oa.mapid matches 4 run give @s minecraft:chainmail_chestplate
 item replace entity @s armor.legs with minecraft:chainmail_leggings
 item replace entity @s armor.feet with minecraft:chainmail_boots
-give @s minecraft:bread[minecraft:max_stack_size=64] 5
+# 1.9.277：食料・包帯を増やし、石の剣を持たせる（1v1に勝ったときの復活も同じ）
+loot give @s loot oa:practice/catalog_11
+give @s minecraft:bread[minecraft:max_stack_size=64] 12
+give @s minecraft:cooked_beef 6
+loot give @s loot oa:debug/bandage
+loot give @s loot oa:debug/bandage
+loot give @s loot oa:debug/bandage
+loot give @s loot oa:debug/bandage
+loot give @s loot oa:debug/bandage
 loot give @s loot oa:debug/bandage
 loot give @s loot oa:debug/bandage
 loot give @s loot oa:debug/bandage
