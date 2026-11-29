@@ -95,7 +95,7 @@ for idx,info in enumerate(custom):
  k=info_kind[info]
  stand(x,z,uitems[info],cat[str(k)]['short_component'],[f'oa.practice.pick.weapon.{info}'])
 # 通常装備：武器14を東の2列に、x=5〜17（2ブロックおき）。防具は列の端のマネキン（クリックで着替え）
-weapons=[(i,n,c) for i,(n,c) in enumerate(normal) if not n.endswith(('_helmet','_chestplate','_leggings','_boots')) and not assist(c)]
+weapons=[(i,n,c) for i,(n,c) in enumerate(normal) if not n.endswith(('_helmet','_chestplate','_leggings','_boots'))]  # 1.9.276：刀も通常装備の列に
 assert len(weapons)<=14,len(weapons)
 pos=[(x,z) for z in (15,20) for x in (5,7,9,11,13,15,17)]
 for (i,n,c),(x,z) in zip(weapons,pos):
@@ -110,22 +110,29 @@ for (m,label,col),(x,z) in zip(mats,[(19,15),(21,15),(19,20),(21,20)]):
  out.append(label_entity(x,z,{'text':label,'color':col,'bold':True},3.15))
  write(F/f'practice/catalog/armor_{m}.mcfunction',f'function oa:practice/vanilla/armor {{m:"{m}"}}\nplaysound minecraft:item.armor.equip_generic player @s ~ ~ ~ 0.8 1.0\n')
 # 1.9.247：アシスト武器の台（ASSIST_POS）。練習場の北西（吹き飛ぶ標的は北東、practice/kb/*）
-ASSIST_POS=[(-20,-32)]
+ASSIST_POS=[]  # 1.9.276：北西の刀の台は廃止
+out+=['setblock ~-20 ~1 ~-32 minecraft:air','setblock ~-20 ~3 ~-32 minecraft:air','setblock ~-20 ~0 ~-32 minecraft:grass_block']
 # 1.9.248：追尾弓・ロックオン槍の台（-24,-32）・（-16,-32）を片付ける
 for x in (-24,-16):out+=[f'setblock ~{x} ~1 ~-32 minecraft:air',f'setblock ~{x} ~3 ~-32 minecraft:air']
-aw=[(i,n,c) for i,(n,c) in enumerate(normal) if assist(c)]
+aw=[]
 assert len(aw)<=len(ASSIST_POS),len(aw)
 for (i,n,c),(x,z) in zip(aw,ASSIST_POS):
  item={'id':n,'count':1,'components':c}
  stand(x,z,item,c['minecraft:custom_name'],[f'oa.practice.pick.normal.{i}'],0.7)
-out.append(f'summon minecraft:text_display ~-19.5 ~4.4 ~-31.5 '+dump({'Tags':['oa.practice_catalog'],'text':{'text':'','extra':[{'text':'アシスト武器\n','color':'gold','bold':True},{'text':'当てやすい初心者向けの武器\n右クリックで持ち物へ','color':'white'}]},'billboard':'center','line_width':200,'background':1426063360,'shadow':True,'view_range':1.0,'transformation':tf(0.9)}))
 # 案内板：鳥居をくぐる手前（南）からも、広場（北）からも読める
-for x,title,sub in [(-12,'◀ 固有武器','展示を右クリックで持ち物へ\n（持っている固有武器と入れ替え）'),(12,'通常装備 ▶','バトルロワイヤルで出る物だけ\n武器は右クリック／マネキンで着替え')]:
+for x,title,sub in [(-12,'◀ 固有武器','展示を右クリックで持ち物へ\n（持っている固有武器と入れ替え）'),(12,'通常装備 ▶','バトルロワイヤルで出る物と刀\n武器は右クリック／マネキンで着替え')]:
  for yaw in (0.0,180.0):
   out.append(f'summon minecraft:text_display ~{x+.5} ~4.6 ~{21.6 if yaw==0.0 else 21.4} '+dump({'Tags':['oa.practice_catalog'],'text':{'text':'','extra':[{'text':title+'\n','color':'gold','bold':True},{'text':sub,'color':'white'}]},'billboard':'fixed','Rotation':[yaw,0.0],'line_width':240,'background':1426063360,'shadow':True,'view_range':1.0,'transformation':tf(1.0)}))
 out += ['kill @e[type=minecraft:item_display,tag=oa.practice_showcase]']+[f'kill @e[type=minecraft:text_display,tag=oa.practice_weapon_{i}]' for i in range(1,13)]
 out.append('function oa:practice/kb/build')
-out.append('data modify storage oa:practice catalog set value 248')
+# 1.9.276：標的のゾンビの日よけを外し、金の防具をやめる（防具なし・革・チェーン・鉄・ダイヤ）。練習場を建て直さずに反映する
+for s_ in lines:
+ if re.match(r'fill ~\S+ ~11 ~\S+ ~\S+ ~11 ~\S+ minecraft:(air|dark_oak_planks)$',s_):out.append(s_.rsplit(' ',1)[0]+' minecraft:air')
+out+=['execute positioned ~13.5 ~1 ~-14.5 as @e[type=minecraft:marker,tag=oa.practice_dummy_spawn,distance=..0.6] run scoreboard players set @s oa.kind 0',
+ 'execute positioned ~24.5 ~1 ~2.5 as @e[type=minecraft:marker,tag=oa.practice_dummy_spawn,distance=..0.6] run scoreboard players set @s oa.kind 2',
+ 'execute as @e[type=minecraft:zombie,tag=oa.practice_dummy,scores={oa.kind=3}] run function oa:practice/dummy_unname',
+ 'kill @e[type=minecraft:zombie,tag=oa.practice_dummy,scores={oa.kind=3}]']
+out.append('data modify storage oa:practice catalog set value 276')
 write(F/'practice/catalog/build.mcfunction','\n'.join(out)+'\n')
 write(F/'practice/catalog/update.mcfunction','execute in oa:practice unless loaded 0 64 0 run return 0\nexecute in oa:practice positioned 0 64 0 align xyz run function oa:practice/catalog/build\n')
 new=[s for i,s in enumerate(lines) if i not in remove and not (s.startswith('summon minecraft:item_display ') and 'oa.practice_showcase' in s) and not (s.startswith('summon minecraft:text_display ') and '"oa.practice_weapon_' in s)]

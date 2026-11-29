@@ -32,6 +32,6 @@ function oa:itori/progress_reset
 scoreboard players set @s oa.i_points 15
 execute in oa:practice run tp @s 0.5 65 35.5 180 0
 function oa:lobby/guide/book
-function oa:practice/book
-tellraw @s {text:"入口の操作盤で天候・時間・CTを変更。展示の武器を右クリックで受け取り。ロビーへ戻るには出口札か案内ブックを使用。",color:"aqua"}
-tellraw @s {text:"練習用：「練習場メニュー」の本をクリックで、ダメージ計測・模擬戦・昼夜・天候・クールタイムを操作できます（従来の /trigger oa.dps ・ oa.spar も使えます）。奥（南側）に射程レーンと高さの的があります。",color:"aqua"}
+# 1.9.276：練習場メニューは本ではなく、ホットバーの右端のアイテム（プラグイン menu/PracticeMenu）
+clear @s *[minecraft:custom_data~{oa_practice_book:1b}]
+tellraw @s {text:"ホットバーの右端の「練習場メニュー」を右クリックで、武器の受け取り・移動・模擬戦・ダメージ計測・昼夜・天候・CTを操作できます。",color:"aqua"}

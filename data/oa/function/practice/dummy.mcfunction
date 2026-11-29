@@ -12,7 +12,6 @@ data remove entity @s equipment
 data merge entity @s {CanPickUpLoot:0b,drop_chances:{head:0.0f,chest:0.0f,legs:0.0f,feet:0.0f,mainhand:0.0f,offhand:0.0f}}
 execute if score @s oa.kind matches 1 run function oa:practice/dummy_armor {material:"leather"}
 execute if score @s oa.kind matches 2 run function oa:practice/dummy_armor {material:"chainmail"}
-execute if score @s oa.kind matches 3 run function oa:practice/dummy_armor {material:"golden"}
 execute if score @s oa.kind matches 4 run function oa:practice/dummy_armor {material:"iron"}
 execute if score @s oa.kind matches 5 run function oa:practice/dummy_armor {material:"diamond"}
 scoreboard players set @s oa.db_hp 20000

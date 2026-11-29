@@ -242,45 +242,51 @@ summon minecraft:text_display ~15.5 ~3.0 ~15.5 {"Tags":["oa.practice_catalog"],"
 setblock ~17 ~0 ~15 minecraft:polished_deepslate
 setblock ~17 ~1 ~15 minecraft:chiseled_polished_blackstone
 setblock ~17 ~3 ~15 minecraft:light[level=11]
-summon minecraft:item_display ~17.5 ~2.35 ~15.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:iron_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~17.5 ~1 ~15.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.7"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~17.5 ~3.0 ~15.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.iron_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~17.5 ~2.35 ~15.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:iron_sword","count":1,"components":{"minecraft:custom_name":{"text":"刀","color":"white","italic":false},"minecraft:custom_data":{"oa_assist":"katana"},"minecraft:unbreakable":{},"minecraft:attribute_modifiers":[{"type":"minecraft:attack_damage","id":"oa:katana_damage","amount":3.0,"operation":"add_value","slot":"mainhand"},{"type":"minecraft:attack_speed","id":"oa:katana_speed","amount":-2.4,"operation":"add_value","slot":"mainhand"}],"minecraft:lore":[{"text":"アシスト武器","color":"gray","italic":false},{"text":"振るたびに前の広い範囲に当たる","color":"gray","italic":false},{"text":"ダメージは一定。会心なし","color":"gray","italic":false}],"minecraft:item_model":"oa:katana"}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~17.5 ~1 ~15.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.6"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~17.5 ~3.0 ~15.5 {"Tags":["oa.practice_catalog"],"text":{"text":"刀","color":"white","italic":false},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~5 ~0 ~20 minecraft:polished_deepslate
 setblock ~5 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~5 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~5.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:shield","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~5.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.8"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~5.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.shield"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~5.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:iron_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~5.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.7"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~5.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.iron_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~7 ~0 ~20 minecraft:polished_deepslate
 setblock ~7 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~7 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~7.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stick","count":1,"components":{"minecraft:custom_name":{"text":"木のノックバック棒","color":"yellow","italic":false},"minecraft:enchantments":{"minecraft:knockback":2},"minecraft:custom_data":{"oa_normal":"kb_stick"},"minecraft:lore":[{"text":"通常武器／固有装備の所持制限対象外","color":"gray","italic":false}],"minecraft:max_stack_size":1}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~7.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.9"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~7.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"text":"木のノックバック棒","color":"yellow","italic":false},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~7.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:shield","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~7.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.8"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~7.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.shield"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~9 ~0 ~20 minecraft:polished_deepslate
 setblock ~9 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~9 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~9.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stone_axe","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~9.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.10"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~9.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.stone_axe"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~9.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stick","count":1,"components":{"minecraft:custom_name":{"text":"木のノックバック棒","color":"yellow","italic":false},"minecraft:enchantments":{"minecraft:knockback":2},"minecraft:custom_data":{"oa_normal":"kb_stick"},"minecraft:lore":[{"text":"通常武器／固有装備の所持制限対象外","color":"gray","italic":false}],"minecraft:max_stack_size":1}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~9.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.9"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~9.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"text":"木のノックバック棒","color":"yellow","italic":false},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~11 ~0 ~20 minecraft:polished_deepslate
 setblock ~11 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~11 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~11.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stone_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~11.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.11"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~11.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.stone_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~11.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stone_axe","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~11.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.10"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~11.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.stone_axe"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~13 ~0 ~20 minecraft:polished_deepslate
 setblock ~13 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~13 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~13.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:wooden_axe","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~13.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.12"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~13.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.wooden_axe"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~13.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:stone_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~13.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.11"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~13.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.stone_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~15 ~0 ~20 minecraft:polished_deepslate
 setblock ~15 ~1 ~20 minecraft:chiseled_polished_blackstone
 setblock ~15 ~3 ~20 minecraft:light[level=11]
-summon minecraft:item_display ~15.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:wooden_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
-summon minecraft:interaction ~15.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.13"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~15.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.wooden_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+summon minecraft:item_display ~15.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:wooden_axe","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~15.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.12"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~15.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.wooden_axe"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+setblock ~17 ~0 ~20 minecraft:polished_deepslate
+setblock ~17 ~1 ~20 minecraft:chiseled_polished_blackstone
+setblock ~17 ~3 ~20 minecraft:light[level=11]
+summon minecraft:item_display ~17.5 ~2.35 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:wooden_sword","count":1,"components":{}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.65,0.65,0.65]},"view_range":0.7}
+summon minecraft:interaction ~17.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.13"],"width":1.1,"height":2.0,"response":true}
+summon minecraft:text_display ~17.5 ~3.0 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"translate":"item.minecraft.wooden_sword"},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
 setblock ~19 ~0 ~15 minecraft:polished_deepslate
 setblock ~19 ~3 ~15 minecraft:light[level=11]
 summon minecraft:armor_stand ~19.5 ~1 ~15.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"equipment":{"head":{"id":"minecraft:leather_helmet","count":1},"chest":{"id":"minecraft:leather_chestplate","count":1},"legs":{"id":"minecraft:leather_leggings","count":1},"feet":{"id":"minecraft:leather_boots","count":1}},"Rotation":[0.0,0.0],"NoGravity":true,"Invulnerable":true,"DisabledSlots":4144959,"ShowArms":true,"NoBasePlate":true,"Silent":true}
@@ -301,21 +307,17 @@ setblock ~21 ~3 ~20 minecraft:light[level=11]
 summon minecraft:armor_stand ~21.5 ~1 ~20.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"equipment":{"head":{"id":"minecraft:diamond_helmet","count":1},"chest":{"id":"minecraft:diamond_chestplate","count":1},"legs":{"id":"minecraft:diamond_leggings","count":1},"feet":{"id":"minecraft:diamond_boots","count":1}},"Rotation":[180.0,0.0],"NoGravity":true,"Invulnerable":true,"DisabledSlots":4144959,"ShowArms":true,"NoBasePlate":true,"Silent":true}
 summon minecraft:interaction ~21.5 ~1 ~20.5 {"Tags":["oa.practice_pick","oa.practice.pick.armor.diamond"],"width":0.9,"height":2.0,"response":true}
 summon minecraft:text_display ~21.5 ~3.15 ~20.5 {"Tags":["oa.practice_catalog"],"text":{"text":"ダイヤの防具","color":"#5ff0e0","bold":true},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
+setblock ~-20 ~1 ~-32 minecraft:air
+setblock ~-20 ~3 ~-32 minecraft:air
+setblock ~-20 ~0 ~-32 minecraft:grass_block
 setblock ~-24 ~1 ~-32 minecraft:air
 setblock ~-24 ~3 ~-32 minecraft:air
 setblock ~-16 ~1 ~-32 minecraft:air
 setblock ~-16 ~3 ~-32 minecraft:air
-setblock ~-20 ~0 ~-32 minecraft:polished_deepslate
-setblock ~-20 ~1 ~-32 minecraft:chiseled_polished_blackstone
-setblock ~-20 ~3 ~-32 minecraft:light[level=11]
-summon minecraft:item_display ~-19.5 ~2.35 ~-31.5 {"Tags":["oa.practice_catalog","oa.practice_show"],"item":{"id":"minecraft:iron_sword","count":1,"components":{"minecraft:custom_name":{"text":"刀","color":"white","italic":false},"minecraft:custom_data":{"oa_assist":"katana"},"minecraft:unbreakable":{},"minecraft:attribute_modifiers":[{"type":"minecraft:attack_damage","id":"oa:katana_damage","amount":3.0,"operation":"add_value","slot":"mainhand"},{"type":"minecraft:attack_speed","id":"oa:katana_speed","amount":-2.4,"operation":"add_value","slot":"mainhand"}],"minecraft:lore":[{"text":"アシスト武器","color":"gray","italic":false},{"text":"振るたびに前の広い範囲に当たる","color":"gray","italic":false},{"text":"ダメージは一定。会心なし","color":"gray","italic":false}],"minecraft:item_model":"oa:katana"}},"item_display":"fixed","billboard":"vertical","brightness":{"block":15,"sky":15},"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.7,0.7,0.7]},"view_range":0.7}
-summon minecraft:interaction ~-19.5 ~1 ~-31.5 {"Tags":["oa.practice_pick","oa.practice.pick.normal.6"],"width":1.1,"height":2.0,"response":true}
-summon minecraft:text_display ~-19.5 ~3.0 ~-31.5 {"Tags":["oa.practice_catalog"],"text":{"text":"刀","color":"white","italic":false},"billboard":"center","line_width":120,"background":1073741824,"view_range":0.5,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.55,0.55,0.55]}}
-summon minecraft:text_display ~-19.5 ~4.4 ~-31.5 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"アシスト武器\n","color":"gold","bold":true},{"text":"当てやすい初心者向けの武器\n右クリックで持ち物へ","color":"white"}]},"billboard":"center","line_width":200,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[0.9,0.9,0.9]}}
 summon minecraft:text_display ~-11.5 ~4.6 ~21.6 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"◀ 固有武器\n","color":"gold","bold":true},{"text":"展示を右クリックで持ち物へ\n（持っている固有武器と入れ替え）","color":"white"}]},"billboard":"fixed","Rotation":[0.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
 summon minecraft:text_display ~-11.5 ~4.6 ~21.4 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"◀ 固有武器\n","color":"gold","bold":true},{"text":"展示を右クリックで持ち物へ\n（持っている固有武器と入れ替え）","color":"white"}]},"billboard":"fixed","Rotation":[180.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
-summon minecraft:text_display ~12.5 ~4.6 ~21.6 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"通常装備 ▶\n","color":"gold","bold":true},{"text":"バトルロワイヤルで出る物だけ\n武器は右クリック／マネキンで着替え","color":"white"}]},"billboard":"fixed","Rotation":[0.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
-summon minecraft:text_display ~12.5 ~4.6 ~21.4 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"通常装備 ▶\n","color":"gold","bold":true},{"text":"バトルロワイヤルで出る物だけ\n武器は右クリック／マネキンで着替え","color":"white"}]},"billboard":"fixed","Rotation":[180.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
+summon minecraft:text_display ~12.5 ~4.6 ~21.6 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"通常装備 ▶\n","color":"gold","bold":true},{"text":"バトルロワイヤルで出る物と刀\n武器は右クリック／マネキンで着替え","color":"white"}]},"billboard":"fixed","Rotation":[0.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
+summon minecraft:text_display ~12.5 ~4.6 ~21.4 {"Tags":["oa.practice_catalog"],"text":{"text":"","extra":[{"text":"通常装備 ▶\n","color":"gold","bold":true},{"text":"バトルロワイヤルで出る物と刀\n武器は右クリック／マネキンで着替え","color":"white"}]},"billboard":"fixed","Rotation":[180.0,0.0],"line_width":240,"background":1426063360,"shadow":true,"view_range":1.0,"transformation":{"translation":[0,0,0],"left_rotation":[0,0,0,1],"right_rotation":[0,0,0,1],"scale":[1.0,1.0,1.0]}}
 kill @e[type=minecraft:item_display,tag=oa.practice_showcase]
 kill @e[type=minecraft:text_display,tag=oa.practice_weapon_1]
 kill @e[type=minecraft:text_display,tag=oa.practice_weapon_2]
@@ -330,4 +332,20 @@ kill @e[type=minecraft:text_display,tag=oa.practice_weapon_10]
 kill @e[type=minecraft:text_display,tag=oa.practice_weapon_11]
 kill @e[type=minecraft:text_display,tag=oa.practice_weapon_12]
 function oa:practice/kb/build
-data modify storage oa:practice catalog set value 248
+fill ~5 ~11 ~-18 ~7 ~11 ~-16 minecraft:air
+fill ~12 ~11 ~-16 ~14 ~11 ~-14 minecraft:air
+fill ~19 ~11 ~-19 ~21 ~11 ~-17 minecraft:air
+fill ~23 ~11 ~-13 ~25 ~11 ~-11 minecraft:air
+fill ~7 ~11 ~-11 ~9 ~11 ~-9 minecraft:air
+fill ~15 ~11 ~-10 ~17 ~11 ~-8 minecraft:air
+fill ~4 ~11 ~-5 ~6 ~11 ~-3 minecraft:air
+fill ~11 ~11 ~-6 ~13 ~11 ~-4 minecraft:air
+fill ~20 ~11 ~-5 ~22 ~11 ~-3 minecraft:air
+fill ~8 ~11 ~2 ~10 ~11 ~4 minecraft:air
+fill ~16 ~11 ~4 ~18 ~11 ~6 minecraft:air
+fill ~23 ~11 ~1 ~25 ~11 ~3 minecraft:air
+execute positioned ~13.5 ~1 ~-14.5 as @e[type=minecraft:marker,tag=oa.practice_dummy_spawn,distance=..0.6] run scoreboard players set @s oa.kind 0
+execute positioned ~24.5 ~1 ~2.5 as @e[type=minecraft:marker,tag=oa.practice_dummy_spawn,distance=..0.6] run scoreboard players set @s oa.kind 2
+execute as @e[type=minecraft:zombie,tag=oa.practice_dummy,scores={oa.kind=3}] run function oa:practice/dummy_unname
+kill @e[type=minecraft:zombie,tag=oa.practice_dummy,scores={oa.kind=3}]
+data modify storage oa:practice catalog set value 276

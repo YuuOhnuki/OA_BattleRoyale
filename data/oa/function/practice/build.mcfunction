@@ -1794,52 +1794,52 @@ setblock ~19 ~1 ~35 minecraft:stone_pressure_plate
 # Scatter the stationary test targets across the eastern clearing.
 setblock ~6 ~0 ~-17 minecraft:smooth_stone
 fill ~6 ~1 ~-17 ~6 ~4 ~-17 minecraft:air
-fill ~5 ~11 ~-18 ~7 ~11 ~-16 minecraft:dark_oak_planks
+fill ~5 ~11 ~-18 ~7 ~11 ~-16 minecraft:air
 execute positioned ~6.5 ~1 ~-16.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:0}
 setblock ~13 ~0 ~-15 minecraft:smooth_stone
 fill ~13 ~1 ~-15 ~13 ~4 ~-15 minecraft:air
-fill ~12 ~11 ~-16 ~14 ~11 ~-14 minecraft:dark_oak_planks
-execute positioned ~13.5 ~1 ~-14.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:3}
+fill ~12 ~11 ~-16 ~14 ~11 ~-14 minecraft:air
+execute positioned ~13.5 ~1 ~-14.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:0}
 setblock ~20 ~0 ~-18 minecraft:smooth_stone
 fill ~20 ~1 ~-18 ~20 ~4 ~-18 minecraft:air
-fill ~19 ~11 ~-19 ~21 ~11 ~-17 minecraft:dark_oak_planks
+fill ~19 ~11 ~-19 ~21 ~11 ~-17 minecraft:air
 execute positioned ~20.5 ~1 ~-17.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:1}
 setblock ~24 ~0 ~-12 minecraft:smooth_stone
 fill ~24 ~1 ~-12 ~24 ~4 ~-12 minecraft:air
-fill ~23 ~11 ~-13 ~25 ~11 ~-11 minecraft:dark_oak_planks
+fill ~23 ~11 ~-13 ~25 ~11 ~-11 minecraft:air
 execute positioned ~24.5 ~1 ~-11.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:5}
 setblock ~8 ~0 ~-10 minecraft:smooth_stone
 fill ~8 ~1 ~-10 ~8 ~4 ~-10 minecraft:air
-fill ~7 ~11 ~-11 ~9 ~11 ~-9 minecraft:dark_oak_planks
+fill ~7 ~11 ~-11 ~9 ~11 ~-9 minecraft:air
 execute positioned ~8.5 ~1 ~-9.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:4}
 setblock ~16 ~0 ~-9 minecraft:smooth_stone
 fill ~16 ~1 ~-9 ~16 ~4 ~-9 minecraft:air
-fill ~15 ~11 ~-10 ~17 ~11 ~-8 minecraft:dark_oak_planks
+fill ~15 ~11 ~-10 ~17 ~11 ~-8 minecraft:air
 execute positioned ~16.5 ~1 ~-8.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:2}
 setblock ~5 ~0 ~-4 minecraft:smooth_stone
 fill ~5 ~1 ~-4 ~5 ~4 ~-4 minecraft:air
-fill ~4 ~11 ~-5 ~6 ~11 ~-3 minecraft:dark_oak_planks
+fill ~4 ~11 ~-5 ~6 ~11 ~-3 minecraft:air
 execute positioned ~5.5 ~1 ~-3.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:5}
 setblock ~12 ~0 ~-5 minecraft:smooth_stone
 fill ~12 ~1 ~-5 ~12 ~4 ~-5 minecraft:air
-fill ~11 ~11 ~-6 ~13 ~11 ~-4 minecraft:dark_oak_planks
+fill ~11 ~11 ~-6 ~13 ~11 ~-4 minecraft:air
 execute positioned ~12.5 ~1 ~-4.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:1}
 setblock ~21 ~0 ~-4 minecraft:smooth_stone
 fill ~21 ~1 ~-4 ~21 ~4 ~-4 minecraft:air
-fill ~20 ~11 ~-5 ~22 ~11 ~-3 minecraft:dark_oak_planks
+fill ~20 ~11 ~-5 ~22 ~11 ~-3 minecraft:air
 execute positioned ~21.5 ~1 ~-3.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:0}
 setblock ~9 ~0 ~3 minecraft:smooth_stone
 fill ~9 ~1 ~3 ~9 ~4 ~3 minecraft:air
-fill ~8 ~11 ~2 ~10 ~11 ~4 minecraft:dark_oak_planks
+fill ~8 ~11 ~2 ~10 ~11 ~4 minecraft:air
 execute positioned ~9.5 ~1 ~3.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:2}
 setblock ~17 ~0 ~5 minecraft:smooth_stone
 fill ~17 ~1 ~5 ~17 ~4 ~5 minecraft:air
-fill ~16 ~11 ~4 ~18 ~11 ~6 minecraft:dark_oak_planks
+fill ~16 ~11 ~4 ~18 ~11 ~6 minecraft:air
 execute positioned ~17.5 ~1 ~5.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:4}
 setblock ~24 ~0 ~2 minecraft:smooth_stone
 fill ~24 ~1 ~2 ~24 ~4 ~2 minecraft:air
-fill ~23 ~11 ~1 ~25 ~11 ~3 minecraft:dark_oak_planks
-execute positioned ~24.5 ~1 ~2.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:3}
+fill ~23 ~11 ~1 ~25 ~11 ~3 minecraft:air
+execute positioned ~24.5 ~1 ~2.5 summon minecraft:marker run function oa:practice/dummy_spawn_init {tier:2}
 
 setblock ~-15 ~1 ~7 minecraft:chiseled_stone_bricks
 setblock ~-16 ~1 ~7 minecraft:stone_button[face=wall,facing=west]

@@ -92,7 +92,29 @@
             "italic": false,
             "extra": [
               {
-                "text": "  %で相手を強く吹き飛ばす（スキルの半分の強さ）。",
+                "text": "  %で「はちゃめちゃルーレット」。吹っ飛び・引き寄せ・入れ",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "  替わり・ふらふら（4秒）・打ち上げ・暴発（自分が吹っ飛ぶ",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "  ）・両方吹っ飛ぶのどれかが起きる。",
                 "color": "white",
                 "italic": false
               }

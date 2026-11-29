@@ -1,5 +1,5 @@
 {
-  "version": "1.9.275",
+  "version": "1.9.276",
   "plugin": "0.80.0",
   "resourcepack": "1.9.49",
   "checks": "check_release.py OK; plugin build; test server: br/end disasters break and restore with hardness (17/17), bridge collapse spreads every 0.5s (3 bridges, 1521 blocks), meteor shower rocks visible, sky meteor shower hits under glass dome",
