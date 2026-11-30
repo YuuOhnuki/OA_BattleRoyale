@@ -2,9 +2,6 @@
   "type": "minecraft:any_of",
   "terms": [
     {"type": "minecraft:entity_properties", "entity": "this", "predicate": {"flags": {"is_in_water": true}}},
-    {"type": "minecraft:all_of", "terms": [
-      {"type": "minecraft:weather_check", "raining": true},
-      {"type": "minecraft:entity_properties", "entity": "this", "predicate": {"location": {"can_see_sky": true}}}
-    ]}
+    {"type": "minecraft:weather_check", "raining": true}
   ]
 }

@@ -17,7 +17,7 @@
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{fthrow:0b,fthrow2:0b,fthrow3:0b,fthrow4:0b,rip2:0b}}"
+      "tag": "{oa:{fthrow:0b,fthrow2:0b,fthrow3:0b,fthrow4:0b,rip2:0b,rip3:0b}}"
     }
   ]
 }
