@@ -12,12 +12,13 @@
           "oa:fish": 1,
           "minecraft:riptide": 2
         },
-        "minecraft:enchantment_glint_override": false
+        "minecraft:enchantment_glint_override": false,
+        "!minecraft:consumable": {}
       }
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{riptide1916:1b,rip2:1b,fthrow:0b}}"
+      "tag": "{oa:{riptide1916:1b,rip2:1b,fthrow:0b,fthrow2:0b}}"
     }
   ]
 }

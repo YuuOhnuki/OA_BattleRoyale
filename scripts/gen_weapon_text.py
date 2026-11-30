@@ -67,7 +67,8 @@ def lore(w,up=False,progress=None):
 def modifier(w,up=False,progress=None):
  data={'description214':1,'description_up':int(up),'name_v172':1,'name_v204':1}
  if w['kind'] in (4,6,9):data['description239']=1
- if w['kind'] in (2,6,8,10):data['description285']=1   # 1.9.285：ぴちぴち・ゆったり・こまめ・いとりの説明を変えたので、持っている物も書き換える
+ if w['kind'] in (2,6,8,10):data['description285']=1
+ if w['kind']==2:data['description286']=1   # 1.9.286：ぴちぴちの説明（大きな魚を投げる・CT）   # 1.9.285：ぴちぴち・ゆったり・こまめ・いとりの説明を変えたので、持っている物も書き換える
  if progress is not None:
   data['itori_text214']=progress;data['itori_stage']=sum(progress>=n for n in [0,1,5,7,10,15]);data['itori_lore194']=progress
  tag='{oa:{'+','.join(k+':'+str(v)+('' if k in ['itori_text214','itori_stage','itori_lore194'] else 'b') for k,v in data.items())+'}}'
@@ -164,7 +165,7 @@ write(R/'docs/weapon-description-review.md','\n'.join(reference)+'\n')
 lines=[]
 for w in WEAPONS[:9]:
  k=w['kind'];base=f'$execute if items entity @s $(slot) *[minecraft:custom_data~{{oa:{{kind:{k}}}}}]'
- version='description285' if k in (2,6,8) else 'description239' if k in (4,6,9) else 'description214'
+ version='description286' if k==2 else 'description285' if k in (6,8) else 'description239' if k in (4,6,9) else 'description214'
  if k in [2,4,6,8,9]:
   for up in [0,1]:
    cond=('if' if up else 'unless')+' items entity @s $(slot) *[minecraft:custom_data~{oa:{damage194_up:1b}}]'
