@@ -59,7 +59,18 @@
                 "font": "oa:icons"
               },
               {
-                "text": "×2。攻撃速度1.8回／秒。命中した相手を5秒間",
+                "text": "×2（補充後",
+                "color": "white",
+                "italic": false
+              },
+              {
+                "text": "",
+                "color": "red",
+                "italic": false,
+                "font": "oa:icons"
+              },
+              {
+                "text": "×2.5）。攻撃速度1.8回／秒。命",
                 "color": "white",
                 "italic": false
               }
@@ -70,7 +81,7 @@
             "italic": false,
             "extra": [
               {
-                "text": "  跳ねさせる。",
+                "text": "  中した相手を5秒間跳ねさせる。",
                 "color": "white",
                 "italic": false
               }
@@ -86,7 +97,40 @@
                 "italic": false
               },
               {
-                "text": "水中・雨天に長押しして離すと激流II。",
+                "text": "水中・雨天は長押しして離すと激流II。それ以外",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "  は長押しして離すと武器を投げ、当たった敵へ",
+                "color": "white",
+                "italic": false
+              },
+              {
+                "text": "",
+                "color": "red",
+                "italic": false,
+                "font": "oa:icons"
+              },
+              {
+                "text": "×1.5。地面",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "  か敵に当たるとすぐ手元（元の場所）へ戻る。",
                 "color": "white",
                 "italic": false
               }
@@ -102,7 +146,7 @@
                 "italic": false
               },
               {
-                "text": "5秒（激流）",
+                "text": "5秒（激流のみ。投げる・通常攻撃にはなし）",
                 "color": "white",
                 "italic": false
               }
@@ -130,7 +174,7 @@
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{description214:1b,description_up:0b,name_v172:1b,name_v204:1b}}"
+      "tag": "{oa:{description214:1b,description_up:0b,name_v172:1b,name_v204:1b,description285:1b}}"
     }
   ]
 }

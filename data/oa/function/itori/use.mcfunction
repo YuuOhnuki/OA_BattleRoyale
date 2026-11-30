@@ -16,7 +16,7 @@ execute store result score @s oa.i_casttime run time query gametime
 tag @s add oa.itori_windup
 execute unless entity @s[nbt={active_effects:[{id:"minecraft:slowness"}]}] run tag @s add oa.itori_charge_slow
 effect give @s minecraft:slowness 1 3 true
-swing @s mainhand whack 15t
+swing @s mainhand whack 10t
 playsound minecraft:block.beacon.power_select player @a[distance=..28] ~ ~ ~ 0.6 0.7
 playsound minecraft:block.amethyst_block.resonate player @a[distance=..28] ~ ~ ~ 0.7 0.7
 execute store result storage oa:itori id int 1 run scoreboard players get @s oa.id

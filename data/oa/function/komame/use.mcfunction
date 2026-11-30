@@ -8,9 +8,10 @@ execute unless entity @s[tag=oa.db_free_cd] if score @s oa.cd matches 1.. run re
 execute if score @s oa.small matches 1.. run return 0
 scoreboard players set @s oa.cd 400
 scoreboard players set @s oa.small 200
+# 1.9.285：効果中に当てた分のCT短縮（最大5秒）を数え直す
+scoreboard players set @s oa.k_cut 0
 attribute @s minecraft:scale modifier remove oa:komame_small
 execute unless entity @s[tag=oa.gacha_size] run attribute @s minecraft:scale modifier add oa:komame_small -0.5 add_multiplied_total
-execute unless entity @s[nbt={active_effects:[{id:"minecraft:resistance"}]}] run function oa:komame/resistance
 execute unless entity @s[nbt={active_effects:[{id:"minecraft:health_boost"}]}] run function oa:komame/health
 playsound minecraft:block.amethyst_block.chime player @a[distance=..24] ~ ~ ~ 3.6 1.4
 function oa:komame/fx

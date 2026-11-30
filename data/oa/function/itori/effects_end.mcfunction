@@ -2,6 +2,7 @@ attribute @s minecraft:attack_damage modifier remove oa:xilonen_damage
 function oa:itori/windup_cancel
 execute if entity @s[tag=oa.itori_shield] if data entity @s active_effects[{id:"minecraft:absorption",amplifier:0}] run effect clear @s minecraft:absorption
 execute if entity @s[tag=oa.itori_boost] if data entity @s active_effects[{id:"minecraft:speed",amplifier:1}] run effect clear @s minecraft:speed
+attribute @s minecraft:knockback_resistance modifier remove oa:itori_shield_kb
 tag @s remove oa.itori_shield
 tag @s remove oa.itori_boost
 scoreboard players set @s oa.i_shield 0

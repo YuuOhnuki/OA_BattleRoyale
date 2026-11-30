@@ -40,7 +40,7 @@ def wrap(component,width=260):
 def title(w):return w['name']+'：'+w['title']
 def attack(w,up=False):
  s=''
- if w['hp'] is not None:s=f"{w['hp']:g}HP"+(f"（補充後{w['hp']+1:g}HP）" if w['kind'] in [4,6,8,9,10] else '')+'。'
+ if w['hp'] is not None:s=f"{w['hp']:g}HP"+(f"（補充後{w['hp']+1:g}HP）" if w['kind'] in [2,4,6,8,9,10] else '')+'。'
  if w['speed'] is not None:s+=f"攻撃速度{w['speed']:g}回／秒。"
  return s+w['attack']
 def note(w):return '※固有武器と同時に所持可能。' if w.get('consumable') else '※固有武器は一人一個まで所持可能'
@@ -67,6 +67,7 @@ def lore(w,up=False,progress=None):
 def modifier(w,up=False,progress=None):
  data={'description214':1,'description_up':int(up),'name_v172':1,'name_v204':1}
  if w['kind'] in (4,6,9):data['description239']=1
+ if w['kind'] in (2,6,8,10):data['description285']=1   # 1.9.285：ぴちぴち・ゆったり・こまめ・いとりの説明を変えたので、持っている物も書き換える
  if progress is not None:
   data['itori_text214']=progress;data['itori_stage']=sum(progress>=n for n in [0,1,5,7,10,15]);data['itori_lore194']=progress
  tag='{oa:{'+','.join(k+':'+str(v)+('' if k in ['itori_text214','itori_stage','itori_lore194'] else 'b') for k,v in data.items())+'}}'
@@ -77,7 +78,7 @@ for w in WEAPONS:
  jwrite(D/f'item_modifier/lore/{key}.json',modifier(w))
  if kind<=10:
   if kind<10:jwrite(D/f'item_modifier/name/k{kind}.json',{'type':'minecraft:sequence','functions':[{'type':'minecraft:set_components','components':{'minecraft:custom_name':named(w)}},{'type':'minecraft:set_custom_data','tag':'{oa:{name_v172:1b,name_v204:1b}}'}]})
-  if kind in [4,6,8,9]:jwrite(D/f'item_modifier/lore/k{kind}_plus1.json',modifier(w,True))
+  if kind in [2,4,6,8,9]:jwrite(D/f'item_modifier/lore/k{kind}_plus1.json',modifier(w,True))
   if kind==10:
    for n in range(16):
     jwrite(D/f'item_modifier/lore/k10_progress_{n}.json',modifier(w,False,n))
@@ -163,8 +164,8 @@ write(R/'docs/weapon-description-review.md','\n'.join(reference)+'\n')
 lines=[]
 for w in WEAPONS[:9]:
  k=w['kind'];base=f'$execute if items entity @s $(slot) *[minecraft:custom_data~{{oa:{{kind:{k}}}}}]'
- version='description239' if k in (4,6,9) else 'description214'
- if k in [4,6,8,9]:
+ version='description285' if k in (2,6,8) else 'description239' if k in (4,6,9) else 'description214'
+ if k in [2,4,6,8,9]:
   for up in [0,1]:
    cond=('if' if up else 'unless')+' items entity @s $(slot) *[minecraft:custom_data~{oa:{damage194_up:1b}}]'
    lines.append(base+' '+cond+f' unless items entity @s $(slot) *[minecraft:custom_data~{{oa:{{{version}:1b,description_up:{up}b}}}}] run item modify entity @s $(slot) oa:lore/k{k}'+('_plus1' if up else ''))
@@ -176,7 +177,7 @@ for up in [0,1]:
  cond=('if score #state br.state matches 1 if score #time br.time matches 7200.. if entity @s[tag=br.alive,tag=!oa.practice]' if up else '')
  # Explicit flag computed by the same condition as normal_damage, even for a head/offhand slot.
  if up==0:lines+=['scoreboard players set #itori_text_up oa.tmp 0','execute if entity @s[tag=br.alive,tag=!oa.practice] if score #state br.state matches 1 if score #time br.time matches 7200.. run scoreboard players set #itori_text_up oa.tmp 1']
- lines.append(f'$execute if score #itori_text_up oa.tmp matches {up} unless items entity @s $(slot) *[minecraft:custom_data~{{oa:{{description214:1b,itori_text214:$(points),description_up:{up}b}}}}] run item modify entity @s $(slot) oa:lore/k10_progress_$(points)'+('_plus1' if up else ''))
+ lines.append(f'$execute if score #itori_text_up oa.tmp matches {up} unless items entity @s $(slot) *[minecraft:custom_data~{{oa:{{description214:1b,description285:1b,itori_text214:$(points),description_up:{up}b}}}}] run item modify entity @s $(slot) oa:lore/k10_progress_$(points)'+('_plus1' if up else ''))
 write(D/'function/itori/item_progress.mcfunction','\n'.join(lines)+'\n')
 # Update held items as soon as the actual refill modifier changes.
 f=D/'function/inventory/refill_damage.mcfunction';s=f.read_text(encoding='utf-8')

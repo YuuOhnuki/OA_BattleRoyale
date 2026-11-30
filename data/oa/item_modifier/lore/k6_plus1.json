@@ -92,7 +92,7 @@
             "italic": false,
             "extra": [
               {
-                "text": "  %で「はちゃめちゃルーレット」。吹っ飛び・引き寄せ・入れ",
+                "text": "  %で相手のホットバーの並びをばらばらに入れ替える（元には",
                 "color": "white",
                 "italic": false
               }
@@ -103,18 +103,7 @@
             "italic": false,
             "extra": [
               {
-                "text": "  替わり・ふらふら（4秒）・打ち上げ・暴発（自分が吹っ飛ぶ",
-                "color": "white",
-                "italic": false
-              }
-            ]
-          },
-          {
-            "text": "",
-            "italic": false,
-            "extra": [
-              {
-                "text": "  ）・両方吹っ飛ぶのどれかが起きる。",
+                "text": "  戻らない。続けて入れ替わることもある）。",
                 "color": "white",
                 "italic": false
               }
@@ -207,7 +196,7 @@
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{description214:1b,description_up:1b,name_v172:1b,name_v204:1b,description239:1b}}"
+      "tag": "{oa:{description214:1b,description_up:1b,name_v172:1b,name_v204:1b,description239:1b,description285:1b}}"
     }
   ]
 }

@@ -147,6 +147,7 @@ scoreboard objectives add oa.bleed dummy
 scoreboard objectives add oa.bleed_by dummy
 
 scoreboard objectives add oa.small dummy
+scoreboard objectives add oa.k_cut dummy
 
 scoreboard objectives add br.login_leave minecraft.custom:minecraft.leave_game
 scoreboard objectives add br.login_seen dummy

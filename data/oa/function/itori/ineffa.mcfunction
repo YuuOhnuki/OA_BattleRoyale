@@ -2,6 +2,8 @@ tellraw @s {"text": "イネファ：洗浄モード・定常周波数", "color":
 effect give @s minecraft:absorption 5 0 true
 scoreboard players set @s oa.i_shield 100
 tag @s add oa.itori_shield
+# 1.9.285：球シールドの間はノックバックを3割減らす
+attribute @s minecraft:knockback_resistance modifier add oa:itori_shield_kb 0.3 add_value
 tag @s add oa.itori_effect
 execute store result storage oa:itori id int 1 run scoreboard players get @s oa.id
 function oa:itori/fx/shield_mesh with storage oa:itori

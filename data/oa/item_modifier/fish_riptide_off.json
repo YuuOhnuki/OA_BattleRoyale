@@ -13,6 +13,10 @@
         },
         "minecraft:enchantment_glint_override": false
       }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": "{oa:{fthrow:0b,rip2:0b}}"
     }
   ]
 }

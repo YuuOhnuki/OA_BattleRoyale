@@ -17,7 +17,7 @@
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{riptide1916:1b,rip2:1b}}"
+      "tag": "{oa:{riptide1916:1b,rip2:1b,fthrow:0b}}"
     }
   ]
 }

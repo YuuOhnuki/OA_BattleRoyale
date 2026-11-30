@@ -23,7 +23,7 @@
     },
     {
       "type": "minecraft:set_custom_data",
-      "tag": "{oa:{fish_v146:1b,speed_v160:1b}}"
+      "tag": "{oa:{fish_v146:1b,speed_v160:1b,damage194:1b,damage194_up:0b}}"
     }
   ]
 }
