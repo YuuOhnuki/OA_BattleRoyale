@@ -68,7 +68,9 @@ def modifier(w,up=False,progress=None):
  data={'description214':1,'description_up':int(up),'name_v172':1,'name_v204':1}
  if w['kind'] in (4,6,9):data['description239']=1
  if w['kind'] in (2,6,8,10):data['description285']=1
- if w['kind']==2:data['description286']=1   # 1.9.286：ぴちぴちの説明（大きな魚を投げる・CT）   # 1.9.285：ぴちぴち・ゆったり・こまめ・いとりの説明を変えたので、持っている物も書き換える
+ # 1.9.285：ぴちぴち・ゆったり・こまめ・いとりの説明を変えたので、持っている物も書き換える
+ if w['kind']==2:data['description286']=1   # 1.9.286：ぴちぴちの説明（大きな魚を投げる・CT）
+ if w['kind'] in (2,6,11):data['description287']=1   # 1.9.287：ぴちぴち・ゆったりの説明の文言、ゆーの説明（1.9.281 の効果。持っている物は description214 のままで書き換わっていなかった）
  if progress is not None:
   data['itori_text214']=progress;data['itori_stage']=sum(progress>=n for n in [0,1,5,7,10,15]);data['itori_lore194']=progress
  tag='{oa:{'+','.join(k+':'+str(v)+('' if k in ['itori_text214','itori_stage','itori_lore194'] else 'b') for k,v in data.items())+'}}'
@@ -108,6 +110,11 @@ for w in WEAPONS:
  if kind==11:
   give='give @s minecraft:totem_of_undying[minecraft:custom_name='+dump(named(w))+',minecraft:custom_data={oa_overwork:1b},minecraft:max_stack_size=1,minecraft:item_model="oa:yu",minecraft:lore='+dump(lore(w))+'] 1'
   f=D/'function/give/overwork.mcfunction';s=f.read_text(encoding='utf-8');s=re.sub(r'^give @s minecraft:totem_of_undying.*$',lambda m:give,s,flags=re.M);write(f,s)
+  # 1.9.287：落ちる・チェストのゆー（give/internal/overwork の summon）にも、最新の説明と目印を最初から入れる
+  f=D/'function/give/internal/overwork.mcfunction';s=f.read_text(encoding='utf-8')
+  s=re.sub(r'"minecraft:custom_data":\{oa_overwork:1b(?:,oa:\{[^}]*\})?\}','"minecraft:custom_data":{oa_overwork:1b,oa:{description214:1b,description287:1b,description_up:0b,name_v172:1b,name_v204:1b}}',s,count=1)
+  s=re.sub(r'"minecraft:lore":\[.*?\]\}\}\}',lambda m:'"minecraft:lore":'+dump(lore(w))+'}}}',s,count=1)
+  write(f,s)
  # Canonical English entry points; legacy functions and all saved kind/serial IDs remain.
  if w['id']!=w['legacy']:write(D/f'function/give/{w["id"]}.mcfunction',f'function oa:give/{w["legacy"]}\n')
  menu[str(kind)]={'id':w['id'],'info':w['info'],'name':title(w),'short':w['name'],'lore':lore(w),'sentence':w['sentence'],'name_component':named(w),'short_component':named(w,w['name']),'color':w['color'],'outline':w['outline']}
@@ -165,7 +172,7 @@ write(R/'docs/weapon-description-review.md','\n'.join(reference)+'\n')
 lines=[]
 for w in WEAPONS[:9]:
  k=w['kind'];base=f'$execute if items entity @s $(slot) *[minecraft:custom_data~{{oa:{{kind:{k}}}}}]'
- version='description286' if k==2 else 'description285' if k in (6,8) else 'description239' if k in (4,6,9) else 'description214'
+ version='description287' if k in (2,6) else 'description285' if k==8 else 'description239' if k in (4,6,9) else 'description214'
  if k in [2,4,6,8,9]:
   for up in [0,1]:
    cond=('if' if up else 'unless')+' items entity @s $(slot) *[minecraft:custom_data~{oa:{damage194_up:1b}}]'

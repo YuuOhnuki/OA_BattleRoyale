@@ -13,3 +13,5 @@ attribute @s minecraft:attack_damage base set 0
 data merge entity @s {Health:1024.0f,Silent:1b,PersistenceRequired:1b,IsBaby:0b,CanPickUpLoot:0b,DeathLootTable:"minecraft:empty",CustomName:{text:"吹き飛ぶ標的"},CustomNameVisible:1b}
 data remove entity @s equipment
 function oa:practice/no_burn
+# 1.9.287：スキルの標的の印（oa.debug_mob）と初期値を付ける。付いておらず、ほちきすの拘束などのスキルがこの標的に効かなかった
+function oa:debug/mob/init

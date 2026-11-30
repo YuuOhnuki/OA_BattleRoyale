@@ -4,7 +4,8 @@
   },
   "supported_items": [
     "minecraft:carrot_on_a_stick",
-    "minecraft:trident"
+    "minecraft:trident",
+    "minecraft:stick"
   ],
   "weight": 1,
   "max_level": 1,
