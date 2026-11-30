@@ -48,7 +48,7 @@ DISASTERS = [
          desc='煙が出た所は2秒後に爆発する。すぐ離れよう'),
     dict(k=15, key='sculk_wake', name='スカルクの目覚め', color='dark_aqua', danger=3, sec=40, weight=8, maps=[2],
          desc='走る・跳ぶ・戦うと居場所がばれる。しゃがんで静かに'),
-    dict(k=16, key='bridge_collapse', name='橋の崩落', color='aqua', danger=3, sec=40, weight=7, maps=[3],
+    dict(k=16, key='bridge_collapse', name='橋の崩落', color='aqua', danger=3, sec=20, weight=7, maps=[3],
          desc='小島への橋が崩れる。ひびの粒が出たら橋から離れよう'),
     dict(k=17, key='void_erosion', name='虚空の侵食', color='dark_purple', danger=4, sec=40, weight=7, maps=[4],
          desc='紫の渦の場所に穴が開く。渦から離れよう'),

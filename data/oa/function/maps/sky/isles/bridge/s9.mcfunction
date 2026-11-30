@@ -1,10 +1,4 @@
 # 生成: scripts/build_map_sky.py（直接編集しない）。候補地 9 の中央への橋（ディメンション oa:br_sky で実行）
-fill 99 76 -52 99 78 -51 minecraft:polished_andesite
-fill 100 76 -49 100 78 -49 minecraft:polished_andesite
-fill 91 76 -48 91 78 -48 minecraft:polished_andesite
-fill 90 76 -47 90 78 -47 minecraft:polished_andesite
-fill 92 76 -45 92 78 -45 minecraft:polished_andesite
-fill 91 76 -44 91 78 -44 minecraft:polished_andesite
 fill 81 76 -43 82 78 -43 minecraft:polished_andesite
 fill 81 76 -42 81 78 -42 minecraft:polished_andesite
 fill 82 76 -40 83 78 -40 minecraft:polished_andesite
@@ -22,17 +16,10 @@ fill 55 76 -26 56 78 -26 minecraft:polished_andesite
 fill 45 76 -25 46 78 -25 minecraft:polished_andesite
 fill 45 76 -24 45 78 -24 minecraft:polished_andesite
 fill 46 76 -22 48 78 -22 minecraft:polished_andesite
-setblock 101 79 -53 minecraft:dark_oak_planks
-fill 99 79 -52 102 79 -52 minecraft:dark_oak_planks
-fill 97 79 -51 102 79 -51 minecraft:dark_oak_planks
-fill 95 79 -50 103 79 -50 minecraft:dark_oak_planks
-fill 93 79 -49 101 79 -49 minecraft:dark_oak_planks
-fill 91 79 -48 99 79 -48 minecraft:dark_oak_planks
-fill 89 79 -47 97 79 -47 minecraft:dark_oak_planks
-fill 87 79 -46 95 79 -46 minecraft:dark_oak_planks
-fill 85 79 -45 93 79 -45 minecraft:dark_oak_planks
-fill 83 79 -44 91 79 -44 minecraft:dark_oak_planks
-fill 81 79 -43 89 79 -43 minecraft:dark_oak_planks
+setblock 87 79 -46 minecraft:dark_oak_planks
+fill 85 79 -45 87 79 -45 minecraft:dark_oak_planks
+fill 83 79 -44 88 79 -44 minecraft:dark_oak_planks
+fill 81 79 -43 88 79 -43 minecraft:dark_oak_planks
 fill 79 79 -42 87 79 -42 minecraft:dark_oak_planks
 fill 77 79 -41 86 79 -41 minecraft:dark_oak_planks
 fill 75 79 -40 83 79 -40 minecraft:dark_oak_planks
@@ -59,19 +46,11 @@ fill 36 79 -20 44 79 -20 minecraft:dark_oak_planks
 fill 36 79 -19 42 79 -19 minecraft:dark_oak_planks
 fill 37 79 -18 40 79 -18 minecraft:dark_oak_planks
 fill 37 79 -17 38 79 -17 minecraft:dark_oak_planks
-setblock 101 80 -54 minecraft:spruce_planks
-fill 98 80 -53 101 80 -53 minecraft:spruce_planks
-fill 97 80 -52 102 80 -52 minecraft:spruce_planks
-fill 95 80 -51 102 80 -51 minecraft:spruce_planks
-fill 93 80 -50 103 80 -50 minecraft:spruce_planks
-fill 91 80 -49 103 80 -49 minecraft:spruce_planks
-fill 89 80 -48 102 80 -48 minecraft:spruce_planks
-fill 87 80 -47 99 80 -47 minecraft:spruce_planks
-fill 85 80 -46 98 80 -46 minecraft:spruce_planks
-fill 83 80 -45 95 80 -45 minecraft:spruce_planks
-fill 81 80 -44 94 80 -44 minecraft:spruce_planks
-fill 79 80 -43 91 80 -43 minecraft:spruce_planks
-fill 77 80 -42 90 80 -42 minecraft:spruce_planks
+fill 85 80 -46 87 80 -46 minecraft:spruce_planks
+fill 83 80 -45 87 80 -45 minecraft:spruce_planks
+fill 81 80 -44 88 80 -44 minecraft:spruce_planks
+fill 79 80 -43 88 80 -43 minecraft:spruce_planks
+fill 77 80 -42 89 80 -42 minecraft:spruce_planks
 fill 75 80 -41 87 80 -41 minecraft:spruce_planks
 fill 73 80 -40 86 80 -40 minecraft:spruce_planks
 fill 71 80 -39 84 80 -39 minecraft:spruce_planks
@@ -98,27 +77,12 @@ fill 36 80 -19 44 80 -19 minecraft:spruce_planks
 fill 37 80 -18 42 80 -18 minecraft:spruce_planks
 fill 37 80 -17 40 80 -17 minecraft:spruce_planks
 setblock 38 80 -16 minecraft:spruce_planks
-setblock 101 81 -54 minecraft:spruce_fence
-fill 98 81 -53 100 81 -53 minecraft:spruce_fence
-fill 97 81 -52 98 81 -52 minecraft:spruce_fence
-fill 95 81 -51 96 81 -51 minecraft:spruce_fence
-fill 93 81 -50 94 81 -50 minecraft:spruce_fence
-fill 91 81 -49 92 81 -49 minecraft:spruce_fence
-fill 102 81 -49 103 81 -49 minecraft:spruce_fence
-fill 89 81 -48 90 81 -48 minecraft:spruce_fence
-fill 100 81 -48 102 81 -48 minecraft:spruce_fence
-fill 87 81 -47 88 81 -47 minecraft:spruce_fence
-fill 98 81 -47 99 81 -47 minecraft:spruce_fence
-fill 96 81 -46 98 81 -46 minecraft:spruce_fence
 fill 85 81 -46 86 81 -46 minecraft:spruce_fence
-fill 94 81 -45 95 81 -45 minecraft:spruce_fence
 fill 83 81 -45 84 81 -45 minecraft:spruce_fence
-fill 92 81 -44 94 81 -44 minecraft:spruce_fence
 fill 81 81 -44 82 81 -44 minecraft:spruce_fence
-fill 90 81 -43 91 81 -43 minecraft:spruce_fence
 fill 79 81 -43 81 81 -43 minecraft:spruce_fence
+fill 88 81 -42 89 81 -42 minecraft:spruce_fence
 fill 77 81 -42 78 81 -42 minecraft:spruce_fence
-fill 88 81 -42 90 81 -42 minecraft:spruce_fence
 fill 86 81 -41 87 81 -41 minecraft:spruce_fence
 fill 75 81 -41 77 81 -41 minecraft:spruce_fence
 fill 73 81 -40 74 81 -40 minecraft:spruce_fence
@@ -166,9 +130,7 @@ fill 42 81 -19 44 81 -19 minecraft:spruce_fence
 fill 40 81 -18 42 81 -18 minecraft:spruce_fence
 fill 38 81 -17 40 81 -17 minecraft:spruce_fence
 setblock 38 81 -16 minecraft:spruce_fence
-setblock 94 82 -50 minecraft:lantern
 setblock 85 82 -46 minecraft:lantern
-setblock 96 82 -46 minecraft:lantern
 setblock 87 82 -41 minecraft:lantern
 setblock 76 82 -41 minecraft:lantern
 setblock 78 82 -37 minecraft:lantern
