@@ -358,7 +358,9 @@ def bridge_points(s):
     # 角の大きな塔（半径6）・門楼の小塔（半径3）にかからない所から始める
     towers = [(sx_ * 34, sz_ * 34, 8.0) for sx_ in (-1, 1) for sz_ in (-1, 1)] +              [(a_ * 34, b_ * 5, 5.0) for a_ in (-1, 1) for b_ in (-1, 1)] + [(b_ * 5, a_ * 34, 5.0) for a_ in (-1, 1) for b_ in (-1, 1)]
     while any(math.hypot(ux * r0 - tx, uz * r0 - tz) < tr for tx, tz, tr in towers): r0 += 1
+    if s in BRIDGE_START: r0 = max(r0, BRIDGE_START[s])
     return (ux * r0, uz * r0), (sx - ux * BRIDGE_END_IN, sz - uz * BRIDGE_END_IN)
+BRIDGE_START = {}   # 1.9.284：中央の島を作ったあとに決める、橋の中央側の端（中心からの距離）
 def near_bridge(x, z, m=5.0):
     """中央の島の上の橋の通り道（幅 m の内側）か。"""
     for s_ in range(10):
@@ -377,6 +379,16 @@ ENDS = [bridge_points(s)[0] for s in range(10)]
 # ======================================================================== 中央：天空城
 cur = base
 island(0, 0, CR, 38, amp=9, flats=[(0, 0, 44)] + [(ex, ez, 6) for ex, ez in ENDS] + BRIDGE_FLATS)
+# 1.9.284：橋は中央の島の縁から（島の上には架けない）。橋の幅（±3）の全部に地面がある最後の距離から3ブロック内側を始点にする
+for s_ in range(10):
+    (ax, az), _ = bridge_points(s_); d0 = math.hypot(ax, az); ux, uz = ax / d0, az / d0
+    r = int(d0); last = r
+    while r < CR + 20:
+        if all(gy(round(ux * r - uz * k), round(uz * r + ux * k)) is not None for k in range(-3, 4)): last = r
+        elif r > last + 2: break
+        r += 1
+    BRIDGE_START[s_] = max(d0, last - 3)
+print('bridge start', [round(BRIDGE_START[k], 3) for k in range(10)])
 for ex, ez in ENDS:
     for dx in range(-4, 5):
         for dz in range(-4, 5): RES.add((round(ex) + dx, round(ez) + dz))

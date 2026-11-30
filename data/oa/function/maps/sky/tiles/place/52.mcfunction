@@ -283,4 +283,5 @@ fill ~-58 ~4 ~15 ~-57 ~4 ~15 minecraft:grass_block
 fill ~-58 ~4 ~16 ~-58 ~4 ~17 minecraft:grass_block
 fill ~-57 ~4 ~16 ~-57 ~4 ~17 minecraft:dirt
 setblock ~-57 ~4 ~18 minecraft:grass_block
+setblock ~-57 ~4 ~20 minecraft:oak_leaves[persistent=true]
 fill ~-57 ~5 ~16 ~-57 ~5 ~17 minecraft:grass_block

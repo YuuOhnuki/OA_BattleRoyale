@@ -1297,7 +1297,6 @@ fill ~-4 ~1 ~36 ~-3 ~5 ~36 minecraft:stone_bricks
 fill ~-4 ~7 ~36 ~-3 ~11 ~36 minecraft:stone_bricks
 fill ~-4 ~13 ~36 ~-3 ~13 ~36 minecraft:stone_bricks
 fill ~-4 ~15 ~36 ~-3 ~15 ~36 minecraft:stone_bricks
-setblock ~-24 ~1 ~36 minecraft:short_grass
 fill ~3 ~1 ~36 ~4 ~5 ~36 minecraft:stone_bricks
 fill ~3 ~7 ~36 ~4 ~11 ~36 minecraft:stone_bricks
 fill ~3 ~13 ~36 ~4 ~13 ~36 minecraft:stone_bricks
@@ -1306,6 +1305,7 @@ fill ~6 ~1 ~36 ~7 ~5 ~36 minecraft:stone_bricks
 fill ~6 ~7 ~36 ~7 ~11 ~36 minecraft:stone_bricks
 fill ~6 ~13 ~36 ~7 ~13 ~36 minecraft:stone_bricks
 fill ~6 ~15 ~36 ~7 ~15 ~36 minecraft:stone_bricks
+setblock ~-24 ~1 ~36 minecraft:short_grass
 fill ~-7 ~1 ~36 ~-6 ~5 ~36 minecraft:stone_bricks
 fill ~-7 ~7 ~36 ~-6 ~11 ~36 minecraft:stone_bricks
 fill ~-7 ~13 ~36 ~-6 ~13 ~36 minecraft:stone_bricks
@@ -1407,7 +1407,6 @@ setblock ~-4 ~5 ~37 minecraft:stone_bricks
 setblock ~-4 ~10 ~37 minecraft:stone_bricks
 setblock ~4 ~5 ~37 minecraft:stone_bricks
 setblock ~4 ~10 ~37 minecraft:stone_bricks
-setblock ~-24 ~5 ~39 minecraft:oak_leaves[persistent=true]
 fill ~-10 ~6 ~11 ~7 ~7 ~11 minecraft:white_terracotta
 fill ~-10 ~9 ~11 ~7 ~9 ~11 minecraft:white_terracotta
 fill ~-10 ~12 ~11 ~7 ~14 ~11 minecraft:white_terracotta

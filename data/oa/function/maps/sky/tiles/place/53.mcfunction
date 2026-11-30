@@ -1592,12 +1592,16 @@ fill ~-56 ~1 ~17 ~-50 ~1 ~17 minecraft:dirt
 fill ~-51 ~1 ~18 ~-50 ~1 ~18 minecraft:grass_block
 fill ~-56 ~1 ~18 ~-52 ~1 ~18 minecraft:dirt
 fill ~-55 ~1 ~19 ~-52 ~1 ~19 minecraft:grass_block
+fill ~-45 ~1 ~19 ~-45 ~5 ~19 minecraft:oak_log
 setblock ~-56 ~1 ~19 minecraft:dirt
 fill ~-34 ~1 ~12 ~-30 ~1 ~20 minecraft:stone_bricks
+fill ~-54 ~1 ~20 ~-54 ~4 ~20 minecraft:oak_log
 fill ~-27 ~1 ~20 ~-27 ~4 ~20 minecraft:quartz_pillar
 setblock ~-56 ~1 ~20 minecraft:grass_block
+fill ~-46 ~1 ~22 ~-46 ~6 ~22 minecraft:oak_log
 fill ~-27 ~1 ~24 ~-27 ~4 ~24 minecraft:quartz_pillar
-setblock ~-39 ~1 ~26 minecraft:cornflower
+setblock ~-42 ~1 ~25 minecraft:coal_ore
+setblock ~-41 ~1 ~25 minecraft:stone
 fill ~-34 ~1 ~21 ~-32 ~1 ~27 minecraft:stone_bricks
 fill ~-28 ~1 ~27 ~-28 ~4 ~27 minecraft:quartz_pillar
 fill ~-36 ~1 ~28 ~-32 ~5 ~28 minecraft:stone_bricks
@@ -1705,20 +1709,24 @@ fill ~-32 ~13 ~39 ~-31 ~17 ~39 minecraft:stone_bricks
 fill ~-32 ~19 ~39 ~-31 ~19 ~39 minecraft:stone_bricks
 fill ~-44 ~1 ~39 ~-38 ~1 ~39 minecraft:dirt
 setblock ~-45 ~1 ~39 minecraft:grass_block
-fill ~-27 ~1 ~39 ~-27 ~5 ~39 minecraft:oak_log
 fill ~-47 ~2 ~8 ~-46 ~2 ~8 minecraft:grass_block
 fill ~-56 ~2 ~8 ~-48 ~2 ~8 minecraft:dirt
+setblock ~-45 ~2 ~10 minecraft:chest[facing=north]
 fill ~-46 ~2 ~9 ~-46 ~2 ~13 minecraft:grass_block
 fill ~-56 ~2 ~9 ~-47 ~2 ~14 minecraft:dirt
 setblock ~-49 ~2 ~16 minecraft:grass_block
 fill ~-56 ~2 ~16 ~-50 ~2 ~16 minecraft:dirt
-setblock ~-49 ~2 ~17 minecraft:cornflower
+setblock ~-49 ~2 ~17 minecraft:oxeye_daisy
 setblock ~-50 ~2 ~17 minecraft:grass_block
 fill ~-56 ~2 ~17 ~-51 ~2 ~17 minecraft:dirt
 fill ~-56 ~2 ~18 ~-54 ~2 ~18 minecraft:dirt
 fill ~-53 ~2 ~18 ~-52 ~2 ~18 minecraft:grass_block
 fill ~-34 ~2 ~12 ~-30 ~2 ~19 minecraft:stone_bricks
+fill ~-55 ~2 ~19 ~-53 ~2 ~19 minecraft:oak_leaves[persistent=true]
 setblock ~-56 ~2 ~19 minecraft:grass_block
+setblock ~-55 ~2 ~20 minecraft:oak_leaves[persistent=true]
+setblock ~-53 ~2 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-55 ~2 ~21 ~-53 ~2 ~21 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~2 ~20 ~-32 ~2 ~27 minecraft:stone_bricks
 setblock ~-40 ~2 ~31 minecraft:grass_block
 fill ~-42 ~2 ~32 ~-41 ~2 ~32 minecraft:dirt
@@ -1738,8 +1746,8 @@ setblock ~-46 ~2 ~37 minecraft:grass_block
 fill ~-45 ~2 ~37 ~-43 ~2 ~37 minecraft:dirt
 fill ~-44 ~2 ~38 ~-39 ~2 ~38 minecraft:dirt
 setblock ~-45 ~2 ~38 minecraft:grass_block
-fill ~-43 ~2 ~39 ~-38 ~2 ~39 minecraft:dirt
 setblock ~-44 ~2 ~39 minecraft:grass_block
+fill ~-43 ~2 ~39 ~-38 ~2 ~39 minecraft:dirt
 setblock ~-48 ~3 ~8 minecraft:grass_block
 setblock ~-56 ~3 ~8 minecraft:grass_block
 fill ~-55 ~3 ~8 ~-49 ~3 ~8 minecraft:dirt
@@ -1757,7 +1765,18 @@ setblock ~-51 ~3 ~17 minecraft:grass_block
 setblock ~-56 ~3 ~17 minecraft:dirt
 fill ~-55 ~3 ~17 ~-54 ~3 ~17 minecraft:andesite
 fill ~-34 ~3 ~12 ~-30 ~3 ~18 minecraft:stone_bricks
+fill ~-46 ~3 ~18 ~-44 ~3 ~18 minecraft:oak_leaves[persistent=true]
 setblock ~-54 ~3 ~18 minecraft:grass_block
+setblock ~-53 ~3 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-56 ~3 ~19 ~-52 ~4 ~19 minecraft:oak_leaves[persistent=true]
+setblock ~-44 ~3 ~19 minecraft:oak_leaves[persistent=true]
+setblock ~-46 ~3 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-46 ~3 ~20 ~-44 ~3 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-53 ~3 ~20 ~-52 ~3 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-56 ~3 ~20 ~-55 ~4 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-56 ~3 ~21 ~-52 ~3 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-55 ~3 ~22 ~-53 ~3 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-55 ~5 ~22 ~-53 ~5 ~22 minecraft:oak_leaves[persistent=true]
 fill ~-31 ~3 ~24 ~-31 ~5 ~24 minecraft:red_wool
 setblock ~-31 ~7 ~24 minecraft:red_wool
 fill ~-34 ~3 ~19 ~-32 ~3 ~27 minecraft:stone_bricks
@@ -1768,12 +1787,9 @@ fill ~-44 ~3 ~34 ~-41 ~3 ~36 minecraft:dirt
 fill ~-46 ~3 ~34 ~-45 ~3 ~36 minecraft:grass_block
 setblock ~-45 ~3 ~37 minecraft:grass_block
 fill ~-44 ~3 ~37 ~-40 ~3 ~37 minecraft:dirt
-fill ~-43 ~3 ~38 ~-39 ~3 ~38 minecraft:dirt
 setblock ~-44 ~3 ~38 minecraft:grass_block
-fill ~-28 ~3 ~38 ~-26 ~3 ~38 minecraft:oak_leaves[persistent=true]
-setblock ~-26 ~3 ~39 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~3 ~38 ~-39 ~3 ~38 minecraft:dirt
 fill ~-43 ~3 ~39 ~-38 ~3 ~39 minecraft:grass_block
-setblock ~-28 ~3 ~39 minecraft:oak_leaves[persistent=true]
 setblock ~-32 ~4 ~8 minecraft:polished_andesite
 setblock ~-32 ~8 ~8 minecraft:polished_andesite
 fill ~-53 ~4 ~8 ~-50 ~4 ~8 minecraft:dirt
@@ -1792,17 +1808,32 @@ fill ~-54 ~4 ~11 ~-48 ~4 ~12 minecraft:dirt
 fill ~-47 ~4 ~11 ~-47 ~4 ~13 minecraft:grass_block
 fill ~-55 ~4 ~13 ~-48 ~4 ~13 minecraft:dirt
 setblock ~-56 ~4 ~13 minecraft:grass_block
+fill ~-47 ~4 ~14 ~-47 ~7 ~14 minecraft:oak_log
 setblock ~-49 ~4 ~15 minecraft:grass_block
 fill ~-56 ~4 ~15 ~-50 ~4 ~15 minecraft:dirt
 setblock ~-53 ~4 ~16 minecraft:andesite
 fill ~-56 ~4 ~16 ~-54 ~4 ~16 minecraft:dirt
 fill ~-52 ~4 ~16 ~-51 ~4 ~16 minecraft:dirt
 fill ~-31 ~4 ~12 ~-30 ~4 ~17 minecraft:stone_bricks
+fill ~-46 ~4 ~17 ~-44 ~4 ~17 minecraft:oak_leaves[persistent=true]
+fill ~-46 ~6 ~17 ~-44 ~6 ~17 minecraft:oak_leaves[persistent=true]
 setblock ~-52 ~4 ~17 minecraft:grass_block
 fill ~-56 ~4 ~17 ~-53 ~4 ~17 minecraft:dirt
-fill ~-56 ~4 ~18 ~-55 ~4 ~18 minecraft:grass_block
+fill ~-54 ~4 ~18 ~-52 ~4 ~18 minecraft:oak_leaves[persistent=true]
 fill ~-31 ~4 ~18 ~-31 ~5 ~18 minecraft:red_wool
 setblock ~-31 ~7 ~18 minecraft:red_wool
+fill ~-56 ~4 ~18 ~-55 ~4 ~18 minecraft:grass_block
+fill ~-47 ~4 ~18 ~-43 ~4 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~4 ~19 ~-46 ~4 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-44 ~4 ~19 ~-43 ~4 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-53 ~4 ~20 ~-51 ~4 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~4 ~20 ~-43 ~5 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~4 ~21 ~-44 ~4 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-56 ~4 ~21 ~-52 ~4 ~22 minecraft:oak_leaves[persistent=true]
+setblock ~-47 ~4 ~22 minecraft:oak_leaves[persistent=true]
+setblock ~-45 ~4 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~4 ~23 ~-45 ~4 ~23 minecraft:oak_leaves[persistent=true]
+setblock ~-54 ~4 ~23 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~4 ~9 ~-32 ~4 ~27 minecraft:polished_andesite
 fill ~-34 ~8 ~9 ~-32 ~8 ~27 minecraft:polished_andesite
 fill ~-30 ~4 ~30 ~-30 ~5 ~30 minecraft:stone_bricks
@@ -1826,14 +1857,9 @@ fill ~-44 ~4 ~35 ~-44 ~4 ~36 minecraft:grass_block
 fill ~-43 ~4 ~35 ~-41 ~4 ~36 minecraft:dirt
 setblock ~-45 ~4 ~36 minecraft:poppy
 fill ~-41 ~4 ~37 ~-40 ~4 ~37 minecraft:grass_block
-fill ~-28 ~4 ~37 ~-26 ~4 ~37 minecraft:oak_leaves[persistent=true]
-fill ~-28 ~6 ~37 ~-26 ~6 ~37 minecraft:oak_leaves[persistent=true]
 fill ~-44 ~4 ~37 ~-43 ~4 ~37 minecraft:grass_block
 setblock ~-42 ~4 ~37 minecraft:dirt
-fill ~-29 ~4 ~38 ~-25 ~5 ~38 minecraft:oak_leaves[persistent=true]
 fill ~-43 ~4 ~38 ~-39 ~4 ~38 minecraft:grass_block
-fill ~-29 ~4 ~39 ~-28 ~4 ~39 minecraft:oak_leaves[persistent=true]
-fill ~-26 ~4 ~39 ~-25 ~5 ~39 minecraft:oak_leaves[persistent=true]
 fill ~-33 ~5 ~8 ~-32 ~5 ~8 minecraft:stone_bricks
 setblock ~-27 ~5 ~8 minecraft:chiseled_stone_bricks
 setblock ~-34 ~5 ~8 minecraft:glass_pane
@@ -1852,8 +1878,9 @@ setblock ~-27 ~5 ~12 minecraft:chiseled_stone_bricks
 fill ~-52 ~5 ~12 ~-49 ~5 ~12 minecraft:dirt
 fill ~-52 ~5 ~13 ~-48 ~5 ~13 minecraft:dirt
 fill ~-55 ~5 ~13 ~-53 ~5 ~13 minecraft:grass_block
-setblock ~-48 ~5 ~14 minecraft:grass_block
+setblock ~-56 ~5 ~13 minecraft:short_grass
 fill ~-53 ~5 ~14 ~-49 ~5 ~14 minecraft:dirt
+setblock ~-48 ~5 ~14 minecraft:grass_block
 fill ~-56 ~5 ~14 ~-54 ~5 ~14 minecraft:grass_block
 fill ~-56 ~5 ~15 ~-55 ~5 ~15 minecraft:grass_block
 fill ~-54 ~5 ~15 ~-51 ~5 ~15 minecraft:dirt
@@ -1862,11 +1889,23 @@ fill ~-34 ~5 ~12 ~-30 ~5 ~16 minecraft:stone_bricks
 setblock ~-51 ~5 ~16 minecraft:grass_block
 setblock ~-27 ~5 ~16 minecraft:chiseled_stone_bricks
 fill ~-55 ~5 ~16 ~-52 ~5 ~16 minecraft:dirt
+setblock ~-45 ~5 ~16 minecraft:oak_leaves[persistent=true]
 fill ~-56 ~5 ~16 ~-56 ~5 ~17 minecraft:grass_block
-setblock ~-53 ~5 ~17 minecraft:grass_block
 fill ~-55 ~5 ~17 ~-54 ~5 ~17 minecraft:dirt
+setblock ~-53 ~5 ~17 minecraft:grass_block
+fill ~-47 ~5 ~17 ~-43 ~5 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-55 ~5 ~18 ~-53 ~5 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~5 ~19 ~-46 ~5 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-44 ~5 ~19 ~-42 ~5 ~19 minecraft:oak_leaves[persistent=true]
 setblock ~-27 ~5 ~20 minecraft:chiseled_stone_bricks
+fill ~-56 ~5 ~19 ~-52 ~5 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~5 ~21 ~-43 ~5 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~5 ~22 ~-47 ~5 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-45 ~5 ~22 ~-44 ~5 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~5 ~23 ~-44 ~5 ~23 minecraft:oak_leaves[persistent=true]
 setblock ~-27 ~5 ~24 minecraft:chiseled_stone_bricks
+fill ~-47 ~5 ~24 ~-45 ~5 ~24 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~7 ~24 ~-45 ~7 ~24 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~5 ~17 ~-32 ~5 ~27 minecraft:stone_bricks
 setblock ~-28 ~5 ~27 minecraft:chiseled_stone_bricks
 setblock ~-27 ~5 ~28 minecraft:chiseled_stone_bricks
@@ -1885,27 +1924,35 @@ setblock ~-40 ~5 ~35 minecraft:stone_bricks
 setblock ~-40 ~10 ~35 minecraft:stone_bricks
 setblock ~-40 ~15 ~35 minecraft:stone_bricks
 fill ~-43 ~5 ~35 ~-41 ~5 ~36 minecraft:grass_block
-setblock ~-27 ~5 ~36 minecraft:oak_leaves[persistent=true]
-fill ~-44 ~5 ~36 ~-44 ~8 ~36 minecraft:cherry_log
 setblock ~-42 ~5 ~37 minecraft:grass_block
-fill ~-28 ~5 ~37 ~-25 ~5 ~37 minecraft:oak_leaves[persistent=true]
 fill ~-42 ~5 ~38 ~-42 ~8 ~38 minecraft:cherry_log
-fill ~-30 ~5 ~39 ~-28 ~5 ~39 minecraft:oak_leaves[persistent=true]
 setblock ~-32 ~6 ~8 minecraft:stone_bricks
+fill ~-51 ~6 ~9 ~-51 ~9 ~9 minecraft:cherry_log
 setblock ~-53 ~6 ~9 minecraft:short_grass
 fill ~-51 ~6 ~10 ~-50 ~6 ~10 minecraft:grass_block
 fill ~-51 ~6 ~11 ~-49 ~6 ~11 minecraft:grass_block
-setblock ~-53 ~6 ~11 minecraft:chest[facing=north]
 fill ~-52 ~6 ~12 ~-49 ~6 ~12 minecraft:grass_block
 fill ~-52 ~6 ~13 ~-48 ~6 ~13 minecraft:grass_block
+fill ~-47 ~6 ~13 ~-46 ~6 ~13 minecraft:oak_leaves[persistent=true]
 fill ~-50 ~6 ~14 ~-49 ~6 ~14 minecraft:grass_block
 fill ~-53 ~6 ~14 ~-52 ~6 ~14 minecraft:grass_block
+setblock ~-48 ~6 ~14 minecraft:oak_leaves[persistent=true]
 setblock ~-51 ~6 ~14 minecraft:dirt
+setblock ~-46 ~6 ~14 minecraft:oak_leaves[persistent=true]
 fill ~-54 ~6 ~15 ~-53 ~6 ~15 minecraft:grass_block
+fill ~-48 ~6 ~15 ~-46 ~7 ~15 minecraft:oak_leaves[persistent=true]
 fill ~-52 ~6 ~15 ~-51 ~6 ~15 minecraft:dirt
 setblock ~-52 ~6 ~16 minecraft:grass_block
 setblock ~-53 ~6 ~16 minecraft:dirt
 fill ~-55 ~6 ~16 ~-54 ~6 ~17 minecraft:grass_block
+fill ~-47 ~6 ~18 ~-43 ~6 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~6 ~20 ~-43 ~6 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-55 ~6 ~19 ~-53 ~6 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~6 ~21 ~-44 ~6 ~21 minecraft:oak_leaves[persistent=true]
+fill ~-45 ~6 ~22 ~-43 ~6 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-49 ~6 ~22 ~-47 ~6 ~22 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~6 ~23 ~-44 ~6 ~24 minecraft:oak_leaves[persistent=true]
+setblock ~-46 ~6 ~25 minecraft:oak_leaves[persistent=true]
 fill ~-31 ~6 ~8 ~-27 ~6 ~26 minecraft:stone_brick_slab[type=bottom]
 fill ~-34 ~6 ~9 ~-32 ~6 ~27 minecraft:stone_bricks
 setblock ~-32 ~6 ~29 minecraft:polished_andesite
@@ -1939,13 +1986,11 @@ fill ~-40 ~6 ~33 ~-40 ~6 ~35 minecraft:polished_andesite
 fill ~-40 ~12 ~33 ~-40 ~12 ~35 minecraft:polished_andesite
 fill ~-40 ~18 ~33 ~-40 ~18 ~35 minecraft:polished_andesite
 fill ~-40 ~20 ~33 ~-40 ~20 ~35 minecraft:polished_andesite
-fill ~-45 ~6 ~35 ~-43 ~6 ~35 minecraft:cherry_leaves[persistent=true]
+fill ~-41 ~6 ~35 ~-41 ~11 ~35 minecraft:oak_log
 fill ~-29 ~6 ~36 ~-28 ~6 ~36 minecraft:polished_andesite
 fill ~-29 ~12 ~36 ~-28 ~12 ~36 minecraft:polished_andesite
 fill ~-29 ~18 ~36 ~-28 ~18 ~36 minecraft:polished_andesite
 fill ~-29 ~20 ~36 ~-28 ~20 ~36 minecraft:polished_andesite
-setblock ~-45 ~6 ~36 minecraft:cherry_leaves[persistent=true]
-setblock ~-43 ~6 ~36 minecraft:cherry_leaves[persistent=true]
 fill ~-40 ~6 ~36 ~-39 ~6 ~36 minecraft:polished_andesite
 fill ~-40 ~12 ~36 ~-39 ~12 ~36 minecraft:polished_andesite
 fill ~-40 ~18 ~36 ~-39 ~18 ~36 minecraft:polished_andesite
@@ -1954,12 +1999,11 @@ setblock ~-39 ~6 ~37 minecraft:polished_andesite
 setblock ~-39 ~12 ~37 minecraft:polished_andesite
 setblock ~-39 ~18 ~37 minecraft:polished_andesite
 setblock ~-39 ~20 ~37 minecraft:polished_andesite
-fill ~-45 ~6 ~37 ~-41 ~6 ~37 minecraft:cherry_leaves[persistent=true]
-fill ~-45 ~10 ~37 ~-41 ~10 ~37 minecraft:cherry_leaves[persistent=true]
 setblock ~-29 ~6 ~37 minecraft:polished_andesite
 setblock ~-29 ~12 ~37 minecraft:polished_andesite
 setblock ~-29 ~18 ~37 minecraft:polished_andesite
 setblock ~-29 ~20 ~37 minecraft:polished_andesite
+fill ~-43 ~6 ~37 ~-41 ~6 ~37 minecraft:cherry_leaves[persistent=true]
 setblock ~-41 ~6 ~38 minecraft:cherry_leaves[persistent=true]
 setblock ~-43 ~6 ~38 minecraft:cherry_leaves[persistent=true]
 setblock ~-30 ~6 ~38 minecraft:polished_andesite
@@ -1970,8 +2014,6 @@ setblock ~-38 ~6 ~38 minecraft:polished_andesite
 setblock ~-38 ~12 ~38 minecraft:polished_andesite
 setblock ~-38 ~18 ~38 minecraft:polished_andesite
 setblock ~-38 ~20 ~38 minecraft:polished_andesite
-fill ~-29 ~6 ~38 ~-25 ~6 ~39 minecraft:oak_leaves[persistent=true]
-fill ~-43 ~6 ~39 ~-41 ~6 ~39 minecraft:cherry_leaves[persistent=true]
 fill ~-32 ~6 ~39 ~-31 ~6 ~39 minecraft:polished_andesite
 fill ~-32 ~12 ~39 ~-31 ~12 ~39 minecraft:polished_andesite
 fill ~-32 ~18 ~39 ~-31 ~18 ~39 minecraft:polished_andesite
@@ -1980,30 +2022,48 @@ fill ~-37 ~6 ~39 ~-36 ~6 ~39 minecraft:polished_andesite
 fill ~-37 ~12 ~39 ~-36 ~12 ~39 minecraft:polished_andesite
 fill ~-37 ~18 ~39 ~-36 ~18 ~39 minecraft:polished_andesite
 fill ~-37 ~20 ~39 ~-36 ~20 ~39 minecraft:polished_andesite
+fill ~-43 ~6 ~39 ~-41 ~6 ~39 minecraft:cherry_leaves[persistent=true]
+fill ~-52 ~7 ~8 ~-50 ~7 ~8 minecraft:cherry_leaves[persistent=true]
+setblock ~-52 ~7 ~9 minecraft:cherry_leaves[persistent=true]
+setblock ~-50 ~7 ~9 minecraft:cherry_leaves[persistent=true]
+fill ~-52 ~7 ~10 ~-50 ~7 ~10 minecraft:cherry_leaves[persistent=true]
+setblock ~-47 ~7 ~12 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~7 ~13 ~-46 ~7 ~13 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~7 ~12 ~-30 ~7 ~14 minecraft:stone_bricks
+fill ~-49 ~7 ~14 ~-48 ~7 ~14 minecraft:oak_leaves[persistent=true]
 setblock ~-51 ~7 ~14 minecraft:grass_block
+fill ~-46 ~7 ~14 ~-45 ~7 ~14 minecraft:oak_leaves[persistent=true]
 fill ~-52 ~7 ~15 ~-51 ~7 ~15 minecraft:grass_block
+setblock ~-47 ~7 ~16 minecraft:oak_leaves[persistent=true]
 setblock ~-53 ~7 ~16 minecraft:grass_block
+fill ~-46 ~7 ~18 ~-44 ~7 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~7 ~20 ~-44 ~7 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-48 ~7 ~21 ~-44 ~7 ~23 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~7 ~15 ~-32 ~7 ~27 minecraft:stone_bricks
-fill ~-45 ~7 ~34 ~-43 ~7 ~34 minecraft:cherry_leaves[persistent=true]
-fill ~-45 ~9 ~34 ~-43 ~9 ~34 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~7 ~35 ~-42 ~7 ~35 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~9 ~35 ~-42 ~9 ~35 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~7 ~36 ~-45 ~7 ~36 minecraft:cherry_leaves[persistent=true]
-fill ~-43 ~7 ~36 ~-41 ~8 ~36 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~7 ~37 ~-40 ~9 ~37 minecraft:cherry_leaves[persistent=true]
+fill ~-43 ~7 ~36 ~-41 ~7 ~36 minecraft:cherry_leaves[persistent=true]
+fill ~-44 ~7 ~37 ~-40 ~8 ~37 minecraft:cherry_leaves[persistent=true]
+fill ~-44 ~7 ~38 ~-43 ~7 ~38 minecraft:cherry_leaves[persistent=true]
 fill ~-41 ~7 ~38 ~-40 ~7 ~38 minecraft:cherry_leaves[persistent=true]
-fill ~-45 ~7 ~38 ~-43 ~7 ~38 minecraft:cherry_leaves[persistent=true]
-fill ~-28 ~7 ~38 ~-26 ~7 ~39 minecraft:oak_leaves[persistent=true]
-fill ~-44 ~7 ~39 ~-40 ~9 ~39 minecraft:cherry_leaves[persistent=true]
+fill ~-44 ~7 ~39 ~-40 ~8 ~39 minecraft:cherry_leaves[persistent=true]
+fill ~-53 ~8 ~8 ~-49 ~9 ~8 minecraft:cherry_leaves[persistent=true]
+fill ~-50 ~8 ~9 ~-49 ~8 ~9 minecraft:cherry_leaves[persistent=true]
+fill ~-53 ~8 ~9 ~-52 ~8 ~9 minecraft:cherry_leaves[persistent=true]
+fill ~-53 ~8 ~10 ~-49 ~8 ~10 minecraft:cherry_leaves[persistent=true]
+fill ~-52 ~8 ~11 ~-50 ~8 ~11 minecraft:cherry_leaves[persistent=true]
+fill ~-52 ~10 ~11 ~-50 ~10 ~11 minecraft:cherry_leaves[persistent=true]
 fill ~-31 ~8 ~12 ~-30 ~8 ~13 minecraft:stone_bricks
-setblock ~-44 ~8 ~33 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~8 ~34 ~-42 ~8 ~35 minecraft:cherry_leaves[persistent=true]
-fill ~-47 ~8 ~36 ~-45 ~8 ~36 minecraft:cherry_leaves[persistent=true]
-fill ~-46 ~8 ~38 ~-43 ~8 ~38 minecraft:cherry_leaves[persistent=true]
+fill ~-48 ~8 ~13 ~-46 ~8 ~15 minecraft:oak_leaves[persistent=true]
+fill ~-47 ~8 ~21 ~-45 ~8 ~23 minecraft:oak_leaves[persistent=true]
+setblock ~-42 ~8 ~35 minecraft:cherry_leaves[persistent=true]
+fill ~-44 ~8 ~36 ~-41 ~8 ~36 minecraft:cherry_leaves[persistent=true]
+fill ~-45 ~8 ~38 ~-43 ~8 ~38 minecraft:cherry_leaves[persistent=true]
 fill ~-41 ~8 ~38 ~-39 ~8 ~38 minecraft:cherry_leaves[persistent=true]
 setblock ~-32 ~9 ~8 minecraft:smooth_stone
+fill ~-54 ~9 ~9 ~-52 ~9 ~9 minecraft:cherry_leaves[persistent=true]
+fill ~-50 ~9 ~9 ~-48 ~9 ~9 minecraft:cherry_leaves[persistent=true]
+fill ~-53 ~9 ~10 ~-49 ~9 ~11 minecraft:cherry_leaves[persistent=true]
 fill ~-31 ~9 ~12 ~-30 ~9 ~12 minecraft:stone_bricks
+setblock ~-51 ~9 ~12 minecraft:cherry_leaves[persistent=true]
 fill ~-34 ~9 ~9 ~-32 ~9 ~27 minecraft:smooth_stone
 setblock ~-35 ~9 ~29 minecraft:smooth_stone
 setblock ~-35 ~20 ~29 minecraft:smooth_stone
@@ -2014,16 +2074,20 @@ fill ~-37 ~20 ~30 ~-31 ~20 ~30 minecraft:smooth_stone
 fill ~-38 ~9 ~31 ~-30 ~9 ~32 minecraft:smooth_stone
 fill ~-38 ~20 ~31 ~-30 ~20 ~32 minecraft:smooth_stone
 fill ~-27 ~9 ~32 ~-25 ~9 ~34 minecraft:smooth_stone
+fill ~-42 ~9 ~34 ~-41 ~9 ~34 minecraft:oak_leaves[persistent=true]
 fill ~-39 ~9 ~33 ~-29 ~9 ~35 minecraft:smooth_stone
 fill ~-39 ~20 ~33 ~-29 ~20 ~35 minecraft:smooth_stone
-fill ~-46 ~9 ~36 ~-41 ~9 ~36 minecraft:cherry_leaves[persistent=true]
+setblock ~-42 ~9 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-42 ~9 ~36 ~-41 ~9 ~36 minecraft:oak_leaves[persistent=true]
+setblock ~-43 ~9 ~36 minecraft:cherry_leaves[persistent=true]
 fill ~-38 ~9 ~36 ~-30 ~9 ~37 minecraft:smooth_stone
 fill ~-38 ~20 ~36 ~-30 ~20 ~37 minecraft:smooth_stone
 fill ~-37 ~9 ~38 ~-31 ~9 ~38 minecraft:smooth_stone
 fill ~-37 ~20 ~38 ~-31 ~20 ~38 minecraft:smooth_stone
-fill ~-45 ~9 ~38 ~-40 ~9 ~38 minecraft:cherry_leaves[persistent=true]
+fill ~-44 ~9 ~37 ~-40 ~9 ~39 minecraft:cherry_leaves[persistent=true]
 fill ~-35 ~9 ~39 ~-33 ~9 ~39 minecraft:smooth_stone
 fill ~-35 ~20 ~39 ~-33 ~20 ~39 minecraft:smooth_stone
+fill ~-53 ~10 ~8 ~-49 ~10 ~10 minecraft:cherry_leaves[persistent=true]
 setblock ~-34 ~10 ~10 minecraft:stone_bricks
 setblock ~-34 ~10 ~12 minecraft:stone_bricks
 setblock ~-34 ~10 ~14 minecraft:stone_bricks
@@ -2035,10 +2099,27 @@ setblock ~-34 ~10 ~24 minecraft:stone_bricks
 setblock ~-34 ~10 ~26 minecraft:stone_bricks
 fill ~-36 ~10 ~28 ~-34 ~11 ~28 minecraft:stone_bricks
 fill ~-31 ~10 ~29 ~-31 ~11 ~29 minecraft:stone_bricks
+fill ~-42 ~10 ~33 ~-41 ~10 ~33 minecraft:oak_leaves[persistent=true]
+fill ~-42 ~12 ~33 ~-41 ~12 ~33 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~10 ~34 ~-41 ~10 ~34 minecraft:oak_leaves[persistent=true]
 setblock ~-26 ~10 ~34 minecraft:stone_bricks
-fill ~-45 ~10 ~35 ~-43 ~10 ~36 minecraft:cherry_leaves[persistent=true]
+fill ~-39 ~10 ~34 ~-39 ~10 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-39 ~12 ~34 ~-39 ~12 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~10 ~35 ~-42 ~10 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~10 ~36 ~-41 ~11 ~36 minecraft:oak_leaves[persistent=true]
+fill ~-42 ~10 ~37 ~-40 ~10 ~37 minecraft:oak_leaves[persistent=true]
+fill ~-42 ~12 ~37 ~-40 ~12 ~37 minecraft:oak_leaves[persistent=true]
+setblock ~-43 ~10 ~37 minecraft:cherry_leaves[persistent=true]
 fill ~-43 ~10 ~38 ~-41 ~10 ~39 minecraft:cherry_leaves[persistent=true]
 fill ~-35 ~11 ~8 ~-34 ~11 ~8 minecraft:stone_bricks
+fill ~-52 ~11 ~8 ~-50 ~11 ~10 minecraft:cherry_leaves[persistent=true]
+setblock ~-41 ~11 ~32 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~11 ~33 ~-41 ~11 ~34 minecraft:oak_leaves[persistent=true]
+fill ~-39 ~11 ~33 ~-39 ~11 ~34 minecraft:oak_leaves[persistent=true]
+fill ~-44 ~11 ~35 ~-42 ~11 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-39 ~11 ~35 ~-38 ~11 ~35 minecraft:oak_leaves[persistent=true]
+fill ~-43 ~11 ~37 ~-40 ~11 ~37 minecraft:oak_leaves[persistent=true]
+setblock ~-41 ~11 ~38 minecraft:oak_leaves[persistent=true]
 fill ~-32 ~12 ~29 ~-31 ~12 ~29 minecraft:polished_andesite
 fill ~-32 ~18 ~29 ~-31 ~18 ~29 minecraft:polished_andesite
 fill ~-32 ~20 ~29 ~-31 ~20 ~29 minecraft:polished_andesite
@@ -2048,6 +2129,8 @@ setblock ~-30 ~20 ~30 minecraft:polished_andesite
 setblock ~-29 ~12 ~31 minecraft:polished_andesite
 setblock ~-29 ~18 ~31 minecraft:polished_andesite
 setblock ~-29 ~20 ~31 minecraft:polished_andesite
+fill ~-43 ~12 ~34 ~-41 ~12 ~36 minecraft:oak_leaves[persistent=true]
+fill ~-42 ~13 ~34 ~-41 ~13 ~36 minecraft:oak_leaves[persistent=true]
 fill ~-34 ~13 ~30 ~-34 ~13 ~38 minecraft:spruce_planks
 setblock ~-34 ~14 ~33 minecraft:chest[facing=north]
 setblock ~-28 ~15 ~33 minecraft:stone_bricks

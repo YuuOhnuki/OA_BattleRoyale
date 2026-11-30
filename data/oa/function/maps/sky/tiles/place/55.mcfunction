@@ -1576,12 +1576,9 @@ fill ~31 ~3 ~18 ~31 ~5 ~18 minecraft:red_wool
 setblock ~31 ~7 ~18 minecraft:red_wool
 fill ~31 ~3 ~24 ~31 ~5 ~24 minecraft:red_wool
 setblock ~31 ~7 ~24 minecraft:red_wool
-setblock ~39 ~3 ~27 minecraft:chest[facing=north]
 fill ~12 ~3 ~30 ~18 ~3 ~31 minecraft:stone_bricks
 fill ~24 ~3 ~31 ~24 ~5 ~31 minecraft:red_wool
 setblock ~24 ~7 ~31 minecraft:red_wool
-fill ~24 ~3 ~39 ~26 ~3 ~39 minecraft:cherry_leaves[persistent=true]
-fill ~24 ~5 ~39 ~26 ~5 ~39 minecraft:cherry_leaves[persistent=true]
 setblock ~32 ~4 ~8 minecraft:polished_andesite
 setblock ~32 ~8 ~8 minecraft:polished_andesite
 fill ~33 ~4 ~8 ~35 ~4 ~8 minecraft:stone_bricks
@@ -1615,8 +1612,6 @@ fill ~8 ~4 ~33 ~8 ~4 ~35 minecraft:stone_bricks
 fill ~8 ~8 ~33 ~8 ~9 ~35 minecraft:stone_bricks
 fill ~8 ~13 ~33 ~8 ~13 ~35 minecraft:stone_bricks
 fill ~8 ~15 ~33 ~8 ~15 ~35 minecraft:stone_bricks
-setblock ~25 ~4 ~38 minecraft:cherry_leaves[persistent=true]
-fill ~23 ~4 ~39 ~27 ~4 ~39 minecraft:cherry_leaves[persistent=true]
 setblock ~27 ~5 ~8 minecraft:chiseled_stone_bricks
 fill ~32 ~5 ~8 ~33 ~5 ~8 minecraft:stone_bricks
 setblock ~35 ~5 ~8 minecraft:stone_bricks

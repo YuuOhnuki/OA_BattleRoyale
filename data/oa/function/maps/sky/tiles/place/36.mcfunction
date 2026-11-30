@@ -336,12 +336,11 @@ fill ~41 ~0 ~-32 ~47 ~0 ~-32 minecraft:dirt
 fill ~48 ~0 ~-32 ~61 ~0 ~-32 minecraft:grass_block
 fill ~40 ~0 ~-31 ~45 ~0 ~-31 minecraft:dirt
 fill ~46 ~0 ~-31 ~63 ~0 ~-31 minecraft:grass_block
-fill ~43 ~0 ~-30 ~64 ~0 ~-30 minecraft:grass_block
-fill ~40 ~0 ~-30 ~42 ~0 ~-30 minecraft:dirt
-fill ~42 ~0 ~-29 ~64 ~0 ~-29 minecraft:grass_block
-fill ~40 ~0 ~-29 ~41 ~0 ~-29 minecraft:dirt
-fill ~40 ~0 ~-28 ~65 ~0 ~-27 minecraft:grass_block
-fill ~40 ~0 ~-26 ~66 ~0 ~-25 minecraft:grass_block
+fill ~40 ~0 ~-30 ~64 ~0 ~-29 minecraft:grass_block
+fill ~40 ~0 ~-28 ~65 ~0 ~-28 minecraft:grass_block
+fill ~47 ~0 ~-27 ~65 ~0 ~-27 minecraft:grass_block
+fill ~40 ~0 ~-27 ~46 ~0 ~-25 minecraft:spruce_planks
+fill ~47 ~0 ~-26 ~66 ~0 ~-25 minecraft:grass_block
 fill ~40 ~1 ~-38 ~42 ~1 ~-38 minecraft:grass_block
 fill ~40 ~1 ~-37 ~47 ~1 ~-37 minecraft:grass_block
 fill ~41 ~1 ~-36 ~49 ~1 ~-36 minecraft:grass_block
@@ -361,14 +360,40 @@ fill ~40 ~19 ~-36 ~40 ~19 ~-32 minecraft:stone_bricks
 fill ~41 ~1 ~-32 ~47 ~1 ~-32 minecraft:grass_block
 fill ~42 ~1 ~-31 ~45 ~1 ~-31 minecraft:grass_block
 fill ~40 ~1 ~-31 ~41 ~1 ~-31 minecraft:dirt
-fill ~41 ~1 ~-30 ~42 ~1 ~-30 minecraft:grass_block
-setblock ~40 ~1 ~-30 minecraft:dirt
-fill ~40 ~1 ~-29 ~41 ~1 ~-29 minecraft:grass_block
+fill ~46 ~1 ~-27 ~46 ~3 ~-27 minecraft:dark_oak_log
+fill ~40 ~1 ~-27 ~40 ~3 ~-27 minecraft:dark_oak_log
+fill ~41 ~1 ~-27 ~45 ~1 ~-27 minecraft:cobblestone
+setblock ~41 ~1 ~-26 minecraft:chest[facing=south]
+fill ~46 ~1 ~-26 ~46 ~1 ~-25 minecraft:cobblestone
+fill ~40 ~1 ~-26 ~40 ~1 ~-25 minecraft:cobblestone
+setblock ~43 ~2 ~-36 minecraft:coal_ore
+setblock ~44 ~2 ~-36 minecraft:stone
 fill ~44 ~2 ~-35 ~48 ~2 ~-35 minecraft:grass_block
 fill ~44 ~2 ~-34 ~47 ~2 ~-34 minecraft:grass_block
 fill ~44 ~2 ~-33 ~46 ~2 ~-33 minecraft:grass_block
 fill ~40 ~2 ~-31 ~41 ~2 ~-31 minecraft:grass_block
-setblock ~40 ~2 ~-30 minecraft:grass_block
+fill ~43 ~2 ~-27 ~43 ~3 ~-27 minecraft:dark_oak_log
+fill ~41 ~2 ~-27 ~42 ~2 ~-27 minecraft:white_terracotta
+fill ~44 ~2 ~-27 ~45 ~2 ~-27 minecraft:white_terracotta
+fill ~46 ~2 ~-26 ~46 ~2 ~-25 minecraft:white_terracotta
+fill ~46 ~6 ~-26 ~46 ~6 ~-25 minecraft:white_terracotta
+fill ~40 ~2 ~-26 ~40 ~2 ~-25 minecraft:white_terracotta
+fill ~40 ~6 ~-26 ~40 ~6 ~-25 minecraft:white_terracotta
+setblock ~41 ~3 ~-27 minecraft:glass_pane
+setblock ~42 ~3 ~-27 minecraft:white_terracotta
+setblock ~45 ~3 ~-27 minecraft:glass_pane
+setblock ~44 ~3 ~-27 minecraft:white_terracotta
+setblock ~46 ~3 ~-26 minecraft:glass_pane
+setblock ~40 ~3 ~-26 minecraft:glass_pane
+setblock ~43 ~3 ~-25 minecraft:lantern[hanging=true]
+setblock ~46 ~3 ~-25 minecraft:white_terracotta
+setblock ~46 ~7 ~-25 minecraft:white_terracotta
+setblock ~40 ~3 ~-25 minecraft:white_terracotta
+setblock ~40 ~7 ~-25 minecraft:white_terracotta
+fill ~40 ~4 ~-27 ~46 ~4 ~-27 minecraft:stripped_dark_oak_log[axis=x]
+fill ~41 ~4 ~-26 ~45 ~4 ~-25 minecraft:spruce_planks
+fill ~46 ~4 ~-26 ~46 ~4 ~-25 minecraft:stripped_dark_oak_log[axis=x]
+fill ~40 ~4 ~-26 ~40 ~4 ~-25 minecraft:stripped_dark_oak_log[axis=x]
 fill ~40 ~5 ~-36 ~40 ~5 ~-35 minecraft:stone_bricks
 fill ~40 ~10 ~-36 ~40 ~10 ~-35 minecraft:stone_bricks
 fill ~40 ~15 ~-36 ~40 ~15 ~-35 minecraft:stone_bricks
@@ -378,6 +403,22 @@ setblock ~40 ~15 ~-34 minecraft:glass_pane
 fill ~40 ~5 ~-33 ~40 ~5 ~-32 minecraft:stone_bricks
 fill ~40 ~10 ~-33 ~40 ~10 ~-32 minecraft:stone_bricks
 fill ~40 ~15 ~-33 ~40 ~15 ~-32 minecraft:stone_bricks
+fill ~40 ~5 ~-28 ~47 ~5 ~-28 minecraft:spruce_stairs[facing=south,half=bottom]
+setblock ~45 ~5 ~-27 minecraft:oak_leaves[persistent=true]
+setblock ~44 ~5 ~-27 minecraft:oak_log
+setblock ~43 ~5 ~-27 minecraft:oak_leaves[persistent=true]
+fill ~45 ~5 ~-26 ~45 ~9 ~-26 minecraft:bricks
+fill ~43 ~5 ~-26 ~44 ~6 ~-26 minecraft:oak_leaves[persistent=true]
+fill ~46 ~5 ~-27 ~46 ~5 ~-25 minecraft:white_terracotta
+fill ~40 ~5 ~-27 ~40 ~5 ~-25 minecraft:white_terracotta
+setblock ~44 ~6 ~-29 minecraft:oak_leaves[persistent=true]
+fill ~43 ~6 ~-28 ~45 ~6 ~-28 minecraft:oak_leaves[persistent=true]
+fill ~40 ~6 ~-27 ~47 ~6 ~-27 minecraft:spruce_stairs[facing=south,half=bottom]
+setblock ~44 ~6 ~-25 minecraft:oak_leaves[persistent=true]
+fill ~43 ~7 ~-28 ~45 ~7 ~-27 minecraft:oak_leaves[persistent=true]
+fill ~40 ~7 ~-26 ~44 ~7 ~-26 minecraft:spruce_stairs[facing=south,half=bottom]
+fill ~46 ~7 ~-26 ~47 ~7 ~-26 minecraft:spruce_stairs[facing=south,half=bottom]
+fill ~40 ~8 ~-25 ~47 ~8 ~-25 minecraft:spruce_planks
 fill ~40 ~21 ~-38 ~40 ~21 ~-37 minecraft:deepslate_tiles
 fill ~40 ~21 ~-36 ~41 ~21 ~-32 minecraft:deepslate_tiles
 fill ~40 ~21 ~-31 ~40 ~21 ~-30 minecraft:deepslate_tiles

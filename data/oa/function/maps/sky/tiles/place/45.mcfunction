@@ -1308,6 +1308,7 @@ fill ~33 ~8 ~-8 ~35 ~9 ~-8 minecraft:stone_bricks
 fill ~33 ~13 ~-8 ~35 ~13 ~-8 minecraft:stone_bricks
 fill ~33 ~15 ~-8 ~35 ~15 ~-8 minecraft:stone_bricks
 setblock ~27 ~5 ~-24 minecraft:chiseled_stone_bricks
+setblock ~39 ~5 ~-22 minecraft:spruce_stairs[facing=north,half=bottom]
 setblock ~27 ~5 ~-20 minecraft:chiseled_stone_bricks
 fill ~32 ~5 ~-24 ~34 ~5 ~-17 minecraft:stone_bricks
 setblock ~27 ~5 ~-16 minecraft:chiseled_stone_bricks
@@ -1330,6 +1331,7 @@ setblock ~31 ~10 ~5 minecraft:glass_pane
 setblock ~37 ~5 ~5 minecraft:glass_pane
 setblock ~37 ~10 ~5 minecraft:glass_pane
 fill ~11 ~5 ~-1 ~11 ~5 ~7 minecraft:white_terracotta
+setblock ~39 ~6 ~-23 minecraft:spruce_stairs[facing=north,half=bottom]
 fill ~32 ~6 ~-24 ~34 ~6 ~-9 minecraft:stone_bricks
 setblock ~32 ~6 ~-8 minecraft:stone_bricks
 fill ~35 ~6 ~-7 ~36 ~6 ~-7 minecraft:polished_andesite
@@ -1392,6 +1394,7 @@ fill ~35 ~14 ~7 ~36 ~14 ~7 minecraft:polished_andesite
 fill ~32 ~6 ~7 ~33 ~6 ~7 minecraft:polished_andesite
 fill ~32 ~12 ~7 ~33 ~12 ~7 minecraft:polished_andesite
 fill ~32 ~14 ~7 ~33 ~14 ~7 minecraft:polished_andesite
+setblock ~39 ~7 ~-24 minecraft:spruce_stairs[facing=north,half=bottom]
 fill ~32 ~7 ~-24 ~34 ~7 ~-15 minecraft:stone_bricks
 fill ~30 ~7 ~-14 ~34 ~7 ~-12 minecraft:stone_bricks
 fill ~32 ~7 ~-2 ~35 ~7 ~-2 minecraft:stone_bricks

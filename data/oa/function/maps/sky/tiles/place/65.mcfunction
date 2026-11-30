@@ -423,95 +423,44 @@ fill ~32 ~11 ~40 ~36 ~11 ~40 minecraft:stone_bricks
 fill ~32 ~13 ~40 ~36 ~14 ~40 minecraft:stone_bricks
 fill ~32 ~16 ~40 ~36 ~17 ~40 minecraft:stone_bricks
 fill ~32 ~19 ~40 ~36 ~19 ~40 minecraft:stone_bricks
-fill ~25 ~1 ~41 ~25 ~4 ~41 minecraft:cherry_log
 fill ~18 ~1 ~41 ~24 ~1 ~41 minecraft:grass_block
-setblock ~32 ~1 ~41 minecraft:oxeye_daisy
+setblock ~13 ~1 ~42 minecraft:chest[facing=north]
 fill ~18 ~1 ~42 ~20 ~1 ~42 minecraft:dirt
 setblock ~17 ~1 ~42 minecraft:grass_block
 fill ~21 ~1 ~42 ~23 ~1 ~42 minecraft:grass_block
-fill ~17 ~1 ~43 ~21 ~1 ~43 minecraft:dirt
-fill ~22 ~1 ~43 ~24 ~1 ~43 minecraft:grass_block
 setblock ~15 ~1 ~43 minecraft:short_grass
+fill ~22 ~1 ~43 ~24 ~1 ~43 minecraft:grass_block
+fill ~17 ~1 ~43 ~21 ~1 ~43 minecraft:dirt
 fill ~23 ~1 ~44 ~24 ~1 ~44 minecraft:grass_block
 fill ~16 ~1 ~43 ~16 ~1 ~45 minecraft:grass_block
-fill ~28 ~1 ~45 ~28 ~6 ~45 minecraft:oak_log
 fill ~17 ~1 ~44 ~22 ~1 ~46 minecraft:dirt
 fill ~23 ~1 ~45 ~25 ~1 ~46 minecraft:grass_block
-fill ~13 ~1 ~46 ~13 ~4 ~46 minecraft:cherry_log
 fill ~15 ~1 ~46 ~16 ~1 ~47 minecraft:grass_block
 fill ~17 ~1 ~47 ~21 ~1 ~47 minecraft:dirt
 fill ~22 ~1 ~47 ~24 ~1 ~47 minecraft:grass_block
+fill ~13 ~1 ~47 ~14 ~1 ~47 minecraft:coal_ore
 setblock ~16 ~1 ~48 minecraft:grass_block
 fill ~21 ~1 ~48 ~24 ~1 ~48 minecraft:grass_block
 fill ~17 ~1 ~48 ~20 ~1 ~48 minecraft:dirt
 fill ~16 ~1 ~49 ~23 ~1 ~49 minecraft:grass_block
 fill ~18 ~1 ~50 ~21 ~1 ~50 minecraft:grass_block
-fill ~16 ~1 ~52 ~16 ~4 ~52 minecraft:cherry_log
 fill ~18 ~1 ~61 ~19 ~1 ~62 minecraft:grass_block
 fill ~18 ~1 ~63 ~20 ~1 ~67 minecraft:grass_block
 fill ~18 ~1 ~68 ~19 ~1 ~68 minecraft:grass_block
-fill ~24 ~2 ~40 ~26 ~2 ~40 minecraft:cherry_leaves[persistent=true]
-setblock ~26 ~2 ~41 minecraft:cherry_leaves[persistent=true]
-setblock ~24 ~2 ~41 minecraft:cherry_leaves[persistent=true]
 fill ~18 ~2 ~42 ~20 ~2 ~42 minecraft:grass_block
-fill ~24 ~2 ~42 ~26 ~2 ~42 minecraft:cherry_leaves[persistent=true]
 fill ~17 ~2 ~43 ~21 ~2 ~43 minecraft:grass_block
 fill ~17 ~2 ~44 ~19 ~2 ~44 minecraft:dirt
 fill ~20 ~2 ~44 ~22 ~2 ~44 minecraft:grass_block
-fill ~12 ~2 ~45 ~14 ~2 ~45 minecraft:cherry_leaves[persistent=true]
 fill ~21 ~2 ~45 ~22 ~2 ~46 minecraft:grass_block
 fill ~17 ~2 ~45 ~20 ~2 ~46 minecraft:dirt
-setblock ~14 ~2 ~46 minecraft:cherry_leaves[persistent=true]
-setblock ~12 ~2 ~46 minecraft:cherry_leaves[persistent=true]
-fill ~12 ~2 ~47 ~14 ~2 ~47 minecraft:cherry_leaves[persistent=true]
 fill ~17 ~2 ~47 ~19 ~2 ~47 minecraft:dirt
 fill ~20 ~2 ~47 ~21 ~2 ~47 minecraft:grass_block
+setblock ~22 ~2 ~48 minecraft:oxeye_daisy
 fill ~17 ~2 ~48 ~20 ~2 ~48 minecraft:grass_block
-fill ~15 ~2 ~51 ~17 ~2 ~51 minecraft:cherry_leaves[persistent=true]
-setblock ~17 ~2 ~52 minecraft:cherry_leaves[persistent=true]
-setblock ~15 ~2 ~52 minecraft:cherry_leaves[persistent=true]
-fill ~15 ~2 ~53 ~17 ~2 ~53 minecraft:cherry_leaves[persistent=true]
-fill ~23 ~3 ~40 ~27 ~4 ~40 minecraft:cherry_leaves[persistent=true]
-fill ~23 ~3 ~41 ~24 ~3 ~41 minecraft:cherry_leaves[persistent=true]
-fill ~26 ~3 ~41 ~27 ~3 ~41 minecraft:cherry_leaves[persistent=true]
-fill ~23 ~3 ~42 ~27 ~3 ~42 minecraft:cherry_leaves[persistent=true]
-fill ~24 ~3 ~43 ~26 ~3 ~43 minecraft:cherry_leaves[persistent=true]
-fill ~24 ~5 ~43 ~26 ~5 ~43 minecraft:cherry_leaves[persistent=true]
-fill ~12 ~3 ~44 ~14 ~3 ~44 minecraft:cherry_leaves[persistent=true]
-fill ~12 ~5 ~44 ~14 ~5 ~44 minecraft:cherry_leaves[persistent=true]
+setblock ~21 ~3 ~43 minecraft:short_grass
 fill ~17 ~3 ~44 ~19 ~3 ~44 minecraft:grass_block
-fill ~11 ~3 ~45 ~15 ~3 ~45 minecraft:cherry_leaves[persistent=true]
 fill ~17 ~3 ~45 ~20 ~3 ~46 minecraft:grass_block
-fill ~14 ~3 ~46 ~15 ~3 ~46 minecraft:cherry_leaves[persistent=true]
-fill ~11 ~3 ~46 ~12 ~3 ~46 minecraft:cherry_leaves[persistent=true]
-fill ~11 ~3 ~47 ~15 ~3 ~47 minecraft:cherry_leaves[persistent=true]
 fill ~17 ~3 ~47 ~19 ~3 ~47 minecraft:grass_block
-fill ~12 ~3 ~48 ~14 ~3 ~48 minecraft:cherry_leaves[persistent=true]
-fill ~12 ~5 ~48 ~14 ~5 ~48 minecraft:cherry_leaves[persistent=true]
-fill ~15 ~3 ~50 ~17 ~3 ~50 minecraft:cherry_leaves[persistent=true]
-fill ~15 ~5 ~50 ~17 ~5 ~50 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~3 ~51 ~18 ~3 ~51 minecraft:cherry_leaves[persistent=true]
-fill ~17 ~3 ~52 ~18 ~3 ~52 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~3 ~52 ~15 ~3 ~52 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~3 ~53 ~18 ~3 ~53 minecraft:cherry_leaves[persistent=true]
-fill ~15 ~3 ~54 ~17 ~3 ~54 minecraft:cherry_leaves[persistent=true]
-fill ~15 ~5 ~54 ~17 ~5 ~54 minecraft:cherry_leaves[persistent=true]
-fill ~22 ~4 ~41 ~24 ~4 ~41 minecraft:cherry_leaves[persistent=true]
-fill ~26 ~4 ~41 ~28 ~4 ~41 minecraft:cherry_leaves[persistent=true]
-fill ~23 ~4 ~42 ~27 ~4 ~43 minecraft:cherry_leaves[persistent=true]
-setblock ~13 ~4 ~43 minecraft:cherry_leaves[persistent=true]
-setblock ~25 ~4 ~44 minecraft:cherry_leaves[persistent=true]
-fill ~11 ~4 ~44 ~15 ~4 ~45 minecraft:cherry_leaves[persistent=true]
-fill ~10 ~4 ~46 ~12 ~4 ~46 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~4 ~46 ~16 ~4 ~46 minecraft:cherry_leaves[persistent=true]
-fill ~11 ~4 ~47 ~15 ~4 ~48 minecraft:cherry_leaves[persistent=true]
-setblock ~13 ~4 ~49 minecraft:cherry_leaves[persistent=true]
-setblock ~16 ~4 ~49 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~4 ~50 ~18 ~4 ~51 minecraft:cherry_leaves[persistent=true]
-fill ~13 ~4 ~52 ~15 ~4 ~52 minecraft:cherry_leaves[persistent=true]
-fill ~17 ~4 ~52 ~19 ~4 ~52 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~4 ~53 ~18 ~4 ~54 minecraft:cherry_leaves[persistent=true]
-setblock ~16 ~4 ~55 minecraft:cherry_leaves[persistent=true]
 fill ~32 ~5 ~40 ~33 ~5 ~40 minecraft:stone_bricks
 fill ~32 ~10 ~40 ~33 ~10 ~40 minecraft:stone_bricks
 fill ~32 ~15 ~40 ~33 ~15 ~40 minecraft:stone_bricks
@@ -521,21 +470,6 @@ fill ~35 ~15 ~40 ~36 ~15 ~40 minecraft:stone_bricks
 setblock ~34 ~5 ~40 minecraft:glass_pane
 setblock ~34 ~10 ~40 minecraft:glass_pane
 setblock ~34 ~15 ~40 minecraft:glass_pane
-fill ~23 ~5 ~40 ~27 ~5 ~42 minecraft:cherry_leaves[persistent=true]
-fill ~27 ~5 ~44 ~29 ~6 ~44 minecraft:oak_leaves[persistent=true]
-setblock ~27 ~5 ~45 minecraft:oak_leaves[persistent=true]
-setblock ~29 ~5 ~45 minecraft:oak_leaves[persistent=true]
-fill ~27 ~5 ~46 ~29 ~6 ~46 minecraft:oak_leaves[persistent=true]
-fill ~11 ~5 ~45 ~15 ~5 ~47 minecraft:cherry_leaves[persistent=true]
-fill ~14 ~5 ~51 ~18 ~5 ~53 minecraft:cherry_leaves[persistent=true]
-fill ~24 ~6 ~40 ~26 ~6 ~42 minecraft:cherry_leaves[persistent=true]
-setblock ~28 ~6 ~43 minecraft:oak_leaves[persistent=true]
-fill ~29 ~6 ~45 ~30 ~6 ~45 minecraft:oak_leaves[persistent=true]
-fill ~26 ~6 ~45 ~27 ~6 ~45 minecraft:oak_leaves[persistent=true]
-fill ~12 ~6 ~45 ~14 ~6 ~47 minecraft:cherry_leaves[persistent=true]
-setblock ~28 ~6 ~47 minecraft:oak_leaves[persistent=true]
-fill ~15 ~6 ~51 ~17 ~6 ~53 minecraft:cherry_leaves[persistent=true]
-fill ~27 ~7 ~44 ~29 ~7 ~46 minecraft:oak_leaves[persistent=true]
 fill ~30 ~21 ~40 ~38 ~21 ~40 minecraft:deepslate_tiles
 fill ~32 ~21 ~41 ~36 ~21 ~41 minecraft:deepslate_tiles
 fill ~33 ~22 ~40 ~35 ~22 ~40 minecraft:deepslate_tiles
