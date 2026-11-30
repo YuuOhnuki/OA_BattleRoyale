@@ -171,7 +171,7 @@ function Restart-IfPossible {
         Log 'Dimension/type files changed: restart required (server is not run by start-server.bat, so not restarting automatically).'
         return
     }
-    if ((Invoke-Rcon 'execute if entity @a[tag=oa.practice]') -match 'Test passed') {
+    if ($false) {   # 1.9.291：練習場に人がいても再起動する
         Say '[OA] ディメンション等が変わったため、練習場が空いたら再起動してください'
         Log 'Dimension/type files changed: restart required (practice in use, not restarting).'
         return
@@ -197,7 +197,8 @@ function Get-ServerStartTime {
     if (-not $c) { return $null }
     try { return (Get-Process -Id $c.OwningProcess -ErrorAction Stop).StartTime } catch { return $null }
 }
-function Test-PracticeUsed { return ((Invoke-Rcon 'execute if entity @a[tag=oa.practice]') -match 'Test passed') }
+# 1.9.291：練習場に人がいても更新・再起動を待たない（入り直すと練習場に戻り、預けた荷物も残る）
+function Test-PracticeUsed { return $false }
 function Test-RconQuiet { if (-not $RconEnabled) { return $false }; try { [void](Invoke-Rcon 'list'); return $true } catch { return $false } }
 # 止めたあと、起動し直して RCON に応えるまで待つ
 function Wait-ServerBack([int]$sec) {
