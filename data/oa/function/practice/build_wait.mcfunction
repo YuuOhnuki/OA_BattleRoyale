@@ -68,6 +68,8 @@ execute in oa:practice run time set 6000t
 execute in oa:practice run time pause
 execute in oa:practice run weather clear 1000000t
 data remove storage oa:practice building
+# 1.9.292：作り直したら仕上げも置き直す
+data remove storage oa:practice garden
 execute as @a[tag=oa.practice_wait] at @s run function oa:practice/enter
 tag @a remove oa.practice_wait
 execute in oa:practice run forceload remove -50 -50 49 49
