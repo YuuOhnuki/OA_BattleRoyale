@@ -8,7 +8,7 @@
       "text": "バトルロワイヤル"
     },
     "description": {
-      "text": "試合全体の実績（キル・チェスト・お題・勝利）"
+      "text": "試合全体の実績（キル・チェスト・勝利）"
     },
     "frame": "goal",
     "show_toast": false,

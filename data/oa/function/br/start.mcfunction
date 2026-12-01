@@ -147,7 +147,6 @@ scoreboard players set #firstdead br.tmp 0
 tag @a remove br.rescue
 scoreboard players set #pid br.tmp 0
 execute as @a[tag=br.playing] run function oa:ach/assign_pid
-execute as @a[tag=br.playing] run function oa:ach/map_start
 function oa:br/mission/pick
 # 1.9.186: 案内（intro）→ 本人だけの初心者サポート・ヒント → 締め（intro_end）の順で、1つのまとまりにする
 function oa:br/intro

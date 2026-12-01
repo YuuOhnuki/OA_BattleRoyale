@@ -6,7 +6,6 @@ execute unless entity @s[tag=oa.db_free_match] unless entity @s[tag=br.alive] ru
 execute unless entity @s[tag=oa.db_free_cd] if score @s oa.cd matches 1.. run return 0
 scoreboard players set @s oa.cd 900
 scoreboard players add @s br.gacha 1
-execute if score @s br.gacha matches 3 run function oa:ach/give {id:"tayayuyu_gacha3",name:"引きの強さ"}
 execute if score @s br.gacha matches 5 run function oa:ach/give {id:"tayayuyu_master",name:"たやゆゆの申し子"}
 scoreboard players operation #gacha_caster oa.tmp = @s oa.id
 scoreboard players add #serial oa.serial 1

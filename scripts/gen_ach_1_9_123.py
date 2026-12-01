@@ -2,7 +2,7 @@
 既存IDは変えず（進行度を保つ）、parent と表示だけ更新する。新規は表のとおり追加する。
 list / count_ach / revoke_all も同じ表から作り直す。使い方: python3 -I scripts/gen_ach_1_9_123.py <repo>
 """
-import json, os, sys
+import json, os, re, sys
 R = sys.argv[1]
 ADV = f"{R}/data/oa/advancement/ach"
 FN = f"{R}/data/oa/function"
@@ -10,7 +10,7 @@ FN = f"{R}/data/oa/function"
 # タブ（ルート）は1つだけにする（バニラのタブと順番が混ざらないように、OAを1か所に並べる）。
 TABS = [("root", "OAバトルロワイヤル", "OAバトルロワイヤルの実績", "diamond_sword", "stone")]
 # カテゴリ：ルートの子で、自動で解除される枝の頭。(id, 表示名, 説明, アイコン)
-CATS = [("cat_br", "バトルロワイヤル", "試合全体の実績（キル・チェスト・お題・勝利）", "diamond_sword"),
+CATS = [("cat_br", "バトルロワイヤル", "試合全体の実績（キル・チェスト・勝利）", "diamond_sword"),
         ("cat_map", "マップ", "マップごとの実績", "filled_map"),
         ("cat_weapon", "固有武器", "固有武器ごとの実績", "netherite_sword")]
 
@@ -25,22 +25,13 @@ a("kills3", "first_kill")
 a("kills5", "kills3", "殲滅者", "1試合で5キルした", "netherite_sword", "goal", False)
 a("chests10", "cat_br")
 a("chests20", "chests10", "大富豪", "1試合でチェストを20個開けた", "gold_ingot", "goal", False)
-a("mission1", "cat_br")
-a("mission5", "mission1")
-a("games10", "cat_br", "常連さん", "通算10試合に参加した", "oak_door", "task", False)
 a("winner", "cat_br")
 a("win3", "winner", "連勝街道", "通算3勝した", "gold_block", "goal", False)
 a("win10", "win3", "OAの王者", "通算10勝した", "dragon_head", "challenge", False)
 
 # --- マップ ---
-a("map_br_play", "cat_map", "草原の戦場へ", "地上マップで試合に参加した", "grass_block", "task", False)
-a("map_br_win", "map_br_play", "草原の覇者", "地上マップで優勝した", "golden_helmet", "goal", False)
-a("map_nether_play", "cat_map", "炎獄の戦場へ", "ネザーマップで試合に参加した", "netherrack", "task", False)
-a("map_nether_win", "map_nether_play", "灼熱の覇者", "ネザーマップで優勝した", "magma_block", "goal", False)
-a("map_cave_play", "cat_map", "地底の戦場へ", "洞窟マップで試合に参加した", "amethyst_shard", "task", False)
-a("map_cave_win", "map_cave_play", "地底の覇者", "洞窟マップで優勝した", "sculk_catalyst", "goal", False)
-a("map_all", "map_nether_win", "全マップ制覇", "すべてのマップで優勝した", "nether_star", "challenge", False)
-# map_all の親は1つしか持てないので、地上側の枝とはゲーム内の条件で結ぶ。
+a("map_all", "cat_map", "全マップ制覇", "すべてのマップで優勝した", "nether_star", "challenge", False)
+# 1.9.293: マップごとの参加・優勝の実績は削除。優勝の記録だけ、画面に出ない進捗（TRACK）として残し、map_all の判定に使う。
 
 # --- 固有武器（武器ごとの枝。1.9.173 で「装備したまま3キル連続（マスター）」を廃止し、名前と実績を入れ替えた） ---
 a("yuua_kill", "cat_weapon", "Hi 👋 I'm yuuaHP", "ゆうあ：初めてキルした", "golden_helmet", "task", False)
@@ -73,9 +64,8 @@ a("hk_nero", "hotchikisu_kill", "れろのあーるはん", "ほちきす：ほ�
 a("hk_kiri", "hotchikisu_kill", "きりんぐしね", "ほちきす：ほちきすの武器で KiRiSaN_1110 をキルした", "player_head", "goal", True)
 a("komame_kill", "cat_weapon", "豆の一撃", "こまめ：初めてキルした", "slime_ball", "task", False)
 a("komame_big", "komame_kill", "小さな巨人", "こまめ：小さくなっている間に敵を倒した", "cookie", "goal", False)
-a("tayayuyu_kill", "cat_weapon", "変態の洗礼", "たやゆゆ：初めてキルした", "amethyst_shard", "task", False)
-a("tayayuyu_gacha3", "tayayuyu_kill", "引きの強さ", "たやゆゆ：1試合でガチャを3回回した", "nether_star", "goal", False)
-a("tayayuyu_master", "tayayuyu_gacha3", "たやゆゆの申し子", "たやゆゆ：1試合でガチャを5回回した", "amethyst_shard", "challenge", False)
+a("tayayuyu_kill", "cat_weapon", "たやの申し子", "たやゆゆ：初めてキルした", "amethyst_shard", "task", False)
+a("tayayuyu_master", "tayayuyu_kill", "たやゆゆの申し子", "たやゆゆ：1試合でガチャを5回回した", "amethyst_shard", "challenge", False)
 a("tayayuyu_unlucky", "tayayuyu_kill", "たやゆゆに愛される", "たやゆゆ：1試合でハズレの効果を3回引いた", "poisonous_potato", "goal", False)
 a("tayayuyu_dqn", "tayayuyu_kill", "DQNに屈した", "たやゆゆ：自分のガチャで帽子の効果を引き、その帽子を被った人に倒された", "golden_helmet", "goal", False)
 a("itori_kill", "cat_weapon", "いとりの一撃", "いとり：初めてキルした", "blaze_rod", "task", False)
@@ -88,13 +78,18 @@ a("close_call", "winner")
 a("poor_win", "winner", "清貧の勝者", "チェストを1つも開けずに優勝した", "barrel", "goal", True)
 a("no_jump_win", "winner", "地を這う者", "1度もジャンプせずに優勝した", "iron_boots", "challenge", True)
 a("walker", "cat_br")
-a("jumper", "cat_br")
 a("first_out", "cat_br")
 a("fist_kill", "first_kill", "拳で語る", "素手でキルした", "leather", "goal", True)
 a("greedy30", "chests20", "強欲な探検家", "1試合でチェストを30個開けた", "ender_chest", "goal", True)
-a("games50", "games10", "皆勤賞", "通算50試合に参加した", "clock", "goal", True)
+a("games50", "cat_br", "皆勤賞", "通算50試合に参加した", "clock", "goal", True)
 a("afk", "cat_br", "一旦離席", "試合中、30秒間動かずに立ち止まった", "armor_stand", "task", True)
 a("armor_break", "cat_br", "服は使い捨てですわ～", "バニラの防具を耐久値0まで使って壊した（固有装備の時間切れは対象外）", "iron_chestplate", "task", True)
+
+# 1.9.293: 画面に出ない記録用の進捗（display なし）。一覧・数・解除メッセージには入れない。全部消すときは revoke_all で消す。
+TRACK = ["map_br_win", "map_nether_win", "map_cave_win"]
+# 1.9.293: 削除した実績（ファイルを消す）
+REMOVED = ["games10", "mission1", "mission5", "jumper", "tayayuyu_gacha3",
+           "map_br_play", "map_nether_play", "map_cave_play"]
 
 def cat_of(id):
     p = {e[0]: e[1] for e in E}
@@ -138,13 +133,19 @@ for id, parent, title, desc, icon, frame, hidden in E:
     x = d["display"]
     info[id] = (x["title"]["text"], x["description"]["text"], x["hidden"])
 
+for id in TRACK:
+    write(id, {"parent": "oa:ach/root", "criteria": {"done": {"trigger": "minecraft:impossible"}}})
+for id in REMOVED:
+    if os.path.exists(f"{ADV}/{id}.json"):
+        os.remove(f"{ADV}/{id}.json")
+
 # 木の整合性：定義した以外のach JSONがないか
 files = {f[:-5] for f in os.listdir(ADV)}
-known = {t[0] for t in TABS} | {c[0] for c in CATS} | set(info)
+known = {t[0] for t in TABS} | {c[0] for c in CATS} | set(info) | set(TRACK)
 assert files == known, (files - known, known - files)
 
 # list（/trigger oa.achv）
-lines = ['tellraw @s {text:"━━ 実績一覧（解除済み ✔）━━",color:"yellow",bold:true}']
+lines = ['tellraw @s {text:"━━ 実績一覧（解除済み ✔）━━",bold:true}']
 for cid, ttl, _, _ in CATS:
     lines.append(f'tellraw @s {{text:"▼ {ttl}",color:"aqua",bold:true}}')
     for id, parent, *_ in E:
@@ -152,10 +153,9 @@ for cid, ttl, _, _ in CATS:
             continue
         t, dsc, h = info[id]
         c = f"@s[advancements={{oa:ach/{id}=true}}]"
-        lines.append(f'execute if entity {c} run tellraw @s [{{text:"✔ ",color:"green"}},{{text:"{t}",color:"gold"}},{{text:" ／ {dsc}",color:"gray"}}]')
-        if h:
-            lines.append(f'execute unless entity {c} run tellraw @s [{{text:"・ ",color:"dark_gray"}},{{text:"？？？",color:"dark_gray"}},{{text:" ／ 隠し実績",color:"dark_gray"}}]')
-        else:
+        lines.append(f'execute if entity {c} run tellraw @s [{{text:"✔ ",color:"green"}},{{text:"{t}"}},{{text:" ／ {dsc}",color:"gray"}}]')
+        # 1.9.293: 隠し実績は、解除するまで一覧に出さない
+        if not h:
             lines.append(f'execute unless entity {c} run tellraw @s [{{text:"・ ",color:"dark_gray"}},{{text:"{t}",color:"white"}},{{text:" ／ {dsc}",color:"dark_gray"}}]')
 open(f"{FN}/ach/list.mcfunction", "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
@@ -164,7 +164,11 @@ open(f"{FN}/br/stats/count_ach.mcfunction", "w", encoding="utf-8").write(
     "scoreboard players set @s oa.t_ach 0\n" + "\n".join(
         f"execute if entity @s[advancements={{oa:ach/{i}=true}}] run scoreboard players add @s oa.t_ach 1" for i in ids) + "\n")
 open(f"{FN}/ach/revoke_all.mcfunction", "w", encoding="utf-8").write(
-    "\n".join(f"advancement revoke @s only oa:ach/{i}" for i in ids) + "\n")
+    "\n".join(f"advancement revoke @s only oa:ach/{i}" for i in ids + TRACK) + "\n")
+# 1.9.293: ロビーの実績数ボードの分母（「/ N」）を実績の数にそろえる
+_b = f"{FN}/lobby/board/ach_rows.mcfunction"
+_s = open(_b, encoding="utf-8").read()
+open(_b, "w", encoding="utf-8").write(re.sub(r'text:" / \d+"', f'text:" / {len(ids)}"', _s))
 # 1.9.157: 実績の名前と説明をストレージに置く（チャットの解除メッセージでカーソルを合わせると説明が出る。ach/give → ach/announce）
 # 1.9.158: 先頭の「data modify storage oa:ach_info set value {}」はパスがなく読み込みエラーだったので削除（各IDを個別に上書きする）
 info_lines = ["# 生成: scripts/gen_ach_1_9_123.py（直接編集しない）。load から呼ぶ"]

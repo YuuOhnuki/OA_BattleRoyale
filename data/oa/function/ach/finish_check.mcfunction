@@ -7,7 +7,6 @@ tag @s remove oa.a_on5
 scoreboard players operation #dist br.tmp = @s br.st_walk
 scoreboard players operation #dist br.tmp += @s br.st_sprint
 execute if score #dist br.tmp matches 300000.. run function oa:ach/give {id:"walker",name:"地平線の向こうへ"}
-execute if score @s br.st_jmp matches 300.. run function oa:ach/give {id:"jumper",name:"ウサギ跳び"}
 execute unless entity @s[tag=br.winner] run return 0
 execute if score @s br.st_kill matches 0 run function oa:ach/give {id:"peace_win",name:"平和主義者"}
 execute store result score #hp br.tmp run data get entity @s Health 1

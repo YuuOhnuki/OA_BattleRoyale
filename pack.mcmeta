@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "OA バトルロワイヤル 1.9.292 / Java26.3",
+    "description": "OA バトルロワイヤル 1.9.293 / Java26.3",
     "min_format": [
       121,
       0
@@ -8,6 +8,14 @@
     "max_format": [
       121,
       0
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "advancement/(story|nether|end|adventure|husbandry)/.*"
+      }
     ]
   }
 }

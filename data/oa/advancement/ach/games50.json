@@ -1,5 +1,5 @@
 {
-  "parent": "oa:ach/games10",
+  "parent": "oa:ach/cat_br",
   "display": {
     "icon": {
       "id": "minecraft:clock"

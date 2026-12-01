@@ -15,7 +15,7 @@ execute if score @s oa.kind matches 3 run function oa:ach/give {id:"lazi_kill",n
 execute if score @s oa.kind matches 4 run function oa:ach/give {id:"nero_kill",name:"雑魚はすっこんでな。"}
 execute if score @s oa.kind matches 6 run function oa:ach/give {id:"yuttari_kill",name:"奇襲の洗礼"}
 execute if score @s oa.kind matches 7 run function oa:ach/give {id:"hotchikisu_kill",name:"針の洗礼"}
-execute if score @s oa.kind matches 9 run function oa:ach/give {id:"tayayuyu_kill",name:"変態の洗礼"}
+execute if score @s oa.kind matches 9 run function oa:ach/give {id:"tayayuyu_kill",name:"たやの申し子"}
 execute if score @s oa.kind matches 10 run function oa:ach/give {id:"itori_kill",name:"いとりの一撃"}
 execute if score @s oa.kind matches 8 if score @s oa.small matches 1.. run function oa:ach/give {id:"komame_big",name:"小さな巨人"}
 # 1.9.223：お題8［難］素手で1キル
