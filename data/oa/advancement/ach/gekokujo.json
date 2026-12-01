@@ -1,0 +1,23 @@
+{
+  "parent": "oa:ach/cat_br",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_helmet"
+    },
+    "title": {
+      "text": "下剋上"
+    },
+    "description": {
+      "text": "前の試合の優勝者を倒した"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

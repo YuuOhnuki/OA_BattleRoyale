@@ -41,6 +41,7 @@ advancement revoke @s only oa:ach/tayayuyu_kill
 advancement revoke @s only oa:ach/tayayuyu_master
 advancement revoke @s only oa:ach/tayayuyu_unlucky
 advancement revoke @s only oa:ach/tayayuyu_dqn
+advancement revoke @s only oa:ach/tayayuyu_self
 advancement revoke @s only oa:ach/itori_kill
 advancement revoke @s only oa:ach/furoball_blast
 advancement revoke @s only oa:ach/weapon_all
@@ -54,6 +55,9 @@ advancement revoke @s only oa:ach/fist_kill
 advancement revoke @s only oa:ach/greedy30
 advancement revoke @s only oa:ach/games50
 advancement revoke @s only oa:ach/afk
+advancement revoke @s only oa:ach/diamond_all
+advancement revoke @s only oa:ach/gekokujo
+advancement revoke @s only oa:ach/revenge
 advancement revoke @s only oa:ach/armor_break
 advancement revoke @s only oa:ach/map_br_win
 advancement revoke @s only oa:ach/map_nether_win

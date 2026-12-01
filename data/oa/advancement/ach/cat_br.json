@@ -1,16 +1,16 @@
 {
-  "parent": "oa:ach/root",
   "display": {
     "icon": {
       "id": "minecraft:diamond_sword"
     },
     "title": {
-      "text": "バトルロワイヤル"
+      "text": "OA｜バトルロワイヤル"
     },
+    "background": "minecraft:gui/advancements/backgrounds/stone",
     "description": {
-      "text": "試合全体の実績（キル・チェスト・勝利）"
+      "text": "試合全般の実績（キル・チェスト・勝利・装備）"
     },
-    "frame": "goal",
+    "frame": "task",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": false

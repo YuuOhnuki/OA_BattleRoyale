@@ -1,0 +1,23 @@
+{
+  "parent": "oa:ach/cat_br",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_chestplate"
+    },
+    "title": {
+      "text": "ダイヤモンドでOAを覆って"
+    },
+    "description": {
+      "text": "ダイヤモンドの防具を全身に着けた"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

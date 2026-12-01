@@ -1,0 +1,23 @@
+{
+  "parent": "oa:ach/cat_br",
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": {
+      "text": "リベンジ"
+    },
+    "description": {
+      "text": "前の試合で自分を倒した人を倒した"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

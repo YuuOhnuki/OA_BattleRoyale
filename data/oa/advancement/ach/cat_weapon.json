@@ -1,16 +1,16 @@
 {
-  "parent": "oa:ach/root",
   "display": {
     "icon": {
       "id": "minecraft:netherite_sword"
     },
     "title": {
-      "text": "固有武器"
+      "text": "OA｜固有武器"
     },
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
     "description": {
       "text": "固有武器ごとの実績"
     },
-    "frame": "goal",
+    "frame": "task",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": false

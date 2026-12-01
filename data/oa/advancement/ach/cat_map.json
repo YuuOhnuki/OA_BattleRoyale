@@ -1,16 +1,16 @@
 {
-  "parent": "oa:ach/root",
   "display": {
     "icon": {
       "id": "minecraft:filled_map"
     },
     "title": {
-      "text": "マップ"
+      "text": "OA｜マップ"
     },
+    "background": "minecraft:gui/advancements/backgrounds/husbandry",
     "description": {
-      "text": "マップごとの実績"
+      "text": "マップの実績"
     },
-    "frame": "goal",
+    "frame": "task",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": false

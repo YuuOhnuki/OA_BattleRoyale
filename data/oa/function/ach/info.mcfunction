@@ -42,6 +42,7 @@ data modify storage oa:ach_info tayayuyu_kill set value {name:"たやの申し�
 data modify storage oa:ach_info tayayuyu_master set value {name:"たやゆゆの申し子",desc:"たやゆゆ：1試合でガチャを5回回した"}
 data modify storage oa:ach_info tayayuyu_unlucky set value {name:"たやゆゆに愛される",desc:"たやゆゆ：1試合でハズレの効果を3回引いた"}
 data modify storage oa:ach_info tayayuyu_dqn set value {name:"DQNに屈した",desc:"たやゆゆ：自分のガチャで帽子の効果を引き、その帽子を被った人に倒された"}
+data modify storage oa:ach_info tayayuyu_self set value {name:"お前こそたやゆゆだ",desc:"たやゆゆ：自分のガチャの時限爆弾・大爆発で自分が倒れた"}
 data modify storage oa:ach_info itori_kill set value {name:"いとりの一撃",desc:"いとり：初めてキルした"}
 data modify storage oa:ach_info furoball_blast set value {name:"爆風の洗礼",desc:"ふろっしゅ：ふろボール：爆風を敵に当てた"}
 data modify storage oa:ach_info weapon_all set value {name:"武器博士",desc:"10種すべての固有武器で初めてキルした"}
@@ -55,4 +56,7 @@ data modify storage oa:ach_info fist_kill set value {name:"拳で語る",desc:"�
 data modify storage oa:ach_info greedy30 set value {name:"強欲な探検家",desc:"1試合でチェストを30個開けた"}
 data modify storage oa:ach_info games50 set value {name:"皆勤賞",desc:"通算50試合に参加した"}
 data modify storage oa:ach_info afk set value {name:"一旦離席",desc:"試合中、30秒間動かずに立ち止まった"}
+data modify storage oa:ach_info diamond_all set value {name:"ダイヤモンドでOAを覆って",desc:"ダイヤモンドの防具を全身に着けた"}
+data modify storage oa:ach_info gekokujo set value {name:"下剋上",desc:"前の試合の優勝者を倒した"}
+data modify storage oa:ach_info revenge set value {name:"リベンジ",desc:"前の試合で自分を倒した人を倒した"}
 data modify storage oa:ach_info armor_break set value {name:"服は使い捨てですわ～",desc:"バニラの防具を耐久値0まで使って壊した（固有装備の時間切れは対象外）"}

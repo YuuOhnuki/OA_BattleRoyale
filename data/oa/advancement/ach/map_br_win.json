@@ -1,5 +1,4 @@
 {
-  "parent": "oa:ach/root",
   "criteria": {
     "done": {
       "trigger": "minecraft:impossible"

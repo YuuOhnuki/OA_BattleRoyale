@@ -35,3 +35,5 @@ scoreboard players operation @s br.a_pz = #az br.tmp
 execute if score #amv br.tmp matches 1 run scoreboard players set @s br.a_afk 0
 execute if score #amv br.tmp matches 0 if score #time br.time matches 1200.. run scoreboard players add @s br.a_afk 1
 execute if score @s br.a_afk matches 30.. run function oa:ach/give {id:"afk",name:"一旦離席"}
+# 1.9.294: ダイヤモンドの防具を全身に着けた（バニラの防具。固有装備は対象外）
+execute if items entity @s armor.head minecraft:diamond_helmet if items entity @s armor.chest minecraft:diamond_chestplate if items entity @s armor.legs minecraft:diamond_leggings if items entity @s armor.feet minecraft:diamond_boots run function oa:ach/give {id:"diamond_all",name:"ダイヤモンドでOAを覆って"}

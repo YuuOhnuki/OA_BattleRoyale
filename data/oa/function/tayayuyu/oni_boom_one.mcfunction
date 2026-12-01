@@ -13,5 +13,7 @@ tag @s remove br.spawn_protection
 tag @s remove oa.curse_guard
 effect clear @s minecraft:resistance
 effect clear @s minecraft:absorption
+# 1.9.294: 自分のガチャの時限爆弾で自分が爆発した
+execute if entity @s[tag=oa.g_source] run function oa:ach/give {id:"tayayuyu_self",name:"お前こそたやゆゆだ"}
 execute if entity @a[tag=oa.g_source] unless entity @s[tag=oa.g_source] run return run damage @s 10000 oa:gacha_jackpot by @a[tag=oa.g_source,limit=1]
 damage @s 10000 oa:gacha_jackpot

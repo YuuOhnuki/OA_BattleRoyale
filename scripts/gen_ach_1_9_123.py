@@ -8,11 +8,13 @@ ADV = f"{R}/data/oa/advancement/ach"
 FN = f"{R}/data/oa/function"
 
 # タブ（ルート）は1つだけにする（バニラのタブと順番が混ざらないように、OAを1か所に並べる）。
-TABS = [("root", "OAバトルロワイヤル", "OAバトルロワイヤルの実績", "diamond_sword", "stone")]
+# 1.9.294: タブを3つに分けた（以前は root の1つのタブにカテゴリの枝）。root は削除し、カテゴリがそれぞれタブ（ルート）になる。
+TABS = []
+BG = {"cat_br": "stone", "cat_weapon": "adventure", "cat_map": "husbandry"}
 # カテゴリ：ルートの子で、自動で解除される枝の頭。(id, 表示名, 説明, アイコン)
-CATS = [("cat_br", "バトルロワイヤル", "試合全体の実績（キル・チェスト・勝利）", "diamond_sword"),
-        ("cat_map", "マップ", "マップごとの実績", "filled_map"),
-        ("cat_weapon", "固有武器", "固有武器ごとの実績", "netherite_sword")]
+CATS = [("cat_br", "OA｜バトルロワイヤル", "試合全般の実績（キル・チェスト・勝利・装備）", "diamond_sword"),
+        ("cat_weapon", "OA｜固有武器", "固有武器ごとの実績", "netherite_sword"),
+        ("cat_map", "OA｜マップ", "マップの実績", "filled_map")]
 
 # (id, parent, title, desc, icon, frame, hidden)  既存は None を入れると既存の表示を引き継ぐ。
 E = []
@@ -68,6 +70,7 @@ a("tayayuyu_kill", "cat_weapon", "たやの申し子", "たやゆゆ：初めて
 a("tayayuyu_master", "tayayuyu_kill", "たやゆゆの申し子", "たやゆゆ：1試合でガチャを5回回した", "amethyst_shard", "challenge", False)
 a("tayayuyu_unlucky", "tayayuyu_kill", "たやゆゆに愛される", "たやゆゆ：1試合でハズレの効果を3回引いた", "poisonous_potato", "goal", False)
 a("tayayuyu_dqn", "tayayuyu_kill", "DQNに屈した", "たやゆゆ：自分のガチャで帽子の効果を引き、その帽子を被った人に倒された", "golden_helmet", "goal", False)
+a("tayayuyu_self", "tayayuyu_kill", "お前こそたやゆゆだ", "たやゆゆ：自分のガチャの時限爆弾・大爆発で自分が倒れた", "tnt", "task", True)
 a("itori_kill", "cat_weapon", "いとりの一撃", "いとり：初めてキルした", "blaze_rod", "task", False)
 a("furoball_blast", "cat_weapon")
 a("weapon_all", "cat_weapon", "武器博士", "10種すべての固有武器で初めてキルした", "beacon", "challenge", True)
@@ -83,12 +86,16 @@ a("fist_kill", "first_kill", "拳で語る", "素手でキルした", "leather",
 a("greedy30", "chests20", "強欲な探検家", "1試合でチェストを30個開けた", "ender_chest", "goal", True)
 a("games50", "cat_br", "皆勤賞", "通算50試合に参加した", "clock", "goal", True)
 a("afk", "cat_br", "一旦離席", "試合中、30秒間動かずに立ち止まった", "armor_stand", "task", True)
+# 1.9.294
+a("diamond_all", "cat_br", "ダイヤモンドでOAを覆って", "ダイヤモンドの防具を全身に着けた", "diamond_chestplate", "goal", False)
+a("gekokujo", "cat_br", "下剋上", "前の試合の優勝者を倒した", "golden_helmet", "goal", False)
+a("revenge", "cat_br", "リベンジ", "前の試合で自分を倒した人を倒した", "crossbow", "goal", False)
 a("armor_break", "cat_br", "服は使い捨てですわ～", "バニラの防具を耐久値0まで使って壊した（固有装備の時間切れは対象外）", "iron_chestplate", "task", True)
 
 # 1.9.293: 画面に出ない記録用の進捗（display なし）。一覧・数・解除メッセージには入れない。全部消すときは revoke_all で消す。
 TRACK = ["map_br_win", "map_nether_win", "map_cave_win"]
 # 1.9.293: 削除した実績（ファイルを消す）
-REMOVED = ["games10", "mission1", "mission5", "jumper", "tayayuyu_gacha3",
+REMOVED = ["root", "games10", "mission1", "mission5", "jumper", "tayayuyu_gacha3",
            "map_br_play", "map_nether_play", "map_cave_play"]
 
 def cat_of(id):
@@ -107,8 +114,9 @@ for tid, title, desc, icon, bg in TABS:
         "frame": "task", "show_toast": False, "announce_to_chat": False, "hidden": False},
         "criteria": {"auto": {"trigger": "minecraft:tick"}}})
 for cid, title, desc, icon in CATS:
-    write(cid, {"parent": "oa:ach/root", "display": {"icon": {"id": "minecraft:" + icon}, "title": {"text": title},
-        "description": {"text": desc}, "frame": "goal", "show_toast": False, "announce_to_chat": False, "hidden": False},
+    write(cid, {"display": {"icon": {"id": "minecraft:" + icon}, "title": {"text": title},
+        "background": f"minecraft:gui/advancements/backgrounds/{BG[cid]}",
+        "description": {"text": desc}, "frame": "task", "show_toast": False, "announce_to_chat": False, "hidden": False},
         "criteria": {"auto": {"trigger": "minecraft:tick"}}})
 
 profiles=json.load(open(f"{R}/source/gallery_profiles191.json",encoding="utf-8"))
@@ -134,7 +142,7 @@ for id, parent, title, desc, icon, frame, hidden in E:
     info[id] = (x["title"]["text"], x["description"]["text"], x["hidden"])
 
 for id in TRACK:
-    write(id, {"parent": "oa:ach/root", "criteria": {"done": {"trigger": "minecraft:impossible"}}})
+    write(id, {"criteria": {"done": {"trigger": "minecraft:impossible"}}})
 for id in REMOVED:
     if os.path.exists(f"{ADV}/{id}.json"):
         os.remove(f"{ADV}/{id}.json")
@@ -147,7 +155,7 @@ assert files == known, (files - known, known - files)
 # list（/trigger oa.achv）
 lines = ['tellraw @s {text:"━━ 実績一覧（解除済み ✔）━━",bold:true}']
 for cid, ttl, _, _ in CATS:
-    lines.append(f'tellraw @s {{text:"▼ {ttl}",color:"aqua",bold:true}}')
+    lines.append(f'tellraw @s {{text:"▼ {ttl.replace("OA｜", "")}",color:"aqua",bold:true}}')
     for id, parent, *_ in E:
         if cat_of(id) != cid:
             continue

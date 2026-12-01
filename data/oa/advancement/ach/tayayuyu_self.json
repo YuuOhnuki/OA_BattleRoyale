@@ -1,0 +1,23 @@
+{
+  "parent": "oa:ach/tayayuyu_kill",
+  "display": {
+    "icon": {
+      "id": "minecraft:tnt"
+    },
+    "title": {
+      "text": "お前こそたやゆゆだ"
+    },
+    "description": {
+      "text": "たやゆゆ：自分のガチャの時限爆弾・大爆発で自分が倒れた"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

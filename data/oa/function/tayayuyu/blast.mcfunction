@@ -21,4 +21,6 @@ tag @s remove br.pvp_grace
 tag @s remove oa.curse_guard
 effect clear @s minecraft:resistance
 effect clear @s minecraft:absorption
+# 1.9.294: 自分のガチャの大爆発で倒れる（実行者＝ガチャを使った人）
+function oa:ach/give {id:"tayayuyu_self",name:"お前こそたやゆゆだ"}
 damage @s 10000 oa:gacha_jackpot
