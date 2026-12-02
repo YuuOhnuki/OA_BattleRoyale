@@ -15,7 +15,7 @@ execute if score #mission br.tmp matches 6 run data modify storage oa:br_ui miss
 execute if score #mission br.tmp matches 6 run data modify storage oa:br_ui mission2 set value ""
 execute if score #mission br.tmp matches 7 run data modify storage oa:br_ui mission1 set value "相手に合計♡×10のダメージを"
 execute if score #mission br.tmp matches 7 run data modify storage oa:br_ui mission2 set value "与える"
-execute if score #mission br.tmp matches 8 run data modify storage oa:br_ui mission1 set value "素手（手に何も持たない）で"
+execute if score #mission br.tmp matches 8 run data modify storage oa:br_ui mission1 set value "素手で"
 execute if score #mission br.tmp matches 8 run data modify storage oa:br_ui mission2 set value "1キルする"
 execute if score #mission br.tmp matches 9 run data modify storage oa:br_ui mission1 set value "封印の宝珠を4つ解錠する"
 execute if score #mission br.tmp matches 9 run data modify storage oa:br_ui mission2 set value ""

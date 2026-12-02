@@ -6,7 +6,7 @@ execute if score #mission br.tmp matches 4 run data modify storage oa:br mission
 execute if score #mission br.tmp matches 5 run data modify storage oa:br mission set value {name:"合計500m移動する",hard:0}
 execute if score #mission br.tmp matches 6 run data modify storage oa:br mission set value {name:"鉱石を10個掘る",hard:0}
 execute if score #mission br.tmp matches 7 run data modify storage oa:br mission set value {name:"相手に合計♡×10のダメージを与える",hard:0}
-execute if score #mission br.tmp matches 8 run data modify storage oa:br mission set value {name:"素手（手に何も持たない）で1キルする",hard:1}
+execute if score #mission br.tmp matches 8 run data modify storage oa:br mission set value {name:"素手で1キルする",hard:1}
 execute if score #mission br.tmp matches 9 run data modify storage oa:br mission set value {name:"封印の宝珠を4つ解錠する",hard:1}
 execute if score #mission br.tmp matches 10 run data modify storage oa:br mission set value {name:"チェストを20個開ける",hard:1}
 execute if score #mission br.tmp matches 11 run data modify storage oa:br mission set value {name:"合計1000m移動する",hard:1}

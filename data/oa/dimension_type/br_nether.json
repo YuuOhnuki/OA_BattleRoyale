@@ -45,7 +45,6 @@
     "minecraft:visual/sky_color": "#300808"
   },
   "coordinate_scale": 1.0,
-  "default_clock": "oa:br_nether",
   "has_ceiling": false,
   "has_ender_dragon_fight": false,
   "has_skylight": true,
@@ -59,7 +58,6 @@
     "max_inclusive": 7,
     "min_inclusive": 0
   },
-  "timelines": [
-    "oa:br_nether_day"
-  ]
+  "skybox": "none",
+  "cardinal_light": "nether"
 }

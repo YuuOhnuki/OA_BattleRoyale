@@ -41,7 +41,6 @@
     "minecraft:visual/sky_light_factor": 0.0
   },
   "coordinate_scale": 1.0,
-  "default_clock": "oa:br_end",
   "has_ceiling": false,
   "has_ender_dragon_fight": false,
   "has_skylight": true,
@@ -55,9 +54,5 @@
     "max_inclusive": 7,
     "min_inclusive": 0
   },
-  "timelines": [
-    "oa:br_end_day"
-  ],
-  "skybox": "end",
-  "has_fixed_time": true
+  "skybox": "end"
 }
