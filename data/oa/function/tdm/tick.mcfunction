@@ -1,4 +1,5 @@
 execute unless score #active tdm.sys matches 1 run return 0
+execute as @a[tag=tdm.player,tag=br.alive] run function oa:tdm/armor/keep
 execute if score #warmup tdm.sys matches 1.. run return run function oa:tdm/warmup
 scoreboard players add #time tdm.sys 1
 execute as @a[tag=tdm.player] run function oa:tdm/count_kills
