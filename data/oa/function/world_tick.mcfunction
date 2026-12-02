@@ -42,7 +42,8 @@ function oa:debug/world
 
 execute if score #clock oa.beat matches 5.. run function oa:perf/world_maintenance
 
-execute as @e[distance=0..,type=minecraft:interaction,tag=oa.itori_proxy] at @s run function oa:itori/proxy_tick
+# 1.9.298: いとりの当たり判定の代わり（interaction）は廃止。左クリックはプラグイン（weapon/ItoriClickListener）が itori/attack を呼ぶ。残っている物は消す
+kill @e[distance=0..,type=minecraft:interaction,tag=oa.itori_proxy]
 # 1.9.188: いとりの雷の弾の飛行・当たり判定はプラグイン（weapon/ItoriBoltService）。当たったらプラグインが itori/bolt_hit を呼ぶ
 execute as @e[distance=0..,type=minecraft:marker,tag=oa.itori_sweep] at @s run function oa:itori/sweep_tick
 
