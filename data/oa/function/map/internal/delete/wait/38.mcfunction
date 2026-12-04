@@ -1,11 +1,14 @@
 scoreboard players add #delete_wait oa.map2 1
 scoreboard players set #ready oa.map2 1
-execute unless loaded ~120 ~0 ~-80 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~120 ~0 ~-64 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~120 ~0 ~-48 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~118 ~0 ~-82 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~118 ~0 ~-80 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~118 ~0 ~-64 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~118 ~0 ~-48 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~128 ~0 ~-82 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~128 ~0 ~-80 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~128 ~0 ~-64 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~128 ~0 ~-48 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~144 ~0 ~-82 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~144 ~0 ~-80 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~144 ~0 ~-64 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~144 ~0 ~-48 run scoreboard players set #ready oa.map2 0

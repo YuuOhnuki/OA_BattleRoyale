@@ -4,7 +4,7 @@
 使い方: py -3 scripts/gen_cleanup_tiles.py <repo root>"""
 import sys, json, math, os
 ROOT = sys.argv[1]
-half = json.load(open(os.path.join(ROOT, 'scripts', 'map_size.json'), encoding='utf-8'))['half']
+_cfg = json.load(open(os.path.join(ROOT, 'scripts', 'map_size.json'), encoding='utf-8')); half = _cfg.get('gen_half', _cfg['half'])
 D = f"{ROOT}/data/oa/function/br/cleanup"
 SPAN = 9   # チャンク
 Q = math.ceil((2 * half + 1 + 16) / (SPAN * 16))   # 区画の数（1辺）

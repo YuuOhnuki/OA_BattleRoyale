@@ -1,4 +1,7 @@
+# 生成: scripts/build_map_sky.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~80 ~-40 ~160 ~119 ~-14 ~200 minecraft:air
-fill ~80 ~-13 ~160 ~119 ~13 ~200 minecraft:air
-fill ~80 ~14 ~160 ~119 ~40 ~200 minecraft:air
+fill ~78 ~-36 ~158 ~117 ~-19 ~202 minecraft:air
+fill ~78 ~-18 ~158 ~117 ~-1 ~202 minecraft:air
+fill ~78 ~0 ~158 ~117 ~17 ~202 minecraft:air
+fill ~78 ~18 ~158 ~117 ~35 ~202 minecraft:air
+fill ~78 ~36 ~158 ~117 ~36 ~202 minecraft:air

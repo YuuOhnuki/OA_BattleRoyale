@@ -1,9 +1,9 @@
 {
-  "version": "1.9.305",
-  "plugin": "0.119.0",
-  "resourcepack": "1.9.53",
-  "checks": "check_release.py OK; generator self-checks (all chests/spawns reachable on foot, floor and headroom) for br/nether/cave; plugin build + unit tests; test server: startup without load errors, all 5 maps generated (registered chests/ores match generator output, spawn points registered)",
-  "runtime": "Not run (smoke test only on request)",
-  "unverified": "In-game look and walkability of new maps, match map rendering, lobby map panel preview, beginner hints display; /reload ran out of memory on the 1.5GB test server (startup fine; production has 4GB)",
-  "notes": "All maps 400x400 (half 200); br and nether rebuilt with mapkit/buildkit; cave/sky/end scaled; border 400, zone 283 and phases 200/125/72/40/10, supply ranges scaled, cleanup 9 quads"
+  "version": "1.9.306",
+  "plugin": "0.120.0",
+  "resourcepack": "1.9.54",
+  "checks": "check_release.py OK (incl. new check_blocks.py against 26.3 block registry); generator self-checks OK for all 5 maps (no overlaps, all chests/spawns reachable on foot, bridges, chest adjacency, POI counts); plugin build + unit tests; test server (-Xmx4G): startup and /reload without load errors",
+  "runtime": "Partial: 1st smoke run found invalid block polished_andesite_wall in br tiles (fixed); 2nd run stopped by dev-PC memory pressure at start of br generation",
+  "unverified": "Map generation on test server for all 5 maps, chest registration counts on server, match smoke test, MSPT/TPS and memory, in-game look/walkability, lobby panel look in client, sky bridge collapse with sky_bridges",
+  "notes": "Full renewal of all 5 maps: 405x405 generation, 400 border, no central castle; distributed POIs; nether density >=4x of 1.9.305"
 }

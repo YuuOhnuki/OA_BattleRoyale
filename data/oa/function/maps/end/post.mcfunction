@@ -1,126 +1,38 @@
-# 生成: scripts/build_map_float.py end（直接編集しない）。会場の生成完了後に呼ばれる（開始地点の登録・地点名）
+# 生成: scripts/build_map_end.py（直接編集しない）。生成完了後に呼ばれる（開始地点と地点名の登録）
 data modify storage oa:spawn_points dim set value "oa:br_end"
-data modify storage oa:spawn_points points set value [{x:35.5d,y:82.0d,z:9.5d},{x:25.5d,y:81.0d,z:25.5d},{x:9.5d,y:84.0d,z:35.5d},{x:-9.5d,y:84.0d,z:35.5d},{x:-25.5d,y:81.0d,z:25.5d},{x:-35.5d,y:84.0d,z:9.5d},{x:-35.5d,y:81.0d,z:-9.5d},{x:-25.5d,y:81.0d,z:-25.5d},{x:-9.5d,y:83.0d,z:-35.5d},{x:9.5d,y:82.0d,z:-35.5d},{x:25.5d,y:81.0d,z:-25.5d},{x:35.5d,y:84.0d,z:-9.5d},{x:153.5d,y:81.0d,z:157.5d},{x:143.5d,y:81.0d,z:148.5d},{x:-147.5d,y:81.0d,z:157.5d},{x:-157.5d,y:81.0d,z:148.5d},{x:-147.5d,y:81.0d,z:-143.5d},{x:-157.5d,y:81.0d,z:-152.5d},{x:153.5d,y:81.0d,z:-143.5d},{x:143.5d,y:81.0d,z:-152.5d}]
-execute if score #sv0 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:123.5d,y:81.0d,z:19.5d}
-execute if score #sv0 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:115.5d,y:81.0d,z:14.5d}
-execute if score #sv0 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:110.5d,y:81.0d,z:4.5d}
-execute if score #sv0 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:125.5d,y:81.0d,z:5.5d}
-execute if score #sv0 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:116.5d,y:81.0d,z:1.5d}
-execute if score #sv0 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:117.5d,y:81.0d,z:18.5d}
-execute if score #sv0 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:117.5d,y:81.0d,z:2.5d}
-execute if score #sv0 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:126.5d,y:81.0d,z:13.5d}
-execute if score #sv0 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:112.5d,y:81.0d,z:14.5d}
-execute if score #sv0 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:119.5d,y:81.0d,z:12.5d}
-execute if score #sv0 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:122.5d,y:81.0d,z:0.5d}
-execute if score #sv0 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:133.5d,y:81.0d,z:6.5d}
-execute if score #sv0 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:123.5d,y:81.0d,z:21.5d}
-execute if score #sv0 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:113.5d,y:81.0d,z:13.5d}
-execute if score #sv0 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:129.5d,y:81.0d,z:11.5d}
-execute if score #sv1 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:73.5d,y:81.0d,z:77.5d}
-execute if score #sv1 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:81.5d,y:81.0d,z:93.5d}
-execute if score #sv1 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:72.5d,y:81.0d,z:92.5d}
-execute if score #sv1 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:92.5d,y:81.0d,z:88.5d}
-execute if score #sv1 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:86.5d,y:81.0d,z:81.5d}
-execute if score #sv1 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:84.5d,y:81.0d,z:87.5d}
-execute if score #sv1 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:87.5d,y:81.0d,z:77.5d}
-execute if score #sv1 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:81.5d,y:81.0d,z:94.5d}
-execute if score #sv1 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:94.5d,y:81.0d,z:85.5d}
-execute if score #sv1 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:74.5d,y:81.0d,z:81.5d}
-execute if score #sv1 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:77.5d,y:81.0d,z:91.5d}
-execute if score #sv1 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:80.5d,y:81.0d,z:80.5d}
-execute if score #sv1 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:86.5d,y:81.0d,z:87.5d}
-execute if score #sv1 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:82.5d,y:81.0d,z:95.5d}
-execute if score #sv1 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:93.5d,y:81.0d,z:77.5d}
-execute if score #sv2 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-11.5d,y:81.0d,z:110.5d}
-execute if score #sv2 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:0.5d,y:81.0d,z:125.5d}
-execute if score #sv2 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-13.5d,y:81.0d,z:120.5d}
-execute if score #sv2 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-2.5d,y:81.0d,z:108.5d}
-execute if score #sv2 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:4.5d,y:81.0d,z:105.5d}
-execute if score #sv2 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:4.5d,y:81.0d,z:118.5d}
-execute if score #sv2 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:5.5d,y:81.0d,z:110.5d}
-execute if score #sv2 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-15.5d,y:81.0d,z:119.5d}
-execute if score #sv2 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-5.5d,y:81.0d,z:127.5d}
-execute if score #sv2 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-6.5d,y:81.0d,z:118.5d}
-execute if score #sv2 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-12.5d,y:81.0d,z:121.5d}
-execute if score #sv2 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-8.5d,y:81.0d,z:110.5d}
-execute if score #sv2 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:1.5d,y:81.0d,z:125.5d}
-execute if score #sv2 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:2.5d,y:81.0d,z:108.5d}
-execute if score #sv2 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:5.5d,y:81.0d,z:117.5d}
-execute if score #sv3 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-69.5d,y:81.0d,z:99.5d}
-execute if score #sv3 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-75.5d,y:81.0d,z:74.5d}
-execute if score #sv3 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-68.5d,y:81.0d,z:84.5d}
-execute if score #sv3 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-87.5d,y:81.0d,z:91.5d}
-execute if score #sv3 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-81.5d,y:81.0d,z:97.5d}
-execute if score #sv3 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-71.5d,y:81.0d,z:100.5d}
-execute if score #sv3 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-68.5d,y:81.0d,z:90.5d}
-execute if score #sv3 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-84.5d,y:81.0d,z:107.5d}
-execute if score #sv3 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-76.5d,y:81.0d,z:104.5d}
-execute if score #sv3 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-83.5d,y:81.0d,z:98.5d}
-execute if score #sv3 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-71.5d,y:81.0d,z:89.5d}
-execute if score #sv3 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-85.5d,y:81.0d,z:96.5d}
-execute if score #sv3 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-78.5d,y:81.0d,z:89.5d}
-execute if score #sv3 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-75.5d,y:81.0d,z:78.5d}
-execute if score #sv3 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-73.5d,y:81.0d,z:100.5d}
-execute if score #sv4 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-107.5d,y:81.0d,z:3.5d}
-execute if score #sv4 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-106.5d,y:81.0d,z:-12.5d}
-execute if score #sv4 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-112.5d,y:81.0d,z:-17.5d}
-execute if score #sv4 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-122.5d,y:81.0d,z:-4.5d}
-execute if score #sv4 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-115.5d,y:81.0d,z:3.5d}
-execute if score #sv4 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-121.5d,y:81.0d,z:-13.5d}
-execute if score #sv4 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-112.5d,y:81.0d,z:11.5d}
-execute if score #sv4 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-101.5d,y:81.0d,z:2.5d}
-execute if score #sv4 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-113.5d,y:81.0d,z:-8.5d}
-execute if score #sv4 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-101.5d,y:81.0d,z:-7.5d}
-execute if score #sv4 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-110.5d,y:81.0d,z:-13.5d}
-execute if score #sv4 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-121.5d,y:81.0d,z:-7.5d}
-execute if score #sv4 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-104.5d,y:81.0d,z:-7.5d}
-execute if score #sv4 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-113.5d,y:81.0d,z:12.5d}
-execute if score #sv4 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-110.5d,y:81.0d,z:1.5d}
-execute if score #sv5 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-87.5d,y:81.0d,z:-88.5d}
-execute if score #sv5 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-82.5d,y:81.0d,z:-70.5d}
-execute if score #sv5 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-81.5d,y:81.0d,z:-93.5d}
-execute if score #sv5 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-68.5d,y:81.0d,z:-84.5d}
-execute if score #sv5 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:-76.5d,y:81.0d,z:-63.5d}
-execute if score #sv5 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-77.5d,y:81.0d,z:-61.5d}
-execute if score #sv5 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-80.5d,y:81.0d,z:-95.5d}
-execute if score #sv5 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-89.5d,y:81.0d,z:-74.5d}
-execute if score #sv5 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-81.5d,y:81.0d,z:-71.5d}
-execute if score #sv5 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-87.5d,y:81.0d,z:-91.5d}
-execute if score #sv5 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-73.5d,y:81.0d,z:-66.5d}
-execute if score #sv5 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-74.5d,y:81.0d,z:-74.5d}
-execute if score #sv5 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-82.5d,y:81.0d,z:-68.5d}
-execute if score #sv5 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-80.5d,y:81.0d,z:-93.5d}
-execute if score #sv5 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-76.5d,y:81.0d,z:-84.5d}
-execute if score #sv6 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:0.5d,y:81.0d,z:-123.5d}
-execute if score #sv6 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:12.5d,y:81.0d,z:-115.5d}
-execute if score #sv6 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:1.5d,y:81.0d,z:-101.5d}
-execute if score #sv6 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:0.5d,y:81.0d,z:-109.5d}
-execute if score #sv6 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:17.5d,y:81.0d,z:-111.5d}
-execute if score #sv6 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:10.5d,y:81.0d,z:-114.5d}
-execute if score #sv6 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:1.5d,y:81.0d,z:-105.5d}
-execute if score #sv6 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:16.5d,y:81.0d,z:-111.5d}
-execute if score #sv6 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:-9.5d,y:81.0d,z:-113.5d}
-execute if score #sv6 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:6.5d,y:81.0d,z:-122.5d}
-execute if score #sv6 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:3.5d,y:81.0d,z:-102.5d}
-execute if score #sv6 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:13.5d,y:81.0d,z:-106.5d}
-execute if score #sv6 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-1.5d,y:81.0d,z:-121.5d}
-execute if score #sv6 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:11.5d,y:81.0d,z:-122.5d}
-execute if score #sv6 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:-3.5d,y:81.0d,z:-104.5d}
-execute if score #sv7 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:92.5d,y:81.0d,z:-75.5d}
-execute if score #sv7 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:81.5d,y:81.0d,z:-76.5d}
-execute if score #sv7 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:86.5d,y:81.0d,z:-80.5d}
-execute if score #sv7 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:88.5d,y:81.0d,z:-87.5d}
-execute if score #sv7 oa.map2 matches 0 run data modify storage oa:spawn_points points append value {x:80.5d,y:81.0d,z:-67.5d}
-execute if score #sv7 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:84.5d,y:81.0d,z:-64.5d}
-execute if score #sv7 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:85.5d,y:81.0d,z:-89.5d}
-execute if score #sv7 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:95.5d,y:81.0d,z:-71.5d}
-execute if score #sv7 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:77.5d,y:81.0d,z:-79.5d}
-execute if score #sv7 oa.map2 matches 1 run data modify storage oa:spawn_points points append value {x:82.5d,y:81.0d,z:-75.5d}
-execute if score #sv7 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:82.5d,y:81.0d,z:-65.5d}
-execute if score #sv7 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:89.5d,y:81.0d,z:-69.5d}
-execute if score #sv7 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:88.5d,y:81.0d,z:-81.5d}
-execute if score #sv7 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:79.5d,y:81.0d,z:-80.5d}
-execute if score #sv7 oa.map2 matches 2 run data modify storage oa:spawn_points points append value {x:94.5d,y:81.0d,z:-76.5d}
-function oa:maps/end/layout
-execute store result score #sp_n oa.tmp run data get storage oa:spawn_points points
-tellraw @a[tag=br.admin] [{text:"エンドの会場の開始地点を",color:"green"},{score:{name:"#sp_n",objective:"oa.tmp"},color:"green"},{text:"か所登録しました。",color:"green"}]
+data modify storage oa:spawn_points points set value [{x:-169.5d,y:80.0d,z:136.5d},{x:181.5d,y:84.0d,z:-179.5d},{x:181.5d,y:84.0d,z:176.5d},{x:-144.5d,y:83.0d,z:-184.5d},{x:46.5d,y:85.0d,z:-4.5d},{x:1.5d,y:81.0d,z:181.5d},{x:-119.5d,y:79.0d,z:-19.5d},{x:16.5d,y:82.0d,z:-164.5d},{x:181.5d,y:83.0d,z:36.5d},{x:136.5d,y:82.0d,z:-74.5d},{x:91.5d,y:82.0d,z:106.5d},{x:-64.5d,y:79.0d,z:91.5d},{x:-69.5d,y:85.0d,z:-109.5d},{x:-179.5d,y:81.0d,z:-94.5d},{x:-89.5d,y:82.0d,z:176.5d},{x:-184.5d,y:83.0d,z:41.5d},{x:11.5d,y:83.0d,z:-79.5d},{x:101.5d,y:83.0d,z:-159.5d},{x:-44.5d,y:81.0d,z:11.5d},{x:16.5d,y:84.0d,z:81.5d}]
+data modify storage oa:maps layout.end set value []
+data modify storage oa:maps layout.end append value {x:0,z:0,name:"竜の祭壇"}
+data modify storage oa:maps layout.end append value {x:-124,z:-124,name:"異星の都市"}
+data modify storage oa:maps layout.end append value {x:126,z:-138,name:"結晶の森"}
+data modify storage oa:maps layout.end append value {x:-130,z:120,name:"浮岩の採掘場"}
+data modify storage oa:maps layout.end append value {x:122,z:122,name:"裂け目の研究所"}
+data modify storage oa:maps layout.end append value {x:-10,z:150,name:"虚空の神殿"}
+data modify storage oa:maps layout.end append value {x:150,z:-40,name:"低重力の台地"}
+data modify storage oa:maps layout.end append value {x:-150,z:30,name:"観測ドーム"}
+data modify storage oa:maps layout.end append value {x:40,z:-160,name:"転送ステーション"}
+data modify storage oa:maps layout.end append value {x:-60,z:40,name:"コーラスの林"}
+data modify storage oa:maps layout.end append value {x:70,z:60,name:"廃墟の居住区"}
+data modify storage oa:maps layout.end append value {x:-170,z:-40,name:"発電塔"}
+data modify storage oa:maps layout.end append value {x:150,z:40,name:"黒曜石の広場"}
+data modify storage oa:maps layout.end append value {x:-30,z:-150,name:"紫の台地"}
+data modify storage oa:maps layout.end append value {x:-80,z:145,name:"見張り所"}
+data modify storage oa:maps layout.end append value {x:175,z:83,name:"祠"}
+data modify storage oa:maps layout.end append value {x:24,z:-60,name:"物置"}
+data modify storage oa:maps layout.end append value {x:141,z:79,name:"休憩所"}
+data modify storage oa:maps layout.end append value {x:-123,z:12,name:"中継所"}
+data modify storage oa:maps layout.end append value {x:-66,z:104,name:"見張り所"}
+data modify storage oa:maps layout.end append value {x:105,z:171,name:"補給所"}
+data modify storage oa:maps layout.end append value {x:-60,z:-158,name:"小さな祭壇"}
+data modify storage oa:maps layout.end append value {x:-32,z:-55,name:"観測台"}
+data modify storage oa:maps layout.end append value {x:112,z:34,name:"倉庫"}
+data modify storage oa:maps layout.end append value {x:-8,z:-129,name:"番小屋"}
+data modify storage oa:maps layout.end append value {x:-176,z:-162,name:"避難所"}
+data modify storage oa:maps layout.end append value {x:25,z:-100,name:"見張り所"}
+data modify storage oa:maps layout.end append value {x:160,z:-76,name:"祠"}
+data modify storage oa:maps layout.end append value {x:137,z:-2,name:"物置"}
+data modify storage oa:maps layout.end append value {x:68,z:-41,name:"中継所"}
+data modify storage oa:maps layout.end append value {x:-22,z:113,name:"研究小屋"}
+data modify storage oa:maps layout.end append value {x:-108,z:-60,name:"旗の丘"}
+data modify storage oa:maps spikes.end set value [{x:22,y:100,z:9},{x:9,y:108,z:22},{x:-9,y:104,z:22},{x:-22,y:112,z:9},{x:-22,y:102,z:-9},{x:-9,y:110,z:-22},{x:9,y:106,z:-22},{x:22,y:114,z:-9},{x:-36,y:95,z:132},{x:16,y:97,z:132},{x:-36,y:99,z:170},{x:16,y:101,z:170},{x:140,y:98,z:34},{x:160,y:102,z:34},{x:150,y:106,z:50}]
+tellraw @a[tag=br.admin] {text:"エンドの開始地点を20か所登録しました。",color:"green"}

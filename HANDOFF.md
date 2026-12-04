@@ -1,4 +1,25 @@
-# 引き継ぎメモ（1.9.305 時点）
+# 引き継ぎメモ（1.9.306 時点）
+
+## 1.9.306
+
+- **全マップ完全リニューアル**：5マップとも中央の城・壁をやめ、地点を全体に散らした（大4〜6・中6〜10・小15〜25以上）。生成範囲 405×405（-202〜202）、ボーダー 400×400。作業の記録は `docs/map-renewal-progress.md`。
+  - 地上 Green Valley `build_map_br.py`／ネザー Infernal Industry `build_map_nether.py`（1.9.305 比で建物・遮蔽物とも4倍以上。基準は `work/renewal/baseline_nether.py`）／地下 Deep Civilization `build_map_cave.py`／天空島 Cloud Frontier `build_map_sky.py`（固定配置）／エンド Fractured Dimension `build_map_end.py`（新規。`build_map_float.py` は削除）。
+  - 共通の部品：`citykit.py`（建物・敷地・橋・チェスト・開始地点・検査）、`mapbase.py`（地形・道・遮蔽物・書き出し `export`）、`mapkit.py`（区画・到達の検査）。検査に失敗したら終了コード1で区画を書かない。結果 `work/renewal/check_<key>.json`、失敗時は `fail_<key>.npz`（`work/renewal/reach_map.py` で届かない所を描ける）。
+  - 天空島は島の抽選をやめた（`maps/sky/roll`・`layout` は何もしない関数、`maps/sky/isles/`・`structure/sky/` を削除）。橋の一覧を post が `oa:maps sky_bridges` に書き、プラグイン0.120.0 の島の崩落が読む。
+  - エンドの黒曜石の柱の頂上は post が `oa:maps spikes.end` に書く（塔の砲撃）。`maps/end/roll`・`layout` は何もしない関数。
+  - 地下の開始地点は、途中参加・選び直し（`spawn_cave_try`：`under 76`、絶対 y45〜78）と同じ範囲に入るよう選ぶ。終盤演出のランプ・柱（中心・絶対 y51）の位置は以前と同じ。
+  - ロビーの地図パネルは `scripts/render_lobby_panels.py` で生成結果から描く（リソースパック1.9.54）。
+  - マップ名の定義（`map/internal/defs`）の地上を「地上（城塞と城下町）」→「地上」。
+- 作業中に踏んだもの（生成スクリプト）：
+  - `mapkit.passable` が階段（`*_stairs`）を通れる扱いにしていた → 通れない扱いに直した。橋の着地点の検査だけは、着地点の上が階段でもよいとする。
+  - 橋（`bridge_plan`）は、通り道のマスが敷地として予約済み（claimed）だと架からない。空・水・裂け目は橋を架ける間だけ予約を外す。
+  - `kit.put` は lock を尊重する。橋が貫く可能性のある飾り（飛行船の舷側など）は `lock=False` で置く。
+  - `building()` の階段は幅 ≥ 階の高さ+5 が必要。`roof_access` は平らな屋根（flat／terrace）だけ。
+  - 敷地のまわりの余白（reserve の margin）に街灯・柱を置くと、隣の建物が建たない。
+  - 水を掘ったら、水の上に残った元の床のブロックも消す。
+  - **26.3 に `polished_andesite_wall` はない**（`andesite_wall` はある）。道の街灯の既定値に使っていて、地上の区画関数 164 か所が関数ごと読み込みに失敗していた（自動テストの起動ログで発見）。`tools/check_blocks.py`（26.3 のブロック一覧 `tools/blocks_26_3.json` と、setblock・fill のブロック名・プロパティ・値を照合）を足し、`check_release.py` から呼ぶ。
+- 反映：データパックとプラグインを同時に（`/oaplugin update apply`）。**5つの会場すべての再生成が必要**（`/function oa:map/rebuild`・`rebuild_nether` などか管理メニュー。手作業の会場の編集は上書きされる）。ロビー更新 `oa.admin 14` は不要。リソースパック1.9.54（地図パネル）はプラグインが配る。
+
 
 ## 1.9.305
 

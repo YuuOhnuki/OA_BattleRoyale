@@ -1,11 +1,36 @@
-# 生成: scripts/build_map_cave.py（直接編集しない）。洞窟会場の生成完了後に呼ばれる（開始地点の登録）
+# 生成: scripts/build_map_cave.py（直接編集しない）。生成完了後に呼ばれる（開始地点と地点名の登録）
 data modify storage oa:spawn_points dim set value "oa:br_cave"
-data modify storage oa:spawn_points points set value [{x:31.5d,y:51.0d,z:80.5d},{x:156.5d,y:53.0d,z:56.5d},{x:95.5d,y:52.0d,z:-36.5d},{x:-17.5d,y:50.0d,z:-74.5d},{x:50.5d,y:52.0d,z:45.5d},{x:116.5d,y:54.0d,z:48.5d},{x:-158.5d,y:50.0d,z:49.5d},{x:-158.5d,y:51.0d,z:-35.5d},{x:91.5d,y:51.0d,z:137.5d},{x:92.5d,y:54.0d,z:49.5d},{x:-121.5d,y:50.0d,z:14.5d},{x:-66.5d,y:47.0d,z:-108.5d},{x:77.5d,y:51.0d,z:-125.5d},{x:160.5d,y:51.0d,z:-45.5d},{x:80.5d,y:52.0d,z:119.5d},{x:74.5d,y:52.0d,z:-27.5d},{x:-96.5d,y:50.0d,z:40.5d},{x:154.5d,y:52.0d,z:5.5d},{x:97.5d,y:51.0d,z:117.5d},{x:-16.5d,y:49.0d,z:80.5d},{x:134.5d,y:54.0d,z:10.5d},{x:106.5d,y:53.0d,z:-23.5d},{x:-58.5d,y:47.0d,z:-79.5d},{x:69.5d,y:51.0d,z:-101.5d},{x:117.5d,y:51.0d,z:-99.5d},{x:-75.5d,y:49.0d,z:-68.5d},{x:77.5d,y:51.0d,z:7.5d},{x:-37.5d,y:50.0d,z:-166.5d},{x:-2.5d,y:49.0d,z:-165.5d},{x:-75.5d,y:52.0d,z:32.5d},{x:94.5d,y:51.0d,z:-83.5d},{x:-55.5d,y:52.0d,z:137.5d},{x:120.5d,y:54.0d,z:22.5d},{x:139.5d,y:54.0d,z:46.5d},{x:18.5d,y:51.0d,z:92.5d},{x:-52.5d,y:49.0d,z:-54.5d},{x:-138.5d,y:50.0d,z:17.5d},{x:-117.5d,y:52.0d,z:102.5d},{x:-73.5d,y:47.0d,z:-91.5d},{x:-92.5d,y:51.0d,z:-34.5d}]
+data modify storage oa:spawn_points points set value [{x:-176.5d,y:51.0d,z:-100.5d},{x:160.5d,y:50.0d,z:172.5d},{x:144.5d,y:54.0d,z:-160.5d},{x:-128.5d,y:50.0d,z:176.5d},{x:40.5d,y:51.0d,z:8.5d},{x:-24.5d,y:53.0d,z:-164.5d},{x:184.5d,y:54.0d,z:24.5d},{x:16.5d,y:53.0d,z:184.5d},{x:-180.5d,y:52.0d,z:44.5d},{x:-60.5d,y:50.0d,z:64.5d},{x:-72.5d,y:51.0d,z:-60.5d},{x:92.5d,y:51.0d,z:96.5d},{x:92.5d,y:54.0d,z:-76.5d},{x:-116.5d,y:63.0d,z:-168.5d},{x:8.5d,y:52.0d,z:-84.5d},{x:56.5d,y:54.0d,z:-156.5d},{x:-144.5d,y:52.0d,z:-24.5d},{x:-184.5d,y:49.0d,z:124.5d},{x:-56.5d,y:50.0d,z:140.5d},{x:116.5d,y:52.0d,z:-4.5d}]
 data modify storage oa:maps layout.cave set value []
-data modify storage oa:maps layout.cave append value {x:120,z:39,name:"紫水晶の晶洞"}
-data modify storage oa:maps layout.cave append value {x:0,z:129,name:"繁茂した洞窟"}
-data modify storage oa:maps layout.cave append value {x:-123,z:40,name:"鍾乳洞と地底湖"}
-data modify storage oa:maps layout.cave append value {x:-76,z:-104,name:"廃坑とディープダーク"}
-data modify storage oa:maps layout.cave append value {x:76,z:-104,name:"古代都市"}
-data modify storage oa:maps layout.cave append value {x:0,z:0,name:"地下神殿"}
-tellraw @a[tag=br.admin] {text:"洞窟会場の開始地点を40か所登録しました。",color:"green"}
+data modify storage oa:maps layout.cave append value {x:0,z:0,name:"地底の大広場"}
+data modify storage oa:maps layout.cave append value {x:-112,z:-98,name:"地底都市"}
+data modify storage oa:maps layout.cave append value {x:-112,z:-154,name:"都市の上の段"}
+data modify storage oa:maps layout.cave append value {x:118,z:-118,name:"紫水晶の晶洞"}
+data modify storage oa:maps layout.cave append value {x:145,z:30,name:"廃坑"}
+data modify storage oa:maps layout.cave append value {x:155,z:30,name:"下の坑道"}
+data modify storage oa:maps layout.cave append value {x:98,z:136,name:"地底湖"}
+data modify storage oa:maps layout.cave append value {x:-118,z:118,name:"古代遺跡"}
+data modify storage oa:maps layout.cave append value {x:-110,z:124,name:"古代の神殿"}
+data modify storage oa:maps layout.cave append value {x:4,z:160,name:"繁茂した洞窟"}
+data modify storage oa:maps layout.cave append value {x:-160,z:16,name:"鍾乳洞"}
+data modify storage oa:maps layout.cave append value {x:6,z:-152,name:"地底鉄道の駅"}
+data modify storage oa:maps layout.cave append value {x:-87,z:12,name:"野営地"}
+data modify storage oa:maps layout.cave append value {x:-13,z:84,name:"倉庫"}
+data modify storage oa:maps layout.cave append value {x:73,z:24,name:"祠"}
+data modify storage oa:maps layout.cave append value {x:10,z:-56,name:"見張り小屋"}
+data modify storage oa:maps layout.cave append value {x:9,z:-105,name:"物置"}
+data modify storage oa:maps layout.cave append value {x:-56,z:-7,name:"休憩所"}
+data modify storage oa:maps layout.cave append value {x:58,z:61,name:"採掘場"}
+data modify storage oa:maps layout.cave append value {x:-53,z:35,name:"避難所"}
+data modify storage oa:maps layout.cave append value {x:-163,z:-95,name:"市場の井戸"}
+data modify storage oa:maps layout.cave append value {x:-154,z:-76,name:"都市の見張り台"}
+data modify storage oa:maps layout.cave append value {x:114,z:31,name:"坑道の見張り台"}
+data modify storage oa:maps layout.cave append value {x:99,z:178,name:"釣り場の井戸"}
+data modify storage oa:maps layout.cave append value {x:-131,z:87,name:"遺跡の祠"}
+data modify storage oa:maps layout.cave append value {x:133,z:-152,name:"晶洞の祠"}
+data modify storage oa:maps layout.cave append value {x:-156,z:-4,name:"鍾乳洞の見張り台"}
+data modify storage oa:maps layout.cave append value {x:1,z:138,name:"村の井戸"}
+data modify storage oa:maps layout.cave append value {x:2,z:-168,name:"駅の見張り台"}
+data modify storage oa:maps layout.cave append value {x:-127,z:98,name:"遺跡の見張り台"}
+data modify storage oa:maps layout.cave append value {x:126,z:6,name:"坑夫の井戸"}
+tellraw @a[tag=br.admin] {text:"地下会場の開始地点を20か所登録しました。",color:"green"}

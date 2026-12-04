@@ -1,1488 +1,1306 @@
 # 生成: scripts/build_map_br.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~160 ~-24 ~-200 ~200 ~-6 ~-161 minecraft:air
-fill ~160 ~-5 ~-200 ~200 ~13 ~-161 minecraft:air
-fill ~160 ~14 ~-200 ~200 ~32 ~-161 minecraft:air
-fill ~160 ~33 ~-200 ~200 ~48 ~-161 minecraft:air
-fill ~160 ~-24 ~-200 ~200 ~-12 ~-161 minecraft:deepslate
-fill ~160 ~-11 ~-200 ~200 ~5 ~-161 minecraft:stone
-fill ~160 ~6 ~-200 ~200 ~9 ~-185 minecraft:stone
-fill ~160 ~6 ~-184 ~183 ~10 ~-184 minecraft:stone
-fill ~185 ~6 ~-184 ~200 ~10 ~-184 minecraft:stone
-fill ~184 ~6 ~-184 ~184 ~8 ~-184 minecraft:dirt
-fill ~160 ~6 ~-183 ~200 ~10 ~-161 minecraft:stone
-setblock ~184 ~9 ~-184 minecraft:grass_block
-fill ~160 ~10 ~-200 ~200 ~11 ~-186 minecraft:stone
-setblock ~185 ~10 ~-185 minecraft:andesite
-fill ~186 ~10 ~-185 ~200 ~10 ~-185 minecraft:stone
-fill ~160 ~10 ~-185 ~184 ~11 ~-185 minecraft:stone
-setblock ~186 ~11 ~-185 minecraft:andesite
-fill ~187 ~11 ~-185 ~200 ~12 ~-185 minecraft:stone
-fill ~160 ~11 ~-184 ~182 ~11 ~-184 minecraft:stone
-fill ~160 ~11 ~-183 ~183 ~11 ~-183 minecraft:stone
-fill ~186 ~11 ~-184 ~200 ~11 ~-182 minecraft:stone
-fill ~185 ~11 ~-183 ~185 ~11 ~-182 minecraft:andesite
-setblock ~183 ~11 ~-182 minecraft:andesite
-fill ~160 ~11 ~-182 ~182 ~11 ~-182 minecraft:stone
-setblock ~184 ~11 ~-182 minecraft:oak_log[axis=x]
-fill ~160 ~11 ~-181 ~200 ~11 ~-181 minecraft:stone
-setblock ~184 ~11 ~-180 minecraft:andesite
-fill ~160 ~11 ~-180 ~183 ~12 ~-180 minecraft:stone
-fill ~185 ~11 ~-180 ~200 ~11 ~-180 minecraft:stone
-fill ~160 ~11 ~-179 ~200 ~12 ~-161 minecraft:stone
-fill ~160 ~12 ~-200 ~200 ~12 ~-190 minecraft:stone
-setblock ~189 ~12 ~-189 minecraft:mossy_cobblestone
-fill ~160 ~12 ~-189 ~188 ~12 ~-189 minecraft:stone
-fill ~190 ~12 ~-189 ~200 ~12 ~-189 minecraft:stone
-setblock ~187 ~12 ~-188 minecraft:mossy_cobblestone
-fill ~160 ~12 ~-188 ~186 ~13 ~-188 minecraft:stone
-fill ~160 ~12 ~-187 ~184 ~12 ~-187 minecraft:stone
-fill ~185 ~12 ~-187 ~186 ~12 ~-187 minecraft:mossy_cobblestone
-fill ~188 ~12 ~-188 ~200 ~12 ~-186 minecraft:stone
-setblock ~183 ~12 ~-186 minecraft:andesite
-fill ~160 ~12 ~-186 ~182 ~12 ~-186 minecraft:stone
-setblock ~187 ~12 ~-186 minecraft:mossy_cobblestone
-setblock ~184 ~12 ~-186 minecraft:stone
-setblock ~182 ~12 ~-185 minecraft:andesite
-fill ~160 ~12 ~-185 ~181 ~12 ~-185 minecraft:stone
-fill ~160 ~12 ~-184 ~180 ~12 ~-184 minecraft:stone
-setblock ~187 ~12 ~-184 minecraft:mossy_cobblestone
-fill ~188 ~12 ~-184 ~200 ~12 ~-184 minecraft:stone
-setblock ~186 ~12 ~-184 minecraft:stone
-fill ~160 ~12 ~-183 ~181 ~12 ~-183 minecraft:stone
-fill ~186 ~12 ~-183 ~200 ~12 ~-182 minecraft:stone
-setblock ~184 ~12 ~-182 minecraft:moss_carpet
-setblock ~183 ~12 ~-182 minecraft:oak_log[axis=x]
-setblock ~185 ~12 ~-182 minecraft:oak_log[axis=x]
-fill ~160 ~12 ~-182 ~182 ~12 ~-181 minecraft:stone
-setblock ~183 ~12 ~-181 minecraft:andesite
-fill ~185 ~12 ~-181 ~200 ~12 ~-180 minecraft:stone
-fill ~160 ~13 ~-200 ~200 ~13 ~-192 minecraft:stone
-setblock ~191 ~13 ~-191 minecraft:mossy_cobblestone
-fill ~192 ~13 ~-191 ~200 ~13 ~-191 minecraft:stone
-fill ~160 ~13 ~-191 ~190 ~13 ~-191 minecraft:stone
-fill ~160 ~13 ~-190 ~188 ~13 ~-190 minecraft:stone
-fill ~189 ~13 ~-190 ~190 ~13 ~-190 minecraft:mossy_cobblestone
-fill ~191 ~13 ~-190 ~200 ~13 ~-189 minecraft:stone
-setblock ~188 ~13 ~-189 minecraft:mossy_cobblestone
-fill ~160 ~13 ~-189 ~187 ~13 ~-189 minecraft:stone
-setblock ~190 ~13 ~-189 minecraft:mossy_cobblestone
-fill ~189 ~13 ~-188 ~189 ~13 ~-187 minecraft:mossy_cobblestone
-fill ~190 ~13 ~-188 ~200 ~13 ~-187 minecraft:stone
-fill ~160 ~13 ~-187 ~182 ~13 ~-187 minecraft:stone
-fill ~183 ~13 ~-187 ~184 ~13 ~-187 minecraft:mossy_cobblestone
-fill ~160 ~13 ~-186 ~180 ~13 ~-186 minecraft:stone
-setblock ~188 ~13 ~-186 minecraft:mossy_cobblestone
-fill ~181 ~13 ~-186 ~182 ~13 ~-186 minecraft:andesite
-fill ~189 ~13 ~-186 ~200 ~13 ~-186 minecraft:stone
-setblock ~182 ~13 ~-185 minecraft:chest[facing=east,type=single,waterlogged=false]
-fill ~160 ~13 ~-185 ~179 ~13 ~-185 minecraft:stone
-setblock ~180 ~13 ~-185 minecraft:andesite
-setblock ~183 ~13 ~-185 minecraft:barrel[facing=up]
-fill ~188 ~13 ~-185 ~200 ~13 ~-184 minecraft:stone
-fill ~160 ~13 ~-184 ~178 ~13 ~-183 minecraft:stone
-setblock ~179 ~13 ~-183 minecraft:andesite
-fill ~187 ~13 ~-183 ~200 ~13 ~-183 minecraft:stone
-fill ~188 ~13 ~-182 ~200 ~13 ~-182 minecraft:stone
-fill ~160 ~13 ~-182 ~179 ~13 ~-182 minecraft:stone
-setblock ~180 ~13 ~-182 minecraft:andesite
-setblock ~186 ~13 ~-182 minecraft:oak_log[axis=x]
-setblock ~187 ~13 ~-182 minecraft:mossy_cobblestone
-setblock ~186 ~13 ~-181 minecraft:andesite
-fill ~187 ~13 ~-181 ~200 ~13 ~-181 minecraft:stone
-fill ~160 ~13 ~-181 ~181 ~13 ~-181 minecraft:stone
-fill ~160 ~13 ~-180 ~182 ~13 ~-180 minecraft:stone
-fill ~186 ~13 ~-180 ~200 ~13 ~-179 minecraft:stone
-setblock ~185 ~13 ~-179 minecraft:andesite
-fill ~160 ~13 ~-179 ~183 ~13 ~-177 minecraft:stone
-fill ~185 ~13 ~-178 ~200 ~13 ~-177 minecraft:stone
-setblock ~184 ~13 ~-177 minecraft:andesite
-fill ~160 ~13 ~-176 ~200 ~13 ~-163 minecraft:stone
-setblock ~184 ~13 ~-162 minecraft:andesite
-fill ~160 ~13 ~-162 ~183 ~13 ~-162 minecraft:stone
-fill ~185 ~13 ~-162 ~200 ~13 ~-162 minecraft:stone
-fill ~160 ~13 ~-161 ~200 ~13 ~-161 minecraft:stone
-fill ~160 ~14 ~-200 ~200 ~14 ~-193 minecraft:stone
-setblock ~191 ~14 ~-192 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-192 ~190 ~14 ~-192 minecraft:stone
-fill ~160 ~14 ~-191 ~188 ~14 ~-191 minecraft:stone
-fill ~189 ~14 ~-191 ~190 ~14 ~-191 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-190 ~186 ~14 ~-190 minecraft:stone
-fill ~187 ~14 ~-190 ~188 ~14 ~-190 minecraft:mossy_cobblestone
-fill ~192 ~14 ~-192 ~200 ~14 ~-189 minecraft:stone
-fill ~191 ~14 ~-190 ~191 ~14 ~-189 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-189 ~185 ~14 ~-189 minecraft:stone
-setblock ~186 ~14 ~-189 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-188 ~182 ~14 ~-188 minecraft:stone
-setblock ~183 ~14 ~-188 minecraft:mossy_cobblestone
-setblock ~184 ~14 ~-188 minecraft:stone
-fill ~190 ~14 ~-188 ~190 ~14 ~-187 minecraft:mossy_cobblestone
-setblock ~181 ~14 ~-187 minecraft:mossy_cobblestone
-setblock ~182 ~14 ~-187 minecraft:stone
-fill ~191 ~14 ~-188 ~200 ~14 ~-186 minecraft:stone
-fill ~160 ~14 ~-187 ~180 ~14 ~-186 minecraft:stone
-fill ~189 ~14 ~-186 ~190 ~14 ~-186 minecraft:mossy_cobblestone
-setblock ~189 ~14 ~-185 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-185 ~178 ~14 ~-185 minecraft:stone
-fill ~190 ~14 ~-185 ~200 ~14 ~-185 minecraft:stone
-fill ~174 ~14 ~-184 ~175 ~14 ~-184 minecraft:andesite
-fill ~189 ~14 ~-184 ~200 ~14 ~-184 minecraft:stone
-fill ~160 ~14 ~-184 ~173 ~14 ~-184 minecraft:stone
-setblock ~176 ~14 ~-184 minecraft:stone
-fill ~160 ~14 ~-183 ~177 ~14 ~-183 minecraft:stone
-fill ~160 ~14 ~-182 ~178 ~14 ~-182 minecraft:stone
-setblock ~187 ~14 ~-182 minecraft:oak_log[axis=x]
-fill ~160 ~14 ~-181 ~179 ~14 ~-181 minecraft:stone
-fill ~188 ~14 ~-183 ~200 ~14 ~-180 minecraft:stone
-fill ~187 ~14 ~-181 ~187 ~14 ~-180 minecraft:mossy_cobblestone
-fill ~160 ~14 ~-180 ~180 ~14 ~-180 minecraft:stone
-setblock ~181 ~14 ~-179 minecraft:stone
-setblock ~186 ~14 ~-179 minecraft:andesite
-fill ~160 ~14 ~-179 ~179 ~14 ~-179 minecraft:stone
-setblock ~180 ~14 ~-179 minecraft:andesite
-fill ~187 ~14 ~-179 ~200 ~14 ~-179 minecraft:stone
-setblock ~182 ~14 ~-178 minecraft:stone
-fill ~160 ~14 ~-178 ~180 ~15 ~-178 minecraft:stone
-fill ~186 ~14 ~-178 ~200 ~14 ~-178 minecraft:stone
-setblock ~181 ~14 ~-178 minecraft:andesite
-fill ~160 ~14 ~-177 ~183 ~14 ~-174 minecraft:stone
-fill ~185 ~14 ~-177 ~200 ~14 ~-174 minecraft:stone
-fill ~184 ~14 ~-175 ~184 ~14 ~-174 minecraft:andesite
-fill ~160 ~14 ~-173 ~200 ~14 ~-166 minecraft:stone
-setblock ~184 ~14 ~-165 minecraft:andesite
-fill ~160 ~14 ~-165 ~183 ~14 ~-165 minecraft:stone
-fill ~160 ~14 ~-164 ~182 ~15 ~-164 minecraft:stone
-fill ~183 ~14 ~-164 ~184 ~14 ~-164 minecraft:andesite
-setblock ~184 ~14 ~-163 minecraft:andesite
-fill ~160 ~14 ~-163 ~183 ~14 ~-163 minecraft:stone
-fill ~160 ~14 ~-162 ~181 ~15 ~-162 minecraft:stone
-fill ~182 ~14 ~-162 ~183 ~14 ~-162 minecraft:andesite
-fill ~185 ~14 ~-165 ~200 ~14 ~-161 minecraft:stone
-fill ~160 ~14 ~-161 ~182 ~14 ~-161 minecraft:stone
-setblock ~183 ~14 ~-161 minecraft:andesite
-fill ~160 ~15 ~-200 ~200 ~15 ~-194 minecraft:stone
-fill ~191 ~15 ~-193 ~193 ~15 ~-193 minecraft:mossy_cobblestone
-fill ~194 ~15 ~-193 ~200 ~15 ~-193 minecraft:stone
-fill ~160 ~15 ~-193 ~190 ~15 ~-193 minecraft:stone
-fill ~160 ~15 ~-192 ~189 ~15 ~-192 minecraft:stone
-setblock ~190 ~15 ~-192 minecraft:mossy_cobblestone
-fill ~193 ~15 ~-192 ~200 ~15 ~-191 minecraft:stone
-fill ~160 ~15 ~-191 ~186 ~16 ~-191 minecraft:stone
-fill ~187 ~15 ~-191 ~188 ~15 ~-191 minecraft:mossy_cobblestone
-fill ~160 ~15 ~-190 ~184 ~15 ~-190 minecraft:stone
-fill ~185 ~15 ~-190 ~186 ~15 ~-190 minecraft:mossy_cobblestone
-fill ~192 ~15 ~-190 ~200 ~15 ~-189 minecraft:stone
-fill ~160 ~15 ~-189 ~182 ~15 ~-189 minecraft:stone
-setblock ~184 ~15 ~-189 minecraft:stone
-setblock ~183 ~15 ~-189 minecraft:mossy_cobblestone
-fill ~191 ~15 ~-188 ~200 ~15 ~-188 minecraft:stone
-setblock ~182 ~15 ~-188 minecraft:mossy_cobblestone
-fill ~160 ~15 ~-188 ~181 ~15 ~-188 minecraft:stone
-fill ~160 ~15 ~-187 ~178 ~15 ~-187 minecraft:stone
-setblock ~179 ~15 ~-187 minecraft:mossy_cobblestone
-setblock ~180 ~15 ~-187 minecraft:stone
-fill ~192 ~15 ~-187 ~200 ~15 ~-186 minecraft:stone
-fill ~191 ~15 ~-187 ~191 ~15 ~-186 minecraft:mossy_cobblestone
-fill ~177 ~15 ~-186 ~178 ~15 ~-186 minecraft:andesite
-fill ~160 ~15 ~-186 ~176 ~15 ~-186 minecraft:stone
-fill ~160 ~15 ~-185 ~174 ~15 ~-185 minecraft:stone
-setblock ~176 ~15 ~-185 minecraft:stone
-setblock ~175 ~15 ~-185 minecraft:andesite
-fill ~191 ~15 ~-185 ~200 ~15 ~-184 minecraft:stone
-fill ~190 ~15 ~-185 ~190 ~15 ~-184 minecraft:mossy_cobblestone
-fill ~168 ~15 ~-184 ~173 ~15 ~-184 minecraft:stone
-fill ~163 ~15 ~-184 ~165 ~15 ~-184 minecraft:andesite
-setblock ~167 ~15 ~-184 minecraft:andesite
-fill ~161 ~15 ~-184 ~162 ~15 ~-184 minecraft:stone
-setblock ~166 ~15 ~-184 minecraft:stone
-fill ~163 ~15 ~-183 ~164 ~15 ~-183 minecraft:stone
-fill ~166 ~15 ~-183 ~173 ~15 ~-183 minecraft:stone
-setblock ~175 ~15 ~-183 minecraft:stone
-setblock ~174 ~15 ~-183 minecraft:andesite
-fill ~160 ~15 ~-183 ~161 ~15 ~-183 minecraft:stone
-setblock ~165 ~15 ~-183 minecraft:andesite
-setblock ~162 ~15 ~-183 minecraft:andesite
-fill ~190 ~15 ~-183 ~200 ~15 ~-182 minecraft:stone
-fill ~189 ~15 ~-183 ~189 ~15 ~-182 minecraft:mossy_cobblestone
-fill ~160 ~15 ~-182 ~174 ~15 ~-182 minecraft:stone
-setblock ~176 ~15 ~-182 minecraft:stone
-setblock ~175 ~15 ~-182 minecraft:andesite
-fill ~160 ~15 ~-181 ~177 ~15 ~-181 minecraft:stone
-fill ~188 ~15 ~-181 ~200 ~15 ~-181 minecraft:stone
-fill ~189 ~15 ~-180 ~200 ~15 ~-180 minecraft:stone
-setblock ~188 ~15 ~-180 minecraft:mossy_cobblestone
-fill ~160 ~15 ~-180 ~179 ~15 ~-179 minecraft:stone
-fill ~187 ~15 ~-179 ~200 ~15 ~-177 minecraft:stone
-setblock ~186 ~15 ~-177 minecraft:andesite
-fill ~160 ~15 ~-177 ~181 ~15 ~-177 minecraft:stone
-fill ~186 ~15 ~-176 ~200 ~15 ~-176 minecraft:stone
-fill ~160 ~15 ~-176 ~182 ~15 ~-175 minecraft:stone
-fill ~185 ~15 ~-175 ~200 ~15 ~-172 minecraft:stone
-fill ~160 ~15 ~-174 ~183 ~15 ~-172 minecraft:stone
-fill ~160 ~15 ~-171 ~200 ~15 ~-168 minecraft:stone
-fill ~160 ~15 ~-167 ~183 ~15 ~-167 minecraft:stone
-fill ~185 ~15 ~-167 ~200 ~15 ~-167 minecraft:stone
-setblock ~185 ~15 ~-166 minecraft:andesite
-fill ~186 ~15 ~-166 ~200 ~15 ~-166 minecraft:stone
-fill ~182 ~15 ~-166 ~182 ~15 ~-165 minecraft:andesite
-fill ~160 ~15 ~-166 ~181 ~15 ~-165 minecraft:stone
-fill ~183 ~15 ~-166 ~183 ~15 ~-165 minecraft:stone
-fill ~185 ~15 ~-165 ~200 ~15 ~-163 minecraft:stone
-setblock ~180 ~15 ~-163 minecraft:andesite
-fill ~181 ~15 ~-163 ~182 ~15 ~-163 minecraft:stone
-fill ~160 ~15 ~-163 ~179 ~16 ~-163 minecraft:stone
-fill ~186 ~15 ~-162 ~200 ~15 ~-161 minecraft:stone
-fill ~160 ~15 ~-161 ~178 ~15 ~-161 minecraft:stone
-setblock ~180 ~15 ~-161 minecraft:stone
-setblock ~181 ~15 ~-161 minecraft:andesite
-setblock ~179 ~15 ~-161 minecraft:andesite
-fill ~160 ~16 ~-200 ~200 ~16 ~-196 minecraft:stone
-fill ~160 ~16 ~-195 ~193 ~16 ~-195 minecraft:stone
-fill ~194 ~16 ~-195 ~195 ~16 ~-195 minecraft:mossy_cobblestone
-fill ~196 ~16 ~-195 ~200 ~16 ~-195 minecraft:stone
-setblock ~193 ~16 ~-194 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-194 ~192 ~16 ~-194 minecraft:stone
-fill ~160 ~16 ~-193 ~188 ~16 ~-193 minecraft:stone
-setblock ~189 ~16 ~-193 minecraft:mossy_cobblestone
-setblock ~190 ~16 ~-193 minecraft:stone
-fill ~195 ~16 ~-194 ~200 ~16 ~-192 minecraft:stone
-fill ~194 ~16 ~-193 ~194 ~16 ~-192 minecraft:mossy_cobblestone
-setblock ~188 ~16 ~-192 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-192 ~187 ~16 ~-192 minecraft:stone
-fill ~160 ~16 ~-190 ~183 ~16 ~-190 minecraft:stone
-setblock ~184 ~16 ~-190 minecraft:mossy_cobblestone
-fill ~194 ~16 ~-191 ~200 ~16 ~-189 minecraft:stone
-fill ~193 ~16 ~-190 ~193 ~16 ~-189 minecraft:mossy_cobblestone
-setblock ~182 ~16 ~-189 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-189 ~181 ~16 ~-189 minecraft:stone
-fill ~179 ~16 ~-188 ~180 ~16 ~-188 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-188 ~178 ~16 ~-188 minecraft:stone
-fill ~193 ~16 ~-188 ~200 ~16 ~-187 minecraft:stone
-setblock ~192 ~16 ~-187 minecraft:mossy_cobblestone
-fill ~177 ~16 ~-187 ~178 ~16 ~-187 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-187 ~176 ~16 ~-186 minecraft:stone
-fill ~192 ~16 ~-186 ~200 ~16 ~-186 minecraft:stone
-setblock ~160 ~16 ~-185 minecraft:andesite
-setblock ~161 ~16 ~-185 minecraft:stone
-fill ~169 ~16 ~-185 ~171 ~16 ~-185 minecraft:andesite
-fill ~163 ~16 ~-185 ~168 ~16 ~-185 minecraft:stone
-fill ~172 ~16 ~-185 ~173 ~16 ~-185 minecraft:stone
-setblock ~162 ~16 ~-185 minecraft:andesite
-fill ~193 ~16 ~-185 ~200 ~16 ~-185 minecraft:stone
-fill ~191 ~16 ~-185 ~192 ~16 ~-185 minecraft:mossy_cobblestone
-fill ~191 ~16 ~-184 ~200 ~16 ~-184 minecraft:stone
-fill ~166 ~16 ~-183 ~167 ~16 ~-183 minecraft:stone
-fill ~192 ~16 ~-183 ~200 ~16 ~-183 minecraft:stone
-setblock ~191 ~16 ~-183 minecraft:mossy_cobblestone
-setblock ~190 ~16 ~-183 minecraft:stone
-fill ~169 ~16 ~-183 ~170 ~16 ~-182 minecraft:stone
-fill ~168 ~16 ~-183 ~168 ~16 ~-182 minecraft:andesite
-setblock ~162 ~16 ~-182 minecraft:stone
-setblock ~163 ~16 ~-182 minecraft:andesite
-fill ~191 ~16 ~-182 ~200 ~16 ~-182 minecraft:stone
-fill ~172 ~16 ~-182 ~173 ~16 ~-182 minecraft:stone
-setblock ~167 ~16 ~-182 minecraft:stone
-setblock ~190 ~16 ~-182 minecraft:mossy_cobblestone
-setblock ~171 ~16 ~-182 minecraft:andesite
-fill ~166 ~16 ~-182 ~166 ~16 ~-181 minecraft:andesite
-fill ~164 ~16 ~-182 ~165 ~16 ~-181 minecraft:stone
-fill ~160 ~16 ~-181 ~161 ~16 ~-181 minecraft:stone
-fill ~162 ~16 ~-181 ~163 ~16 ~-181 minecraft:andesite
-fill ~167 ~16 ~-181 ~175 ~16 ~-181 minecraft:stone
-fill ~190 ~16 ~-181 ~200 ~16 ~-180 minecraft:stone
-fill ~189 ~16 ~-181 ~189 ~16 ~-180 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-180 ~174 ~16 ~-180 minecraft:stone
-fill ~176 ~16 ~-180 ~177 ~16 ~-180 minecraft:stone
-setblock ~175 ~16 ~-180 minecraft:andesite
-fill ~160 ~16 ~-179 ~177 ~16 ~-179 minecraft:stone
-fill ~188 ~16 ~-179 ~200 ~16 ~-179 minecraft:stone
-setblock ~178 ~16 ~-179 minecraft:andesite
-fill ~189 ~16 ~-178 ~200 ~17 ~-178 minecraft:stone
-setblock ~188 ~16 ~-178 minecraft:mossy_cobblestone
-fill ~160 ~16 ~-178 ~179 ~16 ~-177 minecraft:stone
-fill ~187 ~16 ~-177 ~187 ~16 ~-176 minecraft:mossy_cobblestone
-fill ~188 ~16 ~-177 ~200 ~17 ~-176 minecraft:stone
-fill ~160 ~16 ~-176 ~180 ~16 ~-176 minecraft:stone
-fill ~186 ~16 ~-175 ~200 ~16 ~-175 minecraft:stone
-fill ~160 ~16 ~-175 ~181 ~16 ~-175 minecraft:stone
-fill ~160 ~16 ~-174 ~180 ~16 ~-174 minecraft:stone
-setblock ~181 ~16 ~-174 minecraft:andesite
-fill ~186 ~16 ~-174 ~186 ~16 ~-173 minecraft:andesite
-fill ~187 ~16 ~-174 ~200 ~16 ~-173 minecraft:stone
-fill ~160 ~16 ~-173 ~181 ~16 ~-173 minecraft:stone
-fill ~181 ~16 ~-172 ~182 ~16 ~-172 minecraft:andesite
-setblock ~182 ~16 ~-171 minecraft:stone
-setblock ~181 ~16 ~-171 minecraft:andesite
-fill ~160 ~16 ~-172 ~180 ~16 ~-169 minecraft:stone
-fill ~185 ~16 ~-172 ~200 ~16 ~-169 minecraft:stone
-fill ~181 ~16 ~-170 ~182 ~16 ~-169 minecraft:andesite
-fill ~160 ~16 ~-168 ~182 ~16 ~-167 minecraft:stone
-fill ~185 ~16 ~-168 ~185 ~16 ~-167 minecraft:andesite
-fill ~186 ~16 ~-168 ~200 ~16 ~-166 minecraft:stone
-fill ~180 ~16 ~-166 ~181 ~16 ~-166 minecraft:andesite
-fill ~160 ~16 ~-166 ~179 ~16 ~-166 minecraft:stone
-setblock ~181 ~16 ~-165 minecraft:stone
-setblock ~186 ~16 ~-165 minecraft:andesite
-fill ~160 ~16 ~-165 ~178 ~17 ~-165 minecraft:stone
-fill ~187 ~16 ~-165 ~200 ~16 ~-165 minecraft:stone
-fill ~179 ~16 ~-165 ~180 ~16 ~-165 minecraft:andesite
-fill ~160 ~16 ~-164 ~180 ~16 ~-164 minecraft:stone
-fill ~186 ~16 ~-164 ~200 ~16 ~-163 minecraft:stone
-setblock ~179 ~16 ~-162 minecraft:andesite
-fill ~187 ~16 ~-162 ~200 ~16 ~-162 minecraft:stone
-fill ~160 ~16 ~-162 ~178 ~16 ~-161 minecraft:stone
-setblock ~187 ~16 ~-161 minecraft:mossy_cobblestone
-fill ~188 ~16 ~-161 ~200 ~16 ~-161 minecraft:stone
-fill ~160 ~17 ~-200 ~200 ~17 ~-197 minecraft:stone
-fill ~160 ~17 ~-196 ~194 ~17 ~-196 minecraft:stone
-fill ~197 ~17 ~-196 ~200 ~17 ~-196 minecraft:stone
-fill ~195 ~17 ~-196 ~196 ~17 ~-196 minecraft:mossy_cobblestone
-setblock ~192 ~17 ~-195 minecraft:mossy_cobblestone
-fill ~194 ~17 ~-195 ~195 ~17 ~-195 minecraft:snow[layers=1]
-fill ~160 ~17 ~-195 ~191 ~17 ~-195 minecraft:stone
-setblock ~193 ~17 ~-195 minecraft:stone
-fill ~160 ~17 ~-194 ~188 ~17 ~-194 minecraft:stone
-setblock ~191 ~17 ~-194 minecraft:mossy_cobblestone
-fill ~192 ~17 ~-194 ~193 ~17 ~-194 minecraft:snow[layers=1]
-setblock ~195 ~17 ~-194 minecraft:snow[layers=1]
-setblock ~189 ~17 ~-194 minecraft:mossy_cobblestone
-setblock ~190 ~17 ~-194 minecraft:stone
-fill ~189 ~17 ~-193 ~190 ~17 ~-193 minecraft:snow[layers=1]
-fill ~187 ~17 ~-193 ~188 ~17 ~-193 minecraft:mossy_cobblestone
-fill ~160 ~17 ~-193 ~186 ~17 ~-192 minecraft:stone
-fill ~187 ~17 ~-192 ~188 ~17 ~-192 minecraft:snow[layers=1]
-fill ~196 ~17 ~-195 ~200 ~17 ~-191 minecraft:stone
-fill ~194 ~17 ~-193 ~194 ~17 ~-191 minecraft:snow[layers=1]
-fill ~195 ~17 ~-193 ~195 ~17 ~-191 minecraft:mossy_cobblestone
-fill ~160 ~17 ~-191 ~182 ~17 ~-191 minecraft:stone
-setblock ~183 ~17 ~-191 minecraft:mossy_cobblestone
-fill ~185 ~17 ~-191 ~186 ~17 ~-191 minecraft:snow[layers=1]
-setblock ~184 ~17 ~-191 minecraft:stone
-setblock ~181 ~17 ~-190 minecraft:mossy_cobblestone
-setblock ~182 ~17 ~-190 minecraft:stone
-fill ~160 ~17 ~-190 ~180 ~17 ~-190 minecraft:stone
-fill ~183 ~17 ~-190 ~184 ~17 ~-190 minecraft:snow[layers=1]
-setblock ~179 ~17 ~-189 minecraft:mossy_cobblestone
-fill ~181 ~17 ~-189 ~182 ~17 ~-189 minecraft:snow[layers=1]
-setblock ~180 ~17 ~-189 minecraft:stone
-fill ~193 ~17 ~-190 ~193 ~17 ~-188 minecraft:snow[layers=1]
-fill ~194 ~17 ~-190 ~200 ~17 ~-188 minecraft:stone
-fill ~160 ~17 ~-189 ~178 ~17 ~-188 minecraft:stone
-fill ~179 ~17 ~-188 ~180 ~17 ~-188 minecraft:snow[layers=1]
-fill ~160 ~17 ~-187 ~176 ~17 ~-187 minecraft:stone
-fill ~177 ~17 ~-187 ~178 ~17 ~-187 minecraft:snow[layers=1]
-setblock ~194 ~17 ~-187 minecraft:mossy_cobblestone
-fill ~195 ~17 ~-187 ~200 ~17 ~-187 minecraft:stone
-setblock ~193 ~17 ~-187 minecraft:stone
-fill ~192 ~17 ~-187 ~192 ~17 ~-186 minecraft:snow[layers=1]
-setblock ~168 ~17 ~-186 minecraft:stone
-fill ~174 ~17 ~-186 ~176 ~17 ~-186 minecraft:snow[layers=1]
-setblock ~171 ~17 ~-186 minecraft:stone
-setblock ~167 ~17 ~-186 minecraft:andesite
-fill ~193 ~17 ~-186 ~200 ~17 ~-186 minecraft:stone
-fill ~160 ~17 ~-186 ~161 ~17 ~-186 minecraft:stone
-setblock ~173 ~17 ~-186 minecraft:stone
-setblock ~165 ~17 ~-186 minecraft:andesite
-fill ~162 ~17 ~-186 ~163 ~17 ~-186 minecraft:andesite
-fill ~169 ~17 ~-186 ~170 ~17 ~-186 minecraft:andesite
-setblock ~172 ~17 ~-186 minecraft:andesite
-setblock ~166 ~17 ~-186 minecraft:stone
-setblock ~164 ~17 ~-186 minecraft:stone
-fill ~191 ~17 ~-185 ~192 ~17 ~-185 minecraft:snow[layers=1]
-setblock ~193 ~17 ~-185 minecraft:mossy_cobblestone
-fill ~160 ~17 ~-185 ~173 ~17 ~-185 minecraft:snow[layers=1]
-fill ~194 ~17 ~-185 ~200 ~18 ~-185 minecraft:stone
-setblock ~191 ~17 ~-184 minecraft:snow[layers=1]
-fill ~192 ~17 ~-184 ~200 ~17 ~-183 minecraft:stone
-fill ~166 ~17 ~-183 ~170 ~17 ~-183 minecraft:snow[layers=1]
-fill ~190 ~17 ~-183 ~191 ~17 ~-183 minecraft:snow[layers=1]
-setblock ~190 ~17 ~-182 minecraft:snow[layers=1]
-fill ~162 ~17 ~-182 ~173 ~17 ~-182 minecraft:snow[layers=1]
-setblock ~167 ~17 ~-181 minecraft:andesite
-fill ~172 ~17 ~-181 ~175 ~17 ~-181 minecraft:snow[layers=1]
-fill ~189 ~17 ~-181 ~190 ~17 ~-181 minecraft:snow[layers=1]
-fill ~168 ~17 ~-181 ~169 ~17 ~-181 minecraft:stone
-fill ~170 ~17 ~-181 ~171 ~17 ~-181 minecraft:andesite
-fill ~160 ~17 ~-181 ~166 ~17 ~-181 minecraft:snow[layers=1]
-fill ~166 ~17 ~-180 ~167 ~17 ~-180 minecraft:stone
-fill ~163 ~17 ~-180 ~164 ~17 ~-180 minecraft:stone
-fill ~175 ~17 ~-180 ~177 ~17 ~-180 minecraft:snow[layers=1]
-fill ~173 ~17 ~-180 ~174 ~17 ~-180 minecraft:stone
-fill ~160 ~17 ~-180 ~162 ~17 ~-180 minecraft:snow[layers=1]
-fill ~169 ~17 ~-180 ~171 ~17 ~-180 minecraft:stone
-setblock ~168 ~17 ~-180 minecraft:andesite
-setblock ~172 ~17 ~-180 minecraft:andesite
-setblock ~190 ~17 ~-180 minecraft:mossy_cobblestone
-setblock ~189 ~17 ~-180 minecraft:snow[layers=1]
-fill ~191 ~17 ~-182 ~200 ~17 ~-179 minecraft:stone
-fill ~165 ~17 ~-180 ~165 ~17 ~-179 minecraft:andesite
-setblock ~173 ~17 ~-179 minecraft:andesite
-setblock ~170 ~17 ~-179 minecraft:andesite
-setblock ~160 ~17 ~-179 minecraft:stone
-setblock ~167 ~17 ~-179 minecraft:andesite
-fill ~177 ~17 ~-179 ~178 ~17 ~-179 minecraft:snow[layers=1]
-fill ~189 ~17 ~-179 ~190 ~17 ~-179 minecraft:mossy_cobblestone
-fill ~174 ~17 ~-179 ~176 ~17 ~-179 minecraft:stone
-fill ~168 ~17 ~-179 ~169 ~17 ~-179 minecraft:stone
-fill ~162 ~17 ~-179 ~164 ~17 ~-179 minecraft:stone
-fill ~171 ~17 ~-179 ~172 ~17 ~-179 minecraft:stone
-setblock ~161 ~17 ~-179 minecraft:andesite
-setblock ~166 ~17 ~-179 minecraft:stone
-fill ~188 ~17 ~-179 ~188 ~17 ~-178 minecraft:snow[layers=1]
-fill ~163 ~17 ~-178 ~176 ~17 ~-178 minecraft:stone
-fill ~178 ~17 ~-178 ~179 ~17 ~-178 minecraft:snow[layers=1]
-fill ~160 ~17 ~-178 ~161 ~17 ~-178 minecraft:stone
-setblock ~177 ~17 ~-178 minecraft:andesite
-setblock ~162 ~17 ~-178 minecraft:andesite
-fill ~160 ~17 ~-177 ~177 ~17 ~-177 minecraft:stone
-setblock ~178 ~17 ~-177 minecraft:andesite
-setblock ~179 ~17 ~-177 minecraft:snow[layers=1]
-fill ~187 ~17 ~-177 ~187 ~17 ~-176 minecraft:snow[layers=1]
-setblock ~180 ~17 ~-176 minecraft:snow[layers=1]
-fill ~187 ~17 ~-175 ~200 ~17 ~-175 minecraft:stone
-fill ~160 ~17 ~-176 ~179 ~17 ~-174 minecraft:stone
-fill ~180 ~17 ~-175 ~181 ~17 ~-174 minecraft:snow[layers=1]
-setblock ~187 ~17 ~-174 minecraft:mossy_cobblestone
-fill ~188 ~17 ~-174 ~200 ~17 ~-174 minecraft:stone
-fill ~186 ~17 ~-175 ~186 ~17 ~-173 minecraft:snow[layers=1]
-setblock ~181 ~17 ~-173 minecraft:snow[layers=1]
-fill ~160 ~17 ~-173 ~180 ~17 ~-169 minecraft:stone
-fill ~187 ~17 ~-173 ~200 ~17 ~-169 minecraft:stone
-fill ~186 ~17 ~-172 ~186 ~17 ~-169 minecraft:andesite
-fill ~181 ~17 ~-172 ~182 ~17 ~-168 minecraft:snow[layers=1]
-setblock ~180 ~17 ~-168 minecraft:andesite
-fill ~186 ~17 ~-168 ~200 ~17 ~-168 minecraft:stone
-fill ~185 ~17 ~-172 ~185 ~17 ~-167 minecraft:snow[layers=1]
-fill ~160 ~17 ~-168 ~177 ~17 ~-167 minecraft:stone
-fill ~179 ~17 ~-168 ~179 ~17 ~-167 minecraft:stone
-fill ~178 ~17 ~-168 ~178 ~17 ~-167 minecraft:andesite
-setblock ~186 ~17 ~-167 minecraft:andesite
-fill ~180 ~17 ~-167 ~182 ~17 ~-167 minecraft:snow[layers=1]
-fill ~187 ~17 ~-167 ~200 ~17 ~-166 minecraft:stone
-setblock ~176 ~17 ~-166 minecraft:andesite
-fill ~160 ~17 ~-166 ~175 ~18 ~-166 minecraft:stone
-fill ~177 ~17 ~-166 ~179 ~17 ~-166 minecraft:stone
-fill ~180 ~17 ~-166 ~181 ~17 ~-166 minecraft:snow[layers=1]
-fill ~179 ~17 ~-165 ~181 ~17 ~-165 minecraft:snow[layers=1]
-fill ~186 ~17 ~-166 ~186 ~17 ~-164 minecraft:snow[layers=1]
-fill ~188 ~17 ~-165 ~200 ~17 ~-164 minecraft:stone
-fill ~187 ~17 ~-165 ~187 ~17 ~-164 minecraft:mossy_cobblestone
-setblock ~176 ~17 ~-164 minecraft:andesite
-fill ~160 ~17 ~-164 ~175 ~17 ~-164 minecraft:stone
-fill ~178 ~17 ~-164 ~180 ~17 ~-164 minecraft:snow[layers=1]
-fill ~177 ~17 ~-164 ~177 ~17 ~-163 minecraft:stone
-fill ~160 ~17 ~-163 ~174 ~17 ~-163 minecraft:stone
-fill ~186 ~17 ~-163 ~187 ~17 ~-163 minecraft:snow[layers=1]
-setblock ~188 ~17 ~-163 minecraft:mossy_cobblestone
-fill ~178 ~17 ~-163 ~179 ~17 ~-163 minecraft:snow[layers=1]
-fill ~175 ~17 ~-163 ~176 ~17 ~-163 minecraft:andesite
-fill ~189 ~17 ~-163 ~200 ~18 ~-163 minecraft:stone
-fill ~188 ~17 ~-162 ~200 ~17 ~-162 minecraft:stone
-setblock ~176 ~17 ~-162 minecraft:andesite
-fill ~177 ~17 ~-162 ~179 ~17 ~-162 minecraft:snow[layers=1]
-fill ~160 ~17 ~-162 ~175 ~17 ~-162 minecraft:stone
-fill ~187 ~17 ~-162 ~187 ~17 ~-161 minecraft:snow[layers=1]
-fill ~176 ~17 ~-161 ~178 ~17 ~-161 minecraft:snow[layers=1]
-setblock ~188 ~17 ~-161 minecraft:mossy_cobblestone
-fill ~173 ~17 ~-161 ~174 ~17 ~-161 minecraft:stone
-fill ~189 ~17 ~-161 ~200 ~18 ~-161 minecraft:stone
-fill ~160 ~17 ~-161 ~171 ~17 ~-161 minecraft:stone
-setblock ~175 ~17 ~-161 minecraft:andesite
-setblock ~172 ~17 ~-161 minecraft:andesite
-fill ~160 ~18 ~-200 ~200 ~19 ~-198 minecraft:stone
-fill ~160 ~18 ~-197 ~196 ~18 ~-197 minecraft:stone
-fill ~198 ~18 ~-197 ~200 ~18 ~-197 minecraft:stone
-setblock ~197 ~18 ~-197 minecraft:mossy_cobblestone
-setblock ~192 ~18 ~-196 minecraft:mossy_cobblestone
-setblock ~194 ~18 ~-196 minecraft:mossy_cobblestone
-fill ~160 ~18 ~-196 ~191 ~19 ~-196 minecraft:stone
-setblock ~193 ~18 ~-196 minecraft:stone
-fill ~195 ~18 ~-196 ~196 ~18 ~-196 minecraft:snow[layers=1]
-setblock ~191 ~18 ~-195 minecraft:stone
-fill ~160 ~18 ~-195 ~188 ~18 ~-195 minecraft:stone
-fill ~189 ~18 ~-195 ~190 ~18 ~-195 minecraft:mossy_cobblestone
-fill ~192 ~18 ~-195 ~193 ~18 ~-195 minecraft:snow[layers=1]
-fill ~197 ~18 ~-196 ~200 ~18 ~-194 minecraft:stone
-fill ~196 ~18 ~-195 ~196 ~18 ~-194 minecraft:snow[layers=1]
-fill ~160 ~18 ~-194 ~186 ~18 ~-194 minecraft:stone
-fill ~189 ~18 ~-194 ~191 ~18 ~-194 minecraft:snow[layers=1]
-fill ~187 ~18 ~-194 ~188 ~18 ~-194 minecraft:mossy_cobblestone
-fill ~187 ~18 ~-193 ~188 ~18 ~-193 minecraft:snow[layers=1]
-fill ~160 ~18 ~-193 ~184 ~18 ~-193 minecraft:stone
-fill ~185 ~18 ~-193 ~186 ~18 ~-193 minecraft:mossy_cobblestone
-fill ~160 ~18 ~-192 ~182 ~18 ~-192 minecraft:stone
-setblock ~183 ~18 ~-192 minecraft:mossy_cobblestone
-fill ~185 ~18 ~-192 ~186 ~18 ~-192 minecraft:snow[layers=1]
-setblock ~184 ~18 ~-192 minecraft:stone
-fill ~195 ~18 ~-193 ~195 ~18 ~-191 minecraft:snow[layers=1]
-fill ~160 ~18 ~-191 ~181 ~18 ~-191 minecraft:stone
-setblock ~182 ~18 ~-191 minecraft:mossy_cobblestone
-fill ~183 ~18 ~-191 ~184 ~18 ~-191 minecraft:snow[layers=1]
-fill ~196 ~18 ~-193 ~200 ~18 ~-190 minecraft:stone
-fill ~194 ~18 ~-190 ~195 ~18 ~-190 minecraft:snow[layers=1]
-setblock ~179 ~18 ~-190 minecraft:mossy_cobblestone
-fill ~181 ~18 ~-190 ~182 ~18 ~-190 minecraft:snow[layers=1]
-setblock ~180 ~18 ~-190 minecraft:stone
-fill ~160 ~18 ~-190 ~178 ~18 ~-189 minecraft:stone
-fill ~195 ~18 ~-189 ~200 ~18 ~-189 minecraft:stone
-fill ~179 ~18 ~-189 ~180 ~18 ~-189 minecraft:snow[layers=1]
-fill ~194 ~18 ~-189 ~194 ~18 ~-188 minecraft:snow[layers=1]
-fill ~177 ~18 ~-188 ~178 ~18 ~-188 minecraft:snow[layers=1]
-setblock ~176 ~18 ~-188 minecraft:mossy_cobblestone
-fill ~196 ~18 ~-188 ~200 ~18 ~-188 minecraft:stone
-fill ~160 ~18 ~-188 ~175 ~18 ~-188 minecraft:stone
-setblock ~195 ~18 ~-188 minecraft:mossy_cobblestone
-setblock ~162 ~18 ~-187 minecraft:mossy_cobblestone
-fill ~175 ~18 ~-187 ~176 ~18 ~-187 minecraft:snow[layers=1]
-fill ~193 ~18 ~-187 ~194 ~18 ~-187 minecraft:snow[layers=1]
-setblock ~161 ~18 ~-187 minecraft:stone
-fill ~163 ~18 ~-187 ~167 ~18 ~-187 minecraft:stone
-setblock ~160 ~18 ~-187 minecraft:mossy_cobblestone
-fill ~171 ~18 ~-187 ~174 ~18 ~-187 minecraft:stone
-fill ~168 ~18 ~-187 ~170 ~18 ~-187 minecraft:mossy_cobblestone
-fill ~195 ~18 ~-187 ~200 ~18 ~-186 minecraft:stone
-setblock ~194 ~18 ~-186 minecraft:mossy_cobblestone
-fill ~160 ~18 ~-186 ~173 ~18 ~-186 minecraft:snow[layers=1]
-fill ~193 ~18 ~-186 ~193 ~18 ~-185 minecraft:snow[layers=1]
-fill ~193 ~18 ~-184 ~200 ~18 ~-183 minecraft:stone
-fill ~192 ~18 ~-184 ~192 ~18 ~-183 minecraft:snow[layers=1]
-setblock ~193 ~18 ~-182 minecraft:mossy_cobblestone
-setblock ~192 ~18 ~-182 minecraft:stone
-fill ~194 ~18 ~-182 ~200 ~18 ~-181 minecraft:stone
-fill ~191 ~18 ~-182 ~191 ~18 ~-181 minecraft:snow[layers=1]
-fill ~167 ~18 ~-181 ~171 ~18 ~-181 minecraft:snow[layers=1]
-fill ~192 ~18 ~-181 ~193 ~18 ~-181 minecraft:mossy_cobblestone
-setblock ~192 ~18 ~-180 minecraft:mossy_cobblestone
-setblock ~190 ~18 ~-180 minecraft:snow[layers=1]
-setblock ~191 ~18 ~-180 minecraft:stone
-fill ~163 ~18 ~-180 ~174 ~18 ~-180 minecraft:snow[layers=1]
-fill ~193 ~18 ~-180 ~200 ~18 ~-180 minecraft:stone
-fill ~189 ~18 ~-179 ~190 ~18 ~-179 minecraft:snow[layers=1]
-setblock ~191 ~18 ~-179 minecraft:mossy_cobblestone
-fill ~160 ~18 ~-179 ~176 ~18 ~-179 minecraft:snow[layers=1]
-fill ~192 ~18 ~-179 ~200 ~18 ~-178 minecraft:stone
-fill ~190 ~18 ~-178 ~191 ~18 ~-178 minecraft:mossy_cobblestone
-setblock ~167 ~18 ~-178 minecraft:andesite
-fill ~160 ~18 ~-178 ~165 ~18 ~-178 minecraft:snow[layers=1]
-fill ~176 ~18 ~-178 ~177 ~18 ~-178 minecraft:snow[layers=1]
-fill ~168 ~18 ~-178 ~169 ~18 ~-178 minecraft:stone
-fill ~171 ~18 ~-178 ~174 ~18 ~-178 minecraft:stone
-setblock ~175 ~18 ~-178 minecraft:andesite
-setblock ~189 ~18 ~-178 minecraft:snow[layers=1]
-setblock ~166 ~18 ~-178 minecraft:stone
-fill ~170 ~18 ~-178 ~170 ~18 ~-177 minecraft:andesite
-setblock ~160 ~18 ~-177 minecraft:andesite
-setblock ~173 ~18 ~-177 minecraft:andesite
-setblock ~176 ~18 ~-177 minecraft:andesite
-fill ~166 ~18 ~-177 ~169 ~18 ~-177 minecraft:stone
-fill ~191 ~18 ~-177 ~200 ~18 ~-177 minecraft:stone
-fill ~177 ~18 ~-177 ~178 ~18 ~-177 minecraft:snow[layers=1]
-fill ~189 ~18 ~-177 ~190 ~18 ~-177 minecraft:mossy_cobblestone
-fill ~161 ~18 ~-177 ~164 ~18 ~-177 minecraft:stone
-setblock ~165 ~18 ~-177 minecraft:andesite
-fill ~174 ~18 ~-177 ~175 ~18 ~-177 minecraft:stone
-fill ~171 ~18 ~-177 ~172 ~18 ~-177 minecraft:stone
-fill ~188 ~18 ~-177 ~188 ~18 ~-176 minecraft:snow[layers=1]
-fill ~167 ~18 ~-176 ~169 ~18 ~-176 minecraft:andesite
-fill ~160 ~18 ~-176 ~161 ~18 ~-176 minecraft:stone
-fill ~170 ~18 ~-176 ~177 ~18 ~-176 minecraft:stone
-fill ~162 ~18 ~-176 ~163 ~18 ~-176 minecraft:andesite
-fill ~164 ~18 ~-176 ~166 ~18 ~-176 minecraft:stone
-fill ~178 ~18 ~-176 ~179 ~18 ~-175 minecraft:snow[layers=1]
-fill ~190 ~18 ~-176 ~200 ~18 ~-175 minecraft:stone
-fill ~189 ~18 ~-176 ~189 ~18 ~-175 minecraft:mossy_cobblestone
-setblock ~188 ~18 ~-175 minecraft:stone
-fill ~166 ~18 ~-175 ~176 ~18 ~-175 minecraft:stone
-setblock ~165 ~18 ~-175 minecraft:andesite
-fill ~160 ~18 ~-175 ~164 ~18 ~-175 minecraft:stone
-fill ~177 ~18 ~-175 ~177 ~18 ~-174 minecraft:andesite
-fill ~160 ~18 ~-174 ~176 ~18 ~-174 minecraft:stone
-setblock ~179 ~18 ~-174 minecraft:snow[layers=1]
-setblock ~178 ~18 ~-174 minecraft:stone
-fill ~187 ~18 ~-175 ~187 ~18 ~-173 minecraft:snow[layers=1]
-fill ~188 ~18 ~-174 ~188 ~18 ~-173 minecraft:mossy_cobblestone
-fill ~189 ~18 ~-174 ~200 ~18 ~-173 minecraft:stone
-fill ~160 ~18 ~-173 ~177 ~18 ~-173 minecraft:stone
-setblock ~178 ~18 ~-173 minecraft:andesite
-fill ~188 ~18 ~-172 ~200 ~18 ~-172 minecraft:stone
-setblock ~187 ~18 ~-172 minecraft:mossy_cobblestone
-fill ~187 ~18 ~-171 ~200 ~18 ~-171 minecraft:stone
-fill ~160 ~18 ~-172 ~178 ~18 ~-170 minecraft:stone
-fill ~188 ~18 ~-170 ~200 ~18 ~-170 minecraft:stone
-setblock ~187 ~18 ~-170 minecraft:mossy_cobblestone
-fill ~179 ~18 ~-173 ~180 ~18 ~-169 minecraft:snow[layers=1]
-fill ~160 ~18 ~-169 ~174 ~18 ~-169 minecraft:stone
-setblock ~177 ~18 ~-169 minecraft:andesite
-setblock ~176 ~18 ~-169 minecraft:stone
-setblock ~178 ~18 ~-169 minecraft:stone
-setblock ~175 ~18 ~-169 minecraft:andesite
-fill ~187 ~18 ~-169 ~200 ~18 ~-169 minecraft:stone
-fill ~188 ~18 ~-168 ~200 ~18 ~-168 minecraft:stone
-setblock ~176 ~18 ~-168 minecraft:andesite
-setblock ~177 ~18 ~-168 minecraft:stone
-fill ~160 ~18 ~-168 ~175 ~18 ~-168 minecraft:stone
-fill ~178 ~18 ~-168 ~180 ~18 ~-168 minecraft:snow[layers=1]
-setblock ~187 ~18 ~-168 minecraft:mossy_cobblestone
-fill ~186 ~18 ~-172 ~186 ~18 ~-167 minecraft:snow[layers=1]
-fill ~174 ~18 ~-167 ~176 ~18 ~-167 minecraft:andesite
-fill ~160 ~18 ~-167 ~173 ~18 ~-167 minecraft:stone
-fill ~187 ~18 ~-167 ~200 ~18 ~-167 minecraft:stone
-fill ~177 ~18 ~-167 ~179 ~18 ~-167 minecraft:snow[layers=1]
-fill ~176 ~18 ~-166 ~179 ~18 ~-166 minecraft:snow[layers=1]
-fill ~188 ~18 ~-166 ~188 ~18 ~-165 minecraft:mossy_cobblestone
-fill ~189 ~18 ~-166 ~200 ~19 ~-165 minecraft:stone
-fill ~175 ~18 ~-165 ~178 ~18 ~-165 minecraft:snow[layers=1]
-setblock ~174 ~18 ~-165 minecraft:andesite
-fill ~160 ~18 ~-165 ~173 ~18 ~-165 minecraft:stone
-fill ~187 ~18 ~-166 ~187 ~18 ~-164 minecraft:snow[layers=1]
-setblock ~188 ~18 ~-164 minecraft:stone
-fill ~172 ~18 ~-164 ~174 ~18 ~-164 minecraft:stone
-fill ~175 ~18 ~-164 ~177 ~18 ~-164 minecraft:snow[layers=1]
-setblock ~171 ~18 ~-164 minecraft:andesite
-fill ~160 ~18 ~-164 ~170 ~18 ~-164 minecraft:stone
-fill ~190 ~18 ~-164 ~200 ~19 ~-164 minecraft:stone
-setblock ~189 ~18 ~-164 minecraft:mossy_cobblestone
-fill ~160 ~18 ~-163 ~169 ~18 ~-163 minecraft:stone
-fill ~174 ~18 ~-163 ~177 ~18 ~-163 minecraft:snow[layers=1]
-fill ~172 ~18 ~-163 ~173 ~18 ~-163 minecraft:stone
-fill ~170 ~18 ~-163 ~171 ~18 ~-163 minecraft:andesite
-fill ~173 ~18 ~-162 ~176 ~18 ~-162 minecraft:snow[layers=1]
-fill ~190 ~18 ~-162 ~200 ~18 ~-162 minecraft:stone
-setblock ~189 ~18 ~-162 minecraft:mossy_cobblestone
-setblock ~172 ~18 ~-162 minecraft:andesite
-fill ~188 ~18 ~-163 ~188 ~18 ~-161 minecraft:snow[layers=1]
-fill ~160 ~18 ~-162 ~171 ~18 ~-161 minecraft:stone
-fill ~172 ~18 ~-161 ~175 ~18 ~-161 minecraft:snow[layers=1]
-fill ~160 ~19 ~-197 ~193 ~19 ~-197 minecraft:stone
-fill ~194 ~19 ~-197 ~195 ~19 ~-197 minecraft:mossy_cobblestone
-fill ~196 ~19 ~-197 ~197 ~19 ~-197 minecraft:snow[layers=1]
-fill ~192 ~19 ~-196 ~194 ~19 ~-196 minecraft:snow[layers=1]
-fill ~197 ~19 ~-196 ~197 ~19 ~-195 minecraft:snow[layers=1]
-fill ~160 ~19 ~-195 ~185 ~19 ~-195 minecraft:stone
-fill ~189 ~19 ~-195 ~191 ~19 ~-195 minecraft:snow[layers=1]
-setblock ~186 ~19 ~-195 minecraft:mossy_cobblestone
-fill ~187 ~19 ~-195 ~188 ~19 ~-195 minecraft:stone
-fill ~160 ~19 ~-194 ~184 ~19 ~-194 minecraft:stone
-fill ~186 ~19 ~-194 ~188 ~19 ~-194 minecraft:snow[layers=1]
-setblock ~185 ~19 ~-194 minecraft:mossy_cobblestone
-fill ~160 ~19 ~-193 ~182 ~19 ~-193 minecraft:stone
-fill ~184 ~19 ~-193 ~186 ~19 ~-193 minecraft:snow[layers=1]
-setblock ~183 ~19 ~-193 minecraft:mossy_cobblestone
-fill ~198 ~19 ~-197 ~200 ~19 ~-192 minecraft:stone
-fill ~197 ~19 ~-194 ~197 ~19 ~-192 minecraft:mossy_cobblestone
-setblock ~181 ~19 ~-192 minecraft:mossy_cobblestone
-setblock ~182 ~19 ~-192 minecraft:stone
-fill ~160 ~19 ~-192 ~180 ~19 ~-192 minecraft:stone
-fill ~183 ~19 ~-192 ~184 ~19 ~-192 minecraft:snow[layers=1]
-fill ~197 ~19 ~-191 ~200 ~19 ~-191 minecraft:stone
-fill ~160 ~19 ~-191 ~179 ~19 ~-191 minecraft:stone
-fill ~181 ~19 ~-191 ~182 ~19 ~-191 minecraft:snow[layers=1]
-setblock ~180 ~19 ~-191 minecraft:mossy_cobblestone
-fill ~196 ~19 ~-193 ~196 ~19 ~-190 minecraft:snow[layers=1]
-fill ~160 ~19 ~-190 ~176 ~19 ~-190 minecraft:stone
-fill ~198 ~19 ~-190 ~200 ~19 ~-190 minecraft:stone
-setblock ~197 ~19 ~-190 minecraft:mossy_cobblestone
-fill ~179 ~19 ~-190 ~180 ~19 ~-190 minecraft:snow[layers=1]
-setblock ~178 ~19 ~-190 minecraft:stone
-setblock ~177 ~19 ~-190 minecraft:mossy_cobblestone
-fill ~160 ~19 ~-189 ~174 ~19 ~-189 minecraft:stone
-fill ~197 ~19 ~-189 ~200 ~19 ~-189 minecraft:stone
-setblock ~175 ~19 ~-189 minecraft:mossy_cobblestone
-fill ~177 ~19 ~-189 ~178 ~19 ~-189 minecraft:snow[layers=1]
-setblock ~196 ~19 ~-189 minecraft:mossy_cobblestone
-setblock ~176 ~19 ~-189 minecraft:stone
-setblock ~166 ~19 ~-188 minecraft:mossy_cobblestone
-setblock ~169 ~19 ~-188 minecraft:stone
-setblock ~171 ~19 ~-188 minecraft:stone
-setblock ~168 ~19 ~-188 minecraft:mossy_cobblestone
-setblock ~160 ~19 ~-188 minecraft:stone
-fill ~175 ~19 ~-188 ~176 ~19 ~-188 minecraft:snow[layers=1]
-fill ~161 ~19 ~-188 ~164 ~19 ~-188 minecraft:mossy_cobblestone
-setblock ~170 ~19 ~-188 minecraft:mossy_cobblestone
-fill ~172 ~19 ~-188 ~173 ~19 ~-188 minecraft:mossy_cobblestone
-setblock ~167 ~19 ~-188 minecraft:stone
-setblock ~174 ~19 ~-188 minecraft:stone
-setblock ~165 ~19 ~-188 minecraft:stone
-fill ~195 ~19 ~-189 ~195 ~19 ~-187 minecraft:snow[layers=1]
-fill ~160 ~19 ~-187 ~174 ~19 ~-187 minecraft:snow[layers=1]
-fill ~196 ~19 ~-188 ~200 ~19 ~-186 minecraft:stone
-fill ~194 ~19 ~-186 ~195 ~19 ~-186 minecraft:snow[layers=1]
-setblock ~194 ~19 ~-185 minecraft:snow[layers=1]
-fill ~197 ~19 ~-185 ~200 ~19 ~-185 minecraft:stone
-fill ~195 ~19 ~-185 ~196 ~19 ~-185 minecraft:mossy_cobblestone
-fill ~195 ~19 ~-184 ~200 ~19 ~-184 minecraft:stone
-fill ~193 ~19 ~-184 ~194 ~19 ~-184 minecraft:snow[layers=1]
-setblock ~193 ~19 ~-183 minecraft:snow[layers=1]
-fill ~196 ~19 ~-183 ~200 ~19 ~-182 minecraft:stone
-fill ~194 ~19 ~-183 ~194 ~19 ~-182 minecraft:stone
-fill ~195 ~19 ~-183 ~195 ~19 ~-182 minecraft:mossy_cobblestone
-fill ~192 ~19 ~-182 ~193 ~19 ~-181 minecraft:snow[layers=1]
-fill ~195 ~19 ~-181 ~200 ~19 ~-180 minecraft:stone
-fill ~194 ~19 ~-181 ~194 ~19 ~-180 minecraft:mossy_cobblestone
-fill ~191 ~19 ~-180 ~192 ~19 ~-180 minecraft:snow[layers=1]
-setblock ~193 ~19 ~-180 minecraft:stone
-setblock ~193 ~19 ~-179 minecraft:mossy_cobblestone
-setblock ~191 ~19 ~-179 minecraft:snow[layers=1]
-setblock ~192 ~19 ~-179 minecraft:stone
-fill ~194 ~19 ~-179 ~200 ~19 ~-178 minecraft:stone
-fill ~192 ~19 ~-178 ~193 ~19 ~-178 minecraft:mossy_cobblestone
-fill ~190 ~19 ~-178 ~191 ~19 ~-178 minecraft:snow[layers=1]
-fill ~166 ~19 ~-178 ~175 ~19 ~-178 minecraft:snow[layers=1]
-fill ~189 ~19 ~-177 ~190 ~19 ~-177 minecraft:snow[layers=1]
-setblock ~191 ~19 ~-177 minecraft:mossy_cobblestone
-fill ~192 ~19 ~-177 ~200 ~19 ~-177 minecraft:stone
-fill ~160 ~19 ~-177 ~176 ~19 ~-177 minecraft:snow[layers=1]
-fill ~191 ~19 ~-176 ~200 ~19 ~-176 minecraft:stone
-setblock ~190 ~19 ~-176 minecraft:mossy_cobblestone
-fill ~173 ~19 ~-176 ~175 ~19 ~-176 minecraft:stone
-setblock ~189 ~19 ~-176 minecraft:snow[layers=1]
-fill ~176 ~19 ~-176 ~177 ~19 ~-176 minecraft:snow[layers=1]
-fill ~160 ~19 ~-176 ~171 ~19 ~-176 minecraft:snow[layers=1]
-fill ~190 ~19 ~-175 ~191 ~19 ~-175 minecraft:mossy_cobblestone
-fill ~192 ~19 ~-175 ~200 ~19 ~-175 minecraft:stone
-fill ~160 ~19 ~-175 ~169 ~19 ~-175 minecraft:snow[layers=1]
-fill ~174 ~19 ~-175 ~175 ~19 ~-175 minecraft:andesite
-setblock ~173 ~19 ~-175 minecraft:stone
-fill ~188 ~19 ~-175 ~189 ~19 ~-175 minecraft:snow[layers=1]
-setblock ~177 ~19 ~-175 minecraft:snow[layers=1]
-fill ~172 ~19 ~-176 ~172 ~19 ~-174 minecraft:andesite
-fill ~170 ~19 ~-175 ~171 ~19 ~-174 minecraft:stone
-fill ~176 ~19 ~-175 ~176 ~19 ~-174 minecraft:stone
-fill ~165 ~19 ~-174 ~168 ~19 ~-174 minecraft:stone
-fill ~191 ~19 ~-174 ~200 ~19 ~-174 minecraft:stone
-fill ~160 ~19 ~-174 ~163 ~19 ~-174 minecraft:stone
-setblock ~164 ~19 ~-174 minecraft:andesite
-fill ~173 ~19 ~-174 ~174 ~19 ~-174 minecraft:stone
-setblock ~189 ~19 ~-174 minecraft:stone
-setblock ~169 ~19 ~-174 minecraft:andesite
-setblock ~175 ~19 ~-174 minecraft:andesite
-setblock ~190 ~19 ~-174 minecraft:mossy_cobblestone
-fill ~188 ~19 ~-174 ~188 ~19 ~-173 minecraft:snow[layers=1]
-setblock ~163 ~19 ~-173 minecraft:andesite
-fill ~172 ~19 ~-173 ~176 ~19 ~-173 minecraft:stone
-fill ~166 ~19 ~-173 ~170 ~19 ~-173 minecraft:stone
-fill ~160 ~19 ~-173 ~162 ~19 ~-173 minecraft:stone
-setblock ~171 ~19 ~-173 minecraft:andesite
-setblock ~165 ~19 ~-173 minecraft:andesite
-fill ~190 ~19 ~-173 ~200 ~19 ~-173 minecraft:stone
-setblock ~189 ~19 ~-173 minecraft:mossy_cobblestone
-setblock ~164 ~19 ~-173 minecraft:stone
-fill ~177 ~19 ~-174 ~178 ~19 ~-172 minecraft:snow[layers=1]
-fill ~187 ~19 ~-172 ~188 ~19 ~-172 minecraft:snow[layers=1]
-setblock ~176 ~19 ~-172 minecraft:andesite
-fill ~169 ~19 ~-172 ~175 ~19 ~-172 minecraft:stone
-setblock ~160 ~19 ~-172 minecraft:stone
-fill ~189 ~19 ~-172 ~200 ~19 ~-172 minecraft:stone
-setblock ~161 ~19 ~-172 minecraft:andesite
-fill ~162 ~19 ~-172 ~167 ~19 ~-172 minecraft:stone
-fill ~168 ~19 ~-172 ~168 ~19 ~-171 minecraft:andesite
-fill ~166 ~19 ~-171 ~167 ~19 ~-171 minecraft:stone
-fill ~176 ~19 ~-171 ~178 ~19 ~-171 minecraft:snow[layers=1]
-fill ~188 ~19 ~-171 ~200 ~19 ~-171 minecraft:stone
-setblock ~169 ~19 ~-171 minecraft:stone
-fill ~172 ~19 ~-171 ~175 ~19 ~-171 minecraft:stone
-fill ~160 ~19 ~-171 ~162 ~19 ~-171 minecraft:stone
-fill ~170 ~19 ~-171 ~171 ~19 ~-171 minecraft:andesite
-fill ~163 ~19 ~-171 ~165 ~19 ~-171 minecraft:andesite
-setblock ~188 ~19 ~-170 minecraft:stone
-setblock ~173 ~19 ~-170 minecraft:andesite
-fill ~175 ~19 ~-170 ~178 ~19 ~-170 minecraft:snow[layers=1]
-setblock ~172 ~19 ~-170 minecraft:stone
-setblock ~174 ~19 ~-170 minecraft:stone
-fill ~190 ~19 ~-170 ~200 ~19 ~-170 minecraft:stone
-setblock ~189 ~19 ~-170 minecraft:mossy_cobblestone
-fill ~160 ~19 ~-170 ~170 ~19 ~-169 minecraft:stone
-fill ~171 ~19 ~-170 ~171 ~19 ~-169 minecraft:andesite
-fill ~172 ~19 ~-169 ~173 ~19 ~-169 minecraft:stone
-fill ~174 ~19 ~-169 ~178 ~19 ~-169 minecraft:snow[layers=1]
-fill ~187 ~19 ~-171 ~187 ~19 ~-168 minecraft:snow[layers=1]
-fill ~188 ~19 ~-169 ~188 ~19 ~-168 minecraft:mossy_cobblestone
-fill ~189 ~19 ~-169 ~200 ~19 ~-168 minecraft:stone
-fill ~173 ~19 ~-168 ~177 ~19 ~-168 minecraft:snow[layers=1]
-fill ~160 ~19 ~-168 ~171 ~19 ~-168 minecraft:stone
-setblock ~172 ~19 ~-168 minecraft:andesite
-fill ~187 ~19 ~-167 ~188 ~19 ~-167 minecraft:snow[layers=1]
-fill ~169 ~19 ~-167 ~170 ~19 ~-167 minecraft:stone
-fill ~160 ~19 ~-167 ~167 ~19 ~-167 minecraft:stone
-fill ~172 ~19 ~-167 ~176 ~19 ~-167 minecraft:snow[layers=1]
-fill ~190 ~19 ~-167 ~200 ~19 ~-167 minecraft:stone
-setblock ~189 ~19 ~-167 minecraft:mossy_cobblestone
-setblock ~168 ~19 ~-167 minecraft:andesite
-setblock ~171 ~19 ~-167 minecraft:andesite
-setblock ~168 ~19 ~-166 minecraft:stone
-setblock ~167 ~19 ~-166 minecraft:andesite
-fill ~171 ~19 ~-166 ~175 ~19 ~-166 minecraft:snow[layers=1]
-setblock ~170 ~19 ~-166 minecraft:stone
-setblock ~169 ~19 ~-166 minecraft:andesite
-fill ~160 ~19 ~-166 ~166 ~19 ~-166 minecraft:stone
-fill ~188 ~19 ~-166 ~188 ~19 ~-165 minecraft:snow[layers=1]
-fill ~169 ~19 ~-165 ~170 ~19 ~-165 minecraft:stone
-fill ~160 ~19 ~-165 ~167 ~19 ~-165 minecraft:stone
-setblock ~168 ~19 ~-165 minecraft:andesite
-fill ~171 ~19 ~-165 ~174 ~19 ~-165 minecraft:snow[layers=1]
-setblock ~167 ~19 ~-164 minecraft:andesite
-fill ~170 ~19 ~-164 ~174 ~19 ~-164 minecraft:snow[layers=1]
-fill ~188 ~19 ~-164 ~189 ~19 ~-164 minecraft:snow[layers=1]
-fill ~168 ~19 ~-164 ~169 ~19 ~-164 minecraft:stone
-fill ~160 ~19 ~-164 ~166 ~19 ~-164 minecraft:stone
-setblock ~169 ~19 ~-163 minecraft:stone
-fill ~160 ~19 ~-163 ~167 ~19 ~-163 minecraft:stone
-fill ~170 ~19 ~-163 ~173 ~19 ~-163 minecraft:snow[layers=1]
-setblock ~168 ~19 ~-163 minecraft:andesite
-fill ~160 ~19 ~-162 ~168 ~19 ~-162 minecraft:stone
-setblock ~169 ~19 ~-162 minecraft:andesite
-fill ~170 ~19 ~-162 ~172 ~19 ~-162 minecraft:snow[layers=1]
-fill ~191 ~19 ~-163 ~200 ~19 ~-161 minecraft:stone
-fill ~189 ~19 ~-163 ~189 ~19 ~-161 minecraft:snow[layers=1]
-fill ~190 ~19 ~-163 ~190 ~19 ~-161 minecraft:mossy_cobblestone
-fill ~169 ~19 ~-161 ~171 ~19 ~-161 minecraft:snow[layers=1]
-fill ~160 ~19 ~-161 ~167 ~19 ~-161 minecraft:stone
-setblock ~168 ~19 ~-161 minecraft:andesite
-fill ~160 ~20 ~-200 ~200 ~20 ~-199 minecraft:stone
-setblock ~192 ~20 ~-198 minecraft:mossy_cobblestone
-fill ~195 ~20 ~-198 ~197 ~20 ~-198 minecraft:stone
-setblock ~194 ~20 ~-198 minecraft:mossy_cobblestone
-fill ~160 ~20 ~-198 ~191 ~20 ~-198 minecraft:stone
-setblock ~193 ~20 ~-198 minecraft:stone
-fill ~198 ~20 ~-198 ~198 ~20 ~-197 minecraft:snow[layers=1]
-fill ~189 ~20 ~-197 ~190 ~20 ~-197 minecraft:stone
-setblock ~191 ~20 ~-197 minecraft:mossy_cobblestone
-fill ~192 ~20 ~-197 ~195 ~20 ~-197 minecraft:snow[layers=1]
-fill ~160 ~20 ~-197 ~187 ~20 ~-197 minecraft:stone
-fill ~199 ~20 ~-198 ~200 ~20 ~-196 minecraft:stone
-fill ~188 ~20 ~-197 ~188 ~20 ~-196 minecraft:mossy_cobblestone
-setblock ~198 ~20 ~-196 minecraft:mossy_cobblestone
-fill ~189 ~20 ~-196 ~191 ~20 ~-196 minecraft:snow[layers=1]
-setblock ~186 ~20 ~-196 minecraft:mossy_cobblestone
-setblock ~187 ~20 ~-196 minecraft:stone
-fill ~160 ~20 ~-196 ~185 ~20 ~-195 minecraft:stone
-fill ~186 ~20 ~-195 ~188 ~20 ~-195 minecraft:snow[layers=1]
-fill ~198 ~20 ~-195 ~200 ~20 ~-194 minecraft:stone
-fill ~160 ~20 ~-194 ~183 ~20 ~-194 minecraft:stone
-fill ~184 ~20 ~-194 ~185 ~20 ~-194 minecraft:snow[layers=1]
-setblock ~181 ~20 ~-193 minecraft:stone
-fill ~182 ~20 ~-193 ~183 ~20 ~-193 minecraft:snow[layers=1]
-fill ~160 ~20 ~-193 ~179 ~21 ~-193 minecraft:stone
-setblock ~198 ~20 ~-193 minecraft:mossy_cobblestone
-fill ~199 ~20 ~-193 ~200 ~20 ~-193 minecraft:stone
-setblock ~180 ~20 ~-193 minecraft:mossy_cobblestone
-fill ~160 ~20 ~-192 ~178 ~20 ~-192 minecraft:stone
-setblock ~179 ~20 ~-192 minecraft:mossy_cobblestone
-fill ~181 ~20 ~-192 ~182 ~20 ~-192 minecraft:snow[layers=1]
-setblock ~180 ~20 ~-192 minecraft:stone
-fill ~198 ~20 ~-192 ~200 ~20 ~-191 minecraft:stone
-fill ~177 ~20 ~-191 ~178 ~20 ~-191 minecraft:mossy_cobblestone
-fill ~160 ~20 ~-191 ~176 ~20 ~-191 minecraft:stone
-fill ~179 ~20 ~-191 ~180 ~20 ~-191 minecraft:snow[layers=1]
-fill ~197 ~20 ~-194 ~197 ~20 ~-190 minecraft:snow[layers=1]
-fill ~160 ~20 ~-190 ~174 ~20 ~-190 minecraft:stone
-fill ~177 ~20 ~-190 ~178 ~20 ~-190 minecraft:snow[layers=1]
-setblock ~198 ~20 ~-190 minecraft:mossy_cobblestone
-fill ~199 ~20 ~-190 ~200 ~20 ~-190 minecraft:stone
-fill ~175 ~20 ~-190 ~176 ~20 ~-190 minecraft:mossy_cobblestone
-fill ~166 ~20 ~-189 ~167 ~20 ~-189 minecraft:mossy_cobblestone
-fill ~170 ~20 ~-189 ~171 ~20 ~-189 minecraft:mossy_cobblestone
-fill ~175 ~20 ~-189 ~176 ~20 ~-189 minecraft:snow[layers=1]
-setblock ~172 ~20 ~-189 minecraft:stone
-fill ~160 ~20 ~-189 ~162 ~20 ~-189 minecraft:stone
-setblock ~173 ~20 ~-189 minecraft:mossy_cobblestone
-setblock ~163 ~20 ~-189 minecraft:mossy_cobblestone
-fill ~164 ~20 ~-189 ~165 ~20 ~-189 minecraft:stone
-setblock ~174 ~20 ~-189 minecraft:stone
-fill ~168 ~20 ~-189 ~169 ~20 ~-189 minecraft:stone
-fill ~196 ~20 ~-189 ~197 ~20 ~-189 minecraft:snow[layers=1]
-fill ~160 ~20 ~-188 ~174 ~20 ~-188 minecraft:snow[layers=1]
-fill ~196 ~20 ~-188 ~196 ~20 ~-186 minecraft:snow[layers=1]
-fill ~197 ~20 ~-188 ~197 ~20 ~-185 minecraft:mossy_cobblestone
-fill ~195 ~20 ~-185 ~196 ~20 ~-185 minecraft:snow[layers=1]
-fill ~198 ~20 ~-189 ~200 ~20 ~-184 minecraft:stone
-fill ~196 ~20 ~-184 ~197 ~20 ~-184 minecraft:mossy_cobblestone
-setblock ~195 ~20 ~-184 minecraft:snow[layers=1]
-setblock ~196 ~20 ~-183 minecraft:mossy_cobblestone
-fill ~197 ~20 ~-183 ~200 ~20 ~-183 minecraft:stone
-fill ~194 ~20 ~-183 ~195 ~20 ~-182 minecraft:snow[layers=1]
-fill ~196 ~20 ~-182 ~200 ~20 ~-182 minecraft:stone
-setblock ~194 ~20 ~-181 minecraft:snow[layers=1]
-fill ~195 ~20 ~-181 ~200 ~20 ~-181 minecraft:stone
-fill ~196 ~20 ~-180 ~200 ~20 ~-180 minecraft:stone
-setblock ~195 ~20 ~-180 minecraft:mossy_cobblestone
-fill ~193 ~20 ~-180 ~194 ~20 ~-180 minecraft:snow[layers=1]
-fill ~197 ~20 ~-179 ~200 ~20 ~-179 minecraft:stone
-setblock ~194 ~20 ~-179 minecraft:mossy_cobblestone
-setblock ~195 ~20 ~-179 minecraft:stone
-setblock ~196 ~20 ~-179 minecraft:mossy_cobblestone
-fill ~192 ~20 ~-179 ~193 ~20 ~-178 minecraft:snow[layers=1]
-setblock ~194 ~20 ~-178 minecraft:stone
-setblock ~195 ~20 ~-178 minecraft:mossy_cobblestone
-fill ~196 ~20 ~-178 ~200 ~20 ~-177 minecraft:stone
-fill ~191 ~20 ~-177 ~192 ~20 ~-177 minecraft:snow[layers=1]
-fill ~194 ~20 ~-177 ~195 ~20 ~-177 minecraft:mossy_cobblestone
-fill ~193 ~20 ~-177 ~193 ~20 ~-176 minecraft:stone
-setblock ~192 ~20 ~-176 minecraft:mossy_cobblestone
-fill ~172 ~20 ~-176 ~175 ~20 ~-176 minecraft:snow[layers=1]
-fill ~190 ~20 ~-176 ~191 ~20 ~-175 minecraft:snow[layers=1]
-fill ~194 ~20 ~-176 ~194 ~20 ~-175 minecraft:mossy_cobblestone
-fill ~195 ~20 ~-176 ~200 ~20 ~-175 minecraft:stone
-fill ~192 ~20 ~-175 ~193 ~20 ~-175 minecraft:stone
-fill ~170 ~20 ~-175 ~176 ~20 ~-175 minecraft:snow[layers=1]
-setblock ~191 ~20 ~-174 minecraft:mossy_cobblestone
-fill ~189 ~20 ~-174 ~190 ~20 ~-174 minecraft:snow[layers=1]
-setblock ~193 ~20 ~-174 minecraft:mossy_cobblestone
-fill ~194 ~20 ~-174 ~200 ~20 ~-174 minecraft:stone
-setblock ~192 ~20 ~-174 minecraft:stone
-setblock ~192 ~20 ~-173 minecraft:mossy_cobblestone
-fill ~193 ~20 ~-173 ~200 ~20 ~-173 minecraft:stone
-fill ~190 ~20 ~-173 ~191 ~20 ~-173 minecraft:stone
-fill ~160 ~20 ~-174 ~176 ~20 ~-172 minecraft:snow[layers=1]
-fill ~189 ~20 ~-173 ~189 ~20 ~-172 minecraft:snow[layers=1]
-fill ~190 ~20 ~-172 ~191 ~20 ~-172 minecraft:mossy_cobblestone
-fill ~192 ~20 ~-172 ~200 ~20 ~-172 minecraft:stone
-fill ~163 ~20 ~-171 ~175 ~20 ~-171 minecraft:snow[layers=1]
-fill ~190 ~20 ~-171 ~200 ~20 ~-171 minecraft:stone
-fill ~160 ~20 ~-171 ~162 ~20 ~-171 minecraft:snow_block
-fill ~192 ~20 ~-170 ~200 ~20 ~-170 minecraft:stone
-setblock ~191 ~20 ~-170 minecraft:mossy_cobblestone
-setblock ~190 ~20 ~-170 minecraft:stone
-fill ~165 ~20 ~-170 ~174 ~20 ~-170 minecraft:snow[layers=1]
-fill ~160 ~20 ~-170 ~164 ~20 ~-170 minecraft:snow_block
-fill ~166 ~20 ~-169 ~173 ~20 ~-169 minecraft:snow[layers=1]
-fill ~160 ~20 ~-169 ~165 ~20 ~-169 minecraft:snow_block
-fill ~188 ~20 ~-171 ~189 ~20 ~-168 minecraft:snow[layers=1]
-setblock ~160 ~20 ~-168 minecraft:stone
-fill ~161 ~20 ~-168 ~166 ~20 ~-168 minecraft:snow_block
-fill ~167 ~20 ~-168 ~172 ~20 ~-168 minecraft:snow[layers=1]
-fill ~191 ~20 ~-169 ~200 ~20 ~-167 minecraft:stone
-fill ~190 ~20 ~-169 ~190 ~20 ~-167 minecraft:mossy_cobblestone
-fill ~167 ~20 ~-167 ~171 ~20 ~-167 minecraft:snow[layers=1]
-fill ~163 ~20 ~-167 ~166 ~20 ~-166 minecraft:snow_block
-fill ~160 ~20 ~-167 ~162 ~20 ~-166 minecraft:stone
-fill ~189 ~20 ~-167 ~189 ~20 ~-166 minecraft:snow[layers=1]
-fill ~190 ~20 ~-166 ~200 ~20 ~-166 minecraft:stone
-fill ~167 ~20 ~-166 ~170 ~20 ~-165 minecraft:snow[layers=1]
-fill ~189 ~20 ~-165 ~190 ~20 ~-165 minecraft:snow[layers=1]
-fill ~164 ~20 ~-165 ~166 ~20 ~-164 minecraft:snow_block
-fill ~160 ~20 ~-165 ~163 ~20 ~-164 minecraft:stone
-fill ~191 ~20 ~-165 ~200 ~20 ~-162 minecraft:stone
-fill ~190 ~20 ~-164 ~190 ~20 ~-162 minecraft:snow[layers=1]
-fill ~167 ~20 ~-164 ~169 ~20 ~-162 minecraft:snow[layers=1]
-fill ~165 ~20 ~-163 ~166 ~20 ~-161 minecraft:snow_block
-fill ~160 ~20 ~-163 ~164 ~20 ~-161 minecraft:stone
-fill ~167 ~20 ~-161 ~168 ~20 ~-161 minecraft:snow[layers=1]
-setblock ~192 ~20 ~-161 minecraft:mossy_cobblestone
-fill ~190 ~20 ~-161 ~191 ~20 ~-161 minecraft:snow[layers=1]
-fill ~193 ~20 ~-161 ~200 ~20 ~-161 minecraft:stone
-fill ~160 ~21 ~-200 ~200 ~21 ~-200 minecraft:stone
-setblock ~192 ~21 ~-199 minecraft:mossy_cobblestone
-fill ~197 ~21 ~-199 ~200 ~21 ~-199 minecraft:stone
-fill ~160 ~21 ~-199 ~191 ~21 ~-199 minecraft:stone
-fill ~195 ~21 ~-199 ~196 ~21 ~-199 minecraft:mossy_cobblestone
-fill ~193 ~21 ~-199 ~194 ~21 ~-199 minecraft:stone
-fill ~160 ~21 ~-198 ~188 ~21 ~-198 minecraft:stone
-fill ~192 ~21 ~-198 ~197 ~21 ~-198 minecraft:snow[layers=1]
-fill ~189 ~21 ~-198 ~191 ~21 ~-198 minecraft:mossy_cobblestone
-fill ~188 ~21 ~-197 ~191 ~21 ~-197 minecraft:snow[layers=1]
-setblock ~187 ~21 ~-197 minecraft:mossy_cobblestone
-fill ~160 ~21 ~-197 ~186 ~21 ~-197 minecraft:stone
-setblock ~185 ~21 ~-196 minecraft:stone
-fill ~183 ~21 ~-196 ~184 ~21 ~-196 minecraft:mossy_cobblestone
-fill ~186 ~21 ~-196 ~188 ~21 ~-196 minecraft:snow[layers=1]
-fill ~199 ~21 ~-198 ~200 ~21 ~-195 minecraft:stone
-fill ~160 ~21 ~-196 ~182 ~21 ~-195 minecraft:stone
-setblock ~183 ~21 ~-195 minecraft:mossy_cobblestone
-fill ~184 ~21 ~-195 ~185 ~21 ~-195 minecraft:snow[layers=1]
-setblock ~181 ~21 ~-194 minecraft:mossy_cobblestone
-fill ~182 ~21 ~-194 ~183 ~21 ~-194 minecraft:snow[layers=1]
-fill ~160 ~21 ~-194 ~180 ~21 ~-194 minecraft:stone
-fill ~180 ~21 ~-193 ~181 ~21 ~-193 minecraft:snow[layers=1]
-fill ~199 ~21 ~-194 ~199 ~21 ~-192 minecraft:mossy_cobblestone
-fill ~200 ~21 ~-194 ~200 ~21 ~-192 minecraft:stone
-fill ~179 ~21 ~-192 ~180 ~21 ~-192 minecraft:snow[layers=1]
-setblock ~178 ~21 ~-192 minecraft:stone
-setblock ~177 ~21 ~-192 minecraft:mossy_cobblestone
-fill ~160 ~21 ~-192 ~176 ~21 ~-191 minecraft:stone
-fill ~177 ~21 ~-191 ~178 ~21 ~-191 minecraft:snow[layers=1]
-fill ~199 ~21 ~-191 ~200 ~21 ~-190 minecraft:stone
-fill ~162 ~21 ~-190 ~163 ~21 ~-190 minecraft:stone
-fill ~175 ~21 ~-190 ~176 ~21 ~-190 minecraft:snow[layers=1]
-fill ~160 ~21 ~-190 ~161 ~21 ~-190 minecraft:mossy_cobblestone
-fill ~171 ~21 ~-190 ~174 ~21 ~-190 minecraft:stone
-setblock ~170 ~21 ~-190 minecraft:mossy_cobblestone
-fill ~164 ~21 ~-190 ~165 ~21 ~-190 minecraft:mossy_cobblestone
-fill ~168 ~21 ~-190 ~169 ~22 ~-190 minecraft:stone
-setblock ~167 ~21 ~-190 minecraft:mossy_cobblestone
-setblock ~166 ~21 ~-190 minecraft:stone
-fill ~198 ~21 ~-196 ~198 ~21 ~-189 minecraft:snow[layers=1]
-setblock ~169 ~21 ~-189 minecraft:stone
-setblock ~168 ~21 ~-189 minecraft:mossy_cobblestone
-setblock ~199 ~21 ~-189 minecraft:mossy_cobblestone
-fill ~170 ~21 ~-189 ~174 ~21 ~-189 minecraft:snow[layers=1]
-fill ~160 ~21 ~-189 ~167 ~21 ~-189 minecraft:snow[layers=1]
-setblock ~200 ~21 ~-189 minecraft:stone
-fill ~197 ~21 ~-188 ~198 ~21 ~-188 minecraft:snow[layers=1]
-fill ~199 ~21 ~-188 ~200 ~21 ~-188 minecraft:stone
-fill ~198 ~21 ~-187 ~200 ~21 ~-187 minecraft:stone
-fill ~197 ~21 ~-187 ~197 ~21 ~-185 minecraft:snow[layers=1]
-fill ~198 ~21 ~-186 ~198 ~21 ~-184 minecraft:mossy_cobblestone
-fill ~196 ~21 ~-184 ~197 ~21 ~-184 minecraft:snow[layers=1]
-fill ~196 ~21 ~-183 ~196 ~21 ~-182 minecraft:snow[layers=1]
-fill ~199 ~21 ~-186 ~200 ~21 ~-181 minecraft:stone
-fill ~197 ~21 ~-183 ~198 ~21 ~-181 minecraft:mossy_cobblestone
-fill ~195 ~21 ~-181 ~196 ~21 ~-180 minecraft:snow[layers=1]
-fill ~197 ~21 ~-180 ~200 ~21 ~-180 minecraft:stone
-fill ~194 ~21 ~-179 ~196 ~21 ~-179 minecraft:snow[layers=1]
-fill ~197 ~21 ~-179 ~198 ~21 ~-178 minecraft:mossy_cobblestone
-setblock ~196 ~21 ~-178 minecraft:stone
-fill ~194 ~21 ~-178 ~195 ~21 ~-178 minecraft:snow[layers=1]
-fill ~193 ~21 ~-177 ~195 ~21 ~-177 minecraft:snow[layers=1]
-fill ~196 ~21 ~-177 ~198 ~21 ~-177 minecraft:mossy_cobblestone
-setblock ~197 ~21 ~-176 minecraft:stone
-fill ~192 ~21 ~-176 ~195 ~21 ~-176 minecraft:snow[layers=1]
-setblock ~198 ~21 ~-176 minecraft:mossy_cobblestone
-setblock ~196 ~21 ~-176 minecraft:mossy_cobblestone
-fill ~192 ~21 ~-175 ~194 ~21 ~-175 minecraft:snow[layers=1]
-fill ~195 ~21 ~-175 ~196 ~21 ~-175 minecraft:stone
-fill ~197 ~21 ~-175 ~198 ~21 ~-175 minecraft:mossy_cobblestone
-fill ~199 ~21 ~-179 ~200 ~21 ~-174 minecraft:stone
-fill ~191 ~21 ~-174 ~193 ~21 ~-174 minecraft:snow[layers=1]
-setblock ~194 ~21 ~-174 minecraft:mossy_cobblestone
-setblock ~195 ~21 ~-174 minecraft:stone
-fill ~196 ~21 ~-174 ~198 ~21 ~-174 minecraft:mossy_cobblestone
-setblock ~194 ~21 ~-173 minecraft:stone
-fill ~195 ~21 ~-173 ~197 ~21 ~-173 minecraft:mossy_cobblestone
-fill ~190 ~21 ~-173 ~192 ~21 ~-173 minecraft:snow[layers=1]
-setblock ~193 ~21 ~-173 minecraft:mossy_cobblestone
-fill ~198 ~21 ~-173 ~200 ~21 ~-172 minecraft:stone
-fill ~194 ~21 ~-172 ~195 ~21 ~-172 minecraft:mossy_cobblestone
-fill ~192 ~21 ~-172 ~193 ~21 ~-172 minecraft:stone
-setblock ~197 ~21 ~-172 minecraft:mossy_cobblestone
-setblock ~196 ~21 ~-172 minecraft:stone
-setblock ~192 ~21 ~-171 minecraft:mossy_cobblestone
-fill ~195 ~21 ~-171 ~198 ~21 ~-171 minecraft:mossy_cobblestone
-fill ~199 ~21 ~-171 ~200 ~21 ~-171 minecraft:stone
-fill ~160 ~21 ~-171 ~162 ~21 ~-171 minecraft:snow[layers=1]
-fill ~193 ~21 ~-171 ~194 ~21 ~-171 minecraft:stone
-setblock ~193 ~21 ~-170 minecraft:mossy_cobblestone
-fill ~160 ~21 ~-170 ~164 ~21 ~-170 minecraft:snow[layers=1]
-fill ~194 ~21 ~-170 ~200 ~21 ~-170 minecraft:stone
-setblock ~192 ~21 ~-170 minecraft:stone
-setblock ~194 ~21 ~-169 minecraft:mossy_cobblestone
-fill ~192 ~21 ~-169 ~193 ~21 ~-169 minecraft:stone
-fill ~160 ~21 ~-169 ~165 ~21 ~-169 minecraft:snow[layers=1]
-fill ~195 ~21 ~-169 ~200 ~21 ~-169 minecraft:stone
-fill ~161 ~21 ~-168 ~166 ~21 ~-168 minecraft:snow[layers=1]
-setblock ~160 ~21 ~-168 minecraft:snow_block
-fill ~192 ~21 ~-168 ~193 ~21 ~-168 minecraft:mossy_cobblestone
-fill ~194 ~21 ~-168 ~200 ~21 ~-168 minecraft:stone
-setblock ~192 ~21 ~-167 minecraft:mossy_cobblestone
-fill ~193 ~21 ~-167 ~200 ~21 ~-167 minecraft:stone
-fill ~190 ~21 ~-172 ~191 ~21 ~-166 minecraft:snow[layers=1]
-fill ~163 ~21 ~-167 ~166 ~21 ~-166 minecraft:snow[layers=1]
-fill ~160 ~21 ~-167 ~162 ~21 ~-166 minecraft:snow_block
-fill ~192 ~21 ~-166 ~200 ~21 ~-166 minecraft:stone
-setblock ~192 ~21 ~-165 minecraft:mossy_cobblestone
-fill ~193 ~21 ~-165 ~200 ~21 ~-165 minecraft:stone
-fill ~161 ~21 ~-165 ~163 ~21 ~-164 minecraft:snow_block
-fill ~160 ~21 ~-165 ~160 ~21 ~-164 minecraft:stone
-fill ~164 ~21 ~-165 ~166 ~21 ~-164 minecraft:snow[layers=1]
-fill ~192 ~21 ~-164 ~193 ~21 ~-164 minecraft:mossy_cobblestone
-fill ~194 ~21 ~-164 ~200 ~21 ~-164 minecraft:stone
-fill ~191 ~21 ~-165 ~191 ~21 ~-163 minecraft:snow[layers=1]
-fill ~162 ~21 ~-163 ~164 ~21 ~-163 minecraft:snow_block
-fill ~192 ~21 ~-163 ~200 ~21 ~-163 minecraft:stone
-fill ~160 ~21 ~-163 ~161 ~21 ~-163 minecraft:stone
-fill ~191 ~21 ~-162 ~192 ~21 ~-162 minecraft:snow[layers=1]
-fill ~165 ~21 ~-163 ~166 ~21 ~-161 minecraft:snow[layers=1]
-fill ~160 ~21 ~-162 ~162 ~21 ~-161 minecraft:stone
-fill ~163 ~21 ~-162 ~164 ~21 ~-161 minecraft:snow_block
-fill ~193 ~21 ~-162 ~193 ~21 ~-161 minecraft:mossy_cobblestone
-fill ~194 ~21 ~-162 ~200 ~21 ~-161 minecraft:stone
-setblock ~192 ~21 ~-161 minecraft:snow[layers=1]
-fill ~195 ~22 ~-200 ~197 ~22 ~-200 minecraft:stone
-fill ~160 ~22 ~-200 ~193 ~22 ~-200 minecraft:stone
-setblock ~199 ~22 ~-200 minecraft:stone
-setblock ~194 ~22 ~-200 minecraft:mossy_cobblestone
-setblock ~198 ~22 ~-200 minecraft:mossy_cobblestone
-setblock ~200 ~22 ~-200 minecraft:mossy_cobblestone
-setblock ~188 ~22 ~-199 minecraft:mossy_cobblestone
-setblock ~191 ~22 ~-199 minecraft:stone
-fill ~192 ~22 ~-199 ~199 ~22 ~-199 minecraft:snow[layers=1]
-setblock ~189 ~22 ~-199 minecraft:stone
-fill ~160 ~22 ~-199 ~187 ~22 ~-199 minecraft:stone
-setblock ~200 ~22 ~-199 minecraft:stone
-setblock ~190 ~22 ~-199 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-198 ~185 ~22 ~-198 minecraft:stone
-fill ~188 ~22 ~-198 ~191 ~22 ~-198 minecraft:snow[layers=1]
-fill ~186 ~22 ~-198 ~187 ~22 ~-198 minecraft:mossy_cobblestone
-fill ~200 ~22 ~-198 ~200 ~22 ~-197 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-197 ~184 ~22 ~-197 minecraft:stone
-fill ~185 ~22 ~-197 ~187 ~22 ~-197 minecraft:snow[layers=1]
-fill ~160 ~22 ~-196 ~182 ~22 ~-196 minecraft:stone
-fill ~183 ~22 ~-196 ~185 ~22 ~-196 minecraft:snow[layers=1]
-fill ~182 ~22 ~-195 ~183 ~22 ~-195 minecraft:snow[layers=1]
-fill ~160 ~22 ~-195 ~179 ~22 ~-195 minecraft:stone
-fill ~180 ~22 ~-195 ~181 ~22 ~-195 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-194 ~177 ~22 ~-194 minecraft:stone
-fill ~180 ~22 ~-194 ~181 ~22 ~-194 minecraft:snow[layers=1]
-fill ~178 ~22 ~-194 ~179 ~22 ~-194 minecraft:mossy_cobblestone
-fill ~177 ~22 ~-193 ~178 ~22 ~-193 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-193 ~176 ~22 ~-193 minecraft:stone
-setblock ~179 ~22 ~-193 minecraft:snow[layers=1]
-fill ~200 ~22 ~-196 ~200 ~22 ~-192 minecraft:stone
-fill ~177 ~22 ~-192 ~178 ~22 ~-192 minecraft:snow[layers=1]
-setblock ~176 ~22 ~-192 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-192 ~175 ~22 ~-192 minecraft:stone
-fill ~175 ~22 ~-191 ~176 ~22 ~-191 minecraft:snow[layers=1]
-setblock ~168 ~22 ~-191 minecraft:mossy_cobblestone
-fill ~160 ~22 ~-191 ~167 ~22 ~-191 minecraft:stone
-fill ~169 ~22 ~-191 ~173 ~22 ~-191 minecraft:stone
-setblock ~174 ~22 ~-191 minecraft:mossy_cobblestone
-fill ~170 ~22 ~-190 ~174 ~22 ~-190 minecraft:snow[layers=1]
-fill ~160 ~22 ~-190 ~167 ~22 ~-190 minecraft:snow[layers=1]
-fill ~168 ~22 ~-189 ~169 ~22 ~-189 minecraft:snow[layers=1]
-fill ~199 ~22 ~-198 ~199 ~22 ~-188 minecraft:snow[layers=1]
-fill ~200 ~22 ~-191 ~200 ~22 ~-188 minecraft:mossy_cobblestone
-fill ~198 ~22 ~-187 ~199 ~22 ~-187 minecraft:snow[layers=1]
-setblock ~200 ~22 ~-187 minecraft:stone
-fill ~199 ~22 ~-186 ~200 ~22 ~-186 minecraft:stone
-setblock ~200 ~22 ~-185 minecraft:stone
-setblock ~199 ~22 ~-185 minecraft:mossy_cobblestone
-fill ~198 ~22 ~-186 ~198 ~22 ~-184 minecraft:snow[layers=1]
-fill ~199 ~22 ~-184 ~200 ~22 ~-179 minecraft:stone
-fill ~197 ~22 ~-183 ~198 ~22 ~-179 minecraft:snow[layers=1]
-fill ~200 ~22 ~-178 ~200 ~22 ~-177 minecraft:stone
-fill ~199 ~22 ~-178 ~199 ~22 ~-177 minecraft:mossy_cobblestone
-fill ~196 ~22 ~-178 ~198 ~22 ~-176 minecraft:snow[layers=1]
-fill ~199 ~22 ~-176 ~200 ~22 ~-176 minecraft:stone
-fill ~195 ~22 ~-175 ~198 ~22 ~-175 minecraft:snow[layers=1]
-setblock ~200 ~22 ~-175 minecraft:mossy_cobblestone
-setblock ~199 ~22 ~-175 minecraft:stone
-fill ~194 ~22 ~-174 ~198 ~22 ~-174 minecraft:snow[layers=1]
-fill ~199 ~22 ~-174 ~200 ~22 ~-173 minecraft:mossy_cobblestone
-fill ~193 ~22 ~-173 ~198 ~22 ~-173 minecraft:snow[layers=1]
-fill ~192 ~22 ~-172 ~198 ~22 ~-171 minecraft:snow[layers=1]
-fill ~199 ~22 ~-172 ~200 ~22 ~-171 minecraft:stone
-fill ~198 ~22 ~-170 ~199 ~22 ~-170 minecraft:mossy_cobblestone
-fill ~192 ~22 ~-170 ~197 ~22 ~-170 minecraft:snow[layers=1]
-fill ~200 ~22 ~-170 ~200 ~22 ~-169 minecraft:stone
-fill ~196 ~22 ~-169 ~199 ~22 ~-169 minecraft:mossy_cobblestone
-fill ~192 ~22 ~-169 ~195 ~22 ~-169 minecraft:snow[layers=1]
-fill ~198 ~22 ~-168 ~200 ~22 ~-168 minecraft:stone
-setblock ~195 ~22 ~-168 minecraft:stone
-setblock ~160 ~22 ~-168 minecraft:snow[layers=1]
-fill ~196 ~22 ~-168 ~197 ~22 ~-168 minecraft:mossy_cobblestone
-fill ~192 ~22 ~-168 ~194 ~22 ~-168 minecraft:snow[layers=1]
-fill ~197 ~22 ~-167 ~200 ~22 ~-167 minecraft:stone
-setblock ~196 ~22 ~-167 minecraft:mossy_cobblestone
-fill ~194 ~22 ~-167 ~195 ~22 ~-167 minecraft:stone
-fill ~160 ~22 ~-167 ~162 ~22 ~-166 minecraft:snow[layers=1]
-setblock ~194 ~22 ~-166 minecraft:stone
-fill ~196 ~22 ~-166 ~200 ~22 ~-166 minecraft:stone
-setblock ~195 ~22 ~-166 minecraft:mossy_cobblestone
-fill ~194 ~22 ~-165 ~200 ~22 ~-165 minecraft:stone
-fill ~160 ~22 ~-165 ~160 ~22 ~-164 minecraft:snow_block
-fill ~161 ~22 ~-165 ~163 ~22 ~-164 minecraft:snow[layers=1]
-setblock ~194 ~22 ~-164 minecraft:stone
-fill ~196 ~22 ~-164 ~200 ~23 ~-164 minecraft:stone
-setblock ~195 ~22 ~-164 minecraft:mossy_cobblestone
-fill ~192 ~22 ~-167 ~193 ~22 ~-163 minecraft:snow[layers=1]
-fill ~160 ~22 ~-163 ~161 ~22 ~-163 minecraft:snow_block
-fill ~162 ~22 ~-163 ~164 ~22 ~-163 minecraft:snow[layers=1]
-fill ~194 ~22 ~-163 ~194 ~22 ~-162 minecraft:mossy_cobblestone
-fill ~195 ~22 ~-163 ~200 ~22 ~-162 minecraft:stone
-fill ~160 ~22 ~-162 ~162 ~22 ~-162 minecraft:snow_block
-fill ~193 ~22 ~-162 ~193 ~22 ~-161 minecraft:snow[layers=1]
-fill ~163 ~22 ~-162 ~164 ~22 ~-161 minecraft:snow[layers=1]
-setblock ~160 ~22 ~-161 minecraft:stone
-fill ~161 ~22 ~-161 ~162 ~22 ~-161 minecraft:snow_block
-fill ~194 ~22 ~-161 ~200 ~22 ~-161 minecraft:stone
-fill ~190 ~23 ~-200 ~191 ~23 ~-200 minecraft:mossy_cobblestone
-fill ~193 ~23 ~-200 ~200 ~23 ~-200 minecraft:snow[layers=1]
-fill ~160 ~23 ~-200 ~189 ~23 ~-200 minecraft:stone
-setblock ~192 ~23 ~-200 minecraft:stone
-fill ~188 ~23 ~-199 ~191 ~23 ~-199 minecraft:snow[layers=1]
-fill ~185 ~23 ~-199 ~187 ~23 ~-199 minecraft:mossy_cobblestone
-fill ~160 ~23 ~-199 ~184 ~23 ~-199 minecraft:stone
-setblock ~183 ~23 ~-198 minecraft:mossy_cobblestone
-fill ~185 ~23 ~-198 ~187 ~23 ~-198 minecraft:snow[layers=1]
-setblock ~184 ~23 ~-198 minecraft:stone
-fill ~160 ~23 ~-198 ~182 ~23 ~-197 minecraft:stone
-fill ~183 ~23 ~-197 ~184 ~23 ~-197 minecraft:snow[layers=1]
-fill ~181 ~23 ~-196 ~182 ~23 ~-196 minecraft:snow[layers=1]
-setblock ~180 ~23 ~-196 minecraft:mossy_cobblestone
-fill ~160 ~23 ~-196 ~179 ~24 ~-196 minecraft:stone
-fill ~160 ~23 ~-195 ~177 ~24 ~-195 minecraft:stone
-fill ~180 ~23 ~-195 ~181 ~23 ~-195 minecraft:snow[layers=1]
-fill ~178 ~23 ~-195 ~179 ~23 ~-195 minecraft:mossy_cobblestone
-fill ~178 ~23 ~-194 ~179 ~23 ~-194 minecraft:snow[layers=1]
-fill ~176 ~23 ~-194 ~177 ~23 ~-194 minecraft:mossy_cobblestone
-fill ~160 ~23 ~-194 ~175 ~23 ~-194 minecraft:stone
-fill ~160 ~23 ~-193 ~174 ~23 ~-193 minecraft:stone
-setblock ~175 ~23 ~-193 minecraft:mossy_cobblestone
-fill ~177 ~23 ~-193 ~178 ~23 ~-193 minecraft:snow[layers=1]
-setblock ~176 ~23 ~-193 minecraft:stone
+fill ~158 ~-24 ~-202 ~202 ~-7 ~-163 minecraft:air
+fill ~158 ~-6 ~-202 ~202 ~11 ~-163 minecraft:air
+fill ~158 ~12 ~-202 ~202 ~29 ~-163 minecraft:air
+fill ~158 ~30 ~-202 ~202 ~47 ~-163 minecraft:air
+fill ~158 ~48 ~-202 ~202 ~60 ~-163 minecraft:air
+fill ~158 ~-24 ~-202 ~202 ~-17 ~-163 minecraft:deepslate
+fill ~158 ~-16 ~-202 ~202 ~1 ~-163 minecraft:stone
+fill ~158 ~2 ~-202 ~202 ~8 ~-163 minecraft:stone
+fill ~158 ~9 ~-202 ~202 ~14 ~-190 minecraft:stone
+fill ~159 ~9 ~-189 ~202 ~21 ~-189 minecraft:stone
+fill ~158 ~9 ~-189 ~158 ~11 ~-189 minecraft:dirt
+fill ~160 ~9 ~-188 ~202 ~20 ~-187 minecraft:stone
+fill ~158 ~9 ~-188 ~159 ~11 ~-187 minecraft:dirt
+fill ~158 ~9 ~-186 ~160 ~11 ~-186 minecraft:dirt
+fill ~161 ~9 ~-186 ~202 ~21 ~-186 minecraft:stone
+fill ~162 ~9 ~-185 ~202 ~21 ~-184 minecraft:stone
+fill ~158 ~9 ~-185 ~161 ~11 ~-184 minecraft:dirt
+fill ~158 ~9 ~-183 ~162 ~11 ~-182 minecraft:dirt
+fill ~163 ~9 ~-183 ~202 ~22 ~-182 minecraft:stone
+fill ~164 ~9 ~-181 ~202 ~21 ~-179 minecraft:stone
+fill ~158 ~9 ~-181 ~163 ~11 ~-179 minecraft:dirt
+fill ~158 ~9 ~-178 ~164 ~11 ~-166 minecraft:dirt
+fill ~165 ~9 ~-178 ~202 ~22 ~-166 minecraft:stone
+fill ~164 ~9 ~-165 ~202 ~22 ~-163 minecraft:stone
+fill ~158 ~9 ~-165 ~163 ~11 ~-163 minecraft:dirt
+setblock ~158 ~12 ~-189 minecraft:gravel
+fill ~158 ~12 ~-188 ~159 ~12 ~-187 minecraft:gravel
+fill ~158 ~12 ~-186 ~160 ~12 ~-186 minecraft:gravel
+fill ~158 ~12 ~-185 ~161 ~12 ~-184 minecraft:gravel
+fill ~158 ~12 ~-183 ~162 ~12 ~-182 minecraft:gravel
+fill ~158 ~12 ~-181 ~163 ~12 ~-179 minecraft:gravel
+fill ~158 ~12 ~-178 ~164 ~12 ~-166 minecraft:gravel
+fill ~158 ~12 ~-165 ~163 ~12 ~-163 minecraft:gravel
+setblock ~202 ~15 ~-202 minecraft:andesite
+fill ~158 ~15 ~-202 ~201 ~16 ~-202 minecraft:stone
+fill ~158 ~15 ~-201 ~202 ~16 ~-190 minecraft:stone
+setblock ~198 ~17 ~-202 minecraft:andesite
+setblock ~197 ~17 ~-202 minecraft:stone
+setblock ~196 ~17 ~-202 minecraft:andesite
+fill ~158 ~17 ~-202 ~195 ~17 ~-202 minecraft:stone
+fill ~158 ~17 ~-201 ~198 ~17 ~-201 minecraft:stone
+setblock ~200 ~17 ~-201 minecraft:stone
+setblock ~199 ~17 ~-201 minecraft:andesite
+setblock ~200 ~17 ~-200 minecraft:andesite
+fill ~158 ~17 ~-200 ~199 ~17 ~-200 minecraft:stone
+setblock ~201 ~17 ~-200 minecraft:stone
+fill ~158 ~17 ~-199 ~202 ~17 ~-190 minecraft:stone
+setblock ~195 ~18 ~-202 minecraft:andesite
+fill ~158 ~18 ~-202 ~194 ~18 ~-202 minecraft:stone
+setblock ~197 ~18 ~-201 minecraft:andesite
+fill ~158 ~18 ~-201 ~196 ~18 ~-201 minecraft:stone
+fill ~197 ~18 ~-200 ~198 ~18 ~-200 minecraft:stone
+setblock ~196 ~18 ~-200 minecraft:andesite
+fill ~158 ~18 ~-200 ~195 ~18 ~-200 minecraft:stone
+fill ~199 ~18 ~-199 ~200 ~18 ~-199 minecraft:stone
+setblock ~198 ~18 ~-199 minecraft:andesite
+fill ~158 ~18 ~-199 ~197 ~18 ~-199 minecraft:stone
+setblock ~201 ~18 ~-198 minecraft:andesite
+fill ~158 ~18 ~-198 ~200 ~18 ~-198 minecraft:stone
+setblock ~202 ~18 ~-197 minecraft:andesite
+fill ~158 ~18 ~-197 ~201 ~18 ~-197 minecraft:stone
+fill ~158 ~18 ~-196 ~202 ~18 ~-190 minecraft:stone
+fill ~158 ~19 ~-202 ~192 ~19 ~-202 minecraft:stone
+fill ~158 ~19 ~-201 ~194 ~19 ~-201 minecraft:stone
+setblock ~194 ~19 ~-200 minecraft:stone
+setblock ~195 ~19 ~-200 minecraft:andesite
+setblock ~193 ~19 ~-200 minecraft:andesite
+fill ~158 ~19 ~-200 ~192 ~19 ~-200 minecraft:stone
+fill ~196 ~19 ~-199 ~197 ~19 ~-199 minecraft:stone
+fill ~158 ~19 ~-199 ~193 ~20 ~-199 minecraft:stone
+fill ~194 ~19 ~-199 ~195 ~19 ~-199 minecraft:andesite
+setblock ~199 ~19 ~-198 minecraft:andesite
+setblock ~197 ~19 ~-198 minecraft:andesite
+fill ~158 ~19 ~-198 ~196 ~19 ~-198 minecraft:stone
+setblock ~198 ~19 ~-198 minecraft:stone
+fill ~158 ~19 ~-197 ~197 ~19 ~-197 minecraft:stone
+fill ~198 ~19 ~-197 ~200 ~19 ~-197 minecraft:andesite
+fill ~201 ~19 ~-196 ~202 ~19 ~-196 minecraft:andesite
+fill ~158 ~19 ~-196 ~200 ~19 ~-196 minecraft:stone
+setblock ~202 ~19 ~-195 minecraft:andesite
+fill ~158 ~19 ~-195 ~201 ~19 ~-195 minecraft:stone
+fill ~158 ~19 ~-194 ~202 ~19 ~-190 minecraft:stone
+fill ~158 ~20 ~-202 ~188 ~20 ~-202 minecraft:stone
+fill ~189 ~20 ~-202 ~190 ~20 ~-202 minecraft:andesite
+fill ~190 ~20 ~-201 ~191 ~20 ~-201 minecraft:andesite
+fill ~158 ~20 ~-201 ~189 ~21 ~-201 minecraft:stone
+fill ~158 ~20 ~-200 ~190 ~21 ~-200 minecraft:stone
+fill ~191 ~20 ~-200 ~192 ~20 ~-200 minecraft:andesite
+fill ~158 ~20 ~-198 ~194 ~20 ~-198 minecraft:stone
+fill ~158 ~20 ~-197 ~193 ~20 ~-197 minecraft:stone
+setblock ~194 ~20 ~-197 minecraft:andesite
+fill ~195 ~20 ~-197 ~196 ~20 ~-197 minecraft:stone
+setblock ~196 ~20 ~-196 minecraft:andesite
+fill ~197 ~20 ~-196 ~199 ~20 ~-196 minecraft:stone
+fill ~158 ~20 ~-196 ~195 ~20 ~-196 minecraft:stone
+setblock ~195 ~20 ~-195 minecraft:andesite
+fill ~199 ~20 ~-195 ~201 ~20 ~-195 minecraft:stone
+fill ~196 ~20 ~-195 ~197 ~20 ~-195 minecraft:stone
+setblock ~198 ~20 ~-195 minecraft:andesite
+fill ~158 ~20 ~-195 ~194 ~20 ~-195 minecraft:stone
+setblock ~200 ~20 ~-194 minecraft:andesite
+fill ~158 ~20 ~-194 ~199 ~20 ~-194 minecraft:stone
+fill ~201 ~20 ~-194 ~202 ~20 ~-194 minecraft:stone
+setblock ~201 ~20 ~-193 minecraft:andesite
+setblock ~202 ~20 ~-193 minecraft:stone
+fill ~158 ~20 ~-193 ~200 ~20 ~-193 minecraft:stone
+setblock ~202 ~20 ~-192 minecraft:andesite
+fill ~158 ~20 ~-192 ~201 ~20 ~-192 minecraft:stone
+fill ~158 ~20 ~-191 ~202 ~20 ~-190 minecraft:stone
+fill ~158 ~21 ~-202 ~187 ~21 ~-202 minecraft:stone
+setblock ~188 ~21 ~-202 minecraft:andesite
+fill ~158 ~21 ~-199 ~191 ~21 ~-199 minecraft:stone
+fill ~158 ~21 ~-198 ~190 ~21 ~-198 minecraft:stone
+setblock ~191 ~21 ~-198 minecraft:andesite
+fill ~158 ~21 ~-197 ~192 ~21 ~-197 minecraft:stone
+fill ~193 ~21 ~-196 ~193 ~21 ~-195 minecraft:stone
+fill ~158 ~21 ~-196 ~191 ~21 ~-195 minecraft:stone
+fill ~192 ~21 ~-196 ~192 ~21 ~-195 minecraft:andesite
+fill ~194 ~21 ~-195 ~194 ~21 ~-194 minecraft:andesite
+fill ~195 ~21 ~-194 ~199 ~21 ~-194 minecraft:stone
+fill ~158 ~21 ~-194 ~193 ~21 ~-193 minecraft:stone
+fill ~199 ~21 ~-193 ~200 ~21 ~-193 minecraft:stone
+setblock ~197 ~21 ~-193 minecraft:stone
+fill ~194 ~21 ~-193 ~196 ~21 ~-193 minecraft:andesite
+setblock ~198 ~21 ~-193 minecraft:andesite
+fill ~198 ~21 ~-192 ~199 ~21 ~-192 minecraft:stone
+fill ~196 ~21 ~-192 ~197 ~21 ~-192 minecraft:andesite
+fill ~200 ~21 ~-192 ~201 ~21 ~-192 minecraft:andesite
+fill ~158 ~21 ~-192 ~195 ~21 ~-192 minecraft:stone
+fill ~158 ~21 ~-191 ~199 ~21 ~-191 minecraft:stone
+fill ~200 ~21 ~-191 ~202 ~21 ~-191 minecraft:andesite
+setblock ~201 ~21 ~-190 minecraft:andesite
+setblock ~202 ~21 ~-190 minecraft:stone
+fill ~158 ~21 ~-190 ~200 ~21 ~-190 minecraft:stone
+setblock ~202 ~21 ~-188 minecraft:andesite
+fill ~160 ~21 ~-188 ~201 ~21 ~-188 minecraft:stone
+fill ~160 ~21 ~-187 ~202 ~21 ~-187 minecraft:stone
+fill ~158 ~22 ~-202 ~184 ~22 ~-202 minecraft:stone
+setblock ~186 ~22 ~-202 minecraft:stone
+setblock ~185 ~22 ~-202 minecraft:andesite
+setblock ~187 ~22 ~-202 minecraft:andesite
+fill ~158 ~22 ~-201 ~188 ~22 ~-201 minecraft:stone
+fill ~158 ~22 ~-200 ~187 ~23 ~-200 minecraft:stone
+setblock ~188 ~22 ~-200 minecraft:andesite
+fill ~158 ~22 ~-199 ~189 ~22 ~-199 minecraft:stone
+fill ~158 ~22 ~-198 ~190 ~22 ~-194 minecraft:stone
+fill ~191 ~22 ~-196 ~191 ~22 ~-194 minecraft:andesite
+setblock ~192 ~22 ~-194 minecraft:stone
+setblock ~193 ~22 ~-193 minecraft:andesite
+fill ~158 ~22 ~-193 ~192 ~22 ~-193 minecraft:stone
+fill ~195 ~22 ~-192 ~195 ~22 ~-191 minecraft:andesite
+fill ~158 ~22 ~-192 ~194 ~22 ~-191 minecraft:stone
+fill ~196 ~22 ~-191 ~198 ~22 ~-191 minecraft:stone
+setblock ~199 ~22 ~-191 minecraft:andesite
+fill ~199 ~22 ~-190 ~200 ~22 ~-190 minecraft:stone
+fill ~158 ~22 ~-190 ~196 ~22 ~-190 minecraft:stone
+fill ~197 ~22 ~-190 ~198 ~22 ~-190 minecraft:andesite
+setblock ~201 ~22 ~-189 minecraft:andesite
+fill ~159 ~22 ~-189 ~200 ~22 ~-189 minecraft:stone
+fill ~199 ~22 ~-188 ~201 ~22 ~-188 minecraft:andesite
+fill ~160 ~22 ~-188 ~198 ~22 ~-188 minecraft:stone
+fill ~160 ~22 ~-187 ~200 ~22 ~-187 minecraft:stone
+fill ~161 ~22 ~-186 ~200 ~22 ~-186 minecraft:stone
+fill ~201 ~22 ~-187 ~201 ~22 ~-185 minecraft:andesite
+fill ~202 ~22 ~-186 ~202 ~22 ~-185 minecraft:stone
+fill ~162 ~22 ~-185 ~200 ~22 ~-185 minecraft:stone
+setblock ~202 ~22 ~-184 minecraft:andesite
+fill ~162 ~22 ~-184 ~201 ~22 ~-184 minecraft:stone
+setblock ~202 ~22 ~-181 minecraft:andesite
+fill ~164 ~22 ~-181 ~201 ~22 ~-181 minecraft:stone
+fill ~164 ~22 ~-180 ~202 ~22 ~-179 minecraft:stone
+fill ~158 ~23 ~-202 ~179 ~23 ~-202 minecraft:stone
+setblock ~180 ~23 ~-202 minecraft:andesite
+fill ~181 ~23 ~-202 ~184 ~23 ~-202 minecraft:stone
+fill ~158 ~23 ~-201 ~186 ~23 ~-201 minecraft:stone
+fill ~158 ~23 ~-199 ~188 ~23 ~-198 minecraft:stone
+fill ~158 ~23 ~-197 ~187 ~24 ~-197 minecraft:stone
+fill ~188 ~23 ~-197 ~189 ~23 ~-197 minecraft:andesite
+fill ~158 ~23 ~-196 ~189 ~23 ~-196 minecraft:stone
+fill ~160 ~23 ~-195 ~190 ~23 ~-195 minecraft:stone
+setblock ~159 ~23 ~-195 minecraft:andesite
+fill ~158 ~23 ~-195 ~158 ~23 ~-194 minecraft:stone
+fill ~159 ~23 ~-194 ~160 ~23 ~-194 minecraft:andesite
+setblock ~190 ~23 ~-194 minecraft:andesite
+fill ~161 ~23 ~-194 ~189 ~23 ~-194 minecraft:stone
+fill ~165 ~23 ~-193 ~191 ~23 ~-193 minecraft:stone
+setblock ~164 ~23 ~-193 minecraft:andesite
+fill ~160 ~23 ~-193 ~163 ~23 ~-193 minecraft:stone
+fill ~158 ~23 ~-193 ~159 ~23 ~-193 minecraft:andesite
+setblock ~158 ~23 ~-192 minecraft:andesite
+fill ~164 ~23 ~-192 ~191 ~23 ~-192 minecraft:stone
+setblock ~159 ~23 ~-192 minecraft:stone
+setblock ~163 ~23 ~-192 minecraft:andesite
+fill ~160 ~23 ~-192 ~161 ~23 ~-192 minecraft:andesite
 setblock ~162 ~23 ~-192 minecraft:stone
-fill ~166 ~23 ~-192 ~167 ~23 ~-192 minecraft:stone
-fill ~174 ~23 ~-192 ~176 ~23 ~-192 minecraft:snow[layers=1]
-setblock ~168 ~23 ~-192 minecraft:mossy_cobblestone
-setblock ~160 ~23 ~-192 minecraft:stone
-setblock ~161 ~23 ~-192 minecraft:mossy_cobblestone
-setblock ~163 ~23 ~-192 minecraft:mossy_cobblestone
-fill ~172 ~23 ~-192 ~173 ~23 ~-192 minecraft:mossy_cobblestone
-fill ~169 ~23 ~-192 ~171 ~23 ~-192 minecraft:stone
-setblock ~165 ~23 ~-192 minecraft:mossy_cobblestone
-setblock ~164 ~23 ~-192 minecraft:stone
-fill ~160 ~23 ~-191 ~174 ~23 ~-191 minecraft:snow[layers=1]
-fill ~168 ~23 ~-190 ~169 ~23 ~-190 minecraft:snow[layers=1]
-fill ~200 ~23 ~-199 ~200 ~23 ~-187 minecraft:snow[layers=1]
-setblock ~200 ~23 ~-186 minecraft:mossy_cobblestone
-fill ~200 ~23 ~-185 ~200 ~23 ~-184 minecraft:stone
-setblock ~200 ~23 ~-183 minecraft:mossy_cobblestone
-setblock ~200 ~23 ~-182 minecraft:stone
-fill ~200 ~23 ~-181 ~200 ~23 ~-179 minecraft:mossy_cobblestone
-setblock ~200 ~23 ~-178 minecraft:stone
-fill ~199 ~23 ~-186 ~199 ~23 ~-177 minecraft:snow[layers=1]
-setblock ~200 ~23 ~-177 minecraft:mossy_cobblestone
-fill ~199 ~23 ~-176 ~200 ~23 ~-171 minecraft:snow[layers=1]
-fill ~198 ~23 ~-170 ~199 ~23 ~-170 minecraft:snow[layers=1]
-fill ~196 ~23 ~-169 ~199 ~23 ~-169 minecraft:snow[layers=1]
-fill ~200 ~23 ~-170 ~200 ~23 ~-168 minecraft:stone
-fill ~195 ~23 ~-168 ~198 ~23 ~-168 minecraft:snow[layers=1]
-setblock ~199 ~23 ~-168 minecraft:mossy_cobblestone
-fill ~194 ~23 ~-167 ~197 ~23 ~-167 minecraft:snow[layers=1]
-setblock ~198 ~23 ~-167 minecraft:mossy_cobblestone
-fill ~199 ~23 ~-167 ~200 ~23 ~-166 minecraft:stone
-fill ~194 ~23 ~-166 ~196 ~23 ~-166 minecraft:snow[layers=1]
-fill ~197 ~23 ~-166 ~198 ~23 ~-166 minecraft:mossy_cobblestone
-fill ~198 ~23 ~-165 ~200 ~23 ~-165 minecraft:stone
-setblock ~197 ~23 ~-165 minecraft:mossy_cobblestone
-setblock ~196 ~23 ~-165 minecraft:stone
-fill ~194 ~23 ~-165 ~195 ~23 ~-164 minecraft:snow[layers=1]
-fill ~160 ~23 ~-165 ~160 ~23 ~-164 minecraft:snow[layers=1]
-fill ~160 ~23 ~-163 ~161 ~23 ~-163 minecraft:snow[layers=1]
-fill ~195 ~23 ~-163 ~200 ~23 ~-163 minecraft:stone
-fill ~160 ~23 ~-162 ~162 ~23 ~-162 minecraft:snow[layers=1]
-fill ~194 ~23 ~-163 ~194 ~23 ~-161 minecraft:snow[layers=1]
-fill ~196 ~23 ~-162 ~200 ~23 ~-161 minecraft:stone
-fill ~195 ~23 ~-162 ~195 ~23 ~-161 minecraft:mossy_cobblestone
-setblock ~160 ~23 ~-161 minecraft:snow_block
-fill ~161 ~23 ~-161 ~162 ~23 ~-161 minecraft:snow[layers=1]
-fill ~160 ~24 ~-200 ~185 ~24 ~-200 minecraft:stone
-fill ~186 ~24 ~-200 ~187 ~24 ~-200 minecraft:mossy_cobblestone
-fill ~188 ~24 ~-200 ~192 ~24 ~-200 minecraft:snow[layers=1]
-fill ~182 ~24 ~-199 ~184 ~24 ~-199 minecraft:mossy_cobblestone
-fill ~160 ~24 ~-199 ~181 ~24 ~-199 minecraft:stone
-fill ~185 ~24 ~-199 ~187 ~24 ~-199 minecraft:snow[layers=1]
-fill ~160 ~24 ~-198 ~180 ~24 ~-198 minecraft:stone
-fill ~183 ~24 ~-198 ~184 ~24 ~-198 minecraft:snow[layers=1]
-fill ~181 ~24 ~-198 ~182 ~24 ~-198 minecraft:mossy_cobblestone
-fill ~181 ~24 ~-197 ~182 ~24 ~-197 minecraft:snow[layers=1]
-fill ~160 ~24 ~-197 ~178 ~24 ~-197 minecraft:stone
-setblock ~179 ~24 ~-197 minecraft:mossy_cobblestone
-setblock ~180 ~24 ~-197 minecraft:stone
-setblock ~180 ~24 ~-196 minecraft:snow[layers=1]
-fill ~178 ~24 ~-195 ~179 ~24 ~-195 minecraft:snow[layers=1]
-fill ~176 ~24 ~-194 ~177 ~24 ~-194 minecraft:snow[layers=1]
-setblock ~160 ~24 ~-194 minecraft:mossy_cobblestone
-fill ~174 ~24 ~-194 ~175 ~24 ~-194 minecraft:mossy_cobblestone
-fill ~161 ~24 ~-194 ~173 ~24 ~-194 minecraft:stone
-fill ~174 ~24 ~-193 ~176 ~24 ~-193 minecraft:snow[layers=1]
-fill ~162 ~24 ~-193 ~163 ~24 ~-193 minecraft:mossy_cobblestone
-setblock ~161 ~24 ~-193 minecraft:stone
-setblock ~170 ~24 ~-193 minecraft:stone
-setblock ~160 ~24 ~-193 minecraft:snow[layers=1]
-setblock ~173 ~24 ~-193 minecraft:stone
-fill ~165 ~24 ~-193 ~169 ~24 ~-193 minecraft:mossy_cobblestone
-fill ~171 ~24 ~-193 ~172 ~24 ~-193 minecraft:mossy_cobblestone
-setblock ~164 ~24 ~-193 minecraft:stone
-fill ~160 ~24 ~-192 ~173 ~24 ~-192 minecraft:snow[layers=1]
-fill ~200 ~24 ~-186 ~200 ~24 ~-177 minecraft:snow[layers=1]
-fill ~200 ~24 ~-170 ~200 ~24 ~-169 minecraft:snow[layers=1]
-setblock ~199 ~24 ~-168 minecraft:snow[layers=1]
-fill ~200 ~24 ~-168 ~200 ~24 ~-167 minecraft:mossy_cobblestone
-fill ~198 ~24 ~-167 ~199 ~24 ~-167 minecraft:snow[layers=1]
-fill ~197 ~24 ~-166 ~198 ~24 ~-166 minecraft:snow[layers=1]
-setblock ~200 ~24 ~-166 minecraft:stone
-setblock ~199 ~24 ~-166 minecraft:mossy_cobblestone
-fill ~196 ~24 ~-165 ~197 ~24 ~-165 minecraft:snow[layers=1]
-fill ~199 ~24 ~-165 ~200 ~24 ~-164 minecraft:stone
-fill ~198 ~24 ~-165 ~198 ~24 ~-164 minecraft:mossy_cobblestone
-setblock ~196 ~24 ~-164 minecraft:snow[layers=1]
-setblock ~197 ~24 ~-164 minecraft:stone
-fill ~195 ~24 ~-163 ~196 ~24 ~-163 minecraft:snow[layers=1]
-fill ~197 ~24 ~-163 ~200 ~24 ~-163 minecraft:stone
-fill ~196 ~24 ~-162 ~200 ~24 ~-162 minecraft:stone
-fill ~195 ~24 ~-162 ~195 ~24 ~-161 minecraft:snow[layers=1]
-fill ~197 ~24 ~-161 ~200 ~24 ~-161 minecraft:stone
-fill ~165 ~24 ~-161 ~167 ~24 ~-161 minecraft:spruce_leaves[persistent=true]
-setblock ~160 ~24 ~-161 minecraft:snow[layers=1]
-setblock ~196 ~24 ~-161 minecraft:mossy_cobblestone
-fill ~160 ~25 ~-200 ~183 ~25 ~-200 minecraft:stone
-fill ~184 ~25 ~-200 ~187 ~25 ~-200 minecraft:snow[layers=1]
-fill ~160 ~25 ~-199 ~180 ~25 ~-199 minecraft:stone
-setblock ~181 ~25 ~-199 minecraft:mossy_cobblestone
-fill ~182 ~25 ~-199 ~184 ~25 ~-199 minecraft:snow[layers=1]
-fill ~181 ~25 ~-198 ~182 ~25 ~-198 minecraft:snow[layers=1]
-fill ~179 ~25 ~-198 ~180 ~25 ~-198 minecraft:mossy_cobblestone
-fill ~160 ~25 ~-198 ~178 ~25 ~-198 minecraft:stone
-fill ~160 ~25 ~-197 ~177 ~26 ~-197 minecraft:stone
-setblock ~178 ~25 ~-197 minecraft:mossy_cobblestone
-fill ~179 ~25 ~-197 ~180 ~25 ~-197 minecraft:snow[layers=1]
-fill ~178 ~25 ~-196 ~179 ~25 ~-196 minecraft:snow[layers=1]
-fill ~176 ~25 ~-196 ~177 ~25 ~-196 minecraft:mossy_cobblestone
-fill ~160 ~25 ~-196 ~175 ~25 ~-196 minecraft:stone
-fill ~176 ~25 ~-195 ~177 ~25 ~-195 minecraft:snow[layers=1]
-setblock ~160 ~25 ~-195 minecraft:mossy_cobblestone
-fill ~174 ~25 ~-195 ~175 ~25 ~-195 minecraft:mossy_cobblestone
-fill ~161 ~25 ~-195 ~173 ~25 ~-195 minecraft:stone
-setblock ~162 ~25 ~-194 minecraft:stone
-fill ~174 ~25 ~-194 ~175 ~25 ~-194 minecraft:snow[layers=1]
-setblock ~168 ~25 ~-194 minecraft:stone
-setblock ~161 ~25 ~-194 minecraft:mossy_cobblestone
-fill ~163 ~25 ~-194 ~167 ~25 ~-194 minecraft:mossy_cobblestone
-fill ~169 ~25 ~-194 ~173 ~25 ~-194 minecraft:mossy_cobblestone
-setblock ~160 ~25 ~-194 minecraft:snow[layers=1]
-fill ~161 ~25 ~-193 ~173 ~25 ~-193 minecraft:snow[layers=1]
-fill ~200 ~25 ~-168 ~200 ~25 ~-167 minecraft:snow[layers=1]
-setblock ~200 ~25 ~-166 minecraft:mossy_cobblestone
-setblock ~199 ~25 ~-166 minecraft:snow[layers=1]
-setblock ~198 ~25 ~-165 minecraft:snow[layers=1]
-fill ~199 ~25 ~-165 ~200 ~25 ~-165 minecraft:mossy_cobblestone
-fill ~197 ~25 ~-164 ~198 ~25 ~-164 minecraft:snow[layers=1]
-setblock ~200 ~25 ~-164 minecraft:stone
-setblock ~199 ~25 ~-164 minecraft:mossy_cobblestone
-setblock ~197 ~25 ~-163 minecraft:snow[layers=1]
-fill ~199 ~25 ~-163 ~200 ~25 ~-162 minecraft:stone
-fill ~198 ~25 ~-163 ~198 ~25 ~-162 minecraft:mossy_cobblestone
-setblock ~197 ~25 ~-162 minecraft:stone
-fill ~196 ~25 ~-162 ~196 ~25 ~-161 minecraft:snow[layers=1]
-setblock ~197 ~25 ~-161 minecraft:mossy_cobblestone
-fill ~198 ~25 ~-161 ~200 ~25 ~-161 minecraft:stone
-fill ~182 ~26 ~-200 ~183 ~26 ~-200 minecraft:snow[layers=1]
-fill ~160 ~26 ~-200 ~180 ~26 ~-200 minecraft:stone
-setblock ~181 ~26 ~-200 minecraft:mossy_cobblestone
-setblock ~181 ~26 ~-199 minecraft:snow[layers=1]
-fill ~160 ~26 ~-199 ~178 ~26 ~-199 minecraft:stone
-setblock ~179 ~26 ~-199 minecraft:mossy_cobblestone
-setblock ~180 ~26 ~-199 minecraft:stone
-setblock ~178 ~26 ~-198 minecraft:stone
-fill ~179 ~26 ~-198 ~180 ~26 ~-198 minecraft:snow[layers=1]
-setblock ~177 ~26 ~-198 minecraft:mossy_cobblestone
-fill ~160 ~26 ~-198 ~176 ~27 ~-198 minecraft:stone
-setblock ~178 ~26 ~-197 minecraft:snow[layers=1]
-fill ~160 ~26 ~-196 ~172 ~26 ~-196 minecraft:stone
-setblock ~175 ~26 ~-196 minecraft:stone
-fill ~176 ~26 ~-196 ~177 ~26 ~-196 minecraft:snow[layers=1]
-fill ~173 ~26 ~-196 ~174 ~26 ~-196 minecraft:mossy_cobblestone
-setblock ~162 ~26 ~-195 minecraft:stone
-fill ~174 ~26 ~-195 ~175 ~26 ~-195 minecraft:snow[layers=1]
-setblock ~171 ~26 ~-195 minecraft:stone
-fill ~163 ~26 ~-195 ~165 ~26 ~-195 minecraft:mossy_cobblestone
-setblock ~172 ~26 ~-195 minecraft:mossy_cobblestone
-setblock ~173 ~26 ~-195 minecraft:stone
-fill ~160 ~26 ~-195 ~161 ~26 ~-195 minecraft:snow[layers=1]
-fill ~167 ~26 ~-195 ~170 ~26 ~-195 minecraft:mossy_cobblestone
-setblock ~166 ~26 ~-195 minecraft:stone
-fill ~161 ~26 ~-194 ~173 ~26 ~-194 minecraft:snow[layers=1]
-setblock ~200 ~26 ~-166 minecraft:snow[layers=1]
-fill ~199 ~26 ~-165 ~200 ~26 ~-165 minecraft:snow[layers=1]
-setblock ~200 ~26 ~-164 minecraft:mossy_cobblestone
-setblock ~199 ~26 ~-164 minecraft:snow[layers=1]
-setblock ~198 ~26 ~-163 minecraft:snow[layers=1]
-fill ~199 ~26 ~-163 ~200 ~26 ~-163 minecraft:stone
-fill ~197 ~26 ~-162 ~198 ~26 ~-162 minecraft:snow[layers=1]
-setblock ~200 ~26 ~-162 minecraft:stone
-setblock ~199 ~26 ~-162 minecraft:mossy_cobblestone
-fill ~199 ~26 ~-161 ~200 ~26 ~-161 minecraft:stone
-setblock ~197 ~26 ~-161 minecraft:snow[layers=1]
-setblock ~198 ~26 ~-161 minecraft:mossy_cobblestone
-setblock ~181 ~27 ~-200 minecraft:snow[layers=1]
-fill ~160 ~27 ~-200 ~178 ~27 ~-200 minecraft:stone
-setblock ~179 ~27 ~-200 minecraft:mossy_cobblestone
-setblock ~180 ~27 ~-200 minecraft:stone
-fill ~160 ~27 ~-199 ~177 ~27 ~-199 minecraft:stone
-setblock ~178 ~27 ~-199 minecraft:mossy_cobblestone
-fill ~179 ~27 ~-199 ~180 ~27 ~-199 minecraft:snow[layers=1]
-fill ~177 ~27 ~-198 ~178 ~27 ~-198 minecraft:snow[layers=1]
-setblock ~173 ~27 ~-197 minecraft:mossy_cobblestone
-fill ~160 ~27 ~-197 ~163 ~27 ~-197 minecraft:mossy_cobblestone
-fill ~164 ~27 ~-197 ~172 ~27 ~-197 minecraft:stone
-fill ~174 ~27 ~-197 ~175 ~27 ~-197 minecraft:stone
-fill ~176 ~27 ~-197 ~177 ~27 ~-197 minecraft:snow[layers=1]
-fill ~163 ~27 ~-196 ~164 ~27 ~-196 minecraft:stone
-fill ~165 ~27 ~-196 ~167 ~27 ~-196 minecraft:mossy_cobblestone
-setblock ~172 ~27 ~-196 minecraft:mossy_cobblestone
-fill ~168 ~27 ~-196 ~171 ~27 ~-196 minecraft:stone
-fill ~160 ~27 ~-196 ~162 ~27 ~-196 minecraft:snow[layers=1]
-fill ~173 ~27 ~-196 ~175 ~27 ~-196 minecraft:snow[layers=1]
-fill ~162 ~27 ~-195 ~173 ~27 ~-195 minecraft:snow[layers=1]
-setblock ~200 ~27 ~-164 minecraft:snow[layers=1]
-setblock ~200 ~27 ~-163 minecraft:stone
-fill ~199 ~27 ~-163 ~199 ~27 ~-162 minecraft:snow[layers=1]
-setblock ~200 ~27 ~-162 minecraft:mossy_cobblestone
-setblock ~198 ~27 ~-161 minecraft:snow[layers=1]
-setblock ~200 ~27 ~-161 minecraft:stone
-setblock ~199 ~27 ~-161 minecraft:mossy_cobblestone
-setblock ~178 ~28 ~-200 minecraft:stone
-fill ~179 ~28 ~-200 ~180 ~28 ~-200 minecraft:snow[layers=1]
-setblock ~177 ~28 ~-200 minecraft:mossy_cobblestone
-fill ~160 ~28 ~-200 ~176 ~28 ~-200 minecraft:stone
-fill ~160 ~28 ~-199 ~175 ~28 ~-199 minecraft:stone
-fill ~177 ~28 ~-199 ~178 ~28 ~-199 minecraft:snow[layers=1]
-setblock ~176 ~28 ~-199 minecraft:mossy_cobblestone
-fill ~175 ~28 ~-198 ~176 ~28 ~-198 minecraft:snow[layers=1]
-setblock ~160 ~28 ~-198 minecraft:stone
-fill ~164 ~28 ~-198 ~173 ~28 ~-198 minecraft:stone
-fill ~161 ~28 ~-198 ~163 ~28 ~-198 minecraft:mossy_cobblestone
-setblock ~174 ~28 ~-198 minecraft:mossy_cobblestone
-fill ~170 ~28 ~-197 ~172 ~28 ~-197 minecraft:stone
-fill ~160 ~28 ~-197 ~163 ~28 ~-197 minecraft:snow[layers=1]
-fill ~165 ~28 ~-197 ~169 ~28 ~-197 minecraft:mossy_cobblestone
-fill ~173 ~28 ~-197 ~175 ~28 ~-197 minecraft:snow[layers=1]
-setblock ~164 ~28 ~-197 minecraft:stone
-fill ~163 ~28 ~-196 ~172 ~28 ~-196 minecraft:snow[layers=1]
-fill ~200 ~28 ~-163 ~200 ~28 ~-162 minecraft:snow[layers=1]
-setblock ~200 ~28 ~-161 minecraft:mossy_cobblestone
-setblock ~199 ~28 ~-161 minecraft:snow[layers=1]
-fill ~160 ~29 ~-200 ~175 ~29 ~-200 minecraft:stone
-fill ~177 ~29 ~-200 ~178 ~29 ~-200 minecraft:snow[layers=1]
-setblock ~176 ~29 ~-200 minecraft:mossy_cobblestone
-setblock ~162 ~29 ~-199 minecraft:mossy_cobblestone
-fill ~175 ~29 ~-199 ~176 ~29 ~-199 minecraft:snow[layers=1]
-setblock ~161 ~29 ~-199 minecraft:stone
-setblock ~160 ~29 ~-199 minecraft:mossy_cobblestone
-setblock ~163 ~29 ~-199 minecraft:stone
-fill ~165 ~29 ~-199 ~173 ~29 ~-199 minecraft:stone
-setblock ~174 ~29 ~-199 minecraft:mossy_cobblestone
-setblock ~164 ~29 ~-199 minecraft:mossy_cobblestone
-fill ~164 ~29 ~-198 ~166 ~29 ~-198 minecraft:mossy_cobblestone
-setblock ~168 ~29 ~-198 minecraft:mossy_cobblestone
-fill ~169 ~29 ~-198 ~170 ~29 ~-198 minecraft:stone
-setblock ~167 ~29 ~-198 minecraft:stone
-fill ~160 ~29 ~-198 ~163 ~29 ~-198 minecraft:snow[layers=1]
-fill ~173 ~29 ~-198 ~174 ~29 ~-198 minecraft:snow[layers=1]
-fill ~171 ~29 ~-198 ~172 ~29 ~-198 minecraft:mossy_cobblestone
-fill ~164 ~29 ~-197 ~172 ~29 ~-197 minecraft:snow[layers=1]
-setblock ~200 ~29 ~-161 minecraft:snow[layers=1]
-setblock ~162 ~30 ~-200 minecraft:stone
-fill ~163 ~30 ~-200 ~164 ~30 ~-200 minecraft:mossy_cobblestone
-fill ~175 ~30 ~-200 ~176 ~30 ~-200 minecraft:snow[layers=1]
-fill ~160 ~30 ~-200 ~161 ~30 ~-200 minecraft:mossy_cobblestone
-fill ~173 ~30 ~-200 ~174 ~30 ~-200 minecraft:mossy_cobblestone
-fill ~165 ~30 ~-200 ~172 ~30 ~-200 minecraft:stone
-fill ~166 ~30 ~-199 ~167 ~30 ~-199 minecraft:stone
-setblock ~171 ~30 ~-199 minecraft:stone
-fill ~173 ~30 ~-199 ~174 ~30 ~-199 minecraft:snow[layers=1]
-setblock ~172 ~30 ~-199 minecraft:mossy_cobblestone
-fill ~160 ~30 ~-199 ~164 ~30 ~-199 minecraft:snow[layers=1]
-setblock ~165 ~30 ~-199 minecraft:mossy_cobblestone
-fill ~168 ~30 ~-199 ~170 ~30 ~-199 minecraft:mossy_cobblestone
-fill ~164 ~30 ~-198 ~172 ~30 ~-198 minecraft:snow[layers=1]
-setblock ~166 ~31 ~-200 minecraft:mossy_cobblestone
-fill ~173 ~31 ~-200 ~174 ~31 ~-200 minecraft:snow[layers=1]
-fill ~169 ~31 ~-200 ~170 ~31 ~-200 minecraft:mossy_cobblestone
-setblock ~165 ~31 ~-200 minecraft:stone
-fill ~171 ~31 ~-200 ~172 ~31 ~-200 minecraft:stone
-fill ~160 ~31 ~-200 ~164 ~31 ~-200 minecraft:snow[layers=1]
-fill ~167 ~31 ~-200 ~168 ~31 ~-200 minecraft:stone
-fill ~165 ~31 ~-199 ~172 ~31 ~-199 minecraft:snow[layers=1]
-fill ~165 ~32 ~-200 ~172 ~32 ~-200 minecraft:snow[layers=1]
+setblock ~192 ~23 ~-192 minecraft:andesite
+setblock ~160 ~23 ~-191 minecraft:stone
+setblock ~161 ~23 ~-191 minecraft:andesite
+setblock ~158 ~23 ~-191 minecraft:stone
+fill ~162 ~23 ~-191 ~163 ~23 ~-191 minecraft:stone
+fill ~164 ~23 ~-191 ~165 ~23 ~-191 minecraft:andesite
+setblock ~159 ~23 ~-191 minecraft:andesite
+fill ~166 ~23 ~-191 ~193 ~23 ~-190 minecraft:stone
+setblock ~158 ~23 ~-190 minecraft:andesite
+setblock ~194 ~23 ~-190 minecraft:andesite
+setblock ~165 ~23 ~-190 minecraft:andesite
+fill ~161 ~23 ~-190 ~164 ~23 ~-190 minecraft:stone
+setblock ~159 ~23 ~-190 minecraft:stone
+setblock ~160 ~23 ~-190 minecraft:andesite
+setblock ~161 ~23 ~-189 minecraft:stone
+fill ~159 ~23 ~-189 ~160 ~23 ~-189 minecraft:andesite
+setblock ~162 ~23 ~-189 minecraft:andesite
+fill ~163 ~23 ~-189 ~196 ~23 ~-189 minecraft:stone
+setblock ~196 ~23 ~-188 minecraft:andesite
+fill ~166 ~23 ~-188 ~195 ~23 ~-188 minecraft:stone
+fill ~197 ~23 ~-188 ~198 ~23 ~-188 minecraft:stone
+fill ~164 ~23 ~-188 ~165 ~23 ~-188 minecraft:andesite
+fill ~162 ~23 ~-188 ~163 ~23 ~-188 minecraft:stone
+fill ~160 ~23 ~-188 ~161 ~23 ~-188 minecraft:andesite
+fill ~196 ~23 ~-187 ~199 ~23 ~-187 minecraft:stone
+fill ~161 ~23 ~-187 ~194 ~23 ~-187 minecraft:stone
+setblock ~195 ~23 ~-187 minecraft:andesite
+setblock ~160 ~23 ~-187 minecraft:andesite
+setblock ~161 ~23 ~-186 minecraft:andesite
+fill ~164 ~23 ~-186 ~165 ~23 ~-186 minecraft:andesite
+fill ~162 ~23 ~-186 ~163 ~23 ~-186 minecraft:stone
+fill ~198 ~23 ~-186 ~199 ~23 ~-186 minecraft:andesite
+fill ~167 ~23 ~-186 ~197 ~23 ~-185 minecraft:stone
+fill ~163 ~23 ~-185 ~164 ~23 ~-185 minecraft:andesite
+fill ~198 ~23 ~-185 ~200 ~23 ~-185 minecraft:andesite
+setblock ~165 ~23 ~-185 minecraft:stone
+setblock ~162 ~23 ~-185 minecraft:stone
+fill ~166 ~23 ~-186 ~166 ~23 ~-184 minecraft:dirt
+fill ~167 ~23 ~-184 ~200 ~23 ~-184 minecraft:stone
+fill ~162 ~23 ~-184 ~165 ~23 ~-184 minecraft:stone
+fill ~200 ~23 ~-183 ~201 ~23 ~-183 minecraft:andesite
+setblock ~164 ~23 ~-183 minecraft:andesite
+setblock ~165 ~23 ~-183 minecraft:stone
+fill ~168 ~23 ~-183 ~199 ~23 ~-183 minecraft:stone
+setblock ~163 ~23 ~-183 minecraft:stone
+fill ~168 ~23 ~-182 ~201 ~23 ~-182 minecraft:stone
+setblock ~163 ~23 ~-182 minecraft:andesite
+fill ~164 ~23 ~-182 ~165 ~23 ~-181 minecraft:stone
+setblock ~201 ~23 ~-181 minecraft:andesite
+fill ~168 ~23 ~-181 ~200 ~23 ~-181 minecraft:stone
+fill ~166 ~23 ~-183 ~167 ~23 ~-180 minecraft:dirt
+fill ~168 ~23 ~-180 ~201 ~23 ~-180 minecraft:stone
+fill ~164 ~23 ~-180 ~164 ~23 ~-179 minecraft:stone
+fill ~165 ~23 ~-180 ~165 ~23 ~-178 minecraft:andesite
+fill ~202 ~23 ~-179 ~202 ~23 ~-177 minecraft:stone
+fill ~169 ~23 ~-179 ~200 ~23 ~-177 minecraft:stone
+fill ~201 ~23 ~-179 ~201 ~23 ~-177 minecraft:andesite
+fill ~169 ~23 ~-176 ~202 ~23 ~-176 minecraft:stone
+fill ~169 ~23 ~-175 ~201 ~24 ~-175 minecraft:stone
+setblock ~202 ~23 ~-175 minecraft:andesite
+fill ~166 ~23 ~-179 ~168 ~23 ~-173 minecraft:dirt
+fill ~165 ~23 ~-177 ~165 ~23 ~-173 minecraft:stone
+fill ~169 ~23 ~-174 ~202 ~23 ~-173 minecraft:stone
+setblock ~165 ~23 ~-172 minecraft:andesite
+setblock ~165 ~23 ~-171 minecraft:stone
+fill ~165 ~23 ~-170 ~165 ~23 ~-167 minecraft:andesite
+fill ~170 ~23 ~-172 ~202 ~23 ~-166 minecraft:stone
+fill ~166 ~23 ~-172 ~169 ~23 ~-166 minecraft:dirt
+setblock ~165 ~23 ~-166 minecraft:stone
+setblock ~168 ~23 ~-165 minecraft:andesite
+setblock ~167 ~23 ~-165 minecraft:stone
+fill ~169 ~23 ~-165 ~202 ~23 ~-165 minecraft:stone
+fill ~164 ~23 ~-165 ~165 ~23 ~-164 minecraft:stone
+fill ~166 ~23 ~-165 ~166 ~23 ~-164 minecraft:andesite
+fill ~167 ~23 ~-164 ~202 ~23 ~-164 minecraft:stone
+setblock ~164 ~23 ~-163 minecraft:stone
+setblock ~168 ~23 ~-163 minecraft:andesite
+setblock ~167 ~23 ~-163 minecraft:stone
+fill ~169 ~23 ~-163 ~202 ~23 ~-163 minecraft:stone
+fill ~165 ~23 ~-163 ~166 ~23 ~-163 minecraft:andesite
+setblock ~170 ~24 ~-202 minecraft:andesite
+setblock ~177 ~24 ~-202 minecraft:andesite
+setblock ~168 ~24 ~-202 minecraft:andesite
+fill ~158 ~24 ~-202 ~167 ~24 ~-202 minecraft:stone
+setblock ~169 ~24 ~-202 minecraft:stone
+fill ~171 ~24 ~-202 ~176 ~24 ~-202 minecraft:stone
+fill ~178 ~24 ~-202 ~179 ~24 ~-202 minecraft:stone
+setblock ~181 ~24 ~-201 minecraft:andesite
+fill ~158 ~24 ~-201 ~180 ~24 ~-201 minecraft:stone
+fill ~182 ~24 ~-201 ~183 ~24 ~-201 minecraft:stone
+fill ~184 ~24 ~-200 ~185 ~24 ~-200 minecraft:stone
+fill ~158 ~24 ~-200 ~182 ~24 ~-200 minecraft:stone
+setblock ~183 ~24 ~-200 minecraft:andesite
+fill ~158 ~24 ~-199 ~186 ~24 ~-198 minecraft:stone
+setblock ~187 ~24 ~-198 minecraft:andesite
+fill ~159 ~24 ~-196 ~188 ~24 ~-196 minecraft:stone
+fill ~162 ~24 ~-195 ~188 ~24 ~-195 minecraft:stone
+setblock ~161 ~24 ~-195 minecraft:andesite
+setblock ~189 ~24 ~-195 minecraft:andesite
+fill ~165 ~24 ~-194 ~189 ~24 ~-194 minecraft:stone
+setblock ~164 ~24 ~-194 minecraft:andesite
+setblock ~163 ~24 ~-194 minecraft:stone
+fill ~161 ~24 ~-194 ~161 ~29 ~-194 minecraft:birch_log
+setblock ~165 ~24 ~-193 minecraft:andesite
+fill ~166 ~24 ~-193 ~190 ~24 ~-193 minecraft:stone
+setblock ~165 ~24 ~-192 minecraft:stone
+fill ~167 ~24 ~-192 ~190 ~24 ~-192 minecraft:stone
+setblock ~166 ~24 ~-192 minecraft:andesite
+fill ~166 ~24 ~-191 ~191 ~24 ~-191 minecraft:stone
+setblock ~191 ~24 ~-190 minecraft:andesite
+setblock ~192 ~24 ~-190 minecraft:stone
+fill ~166 ~24 ~-190 ~190 ~24 ~-190 minecraft:stone
+fill ~166 ~24 ~-189 ~192 ~24 ~-189 minecraft:stone
+fill ~167 ~24 ~-188 ~193 ~24 ~-188 minecraft:stone
+setblock ~166 ~24 ~-188 minecraft:andesite
+fill ~166 ~24 ~-187 ~194 ~24 ~-187 minecraft:stone
+fill ~167 ~24 ~-186 ~196 ~24 ~-186 minecraft:stone
+fill ~166 ~24 ~-186 ~166 ~24 ~-185 minecraft:dirt
+setblock ~197 ~24 ~-185 minecraft:stone
+fill ~195 ~24 ~-185 ~196 ~24 ~-185 minecraft:andesite
+fill ~167 ~24 ~-185 ~194 ~24 ~-185 minecraft:stone
+fill ~168 ~24 ~-184 ~198 ~24 ~-184 minecraft:stone
+fill ~197 ~24 ~-183 ~199 ~24 ~-183 minecraft:andesite
+fill ~168 ~24 ~-183 ~196 ~24 ~-183 minecraft:stone
+fill ~166 ~24 ~-184 ~167 ~24 ~-182 minecraft:dirt
+setblock ~199 ~24 ~-182 minecraft:stone
+setblock ~198 ~24 ~-182 minecraft:andesite
+fill ~168 ~24 ~-182 ~197 ~24 ~-182 minecraft:stone
+setblock ~199 ~24 ~-181 minecraft:andesite
+setblock ~200 ~24 ~-181 minecraft:stone
+fill ~169 ~24 ~-181 ~198 ~24 ~-181 minecraft:stone
+setblock ~200 ~24 ~-180 minecraft:andesite
+fill ~169 ~24 ~-180 ~199 ~24 ~-180 minecraft:stone
+fill ~169 ~24 ~-179 ~200 ~24 ~-179 minecraft:stone
+fill ~200 ~24 ~-178 ~200 ~24 ~-177 minecraft:andesite
+fill ~169 ~24 ~-178 ~199 ~24 ~-177 minecraft:stone
+setblock ~201 ~24 ~-176 minecraft:andesite
+fill ~169 ~24 ~-176 ~200 ~24 ~-176 minecraft:stone
+fill ~166 ~24 ~-181 ~168 ~24 ~-175 minecraft:dirt
+fill ~201 ~24 ~-174 ~201 ~24 ~-173 minecraft:andesite
+fill ~170 ~24 ~-174 ~200 ~24 ~-173 minecraft:stone
+fill ~166 ~24 ~-174 ~169 ~24 ~-169 minecraft:dirt
+fill ~202 ~24 ~-172 ~202 ~24 ~-169 minecraft:andesite
+fill ~170 ~24 ~-172 ~201 ~24 ~-169 minecraft:stone
+fill ~166 ~24 ~-168 ~170 ~24 ~-166 minecraft:dirt
+fill ~171 ~24 ~-168 ~202 ~24 ~-165 minecraft:stone
+setblock ~170 ~24 ~-165 minecraft:andesite
+fill ~170 ~24 ~-164 ~202 ~24 ~-163 minecraft:stone
+fill ~158 ~25 ~-202 ~163 ~25 ~-202 minecraft:stone
+fill ~175 ~25 ~-202 ~176 ~25 ~-202 minecraft:stone
+fill ~171 ~25 ~-202 ~174 ~25 ~-202 minecraft:andesite
+setblock ~170 ~25 ~-201 minecraft:andesite
+fill ~177 ~25 ~-201 ~178 ~25 ~-201 minecraft:andesite
+setblock ~169 ~25 ~-201 minecraft:stone
+fill ~171 ~25 ~-201 ~176 ~25 ~-201 minecraft:stone
+fill ~158 ~25 ~-201 ~165 ~25 ~-201 minecraft:stone
+fill ~166 ~25 ~-201 ~168 ~25 ~-201 minecraft:andesite
+setblock ~166 ~25 ~-200 minecraft:stone
+fill ~180 ~25 ~-200 ~181 ~25 ~-200 minecraft:stone
+setblock ~179 ~25 ~-200 minecraft:andesite
+setblock ~165 ~25 ~-200 minecraft:andesite
+fill ~158 ~25 ~-200 ~164 ~26 ~-200 minecraft:stone
+fill ~168 ~25 ~-200 ~178 ~25 ~-200 minecraft:stone
+fill ~167 ~25 ~-200 ~167 ~25 ~-199 minecraft:andesite
+fill ~182 ~25 ~-199 ~184 ~25 ~-199 minecraft:stone
+setblock ~181 ~25 ~-199 minecraft:andesite
+fill ~158 ~25 ~-199 ~166 ~25 ~-199 minecraft:stone
+fill ~168 ~25 ~-199 ~180 ~25 ~-199 minecraft:stone
+fill ~184 ~25 ~-198 ~185 ~25 ~-198 minecraft:andesite
+fill ~158 ~25 ~-198 ~183 ~25 ~-198 minecraft:stone
+setblock ~161 ~25 ~-197 minecraft:andesite
+setblock ~160 ~25 ~-197 minecraft:stone
+fill ~162 ~25 ~-197 ~184 ~25 ~-197 minecraft:stone
+fill ~185 ~25 ~-197 ~186 ~25 ~-197 minecraft:andesite
+fill ~163 ~25 ~-196 ~164 ~25 ~-196 minecraft:andesite
+fill ~165 ~25 ~-196 ~187 ~25 ~-196 minecraft:stone
+fill ~161 ~25 ~-196 ~162 ~25 ~-196 minecraft:stone
+setblock ~187 ~25 ~-195 minecraft:andesite
+fill ~163 ~25 ~-195 ~186 ~25 ~-195 minecraft:stone
+fill ~165 ~25 ~-194 ~188 ~25 ~-194 minecraft:stone
+setblock ~166 ~25 ~-193 minecraft:andesite
+fill ~167 ~25 ~-193 ~189 ~25 ~-190 minecraft:stone
+fill ~190 ~25 ~-191 ~190 ~25 ~-190 minecraft:andesite
+setblock ~191 ~25 ~-189 minecraft:andesite
+fill ~167 ~25 ~-189 ~190 ~25 ~-189 minecraft:stone
+fill ~167 ~25 ~-188 ~192 ~25 ~-187 minecraft:stone
+setblock ~193 ~25 ~-186 minecraft:andesite
+fill ~168 ~25 ~-186 ~192 ~25 ~-186 minecraft:stone
+fill ~168 ~25 ~-185 ~193 ~25 ~-185 minecraft:stone
+fill ~166 ~25 ~-186 ~167 ~25 ~-184 minecraft:dirt
+fill ~193 ~25 ~-184 ~194 ~25 ~-184 minecraft:andesite
+fill ~168 ~25 ~-184 ~192 ~25 ~-184 minecraft:stone
+fill ~169 ~25 ~-183 ~195 ~25 ~-182 minecraft:stone
+fill ~196 ~25 ~-182 ~197 ~25 ~-182 minecraft:andesite
+setblock ~197 ~25 ~-181 minecraft:andesite
+fill ~169 ~25 ~-181 ~196 ~25 ~-181 minecraft:stone
+setblock ~198 ~25 ~-181 minecraft:stone
+fill ~166 ~25 ~-183 ~168 ~25 ~-178 minecraft:dirt
+fill ~169 ~25 ~-180 ~199 ~25 ~-178 minecraft:stone
+fill ~170 ~25 ~-177 ~199 ~25 ~-175 minecraft:stone
+fill ~200 ~25 ~-176 ~200 ~25 ~-175 minecraft:andesite
+fill ~170 ~25 ~-174 ~200 ~25 ~-174 minecraft:stone
+setblock ~200 ~25 ~-173 minecraft:andesite
+fill ~170 ~25 ~-173 ~199 ~25 ~-173 minecraft:stone
+fill ~170 ~25 ~-172 ~200 ~25 ~-172 minecraft:stone
+fill ~166 ~25 ~-177 ~169 ~25 ~-171 minecraft:dirt
+setblock ~200 ~25 ~-171 minecraft:andesite
+fill ~170 ~25 ~-171 ~199 ~25 ~-171 minecraft:stone
+setblock ~201 ~25 ~-171 minecraft:stone
+setblock ~201 ~25 ~-170 minecraft:andesite
+fill ~171 ~25 ~-170 ~200 ~25 ~-170 minecraft:stone
+fill ~166 ~25 ~-170 ~170 ~25 ~-166 minecraft:dirt
+fill ~202 ~25 ~-168 ~202 ~25 ~-166 minecraft:andesite
+fill ~171 ~25 ~-169 ~201 ~25 ~-163 minecraft:stone
+setblock ~170 ~25 ~-163 minecraft:andesite
+fill ~158 ~26 ~-202 ~160 ~26 ~-202 minecraft:stone
+fill ~174 ~26 ~-201 ~175 ~26 ~-201 minecraft:stone
+setblock ~158 ~26 ~-201 minecraft:andesite
+fill ~159 ~26 ~-201 ~162 ~26 ~-201 minecraft:stone
+fill ~173 ~26 ~-201 ~173 ~26 ~-200 minecraft:andesite
+setblock ~171 ~26 ~-200 minecraft:andesite
+setblock ~170 ~26 ~-200 minecraft:stone
+fill ~174 ~26 ~-200 ~176 ~26 ~-200 minecraft:stone
+setblock ~172 ~26 ~-200 minecraft:stone
+fill ~177 ~26 ~-200 ~177 ~26 ~-199 minecraft:andesite
+fill ~162 ~26 ~-199 ~164 ~26 ~-199 minecraft:stone
+setblock ~168 ~26 ~-199 minecraft:andesite
+fill ~170 ~26 ~-199 ~171 ~26 ~-199 minecraft:andesite
+fill ~159 ~26 ~-199 ~160 ~26 ~-199 minecraft:stone
+setblock ~169 ~26 ~-199 minecraft:stone
+setblock ~161 ~26 ~-199 minecraft:andesite
+setblock ~165 ~26 ~-199 minecraft:andesite
+fill ~178 ~26 ~-199 ~179 ~26 ~-199 minecraft:stone
+fill ~172 ~26 ~-199 ~176 ~26 ~-199 minecraft:stone
+setblock ~169 ~26 ~-198 minecraft:andesite
+fill ~170 ~26 ~-198 ~182 ~26 ~-198 minecraft:stone
+fill ~167 ~26 ~-198 ~168 ~26 ~-198 minecraft:stone
+fill ~160 ~26 ~-198 ~162 ~26 ~-198 minecraft:andesite
+fill ~165 ~26 ~-198 ~166 ~26 ~-198 minecraft:andesite
+fill ~163 ~26 ~-198 ~164 ~26 ~-198 minecraft:stone
+setblock ~166 ~26 ~-197 minecraft:stone
+fill ~181 ~26 ~-197 ~182 ~26 ~-197 minecraft:andesite
+fill ~162 ~26 ~-197 ~165 ~26 ~-197 minecraft:andesite
+fill ~183 ~26 ~-197 ~184 ~26 ~-197 minecraft:stone
+fill ~168 ~26 ~-197 ~180 ~26 ~-197 minecraft:stone
+setblock ~167 ~26 ~-197 minecraft:andesite
+setblock ~168 ~26 ~-196 minecraft:andesite
+fill ~169 ~26 ~-196 ~183 ~26 ~-196 minecraft:stone
+setblock ~184 ~26 ~-196 minecraft:andesite
+fill ~165 ~26 ~-196 ~167 ~26 ~-196 minecraft:stone
+setblock ~185 ~26 ~-196 minecraft:stone
+fill ~166 ~26 ~-195 ~186 ~26 ~-195 minecraft:stone
+setblock ~187 ~26 ~-194 minecraft:stone
+setblock ~186 ~26 ~-194 minecraft:andesite
+fill ~167 ~26 ~-194 ~185 ~26 ~-194 minecraft:stone
+fill ~168 ~26 ~-193 ~187 ~26 ~-193 minecraft:stone
+fill ~167 ~26 ~-193 ~167 ~26 ~-192 minecraft:andesite
+fill ~168 ~26 ~-192 ~188 ~26 ~-192 minecraft:stone
+setblock ~189 ~26 ~-191 minecraft:andesite
+fill ~167 ~26 ~-191 ~188 ~26 ~-191 minecraft:stone
+fill ~168 ~26 ~-190 ~189 ~26 ~-190 minecraft:stone
+fill ~167 ~26 ~-190 ~167 ~26 ~-189 minecraft:andesite
+fill ~168 ~26 ~-189 ~190 ~26 ~-189 minecraft:stone
+fill ~167 ~26 ~-188 ~189 ~26 ~-188 minecraft:stone
+setblock ~190 ~26 ~-188 minecraft:andesite
+fill ~168 ~26 ~-187 ~191 ~26 ~-186 minecraft:stone
+fill ~166 ~26 ~-186 ~167 ~26 ~-185 minecraft:dirt
+fill ~168 ~26 ~-185 ~192 ~26 ~-185 minecraft:stone
+fill ~169 ~26 ~-184 ~192 ~26 ~-184 minecraft:stone
+fill ~169 ~26 ~-183 ~193 ~26 ~-182 minecraft:stone
+setblock ~195 ~26 ~-182 minecraft:stone
+setblock ~194 ~26 ~-182 minecraft:andesite
+fill ~166 ~26 ~-184 ~168 ~26 ~-181 minecraft:dirt
+fill ~169 ~26 ~-181 ~195 ~26 ~-181 minecraft:stone
+setblock ~196 ~26 ~-181 minecraft:andesite
+setblock ~197 ~26 ~-180 minecraft:andesite
+fill ~170 ~26 ~-180 ~196 ~27 ~-180 minecraft:stone
+setblock ~198 ~26 ~-179 minecraft:andesite
+fill ~170 ~26 ~-179 ~197 ~26 ~-179 minecraft:stone
+fill ~170 ~26 ~-178 ~198 ~26 ~-176 minecraft:stone
+setblock ~199 ~26 ~-176 minecraft:andesite
+fill ~170 ~26 ~-175 ~199 ~26 ~-174 minecraft:stone
+fill ~166 ~26 ~-180 ~169 ~26 ~-173 minecraft:dirt
+fill ~170 ~26 ~-173 ~198 ~26 ~-173 minecraft:stone
+setblock ~199 ~26 ~-173 minecraft:andesite
+fill ~171 ~26 ~-172 ~199 ~26 ~-172 minecraft:stone
+fill ~171 ~26 ~-171 ~198 ~26 ~-169 minecraft:stone
+fill ~199 ~26 ~-171 ~199 ~26 ~-169 minecraft:andesite
+setblock ~200 ~26 ~-169 minecraft:stone
+fill ~171 ~26 ~-168 ~200 ~26 ~-168 minecraft:stone
+fill ~166 ~26 ~-172 ~170 ~26 ~-167 minecraft:dirt
+fill ~198 ~26 ~-167 ~200 ~26 ~-167 minecraft:stone
+fill ~196 ~26 ~-167 ~197 ~26 ~-167 minecraft:andesite
+fill ~171 ~26 ~-167 ~195 ~26 ~-167 minecraft:stone
+fill ~166 ~26 ~-166 ~171 ~26 ~-166 minecraft:dirt
+fill ~172 ~26 ~-166 ~195 ~26 ~-166 minecraft:stone
+fill ~196 ~26 ~-166 ~199 ~26 ~-166 minecraft:andesite
+setblock ~197 ~26 ~-165 minecraft:andesite
+fill ~195 ~26 ~-165 ~196 ~26 ~-165 minecraft:stone
+setblock ~194 ~26 ~-165 minecraft:andesite
+fill ~171 ~26 ~-165 ~193 ~26 ~-165 minecraft:stone
+setblock ~198 ~26 ~-165 minecraft:stone
+setblock ~199 ~26 ~-165 minecraft:andesite
+fill ~171 ~26 ~-164 ~197 ~26 ~-164 minecraft:stone
+setblock ~198 ~26 ~-164 minecraft:andesite
+setblock ~199 ~26 ~-164 minecraft:stone
+setblock ~197 ~26 ~-163 minecraft:andesite
+setblock ~195 ~26 ~-163 minecraft:andesite
+setblock ~196 ~26 ~-163 minecraft:stone
+fill ~171 ~26 ~-163 ~194 ~26 ~-163 minecraft:stone
+setblock ~198 ~26 ~-163 minecraft:stone
+setblock ~199 ~26 ~-163 minecraft:andesite
+setblock ~160 ~27 ~-201 minecraft:andesite
+setblock ~161 ~27 ~-200 minecraft:andesite
+fill ~172 ~27 ~-199 ~174 ~27 ~-199 minecraft:andesite
+setblock ~162 ~27 ~-199 minecraft:stone
+fill ~175 ~27 ~-199 ~176 ~27 ~-199 minecraft:stone
+setblock ~177 ~27 ~-198 minecraft:andesite
+setblock ~171 ~27 ~-198 minecraft:andesite
+setblock ~170 ~27 ~-198 minecraft:stone
+fill ~172 ~27 ~-198 ~176 ~27 ~-198 minecraft:stone
+setblock ~178 ~27 ~-198 minecraft:stone
+setblock ~170 ~27 ~-197 minecraft:andesite
+fill ~171 ~27 ~-197 ~180 ~27 ~-197 minecraft:stone
+fill ~170 ~27 ~-196 ~179 ~27 ~-196 minecraft:stone
+setblock ~169 ~27 ~-196 minecraft:andesite
+fill ~180 ~27 ~-196 ~182 ~27 ~-196 minecraft:andesite
+fill ~168 ~27 ~-195 ~184 ~27 ~-195 minecraft:stone
+fill ~170 ~27 ~-194 ~184 ~27 ~-194 minecraft:stone
+fill ~168 ~27 ~-194 ~169 ~27 ~-194 minecraft:andesite
+setblock ~185 ~27 ~-194 minecraft:andesite
+fill ~169 ~27 ~-193 ~186 ~27 ~-193 minecraft:stone
+fill ~168 ~27 ~-193 ~168 ~27 ~-191 minecraft:andesite
+fill ~169 ~27 ~-192 ~187 ~27 ~-191 minecraft:stone
+setblock ~188 ~27 ~-191 minecraft:andesite
+fill ~168 ~27 ~-190 ~188 ~27 ~-190 minecraft:stone
+fill ~168 ~27 ~-189 ~189 ~27 ~-189 minecraft:stone
+fill ~169 ~27 ~-188 ~189 ~27 ~-188 minecraft:stone
+fill ~168 ~27 ~-188 ~168 ~27 ~-187 minecraft:andesite
+setblock ~166 ~27 ~-186 minecraft:andesite
+setblock ~166 ~27 ~-185 minecraft:stone
+fill ~169 ~27 ~-187 ~190 ~27 ~-184 minecraft:stone
+fill ~191 ~27 ~-185 ~191 ~27 ~-184 minecraft:andesite
+setblock ~166 ~27 ~-184 minecraft:andesite
+fill ~167 ~27 ~-186 ~168 ~27 ~-183 minecraft:dirt
+fill ~169 ~27 ~-183 ~191 ~27 ~-183 minecraft:stone
+setblock ~166 ~27 ~-183 minecraft:stone
+setblock ~192 ~27 ~-183 minecraft:andesite
+fill ~170 ~27 ~-182 ~192 ~27 ~-182 minecraft:stone
+setblock ~193 ~27 ~-182 minecraft:andesite
+setblock ~166 ~27 ~-182 minecraft:andesite
+fill ~170 ~27 ~-181 ~194 ~27 ~-181 minecraft:stone
+fill ~170 ~27 ~-179 ~197 ~27 ~-178 minecraft:stone
+fill ~166 ~27 ~-181 ~166 ~27 ~-177 minecraft:stone
+fill ~170 ~27 ~-177 ~198 ~27 ~-176 minecraft:stone
+fill ~167 ~27 ~-182 ~169 ~27 ~-175 minecraft:dirt
+setblock ~198 ~27 ~-175 minecraft:andesite
+fill ~170 ~27 ~-175 ~197 ~27 ~-175 minecraft:stone
+fill ~166 ~27 ~-176 ~166 ~27 ~-174 minecraft:andesite
+fill ~171 ~27 ~-174 ~198 ~27 ~-174 minecraft:stone
+setblock ~166 ~27 ~-173 minecraft:stone
+fill ~171 ~27 ~-173 ~197 ~27 ~-172 minecraft:stone
+fill ~198 ~27 ~-173 ~198 ~27 ~-172 minecraft:andesite
+fill ~166 ~27 ~-172 ~166 ~27 ~-171 minecraft:andesite
+fill ~167 ~27 ~-174 ~170 ~27 ~-170 minecraft:dirt
+fill ~171 ~27 ~-171 ~198 ~27 ~-170 minecraft:stone
+setblock ~197 ~27 ~-169 minecraft:andesite
+setblock ~195 ~27 ~-169 minecraft:andesite
+setblock ~196 ~27 ~-169 minecraft:stone
+fill ~172 ~27 ~-169 ~194 ~28 ~-169 minecraft:stone
+fill ~195 ~27 ~-168 ~196 ~27 ~-168 minecraft:stone
+setblock ~194 ~27 ~-168 minecraft:andesite
+fill ~172 ~27 ~-168 ~193 ~28 ~-168 minecraft:stone
+fill ~166 ~27 ~-170 ~166 ~27 ~-167 minecraft:stone
+fill ~167 ~27 ~-169 ~171 ~27 ~-167 minecraft:dirt
+fill ~172 ~27 ~-167 ~194 ~27 ~-167 minecraft:stone
+fill ~172 ~27 ~-166 ~193 ~27 ~-166 minecraft:stone
+fill ~166 ~27 ~-166 ~169 ~27 ~-166 minecraft:stone
+fill ~170 ~27 ~-166 ~171 ~27 ~-166 minecraft:dirt
+fill ~171 ~27 ~-165 ~193 ~27 ~-164 minecraft:stone
+fill ~171 ~27 ~-163 ~192 ~27 ~-163 minecraft:stone
+fill ~193 ~27 ~-163 ~194 ~27 ~-163 minecraft:andesite
+fill ~173 ~28 ~-198 ~174 ~28 ~-198 minecraft:stone
+setblock ~175 ~28 ~-198 minecraft:andesite
+fill ~175 ~28 ~-197 ~177 ~28 ~-197 minecraft:andesite
+fill ~172 ~28 ~-197 ~174 ~28 ~-197 minecraft:stone
+fill ~160 ~28 ~-196 ~162 ~30 ~-196 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~171 ~28 ~-196 ~179 ~28 ~-196 minecraft:stone
+fill ~172 ~28 ~-195 ~178 ~28 ~-195 minecraft:stone
+setblock ~171 ~28 ~-195 minecraft:andesite
+setblock ~170 ~28 ~-195 minecraft:stone
+fill ~179 ~28 ~-195 ~181 ~28 ~-195 minecraft:andesite
+fill ~159 ~28 ~-195 ~163 ~30 ~-195 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~162 ~28 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~170 ~28 ~-194 ~183 ~28 ~-194 minecraft:stone
+fill ~159 ~28 ~-194 ~160 ~29 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~169 ~28 ~-193 minecraft:andesite
+fill ~170 ~28 ~-193 ~182 ~28 ~-193 minecraft:stone
+fill ~160 ~28 ~-193 ~163 ~28 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~185 ~28 ~-193 minecraft:andesite
+setblock ~183 ~28 ~-193 minecraft:andesite
+setblock ~184 ~28 ~-193 minecraft:stone
+fill ~160 ~28 ~-192 ~162 ~30 ~-192 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~169 ~28 ~-192 ~186 ~28 ~-190 minecraft:stone
+fill ~187 ~28 ~-191 ~187 ~28 ~-190 minecraft:andesite
+setblock ~188 ~28 ~-189 minecraft:andesite
+fill ~169 ~28 ~-189 ~187 ~29 ~-189 minecraft:stone
+fill ~169 ~28 ~-188 ~188 ~28 ~-188 minecraft:stone
+setblock ~189 ~28 ~-188 minecraft:andesite
+fill ~169 ~28 ~-187 ~189 ~28 ~-186 minecraft:stone
+setblock ~190 ~28 ~-186 minecraft:andesite
+fill ~167 ~28 ~-186 ~168 ~28 ~-185 minecraft:dirt
+fill ~169 ~28 ~-185 ~190 ~28 ~-185 minecraft:stone
+fill ~170 ~28 ~-184 ~190 ~28 ~-184 minecraft:stone
+fill ~170 ~28 ~-183 ~191 ~28 ~-183 minecraft:stone
+fill ~170 ~28 ~-182 ~190 ~28 ~-182 minecraft:stone
+setblock ~191 ~28 ~-182 minecraft:andesite
+setblock ~192 ~28 ~-182 minecraft:stone
+fill ~170 ~28 ~-181 ~193 ~28 ~-180 minecraft:stone
+setblock ~194 ~28 ~-180 minecraft:andesite
+fill ~170 ~28 ~-179 ~195 ~28 ~-179 minecraft:stone
+setblock ~196 ~28 ~-179 minecraft:andesite
+fill ~167 ~28 ~-184 ~169 ~28 ~-178 minecraft:dirt
+fill ~170 ~28 ~-178 ~196 ~28 ~-178 minecraft:stone
+fill ~166 ~28 ~-177 ~166 ~33 ~-177 minecraft:oak_log
+fill ~171 ~28 ~-177 ~197 ~28 ~-176 minecraft:stone
+fill ~197 ~28 ~-175 ~197 ~28 ~-174 minecraft:andesite
+fill ~171 ~28 ~-175 ~196 ~28 ~-174 minecraft:stone
+fill ~171 ~28 ~-173 ~197 ~28 ~-173 minecraft:stone
+setblock ~197 ~28 ~-172 minecraft:andesite
+fill ~171 ~28 ~-172 ~196 ~28 ~-172 minecraft:stone
+fill ~167 ~28 ~-177 ~170 ~28 ~-171 minecraft:dirt
+setblock ~197 ~28 ~-171 minecraft:stone
+fill ~171 ~28 ~-171 ~195 ~28 ~-171 minecraft:stone
+fill ~196 ~28 ~-171 ~196 ~28 ~-170 minecraft:andesite
+fill ~172 ~28 ~-170 ~195 ~28 ~-170 minecraft:stone
+fill ~167 ~28 ~-170 ~171 ~28 ~-167 minecraft:dirt
+fill ~172 ~28 ~-167 ~191 ~28 ~-167 minecraft:stone
+setblock ~192 ~28 ~-167 minecraft:andesite
+setblock ~171 ~28 ~-166 minecraft:dirt
+fill ~172 ~28 ~-166 ~192 ~28 ~-166 minecraft:stone
+setblock ~170 ~28 ~-166 minecraft:stone
+fill ~172 ~28 ~-165 ~191 ~28 ~-164 minecraft:stone
+setblock ~192 ~28 ~-164 minecraft:andesite
+fill ~172 ~28 ~-163 ~192 ~28 ~-163 minecraft:stone
+setblock ~175 ~29 ~-196 minecraft:andesite
+setblock ~174 ~29 ~-196 minecraft:stone
+setblock ~172 ~29 ~-196 minecraft:stone
+fill ~176 ~29 ~-196 ~177 ~29 ~-196 minecraft:stone
+setblock ~173 ~29 ~-196 minecraft:andesite
+fill ~172 ~29 ~-195 ~177 ~29 ~-195 minecraft:stone
+setblock ~178 ~29 ~-195 minecraft:andesite
+fill ~162 ~29 ~-194 ~163 ~29 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~171 ~29 ~-194 ~180 ~29 ~-194 minecraft:stone
+fill ~170 ~29 ~-193 ~179 ~29 ~-193 minecraft:stone
+fill ~180 ~29 ~-193 ~182 ~29 ~-193 minecraft:andesite
+fill ~159 ~29 ~-193 ~163 ~29 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~170 ~29 ~-192 minecraft:andesite
+setblock ~169 ~29 ~-192 minecraft:stone
+setblock ~183 ~29 ~-192 minecraft:andesite
+fill ~171 ~29 ~-192 ~182 ~29 ~-192 minecraft:stone
+setblock ~184 ~29 ~-192 minecraft:stone
+fill ~169 ~29 ~-191 ~185 ~29 ~-191 minecraft:stone
+fill ~169 ~29 ~-190 ~186 ~29 ~-190 minecraft:stone
+fill ~170 ~29 ~-188 ~187 ~29 ~-188 minecraft:stone
+setblock ~188 ~29 ~-188 minecraft:andesite
+fill ~169 ~29 ~-188 ~169 ~29 ~-187 minecraft:andesite
+fill ~170 ~29 ~-187 ~188 ~29 ~-187 minecraft:stone
+fill ~168 ~29 ~-186 ~169 ~29 ~-186 minecraft:dirt
+setblock ~167 ~29 ~-186 minecraft:andesite
+fill ~170 ~29 ~-186 ~189 ~29 ~-186 minecraft:stone
+setblock ~189 ~29 ~-185 minecraft:andesite
+fill ~170 ~29 ~-185 ~188 ~30 ~-185 minecraft:stone
+fill ~170 ~29 ~-184 ~189 ~30 ~-184 minecraft:stone
+fill ~167 ~29 ~-185 ~169 ~29 ~-181 minecraft:dirt
+fill ~170 ~29 ~-183 ~190 ~29 ~-181 minecraft:stone
+setblock ~191 ~29 ~-181 minecraft:andesite
+setblock ~192 ~29 ~-181 minecraft:stone
+fill ~171 ~29 ~-180 ~193 ~29 ~-179 minecraft:stone
+setblock ~194 ~29 ~-179 minecraft:andesite
+fill ~171 ~29 ~-178 ~195 ~29 ~-177 minecraft:stone
+setblock ~196 ~29 ~-177 minecraft:andesite
+fill ~167 ~29 ~-180 ~170 ~29 ~-173 minecraft:dirt
+fill ~171 ~29 ~-176 ~196 ~29 ~-173 minecraft:stone
+fill ~172 ~29 ~-172 ~196 ~29 ~-172 minecraft:stone
+fill ~172 ~29 ~-171 ~195 ~29 ~-171 minecraft:stone
+setblock ~194 ~29 ~-170 minecraft:andesite
+fill ~172 ~29 ~-170 ~193 ~29 ~-169 minecraft:stone
+fill ~167 ~29 ~-172 ~171 ~29 ~-168 minecraft:dirt
+fill ~172 ~29 ~-168 ~192 ~29 ~-168 minecraft:stone
+fill ~173 ~29 ~-167 ~190 ~29 ~-167 minecraft:stone
+setblock ~191 ~29 ~-167 minecraft:andesite
+fill ~167 ~29 ~-167 ~172 ~29 ~-167 minecraft:dirt
+fill ~171 ~29 ~-166 ~172 ~29 ~-166 minecraft:dirt
+fill ~173 ~29 ~-166 ~191 ~29 ~-166 minecraft:stone
+fill ~172 ~29 ~-165 ~191 ~29 ~-165 minecraft:stone
+fill ~191 ~29 ~-164 ~191 ~29 ~-163 minecraft:andesite
+fill ~172 ~29 ~-164 ~190 ~30 ~-163 minecraft:stone
+fill ~173 ~30 ~-195 ~176 ~30 ~-195 minecraft:stone
+setblock ~159 ~30 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~161 ~30 ~-194 ~163 ~30 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~172 ~30 ~-194 minecraft:stone
+fill ~174 ~30 ~-194 ~178 ~30 ~-194 minecraft:stone
+setblock ~173 ~30 ~-194 minecraft:andesite
+setblock ~163 ~30 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~173 ~30 ~-193 ~177 ~31 ~-193 minecraft:stone
+setblock ~179 ~30 ~-193 minecraft:stone
+setblock ~172 ~30 ~-193 minecraft:andesite
+setblock ~171 ~30 ~-193 minecraft:stone
+setblock ~178 ~30 ~-193 minecraft:andesite
+fill ~159 ~30 ~-193 ~161 ~30 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~181 ~30 ~-192 minecraft:andesite
+fill ~172 ~30 ~-192 ~180 ~30 ~-192 minecraft:stone
+setblock ~171 ~30 ~-192 minecraft:andesite
+fill ~170 ~30 ~-191 ~181 ~30 ~-191 minecraft:stone
+fill ~182 ~30 ~-191 ~183 ~30 ~-191 minecraft:andesite
+fill ~170 ~30 ~-190 ~185 ~30 ~-190 minecraft:stone
+fill ~170 ~30 ~-189 ~186 ~30 ~-188 minecraft:stone
+setblock ~187 ~30 ~-188 minecraft:andesite
+fill ~170 ~30 ~-187 ~187 ~30 ~-186 minecraft:stone
+setblock ~168 ~30 ~-186 minecraft:stone
+setblock ~169 ~30 ~-186 minecraft:dirt
+setblock ~188 ~30 ~-186 minecraft:andesite
+fill ~167 ~30 ~-185 ~169 ~30 ~-184 minecraft:dirt
+fill ~171 ~30 ~-183 ~189 ~30 ~-183 minecraft:stone
+fill ~171 ~30 ~-182 ~190 ~30 ~-182 minecraft:stone
+fill ~171 ~30 ~-181 ~189 ~30 ~-181 minecraft:stone
+setblock ~190 ~30 ~-181 minecraft:andesite
+fill ~171 ~30 ~-180 ~192 ~30 ~-179 minecraft:stone
+setblock ~193 ~30 ~-179 minecraft:andesite
+fill ~171 ~30 ~-178 ~194 ~30 ~-177 minecraft:stone
+setblock ~195 ~30 ~-177 minecraft:andesite
+fill ~167 ~30 ~-183 ~170 ~30 ~-175 minecraft:dirt
+fill ~171 ~30 ~-176 ~195 ~30 ~-175 minecraft:stone
+fill ~196 ~30 ~-176 ~196 ~30 ~-175 minecraft:andesite
+fill ~172 ~30 ~-174 ~196 ~30 ~-174 minecraft:stone
+setblock ~195 ~30 ~-173 minecraft:andesite
+fill ~172 ~30 ~-173 ~194 ~30 ~-173 minecraft:stone
+fill ~172 ~30 ~-172 ~195 ~30 ~-172 minecraft:stone
+setblock ~194 ~30 ~-171 minecraft:andesite
+fill ~172 ~30 ~-171 ~193 ~30 ~-171 minecraft:stone
+fill ~167 ~30 ~-174 ~171 ~30 ~-170 minecraft:dirt
+fill ~172 ~30 ~-170 ~191 ~30 ~-170 minecraft:stone
+fill ~192 ~30 ~-170 ~193 ~30 ~-170 minecraft:andesite
+fill ~173 ~30 ~-169 ~191 ~30 ~-168 minecraft:stone
+fill ~167 ~30 ~-169 ~172 ~30 ~-167 minecraft:dirt
+fill ~173 ~30 ~-167 ~190 ~30 ~-166 minecraft:stone
+setblock ~171 ~30 ~-166 minecraft:stone
+fill ~172 ~30 ~-166 ~172 ~31 ~-166 minecraft:dirt
+setblock ~190 ~30 ~-165 minecraft:andesite
+fill ~173 ~30 ~-165 ~189 ~30 ~-165 minecraft:stone
+fill ~173 ~32 ~-165 ~189 ~32 ~-165 minecraft:stone
+fill ~161 ~31 ~-195 ~162 ~31 ~-195 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~174 ~31 ~-194 minecraft:andesite
+setblock ~175 ~31 ~-194 minecraft:stone
+fill ~160 ~31 ~-194 ~162 ~31 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~172 ~31 ~-192 ~179 ~31 ~-192 minecraft:stone
+fill ~172 ~31 ~-191 ~178 ~31 ~-191 minecraft:stone
+fill ~179 ~31 ~-191 ~181 ~31 ~-191 minecraft:andesite
+setblock ~171 ~31 ~-191 minecraft:andesite
+fill ~170 ~31 ~-190 ~181 ~31 ~-190 minecraft:stone
+setblock ~183 ~31 ~-190 minecraft:coal_ore
+setblock ~182 ~31 ~-190 minecraft:andesite
+fill ~170 ~31 ~-189 ~185 ~31 ~-189 minecraft:stone
+fill ~170 ~31 ~-188 ~186 ~31 ~-188 minecraft:stone
+fill ~170 ~31 ~-187 ~187 ~31 ~-187 minecraft:stone
+fill ~169 ~31 ~-186 ~170 ~31 ~-186 minecraft:dirt
+setblock ~187 ~31 ~-186 minecraft:andesite
+fill ~171 ~31 ~-186 ~186 ~32 ~-186 minecraft:stone
+fill ~171 ~31 ~-185 ~187 ~31 ~-185 minecraft:stone
+setblock ~188 ~31 ~-185 minecraft:andesite
+fill ~171 ~31 ~-184 ~188 ~31 ~-183 minecraft:stone
+fill ~171 ~31 ~-182 ~189 ~31 ~-181 minecraft:stone
+setblock ~191 ~31 ~-180 minecraft:andesite
+fill ~171 ~31 ~-180 ~190 ~31 ~-180 minecraft:stone
+fill ~171 ~31 ~-179 ~192 ~31 ~-179 minecraft:stone
+fill ~167 ~31 ~-185 ~170 ~31 ~-178 minecraft:dirt
+fill ~171 ~31 ~-178 ~193 ~31 ~-178 minecraft:stone
+fill ~172 ~31 ~-177 ~194 ~31 ~-177 minecraft:stone
+fill ~172 ~31 ~-176 ~195 ~31 ~-176 minecraft:stone
+setblock ~195 ~31 ~-175 minecraft:andesite
+fill ~172 ~31 ~-175 ~194 ~31 ~-175 minecraft:stone
+fill ~172 ~31 ~-174 ~195 ~31 ~-174 minecraft:stone
+fill ~172 ~31 ~-173 ~194 ~31 ~-172 minecraft:stone
+fill ~167 ~31 ~-177 ~171 ~31 ~-171 minecraft:dirt
+setblock ~193 ~31 ~-171 minecraft:andesite
+fill ~172 ~31 ~-171 ~192 ~31 ~-171 minecraft:stone
+fill ~173 ~31 ~-170 ~191 ~31 ~-169 minecraft:stone
+fill ~167 ~31 ~-170 ~172 ~31 ~-167 minecraft:dirt
+fill ~173 ~31 ~-168 ~190 ~31 ~-167 minecraft:stone
+fill ~173 ~31 ~-166 ~189 ~31 ~-164 minecraft:stone
+fill ~173 ~31 ~-163 ~188 ~32 ~-163 minecraft:stone
+setblock ~189 ~31 ~-163 minecraft:andesite
+fill ~173 ~32 ~-192 ~177 ~32 ~-192 minecraft:stone
+setblock ~177 ~32 ~-191 minecraft:andesite
+setblock ~178 ~32 ~-191 minecraft:stone
+fill ~172 ~32 ~-191 ~176 ~32 ~-191 minecraft:stone
+fill ~179 ~32 ~-190 ~180 ~32 ~-190 minecraft:andesite
+fill ~171 ~32 ~-190 ~178 ~32 ~-190 minecraft:stone
+setblock ~181 ~32 ~-190 minecraft:stone
+fill ~171 ~32 ~-189 ~183 ~32 ~-189 minecraft:stone
+setblock ~185 ~32 ~-188 minecraft:stone
+fill ~170 ~32 ~-188 ~183 ~32 ~-188 minecraft:stone
+setblock ~184 ~32 ~-188 minecraft:andesite
+fill ~170 ~32 ~-187 ~186 ~32 ~-187 minecraft:stone
+setblock ~169 ~32 ~-186 minecraft:stone
+setblock ~170 ~32 ~-186 minecraft:dirt
+fill ~167 ~32 ~-185 ~167 ~32 ~-183 minecraft:stone
+fill ~171 ~32 ~-185 ~187 ~32 ~-182 minecraft:stone
+fill ~188 ~32 ~-183 ~188 ~32 ~-182 minecraft:andesite
+setblock ~167 ~32 ~-182 minecraft:andesite
+fill ~182 ~32 ~-181 ~188 ~32 ~-180 minecraft:stone
+setblock ~189 ~32 ~-180 minecraft:andesite
+fill ~167 ~32 ~-181 ~167 ~32 ~-179 minecraft:stone
+fill ~182 ~32 ~-179 ~189 ~32 ~-179 minecraft:stone
+fill ~190 ~32 ~-179 ~191 ~32 ~-179 minecraft:andesite
+fill ~165 ~32 ~-179 ~166 ~32 ~-179 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~182 ~32 ~-178 ~192 ~32 ~-178 minecraft:stone
+fill ~165 ~32 ~-178 ~165 ~32 ~-177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~182 ~32 ~-177 ~193 ~32 ~-177 minecraft:stone
+fill ~167 ~32 ~-178 ~167 ~32 ~-176 minecraft:andesite
+fill ~165 ~32 ~-176 ~166 ~32 ~-175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~182 ~32 ~-176 ~194 ~32 ~-174 minecraft:stone
+fill ~167 ~32 ~-175 ~167 ~32 ~-174 minecraft:stone
+fill ~182 ~32 ~-173 ~193 ~33 ~-173 minecraft:stone
+setblock ~194 ~32 ~-173 minecraft:andesite
+setblock ~167 ~32 ~-173 minecraft:andesite
+fill ~182 ~32 ~-172 ~192 ~32 ~-172 minecraft:stone
+setblock ~193 ~32 ~-172 minecraft:andesite
+setblock ~167 ~32 ~-172 minecraft:stone
+fill ~168 ~32 ~-185 ~170 ~32 ~-171 minecraft:dirt
+fill ~171 ~32 ~-181 ~181 ~39 ~-171 minecraft:cobblestone
+setblock ~167 ~32 ~-171 minecraft:andesite
+fill ~182 ~32 ~-171 ~191 ~32 ~-171 minecraft:stone
+setblock ~167 ~32 ~-170 minecraft:stone
+setblock ~190 ~32 ~-170 minecraft:andesite
+fill ~173 ~32 ~-170 ~189 ~32 ~-170 minecraft:stone
+setblock ~167 ~32 ~-169 minecraft:andesite
+fill ~173 ~32 ~-169 ~190 ~32 ~-169 minecraft:stone
+fill ~168 ~32 ~-170 ~172 ~32 ~-168 minecraft:dirt
+fill ~173 ~32 ~-168 ~189 ~32 ~-168 minecraft:stone
+fill ~167 ~32 ~-168 ~167 ~32 ~-167 minecraft:stone
+fill ~174 ~32 ~-167 ~189 ~32 ~-167 minecraft:stone
+fill ~168 ~32 ~-167 ~170 ~32 ~-167 minecraft:andesite
+fill ~171 ~32 ~-167 ~173 ~33 ~-167 minecraft:dirt
+setblock ~172 ~32 ~-166 minecraft:stone
+fill ~173 ~32 ~-166 ~173 ~33 ~-166 minecraft:dirt
+setblock ~189 ~32 ~-166 minecraft:andesite
+fill ~174 ~32 ~-166 ~188 ~32 ~-166 minecraft:stone
+fill ~174 ~32 ~-164 ~187 ~32 ~-164 minecraft:stone
+setblock ~188 ~32 ~-164 minecraft:andesite
+setblock ~173 ~32 ~-164 minecraft:andesite
+fill ~175 ~33 ~-191 ~176 ~33 ~-191 minecraft:andesite
+setblock ~174 ~33 ~-191 minecraft:stone
+setblock ~172 ~33 ~-190 minecraft:stone
+setblock ~178 ~33 ~-190 minecraft:andesite
+fill ~174 ~33 ~-190 ~177 ~33 ~-190 minecraft:stone
+setblock ~173 ~33 ~-190 minecraft:andesite
+fill ~179 ~33 ~-189 ~180 ~33 ~-189 minecraft:andesite
+fill ~172 ~33 ~-189 ~178 ~33 ~-189 minecraft:stone
+setblock ~171 ~33 ~-189 minecraft:andesite
+setblock ~181 ~33 ~-189 minecraft:stone
+setblock ~171 ~33 ~-188 minecraft:coal_ore
+fill ~172 ~33 ~-188 ~180 ~33 ~-188 minecraft:stone
+fill ~181 ~33 ~-188 ~183 ~33 ~-188 minecraft:andesite
+setblock ~185 ~33 ~-187 minecraft:andesite
+fill ~171 ~33 ~-187 ~184 ~33 ~-186 minecraft:stone
+setblock ~170 ~33 ~-186 minecraft:andesite
+fill ~185 ~33 ~-186 ~186 ~33 ~-186 minecraft:dirt
+setblock ~186 ~33 ~-185 minecraft:dirt
+fill ~168 ~33 ~-185 ~170 ~33 ~-185 minecraft:dirt
+fill ~171 ~33 ~-185 ~185 ~33 ~-185 minecraft:stone
+fill ~172 ~33 ~-184 ~187 ~33 ~-184 minecraft:stone
+fill ~172 ~33 ~-183 ~186 ~33 ~-183 minecraft:stone
+setblock ~187 ~33 ~-183 minecraft:andesite
+fill ~168 ~33 ~-184 ~171 ~34 ~-182 minecraft:dirt
+fill ~172 ~33 ~-182 ~187 ~33 ~-182 minecraft:stone
+fill ~182 ~33 ~-181 ~187 ~33 ~-180 minecraft:stone
+setblock ~188 ~33 ~-180 minecraft:andesite
+fill ~182 ~33 ~-179 ~188 ~33 ~-179 minecraft:stone
+fill ~189 ~33 ~-179 ~189 ~33 ~-178 minecraft:andesite
+fill ~165 ~33 ~-179 ~167 ~33 ~-178 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~190 ~33 ~-178 minecraft:stone
+fill ~182 ~33 ~-178 ~185 ~33 ~-178 minecraft:stone
+setblock ~186 ~33 ~-178 minecraft:dirt
+setblock ~187 ~33 ~-178 minecraft:andesite
+setblock ~191 ~33 ~-178 minecraft:andesite
+setblock ~188 ~33 ~-178 minecraft:stone
+fill ~182 ~33 ~-177 ~184 ~33 ~-177 minecraft:stone
+setblock ~165 ~33 ~-177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~185 ~33 ~-177 ~186 ~33 ~-177 minecraft:dirt
+fill ~189 ~33 ~-177 ~191 ~33 ~-177 minecraft:stone
+setblock ~188 ~33 ~-177 minecraft:andesite
+setblock ~187 ~33 ~-177 minecraft:stone
+setblock ~192 ~33 ~-177 minecraft:andesite
+fill ~187 ~33 ~-176 ~193 ~33 ~-176 minecraft:stone
+fill ~184 ~33 ~-176 ~186 ~33 ~-175 minecraft:dirt
+fill ~182 ~33 ~-176 ~183 ~33 ~-175 minecraft:stone
+fill ~165 ~33 ~-176 ~167 ~33 ~-175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~189 ~33 ~-175 ~193 ~33 ~-175 minecraft:stone
+setblock ~188 ~33 ~-175 minecraft:andesite
+setblock ~187 ~33 ~-175 minecraft:stone
+fill ~185 ~33 ~-174 ~186 ~33 ~-174 minecraft:dirt
+fill ~182 ~33 ~-174 ~184 ~33 ~-174 minecraft:stone
+fill ~187 ~33 ~-174 ~193 ~33 ~-174 minecraft:stone
+fill ~182 ~33 ~-172 ~191 ~33 ~-172 minecraft:stone
+fill ~168 ~33 ~-181 ~170 ~35 ~-171 minecraft:dirt
+setblock ~190 ~33 ~-171 minecraft:stone
+fill ~182 ~33 ~-171 ~188 ~33 ~-171 minecraft:stone
+fill ~189 ~33 ~-171 ~189 ~33 ~-169 minecraft:andesite
+fill ~168 ~33 ~-170 ~172 ~33 ~-169 minecraft:dirt
+fill ~173 ~33 ~-170 ~188 ~33 ~-169 minecraft:stone
+fill ~168 ~33 ~-168 ~173 ~33 ~-168 minecraft:dirt
+fill ~174 ~33 ~-168 ~189 ~33 ~-168 minecraft:stone
+fill ~174 ~33 ~-167 ~188 ~33 ~-166 minecraft:stone
+setblock ~188 ~33 ~-165 minecraft:andesite
+fill ~174 ~33 ~-165 ~187 ~33 ~-164 minecraft:stone
+setblock ~187 ~33 ~-163 minecraft:andesite
+fill ~174 ~33 ~-163 ~186 ~33 ~-163 minecraft:stone
+setblock ~173 ~33 ~-163 minecraft:andesite
+fill ~174 ~34 ~-190 ~175 ~34 ~-190 minecraft:snow_block
+fill ~172 ~34 ~-189 ~178 ~34 ~-189 minecraft:snow_block
+fill ~172 ~34 ~-188 ~178 ~34 ~-188 minecraft:stone
+fill ~179 ~34 ~-188 ~180 ~34 ~-188 minecraft:snow_block
+fill ~171 ~34 ~-188 ~171 ~34 ~-187 minecraft:snow_block
+fill ~172 ~34 ~-187 ~180 ~34 ~-187 minecraft:stone
+fill ~181 ~34 ~-187 ~183 ~34 ~-187 minecraft:snow_block
+fill ~184 ~34 ~-186 ~186 ~34 ~-186 minecraft:dirt
+fill ~171 ~34 ~-186 ~171 ~35 ~-186 minecraft:dirt
+fill ~172 ~34 ~-186 ~183 ~34 ~-186 minecraft:stone
+fill ~185 ~34 ~-185 ~186 ~34 ~-185 minecraft:dirt
+setblock ~169 ~34 ~-185 minecraft:andesite
+fill ~170 ~34 ~-185 ~171 ~35 ~-185 minecraft:dirt
+setblock ~168 ~34 ~-185 minecraft:stone
+fill ~172 ~34 ~-185 ~184 ~34 ~-185 minecraft:stone
+fill ~172 ~34 ~-184 ~185 ~34 ~-182 minecraft:stone
+fill ~186 ~34 ~-184 ~186 ~34 ~-180 minecraft:dirt
+fill ~182 ~34 ~-181 ~185 ~34 ~-180 minecraft:stone
+fill ~185 ~34 ~-179 ~186 ~34 ~-179 minecraft:dirt
+fill ~182 ~34 ~-179 ~184 ~34 ~-179 minecraft:stone
+setblock ~167 ~34 ~-179 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~184 ~34 ~-178 ~186 ~34 ~-176 minecraft:dirt
+fill ~182 ~34 ~-178 ~183 ~34 ~-176 minecraft:stone
+fill ~165 ~34 ~-178 ~167 ~34 ~-175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~189 ~34 ~-176 ~192 ~34 ~-175 minecraft:snow_block
+setblock ~182 ~34 ~-175 minecraft:stone
+fill ~183 ~34 ~-175 ~186 ~34 ~-175 minecraft:dirt
+fill ~188 ~34 ~-174 ~192 ~34 ~-174 minecraft:snow_block
+fill ~184 ~34 ~-174 ~186 ~34 ~-173 minecraft:dirt
+fill ~182 ~34 ~-174 ~183 ~34 ~-173 minecraft:stone
+fill ~187 ~34 ~-173 ~191 ~34 ~-173 minecraft:snow_block
+fill ~182 ~34 ~-172 ~185 ~34 ~-172 minecraft:stone
+setblock ~186 ~34 ~-172 minecraft:dirt
+fill ~187 ~34 ~-172 ~189 ~34 ~-172 minecraft:snow_block
+fill ~182 ~34 ~-171 ~187 ~34 ~-171 minecraft:stone
+fill ~168 ~34 ~-170 ~173 ~35 ~-168 minecraft:dirt
+fill ~174 ~34 ~-170 ~187 ~34 ~-167 minecraft:stone
+setblock ~173 ~34 ~-167 minecraft:dirt
+fill ~171 ~34 ~-167 ~172 ~34 ~-167 minecraft:stone
+fill ~188 ~34 ~-171 ~188 ~34 ~-166 minecraft:snow_block
+fill ~173 ~34 ~-166 ~187 ~34 ~-166 minecraft:stone
+fill ~174 ~34 ~-165 ~187 ~34 ~-165 minecraft:stone
+setblock ~187 ~34 ~-164 minecraft:snow_block
+fill ~174 ~34 ~-164 ~186 ~34 ~-164 minecraft:stone
+fill ~185 ~34 ~-163 ~186 ~34 ~-163 minecraft:snow_block
+fill ~174 ~34 ~-163 ~184 ~34 ~-163 minecraft:stone
+fill ~172 ~35 ~-188 ~178 ~35 ~-188 minecraft:snow_block
+fill ~173 ~35 ~-187 ~177 ~35 ~-187 minecraft:stone
+setblock ~172 ~35 ~-187 minecraft:snow_block
+fill ~178 ~35 ~-187 ~180 ~35 ~-187 minecraft:snow_block
+fill ~181 ~35 ~-186 ~184 ~35 ~-186 minecraft:dirt
+fill ~172 ~35 ~-186 ~180 ~35 ~-186 minecraft:stone
+fill ~185 ~35 ~-186 ~186 ~35 ~-186 minecraft:stone
+fill ~172 ~35 ~-185 ~182 ~35 ~-185 minecraft:stone
+setblock ~186 ~35 ~-185 minecraft:stone
+fill ~183 ~35 ~-185 ~185 ~35 ~-185 minecraft:dirt
+fill ~172 ~35 ~-184 ~184 ~35 ~-183 minecraft:stone
+fill ~168 ~35 ~-184 ~171 ~35 ~-183 minecraft:dirt
+fill ~168 ~35 ~-182 ~172 ~35 ~-182 minecraft:dirt
+fill ~173 ~35 ~-182 ~184 ~35 ~-182 minecraft:stone
+fill ~185 ~35 ~-184 ~186 ~35 ~-180 minecraft:dirt
+fill ~182 ~35 ~-181 ~184 ~35 ~-180 minecraft:stone
+fill ~184 ~35 ~-179 ~186 ~35 ~-179 minecraft:dirt
+fill ~182 ~35 ~-179 ~183 ~35 ~-179 minecraft:stone
+setblock ~186 ~35 ~-178 minecraft:andesite
+fill ~165 ~35 ~-178 ~167 ~35 ~-176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~186 ~35 ~-177 ~186 ~35 ~-176 minecraft:stone
+setblock ~186 ~35 ~-175 minecraft:andesite
+fill ~183 ~35 ~-178 ~185 ~35 ~-174 minecraft:dirt
+setblock ~186 ~35 ~-174 minecraft:stone
+fill ~182 ~35 ~-178 ~182 ~35 ~-173 minecraft:stone
+fill ~183 ~35 ~-173 ~186 ~35 ~-173 minecraft:dirt
+fill ~185 ~35 ~-172 ~186 ~35 ~-172 minecraft:dirt
+fill ~182 ~35 ~-172 ~184 ~35 ~-172 minecraft:stone
+fill ~182 ~35 ~-171 ~185 ~35 ~-171 minecraft:stone
+setblock ~186 ~35 ~-171 minecraft:dirt
+fill ~187 ~35 ~-171 ~187 ~35 ~-170 minecraft:snow_block
+fill ~174 ~35 ~-170 ~186 ~35 ~-170 minecraft:stone
+fill ~174 ~35 ~-169 ~187 ~35 ~-168 minecraft:stone
+fill ~175 ~35 ~-167 ~187 ~35 ~-167 minecraft:stone
+fill ~173 ~35 ~-167 ~174 ~35 ~-167 minecraft:dirt
+setblock ~174 ~35 ~-166 minecraft:dirt
+fill ~187 ~35 ~-166 ~187 ~35 ~-165 minecraft:snow_block
+fill ~175 ~35 ~-166 ~186 ~35 ~-165 minecraft:stone
+fill ~174 ~35 ~-165 ~174 ~35 ~-164 minecraft:snow_block
+fill ~175 ~35 ~-164 ~185 ~35 ~-164 minecraft:stone
+setblock ~186 ~35 ~-164 minecraft:snow_block
+fill ~176 ~35 ~-163 ~181 ~35 ~-163 minecraft:stone
+fill ~182 ~35 ~-163 ~184 ~35 ~-163 minecraft:snow_block
+fill ~174 ~35 ~-163 ~175 ~35 ~-163 minecraft:snow_block
+fill ~173 ~36 ~-187 ~177 ~36 ~-187 minecraft:snow_block
+fill ~173 ~36 ~-186 ~177 ~36 ~-186 minecraft:stone
+fill ~181 ~36 ~-186 ~184 ~36 ~-186 minecraft:snow_block
+fill ~178 ~36 ~-186 ~180 ~36 ~-186 minecraft:dirt
+setblock ~172 ~36 ~-186 minecraft:dirt
+setblock ~171 ~36 ~-186 minecraft:snow_block
+setblock ~170 ~36 ~-185 minecraft:andesite
+fill ~173 ~36 ~-185 ~180 ~36 ~-185 minecraft:stone
+fill ~171 ~36 ~-185 ~172 ~36 ~-185 minecraft:dirt
+fill ~181 ~36 ~-185 ~185 ~36 ~-185 minecraft:dirt
+fill ~173 ~36 ~-184 ~182 ~36 ~-184 minecraft:stone
+fill ~183 ~36 ~-184 ~185 ~36 ~-184 minecraft:dirt
+setblock ~168 ~36 ~-184 minecraft:stone
+setblock ~168 ~36 ~-183 minecraft:andesite
+fill ~169 ~36 ~-184 ~172 ~36 ~-182 minecraft:dirt
+fill ~173 ~36 ~-183 ~183 ~36 ~-182 minecraft:stone
+fill ~184 ~36 ~-183 ~185 ~36 ~-181 minecraft:dirt
+fill ~182 ~36 ~-181 ~183 ~36 ~-181 minecraft:stone
+fill ~186 ~36 ~-184 ~186 ~36 ~-179 minecraft:snow_block
+fill ~168 ~36 ~-182 ~168 ~36 ~-179 minecraft:stone
+fill ~182 ~36 ~-180 ~182 ~36 ~-178 minecraft:stone
+fill ~183 ~36 ~-180 ~185 ~36 ~-178 minecraft:dirt
+setblock ~185 ~36 ~-177 minecraft:stone
+setblock ~185 ~36 ~-176 minecraft:andesite
+setblock ~185 ~36 ~-175 minecraft:stone
+fill ~168 ~36 ~-178 ~168 ~36 ~-174 minecraft:andesite
+fill ~182 ~36 ~-177 ~184 ~36 ~-174 minecraft:dirt
+setblock ~185 ~36 ~-174 minecraft:andesite
+setblock ~168 ~36 ~-173 minecraft:stone
+fill ~182 ~36 ~-173 ~182 ~36 ~-172 minecraft:stone
+fill ~183 ~36 ~-173 ~185 ~36 ~-172 minecraft:dirt
+setblock ~168 ~36 ~-172 minecraft:andesite
+fill ~169 ~36 ~-181 ~170 ~39 ~-171 minecraft:dirt
+fill ~186 ~36 ~-173 ~186 ~36 ~-171 minecraft:snow_block
+fill ~182 ~36 ~-171 ~184 ~36 ~-171 minecraft:stone
+setblock ~168 ~36 ~-171 minecraft:stone
+setblock ~185 ~36 ~-171 minecraft:dirt
+fill ~174 ~36 ~-170 ~185 ~36 ~-170 minecraft:stone
+setblock ~168 ~36 ~-170 minecraft:andesite
+setblock ~186 ~36 ~-170 minecraft:dirt
+fill ~169 ~36 ~-170 ~173 ~36 ~-169 minecraft:dirt
+setblock ~168 ~36 ~-169 minecraft:stone
+fill ~174 ~36 ~-169 ~186 ~36 ~-169 minecraft:stone
+fill ~171 ~36 ~-168 ~174 ~36 ~-168 minecraft:dirt
+fill ~168 ~36 ~-168 ~170 ~36 ~-168 minecraft:stone
+fill ~187 ~36 ~-169 ~187 ~36 ~-167 minecraft:snow_block
+fill ~175 ~36 ~-168 ~186 ~36 ~-167 minecraft:stone
+setblock ~174 ~36 ~-167 minecraft:dirt
+setblock ~173 ~36 ~-167 minecraft:andesite
+setblock ~175 ~36 ~-166 minecraft:dirt
+setblock ~174 ~36 ~-166 minecraft:snow_block
+fill ~176 ~36 ~-166 ~186 ~36 ~-166 minecraft:stone
+fill ~175 ~36 ~-165 ~176 ~36 ~-165 minecraft:snow_block
+fill ~177 ~36 ~-165 ~185 ~36 ~-165 minecraft:stone
+setblock ~186 ~36 ~-165 minecraft:snow_block
+fill ~175 ~36 ~-164 ~178 ~36 ~-164 minecraft:snow_block
+fill ~179 ~36 ~-164 ~184 ~36 ~-164 minecraft:stone
+setblock ~185 ~36 ~-164 minecraft:snow_block
+fill ~176 ~36 ~-163 ~181 ~36 ~-163 minecraft:snow_block
+setblock ~172 ~37 ~-186 minecraft:snow_block
+fill ~178 ~37 ~-186 ~180 ~37 ~-186 minecraft:snow_block
+fill ~173 ~37 ~-186 ~177 ~37 ~-186 minecraft:dirt
+setblock ~185 ~37 ~-185 minecraft:snow_block
+fill ~177 ~37 ~-185 ~184 ~37 ~-185 minecraft:dirt
+fill ~174 ~37 ~-185 ~176 ~37 ~-185 minecraft:stone
+setblock ~171 ~37 ~-185 minecraft:snow_block
+fill ~172 ~37 ~-185 ~173 ~37 ~-185 minecraft:dirt
+fill ~170 ~37 ~-184 ~172 ~37 ~-184 minecraft:dirt
+setblock ~169 ~37 ~-184 minecraft:andesite
+fill ~173 ~37 ~-184 ~180 ~37 ~-184 minecraft:stone
+fill ~181 ~37 ~-184 ~185 ~37 ~-184 minecraft:dirt
+fill ~169 ~37 ~-183 ~172 ~37 ~-182 minecraft:dirt
+fill ~173 ~37 ~-183 ~181 ~37 ~-182 minecraft:stone
+fill ~182 ~37 ~-183 ~185 ~37 ~-180 minecraft:dirt
+fill ~185 ~37 ~-179 ~185 ~37 ~-178 minecraft:snow_block
+fill ~182 ~37 ~-179 ~184 ~37 ~-173 minecraft:dirt
+setblock ~185 ~37 ~-173 minecraft:snow_block
+fill ~182 ~37 ~-172 ~182 ~37 ~-171 minecraft:stone
+fill ~183 ~37 ~-172 ~185 ~37 ~-171 minecraft:dirt
+fill ~169 ~37 ~-170 ~173 ~37 ~-170 minecraft:dirt
+fill ~174 ~37 ~-170 ~184 ~37 ~-170 minecraft:stone
+setblock ~185 ~37 ~-170 minecraft:dirt
+setblock ~186 ~37 ~-170 minecraft:snow_block
+fill ~169 ~37 ~-169 ~174 ~37 ~-169 minecraft:dirt
+fill ~175 ~37 ~-169 ~185 ~37 ~-168 minecraft:stone
+fill ~172 ~37 ~-168 ~174 ~37 ~-168 minecraft:dirt
+setblock ~171 ~37 ~-168 minecraft:andesite
+fill ~176 ~37 ~-167 ~185 ~37 ~-167 minecraft:stone
+fill ~174 ~37 ~-167 ~175 ~37 ~-167 minecraft:dirt
+fill ~186 ~37 ~-169 ~186 ~37 ~-166 minecraft:dirt
+setblock ~175 ~37 ~-166 minecraft:snow_block
+fill ~176 ~37 ~-166 ~177 ~37 ~-166 minecraft:dirt
+fill ~178 ~37 ~-166 ~185 ~37 ~-166 minecraft:stone
+fill ~179 ~37 ~-165 ~184 ~37 ~-165 minecraft:stone
+fill ~177 ~37 ~-165 ~178 ~37 ~-165 minecraft:snow_block
+setblock ~185 ~37 ~-165 minecraft:snow_block
+fill ~179 ~37 ~-164 ~184 ~37 ~-164 minecraft:snow_block
+fill ~173 ~38 ~-186 ~177 ~38 ~-186 minecraft:snow_block
+fill ~174 ~38 ~-185 ~176 ~38 ~-185 minecraft:dirt
+fill ~177 ~38 ~-185 ~184 ~38 ~-185 minecraft:snow_block
+fill ~172 ~38 ~-185 ~173 ~38 ~-185 minecraft:snow_block
+fill ~172 ~38 ~-184 ~184 ~38 ~-184 minecraft:dirt
+setblock ~171 ~38 ~-184 minecraft:andesite
+setblock ~170 ~38 ~-184 minecraft:stone
+fill ~180 ~38 ~-183 ~184 ~38 ~-183 minecraft:dirt
+fill ~174 ~38 ~-183 ~179 ~38 ~-183 minecraft:stone
+fill ~169 ~38 ~-183 ~173 ~38 ~-182 minecraft:dirt
+fill ~174 ~38 ~-182 ~180 ~38 ~-182 minecraft:stone
+fill ~181 ~38 ~-182 ~184 ~38 ~-182 minecraft:dirt
+fill ~185 ~38 ~-184 ~185 ~38 ~-180 minecraft:snow_block
+fill ~182 ~38 ~-181 ~184 ~38 ~-179 minecraft:dirt
+fill ~184 ~38 ~-178 ~184 ~38 ~-177 minecraft:snow_block
+setblock ~184 ~38 ~-176 minecraft:andesite
+setblock ~184 ~38 ~-175 minecraft:stone
+fill ~182 ~38 ~-178 ~183 ~38 ~-173 minecraft:dirt
+fill ~184 ~38 ~-174 ~184 ~38 ~-173 minecraft:snow_block
+fill ~182 ~38 ~-172 ~184 ~38 ~-171 minecraft:dirt
+fill ~185 ~38 ~-172 ~185 ~38 ~-170 minecraft:snow_block
+fill ~175 ~38 ~-170 ~182 ~38 ~-170 minecraft:stone
+fill ~183 ~38 ~-170 ~184 ~38 ~-170 minecraft:dirt
+fill ~169 ~38 ~-170 ~174 ~38 ~-169 minecraft:dirt
+fill ~175 ~38 ~-169 ~184 ~38 ~-169 minecraft:stone
+fill ~185 ~38 ~-169 ~185 ~38 ~-168 minecraft:dirt
+fill ~176 ~38 ~-168 ~184 ~38 ~-168 minecraft:stone
+setblock ~173 ~38 ~-168 minecraft:stone
+setblock ~172 ~38 ~-168 minecraft:andesite
+fill ~174 ~38 ~-168 ~175 ~38 ~-168 minecraft:dirt
+fill ~186 ~38 ~-169 ~186 ~38 ~-167 minecraft:snow_block
+fill ~176 ~38 ~-167 ~177 ~38 ~-167 minecraft:dirt
+fill ~174 ~38 ~-167 ~175 ~38 ~-167 minecraft:snow_block
+fill ~178 ~38 ~-167 ~185 ~38 ~-167 minecraft:stone
+fill ~180 ~38 ~-166 ~184 ~38 ~-166 minecraft:stone
+fill ~185 ~38 ~-166 ~186 ~38 ~-166 minecraft:snow_block
+fill ~176 ~38 ~-166 ~179 ~38 ~-166 minecraft:snow_block
+fill ~179 ~38 ~-165 ~184 ~38 ~-165 minecraft:snow_block
+fill ~174 ~39 ~-185 ~176 ~39 ~-185 minecraft:snow_block
+fill ~181 ~39 ~-184 ~184 ~39 ~-184 minecraft:snow_block
+setblock ~172 ~39 ~-184 minecraft:snow_block
+fill ~173 ~39 ~-184 ~180 ~39 ~-184 minecraft:dirt
+fill ~169 ~39 ~-183 ~183 ~39 ~-183 minecraft:dirt
+fill ~169 ~39 ~-182 ~173 ~39 ~-182 minecraft:dirt
+fill ~174 ~39 ~-182 ~178 ~39 ~-182 minecraft:stone
+fill ~179 ~39 ~-182 ~183 ~39 ~-182 minecraft:dirt
+fill ~184 ~39 ~-183 ~184 ~39 ~-179 minecraft:snow_block
+fill ~182 ~39 ~-181 ~183 ~39 ~-171 minecraft:dirt
+fill ~184 ~39 ~-172 ~184 ~39 ~-171 minecraft:snow_block
+fill ~169 ~39 ~-170 ~174 ~39 ~-170 minecraft:dirt
+fill ~175 ~39 ~-170 ~181 ~39 ~-170 minecraft:stone
+fill ~182 ~39 ~-170 ~184 ~39 ~-170 minecraft:dirt
+fill ~169 ~39 ~-169 ~175 ~39 ~-169 minecraft:dirt
+fill ~176 ~39 ~-169 ~182 ~39 ~-169 minecraft:stone
+fill ~183 ~39 ~-169 ~184 ~39 ~-169 minecraft:dirt
+fill ~185 ~39 ~-169 ~185 ~39 ~-168 minecraft:snow_block
+fill ~179 ~39 ~-168 ~183 ~39 ~-168 minecraft:stone
+fill ~175 ~39 ~-168 ~178 ~39 ~-168 minecraft:dirt
+setblock ~184 ~39 ~-168 minecraft:dirt
+setblock ~174 ~39 ~-168 minecraft:snow_block
+fill ~176 ~39 ~-167 ~177 ~39 ~-167 minecraft:snow_block
+fill ~178 ~39 ~-167 ~179 ~39 ~-167 minecraft:dirt
+fill ~184 ~39 ~-167 ~185 ~39 ~-167 minecraft:dirt
+fill ~180 ~39 ~-167 ~183 ~39 ~-167 minecraft:stone
+fill ~180 ~39 ~-166 ~184 ~39 ~-166 minecraft:snow_block
+fill ~173 ~40 ~-184 ~180 ~40 ~-184 minecraft:snow_block
+fill ~169 ~40 ~-183 ~183 ~40 ~-183 minecraft:grass_block
+fill ~180 ~40 ~-182 ~183 ~40 ~-182 minecraft:grass_block
+setblock ~179 ~40 ~-182 minecraft:cobblestone
+fill ~174 ~40 ~-182 ~178 ~40 ~-182 minecraft:snow_block
+fill ~169 ~40 ~-182 ~173 ~40 ~-182 minecraft:grass_block
+fill ~171 ~40 ~-181 ~181 ~40 ~-171 minecraft:smooth_stone
+fill ~171 ~46 ~-181 ~181 ~46 ~-171 minecraft:smooth_stone
+fill ~169 ~40 ~-181 ~170 ~40 ~-171 minecraft:grass_block
+fill ~182 ~40 ~-181 ~183 ~40 ~-170 minecraft:grass_block
+setblock ~176 ~40 ~-170 minecraft:cobblestone
+fill ~177 ~40 ~-170 ~179 ~40 ~-170 minecraft:grass_block
+fill ~180 ~40 ~-170 ~181 ~40 ~-170 minecraft:snow_block
+fill ~184 ~40 ~-170 ~184 ~40 ~-169 minecraft:snow_block
+fill ~169 ~40 ~-170 ~175 ~40 ~-169 minecraft:grass_block
+setblock ~183 ~40 ~-169 minecraft:grass_block
+fill ~176 ~40 ~-169 ~182 ~40 ~-169 minecraft:snow_block
+fill ~175 ~40 ~-168 ~184 ~40 ~-168 minecraft:snow_block
+fill ~178 ~40 ~-167 ~185 ~40 ~-167 minecraft:snow_block
+fill ~180 ~41 ~-181 ~180 ~42 ~-181 minecraft:white_concrete
+setblock ~179 ~41 ~-181 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+fill ~181 ~41 ~-181 ~181 ~44 ~-181 minecraft:light_gray_concrete
+fill ~171 ~41 ~-181 ~171 ~44 ~-181 minecraft:light_gray_concrete
+fill ~172 ~41 ~-181 ~178 ~41 ~-181 minecraft:white_concrete
+setblock ~177 ~41 ~-180 minecraft:enchanting_table
+setblock ~174 ~41 ~-180 minecraft:chest[facing=south,type=single,waterlogged=false]
+fill ~172 ~41 ~-176 ~172 ~41 ~-175 minecraft:lectern[facing=east]
+fill ~171 ~41 ~-180 ~171 ~41 ~-172 minecraft:white_concrete
+fill ~181 ~41 ~-180 ~181 ~41 ~-172 minecraft:white_concrete
+setblock ~172 ~41 ~-172 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~178 ~41 ~-172 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~174 ~41 ~-172 minecraft:lectern[facing=north]
+fill ~177 ~41 ~-171 ~180 ~41 ~-171 minecraft:white_concrete
+fill ~181 ~41 ~-171 ~181 ~44 ~-171 minecraft:light_gray_concrete
+setblock ~176 ~41 ~-171 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~172 ~41 ~-171 ~175 ~41 ~-171 minecraft:white_concrete
+fill ~171 ~41 ~-171 ~171 ~44 ~-171 minecraft:light_gray_concrete
+fill ~173 ~42 ~-181 ~174 ~44 ~-181 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~172 ~42 ~-181 ~172 ~44 ~-181 minecraft:white_concrete
+fill ~176 ~42 ~-181 ~177 ~44 ~-181 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~175 ~42 ~-181 ~175 ~44 ~-181 minecraft:white_concrete
+setblock ~178 ~42 ~-181 minecraft:white_concrete
+setblock ~179 ~42 ~-181 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+fill ~171 ~42 ~-180 ~171 ~44 ~-180 minecraft:white_concrete
+fill ~181 ~42 ~-180 ~181 ~44 ~-180 minecraft:white_concrete
+fill ~171 ~42 ~-179 ~171 ~44 ~-178 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~181 ~42 ~-179 ~181 ~44 ~-178 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~171 ~42 ~-177 ~171 ~44 ~-177 minecraft:white_concrete
+fill ~181 ~42 ~-177 ~181 ~44 ~-177 minecraft:white_concrete
+fill ~171 ~42 ~-176 ~171 ~44 ~-175 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~181 ~42 ~-176 ~181 ~44 ~-175 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~171 ~42 ~-174 ~171 ~44 ~-174 minecraft:white_concrete
+fill ~181 ~42 ~-174 ~181 ~44 ~-174 minecraft:white_concrete
+fill ~171 ~42 ~-173 ~171 ~44 ~-173 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~181 ~42 ~-173 ~181 ~44 ~-173 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~171 ~42 ~-172 ~171 ~44 ~-172 minecraft:white_concrete
+fill ~181 ~42 ~-172 ~181 ~44 ~-172 minecraft:white_concrete
+setblock ~178 ~42 ~-172 minecraft:spruce_pressure_plate
+fill ~180 ~42 ~-171 ~180 ~44 ~-171 minecraft:white_concrete
+fill ~173 ~42 ~-171 ~174 ~44 ~-171 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~176 ~42 ~-171 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+fill ~172 ~42 ~-171 ~172 ~44 ~-171 minecraft:white_concrete
+fill ~175 ~42 ~-171 ~175 ~43 ~-171 minecraft:white_concrete
+fill ~179 ~42 ~-171 ~179 ~44 ~-171 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~177 ~42 ~-171 ~178 ~43 ~-171 minecraft:white_concrete
+fill ~178 ~43 ~-181 ~180 ~44 ~-181 minecraft:white_concrete
+setblock ~176 ~43 ~-171 minecraft:light_gray_concrete
+setblock ~177 ~44 ~-176 minecraft:sea_lantern
+setblock ~173 ~44 ~-176 minecraft:sea_lantern
+fill ~175 ~44 ~-171 ~178 ~44 ~-171 minecraft:white_concrete
+fill ~171 ~45 ~-181 ~181 ~45 ~-181 minecraft:light_gray_concrete
+fill ~171 ~45 ~-180 ~171 ~45 ~-172 minecraft:light_gray_concrete
+fill ~181 ~45 ~-180 ~181 ~45 ~-172 minecraft:light_gray_concrete
+fill ~172 ~45 ~-180 ~180 ~45 ~-172 minecraft:smooth_stone
+fill ~171 ~45 ~-171 ~181 ~45 ~-171 minecraft:light_gray_concrete
+setblock ~182 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+setblock ~170 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~171 ~46 ~-182 ~181 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+fill ~170 ~46 ~-181 ~170 ~46 ~-171 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~182 ~46 ~-181 ~182 ~46 ~-171 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+setblock ~170 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~182 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~171 ~46 ~-170 ~181 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+fill ~172 ~47 ~-181 ~180 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~171 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+setblock ~181 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+fill ~181 ~47 ~-180 ~181 ~47 ~-172 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+fill ~172 ~47 ~-180 ~180 ~47 ~-172 minecraft:quartz_block
+fill ~171 ~47 ~-180 ~171 ~47 ~-172 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+setblock ~181 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~172 ~47 ~-171 ~180 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~171 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~172 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~173 ~48 ~-180 ~179 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~180 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+fill ~180 ~48 ~-179 ~180 ~48 ~-173 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+fill ~172 ~48 ~-179 ~172 ~48 ~-173 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~173 ~48 ~-179 ~179 ~48 ~-173 minecraft:quartz_block
+setblock ~180 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+setblock ~172 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+fill ~173 ~48 ~-172 ~179 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+fill ~174 ~49 ~-179 ~178 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~173 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+setblock ~179 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+fill ~173 ~49 ~-178 ~173 ~49 ~-174 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~179 ~49 ~-178 ~179 ~49 ~-174 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+fill ~174 ~49 ~-178 ~178 ~49 ~-174 minecraft:quartz_block
+setblock ~179 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~174 ~49 ~-173 ~178 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~173 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+fill ~175 ~50 ~-178 ~177 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~178 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+setblock ~174 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~174 ~50 ~-177 ~174 ~50 ~-175 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~178 ~50 ~-177 ~178 ~50 ~-175 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+fill ~175 ~50 ~-177 ~177 ~50 ~-175 minecraft:quartz_block
+setblock ~174 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~178 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~175 ~50 ~-174 ~177 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~175 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+setblock ~176 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~177 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+setblock ~176 ~51 ~-176 minecraft:quartz_block
+setblock ~177 ~51 ~-176 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+setblock ~175 ~51 ~-176 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+setblock ~177 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+setblock ~176 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~175 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~176 ~52 ~-176 minecraft:quartz_slab
+fill ~158 ~13 ~-189 ~158 ~20 ~-189 minecraft:water
+fill ~158 ~13 ~-188 ~159 ~20 ~-187 minecraft:water
+fill ~158 ~13 ~-186 ~160 ~20 ~-186 minecraft:water
+fill ~158 ~13 ~-185 ~161 ~20 ~-184 minecraft:water
+fill ~158 ~13 ~-183 ~162 ~20 ~-182 minecraft:water
+fill ~158 ~13 ~-181 ~163 ~20 ~-179 minecraft:water
+fill ~158 ~13 ~-178 ~164 ~20 ~-166 minecraft:water
+fill ~158 ~13 ~-165 ~163 ~20 ~-163 minecraft:water

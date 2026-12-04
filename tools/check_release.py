@@ -194,6 +194,11 @@ if ver:
     if f'value "v{ver}"' not in vf:
         errors.append('版数: version.mcfunction の storage oa:meta が違う')
 
+# 1.9.306：ブロック名・プロパティを 26.3 の一覧と照合（存在しないブロックは関数ごと読み込みに失敗する）
+import subprocess as _sp
+_r = _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check_blocks.py'), root], capture_output=True, text=True, encoding='utf-8', errors='replace')
+if _r.returncode:
+    errors.extend('ブロック: ' + l for l in _r.stdout.strip().split(chr(10)) if l.startswith('NG'))
 print(f'版数 {ver} / 関数 {len(funcs)} 個')
 if errors:
     print('NG')

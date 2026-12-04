@@ -1,7 +1,8 @@
+# 生成: scripts/build_map_cave.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:maps/cave/tiles/place/8
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~120 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=40,dz=39]
-execute positioned ~120 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=40,dz=39]
+execute positioned ~118 ~-40 ~-202 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=40,dz=39]
+execute positioned ~118 ~-40 ~-202 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=40,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0

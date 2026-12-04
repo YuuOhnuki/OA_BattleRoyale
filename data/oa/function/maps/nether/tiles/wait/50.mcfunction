@@ -1,10 +1,13 @@
 scoreboard players set #ready oa.map2 1
-execute unless loaded ~-200 ~0 ~0 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-200 ~0 ~16 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-200 ~0 ~32 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-202 ~0 ~-2 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-202 ~0 ~0 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-202 ~0 ~16 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-202 ~0 ~32 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-192 ~0 ~-2 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-192 ~0 ~0 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-192 ~0 ~16 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-192 ~0 ~32 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-176 ~0 ~-2 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-176 ~0 ~0 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-176 ~0 ~16 run scoreboard players set #ready oa.map2 0
 execute unless loaded ~-176 ~0 ~32 run scoreboard players set #ready oa.map2 0

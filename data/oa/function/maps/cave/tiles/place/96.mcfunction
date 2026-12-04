@@ -1,1126 +1,1133 @@
+# 生成: scripts/build_map_cave.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~40 ~-40 ~160 ~79 ~-21 ~200 minecraft:air
-fill ~40 ~-20 ~160 ~79 ~0 ~200 minecraft:air
-fill ~40 ~-40 ~160 ~79 ~-40 ~200 minecraft:bedrock
-fill ~40 ~-39 ~160 ~79 ~-34 ~200 minecraft:deepslate
-fill ~73 ~-33 ~160 ~79 ~-33 ~160 minecraft:stone
-fill ~71 ~-33 ~160 ~72 ~-33 ~160 minecraft:andesite
-fill ~60 ~-33 ~160 ~70 ~-33 ~160 minecraft:stone
-fill ~55 ~-33 ~160 ~59 ~-33 ~161 minecraft:tuff
-fill ~60 ~-33 ~161 ~79 ~-33 ~161 minecraft:stone
-fill ~40 ~-33 ~160 ~54 ~-33 ~162 minecraft:stone
-fill ~55 ~-33 ~162 ~58 ~-33 ~162 minecraft:tuff
-fill ~59 ~-33 ~162 ~79 ~-33 ~164 minecraft:stone
-fill ~56 ~-33 ~163 ~58 ~-33 ~164 minecraft:tuff
-fill ~40 ~-33 ~163 ~55 ~-33 ~164 minecraft:stone
-fill ~58 ~-33 ~165 ~79 ~-33 ~165 minecraft:stone
-setblock ~57 ~-33 ~165 minecraft:tuff
-fill ~40 ~-33 ~165 ~56 ~-33 ~165 minecraft:stone
-fill ~40 ~-33 ~166 ~79 ~-33 ~182 minecraft:stone
-fill ~40 ~-33 ~183 ~69 ~-33 ~183 minecraft:stone
-fill ~70 ~-33 ~183 ~73 ~-33 ~183 minecraft:andesite
-fill ~74 ~-33 ~183 ~79 ~-33 ~183 minecraft:stone
-fill ~76 ~-33 ~184 ~79 ~-33 ~184 minecraft:stone
-fill ~40 ~-33 ~184 ~67 ~-33 ~184 minecraft:stone
-fill ~68 ~-33 ~184 ~75 ~-33 ~184 minecraft:andesite
-fill ~77 ~-33 ~185 ~79 ~-33 ~185 minecraft:stone
-fill ~40 ~-33 ~185 ~66 ~-33 ~185 minecraft:stone
-fill ~67 ~-33 ~185 ~76 ~-33 ~185 minecraft:andesite
-fill ~78 ~-33 ~186 ~79 ~-33 ~186 minecraft:stone
-fill ~66 ~-33 ~186 ~77 ~-33 ~186 minecraft:andesite
-fill ~40 ~-33 ~186 ~65 ~-33 ~186 minecraft:stone
-fill ~77 ~-33 ~187 ~79 ~-33 ~188 minecraft:stone
-fill ~40 ~-33 ~187 ~66 ~-33 ~188 minecraft:stone
-fill ~67 ~-33 ~187 ~76 ~-33 ~188 minecraft:andesite
-fill ~76 ~-33 ~189 ~79 ~-33 ~189 minecraft:stone
-fill ~68 ~-33 ~189 ~75 ~-33 ~189 minecraft:andesite
-fill ~40 ~-33 ~189 ~67 ~-33 ~190 minecraft:stone
-fill ~68 ~-33 ~190 ~74 ~-33 ~190 minecraft:andesite
-fill ~75 ~-33 ~190 ~79 ~-33 ~191 minecraft:stone
-fill ~69 ~-33 ~191 ~74 ~-33 ~191 minecraft:andesite
-fill ~40 ~-33 ~191 ~68 ~-33 ~192 minecraft:stone
-fill ~69 ~-33 ~192 ~73 ~-33 ~192 minecraft:andesite
-fill ~74 ~-33 ~192 ~79 ~-33 ~193 minecraft:stone
-fill ~70 ~-33 ~193 ~73 ~-33 ~193 minecraft:andesite
-fill ~40 ~-33 ~193 ~69 ~-33 ~194 minecraft:stone
-fill ~70 ~-33 ~194 ~72 ~-33 ~194 minecraft:andesite
-fill ~73 ~-33 ~194 ~79 ~-33 ~195 minecraft:stone
-fill ~71 ~-33 ~195 ~72 ~-33 ~195 minecraft:andesite
-fill ~40 ~-33 ~195 ~70 ~-33 ~196 minecraft:stone
-fill ~72 ~-33 ~196 ~79 ~-33 ~196 minecraft:stone
-setblock ~71 ~-33 ~196 minecraft:andesite
-fill ~40 ~-33 ~197 ~79 ~-33 ~198 minecraft:stone
-fill ~40 ~-33 ~199 ~55 ~-33 ~199 minecraft:stone
-fill ~58 ~-33 ~199 ~63 ~-33 ~199 minecraft:stone
-fill ~64 ~-33 ~199 ~64 ~-1 ~199 minecraft:granite
-fill ~56 ~-33 ~199 ~57 ~-33 ~199 minecraft:tuff
-fill ~65 ~-33 ~199 ~79 ~-28 ~200 minecraft:stone
-fill ~63 ~-33 ~200 ~64 ~-1 ~200 minecraft:granite
-fill ~45 ~-33 ~200 ~46 ~-1 ~200 minecraft:granite
-fill ~40 ~-33 ~200 ~44 ~-32 ~200 minecraft:stone
-fill ~47 ~-33 ~200 ~52 ~-33 ~200 minecraft:stone
-fill ~53 ~-33 ~200 ~57 ~-33 ~200 minecraft:tuff
-fill ~58 ~-33 ~200 ~62 ~-33 ~200 minecraft:stone
-fill ~40 ~-32 ~160 ~53 ~-32 ~163 minecraft:stone
-fill ~54 ~-32 ~160 ~59 ~-32 ~163 minecraft:tuff
-fill ~60 ~-32 ~160 ~79 ~-32 ~164 minecraft:stone
-fill ~55 ~-32 ~164 ~59 ~-32 ~164 minecraft:tuff
-fill ~40 ~-32 ~164 ~54 ~-32 ~165 minecraft:stone
-fill ~55 ~-32 ~165 ~58 ~-32 ~165 minecraft:tuff
-fill ~59 ~-32 ~165 ~79 ~-32 ~166 minecraft:stone
-fill ~56 ~-32 ~166 ~58 ~-32 ~166 minecraft:tuff
-fill ~40 ~-32 ~166 ~55 ~-32 ~166 minecraft:stone
-fill ~58 ~-32 ~167 ~79 ~-32 ~167 minecraft:stone
-setblock ~57 ~-32 ~167 minecraft:tuff
-fill ~40 ~-32 ~167 ~56 ~-32 ~167 minecraft:stone
-fill ~40 ~-32 ~168 ~79 ~-32 ~170 minecraft:stone
-fill ~40 ~-32 ~171 ~70 ~-32 ~171 minecraft:stone
-setblock ~71 ~-32 ~171 minecraft:tuff
-fill ~72 ~-32 ~171 ~79 ~-32 ~171 minecraft:stone
-fill ~40 ~-32 ~172 ~79 ~-32 ~182 minecraft:stone
-fill ~71 ~-32 ~183 ~72 ~-32 ~183 minecraft:andesite
-fill ~40 ~-32 ~183 ~70 ~-32 ~183 minecraft:stone
-fill ~73 ~-32 ~183 ~79 ~-32 ~183 minecraft:stone
-fill ~75 ~-32 ~184 ~79 ~-32 ~184 minecraft:stone
-fill ~69 ~-32 ~184 ~74 ~-32 ~184 minecraft:andesite
-fill ~40 ~-32 ~184 ~68 ~-32 ~184 minecraft:stone
-fill ~76 ~-32 ~185 ~79 ~-32 ~185 minecraft:stone
-fill ~40 ~-32 ~185 ~67 ~-32 ~185 minecraft:stone
-fill ~68 ~-32 ~185 ~75 ~-32 ~185 minecraft:andesite
-fill ~77 ~-32 ~186 ~79 ~-32 ~186 minecraft:stone
-fill ~40 ~-32 ~186 ~66 ~-32 ~186 minecraft:stone
-fill ~67 ~-32 ~186 ~76 ~-32 ~186 minecraft:andesite
-fill ~76 ~-32 ~187 ~79 ~-32 ~188 minecraft:stone
-fill ~40 ~-32 ~187 ~67 ~-32 ~188 minecraft:stone
-fill ~68 ~-32 ~187 ~75 ~-32 ~188 minecraft:andesite
-fill ~75 ~-32 ~189 ~79 ~-32 ~189 minecraft:stone
-fill ~69 ~-32 ~189 ~74 ~-32 ~189 minecraft:andesite
-fill ~40 ~-32 ~189 ~68 ~-32 ~190 minecraft:stone
-fill ~69 ~-32 ~190 ~73 ~-32 ~190 minecraft:andesite
-fill ~74 ~-32 ~190 ~79 ~-32 ~191 minecraft:stone
-fill ~70 ~-32 ~191 ~73 ~-32 ~191 minecraft:andesite
-fill ~40 ~-32 ~191 ~69 ~-32 ~192 minecraft:stone
-fill ~70 ~-32 ~192 ~72 ~-32 ~192 minecraft:andesite
-fill ~73 ~-32 ~192 ~79 ~-32 ~194 minecraft:stone
-fill ~71 ~-32 ~193 ~72 ~-32 ~194 minecraft:andesite
-fill ~40 ~-32 ~193 ~70 ~-32 ~194 minecraft:stone
-fill ~40 ~-32 ~195 ~79 ~-32 ~197 minecraft:stone
-fill ~58 ~-32 ~198 ~79 ~-32 ~198 minecraft:stone
-fill ~40 ~-32 ~198 ~54 ~-32 ~198 minecraft:stone
-fill ~55 ~-32 ~198 ~57 ~-32 ~198 minecraft:tuff
-fill ~40 ~-32 ~199 ~50 ~-32 ~199 minecraft:stone
-fill ~51 ~-32 ~199 ~58 ~-32 ~199 minecraft:tuff
-fill ~59 ~-32 ~199 ~63 ~-32 ~199 minecraft:stone
-fill ~59 ~-32 ~200 ~62 ~-32 ~200 minecraft:stone
-fill ~47 ~-32 ~200 ~58 ~-32 ~200 minecraft:tuff
-fill ~53 ~-31 ~160 ~60 ~-31 ~166 minecraft:tuff
-fill ~40 ~-31 ~160 ~52 ~-31 ~166 minecraft:stone
-fill ~61 ~-31 ~160 ~79 ~-31 ~167 minecraft:stone
-fill ~54 ~-31 ~167 ~60 ~-31 ~167 minecraft:tuff
-fill ~40 ~-31 ~167 ~53 ~-31 ~168 minecraft:stone
-fill ~60 ~-31 ~168 ~79 ~-31 ~168 minecraft:stone
-fill ~54 ~-31 ~168 ~59 ~-31 ~168 minecraft:tuff
-fill ~56 ~-31 ~169 ~58 ~-31 ~169 minecraft:tuff
-fill ~59 ~-31 ~169 ~79 ~-31 ~169 minecraft:stone
-fill ~40 ~-31 ~169 ~55 ~-31 ~169 minecraft:stone
-fill ~40 ~-31 ~170 ~79 ~-31 ~170 minecraft:stone
-fill ~40 ~-31 ~171 ~42 ~-31 ~171 minecraft:stone
-fill ~64 ~-31 ~171 ~76 ~-31 ~171 minecraft:tuff
-setblock ~43 ~-31 ~171 minecraft:tuff
-fill ~44 ~-31 ~171 ~63 ~-31 ~171 minecraft:stone
-fill ~77 ~-31 ~171 ~79 ~-31 ~171 minecraft:stone
-fill ~76 ~-31 ~172 ~79 ~-31 ~172 minecraft:stone
-fill ~66 ~-31 ~172 ~75 ~-31 ~172 minecraft:tuff
-fill ~40 ~-31 ~172 ~65 ~-31 ~172 minecraft:stone
-fill ~40 ~-31 ~173 ~79 ~-31 ~183 minecraft:stone
-fill ~40 ~-31 ~184 ~69 ~-31 ~184 minecraft:stone
-fill ~73 ~-31 ~184 ~79 ~-31 ~184 minecraft:stone
-fill ~70 ~-31 ~184 ~72 ~-31 ~184 minecraft:andesite
-fill ~75 ~-31 ~185 ~79 ~-31 ~185 minecraft:stone
-fill ~69 ~-31 ~185 ~74 ~-31 ~185 minecraft:andesite
-fill ~40 ~-31 ~185 ~68 ~-31 ~185 minecraft:stone
-fill ~76 ~-31 ~186 ~79 ~-31 ~186 minecraft:stone
-fill ~40 ~-31 ~186 ~67 ~-31 ~186 minecraft:stone
-fill ~68 ~-31 ~186 ~75 ~-31 ~186 minecraft:andesite
-fill ~75 ~-31 ~187 ~79 ~-31 ~188 minecraft:stone
-fill ~69 ~-31 ~187 ~74 ~-31 ~188 minecraft:andesite
-fill ~40 ~-31 ~187 ~68 ~-31 ~188 minecraft:stone
-fill ~40 ~-31 ~189 ~69 ~-31 ~190 minecraft:stone
-fill ~70 ~-31 ~189 ~73 ~-31 ~190 minecraft:andesite
-fill ~74 ~-31 ~189 ~79 ~-31 ~190 minecraft:stone
-fill ~71 ~-31 ~191 ~72 ~-31 ~192 minecraft:andesite
-fill ~40 ~-31 ~191 ~70 ~-31 ~192 minecraft:stone
-fill ~73 ~-31 ~191 ~79 ~-31 ~192 minecraft:stone
-fill ~40 ~-31 ~193 ~79 ~-31 ~195 minecraft:stone
-setblock ~57 ~-31 ~196 minecraft:tuff
-fill ~40 ~-31 ~196 ~56 ~-31 ~196 minecraft:stone
-fill ~58 ~-31 ~196 ~79 ~-31 ~197 minecraft:stone
-fill ~40 ~-31 ~197 ~53 ~-31 ~197 minecraft:stone
-fill ~54 ~-31 ~197 ~57 ~-31 ~197 minecraft:tuff
-fill ~59 ~-31 ~198 ~79 ~-31 ~198 minecraft:stone
-fill ~50 ~-31 ~198 ~58 ~-31 ~198 minecraft:tuff
-fill ~40 ~-31 ~198 ~49 ~-31 ~198 minecraft:stone
-fill ~46 ~-31 ~199 ~59 ~-31 ~199 minecraft:tuff
-fill ~60 ~-31 ~199 ~63 ~-30 ~199 minecraft:stone
-fill ~40 ~-31 ~199 ~45 ~-31 ~199 minecraft:stone
-fill ~60 ~-31 ~200 ~62 ~-31 ~200 minecraft:stone
-fill ~40 ~-31 ~200 ~44 ~-1 ~200 minecraft:tuff
-fill ~47 ~-31 ~200 ~59 ~-31 ~200 minecraft:tuff
-fill ~42 ~-30 ~160 ~51 ~-30 ~160 minecraft:stone
-fill ~52 ~-30 ~160 ~61 ~-30 ~162 minecraft:tuff
-fill ~40 ~-30 ~161 ~51 ~-30 ~162 minecraft:stone
-fill ~62 ~-30 ~160 ~79 ~-30 ~166 minecraft:stone
-fill ~51 ~-30 ~163 ~61 ~-30 ~166 minecraft:tuff
-fill ~40 ~-30 ~163 ~50 ~-30 ~167 minecraft:stone
-fill ~51 ~-30 ~167 ~62 ~-30 ~167 minecraft:tuff
-fill ~63 ~-30 ~167 ~79 ~-30 ~168 minecraft:stone
-fill ~50 ~-30 ~168 ~62 ~-30 ~168 minecraft:tuff
-fill ~40 ~-30 ~168 ~49 ~-30 ~168 minecraft:stone
-fill ~40 ~-30 ~169 ~47 ~-30 ~169 minecraft:stone
-fill ~48 ~-30 ~169 ~64 ~-30 ~169 minecraft:tuff
-fill ~65 ~-30 ~169 ~79 ~-30 ~169 minecraft:stone
-fill ~76 ~-30 ~170 ~79 ~-30 ~170 minecraft:stone
-fill ~43 ~-30 ~170 ~75 ~-30 ~170 minecraft:tuff
-fill ~43 ~-30 ~171 ~79 ~-30 ~171 minecraft:tuff
-fill ~43 ~-30 ~172 ~53 ~-30 ~172 minecraft:tuff
-fill ~54 ~-30 ~172 ~59 ~-30 ~172 minecraft:stone
-fill ~60 ~-30 ~172 ~79 ~-30 ~172 minecraft:tuff
-fill ~40 ~-30 ~170 ~42 ~-30 ~173 minecraft:stone
-fill ~43 ~-30 ~173 ~44 ~-30 ~173 minecraft:tuff
-fill ~45 ~-30 ~173 ~67 ~-30 ~173 minecraft:stone
-fill ~74 ~-30 ~173 ~79 ~-30 ~173 minecraft:stone
-fill ~68 ~-30 ~173 ~73 ~-30 ~173 minecraft:tuff
-fill ~40 ~-30 ~174 ~79 ~-30 ~184 minecraft:stone
-fill ~40 ~-30 ~185 ~69 ~-30 ~185 minecraft:stone
-fill ~70 ~-30 ~185 ~73 ~-30 ~185 minecraft:andesite
-fill ~74 ~-30 ~185 ~79 ~-30 ~185 minecraft:stone
-fill ~75 ~-30 ~186 ~79 ~-30 ~186 minecraft:stone
-fill ~69 ~-30 ~186 ~74 ~-30 ~186 minecraft:andesite
-fill ~40 ~-30 ~186 ~68 ~-30 ~186 minecraft:stone
-fill ~40 ~-30 ~187 ~69 ~-30 ~188 minecraft:stone
-fill ~70 ~-30 ~187 ~73 ~-30 ~188 minecraft:andesite
-fill ~74 ~-30 ~187 ~79 ~-30 ~188 minecraft:stone
-fill ~71 ~-30 ~189 ~72 ~-30 ~190 minecraft:andesite
-fill ~40 ~-30 ~189 ~70 ~-30 ~190 minecraft:stone
-fill ~73 ~-30 ~189 ~79 ~-30 ~190 minecraft:stone
-fill ~40 ~-30 ~191 ~79 ~-30 ~194 minecraft:stone
-fill ~58 ~-30 ~195 ~79 ~-30 ~195 minecraft:stone
-fill ~56 ~-30 ~195 ~57 ~-30 ~195 minecraft:tuff
-fill ~40 ~-30 ~195 ~55 ~-30 ~195 minecraft:stone
-fill ~53 ~-30 ~196 ~58 ~-30 ~196 minecraft:tuff
-fill ~40 ~-30 ~196 ~52 ~-30 ~196 minecraft:stone
-fill ~59 ~-30 ~196 ~79 ~-30 ~197 minecraft:stone
-fill ~40 ~-30 ~197 ~48 ~-30 ~197 minecraft:stone
-fill ~49 ~-30 ~197 ~58 ~-30 ~197 minecraft:tuff
-fill ~60 ~-30 ~198 ~79 ~-30 ~198 minecraft:stone
-fill ~40 ~-30 ~198 ~45 ~-30 ~198 minecraft:stone
-fill ~46 ~-30 ~198 ~59 ~-30 ~198 minecraft:tuff
-fill ~40 ~-30 ~199 ~59 ~-30 ~199 minecraft:tuff
-fill ~61 ~-30 ~200 ~62 ~-30 ~200 minecraft:stone
-fill ~47 ~-30 ~200 ~60 ~-30 ~200 minecraft:tuff
-fill ~62 ~-29 ~160 ~79 ~-29 ~160 minecraft:stone
-fill ~42 ~-29 ~160 ~50 ~-29 ~160 minecraft:stone
-fill ~51 ~-29 ~160 ~61 ~-29 ~160 minecraft:tuff
-fill ~40 ~-29 ~161 ~50 ~-29 ~161 minecraft:stone
-fill ~51 ~-29 ~161 ~62 ~-29 ~161 minecraft:tuff
-fill ~50 ~-29 ~162 ~62 ~-29 ~164 minecraft:tuff
-fill ~40 ~-29 ~162 ~49 ~-29 ~164 minecraft:stone
-fill ~63 ~-29 ~161 ~79 ~-29 ~165 minecraft:stone
-fill ~49 ~-29 ~165 ~62 ~-29 ~165 minecraft:tuff
-fill ~40 ~-29 ~165 ~48 ~-29 ~166 minecraft:stone
-fill ~64 ~-29 ~166 ~79 ~-29 ~166 minecraft:stone
-fill ~49 ~-29 ~166 ~63 ~-29 ~166 minecraft:tuff
-fill ~40 ~-29 ~167 ~47 ~-29 ~167 minecraft:stone
-fill ~48 ~-29 ~167 ~64 ~-29 ~167 minecraft:tuff
-fill ~65 ~-29 ~167 ~79 ~-29 ~167 minecraft:stone
-fill ~67 ~-29 ~168 ~79 ~-29 ~168 minecraft:stone
-fill ~40 ~-29 ~168 ~45 ~-29 ~168 minecraft:stone
-fill ~46 ~-29 ~168 ~66 ~-29 ~168 minecraft:tuff
-fill ~40 ~-29 ~169 ~42 ~-29 ~169 minecraft:stone
-fill ~43 ~-29 ~169 ~71 ~-29 ~169 minecraft:tuff
-fill ~72 ~-29 ~169 ~79 ~-29 ~169 minecraft:stone
-fill ~42 ~-29 ~170 ~79 ~-29 ~172 minecraft:tuff
-fill ~40 ~-29 ~170 ~41 ~-29 ~172 minecraft:stone
-fill ~43 ~-29 ~173 ~79 ~-29 ~173 minecraft:tuff
-fill ~40 ~-29 ~173 ~42 ~-29 ~174 minecraft:stone
-fill ~43 ~-29 ~174 ~51 ~-29 ~174 minecraft:tuff
-fill ~52 ~-29 ~174 ~79 ~-29 ~174 minecraft:stone
-fill ~40 ~-29 ~175 ~79 ~-29 ~184 minecraft:stone
-fill ~71 ~-29 ~185 ~72 ~-29 ~185 minecraft:andesite
-fill ~40 ~-29 ~185 ~70 ~-29 ~185 minecraft:stone
-fill ~73 ~-29 ~185 ~79 ~-29 ~185 minecraft:stone
-fill ~40 ~-29 ~186 ~69 ~-29 ~186 minecraft:stone
-fill ~70 ~-29 ~186 ~73 ~-29 ~186 minecraft:andesite
-fill ~74 ~-29 ~186 ~79 ~-29 ~186 minecraft:stone
-fill ~71 ~-29 ~187 ~72 ~-29 ~188 minecraft:andesite
-fill ~40 ~-29 ~187 ~70 ~-29 ~188 minecraft:stone
-fill ~73 ~-29 ~187 ~79 ~-29 ~188 minecraft:stone
-fill ~40 ~-29 ~189 ~79 ~-29 ~192 minecraft:stone
-setblock ~57 ~-29 ~193 minecraft:tuff
-fill ~40 ~-29 ~193 ~56 ~-29 ~193 minecraft:stone
-fill ~58 ~-29 ~193 ~79 ~-29 ~194 minecraft:stone
-fill ~40 ~-29 ~194 ~53 ~-29 ~194 minecraft:stone
-fill ~54 ~-29 ~194 ~57 ~-29 ~194 minecraft:tuff
-fill ~40 ~-29 ~195 ~50 ~-29 ~195 minecraft:stone
-fill ~59 ~-29 ~195 ~79 ~-29 ~195 minecraft:stone
-fill ~51 ~-29 ~195 ~58 ~-29 ~195 minecraft:tuff
-fill ~40 ~-29 ~196 ~47 ~-29 ~196 minecraft:stone
-fill ~48 ~-29 ~196 ~59 ~-29 ~196 minecraft:tuff
-fill ~60 ~-29 ~196 ~79 ~-29 ~197 minecraft:stone
-fill ~45 ~-29 ~197 ~59 ~-29 ~197 minecraft:tuff
-fill ~40 ~-29 ~197 ~44 ~-29 ~197 minecraft:stone
-fill ~61 ~-29 ~198 ~79 ~-29 ~198 minecraft:stone
-fill ~40 ~-29 ~198 ~60 ~-29 ~199 minecraft:tuff
-fill ~61 ~-29 ~199 ~63 ~-29 ~199 minecraft:stone
-setblock ~62 ~-29 ~200 minecraft:stone
-fill ~47 ~-29 ~200 ~61 ~-29 ~200 minecraft:tuff
-fill ~50 ~-28 ~160 ~62 ~-28 ~160 minecraft:tuff
-fill ~42 ~-28 ~160 ~49 ~-28 ~160 minecraft:stone
-fill ~63 ~-28 ~160 ~79 ~-28 ~162 minecraft:stone
-fill ~49 ~-28 ~161 ~62 ~-28 ~162 minecraft:tuff
-fill ~40 ~-28 ~161 ~48 ~-28 ~163 minecraft:stone
-fill ~49 ~-28 ~163 ~63 ~-28 ~163 minecraft:tuff
-fill ~64 ~-28 ~163 ~79 ~-28 ~164 minecraft:stone
-fill ~40 ~-28 ~164 ~47 ~-28 ~164 minecraft:stone
-fill ~48 ~-28 ~164 ~63 ~-28 ~164 minecraft:tuff
-fill ~40 ~-28 ~165 ~46 ~-28 ~165 minecraft:stone
-fill ~65 ~-28 ~165 ~79 ~-28 ~165 minecraft:stone
-fill ~47 ~-28 ~165 ~64 ~-28 ~165 minecraft:tuff
-fill ~40 ~-28 ~166 ~45 ~-28 ~166 minecraft:stone
-fill ~46 ~-28 ~166 ~65 ~-28 ~166 minecraft:tuff
-fill ~66 ~-28 ~166 ~79 ~-28 ~166 minecraft:stone
-fill ~67 ~-28 ~167 ~79 ~-28 ~167 minecraft:stone
-fill ~45 ~-28 ~167 ~66 ~-28 ~167 minecraft:tuff
-fill ~40 ~-28 ~167 ~44 ~-28 ~167 minecraft:stone
-fill ~70 ~-28 ~168 ~79 ~-28 ~168 minecraft:stone
-fill ~40 ~-28 ~168 ~42 ~-28 ~168 minecraft:stone
-fill ~43 ~-28 ~168 ~69 ~-28 ~168 minecraft:tuff
-fill ~42 ~-28 ~169 ~79 ~-28 ~170 minecraft:tuff
-fill ~40 ~-28 ~169 ~41 ~-28 ~170 minecraft:stone
-fill ~41 ~-28 ~171 ~79 ~-28 ~172 minecraft:tuff
-fill ~40 ~-28 ~171 ~40 ~-28 ~172 minecraft:stone
-fill ~42 ~-28 ~173 ~79 ~-28 ~174 minecraft:tuff
-fill ~40 ~-28 ~173 ~41 ~-28 ~174 minecraft:stone
-fill ~62 ~-28 ~175 ~79 ~-28 ~175 minecraft:stone
-fill ~40 ~-28 ~175 ~42 ~-28 ~175 minecraft:stone
-fill ~43 ~-28 ~175 ~61 ~-28 ~175 minecraft:tuff
-fill ~58 ~-28 ~176 ~79 ~-28 ~176 minecraft:stone
-fill ~56 ~-28 ~176 ~57 ~-28 ~176 minecraft:tuff
-fill ~40 ~-28 ~176 ~55 ~-28 ~176 minecraft:stone
-fill ~40 ~-28 ~177 ~79 ~-28 ~185 minecraft:stone
-fill ~71 ~-28 ~186 ~72 ~-28 ~186 minecraft:andesite
-fill ~40 ~-28 ~186 ~70 ~-28 ~186 minecraft:stone
-fill ~73 ~-28 ~186 ~79 ~-28 ~186 minecraft:stone
-fill ~40 ~-28 ~187 ~79 ~-28 ~191 minecraft:stone
-fill ~58 ~-28 ~192 ~79 ~-28 ~192 minecraft:stone
-fill ~56 ~-28 ~192 ~57 ~-28 ~192 minecraft:tuff
-fill ~40 ~-28 ~192 ~55 ~-28 ~192 minecraft:stone
-fill ~53 ~-28 ~193 ~58 ~-28 ~193 minecraft:tuff
-fill ~40 ~-28 ~193 ~52 ~-28 ~193 minecraft:stone
-fill ~59 ~-28 ~193 ~79 ~-28 ~194 minecraft:stone
-fill ~40 ~-28 ~194 ~50 ~-28 ~194 minecraft:stone
-fill ~51 ~-28 ~194 ~58 ~-28 ~194 minecraft:tuff
-fill ~47 ~-28 ~195 ~59 ~-28 ~195 minecraft:tuff
-fill ~40 ~-28 ~195 ~46 ~-28 ~195 minecraft:stone
-fill ~60 ~-28 ~195 ~79 ~-28 ~196 minecraft:stone
-fill ~44 ~-28 ~196 ~59 ~-28 ~196 minecraft:tuff
-fill ~40 ~-28 ~196 ~43 ~-28 ~196 minecraft:stone
-fill ~40 ~-28 ~197 ~60 ~-28 ~197 minecraft:tuff
-fill ~61 ~-28 ~197 ~79 ~-28 ~197 minecraft:stone
-fill ~62 ~-28 ~198 ~79 ~-28 ~198 minecraft:stone
-fill ~40 ~-28 ~198 ~61 ~-28 ~199 minecraft:tuff
-fill ~62 ~-28 ~199 ~63 ~-28 ~199 minecraft:stone
-fill ~47 ~-28 ~200 ~62 ~-1 ~200 minecraft:tuff
-fill ~49 ~-27 ~160 ~63 ~-27 ~160 minecraft:tuff
-fill ~42 ~-27 ~160 ~48 ~-27 ~160 minecraft:stone
-fill ~64 ~-27 ~160 ~79 ~-27 ~162 minecraft:stone
-fill ~40 ~-27 ~161 ~47 ~-27 ~162 minecraft:stone
-fill ~48 ~-27 ~161 ~63 ~-27 ~162 minecraft:tuff
-fill ~40 ~-27 ~163 ~46 ~-27 ~164 minecraft:stone
-fill ~65 ~-27 ~163 ~79 ~-27 ~164 minecraft:stone
-fill ~47 ~-27 ~163 ~64 ~-27 ~164 minecraft:tuff
-fill ~40 ~-27 ~165 ~45 ~-27 ~165 minecraft:stone
-fill ~46 ~-27 ~165 ~65 ~-27 ~165 minecraft:tuff
-fill ~66 ~-27 ~165 ~79 ~-27 ~165 minecraft:stone
-fill ~44 ~-27 ~166 ~66 ~-27 ~166 minecraft:tuff
-fill ~67 ~-27 ~166 ~79 ~-27 ~166 minecraft:stone
-fill ~40 ~-27 ~166 ~43 ~-27 ~166 minecraft:stone
-fill ~69 ~-27 ~167 ~79 ~-27 ~167 minecraft:stone
-fill ~42 ~-27 ~167 ~68 ~-27 ~167 minecraft:tuff
-fill ~40 ~-27 ~167 ~41 ~-27 ~168 minecraft:stone
-fill ~42 ~-27 ~168 ~79 ~-27 ~168 minecraft:tuff
-fill ~41 ~-27 ~169 ~79 ~-27 ~170 minecraft:tuff
-fill ~40 ~-27 ~169 ~40 ~-27 ~170 minecraft:stone
-fill ~40 ~-27 ~171 ~79 ~-27 ~171 minecraft:tuff
-fill ~41 ~-27 ~172 ~79 ~-27 ~173 minecraft:tuff
-fill ~40 ~-27 ~172 ~40 ~-27 ~173 minecraft:stone
-fill ~42 ~-27 ~174 ~79 ~-27 ~175 minecraft:tuff
-fill ~40 ~-27 ~174 ~41 ~-27 ~175 minecraft:stone
-fill ~40 ~-27 ~176 ~42 ~-27 ~176 minecraft:stone
-fill ~63 ~-27 ~176 ~79 ~-27 ~176 minecraft:stone
-fill ~43 ~-27 ~176 ~62 ~-27 ~176 minecraft:tuff
-fill ~49 ~-27 ~177 ~59 ~-27 ~177 minecraft:tuff
-fill ~40 ~-27 ~177 ~48 ~-27 ~177 minecraft:stone
-fill ~60 ~-27 ~177 ~79 ~-27 ~177 minecraft:stone
-fill ~58 ~-27 ~178 ~79 ~-27 ~178 minecraft:stone
-fill ~40 ~-27 ~178 ~54 ~-27 ~178 minecraft:stone
-fill ~55 ~-27 ~178 ~57 ~-27 ~178 minecraft:tuff
-fill ~40 ~-27 ~179 ~79 ~-27 ~189 minecraft:stone
-setblock ~57 ~-27 ~190 minecraft:tuff
-fill ~40 ~-27 ~190 ~56 ~-27 ~190 minecraft:stone
-fill ~58 ~-27 ~190 ~79 ~-27 ~191 minecraft:stone
-fill ~40 ~-27 ~191 ~54 ~-27 ~191 minecraft:stone
-fill ~55 ~-27 ~191 ~57 ~-27 ~191 minecraft:tuff
-fill ~59 ~-27 ~192 ~79 ~-27 ~192 minecraft:stone
-fill ~40 ~-27 ~192 ~51 ~-27 ~192 minecraft:stone
-fill ~52 ~-27 ~192 ~58 ~-27 ~192 minecraft:tuff
-fill ~50 ~-27 ~193 ~59 ~-27 ~193 minecraft:tuff
-fill ~40 ~-27 ~193 ~49 ~-27 ~193 minecraft:stone
-fill ~60 ~-27 ~193 ~79 ~-27 ~194 minecraft:stone
-fill ~47 ~-27 ~194 ~59 ~-27 ~194 minecraft:tuff
-fill ~40 ~-27 ~194 ~46 ~-27 ~194 minecraft:stone
-fill ~40 ~-27 ~195 ~42 ~-27 ~195 minecraft:stone
-fill ~43 ~-27 ~195 ~60 ~-27 ~195 minecraft:tuff
-fill ~61 ~-27 ~195 ~79 ~-27 ~196 minecraft:stone
-fill ~40 ~-27 ~196 ~60 ~-27 ~196 minecraft:tuff
-fill ~62 ~-27 ~197 ~79 ~-27 ~198 minecraft:stone
-fill ~40 ~-27 ~197 ~61 ~-27 ~198 minecraft:tuff
-fill ~40 ~-27 ~199 ~62 ~-27 ~199 minecraft:tuff
-fill ~65 ~-27 ~199 ~79 ~-27 ~199 minecraft:stone
-setblock ~63 ~-27 ~199 minecraft:stone
-fill ~65 ~-27 ~200 ~78 ~-27 ~200 minecraft:stone
-setblock ~79 ~-27 ~200 minecraft:tuff
-fill ~64 ~-26 ~160 ~79 ~-26 ~160 minecraft:stone
-fill ~42 ~-26 ~160 ~47 ~-26 ~160 minecraft:stone
-fill ~48 ~-26 ~160 ~63 ~-26 ~160 minecraft:tuff
-fill ~40 ~-26 ~161 ~46 ~-26 ~162 minecraft:stone
-fill ~65 ~-26 ~161 ~79 ~-26 ~162 minecraft:stone
-fill ~47 ~-26 ~161 ~64 ~-26 ~162 minecraft:tuff
-fill ~40 ~-26 ~163 ~45 ~-26 ~163 minecraft:stone
-fill ~46 ~-26 ~163 ~65 ~-26 ~163 minecraft:tuff
-fill ~66 ~-26 ~163 ~79 ~-26 ~164 minecraft:stone
-fill ~45 ~-26 ~164 ~65 ~-26 ~164 minecraft:tuff
-fill ~40 ~-26 ~164 ~44 ~-26 ~164 minecraft:stone
-fill ~44 ~-26 ~165 ~66 ~-26 ~165 minecraft:tuff
-fill ~67 ~-26 ~165 ~79 ~-26 ~165 minecraft:stone
-fill ~40 ~-26 ~165 ~43 ~-26 ~165 minecraft:stone
-fill ~69 ~-26 ~166 ~79 ~-26 ~166 minecraft:stone
-fill ~41 ~-26 ~166 ~68 ~-26 ~166 minecraft:tuff
-fill ~40 ~-26 ~166 ~40 ~-26 ~167 minecraft:stone
-fill ~41 ~-26 ~167 ~71 ~-26 ~167 minecraft:tuff
-setblock ~72 ~-26 ~167 minecraft:stone
-fill ~73 ~-26 ~167 ~79 ~-26 ~167 minecraft:tuff
-fill ~40 ~-26 ~168 ~79 ~-26 ~173 minecraft:tuff
-fill ~41 ~-26 ~174 ~79 ~-26 ~175 minecraft:tuff
-fill ~40 ~-26 ~174 ~40 ~-26 ~175 minecraft:stone
-fill ~76 ~-26 ~176 ~79 ~-26 ~176 minecraft:tuff
-fill ~69 ~-26 ~176 ~75 ~-26 ~176 minecraft:stone
-fill ~42 ~-26 ~176 ~68 ~-26 ~176 minecraft:tuff
-fill ~40 ~-26 ~176 ~41 ~-26 ~176 minecraft:stone
-fill ~64 ~-26 ~177 ~79 ~-26 ~177 minecraft:stone
-fill ~40 ~-26 ~177 ~42 ~-26 ~177 minecraft:stone
-fill ~43 ~-26 ~177 ~63 ~-26 ~177 minecraft:tuff
-fill ~61 ~-26 ~178 ~79 ~-26 ~178 minecraft:stone
-fill ~40 ~-26 ~178 ~45 ~-26 ~178 minecraft:stone
-fill ~46 ~-26 ~178 ~60 ~-26 ~178 minecraft:tuff
-fill ~40 ~-26 ~179 ~50 ~-26 ~179 minecraft:stone
-fill ~60 ~-26 ~179 ~79 ~-26 ~179 minecraft:stone
-fill ~51 ~-26 ~179 ~59 ~-26 ~179 minecraft:tuff
-fill ~40 ~-26 ~180 ~54 ~-26 ~180 minecraft:stone
-fill ~55 ~-26 ~180 ~57 ~-26 ~180 minecraft:tuff
-fill ~58 ~-26 ~180 ~79 ~-26 ~181 minecraft:stone
-setblock ~57 ~-26 ~181 minecraft:tuff
-fill ~40 ~-26 ~181 ~56 ~-26 ~181 minecraft:stone
-fill ~40 ~-26 ~182 ~79 ~-26 ~188 minecraft:stone
-fill ~58 ~-26 ~189 ~79 ~-26 ~189 minecraft:stone
-fill ~56 ~-26 ~189 ~57 ~-26 ~189 minecraft:tuff
-fill ~40 ~-26 ~189 ~55 ~-26 ~189 minecraft:stone
-fill ~54 ~-26 ~190 ~58 ~-26 ~190 minecraft:tuff
-fill ~40 ~-26 ~190 ~53 ~-26 ~190 minecraft:stone
-fill ~59 ~-26 ~190 ~79 ~-26 ~191 minecraft:stone
-fill ~40 ~-26 ~191 ~51 ~-26 ~191 minecraft:stone
-fill ~52 ~-26 ~191 ~58 ~-26 ~191 minecraft:tuff
-fill ~49 ~-26 ~192 ~59 ~-26 ~192 minecraft:tuff
-fill ~40 ~-26 ~192 ~48 ~-26 ~192 minecraft:stone
-fill ~60 ~-26 ~192 ~79 ~-26 ~193 minecraft:stone
-fill ~40 ~-26 ~193 ~45 ~-26 ~193 minecraft:stone
-fill ~46 ~-26 ~193 ~59 ~-26 ~193 minecraft:tuff
-fill ~61 ~-26 ~194 ~79 ~-26 ~194 minecraft:stone
-fill ~42 ~-26 ~194 ~60 ~-26 ~194 minecraft:tuff
-fill ~40 ~-26 ~194 ~41 ~-26 ~194 minecraft:stone
-fill ~62 ~-26 ~195 ~79 ~-26 ~196 minecraft:stone
-fill ~40 ~-26 ~195 ~61 ~-26 ~196 minecraft:tuff
-fill ~63 ~-26 ~197 ~79 ~-26 ~197 minecraft:stone
-fill ~40 ~-26 ~197 ~62 ~-26 ~198 minecraft:tuff
-fill ~63 ~-26 ~198 ~78 ~-26 ~198 minecraft:stone
-fill ~79 ~-26 ~198 ~79 ~-26 ~199 minecraft:tuff
-fill ~40 ~-26 ~199 ~63 ~-26 ~199 minecraft:tuff
-fill ~40 ~-24 ~199 ~63 ~-1 ~199 minecraft:tuff
-fill ~65 ~-26 ~199 ~78 ~-26 ~199 minecraft:stone
-fill ~65 ~-26 ~200 ~77 ~-26 ~200 minecraft:stone
-fill ~78 ~-26 ~200 ~79 ~-26 ~200 minecraft:tuff
-fill ~40 ~-25 ~160 ~46 ~-25 ~160 minecraft:stone
-fill ~47 ~-25 ~160 ~64 ~-25 ~160 minecraft:tuff
-fill ~65 ~-25 ~160 ~79 ~-25 ~161 minecraft:stone
-fill ~46 ~-25 ~161 ~64 ~-25 ~161 minecraft:tuff
-fill ~40 ~-25 ~161 ~45 ~-25 ~161 minecraft:stone
-fill ~45 ~-25 ~162 ~65 ~-25 ~162 minecraft:tuff
-fill ~66 ~-25 ~162 ~79 ~-25 ~162 minecraft:stone
-fill ~40 ~-25 ~162 ~44 ~-25 ~163 minecraft:stone
-fill ~67 ~-25 ~163 ~79 ~-25 ~163 minecraft:stone
-fill ~45 ~-25 ~163 ~66 ~-25 ~163 minecraft:tuff
-fill ~40 ~-25 ~164 ~41 ~-25 ~164 minecraft:tuff
-fill ~68 ~-25 ~164 ~79 ~-25 ~164 minecraft:stone
-setblock ~42 ~-25 ~164 minecraft:stone
-fill ~43 ~-25 ~164 ~67 ~-25 ~164 minecraft:tuff
-fill ~40 ~-25 ~165 ~68 ~-25 ~165 minecraft:tuff
-fill ~69 ~-25 ~165 ~79 ~-25 ~165 minecraft:stone
-fill ~71 ~-25 ~166 ~75 ~-25 ~166 minecraft:stone
-fill ~76 ~-25 ~166 ~79 ~-25 ~166 minecraft:tuff
-fill ~40 ~-25 ~166 ~70 ~-25 ~166 minecraft:tuff
-fill ~40 ~-25 ~167 ~79 ~-25 ~175 minecraft:tuff
-fill ~41 ~-25 ~176 ~79 ~-25 ~176 minecraft:tuff
-setblock ~40 ~-25 ~176 minecraft:stone
-fill ~77 ~-25 ~177 ~79 ~-25 ~177 minecraft:tuff
-fill ~67 ~-25 ~177 ~76 ~-25 ~177 minecraft:stone
-fill ~42 ~-25 ~177 ~66 ~-25 ~177 minecraft:tuff
-fill ~40 ~-25 ~177 ~41 ~-25 ~177 minecraft:stone
-fill ~64 ~-25 ~178 ~79 ~-25 ~178 minecraft:stone
-fill ~40 ~-25 ~178 ~42 ~-25 ~178 minecraft:stone
-fill ~43 ~-25 ~178 ~63 ~-25 ~178 minecraft:tuff
-fill ~62 ~-25 ~179 ~79 ~-25 ~179 minecraft:stone
-fill ~44 ~-25 ~179 ~61 ~-25 ~179 minecraft:tuff
-fill ~40 ~-25 ~179 ~43 ~-25 ~179 minecraft:stone
-fill ~49 ~-25 ~180 ~59 ~-25 ~180 minecraft:tuff
-fill ~40 ~-25 ~180 ~48 ~-25 ~180 minecraft:stone
-fill ~60 ~-25 ~180 ~79 ~-25 ~180 minecraft:stone
-fill ~40 ~-25 ~181 ~51 ~-25 ~181 minecraft:stone
-fill ~52 ~-25 ~181 ~58 ~-25 ~181 minecraft:tuff
-fill ~59 ~-25 ~181 ~79 ~-25 ~182 minecraft:stone
-fill ~55 ~-25 ~182 ~58 ~-25 ~182 minecraft:tuff
-fill ~40 ~-25 ~182 ~54 ~-25 ~182 minecraft:stone
-fill ~58 ~-25 ~183 ~79 ~-25 ~183 minecraft:stone
-setblock ~57 ~-25 ~183 minecraft:tuff
-fill ~40 ~-25 ~183 ~56 ~-25 ~183 minecraft:stone
-fill ~40 ~-25 ~184 ~79 ~-25 ~187 minecraft:stone
-fill ~58 ~-25 ~188 ~79 ~-25 ~188 minecraft:stone
-fill ~40 ~-25 ~188 ~54 ~-25 ~188 minecraft:stone
-fill ~55 ~-25 ~188 ~57 ~-25 ~188 minecraft:tuff
-fill ~59 ~-25 ~189 ~79 ~-25 ~189 minecraft:stone
-fill ~53 ~-25 ~189 ~58 ~-25 ~189 minecraft:tuff
-fill ~40 ~-25 ~189 ~52 ~-25 ~189 minecraft:stone
-fill ~40 ~-25 ~190 ~50 ~-25 ~190 minecraft:stone
-fill ~51 ~-25 ~190 ~59 ~-25 ~190 minecraft:tuff
-fill ~60 ~-25 ~190 ~79 ~-25 ~191 minecraft:stone
-fill ~40 ~-25 ~191 ~47 ~-25 ~191 minecraft:stone
-fill ~48 ~-25 ~191 ~59 ~-25 ~191 minecraft:tuff
-fill ~45 ~-25 ~192 ~60 ~-25 ~192 minecraft:tuff
-fill ~40 ~-25 ~192 ~44 ~-25 ~192 minecraft:stone
-fill ~61 ~-25 ~192 ~79 ~-25 ~193 minecraft:stone
-setblock ~40 ~-25 ~193 minecraft:stone
-fill ~41 ~-25 ~193 ~60 ~-25 ~193 minecraft:tuff
-fill ~62 ~-25 ~194 ~79 ~-25 ~194 minecraft:stone
-fill ~40 ~-25 ~194 ~61 ~-25 ~194 minecraft:tuff
-fill ~40 ~-25 ~195 ~62 ~-25 ~196 minecraft:tuff
-fill ~63 ~-25 ~195 ~79 ~-25 ~196 minecraft:stone
-fill ~79 ~-25 ~197 ~79 ~-25 ~198 minecraft:tuff
-fill ~64 ~-25 ~197 ~78 ~-25 ~198 minecraft:stone
-fill ~40 ~-25 ~197 ~63 ~-25 ~199 minecraft:tuff
-fill ~65 ~-25 ~199 ~77 ~-25 ~200 minecraft:stone
-fill ~78 ~-25 ~199 ~79 ~-25 ~200 minecraft:tuff
-fill ~40 ~-24 ~160 ~45 ~-24 ~160 minecraft:stone
-fill ~46 ~-24 ~160 ~65 ~-24 ~160 minecraft:tuff
-fill ~66 ~-24 ~160 ~79 ~-24 ~161 minecraft:stone
-fill ~45 ~-24 ~161 ~65 ~-24 ~161 minecraft:tuff
-fill ~41 ~-24 ~161 ~44 ~-24 ~161 minecraft:stone
-setblock ~40 ~-24 ~161 minecraft:tuff
-fill ~42 ~-24 ~162 ~43 ~-24 ~162 minecraft:stone
-fill ~40 ~-24 ~162 ~41 ~-24 ~162 minecraft:tuff
-fill ~67 ~-24 ~162 ~79 ~-24 ~162 minecraft:stone
-fill ~44 ~-24 ~162 ~66 ~-24 ~162 minecraft:tuff
-fill ~68 ~-24 ~163 ~79 ~-24 ~163 minecraft:stone
-fill ~40 ~-24 ~163 ~67 ~-24 ~163 minecraft:tuff
-fill ~40 ~-24 ~164 ~68 ~-24 ~164 minecraft:tuff
-fill ~69 ~-24 ~164 ~79 ~-24 ~164 minecraft:stone
-fill ~70 ~-24 ~165 ~76 ~-24 ~165 minecraft:stone
-fill ~77 ~-24 ~165 ~79 ~-24 ~165 minecraft:tuff
-fill ~40 ~-24 ~165 ~69 ~-24 ~165 minecraft:tuff
-fill ~40 ~-24 ~166 ~79 ~-24 ~176 minecraft:tuff
-fill ~41 ~-24 ~177 ~70 ~-24 ~177 minecraft:tuff
-fill ~73 ~-24 ~177 ~79 ~-24 ~177 minecraft:tuff
-fill ~71 ~-24 ~177 ~72 ~-24 ~177 minecraft:stone
-fill ~40 ~-24 ~177 ~40 ~-24 ~178 minecraft:stone
-fill ~41 ~-24 ~178 ~66 ~-24 ~178 minecraft:tuff
-fill ~78 ~-24 ~178 ~79 ~-24 ~178 minecraft:tuff
-fill ~67 ~-24 ~178 ~77 ~-24 ~178 minecraft:stone
-fill ~64 ~-24 ~179 ~79 ~-24 ~179 minecraft:stone
-fill ~42 ~-24 ~179 ~63 ~-24 ~179 minecraft:tuff
-fill ~40 ~-24 ~179 ~41 ~-24 ~179 minecraft:stone
-fill ~62 ~-24 ~180 ~79 ~-24 ~180 minecraft:stone
-fill ~40 ~-24 ~180 ~42 ~-24 ~180 minecraft:stone
-fill ~43 ~-24 ~180 ~61 ~-24 ~180 minecraft:tuff
-fill ~61 ~-24 ~181 ~79 ~-24 ~181 minecraft:stone
-fill ~47 ~-24 ~181 ~60 ~-24 ~181 minecraft:tuff
-fill ~40 ~-24 ~181 ~46 ~-24 ~181 minecraft:stone
-fill ~40 ~-24 ~182 ~50 ~-24 ~182 minecraft:stone
-fill ~60 ~-24 ~182 ~79 ~-24 ~182 minecraft:stone
-fill ~51 ~-24 ~182 ~59 ~-24 ~182 minecraft:tuff
-fill ~53 ~-24 ~183 ~58 ~-24 ~183 minecraft:tuff
-fill ~40 ~-24 ~183 ~52 ~-24 ~183 minecraft:stone
-fill ~59 ~-24 ~183 ~79 ~-24 ~184 minecraft:stone
-fill ~55 ~-24 ~184 ~58 ~-24 ~184 minecraft:tuff
-fill ~40 ~-24 ~184 ~54 ~-24 ~184 minecraft:stone
-fill ~56 ~-24 ~185 ~57 ~-24 ~185 minecraft:tuff
-fill ~40 ~-24 ~185 ~55 ~-24 ~185 minecraft:stone
-fill ~58 ~-24 ~185 ~79 ~-24 ~186 minecraft:stone
-setblock ~57 ~-24 ~186 minecraft:tuff
-fill ~40 ~-24 ~186 ~56 ~-24 ~186 minecraft:stone
-fill ~55 ~-24 ~187 ~58 ~-24 ~187 minecraft:tuff
-fill ~40 ~-24 ~187 ~54 ~-24 ~187 minecraft:stone
-fill ~59 ~-24 ~187 ~79 ~-24 ~188 minecraft:stone
-fill ~40 ~-24 ~188 ~51 ~-24 ~188 minecraft:stone
-fill ~52 ~-24 ~188 ~58 ~-24 ~188 minecraft:tuff
-fill ~50 ~-24 ~189 ~59 ~-24 ~189 minecraft:tuff
-fill ~60 ~-24 ~189 ~79 ~-24 ~189 minecraft:stone
-fill ~40 ~-24 ~189 ~49 ~-24 ~189 minecraft:stone
-fill ~47 ~-24 ~190 ~60 ~-24 ~190 minecraft:tuff
-fill ~40 ~-24 ~190 ~46 ~-24 ~190 minecraft:stone
-fill ~61 ~-24 ~190 ~79 ~-24 ~191 minecraft:stone
-fill ~45 ~-24 ~191 ~60 ~-24 ~191 minecraft:tuff
-fill ~40 ~-24 ~191 ~44 ~-24 ~191 minecraft:stone
-fill ~41 ~-24 ~192 ~61 ~-24 ~192 minecraft:tuff
-setblock ~40 ~-24 ~192 minecraft:stone
-fill ~62 ~-24 ~192 ~79 ~-24 ~193 minecraft:stone
-fill ~40 ~-24 ~193 ~61 ~-24 ~193 minecraft:tuff
-fill ~40 ~-24 ~194 ~62 ~-24 ~195 minecraft:tuff
-fill ~63 ~-24 ~194 ~79 ~-24 ~195 minecraft:stone
-fill ~40 ~-24 ~196 ~63 ~-24 ~196 minecraft:tuff
-setblock ~79 ~-24 ~196 minecraft:tuff
-fill ~64 ~-24 ~196 ~78 ~-24 ~196 minecraft:stone
-fill ~78 ~-24 ~197 ~79 ~-24 ~198 minecraft:tuff
-fill ~65 ~-24 ~197 ~77 ~-24 ~198 minecraft:stone
-fill ~40 ~-24 ~197 ~64 ~-24 ~198 minecraft:tuff
-fill ~77 ~-24 ~199 ~79 ~-24 ~200 minecraft:tuff
-fill ~66 ~-24 ~199 ~76 ~-24 ~200 minecraft:stone
-fill ~65 ~-24 ~199 ~65 ~-24 ~200 minecraft:tuff
-fill ~45 ~-23 ~160 ~65 ~-23 ~160 minecraft:tuff
-fill ~42 ~-23 ~160 ~44 ~-23 ~160 minecraft:stone
-fill ~66 ~-23 ~160 ~79 ~-23 ~160 minecraft:stone
-fill ~40 ~-23 ~160 ~41 ~-23 ~161 minecraft:tuff
-fill ~42 ~-23 ~161 ~43 ~-23 ~161 minecraft:stone
-fill ~67 ~-23 ~161 ~79 ~-23 ~161 minecraft:stone
-fill ~44 ~-23 ~161 ~66 ~-23 ~161 minecraft:tuff
-fill ~68 ~-23 ~162 ~79 ~-23 ~162 minecraft:stone
-fill ~40 ~-23 ~162 ~67 ~-23 ~162 minecraft:tuff
-fill ~40 ~-23 ~163 ~68 ~-23 ~163 minecraft:tuff
-setblock ~79 ~-23 ~163 minecraft:tuff
-fill ~69 ~-23 ~163 ~78 ~-23 ~163 minecraft:stone
-fill ~70 ~-23 ~164 ~76 ~-23 ~164 minecraft:stone
-fill ~77 ~-23 ~164 ~79 ~-23 ~164 minecraft:tuff
-fill ~40 ~-23 ~164 ~69 ~-23 ~164 minecraft:tuff
-fill ~71 ~-23 ~165 ~72 ~-23 ~165 minecraft:stone
-fill ~73 ~-23 ~165 ~79 ~-23 ~165 minecraft:tuff
-fill ~40 ~-23 ~165 ~70 ~-23 ~165 minecraft:tuff
-fill ~40 ~-23 ~166 ~79 ~-23 ~177 minecraft:tuff
-fill ~70 ~-23 ~178 ~74 ~-23 ~178 minecraft:stone
-fill ~75 ~-23 ~178 ~79 ~-23 ~178 minecraft:tuff
-fill ~40 ~-23 ~178 ~69 ~-23 ~178 minecraft:tuff
-fill ~66 ~-23 ~179 ~77 ~-23 ~179 minecraft:stone
-setblock ~40 ~-23 ~179 minecraft:stone
-fill ~78 ~-23 ~179 ~79 ~-23 ~179 minecraft:tuff
-fill ~41 ~-23 ~179 ~65 ~-23 ~179 minecraft:tuff
-fill ~64 ~-23 ~180 ~79 ~-23 ~180 minecraft:stone
-fill ~42 ~-23 ~180 ~63 ~-23 ~180 minecraft:tuff
-fill ~40 ~-23 ~180 ~41 ~-23 ~180 minecraft:stone
-fill ~40 ~-23 ~181 ~42 ~-23 ~181 minecraft:stone
-fill ~63 ~-23 ~181 ~79 ~-23 ~181 minecraft:stone
-fill ~43 ~-23 ~181 ~62 ~-23 ~181 minecraft:tuff
-fill ~61 ~-23 ~182 ~79 ~-23 ~182 minecraft:stone
-fill ~40 ~-23 ~182 ~45 ~-23 ~182 minecraft:stone
-fill ~46 ~-23 ~182 ~60 ~-23 ~182 minecraft:tuff
-fill ~49 ~-23 ~183 ~59 ~-23 ~183 minecraft:tuff
-fill ~40 ~-23 ~183 ~48 ~-23 ~183 minecraft:stone
-fill ~60 ~-23 ~183 ~79 ~-23 ~184 minecraft:stone
-fill ~40 ~-23 ~184 ~50 ~-23 ~184 minecraft:stone
-fill ~51 ~-23 ~184 ~59 ~-23 ~184 minecraft:tuff
-fill ~53 ~-23 ~185 ~58 ~-23 ~185 minecraft:tuff
-fill ~40 ~-23 ~185 ~52 ~-23 ~185 minecraft:stone
-fill ~59 ~-23 ~185 ~79 ~-23 ~186 minecraft:stone
-fill ~54 ~-23 ~186 ~58 ~-23 ~186 minecraft:tuff
-fill ~40 ~-23 ~186 ~53 ~-23 ~186 minecraft:stone
-fill ~52 ~-23 ~187 ~59 ~-23 ~187 minecraft:tuff
-fill ~40 ~-23 ~187 ~51 ~-23 ~187 minecraft:stone
-fill ~60 ~-23 ~187 ~79 ~-23 ~188 minecraft:stone
-fill ~49 ~-23 ~188 ~59 ~-23 ~188 minecraft:tuff
-fill ~40 ~-23 ~188 ~48 ~-23 ~188 minecraft:stone
-fill ~47 ~-23 ~189 ~60 ~-23 ~189 minecraft:tuff
-fill ~40 ~-23 ~189 ~46 ~-23 ~189 minecraft:stone
-fill ~61 ~-23 ~189 ~79 ~-23 ~190 minecraft:stone
-fill ~40 ~-23 ~190 ~43 ~-23 ~190 minecraft:stone
-fill ~44 ~-23 ~190 ~60 ~-23 ~190 minecraft:tuff
-fill ~62 ~-23 ~191 ~79 ~-23 ~191 minecraft:stone
-fill ~40 ~-23 ~191 ~61 ~-23 ~191 minecraft:tuff
-fill ~40 ~-23 ~192 ~62 ~-23 ~193 minecraft:tuff
-fill ~63 ~-23 ~192 ~79 ~-23 ~193 minecraft:stone
-fill ~40 ~-23 ~194 ~63 ~-23 ~195 minecraft:tuff
-fill ~79 ~-23 ~194 ~79 ~-23 ~195 minecraft:tuff
-fill ~64 ~-23 ~194 ~78 ~-23 ~195 minecraft:stone
-fill ~78 ~-23 ~196 ~79 ~-23 ~197 minecraft:tuff
-fill ~65 ~-23 ~196 ~77 ~-23 ~197 minecraft:stone
-fill ~40 ~-23 ~196 ~64 ~-23 ~197 minecraft:tuff
-fill ~40 ~-23 ~198 ~65 ~-23 ~198 minecraft:tuff
-fill ~77 ~-23 ~198 ~79 ~-23 ~199 minecraft:tuff
-fill ~66 ~-23 ~198 ~76 ~-23 ~199 minecraft:stone
-setblock ~65 ~-23 ~199 minecraft:tuff
-fill ~67 ~-23 ~200 ~75 ~-23 ~200 minecraft:stone
-fill ~65 ~-23 ~200 ~66 ~-23 ~200 minecraft:tuff
-fill ~76 ~-23 ~200 ~79 ~-23 ~200 minecraft:tuff
-fill ~44 ~-22 ~160 ~66 ~-22 ~160 minecraft:tuff
-setblock ~43 ~-22 ~160 minecraft:stone
-fill ~67 ~-22 ~160 ~79 ~-22 ~160 minecraft:stone
-fill ~40 ~-22 ~160 ~42 ~-22 ~160 minecraft:tuff
-fill ~68 ~-22 ~161 ~79 ~-22 ~161 minecraft:stone
-fill ~40 ~-22 ~161 ~67 ~-22 ~161 minecraft:tuff
-fill ~40 ~-22 ~162 ~68 ~-21 ~162 minecraft:tuff
-setblock ~79 ~-22 ~162 minecraft:tuff
-fill ~69 ~-22 ~162 ~78 ~-22 ~162 minecraft:stone
-fill ~70 ~-22 ~163 ~76 ~-22 ~163 minecraft:stone
-fill ~77 ~-22 ~163 ~79 ~-22 ~163 minecraft:tuff
-fill ~40 ~-22 ~163 ~69 ~-21 ~163 minecraft:tuff
-fill ~74 ~-22 ~164 ~79 ~-22 ~164 minecraft:tuff
-fill ~71 ~-22 ~164 ~73 ~-22 ~164 minecraft:stone
-fill ~40 ~-22 ~164 ~70 ~-22 ~164 minecraft:tuff
-fill ~40 ~-22 ~165 ~79 ~-22 ~178 minecraft:tuff
-fill ~40 ~-22 ~179 ~68 ~-22 ~179 minecraft:tuff
-fill ~69 ~-22 ~179 ~75 ~-22 ~179 minecraft:stone
-fill ~76 ~-22 ~179 ~79 ~-22 ~179 minecraft:tuff
-fill ~66 ~-22 ~180 ~77 ~-22 ~180 minecraft:stone
-setblock ~40 ~-22 ~180 minecraft:stone
-fill ~78 ~-22 ~180 ~79 ~-22 ~180 minecraft:tuff
-fill ~41 ~-22 ~180 ~65 ~-22 ~180 minecraft:tuff
-fill ~64 ~-22 ~181 ~79 ~-22 ~181 minecraft:stone
-fill ~42 ~-22 ~181 ~63 ~-22 ~181 minecraft:tuff
-fill ~40 ~-22 ~181 ~41 ~-22 ~181 minecraft:stone
-fill ~40 ~-22 ~182 ~42 ~-22 ~182 minecraft:stone
-fill ~63 ~-22 ~182 ~79 ~-22 ~182 minecraft:stone
-fill ~43 ~-22 ~182 ~62 ~-22 ~182 minecraft:tuff
-fill ~62 ~-22 ~183 ~79 ~-22 ~183 minecraft:stone
-fill ~45 ~-22 ~183 ~61 ~-22 ~183 minecraft:tuff
-fill ~40 ~-22 ~183 ~44 ~-22 ~183 minecraft:stone
-fill ~40 ~-22 ~184 ~47 ~-22 ~184 minecraft:stone
-fill ~61 ~-22 ~184 ~79 ~-22 ~184 minecraft:stone
-fill ~48 ~-22 ~184 ~60 ~-22 ~184 minecraft:tuff
-fill ~50 ~-22 ~185 ~59 ~-22 ~185 minecraft:tuff
-fill ~40 ~-22 ~185 ~49 ~-22 ~185 minecraft:stone
-fill ~60 ~-22 ~185 ~79 ~-22 ~186 minecraft:stone
-fill ~40 ~-22 ~186 ~50 ~-22 ~186 minecraft:stone
-fill ~51 ~-22 ~186 ~59 ~-22 ~186 minecraft:tuff
-fill ~40 ~-22 ~187 ~48 ~-22 ~187 minecraft:stone
-fill ~49 ~-22 ~187 ~60 ~-22 ~187 minecraft:tuff
-fill ~61 ~-22 ~187 ~79 ~-22 ~188 minecraft:stone
-fill ~40 ~-22 ~188 ~45 ~-22 ~188 minecraft:stone
-fill ~46 ~-22 ~188 ~60 ~-22 ~188 minecraft:tuff
-fill ~44 ~-22 ~189 ~61 ~-22 ~189 minecraft:tuff
-fill ~40 ~-22 ~189 ~43 ~-22 ~189 minecraft:stone
-fill ~62 ~-22 ~189 ~79 ~-22 ~190 minecraft:stone
-fill ~40 ~-22 ~190 ~61 ~-22 ~190 minecraft:tuff
-fill ~40 ~-22 ~191 ~62 ~-22 ~191 minecraft:tuff
-fill ~63 ~-22 ~191 ~79 ~-22 ~191 minecraft:stone
-fill ~64 ~-22 ~192 ~79 ~-22 ~192 minecraft:stone
-fill ~40 ~-22 ~192 ~63 ~-22 ~193 minecraft:tuff
-fill ~64 ~-22 ~193 ~78 ~-22 ~193 minecraft:stone
-fill ~79 ~-22 ~193 ~79 ~-22 ~194 minecraft:tuff
-fill ~65 ~-22 ~194 ~78 ~-22 ~194 minecraft:stone
-fill ~40 ~-22 ~194 ~64 ~-22 ~195 minecraft:tuff
-fill ~78 ~-22 ~195 ~79 ~-22 ~195 minecraft:tuff
-fill ~65 ~-22 ~195 ~77 ~-22 ~195 minecraft:stone
-fill ~40 ~-22 ~196 ~65 ~-22 ~197 minecraft:tuff
-fill ~77 ~-22 ~196 ~79 ~-22 ~197 minecraft:tuff
-fill ~66 ~-22 ~196 ~76 ~-22 ~197 minecraft:stone
-fill ~40 ~-22 ~198 ~66 ~-22 ~198 minecraft:tuff
-fill ~67 ~-22 ~198 ~75 ~-22 ~199 minecraft:stone
-fill ~76 ~-22 ~198 ~79 ~-22 ~199 minecraft:tuff
-fill ~65 ~-22 ~199 ~66 ~-22 ~199 minecraft:tuff
-fill ~65 ~-22 ~200 ~67 ~-22 ~200 minecraft:tuff
-fill ~68 ~-22 ~200 ~74 ~-22 ~200 minecraft:stone
-fill ~75 ~-22 ~200 ~79 ~-22 ~200 minecraft:tuff
-fill ~68 ~-21 ~160 ~79 ~-21 ~160 minecraft:stone
-fill ~40 ~-21 ~160 ~67 ~-21 ~161 minecraft:tuff
-fill ~68 ~-21 ~161 ~78 ~-21 ~161 minecraft:stone
-setblock ~79 ~-21 ~161 minecraft:tuff
-fill ~78 ~-21 ~162 ~79 ~-21 ~162 minecraft:tuff
-fill ~69 ~-21 ~162 ~77 ~-21 ~162 minecraft:stone
-fill ~70 ~-21 ~163 ~74 ~-21 ~163 minecraft:stone
-fill ~75 ~-21 ~163 ~79 ~-21 ~163 minecraft:tuff
-fill ~40 ~-21 ~164 ~79 ~-21 ~178 minecraft:tuff
-fill ~71 ~-21 ~179 ~72 ~-21 ~179 minecraft:stone
-fill ~73 ~-21 ~179 ~79 ~-21 ~179 minecraft:tuff
-fill ~40 ~-21 ~179 ~70 ~-21 ~179 minecraft:tuff
-fill ~68 ~-21 ~180 ~75 ~-21 ~180 minecraft:stone
-fill ~76 ~-21 ~180 ~79 ~-21 ~180 minecraft:tuff
-fill ~40 ~-21 ~180 ~67 ~-21 ~180 minecraft:tuff
-fill ~40 ~-21 ~181 ~65 ~-21 ~181 minecraft:tuff
-fill ~66 ~-21 ~181 ~78 ~-21 ~181 minecraft:stone
-setblock ~79 ~-21 ~181 minecraft:tuff
-fill ~41 ~-21 ~182 ~63 ~-21 ~182 minecraft:tuff
-setblock ~40 ~-21 ~182 minecraft:stone
-fill ~64 ~-21 ~182 ~79 ~-21 ~182 minecraft:stone
-fill ~42 ~-21 ~183 ~62 ~-21 ~183 minecraft:tuff
-fill ~63 ~-21 ~183 ~79 ~-21 ~183 minecraft:stone
-fill ~40 ~-21 ~183 ~41 ~-21 ~183 minecraft:stone
-fill ~62 ~-21 ~184 ~79 ~-21 ~184 minecraft:stone
-fill ~45 ~-21 ~184 ~61 ~-21 ~184 minecraft:tuff
-fill ~40 ~-21 ~184 ~44 ~-21 ~184 minecraft:stone
-fill ~47 ~-21 ~185 ~60 ~-21 ~185 minecraft:tuff
-fill ~40 ~-21 ~185 ~46 ~-21 ~185 minecraft:stone
-fill ~61 ~-21 ~185 ~79 ~-21 ~186 minecraft:stone
-fill ~40 ~-21 ~186 ~47 ~-21 ~186 minecraft:stone
-fill ~48 ~-21 ~186 ~60 ~-21 ~186 minecraft:tuff
-fill ~46 ~-21 ~187 ~61 ~-21 ~187 minecraft:tuff
-fill ~40 ~-21 ~187 ~45 ~-21 ~187 minecraft:stone
-fill ~62 ~-21 ~187 ~79 ~-21 ~188 minecraft:stone
-fill ~40 ~-21 ~188 ~42 ~-21 ~188 minecraft:stone
-fill ~43 ~-21 ~188 ~61 ~-21 ~188 minecraft:tuff
-fill ~40 ~-21 ~189 ~62 ~-21 ~190 minecraft:tuff
-fill ~63 ~-21 ~189 ~79 ~-21 ~190 minecraft:stone
-fill ~64 ~-21 ~191 ~79 ~-21 ~191 minecraft:stone
-fill ~40 ~-21 ~191 ~63 ~-21 ~192 minecraft:tuff
-setblock ~79 ~-21 ~192 minecraft:tuff
-fill ~64 ~-21 ~192 ~78 ~-21 ~192 minecraft:stone
-fill ~65 ~-21 ~193 ~77 ~-21 ~193 minecraft:stone
-fill ~40 ~-21 ~193 ~64 ~-21 ~193 minecraft:tuff
-fill ~78 ~-21 ~193 ~79 ~-21 ~194 minecraft:tuff
-fill ~66 ~-21 ~194 ~77 ~-21 ~194 minecraft:stone
-fill ~40 ~-21 ~194 ~65 ~-21 ~195 minecraft:tuff
-fill ~66 ~-21 ~195 ~76 ~-21 ~195 minecraft:stone
-fill ~77 ~-21 ~195 ~79 ~-21 ~196 minecraft:tuff
-fill ~67 ~-21 ~196 ~76 ~-21 ~196 minecraft:stone
-fill ~40 ~-21 ~196 ~66 ~-21 ~197 minecraft:tuff
-fill ~67 ~-21 ~197 ~75 ~-21 ~197 minecraft:stone
-fill ~76 ~-21 ~197 ~79 ~-21 ~198 minecraft:tuff
-fill ~68 ~-21 ~198 ~75 ~-21 ~198 minecraft:stone
-fill ~40 ~-21 ~198 ~67 ~-21 ~198 minecraft:tuff
-fill ~65 ~-21 ~199 ~67 ~-21 ~199 minecraft:tuff
-fill ~68 ~-21 ~199 ~74 ~-21 ~199 minecraft:stone
-fill ~75 ~-21 ~199 ~79 ~-21 ~200 minecraft:tuff
-fill ~65 ~-21 ~200 ~68 ~-21 ~200 minecraft:tuff
-fill ~69 ~-21 ~200 ~74 ~-21 ~200 minecraft:stone
-fill ~68 ~-20 ~160 ~78 ~-20 ~160 minecraft:stone
-fill ~40 ~-20 ~160 ~67 ~-20 ~160 minecraft:tuff
-setblock ~79 ~-20 ~160 minecraft:tuff
-fill ~40 ~-20 ~161 ~68 ~-20 ~161 minecraft:tuff
-fill ~78 ~-20 ~161 ~79 ~-20 ~161 minecraft:tuff
-fill ~69 ~-20 ~161 ~77 ~-20 ~161 minecraft:stone
-fill ~76 ~-20 ~162 ~79 ~-20 ~162 minecraft:tuff
-fill ~40 ~-20 ~162 ~69 ~-20 ~162 minecraft:tuff
-fill ~70 ~-20 ~162 ~75 ~-20 ~162 minecraft:stone
-fill ~71 ~-20 ~163 ~72 ~-20 ~163 minecraft:stone
-fill ~73 ~-20 ~163 ~79 ~-20 ~163 minecraft:tuff
-fill ~40 ~-20 ~163 ~70 ~-20 ~163 minecraft:tuff
-fill ~40 ~-20 ~164 ~79 ~-20 ~179 minecraft:tuff
-fill ~70 ~-20 ~180 ~73 ~-20 ~180 minecraft:stone
-fill ~40 ~-20 ~180 ~69 ~-20 ~180 minecraft:tuff
-fill ~74 ~-20 ~180 ~79 ~-20 ~180 minecraft:tuff
-fill ~77 ~-20 ~181 ~79 ~-20 ~181 minecraft:tuff
-fill ~40 ~-20 ~181 ~66 ~-20 ~181 minecraft:tuff
-fill ~67 ~-20 ~181 ~76 ~-20 ~181 minecraft:stone
-fill ~40 ~-20 ~182 ~65 ~-20 ~182 minecraft:tuff
-fill ~66 ~-20 ~182 ~78 ~-20 ~182 minecraft:stone
-setblock ~79 ~-20 ~182 minecraft:tuff
-fill ~64 ~-20 ~183 ~79 ~-20 ~183 minecraft:stone
-fill ~40 ~-20 ~183 ~63 ~-20 ~183 minecraft:tuff
-fill ~42 ~-20 ~184 ~62 ~-20 ~184 minecraft:tuff
-fill ~63 ~-20 ~184 ~79 ~-20 ~184 minecraft:stone
-fill ~40 ~-20 ~184 ~41 ~-20 ~184 minecraft:stone
-fill ~44 ~-20 ~185 ~61 ~-20 ~185 minecraft:tuff
-fill ~40 ~-20 ~185 ~43 ~-20 ~185 minecraft:stone
-fill ~62 ~-20 ~185 ~79 ~-20 ~186 minecraft:stone
-fill ~45 ~-20 ~186 ~61 ~-20 ~186 minecraft:tuff
-fill ~40 ~-20 ~186 ~44 ~-20 ~186 minecraft:stone
-fill ~40 ~-20 ~187 ~42 ~-20 ~187 minecraft:stone
-fill ~43 ~-20 ~187 ~62 ~-20 ~187 minecraft:tuff
-fill ~63 ~-20 ~187 ~79 ~-20 ~188 minecraft:stone
-fill ~40 ~-20 ~188 ~62 ~-20 ~188 minecraft:tuff
-fill ~64 ~-20 ~189 ~79 ~-20 ~189 minecraft:stone
-fill ~40 ~-20 ~189 ~63 ~-20 ~190 minecraft:tuff
-fill ~64 ~-20 ~190 ~78 ~-20 ~190 minecraft:stone
-fill ~79 ~-20 ~190 ~79 ~-20 ~191 minecraft:tuff
-fill ~65 ~-20 ~191 ~78 ~-20 ~191 minecraft:stone
-fill ~40 ~-20 ~191 ~64 ~-20 ~192 minecraft:tuff
-fill ~78 ~-20 ~192 ~79 ~-20 ~192 minecraft:tuff
-fill ~65 ~-20 ~192 ~77 ~-20 ~192 minecraft:stone
-fill ~40 ~-20 ~193 ~65 ~-20 ~194 minecraft:tuff
-fill ~77 ~-20 ~193 ~79 ~-20 ~194 minecraft:tuff
-fill ~66 ~-20 ~193 ~76 ~-20 ~194 minecraft:stone
-fill ~67 ~-20 ~195 ~75 ~-20 ~195 minecraft:stone
-fill ~40 ~-20 ~195 ~66 ~-20 ~195 minecraft:tuff
-fill ~76 ~-20 ~195 ~79 ~-20 ~196 minecraft:tuff
-fill ~68 ~-20 ~196 ~75 ~-20 ~196 minecraft:stone
-fill ~40 ~-20 ~196 ~67 ~-20 ~197 minecraft:tuff
-fill ~68 ~-20 ~197 ~74 ~-20 ~197 minecraft:stone
-fill ~75 ~-20 ~197 ~79 ~-20 ~198 minecraft:tuff
-fill ~69 ~-20 ~198 ~74 ~-20 ~198 minecraft:stone
-fill ~40 ~-20 ~198 ~68 ~-20 ~198 minecraft:tuff
-fill ~65 ~-20 ~199 ~68 ~-20 ~200 minecraft:tuff
-fill ~69 ~-20 ~199 ~73 ~-20 ~200 minecraft:stone
-fill ~74 ~-20 ~199 ~79 ~-20 ~200 minecraft:tuff
-fill ~40 ~-19 ~160 ~68 ~-19 ~160 minecraft:tuff
-fill ~78 ~-19 ~160 ~79 ~-19 ~160 minecraft:tuff
-fill ~69 ~-19 ~160 ~77 ~-19 ~160 minecraft:stone
-fill ~76 ~-19 ~161 ~79 ~-19 ~161 minecraft:tuff
-fill ~40 ~-19 ~161 ~69 ~-19 ~161 minecraft:tuff
-fill ~70 ~-19 ~161 ~75 ~-19 ~161 minecraft:stone
-fill ~74 ~-19 ~162 ~79 ~-19 ~162 minecraft:tuff
-fill ~71 ~-19 ~162 ~73 ~-19 ~162 minecraft:stone
-fill ~40 ~-19 ~162 ~70 ~-19 ~162 minecraft:tuff
-fill ~40 ~-19 ~163 ~79 ~-19 ~180 minecraft:tuff
-fill ~69 ~-19 ~181 ~74 ~-19 ~181 minecraft:stone
-fill ~40 ~-19 ~181 ~68 ~-19 ~181 minecraft:tuff
-fill ~75 ~-19 ~181 ~79 ~-19 ~181 minecraft:tuff
-fill ~77 ~-19 ~182 ~79 ~-19 ~182 minecraft:tuff
-fill ~40 ~-19 ~182 ~66 ~-19 ~182 minecraft:tuff
-fill ~67 ~-19 ~182 ~76 ~-19 ~182 minecraft:stone
-fill ~40 ~-19 ~183 ~65 ~-19 ~183 minecraft:tuff
-fill ~66 ~-19 ~183 ~78 ~-19 ~183 minecraft:stone
-setblock ~79 ~-19 ~183 minecraft:tuff
-fill ~64 ~-19 ~184 ~79 ~-19 ~184 minecraft:stone
-fill ~40 ~-19 ~184 ~63 ~-19 ~184 minecraft:tuff
-setblock ~40 ~-19 ~185 minecraft:stone
-fill ~41 ~-19 ~185 ~62 ~-19 ~185 minecraft:tuff
-fill ~42 ~-19 ~186 ~62 ~-19 ~186 minecraft:tuff
-fill ~40 ~-19 ~186 ~41 ~-19 ~186 minecraft:stone
-fill ~63 ~-19 ~185 ~79 ~-19 ~187 minecraft:stone
-fill ~40 ~-19 ~187 ~62 ~-19 ~187 minecraft:tuff
-fill ~64 ~-19 ~188 ~79 ~-19 ~188 minecraft:stone
-fill ~40 ~-19 ~188 ~63 ~-19 ~188 minecraft:tuff
-fill ~65 ~-19 ~189 ~78 ~-19 ~189 minecraft:stone
-setblock ~79 ~-19 ~189 minecraft:tuff
-fill ~40 ~-19 ~189 ~64 ~-19 ~190 minecraft:tuff
-fill ~65 ~-19 ~190 ~77 ~-19 ~190 minecraft:stone
-fill ~78 ~-19 ~190 ~79 ~-19 ~191 minecraft:tuff
-fill ~66 ~-19 ~191 ~77 ~-19 ~191 minecraft:stone
-fill ~40 ~-19 ~191 ~65 ~-19 ~192 minecraft:tuff
-fill ~66 ~-19 ~192 ~76 ~-19 ~192 minecraft:stone
-fill ~77 ~-19 ~192 ~79 ~-19 ~193 minecraft:tuff
-fill ~67 ~-19 ~193 ~76 ~-19 ~193 minecraft:stone
-fill ~40 ~-19 ~193 ~66 ~-19 ~194 minecraft:tuff
-fill ~67 ~-19 ~194 ~75 ~-19 ~194 minecraft:stone
-fill ~76 ~-19 ~194 ~79 ~-19 ~195 minecraft:tuff
-fill ~68 ~-19 ~195 ~75 ~-19 ~195 minecraft:stone
-fill ~40 ~-19 ~195 ~67 ~-19 ~196 minecraft:tuff
-fill ~68 ~-19 ~196 ~74 ~-19 ~196 minecraft:stone
-fill ~75 ~-19 ~196 ~79 ~-19 ~197 minecraft:tuff
-fill ~69 ~-19 ~197 ~74 ~-19 ~197 minecraft:stone
-fill ~40 ~-19 ~197 ~68 ~-19 ~198 minecraft:tuff
-fill ~69 ~-19 ~198 ~73 ~-19 ~198 minecraft:stone
-fill ~74 ~-19 ~198 ~79 ~-19 ~199 minecraft:tuff
-fill ~70 ~-19 ~199 ~73 ~-19 ~199 minecraft:stone
-fill ~65 ~-19 ~199 ~69 ~-19 ~200 minecraft:tuff
-fill ~70 ~-19 ~200 ~72 ~-19 ~200 minecraft:stone
-fill ~73 ~-19 ~200 ~79 ~-19 ~200 minecraft:tuff
-fill ~76 ~-18 ~160 ~79 ~-18 ~160 minecraft:tuff
-fill ~40 ~-18 ~160 ~69 ~-17 ~160 minecraft:tuff
-fill ~70 ~-18 ~160 ~75 ~-18 ~160 minecraft:stone
-fill ~75 ~-18 ~161 ~79 ~-18 ~161 minecraft:tuff
-fill ~71 ~-18 ~161 ~74 ~-18 ~161 minecraft:stone
-fill ~40 ~-18 ~161 ~70 ~-17 ~161 minecraft:tuff
-fill ~40 ~-18 ~162 ~79 ~-18 ~180 minecraft:tuff
-fill ~71 ~-18 ~181 ~72 ~-18 ~181 minecraft:stone
-fill ~73 ~-18 ~181 ~79 ~-18 ~181 minecraft:tuff
-fill ~40 ~-18 ~181 ~70 ~-18 ~181 minecraft:tuff
-fill ~40 ~-18 ~182 ~68 ~-18 ~182 minecraft:tuff
-fill ~69 ~-18 ~182 ~75 ~-18 ~182 minecraft:stone
-fill ~76 ~-18 ~182 ~79 ~-18 ~182 minecraft:tuff
-fill ~77 ~-18 ~183 ~79 ~-18 ~183 minecraft:tuff
-fill ~40 ~-18 ~183 ~66 ~-18 ~183 minecraft:tuff
-fill ~67 ~-18 ~183 ~76 ~-18 ~183 minecraft:stone
-fill ~65 ~-18 ~184 ~78 ~-18 ~184 minecraft:stone
-fill ~40 ~-18 ~184 ~64 ~-18 ~184 minecraft:tuff
-setblock ~79 ~-18 ~184 minecraft:tuff
-fill ~64 ~-18 ~185 ~79 ~-18 ~187 minecraft:stone
-fill ~40 ~-18 ~185 ~63 ~-18 ~187 minecraft:tuff
-fill ~65 ~-18 ~188 ~78 ~-18 ~188 minecraft:stone
-fill ~40 ~-18 ~188 ~64 ~-18 ~188 minecraft:tuff
-setblock ~79 ~-18 ~188 minecraft:tuff
-fill ~40 ~-18 ~189 ~65 ~-18 ~190 minecraft:tuff
-fill ~78 ~-18 ~189 ~79 ~-18 ~190 minecraft:tuff
-fill ~66 ~-18 ~189 ~77 ~-18 ~190 minecraft:stone
-fill ~77 ~-18 ~191 ~79 ~-18 ~191 minecraft:tuff
-fill ~67 ~-18 ~191 ~76 ~-18 ~191 minecraft:stone
-fill ~40 ~-18 ~191 ~66 ~-18 ~192 minecraft:tuff
-fill ~67 ~-18 ~192 ~75 ~-18 ~192 minecraft:stone
-fill ~76 ~-18 ~192 ~79 ~-18 ~193 minecraft:tuff
-fill ~68 ~-18 ~193 ~75 ~-18 ~193 minecraft:stone
-fill ~40 ~-18 ~193 ~67 ~-18 ~194 minecraft:tuff
-fill ~68 ~-18 ~194 ~74 ~-18 ~194 minecraft:stone
-fill ~75 ~-18 ~194 ~79 ~-18 ~195 minecraft:tuff
-fill ~69 ~-18 ~195 ~74 ~-18 ~195 minecraft:stone
-fill ~40 ~-18 ~195 ~68 ~-18 ~196 minecraft:tuff
-fill ~69 ~-18 ~196 ~73 ~-18 ~196 minecraft:stone
-fill ~74 ~-18 ~196 ~79 ~-18 ~197 minecraft:tuff
-fill ~70 ~-18 ~197 ~73 ~-18 ~197 minecraft:stone
-fill ~40 ~-18 ~197 ~69 ~-18 ~198 minecraft:tuff
-fill ~70 ~-18 ~198 ~72 ~-18 ~198 minecraft:stone
-fill ~73 ~-18 ~198 ~79 ~-18 ~200 minecraft:tuff
-fill ~71 ~-18 ~199 ~72 ~-18 ~200 minecraft:stone
-fill ~65 ~-18 ~199 ~70 ~-18 ~200 minecraft:tuff
-fill ~70 ~-17 ~160 ~74 ~-17 ~160 minecraft:stone
-fill ~75 ~-17 ~160 ~79 ~-17 ~160 minecraft:tuff
-fill ~71 ~-17 ~161 ~72 ~-17 ~161 minecraft:stone
-fill ~73 ~-17 ~161 ~79 ~-17 ~161 minecraft:tuff
-fill ~40 ~-17 ~162 ~79 ~-17 ~181 minecraft:tuff
-fill ~70 ~-17 ~182 ~73 ~-17 ~182 minecraft:stone
-fill ~40 ~-17 ~182 ~69 ~-17 ~182 minecraft:tuff
-fill ~74 ~-17 ~182 ~79 ~-17 ~182 minecraft:tuff
-fill ~68 ~-17 ~183 ~75 ~-17 ~183 minecraft:stone
-fill ~76 ~-17 ~183 ~79 ~-17 ~183 minecraft:tuff
-fill ~40 ~-17 ~183 ~67 ~-17 ~183 minecraft:tuff
-fill ~67 ~-17 ~184 ~77 ~-17 ~184 minecraft:stone
-fill ~40 ~-17 ~184 ~66 ~-17 ~184 minecraft:tuff
-fill ~78 ~-17 ~184 ~79 ~-17 ~184 minecraft:tuff
-fill ~65 ~-17 ~185 ~78 ~-17 ~187 minecraft:stone
-fill ~40 ~-17 ~185 ~64 ~-17 ~187 minecraft:tuff
-fill ~79 ~-17 ~185 ~79 ~-17 ~187 minecraft:tuff
-fill ~40 ~-17 ~188 ~65 ~-17 ~188 minecraft:tuff
-fill ~78 ~-17 ~188 ~79 ~-17 ~188 minecraft:tuff
-fill ~66 ~-17 ~188 ~77 ~-17 ~188 minecraft:stone
-fill ~77 ~-17 ~189 ~79 ~-17 ~190 minecraft:tuff
-fill ~40 ~-17 ~189 ~66 ~-17 ~190 minecraft:tuff
-fill ~67 ~-17 ~189 ~76 ~-17 ~190 minecraft:stone
-fill ~68 ~-17 ~191 ~75 ~-17 ~191 minecraft:stone
-fill ~76 ~-17 ~191 ~79 ~-17 ~191 minecraft:tuff
-fill ~40 ~-17 ~191 ~67 ~-17 ~192 minecraft:tuff
-fill ~68 ~-17 ~192 ~74 ~-17 ~192 minecraft:stone
-fill ~75 ~-17 ~192 ~79 ~-17 ~193 minecraft:tuff
-fill ~69 ~-17 ~193 ~74 ~-17 ~193 minecraft:stone
-fill ~40 ~-17 ~193 ~68 ~-17 ~194 minecraft:tuff
-fill ~69 ~-17 ~194 ~73 ~-17 ~194 minecraft:stone
-fill ~74 ~-17 ~194 ~79 ~-17 ~195 minecraft:tuff
-fill ~70 ~-17 ~195 ~73 ~-17 ~195 minecraft:stone
-fill ~40 ~-17 ~195 ~69 ~-17 ~196 minecraft:tuff
-fill ~70 ~-17 ~196 ~72 ~-17 ~196 minecraft:stone
-fill ~73 ~-17 ~196 ~79 ~-17 ~198 minecraft:tuff
-fill ~71 ~-17 ~197 ~72 ~-17 ~198 minecraft:stone
-fill ~40 ~-17 ~197 ~70 ~-17 ~198 minecraft:tuff
-fill ~65 ~-17 ~199 ~79 ~-1 ~200 minecraft:tuff
-fill ~74 ~-16 ~160 ~79 ~-16 ~160 minecraft:tuff
-fill ~71 ~-16 ~160 ~73 ~-16 ~160 minecraft:stone
-fill ~40 ~-16 ~160 ~70 ~-16 ~160 minecraft:tuff
-fill ~40 ~-16 ~161 ~79 ~-16 ~181 minecraft:tuff
-fill ~72 ~-16 ~182 ~79 ~-16 ~182 minecraft:tuff
-setblock ~71 ~-16 ~182 minecraft:stone
-fill ~40 ~-16 ~182 ~70 ~-16 ~182 minecraft:tuff
-fill ~69 ~-16 ~183 ~74 ~-16 ~183 minecraft:stone
-fill ~40 ~-16 ~183 ~68 ~-16 ~183 minecraft:tuff
-fill ~75 ~-16 ~183 ~79 ~-16 ~183 minecraft:tuff
-fill ~68 ~-16 ~184 ~75 ~-16 ~184 minecraft:stone
-fill ~76 ~-16 ~184 ~79 ~-16 ~184 minecraft:tuff
-fill ~40 ~-16 ~184 ~67 ~-16 ~184 minecraft:tuff
-fill ~40 ~-16 ~185 ~65 ~-16 ~187 minecraft:tuff
-fill ~78 ~-16 ~185 ~79 ~-16 ~187 minecraft:tuff
-fill ~66 ~-16 ~185 ~77 ~-16 ~187 minecraft:stone
-fill ~77 ~-16 ~188 ~79 ~-16 ~188 minecraft:tuff
-fill ~67 ~-16 ~188 ~76 ~-16 ~188 minecraft:stone
-fill ~40 ~-16 ~188 ~66 ~-16 ~189 minecraft:tuff
-fill ~67 ~-16 ~189 ~75 ~-16 ~189 minecraft:stone
-fill ~76 ~-16 ~189 ~79 ~-16 ~190 minecraft:tuff
-fill ~68 ~-16 ~190 ~75 ~-16 ~190 minecraft:stone
-fill ~40 ~-16 ~190 ~67 ~-16 ~190 minecraft:tuff
-fill ~69 ~-16 ~191 ~74 ~-16 ~192 minecraft:stone
-fill ~40 ~-16 ~191 ~68 ~-16 ~192 minecraft:tuff
-fill ~75 ~-16 ~191 ~79 ~-16 ~192 minecraft:tuff
-fill ~70 ~-16 ~193 ~73 ~-16 ~194 minecraft:stone
-fill ~40 ~-16 ~193 ~69 ~-16 ~194 minecraft:tuff
-fill ~74 ~-16 ~193 ~79 ~-16 ~194 minecraft:tuff
-fill ~71 ~-16 ~195 ~72 ~-16 ~196 minecraft:stone
-fill ~73 ~-16 ~195 ~79 ~-16 ~196 minecraft:tuff
-fill ~40 ~-16 ~195 ~70 ~-16 ~196 minecraft:tuff
-fill ~40 ~-16 ~197 ~79 ~-16 ~198 minecraft:tuff
-fill ~40 ~-15 ~160 ~79 ~-15 ~182 minecraft:tuff
-fill ~71 ~-15 ~183 ~72 ~-15 ~183 minecraft:stone
-fill ~73 ~-15 ~183 ~79 ~-15 ~183 minecraft:tuff
-fill ~40 ~-15 ~183 ~70 ~-15 ~183 minecraft:tuff
-fill ~69 ~-15 ~184 ~74 ~-15 ~184 minecraft:stone
-fill ~40 ~-15 ~184 ~68 ~-15 ~184 minecraft:tuff
-fill ~75 ~-15 ~184 ~79 ~-15 ~184 minecraft:tuff
-fill ~77 ~-15 ~185 ~79 ~-15 ~187 minecraft:tuff
-fill ~40 ~-15 ~185 ~66 ~-15 ~187 minecraft:tuff
-fill ~67 ~-15 ~185 ~76 ~-15 ~187 minecraft:stone
-fill ~68 ~-15 ~188 ~75 ~-15 ~188 minecraft:stone
-fill ~76 ~-15 ~188 ~79 ~-15 ~188 minecraft:tuff
-fill ~40 ~-15 ~188 ~67 ~-15 ~189 minecraft:tuff
-fill ~68 ~-15 ~189 ~74 ~-15 ~189 minecraft:stone
-fill ~75 ~-15 ~189 ~79 ~-15 ~190 minecraft:tuff
-fill ~69 ~-15 ~190 ~74 ~-15 ~190 minecraft:stone
-fill ~40 ~-15 ~190 ~68 ~-15 ~191 minecraft:tuff
-fill ~69 ~-15 ~191 ~73 ~-15 ~191 minecraft:stone
-fill ~74 ~-15 ~191 ~79 ~-15 ~192 minecraft:tuff
-fill ~70 ~-15 ~192 ~73 ~-15 ~192 minecraft:stone
-fill ~40 ~-15 ~192 ~69 ~-15 ~192 minecraft:tuff
-fill ~71 ~-15 ~193 ~72 ~-15 ~194 minecraft:stone
-fill ~73 ~-15 ~193 ~79 ~-15 ~194 minecraft:tuff
-fill ~40 ~-15 ~193 ~70 ~-15 ~195 minecraft:tuff
-fill ~72 ~-15 ~195 ~79 ~-15 ~195 minecraft:tuff
-setblock ~71 ~-15 ~195 minecraft:stone
-fill ~40 ~-15 ~196 ~79 ~-15 ~198 minecraft:tuff
-fill ~40 ~-14 ~160 ~79 ~-13 ~183 minecraft:tuff
-fill ~70 ~-14 ~184 ~73 ~-14 ~184 minecraft:stone
-fill ~40 ~-14 ~184 ~69 ~-14 ~184 minecraft:tuff
-fill ~74 ~-14 ~184 ~79 ~-14 ~184 minecraft:tuff
-fill ~69 ~-14 ~185 ~74 ~-14 ~185 minecraft:stone
-fill ~40 ~-14 ~185 ~68 ~-14 ~185 minecraft:tuff
-fill ~75 ~-14 ~185 ~79 ~-14 ~185 minecraft:tuff
-fill ~68 ~-14 ~186 ~75 ~-14 ~187 minecraft:stone
-fill ~76 ~-14 ~186 ~79 ~-14 ~187 minecraft:tuff
-fill ~40 ~-14 ~186 ~67 ~-14 ~187 minecraft:tuff
-fill ~69 ~-14 ~188 ~74 ~-14 ~188 minecraft:stone
-fill ~75 ~-14 ~188 ~79 ~-14 ~188 minecraft:tuff
-fill ~40 ~-14 ~188 ~68 ~-14 ~189 minecraft:tuff
-fill ~69 ~-14 ~189 ~73 ~-14 ~189 minecraft:stone
-fill ~74 ~-14 ~189 ~79 ~-14 ~190 minecraft:tuff
-fill ~70 ~-14 ~190 ~73 ~-14 ~190 minecraft:stone
-fill ~40 ~-14 ~190 ~69 ~-14 ~191 minecraft:tuff
-fill ~70 ~-14 ~191 ~72 ~-14 ~191 minecraft:stone
-fill ~73 ~-14 ~191 ~79 ~-14 ~192 minecraft:tuff
-fill ~71 ~-14 ~192 ~72 ~-14 ~192 minecraft:stone
-fill ~40 ~-14 ~192 ~70 ~-14 ~193 minecraft:tuff
-fill ~72 ~-14 ~193 ~79 ~-14 ~193 minecraft:tuff
-setblock ~71 ~-14 ~193 minecraft:stone
-fill ~40 ~-14 ~194 ~79 ~-14 ~198 minecraft:tuff
-fill ~71 ~-13 ~184 ~72 ~-13 ~184 minecraft:stone
-fill ~73 ~-13 ~184 ~79 ~-13 ~184 minecraft:tuff
-fill ~40 ~-13 ~184 ~70 ~-13 ~184 minecraft:tuff
-fill ~70 ~-13 ~185 ~73 ~-13 ~185 minecraft:stone
-fill ~40 ~-13 ~185 ~69 ~-13 ~185 minecraft:tuff
-fill ~74 ~-13 ~185 ~79 ~-13 ~185 minecraft:tuff
-fill ~69 ~-13 ~186 ~74 ~-13 ~187 minecraft:stone
-fill ~40 ~-13 ~186 ~68 ~-13 ~187 minecraft:tuff
-fill ~75 ~-13 ~186 ~79 ~-13 ~187 minecraft:tuff
-fill ~70 ~-13 ~188 ~73 ~-13 ~188 minecraft:stone
-fill ~74 ~-13 ~188 ~79 ~-13 ~188 minecraft:tuff
-fill ~40 ~-13 ~188 ~69 ~-13 ~189 minecraft:tuff
-fill ~70 ~-13 ~189 ~72 ~-13 ~189 minecraft:stone
-fill ~73 ~-13 ~189 ~79 ~-13 ~190 minecraft:tuff
-fill ~71 ~-13 ~190 ~72 ~-13 ~190 minecraft:stone
-fill ~40 ~-13 ~190 ~70 ~-13 ~191 minecraft:tuff
-fill ~72 ~-13 ~191 ~79 ~-13 ~191 minecraft:tuff
-setblock ~71 ~-13 ~191 minecraft:stone
-fill ~40 ~-13 ~192 ~79 ~-13 ~198 minecraft:tuff
-fill ~40 ~-12 ~160 ~79 ~-12 ~184 minecraft:tuff
-fill ~71 ~-12 ~185 ~72 ~-12 ~185 minecraft:stone
-fill ~73 ~-12 ~185 ~79 ~-12 ~185 minecraft:tuff
-fill ~40 ~-12 ~185 ~70 ~-12 ~185 minecraft:tuff
-fill ~70 ~-12 ~186 ~73 ~-12 ~187 minecraft:stone
-fill ~40 ~-12 ~186 ~69 ~-12 ~187 minecraft:tuff
-fill ~74 ~-12 ~186 ~79 ~-12 ~187 minecraft:tuff
-fill ~71 ~-12 ~188 ~72 ~-12 ~189 minecraft:stone
-fill ~73 ~-12 ~188 ~79 ~-12 ~189 minecraft:tuff
-fill ~40 ~-12 ~188 ~70 ~-12 ~189 minecraft:tuff
-fill ~40 ~-12 ~190 ~79 ~-12 ~198 minecraft:tuff
-fill ~40 ~-11 ~160 ~79 ~-11 ~185 minecraft:tuff
-fill ~71 ~-11 ~186 ~72 ~-11 ~187 minecraft:stone
-fill ~73 ~-11 ~186 ~79 ~-11 ~187 minecraft:tuff
-fill ~40 ~-11 ~186 ~70 ~-11 ~187 minecraft:tuff
-fill ~40 ~-11 ~188 ~79 ~-11 ~198 minecraft:tuff
-fill ~40 ~-10 ~160 ~79 ~-1 ~198 minecraft:tuff
-fill ~40 ~0 ~160 ~79 ~0 ~200 minecraft:barrier
+fill ~38 ~-40 ~158 ~77 ~-23 ~202 minecraft:air
+fill ~38 ~-22 ~158 ~77 ~-5 ~202 minecraft:air
+fill ~38 ~-4 ~158 ~77 ~0 ~202 minecraft:air
+fill ~38 ~-40 ~158 ~77 ~-40 ~202 minecraft:bedrock
+fill ~38 ~-39 ~158 ~77 ~-37 ~202 minecraft:deepslate
+fill ~38 ~-36 ~158 ~77 ~-35 ~172 minecraft:deepslate
+fill ~42 ~-36 ~173 ~43 ~-30 ~174 minecraft:moss_block
+fill ~42 ~-27 ~173 ~43 ~-23 ~174 minecraft:moss_block
+fill ~42 ~-20 ~173 ~43 ~-1 ~174 minecraft:moss_block
+fill ~38 ~-36 ~173 ~41 ~-30 ~174 minecraft:deepslate
+fill ~44 ~-36 ~173 ~77 ~-32 ~176 minecraft:deepslate
+fill ~38 ~-36 ~175 ~40 ~-30 ~176 minecraft:deepslate
+fill ~41 ~-36 ~175 ~43 ~-30 ~176 minecraft:moss_block
+fill ~41 ~-27 ~175 ~43 ~-23 ~176 minecraft:moss_block
+fill ~41 ~-21 ~175 ~43 ~-21 ~176 minecraft:moss_block
+fill ~41 ~-19 ~175 ~43 ~-1 ~176 minecraft:moss_block
+fill ~38 ~-36 ~177 ~39 ~-31 ~178 minecraft:deepslate
+fill ~40 ~-36 ~177 ~42 ~-31 ~178 minecraft:moss_block
+fill ~40 ~-28 ~177 ~42 ~-24 ~178 minecraft:moss_block
+fill ~40 ~-22 ~177 ~42 ~-21 ~178 minecraft:moss_block
+fill ~40 ~-19 ~177 ~42 ~-1 ~178 minecraft:moss_block
+fill ~43 ~-36 ~177 ~77 ~-32 ~178 minecraft:deepslate
+fill ~42 ~-36 ~179 ~77 ~-32 ~180 minecraft:deepslate
+fill ~38 ~-36 ~179 ~38 ~-31 ~180 minecraft:deepslate
+fill ~39 ~-36 ~179 ~41 ~-31 ~180 minecraft:moss_block
+fill ~39 ~-28 ~179 ~41 ~-24 ~180 minecraft:moss_block
+fill ~39 ~-22 ~179 ~41 ~-22 ~180 minecraft:moss_block
+fill ~39 ~-20 ~179 ~41 ~-1 ~180 minecraft:moss_block
+fill ~41 ~-36 ~181 ~77 ~-32 ~182 minecraft:deepslate
+fill ~38 ~-36 ~181 ~40 ~-1 ~182 minecraft:moss_block
+fill ~40 ~-36 ~183 ~77 ~-32 ~184 minecraft:deepslate
+fill ~38 ~-36 ~183 ~39 ~-1 ~184 minecraft:moss_block
+fill ~38 ~-36 ~185 ~38 ~-1 ~185 minecraft:moss_block
+fill ~39 ~-36 ~185 ~77 ~-32 ~185 minecraft:deepslate
+fill ~38 ~-36 ~186 ~77 ~-32 ~202 minecraft:deepslate
+fill ~64 ~-34 ~158 ~77 ~-34 ~158 minecraft:stone
+fill ~38 ~-34 ~158 ~63 ~-34 ~158 minecraft:deepslate
+fill ~66 ~-34 ~159 ~77 ~-34 ~159 minecraft:stone
+fill ~38 ~-34 ~159 ~65 ~-34 ~159 minecraft:deepslate
+fill ~67 ~-34 ~160 ~77 ~-34 ~160 minecraft:stone
+fill ~38 ~-34 ~160 ~66 ~-34 ~160 minecraft:deepslate
+fill ~69 ~-34 ~161 ~77 ~-34 ~161 minecraft:stone
+fill ~38 ~-34 ~161 ~68 ~-34 ~161 minecraft:deepslate
+fill ~38 ~-34 ~162 ~70 ~-34 ~162 minecraft:deepslate
+fill ~71 ~-34 ~162 ~77 ~-34 ~162 minecraft:stone
+fill ~38 ~-34 ~163 ~72 ~-34 ~163 minecraft:deepslate
+fill ~73 ~-34 ~163 ~77 ~-34 ~163 minecraft:stone
+fill ~75 ~-34 ~164 ~77 ~-34 ~164 minecraft:stone
+fill ~38 ~-34 ~164 ~74 ~-34 ~164 minecraft:deepslate
+fill ~38 ~-34 ~165 ~77 ~-34 ~172 minecraft:deepslate
+fill ~57 ~-33 ~158 ~63 ~-33 ~158 minecraft:stone
+fill ~64 ~-33 ~158 ~66 ~-33 ~158 minecraft:clay
+setblock ~69 ~-33 ~158 minecraft:gravel
+fill ~73 ~-33 ~158 ~74 ~-33 ~158 minecraft:clay
+setblock ~76 ~-33 ~158 minecraft:clay
+setblock ~75 ~-33 ~158 minecraft:gravel
+setblock ~68 ~-33 ~158 minecraft:clay
+setblock ~70 ~-33 ~158 minecraft:clay
+setblock ~67 ~-33 ~158 minecraft:gravel
+fill ~71 ~-33 ~158 ~72 ~-33 ~158 minecraft:gravel
+fill ~38 ~-33 ~158 ~56 ~-32 ~158 minecraft:deepslate
+fill ~77 ~-33 ~158 ~77 ~-33 ~159 minecraft:gravel
+fill ~73 ~-33 ~159 ~74 ~-33 ~159 minecraft:gravel
+fill ~58 ~-33 ~159 ~65 ~-33 ~159 minecraft:stone
+fill ~68 ~-33 ~159 ~71 ~-33 ~159 minecraft:gravel
+fill ~75 ~-33 ~159 ~76 ~-33 ~159 minecraft:clay
+fill ~38 ~-33 ~159 ~57 ~-32 ~159 minecraft:deepslate
+fill ~66 ~-33 ~159 ~67 ~-33 ~159 minecraft:clay
+setblock ~72 ~-33 ~159 minecraft:clay
+setblock ~75 ~-33 ~160 minecraft:clay
+setblock ~73 ~-33 ~160 minecraft:clay
+setblock ~76 ~-33 ~160 minecraft:gravel
+fill ~70 ~-33 ~160 ~72 ~-33 ~160 minecraft:gravel
+fill ~68 ~-33 ~160 ~69 ~-33 ~160 minecraft:clay
+setblock ~67 ~-33 ~160 minecraft:gravel
+fill ~38 ~-33 ~160 ~59 ~-32 ~160 minecraft:deepslate
+setblock ~74 ~-33 ~160 minecraft:gravel
+fill ~60 ~-33 ~160 ~66 ~-33 ~160 minecraft:stone
+setblock ~77 ~-33 ~160 minecraft:clay
+setblock ~69 ~-33 ~161 minecraft:clay
+fill ~61 ~-33 ~161 ~68 ~-33 ~161 minecraft:stone
+fill ~70 ~-33 ~161 ~75 ~-33 ~161 minecraft:gravel
+fill ~38 ~-33 ~161 ~60 ~-32 ~161 minecraft:deepslate
+fill ~76 ~-33 ~161 ~76 ~-33 ~162 minecraft:clay
+fill ~77 ~-33 ~161 ~77 ~-33 ~162 minecraft:gravel
+fill ~72 ~-33 ~162 ~75 ~-33 ~162 minecraft:gravel
+fill ~63 ~-33 ~162 ~70 ~-33 ~162 minecraft:stone
+setblock ~71 ~-33 ~162 minecraft:clay
+fill ~38 ~-33 ~162 ~62 ~-32 ~162 minecraft:deepslate
+fill ~73 ~-33 ~163 ~74 ~-33 ~163 minecraft:gravel
+fill ~64 ~-33 ~163 ~72 ~-33 ~163 minecraft:stone
+fill ~75 ~-33 ~163 ~77 ~-33 ~163 minecraft:clay
+fill ~38 ~-33 ~163 ~63 ~-32 ~163 minecraft:deepslate
+fill ~66 ~-33 ~164 ~74 ~-33 ~164 minecraft:stone
+fill ~38 ~-33 ~164 ~65 ~-32 ~164 minecraft:deepslate
+fill ~75 ~-33 ~164 ~76 ~-33 ~164 minecraft:gravel
+setblock ~77 ~-33 ~164 minecraft:clay
+fill ~68 ~-33 ~165 ~77 ~-33 ~165 minecraft:stone
+fill ~38 ~-33 ~165 ~67 ~-32 ~165 minecraft:deepslate
+fill ~38 ~-33 ~166 ~69 ~-32 ~166 minecraft:deepslate
+fill ~70 ~-33 ~166 ~77 ~-33 ~166 minecraft:stone
+fill ~72 ~-33 ~167 ~77 ~-33 ~167 minecraft:stone
+fill ~38 ~-33 ~167 ~71 ~-32 ~167 minecraft:deepslate
+fill ~75 ~-33 ~168 ~77 ~-33 ~168 minecraft:stone
+fill ~38 ~-33 ~168 ~74 ~-32 ~168 minecraft:deepslate
+fill ~38 ~-33 ~169 ~77 ~-32 ~172 minecraft:deepslate
+fill ~61 ~-32 ~158 ~62 ~-32 ~158 minecraft:clay
+setblock ~57 ~-32 ~158 minecraft:gravel
+setblock ~60 ~-32 ~158 minecraft:gravel
+setblock ~63 ~-32 ~158 minecraft:gravel
+fill ~58 ~-32 ~158 ~59 ~-32 ~158 minecraft:clay
+setblock ~65 ~-32 ~159 minecraft:clay
+fill ~58 ~-32 ~159 ~63 ~-32 ~159 minecraft:clay
+setblock ~64 ~-32 ~159 minecraft:gravel
+setblock ~60 ~-32 ~160 minecraft:clay
+fill ~64 ~-32 ~160 ~65 ~-32 ~160 minecraft:clay
+setblock ~66 ~-32 ~160 minecraft:gravel
+fill ~61 ~-32 ~160 ~61 ~-32 ~161 minecraft:gravel
+fill ~62 ~-32 ~160 ~62 ~-32 ~161 minecraft:clay
+fill ~63 ~-32 ~160 ~63 ~-32 ~161 minecraft:gravel
+setblock ~64 ~-32 ~161 minecraft:clay
+setblock ~68 ~-32 ~161 minecraft:clay
+fill ~65 ~-32 ~161 ~67 ~-32 ~161 minecraft:gravel
+fill ~66 ~-32 ~162 ~70 ~-32 ~162 minecraft:gravel
+setblock ~65 ~-32 ~162 minecraft:clay
+setblock ~63 ~-32 ~162 minecraft:clay
+setblock ~64 ~-32 ~162 minecraft:gravel
+fill ~71 ~-32 ~163 ~72 ~-32 ~163 minecraft:clay
+fill ~64 ~-32 ~163 ~65 ~-32 ~163 minecraft:gravel
+setblock ~70 ~-32 ~163 minecraft:gravel
+fill ~66 ~-32 ~163 ~69 ~-32 ~163 minecraft:clay
+fill ~70 ~-32 ~164 ~71 ~-32 ~164 minecraft:gravel
+fill ~73 ~-32 ~164 ~74 ~-32 ~164 minecraft:gravel
+setblock ~72 ~-32 ~164 minecraft:clay
+setblock ~66 ~-32 ~164 minecraft:gravel
+fill ~67 ~-32 ~164 ~69 ~-32 ~164 minecraft:clay
+fill ~76 ~-32 ~165 ~77 ~-32 ~165 minecraft:clay
+fill ~68 ~-32 ~165 ~70 ~-32 ~165 minecraft:clay
+setblock ~74 ~-32 ~165 minecraft:clay
+fill ~71 ~-32 ~165 ~73 ~-32 ~165 minecraft:gravel
+setblock ~75 ~-32 ~165 minecraft:gravel
+fill ~74 ~-32 ~166 ~77 ~-32 ~166 minecraft:clay
+fill ~70 ~-32 ~166 ~71 ~-32 ~166 minecraft:clay
+fill ~72 ~-32 ~166 ~73 ~-32 ~166 minecraft:gravel
+setblock ~73 ~-32 ~167 minecraft:gravel
+fill ~74 ~-32 ~167 ~76 ~-32 ~167 minecraft:clay
+setblock ~72 ~-32 ~167 minecraft:clay
+fill ~77 ~-32 ~167 ~77 ~-32 ~168 minecraft:gravel
+fill ~75 ~-32 ~168 ~76 ~-32 ~168 minecraft:clay
+fill ~45 ~-31 ~158 ~52 ~-31 ~158 minecraft:stone
+fill ~53 ~-31 ~158 ~56 ~-31 ~158 minecraft:deepslate
+fill ~45 ~-31 ~159 ~53 ~-31 ~159 minecraft:stone
+fill ~54 ~-31 ~159 ~57 ~-31 ~159 minecraft:deepslate
+fill ~55 ~-31 ~160 ~59 ~-31 ~160 minecraft:deepslate
+fill ~45 ~-31 ~160 ~54 ~-31 ~160 minecraft:stone
+fill ~45 ~-31 ~161 ~60 ~-31 ~161 minecraft:stone
+fill ~45 ~-31 ~162 ~62 ~-31 ~162 minecraft:stone
+fill ~45 ~-31 ~163 ~63 ~-31 ~163 minecraft:stone
+fill ~45 ~-31 ~164 ~65 ~-31 ~164 minecraft:stone
+fill ~45 ~-31 ~165 ~67 ~-31 ~165 minecraft:stone
+fill ~45 ~-31 ~166 ~69 ~-31 ~166 minecraft:stone
+fill ~38 ~-31 ~158 ~44 ~-31 ~167 minecraft:deepslate
+fill ~45 ~-31 ~167 ~71 ~-31 ~167 minecraft:stone
+fill ~44 ~-31 ~168 ~74 ~-31 ~168 minecraft:stone
+fill ~38 ~-31 ~168 ~43 ~-31 ~170 minecraft:deepslate
+fill ~44 ~-31 ~169 ~77 ~-31 ~170 minecraft:stone
+fill ~38 ~-31 ~171 ~42 ~-31 ~171 minecraft:deepslate
+fill ~43 ~-31 ~171 ~77 ~-31 ~171 minecraft:stone
+fill ~44 ~-31 ~172 ~77 ~-31 ~172 minecraft:stone
+fill ~38 ~-31 ~172 ~43 ~-30 ~172 minecraft:deepslate
+fill ~45 ~-31 ~173 ~77 ~-31 ~174 minecraft:stone
+fill ~44 ~-31 ~173 ~44 ~-27 ~174 minecraft:deepslate
+fill ~46 ~-31 ~175 ~77 ~-31 ~175 minecraft:stone
+fill ~44 ~-31 ~175 ~45 ~-27 ~175 minecraft:deepslate
+fill ~44 ~-31 ~176 ~46 ~-27 ~176 minecraft:deepslate
+fill ~47 ~-31 ~176 ~77 ~-31 ~176 minecraft:stone
+fill ~48 ~-31 ~177 ~77 ~-31 ~177 minecraft:stone
+fill ~43 ~-31 ~177 ~47 ~-27 ~177 minecraft:deepslate
+fill ~43 ~-31 ~178 ~48 ~-27 ~178 minecraft:deepslate
+fill ~49 ~-31 ~178 ~77 ~-31 ~178 minecraft:stone
+fill ~42 ~-31 ~179 ~49 ~-27 ~179 minecraft:deepslate
+fill ~50 ~-31 ~179 ~77 ~-31 ~179 minecraft:stone
+fill ~42 ~-31 ~180 ~51 ~-27 ~180 minecraft:deepslate
+fill ~52 ~-31 ~180 ~77 ~-31 ~180 minecraft:stone
+fill ~68 ~-31 ~181 ~72 ~-27 ~181 minecraft:deepslate
+fill ~41 ~-31 ~181 ~52 ~-27 ~181 minecraft:deepslate
+fill ~73 ~-31 ~181 ~77 ~-31 ~181 minecraft:stone
+fill ~53 ~-31 ~181 ~67 ~-31 ~181 minecraft:stone
+fill ~74 ~-31 ~182 ~77 ~-31 ~182 minecraft:stone
+fill ~67 ~-31 ~182 ~73 ~-27 ~182 minecraft:deepslate
+fill ~54 ~-31 ~182 ~66 ~-31 ~182 minecraft:stone
+fill ~41 ~-31 ~182 ~53 ~-27 ~182 minecraft:deepslate
+fill ~40 ~-31 ~183 ~54 ~-27 ~183 minecraft:deepslate
+fill ~55 ~-31 ~183 ~65 ~-31 ~183 minecraft:stone
+fill ~66 ~-31 ~183 ~74 ~-27 ~183 minecraft:deepslate
+fill ~75 ~-31 ~183 ~77 ~-31 ~184 minecraft:stone
+fill ~57 ~-31 ~184 ~64 ~-31 ~184 minecraft:stone
+fill ~40 ~-31 ~184 ~56 ~-27 ~184 minecraft:deepslate
+fill ~65 ~-31 ~184 ~74 ~-27 ~184 minecraft:deepslate
+fill ~61 ~-31 ~185 ~62 ~-30 ~185 minecraft:stone
+fill ~63 ~-31 ~185 ~75 ~-27 ~185 minecraft:deepslate
+fill ~39 ~-31 ~185 ~60 ~-27 ~185 minecraft:deepslate
+fill ~76 ~-31 ~185 ~77 ~-31 ~187 minecraft:stone
+fill ~38 ~-31 ~186 ~75 ~-27 ~187 minecraft:deepslate
+fill ~77 ~-31 ~188 ~77 ~-31 ~189 minecraft:stone
+fill ~38 ~-31 ~188 ~76 ~-27 ~189 minecraft:deepslate
+fill ~38 ~-31 ~190 ~77 ~-27 ~202 minecraft:deepslate
+setblock ~54 ~-30 ~158 minecraft:stone
+fill ~55 ~-30 ~158 ~56 ~-30 ~158 minecraft:gravel
+fill ~50 ~-30 ~158 ~53 ~-30 ~158 minecraft:gravel
+fill ~43 ~-30 ~158 ~45 ~-30 ~158 minecraft:stone
+setblock ~42 ~-30 ~158 minecraft:gravel
+fill ~46 ~-30 ~158 ~48 ~-30 ~158 minecraft:gravel
+setblock ~49 ~-30 ~158 minecraft:stone
+fill ~38 ~-30 ~158 ~41 ~-30 ~158 minecraft:deepslate
+fill ~54 ~-30 ~159 ~55 ~-30 ~159 minecraft:gravel
+fill ~56 ~-30 ~159 ~57 ~-30 ~159 minecraft:stone
+fill ~43 ~-30 ~159 ~47 ~-30 ~159 minecraft:gravel
+setblock ~52 ~-30 ~159 minecraft:gravel
+setblock ~53 ~-30 ~159 minecraft:stone
+fill ~38 ~-30 ~159 ~42 ~-30 ~159 minecraft:deepslate
+fill ~48 ~-30 ~159 ~51 ~-30 ~159 minecraft:stone
+fill ~54 ~-30 ~160 ~57 ~-30 ~160 minecraft:gravel
+setblock ~45 ~-30 ~160 minecraft:stone
+setblock ~58 ~-30 ~160 minecraft:stone
+fill ~52 ~-30 ~160 ~53 ~-30 ~160 minecraft:stone
+setblock ~44 ~-30 ~160 minecraft:gravel
+setblock ~59 ~-30 ~160 minecraft:gravel
+fill ~46 ~-30 ~160 ~51 ~-30 ~160 minecraft:gravel
+setblock ~60 ~-30 ~161 minecraft:stone
+fill ~46 ~-30 ~161 ~47 ~-30 ~161 minecraft:stone
+fill ~55 ~-30 ~161 ~59 ~-30 ~161 minecraft:gravel
+fill ~48 ~-30 ~161 ~50 ~-30 ~161 minecraft:gravel
+fill ~44 ~-30 ~161 ~45 ~-30 ~161 minecraft:gravel
+fill ~51 ~-30 ~161 ~54 ~-30 ~161 minecraft:stone
+fill ~58 ~-30 ~162 ~59 ~-30 ~162 minecraft:stone
+fill ~60 ~-30 ~162 ~61 ~-30 ~162 minecraft:gravel
+setblock ~57 ~-30 ~162 minecraft:gravel
+fill ~49 ~-30 ~162 ~54 ~-30 ~162 minecraft:stone
+setblock ~48 ~-30 ~162 minecraft:gravel
+setblock ~56 ~-30 ~162 minecraft:stone
+setblock ~55 ~-30 ~162 minecraft:gravel
+setblock ~62 ~-30 ~162 minecraft:stone
+fill ~45 ~-30 ~162 ~46 ~-30 ~162 minecraft:gravel
+setblock ~47 ~-30 ~162 minecraft:stone
+fill ~55 ~-30 ~163 ~56 ~-30 ~163 minecraft:gravel
+fill ~57 ~-30 ~163 ~58 ~-30 ~163 minecraft:stone
+fill ~47 ~-30 ~163 ~51 ~-30 ~163 minecraft:stone
+fill ~53 ~-30 ~163 ~54 ~-30 ~163 minecraft:stone
+setblock ~63 ~-30 ~163 minecraft:stone
+setblock ~52 ~-30 ~163 minecraft:gravel
+setblock ~46 ~-30 ~163 minecraft:clay
+fill ~59 ~-30 ~163 ~62 ~-30 ~163 minecraft:gravel
+fill ~45 ~-30 ~163 ~45 ~-30 ~164 minecraft:stone
+setblock ~46 ~-30 ~164 minecraft:gravel
+setblock ~53 ~-30 ~164 minecraft:gravel
+fill ~59 ~-30 ~164 ~60 ~-30 ~164 minecraft:gravel
+fill ~54 ~-30 ~164 ~55 ~-30 ~164 minecraft:stone
+setblock ~61 ~-30 ~164 minecraft:stone
+setblock ~51 ~-30 ~164 minecraft:gravel
+fill ~64 ~-30 ~164 ~65 ~-30 ~164 minecraft:stone
+setblock ~48 ~-30 ~164 minecraft:gravel
+setblock ~52 ~-30 ~164 minecraft:stone
+setblock ~58 ~-30 ~164 minecraft:stone
+fill ~49 ~-30 ~164 ~50 ~-30 ~164 minecraft:stone
+fill ~62 ~-30 ~164 ~63 ~-30 ~164 minecraft:gravel
+fill ~56 ~-30 ~164 ~57 ~-30 ~164 minecraft:gravel
+setblock ~47 ~-30 ~164 minecraft:stone
+fill ~56 ~-30 ~165 ~58 ~-30 ~165 minecraft:gravel
+fill ~52 ~-30 ~165 ~55 ~-30 ~165 minecraft:stone
+fill ~46 ~-30 ~165 ~48 ~-30 ~165 minecraft:stone
+setblock ~45 ~-30 ~165 minecraft:gravel
+fill ~59 ~-30 ~165 ~64 ~-30 ~165 minecraft:stone
+fill ~65 ~-30 ~165 ~67 ~-30 ~165 minecraft:gravel
+fill ~49 ~-30 ~165 ~51 ~-30 ~165 minecraft:gravel
+fill ~58 ~-30 ~166 ~60 ~-30 ~166 minecraft:stone
+fill ~45 ~-30 ~166 ~49 ~-30 ~166 minecraft:stone
+setblock ~55 ~-30 ~166 minecraft:stone
+setblock ~54 ~-30 ~166 minecraft:gravel
+setblock ~67 ~-30 ~166 minecraft:stone
+fill ~65 ~-30 ~166 ~66 ~-30 ~166 minecraft:gravel
+fill ~56 ~-30 ~166 ~57 ~-30 ~166 minecraft:gravel
+fill ~68 ~-30 ~166 ~69 ~-30 ~166 minecraft:gravel
+fill ~61 ~-30 ~166 ~63 ~-30 ~166 minecraft:gravel
+fill ~38 ~-30 ~160 ~43 ~-30 ~167 minecraft:deepslate
+fill ~44 ~-30 ~162 ~44 ~-30 ~167 minecraft:moss_block
+fill ~64 ~-30 ~166 ~64 ~-30 ~167 minecraft:stone
+fill ~47 ~-30 ~167 ~48 ~-30 ~167 minecraft:gravel
+fill ~58 ~-30 ~167 ~59 ~-30 ~167 minecraft:gravel
+fill ~68 ~-30 ~167 ~71 ~-30 ~167 minecraft:stone
+fill ~54 ~-30 ~167 ~56 ~-30 ~167 minecraft:gravel
+fill ~62 ~-30 ~167 ~63 ~-30 ~167 minecraft:gravel
+setblock ~67 ~-30 ~167 minecraft:gravel
+setblock ~45 ~-30 ~167 minecraft:gravel
+setblock ~65 ~-30 ~167 minecraft:gravel
+setblock ~66 ~-30 ~167 minecraft:stone
+setblock ~46 ~-30 ~167 minecraft:stone
+setblock ~49 ~-30 ~167 minecraft:clay
+fill ~60 ~-30 ~167 ~61 ~-30 ~167 minecraft:stone
+setblock ~57 ~-30 ~167 minecraft:stone
+fill ~51 ~-30 ~166 ~53 ~-30 ~168 minecraft:stone
+fill ~50 ~-30 ~166 ~50 ~-30 ~168 minecraft:gravel
+setblock ~55 ~-30 ~168 minecraft:stone
+setblock ~48 ~-30 ~168 minecraft:gravel
+fill ~46 ~-30 ~168 ~47 ~-30 ~168 minecraft:clay
+fill ~64 ~-30 ~168 ~65 ~-30 ~168 minecraft:gravel
+setblock ~70 ~-30 ~168 minecraft:gravel
+fill ~58 ~-30 ~168 ~60 ~-30 ~168 minecraft:stone
+setblock ~71 ~-30 ~168 minecraft:stone
+fill ~44 ~-30 ~168 ~45 ~-30 ~168 minecraft:stone
+setblock ~68 ~-30 ~168 minecraft:gravel
+fill ~56 ~-30 ~168 ~57 ~-30 ~168 minecraft:gravel
+setblock ~69 ~-30 ~168 minecraft:stone
+setblock ~54 ~-30 ~168 minecraft:gravel
+fill ~61 ~-30 ~168 ~62 ~-30 ~168 minecraft:gravel
+setblock ~63 ~-30 ~168 minecraft:stone
+fill ~66 ~-30 ~168 ~67 ~-30 ~168 minecraft:stone
+fill ~72 ~-30 ~168 ~74 ~-30 ~168 minecraft:gravel
+fill ~49 ~-30 ~168 ~49 ~-30 ~169 minecraft:stone
+fill ~63 ~-30 ~169 ~64 ~-30 ~169 minecraft:stone
+fill ~67 ~-30 ~169 ~69 ~-30 ~169 minecraft:stone
+fill ~60 ~-30 ~169 ~62 ~-30 ~169 minecraft:gravel
+fill ~51 ~-30 ~169 ~52 ~-30 ~169 minecraft:gravel
+fill ~76 ~-30 ~169 ~77 ~-30 ~169 minecraft:gravel
+fill ~73 ~-30 ~169 ~75 ~-30 ~169 minecraft:stone
+fill ~70 ~-30 ~169 ~72 ~-30 ~169 minecraft:gravel
+fill ~65 ~-30 ~169 ~66 ~-30 ~169 minecraft:gravel
+fill ~53 ~-30 ~169 ~59 ~-30 ~169 minecraft:stone
+fill ~44 ~-30 ~169 ~48 ~-30 ~169 minecraft:clay
+setblock ~50 ~-30 ~169 minecraft:clay
+fill ~43 ~-30 ~168 ~43 ~-30 ~170 minecraft:moss_block
+fill ~38 ~-30 ~168 ~42 ~-30 ~170 minecraft:deepslate
+setblock ~48 ~-30 ~170 minecraft:stone
+setblock ~53 ~-30 ~170 minecraft:stone
+setblock ~61 ~-30 ~170 minecraft:stone
+fill ~50 ~-30 ~170 ~51 ~-30 ~170 minecraft:stone
+fill ~54 ~-30 ~170 ~55 ~-30 ~170 minecraft:gravel
+setblock ~46 ~-30 ~170 minecraft:clay
+setblock ~62 ~-30 ~170 minecraft:gravel
+setblock ~77 ~-30 ~170 minecraft:stone
+setblock ~47 ~-30 ~170 minecraft:gravel
+setblock ~49 ~-30 ~170 minecraft:gravel
+fill ~74 ~-30 ~170 ~75 ~-30 ~170 minecraft:stone
+setblock ~45 ~-30 ~170 minecraft:gravel
+setblock ~71 ~-30 ~170 minecraft:gravel
+setblock ~72 ~-30 ~170 minecraft:stone
+fill ~63 ~-30 ~170 ~70 ~-30 ~170 minecraft:stone
+setblock ~76 ~-30 ~170 minecraft:gravel
+setblock ~52 ~-30 ~170 minecraft:clay
+fill ~57 ~-30 ~170 ~60 ~-30 ~170 minecraft:gravel
+setblock ~73 ~-30 ~170 minecraft:gravel
+setblock ~44 ~-30 ~170 minecraft:clay
+fill ~49 ~-30 ~171 ~50 ~-30 ~171 minecraft:stone
+fill ~52 ~-30 ~171 ~54 ~-30 ~171 minecraft:stone
+setblock ~55 ~-30 ~171 minecraft:gravel
+fill ~71 ~-30 ~171 ~72 ~-30 ~171 minecraft:gravel
+fill ~59 ~-30 ~171 ~63 ~-30 ~171 minecraft:gravel
+fill ~64 ~-30 ~171 ~67 ~-30 ~171 minecraft:stone
+fill ~73 ~-30 ~171 ~74 ~-30 ~171 minecraft:stone
+setblock ~57 ~-30 ~171 minecraft:gravel
+setblock ~58 ~-30 ~171 minecraft:stone
+fill ~69 ~-30 ~171 ~70 ~-30 ~171 minecraft:stone
+fill ~43 ~-30 ~171 ~46 ~-30 ~171 minecraft:stone
+fill ~38 ~-30 ~171 ~41 ~-30 ~171 minecraft:deepslate
+setblock ~77 ~-30 ~171 minecraft:gravel
+setblock ~75 ~-30 ~171 minecraft:gravel
+fill ~47 ~-30 ~171 ~48 ~-30 ~171 minecraft:clay
+setblock ~76 ~-30 ~171 minecraft:stone
+setblock ~51 ~-30 ~171 minecraft:clay
+setblock ~42 ~-30 ~171 minecraft:moss_block
+setblock ~42 ~-21 ~171 minecraft:moss_block
+fill ~56 ~-30 ~170 ~56 ~-30 ~172 minecraft:stone
+fill ~68 ~-30 ~171 ~68 ~-30 ~172 minecraft:gravel
+fill ~50 ~-30 ~172 ~51 ~-30 ~172 minecraft:clay
+fill ~62 ~-30 ~172 ~63 ~-30 ~172 minecraft:stone
+fill ~54 ~-30 ~172 ~55 ~-30 ~172 minecraft:clay
+fill ~64 ~-30 ~172 ~65 ~-30 ~172 minecraft:gravel
+setblock ~52 ~-30 ~172 minecraft:gravel
+setblock ~74 ~-30 ~172 minecraft:gravel
+setblock ~53 ~-30 ~172 minecraft:stone
+fill ~60 ~-30 ~172 ~61 ~-30 ~172 minecraft:gravel
+fill ~76 ~-30 ~172 ~77 ~-30 ~172 minecraft:gravel
+fill ~72 ~-30 ~172 ~73 ~-30 ~172 minecraft:stone
+setblock ~49 ~-30 ~172 minecraft:stone
+fill ~70 ~-30 ~172 ~71 ~-30 ~172 minecraft:gravel
+fill ~46 ~-30 ~172 ~48 ~-30 ~172 minecraft:clay
+fill ~44 ~-30 ~172 ~45 ~-30 ~172 minecraft:stone
+fill ~66 ~-30 ~172 ~67 ~-30 ~172 minecraft:stone
+fill ~57 ~-30 ~172 ~58 ~-30 ~173 minecraft:clay
+fill ~75 ~-30 ~172 ~75 ~-30 ~173 minecraft:stone
+fill ~69 ~-30 ~172 ~69 ~-30 ~173 minecraft:stone
+fill ~59 ~-30 ~172 ~59 ~-30 ~173 minecraft:stone
+fill ~71 ~-30 ~173 ~72 ~-30 ~173 minecraft:stone
+setblock ~49 ~-30 ~173 minecraft:clay
+setblock ~70 ~-30 ~173 minecraft:gravel
+fill ~50 ~-30 ~173 ~51 ~-30 ~173 minecraft:stone
+setblock ~60 ~-30 ~173 minecraft:clay
+setblock ~45 ~-30 ~173 minecraft:clay
+setblock ~61 ~-30 ~173 minecraft:gravel
+fill ~52 ~-30 ~173 ~53 ~-30 ~173 minecraft:clay
+fill ~73 ~-30 ~173 ~74 ~-30 ~173 minecraft:gravel
+fill ~62 ~-30 ~173 ~64 ~-30 ~173 minecraft:stone
+setblock ~77 ~-30 ~173 minecraft:stone
+fill ~65 ~-30 ~173 ~68 ~-30 ~173 minecraft:gravel
+fill ~54 ~-30 ~173 ~56 ~-30 ~173 minecraft:stone
+setblock ~76 ~-30 ~173 minecraft:gravel
+fill ~46 ~-30 ~173 ~48 ~-30 ~173 minecraft:stone
+fill ~63 ~-30 ~174 ~65 ~-30 ~174 minecraft:stone
+fill ~66 ~-30 ~174 ~69 ~-30 ~174 minecraft:gravel
+fill ~54 ~-30 ~174 ~55 ~-30 ~174 minecraft:clay
+fill ~76 ~-30 ~174 ~77 ~-30 ~174 minecraft:stone
+setblock ~58 ~-30 ~174 minecraft:gravel
+setblock ~62 ~-30 ~174 minecraft:gravel
+setblock ~47 ~-30 ~174 minecraft:gravel
+fill ~74 ~-30 ~174 ~75 ~-30 ~174 minecraft:gravel
+fill ~56 ~-30 ~174 ~57 ~-30 ~174 minecraft:stone
+setblock ~60 ~-30 ~174 minecraft:gravel
+setblock ~45 ~-30 ~174 minecraft:gravel
+setblock ~46 ~-30 ~174 minecraft:stone
+fill ~70 ~-30 ~174 ~73 ~-30 ~174 minecraft:stone
+setblock ~59 ~-30 ~174 minecraft:clay
+fill ~48 ~-30 ~174 ~53 ~-30 ~174 minecraft:stone
+fill ~66 ~-30 ~175 ~67 ~-30 ~175 minecraft:gravel
+setblock ~48 ~-30 ~175 minecraft:stone
+setblock ~51 ~-30 ~175 minecraft:gravel
+fill ~71 ~-30 ~175 ~72 ~-30 ~175 minecraft:stone
+setblock ~55 ~-30 ~175 minecraft:gravel
+fill ~68 ~-30 ~175 ~69 ~-30 ~175 minecraft:stone
+setblock ~70 ~-30 ~175 minecraft:gravel
+setblock ~60 ~-30 ~175 minecraft:clay
+setblock ~77 ~-30 ~175 minecraft:stone
+fill ~74 ~-30 ~175 ~75 ~-30 ~175 minecraft:stone
+fill ~56 ~-30 ~175 ~59 ~-30 ~175 minecraft:stone
+setblock ~46 ~-30 ~175 minecraft:gravel
+fill ~64 ~-30 ~175 ~65 ~-30 ~175 minecraft:clay
+setblock ~76 ~-30 ~175 minecraft:gravel
+setblock ~63 ~-30 ~175 minecraft:stone
+setblock ~73 ~-30 ~175 minecraft:gravel
+fill ~52 ~-30 ~175 ~54 ~-30 ~175 minecraft:clay
+fill ~49 ~-30 ~175 ~50 ~-30 ~175 minecraft:clay
+fill ~62 ~-30 ~175 ~62 ~-30 ~176 minecraft:clay
+fill ~47 ~-30 ~175 ~47 ~-30 ~176 minecraft:clay
+setblock ~55 ~-30 ~176 minecraft:stone
+fill ~48 ~-30 ~176 ~50 ~-30 ~176 minecraft:stone
+setblock ~52 ~-30 ~176 minecraft:gravel
+setblock ~66 ~-30 ~176 minecraft:clay
+fill ~67 ~-30 ~176 ~68 ~-30 ~176 minecraft:stone
+fill ~73 ~-30 ~176 ~74 ~-30 ~176 minecraft:stone
+setblock ~58 ~-30 ~176 minecraft:stone
+fill ~56 ~-30 ~176 ~57 ~-30 ~176 minecraft:clay
+setblock ~64 ~-30 ~176 minecraft:clay
+fill ~59 ~-30 ~176 ~60 ~-30 ~176 minecraft:gravel
+fill ~70 ~-30 ~176 ~71 ~-30 ~176 minecraft:stone
+setblock ~77 ~-30 ~176 minecraft:gravel
+fill ~53 ~-30 ~176 ~54 ~-30 ~176 minecraft:clay
+setblock ~75 ~-30 ~176 minecraft:gravel
+setblock ~76 ~-30 ~176 minecraft:stone
+setblock ~51 ~-30 ~176 minecraft:clay
+setblock ~69 ~-30 ~176 minecraft:gravel
+setblock ~72 ~-30 ~176 minecraft:gravel
+setblock ~65 ~-30 ~176 minecraft:stone
+setblock ~63 ~-30 ~176 minecraft:gravel
+fill ~61 ~-30 ~174 ~61 ~-30 ~177 minecraft:stone
+setblock ~48 ~-30 ~177 minecraft:stone
+setblock ~56 ~-30 ~177 minecraft:gravel
+fill ~40 ~-30 ~177 ~42 ~-30 ~177 minecraft:moss_block
+fill ~40 ~-23 ~177 ~42 ~-23 ~177 minecraft:moss_block
+fill ~57 ~-30 ~177 ~59 ~-30 ~177 minecraft:stone
+setblock ~60 ~-30 ~177 minecraft:clay
+setblock ~68 ~-30 ~177 minecraft:clay
+setblock ~71 ~-30 ~177 minecraft:clay
+fill ~38 ~-30 ~177 ~39 ~-30 ~177 minecraft:deepslate
+setblock ~66 ~-30 ~177 minecraft:gravel
+fill ~72 ~-30 ~177 ~77 ~-30 ~177 minecraft:stone
+setblock ~67 ~-30 ~177 minecraft:stone
+setblock ~65 ~-30 ~177 minecraft:clay
+setblock ~64 ~-30 ~177 minecraft:gravel
+setblock ~69 ~-30 ~177 minecraft:stone
+setblock ~50 ~-30 ~177 minecraft:stone
+fill ~51 ~-30 ~177 ~53 ~-30 ~177 minecraft:clay
+setblock ~54 ~-30 ~177 minecraft:gravel
+fill ~49 ~-30 ~177 ~49 ~-30 ~178 minecraft:clay
+fill ~70 ~-30 ~177 ~70 ~-30 ~178 minecraft:gravel
+fill ~62 ~-30 ~177 ~62 ~-30 ~178 minecraft:gravel
+fill ~55 ~-30 ~177 ~55 ~-30 ~178 minecraft:clay
+fill ~73 ~-30 ~178 ~74 ~-30 ~178 minecraft:clay
+setblock ~52 ~-30 ~178 minecraft:stone
+setblock ~56 ~-30 ~178 minecraft:stone
+fill ~71 ~-30 ~178 ~72 ~-30 ~178 minecraft:stone
+fill ~64 ~-30 ~178 ~65 ~-30 ~178 minecraft:gravel
+setblock ~66 ~-30 ~178 minecraft:clay
+fill ~39 ~-30 ~178 ~42 ~-30 ~178 minecraft:moss_block
+fill ~39 ~-23 ~178 ~42 ~-23 ~178 minecraft:moss_block
+fill ~76 ~-30 ~178 ~77 ~-30 ~178 minecraft:stone
+fill ~58 ~-30 ~178 ~60 ~-30 ~178 minecraft:stone
+setblock ~75 ~-30 ~178 minecraft:gravel
+setblock ~54 ~-30 ~178 minecraft:stone
+setblock ~51 ~-30 ~178 minecraft:clay
+setblock ~50 ~-30 ~178 minecraft:gravel
+setblock ~38 ~-30 ~178 minecraft:deepslate
+setblock ~53 ~-30 ~178 minecraft:clay
+setblock ~61 ~-30 ~178 minecraft:clay
+fill ~63 ~-30 ~177 ~63 ~-30 ~179 minecraft:stone
+fill ~67 ~-30 ~178 ~68 ~-30 ~179 minecraft:stone
+fill ~69 ~-30 ~178 ~69 ~-30 ~179 minecraft:clay
+fill ~57 ~-30 ~178 ~57 ~-30 ~179 minecraft:clay
+fill ~58 ~-30 ~179 ~59 ~-30 ~179 minecraft:stone
+setblock ~70 ~-30 ~179 minecraft:stone
+setblock ~70 ~-18 ~179 minecraft:stone
+setblock ~62 ~-30 ~179 minecraft:clay
+fill ~75 ~-30 ~179 ~76 ~-30 ~179 minecraft:gravel
+setblock ~77 ~-30 ~179 minecraft:clay
+setblock ~53 ~-30 ~179 minecraft:gravel
+fill ~51 ~-30 ~179 ~52 ~-30 ~179 minecraft:clay
+setblock ~64 ~-30 ~179 minecraft:clay
+fill ~55 ~-30 ~179 ~56 ~-30 ~179 minecraft:stone
+setblock ~66 ~-30 ~179 minecraft:gravel
+setblock ~54 ~-30 ~179 minecraft:clay
+setblock ~50 ~-30 ~179 minecraft:stone
+setblock ~65 ~-30 ~179 minecraft:stone
+fill ~71 ~-30 ~179 ~74 ~-30 ~179 minecraft:clay
+fill ~60 ~-30 ~179 ~60 ~-30 ~180 minecraft:clay
+fill ~61 ~-30 ~179 ~61 ~-30 ~180 minecraft:gravel
+fill ~38 ~-30 ~179 ~41 ~-29 ~180 minecraft:moss_block
+setblock ~54 ~-30 ~180 minecraft:stone
+fill ~70 ~-30 ~180 ~72 ~-30 ~180 minecraft:clay
+fill ~73 ~-30 ~180 ~74 ~-30 ~180 minecraft:stone
+setblock ~67 ~-30 ~180 minecraft:clay
+setblock ~77 ~-30 ~180 minecraft:gravel
+setblock ~55 ~-30 ~180 minecraft:gravel
+fill ~62 ~-30 ~180 ~66 ~-30 ~180 minecraft:stone
+fill ~68 ~-30 ~180 ~69 ~-30 ~180 minecraft:stone
+setblock ~52 ~-30 ~180 minecraft:gravel
+fill ~56 ~-30 ~180 ~59 ~-30 ~180 minecraft:stone
+fill ~75 ~-30 ~180 ~76 ~-30 ~180 minecraft:clay
+setblock ~53 ~-30 ~180 minecraft:clay
+setblock ~77 ~-30 ~181 minecraft:stone
+fill ~61 ~-30 ~181 ~62 ~-30 ~181 minecraft:clay
+setblock ~76 ~-30 ~181 minecraft:clay
+fill ~63 ~-30 ~181 ~64 ~-30 ~181 minecraft:gravel
+setblock ~67 ~-30 ~181 minecraft:stone
+setblock ~65 ~-30 ~181 minecraft:stone
+setblock ~73 ~-30 ~181 minecraft:gravel
+fill ~74 ~-30 ~181 ~75 ~-30 ~181 minecraft:stone
+fill ~53 ~-30 ~181 ~60 ~-30 ~181 minecraft:stone
+setblock ~66 ~-30 ~181 minecraft:gravel
+fill ~57 ~-30 ~182 ~58 ~-30 ~182 minecraft:clay
+setblock ~54 ~-30 ~182 minecraft:clay
+fill ~75 ~-30 ~182 ~77 ~-30 ~182 minecraft:stone
+setblock ~56 ~-30 ~182 minecraft:stone
+setblock ~55 ~-30 ~182 minecraft:gravel
+setblock ~74 ~-30 ~182 minecraft:gravel
+setblock ~62 ~-30 ~182 minecraft:stone
+setblock ~59 ~-30 ~182 minecraft:stone
+fill ~63 ~-30 ~182 ~66 ~-30 ~182 minecraft:clay
+fill ~60 ~-30 ~182 ~61 ~-30 ~182 minecraft:clay
+fill ~58 ~-30 ~183 ~59 ~-30 ~183 minecraft:stone
+setblock ~75 ~-30 ~183 minecraft:stone
+setblock ~57 ~-30 ~183 minecraft:gravel
+setblock ~76 ~-30 ~183 minecraft:gravel
+setblock ~64 ~-30 ~183 minecraft:clay
+fill ~61 ~-30 ~183 ~63 ~-30 ~183 minecraft:stone
+setblock ~65 ~-30 ~183 minecraft:gravel
+fill ~55 ~-30 ~183 ~56 ~-30 ~183 minecraft:stone
+setblock ~77 ~-30 ~183 minecraft:clay
+fill ~60 ~-30 ~183 ~60 ~-30 ~184 minecraft:gravel
+setblock ~63 ~-30 ~184 minecraft:stone
+setblock ~64 ~-30 ~184 minecraft:gravel
+setblock ~58 ~-30 ~184 minecraft:gravel
+setblock ~59 ~-30 ~184 minecraft:stone
+fill ~75 ~-30 ~184 ~77 ~-30 ~184 minecraft:stone
+setblock ~62 ~-30 ~184 minecraft:gravel
+setblock ~57 ~-30 ~184 minecraft:clay
+setblock ~61 ~-30 ~184 minecraft:clay
+fill ~76 ~-30 ~185 ~77 ~-30 ~185 minecraft:stone
+setblock ~77 ~-30 ~186 minecraft:gravel
+setblock ~76 ~-30 ~186 minecraft:clay
+fill ~76 ~-30 ~187 ~77 ~-30 ~187 minecraft:clay
+fill ~77 ~-30 ~188 ~77 ~-30 ~189 minecraft:clay
+setblock ~52 ~-29 ~158 minecraft:mossy_cobblestone
+fill ~38 ~-29 ~158 ~41 ~-29 ~158 minecraft:moss_block
+fill ~38 ~-29 ~159 ~42 ~-29 ~159 minecraft:moss_block
+fill ~49 ~-29 ~163 ~51 ~-29 ~163 minecraft:mossy_cobblestone
+fill ~38 ~-29 ~160 ~43 ~-29 ~164 minecraft:moss_block
+fill ~44 ~-29 ~162 ~44 ~-29 ~164 minecraft:rooted_dirt
+fill ~38 ~-29 ~165 ~44 ~-29 ~166 minecraft:moss_block
+setblock ~44 ~-29 ~167 minecraft:rooted_dirt
+fill ~68 ~-29 ~168 ~70 ~-29 ~168 minecraft:mossy_cobblestone
+setblock ~50 ~-29 ~169 minecraft:mossy_cobblestone
+setblock ~49 ~-29 ~169 minecraft:andesite
+fill ~59 ~-29 ~169 ~60 ~-12 ~169 minecraft:stone
+setblock ~51 ~-29 ~169 minecraft:stone
+fill ~38 ~-29 ~167 ~43 ~-29 ~170 minecraft:moss_block
+fill ~58 ~-29 ~170 ~60 ~-12 ~170 minecraft:stone
+setblock ~52 ~-29 ~170 minecraft:mossy_cobblestone
+fill ~50 ~-29 ~170 ~51 ~-29 ~170 minecraft:andesite
+fill ~48 ~-29 ~170 ~49 ~-29 ~170 minecraft:stone
+setblock ~51 ~-29 ~171 minecraft:mossy_cobblestone
+setblock ~42 ~-29 ~171 minecraft:rooted_dirt
+setblock ~50 ~-29 ~171 minecraft:andesite
+setblock ~48 ~-29 ~171 minecraft:andesite
+fill ~59 ~-29 ~171 ~59 ~-13 ~171 minecraft:stone
+setblock ~49 ~-29 ~171 minecraft:mossy_cobblestone
+fill ~38 ~-29 ~171 ~41 ~-29 ~171 minecraft:moss_block
+fill ~52 ~-29 ~171 ~52 ~-29 ~172 minecraft:stone
+fill ~43 ~-29 ~172 ~43 ~-27 ~172 minecraft:deepslate
+fill ~48 ~-29 ~172 ~49 ~-29 ~172 minecraft:andesite
+setblock ~51 ~-29 ~172 minecraft:andesite
+fill ~38 ~-29 ~172 ~42 ~-29 ~172 minecraft:moss_block
+setblock ~50 ~-29 ~172 minecraft:stone
+fill ~64 ~-29 ~173 ~66 ~-29 ~173 minecraft:mossy_cobblestone
+setblock ~50 ~-29 ~173 minecraft:andesite
+fill ~49 ~-29 ~173 ~49 ~-28 ~173 minecraft:stone
+fill ~51 ~-29 ~173 ~51 ~-28 ~173 minecraft:stone
+fill ~70 ~-29 ~175 ~71 ~-29 ~175 minecraft:mossy_cobblestone
+fill ~59 ~-29 ~175 ~60 ~-29 ~175 minecraft:stone
+setblock ~58 ~-29 ~175 minecraft:andesite
+fill ~38 ~-29 ~173 ~43 ~-29 ~176 minecraft:moss_block
+fill ~72 ~-29 ~175 ~72 ~-29 ~176 minecraft:stone
+setblock ~60 ~-29 ~176 minecraft:stone
+setblock ~59 ~-29 ~176 minecraft:andesite
+setblock ~57 ~-29 ~176 minecraft:mossy_cobblestone
+fill ~70 ~-29 ~176 ~70 ~-29 ~177 minecraft:andesite
+fill ~58 ~-29 ~176 ~58 ~-29 ~177 minecraft:stone
+fill ~71 ~-29 ~176 ~71 ~-28 ~177 minecraft:mossy_cobblestone
+setblock ~72 ~-29 ~177 minecraft:andesite
+setblock ~60 ~-29 ~177 minecraft:andesite
+setblock ~59 ~-29 ~177 minecraft:mossy_cobblestone
+setblock ~77 ~-29 ~177 minecraft:mossy_cobblestone
+fill ~38 ~-29 ~177 ~42 ~-29 ~178 minecraft:moss_block
+setblock ~66 ~-29 ~178 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~66 ~-29 ~179 minecraft:barrel[facing=up,open=false]
+fill ~58 ~-29 ~180 ~58 ~-29 ~182 minecraft:mossy_cobblestone
+fill ~76 ~-29 ~182 ~77 ~-29 ~182 minecraft:mossy_cobblestone
+setblock ~40 ~-28 ~158 minecraft:rooted_dirt
+setblock ~52 ~-28 ~158 minecraft:mossy_cobblestone_slab
+setblock ~39 ~-28 ~158 minecraft:moss_block
+setblock ~41 ~-28 ~158 minecraft:moss_block
+setblock ~38 ~-28 ~158 minecraft:rooted_dirt
+fill ~41 ~-28 ~159 ~42 ~-28 ~160 minecraft:rooted_dirt
+fill ~38 ~-28 ~159 ~39 ~-28 ~160 minecraft:rooted_dirt
+fill ~40 ~-28 ~159 ~40 ~-28 ~160 minecraft:moss_block
+fill ~43 ~-28 ~160 ~43 ~-28 ~161 minecraft:moss_block
+fill ~39 ~-28 ~161 ~42 ~-28 ~161 minecraft:rooted_dirt
+setblock ~38 ~-28 ~161 minecraft:moss_block
+setblock ~40 ~-28 ~162 minecraft:rooted_dirt
+fill ~43 ~-28 ~162 ~45 ~-28 ~162 minecraft:stone
+fill ~41 ~-28 ~162 ~42 ~-28 ~162 minecraft:moss_block
+fill ~38 ~-28 ~162 ~39 ~-28 ~162 minecraft:moss_block
+setblock ~41 ~-28 ~163 minecraft:rooted_dirt
+fill ~38 ~-28 ~163 ~40 ~-28 ~163 minecraft:moss_block
+fill ~49 ~-28 ~163 ~51 ~-28 ~163 minecraft:mossy_cobblestone_slab
+fill ~42 ~-28 ~163 ~43 ~-28 ~163 minecraft:moss_block
+fill ~45 ~-28 ~163 ~45 ~-28 ~164 minecraft:moss_block
+fill ~44 ~-28 ~163 ~44 ~-28 ~164 minecraft:mossy_cobblestone
+setblock ~43 ~-28 ~164 minecraft:stone
+setblock ~40 ~-28 ~164 minecraft:rooted_dirt
+fill ~41 ~-28 ~164 ~42 ~-28 ~164 minecraft:moss_block
+fill ~38 ~-28 ~164 ~39 ~-28 ~164 minecraft:moss_block
+fill ~38 ~-28 ~165 ~39 ~-28 ~165 minecraft:rooted_dirt
+fill ~40 ~-28 ~165 ~43 ~-28 ~165 minecraft:moss_block
+setblock ~42 ~-28 ~166 minecraft:rooted_dirt
+setblock ~38 ~-28 ~166 minecraft:rooted_dirt
+fill ~39 ~-28 ~166 ~41 ~-28 ~166 minecraft:moss_block
+fill ~43 ~-28 ~166 ~43 ~-28 ~167 minecraft:moss_block
+fill ~41 ~-28 ~167 ~42 ~-28 ~167 minecraft:rooted_dirt
+fill ~38 ~-28 ~167 ~40 ~-28 ~167 minecraft:moss_block
+fill ~38 ~-28 ~168 ~39 ~-28 ~168 minecraft:rooted_dirt
+setblock ~41 ~-28 ~168 minecraft:rooted_dirt
+setblock ~42 ~-28 ~168 minecraft:moss_block
+setblock ~40 ~-28 ~168 minecraft:moss_block
+fill ~68 ~-28 ~168 ~70 ~-28 ~168 minecraft:mossy_cobblestone_slab
+fill ~39 ~-28 ~169 ~41 ~-28 ~169 minecraft:moss_block
+setblock ~42 ~-28 ~169 minecraft:rooted_dirt
+setblock ~49 ~-28 ~169 minecraft:stone
+setblock ~38 ~-28 ~169 minecraft:rooted_dirt
+fill ~51 ~-28 ~169 ~51 ~-28 ~170 minecraft:andesite
+setblock ~38 ~-28 ~170 minecraft:moss_block
+fill ~41 ~-28 ~170 ~42 ~-28 ~170 minecraft:moss_block
+setblock ~49 ~-28 ~170 minecraft:mossy_cobblestone
+fill ~39 ~-28 ~170 ~40 ~-28 ~170 minecraft:rooted_dirt
+setblock ~50 ~-28 ~170 minecraft:stone
+fill ~48 ~-28 ~170 ~48 ~-28 ~171 minecraft:andesite
+fill ~51 ~-28 ~171 ~52 ~-28 ~171 minecraft:stone
+fill ~40 ~-28 ~171 ~41 ~-28 ~171 minecraft:rooted_dirt
+fill ~38 ~-28 ~171 ~39 ~-28 ~171 minecraft:moss_block
+fill ~38 ~-16 ~171 ~39 ~-16 ~171 minecraft:moss_block
+setblock ~49 ~-28 ~171 minecraft:stone
+fill ~50 ~-28 ~171 ~50 ~-28 ~172 minecraft:andesite
+setblock ~51 ~-28 ~172 minecraft:mossy_cobblestone
+fill ~48 ~-28 ~172 ~49 ~-28 ~172 minecraft:mossy_cobblestone
+fill ~39 ~-28 ~172 ~42 ~-28 ~172 minecraft:moss_block
+setblock ~38 ~-28 ~172 minecraft:rooted_dirt
+fill ~64 ~-28 ~173 ~66 ~-28 ~173 minecraft:mossy_cobblestone_slab
+setblock ~38 ~-28 ~173 minecraft:moss_block
+fill ~39 ~-28 ~173 ~40 ~-28 ~173 minecraft:rooted_dirt
+setblock ~40 ~-28 ~174 minecraft:rooted_dirt
+fill ~38 ~-28 ~174 ~39 ~-28 ~174 minecraft:moss_block
+fill ~38 ~-28 ~175 ~40 ~-28 ~175 minecraft:rooted_dirt
+fill ~41 ~-28 ~173 ~43 ~-28 ~176 minecraft:moss_block
+setblock ~40 ~-28 ~176 minecraft:rooted_dirt
+fill ~38 ~-28 ~176 ~39 ~-28 ~176 minecraft:moss_block
+setblock ~58 ~-28 ~176 minecraft:andesite
+fill ~59 ~-28 ~176 ~60 ~-28 ~176 minecraft:mossy_cobblestone
+setblock ~77 ~-28 ~177 minecraft:mossy_cobblestone_slab
+setblock ~59 ~-28 ~177 minecraft:andesite
+setblock ~38 ~-28 ~177 minecraft:moss_block
+setblock ~39 ~-28 ~177 minecraft:rooted_dirt
+setblock ~38 ~-28 ~178 minecraft:rooted_dirt
+fill ~58 ~-28 ~180 ~58 ~-28 ~182 minecraft:mossy_cobblestone_slab
+fill ~76 ~-28 ~182 ~77 ~-28 ~182 minecraft:mossy_cobblestone_slab
+fill ~38 ~-27 ~159 ~39 ~-27 ~159 minecraft:mossy_cobblestone
+setblock ~39 ~-27 ~160 minecraft:azalea
+setblock ~42 ~-27 ~161 minecraft:flowering_azalea
+setblock ~44 ~-27 ~162 minecraft:stone
+setblock ~44 ~-27 ~163 minecraft:mossy_cobblestone
+setblock ~43 ~-27 ~163 minecraft:moss_block
+setblock ~44 ~-27 ~164 minecraft:moss_block
+setblock ~43 ~-27 ~164 minecraft:moss_carpet
+fill ~38 ~-27 ~163 ~38 ~-27 ~165 minecraft:mossy_cobblestone
+setblock ~39 ~-27 ~170 minecraft:flowering_azalea
+fill ~38 ~-27 ~169 ~38 ~-27 ~171 minecraft:mossy_cobblestone
+setblock ~39 ~-27 ~173 minecraft:moss_carpet
+setblock ~40 ~-27 ~175 minecraft:short_grass
+fill ~38 ~-26 ~159 ~39 ~-26 ~159 minecraft:mossy_cobblestone_slab
+fill ~38 ~-26 ~163 ~38 ~-26 ~165 minecraft:mossy_cobblestone_slab
+fill ~38 ~-26 ~169 ~38 ~-26 ~171 minecraft:mossy_cobblestone_slab
+fill ~43 ~-26 ~172 ~43 ~-24 ~172 minecraft:stone
+fill ~44 ~-26 ~173 ~44 ~-23 ~174 minecraft:stone
+fill ~44 ~-26 ~175 ~45 ~-23 ~175 minecraft:stone
+fill ~44 ~-26 ~176 ~46 ~-22 ~176 minecraft:stone
+fill ~43 ~-26 ~177 ~47 ~-22 ~177 minecraft:stone
+fill ~43 ~-26 ~178 ~48 ~-23 ~178 minecraft:stone
+fill ~42 ~-26 ~179 ~49 ~-25 ~179 minecraft:stone
+fill ~42 ~-26 ~180 ~51 ~-24 ~180 minecraft:stone
+fill ~68 ~-26 ~181 ~72 ~-22 ~181 minecraft:stone
+fill ~41 ~-26 ~181 ~52 ~-25 ~181 minecraft:stone
+fill ~67 ~-26 ~182 ~73 ~-22 ~182 minecraft:stone
+fill ~41 ~-26 ~182 ~53 ~-25 ~182 minecraft:stone
+fill ~66 ~-26 ~183 ~74 ~-22 ~183 minecraft:stone
+fill ~40 ~-26 ~183 ~54 ~-26 ~183 minecraft:stone
+fill ~40 ~-26 ~184 ~56 ~-24 ~184 minecraft:stone
+fill ~65 ~-26 ~184 ~74 ~-22 ~184 minecraft:stone
+fill ~63 ~-26 ~185 ~75 ~-25 ~185 minecraft:stone
+fill ~39 ~-26 ~185 ~60 ~-25 ~185 minecraft:stone
+fill ~38 ~-26 ~186 ~75 ~-24 ~187 minecraft:stone
+fill ~38 ~-26 ~188 ~76 ~-24 ~189 minecraft:stone
+fill ~38 ~-26 ~190 ~77 ~-22 ~202 minecraft:stone
+fill ~40 ~-25 ~183 ~55 ~-21 ~183 minecraft:stone
+fill ~42 ~-24 ~179 ~50 ~-23 ~179 minecraft:stone
+fill ~41 ~-24 ~181 ~53 ~-21 ~181 minecraft:stone
+fill ~41 ~-24 ~182 ~54 ~-21 ~182 minecraft:stone
+fill ~39 ~-24 ~185 ~75 ~-20 ~185 minecraft:stone
+fill ~43 ~-23 ~171 ~43 ~-22 ~172 minecraft:stone
+fill ~39 ~-23 ~179 ~41 ~-23 ~179 minecraft:moss_block
+fill ~42 ~-23 ~180 ~52 ~-21 ~180 minecraft:stone
+fill ~38 ~-23 ~180 ~41 ~-23 ~180 minecraft:moss_block
+setblock ~70 ~-23 ~180 minecraft:stone
+fill ~40 ~-23 ~184 ~57 ~-21 ~184 minecraft:stone
+fill ~38 ~-23 ~186 ~75 ~-22 ~186 minecraft:stone
+fill ~38 ~-23 ~187 ~76 ~-22 ~189 minecraft:stone
+setblock ~42 ~-22 ~172 minecraft:moss_block
+fill ~44 ~-22 ~173 ~44 ~-21 ~173 minecraft:stone
+fill ~42 ~-22 ~173 ~43 ~-22 ~173 minecraft:moss_block
+fill ~44 ~-22 ~174 ~45 ~-22 ~175 minecraft:stone
+fill ~41 ~-22 ~174 ~43 ~-22 ~175 minecraft:moss_block
+fill ~40 ~-22 ~176 ~43 ~-22 ~176 minecraft:moss_block
+fill ~39 ~-22 ~178 ~39 ~-20 ~178 minecraft:stone
+fill ~43 ~-22 ~178 ~49 ~-21 ~178 minecraft:stone
+fill ~42 ~-22 ~179 ~51 ~-21 ~179 minecraft:stone
+fill ~69 ~-22 ~180 ~71 ~-21 ~180 minecraft:stone
+fill ~38 ~-22 ~180 ~38 ~-21 ~180 minecraft:stone
+setblock ~77 ~-22 ~189 minecraft:glowstone
+setblock ~43 ~-21 ~171 minecraft:stone
+fill ~42 ~-21 ~172 ~44 ~-20 ~172 minecraft:stone
+fill ~41 ~-21 ~173 ~43 ~-21 ~173 minecraft:moss_block
+setblock ~41 ~-21 ~174 minecraft:stone
+fill ~44 ~-21 ~174 ~45 ~-21 ~174 minecraft:stone
+fill ~42 ~-21 ~174 ~43 ~-21 ~174 minecraft:moss_block
+fill ~44 ~-21 ~175 ~46 ~-20 ~175 minecraft:stone
+fill ~44 ~-21 ~176 ~47 ~-20 ~176 minecraft:stone
+fill ~40 ~-21 ~176 ~40 ~-20 ~176 minecraft:stone
+fill ~43 ~-21 ~177 ~48 ~-20 ~177 minecraft:stone
+fill ~38 ~-21 ~179 ~41 ~-21 ~179 minecraft:moss_block
+fill ~39 ~-21 ~180 ~41 ~-21 ~180 minecraft:moss_block
+fill ~67 ~-21 ~181 ~73 ~-19 ~181 minecraft:stone
+fill ~66 ~-21 ~182 ~74 ~-21 ~183 minecraft:stone
+fill ~64 ~-21 ~184 ~75 ~-20 ~184 minecraft:stone
+fill ~38 ~-21 ~186 ~76 ~-21 ~188 minecraft:stone
+fill ~38 ~-21 ~189 ~77 ~-21 ~202 minecraft:stone
+fill ~42 ~-20 ~170 ~43 ~-20 ~170 minecraft:moss_block
+fill ~42 ~-20 ~171 ~43 ~-20 ~171 minecraft:stone
+setblock ~41 ~-20 ~172 minecraft:moss_block
+fill ~41 ~-20 ~173 ~41 ~-19 ~174 minecraft:stone
+fill ~44 ~-20 ~173 ~45 ~-20 ~174 minecraft:stone
+fill ~40 ~-20 ~175 ~43 ~-20 ~175 minecraft:moss_block
+fill ~41 ~-20 ~176 ~43 ~-20 ~176 minecraft:moss_block
+fill ~39 ~-20 ~177 ~42 ~-20 ~177 minecraft:moss_block
+fill ~43 ~-20 ~178 ~50 ~-20 ~178 minecraft:stone
+fill ~40 ~-20 ~178 ~42 ~-20 ~178 minecraft:moss_block
+fill ~42 ~-20 ~179 ~52 ~-19 ~179 minecraft:stone
+fill ~38 ~-20 ~179 ~38 ~-1 ~180 minecraft:stone
+fill ~42 ~-20 ~180 ~53 ~-20 ~180 minecraft:stone
+fill ~68 ~-20 ~180 ~72 ~-19 ~180 minecraft:stone
+fill ~41 ~-20 ~181 ~54 ~-19 ~181 minecraft:stone
+fill ~66 ~-20 ~182 ~74 ~-19 ~182 minecraft:stone
+fill ~41 ~-20 ~182 ~55 ~-19 ~182 minecraft:stone
+fill ~40 ~-20 ~183 ~56 ~-19 ~183 minecraft:stone
+fill ~65 ~-20 ~183 ~74 ~-20 ~183 minecraft:stone
+fill ~40 ~-20 ~184 ~58 ~-20 ~184 minecraft:stone
+fill ~38 ~-20 ~186 ~76 ~-20 ~187 minecraft:stone
+fill ~38 ~-20 ~188 ~77 ~-20 ~202 minecraft:stone
+setblock ~41 ~-19 ~161 minecraft:cave_vines[berries=true,age=25]
+setblock ~42 ~-19 ~167 minecraft:moss_block
+setblock ~42 ~-19 ~168 minecraft:shroomlight
+fill ~42 ~-19 ~169 ~43 ~-19 ~169 minecraft:moss_block
+fill ~42 ~-19 ~170 ~43 ~-19 ~170 minecraft:stone
+setblock ~41 ~-19 ~171 minecraft:moss_block
+fill ~42 ~-19 ~171 ~44 ~-19 ~171 minecraft:stone
+fill ~41 ~-19 ~172 ~44 ~-19 ~172 minecraft:stone
+fill ~44 ~-19 ~173 ~45 ~-19 ~173 minecraft:stone
+fill ~40 ~-19 ~173 ~40 ~-19 ~174 minecraft:moss_block
+fill ~44 ~-19 ~174 ~46 ~-19 ~174 minecraft:stone
+fill ~44 ~-19 ~175 ~47 ~-18 ~175 minecraft:stone
+fill ~40 ~-19 ~175 ~40 ~-19 ~176 minecraft:stone
+fill ~44 ~-19 ~176 ~48 ~-18 ~176 minecraft:stone
+setblock ~39 ~-19 ~176 minecraft:moss_block
+fill ~43 ~-19 ~177 ~49 ~-19 ~177 minecraft:stone
+fill ~39 ~-19 ~177 ~39 ~-19 ~178 minecraft:stone
+setblock ~38 ~-19 ~178 minecraft:moss_block
+fill ~43 ~-19 ~178 ~51 ~-19 ~178 minecraft:stone
+fill ~42 ~-19 ~180 ~54 ~-18 ~180 minecraft:stone
+fill ~65 ~-19 ~183 ~75 ~-19 ~183 minecraft:stone
+fill ~63 ~-19 ~184 ~75 ~-19 ~184 minecraft:stone
+fill ~40 ~-19 ~184 ~59 ~-19 ~184 minecraft:stone
+fill ~39 ~-19 ~185 ~76 ~-17 ~185 minecraft:stone
+fill ~38 ~-19 ~186 ~76 ~-18 ~186 minecraft:stone
+fill ~38 ~-19 ~187 ~77 ~-18 ~202 minecraft:stone
+fill ~41 ~-18 ~161 ~41 ~-16 ~161 minecraft:cave_vines_plant[berries=true]
+setblock ~42 ~-18 ~166 minecraft:moss_block
+fill ~42 ~-18 ~167 ~42 ~-18 ~168 minecraft:stone
+setblock ~43 ~-18 ~168 minecraft:moss_block
+fill ~42 ~-18 ~169 ~43 ~-18 ~169 minecraft:stone
+fill ~41 ~-18 ~167 ~41 ~-18 ~170 minecraft:moss_block
+fill ~42 ~-18 ~170 ~44 ~-18 ~170 minecraft:stone
+fill ~41 ~-18 ~171 ~44 ~-18 ~171 minecraft:stone
+fill ~40 ~-18 ~171 ~40 ~-18 ~172 minecraft:moss_block
+fill ~41 ~-18 ~172 ~45 ~-18 ~172 minecraft:stone
+fill ~40 ~-18 ~173 ~41 ~-18 ~174 minecraft:stone
+fill ~44 ~-18 ~173 ~46 ~-18 ~174 minecraft:stone
+fill ~39 ~-18 ~174 ~39 ~-18 ~175 minecraft:moss_block
+setblock ~40 ~-18 ~175 minecraft:stone
+fill ~39 ~-18 ~176 ~40 ~-18 ~176 minecraft:stone
+fill ~38 ~-18 ~176 ~38 ~-18 ~177 minecraft:moss_block
+fill ~43 ~-18 ~177 ~50 ~-18 ~177 minecraft:stone
+setblock ~39 ~-18 ~177 minecraft:stone
+fill ~43 ~-18 ~178 ~52 ~-18 ~178 minecraft:stone
+fill ~38 ~-18 ~178 ~39 ~-18 ~178 minecraft:stone
+fill ~42 ~-18 ~179 ~53 ~-18 ~179 minecraft:stone
+fill ~67 ~-18 ~180 ~73 ~-17 ~180 minecraft:stone
+fill ~66 ~-18 ~181 ~74 ~-17 ~181 minecraft:stone
+fill ~41 ~-18 ~181 ~55 ~-18 ~182 minecraft:stone
+setblock ~56 ~-18 ~182 minecraft:glowstone
+fill ~65 ~-18 ~182 ~74 ~-18 ~182 minecraft:stone
+fill ~64 ~-18 ~183 ~75 ~-17 ~183 minecraft:stone
+fill ~40 ~-18 ~183 ~57 ~-18 ~183 minecraft:stone
+fill ~40 ~-18 ~184 ~60 ~-18 ~184 minecraft:stone
+fill ~62 ~-18 ~184 ~76 ~-18 ~184 minecraft:stone
+fill ~41 ~-17 ~163 ~41 ~-17 ~164 minecraft:moss_block
+fill ~41 ~-17 ~165 ~42 ~-17 ~165 minecraft:moss_block
+setblock ~41 ~-17 ~166 minecraft:moss_block
+setblock ~42 ~-17 ~166 minecraft:stone
+setblock ~43 ~-17 ~167 minecraft:moss_block
+fill ~41 ~-17 ~167 ~42 ~-17 ~167 minecraft:stone
+fill ~41 ~-17 ~168 ~43 ~-17 ~168 minecraft:stone
+fill ~40 ~-17 ~168 ~40 ~-17 ~170 minecraft:moss_block
+fill ~41 ~-17 ~169 ~44 ~-17 ~170 minecraft:stone
+fill ~40 ~-17 ~171 ~45 ~-17 ~171 minecraft:stone
+fill ~40 ~-17 ~172 ~46 ~-17 ~172 minecraft:stone
+fill ~39 ~-17 ~172 ~39 ~-17 ~173 minecraft:moss_block
+fill ~40 ~-17 ~173 ~41 ~-17 ~173 minecraft:stone
+fill ~44 ~-17 ~173 ~46 ~-17 ~173 minecraft:stone
+fill ~44 ~-17 ~174 ~47 ~-17 ~174 minecraft:stone
+fill ~39 ~-17 ~174 ~41 ~-17 ~174 minecraft:stone
+fill ~38 ~-17 ~174 ~38 ~-17 ~175 minecraft:moss_block
+fill ~39 ~-17 ~175 ~40 ~-17 ~175 minecraft:stone
+fill ~44 ~-17 ~175 ~48 ~-17 ~175 minecraft:stone
+fill ~38 ~-17 ~176 ~40 ~-17 ~176 minecraft:stone
+fill ~44 ~-17 ~176 ~49 ~-17 ~176 minecraft:stone
+fill ~43 ~-17 ~177 ~51 ~-17 ~177 minecraft:stone
+fill ~38 ~-17 ~177 ~39 ~-1 ~178 minecraft:stone
+fill ~43 ~-17 ~178 ~53 ~-17 ~178 minecraft:stone
+fill ~68 ~-17 ~179 ~71 ~-17 ~179 minecraft:stone
+fill ~42 ~-17 ~179 ~54 ~-17 ~179 minecraft:stone
+fill ~42 ~-17 ~180 ~55 ~-17 ~180 minecraft:stone
+fill ~41 ~-17 ~181 ~56 ~-17 ~181 minecraft:stone
+fill ~65 ~-17 ~182 ~75 ~-17 ~182 minecraft:stone
+fill ~41 ~-17 ~182 ~57 ~-17 ~182 minecraft:stone
+fill ~40 ~-17 ~183 ~58 ~-17 ~183 minecraft:stone
+fill ~40 ~-17 ~184 ~76 ~-16 ~184 minecraft:stone
+fill ~38 ~-17 ~186 ~77 ~-1 ~202 minecraft:stone
+fill ~40 ~-16 ~160 ~40 ~-16 ~161 minecraft:moss_block
+fill ~40 ~-16 ~162 ~41 ~-16 ~162 minecraft:moss_block
+fill ~42 ~-16 ~163 ~42 ~-16 ~164 minecraft:moss_block
+fill ~41 ~-16 ~163 ~41 ~-16 ~164 minecraft:stone
+fill ~40 ~-16 ~163 ~40 ~-16 ~165 minecraft:moss_block
+fill ~43 ~-16 ~165 ~43 ~-16 ~166 minecraft:moss_block
+fill ~41 ~-16 ~165 ~42 ~-16 ~166 minecraft:stone
+fill ~39 ~-16 ~166 ~40 ~-16 ~167 minecraft:moss_block
+setblock ~44 ~-16 ~167 minecraft:moss_block
+fill ~41 ~-16 ~167 ~43 ~-16 ~167 minecraft:stone
+fill ~40 ~-16 ~168 ~44 ~-16 ~168 minecraft:stone
+fill ~39 ~-16 ~168 ~39 ~-16 ~170 minecraft:moss_block
+fill ~40 ~-16 ~169 ~45 ~-16 ~170 minecraft:stone
+fill ~40 ~-16 ~171 ~46 ~-16 ~171 minecraft:stone
+fill ~39 ~-16 ~172 ~46 ~-16 ~172 minecraft:stone
+fill ~38 ~-16 ~172 ~38 ~-16 ~173 minecraft:moss_block
+fill ~44 ~-16 ~173 ~47 ~-16 ~173 minecraft:stone
+fill ~39 ~-16 ~173 ~41 ~-16 ~173 minecraft:stone
+fill ~38 ~-16 ~174 ~41 ~-16 ~174 minecraft:stone
+fill ~44 ~-16 ~174 ~48 ~-16 ~175 minecraft:stone
+setblock ~49 ~-16 ~175 minecraft:glowstone
+fill ~38 ~-16 ~175 ~40 ~-1 ~176 minecraft:stone
+fill ~44 ~-16 ~176 ~51 ~-16 ~176 minecraft:stone
+fill ~43 ~-16 ~177 ~53 ~-16 ~177 minecraft:stone
+fill ~43 ~-16 ~178 ~54 ~-16 ~178 minecraft:stone
+fill ~67 ~-16 ~179 ~72 ~-16 ~179 minecraft:stone
+fill ~42 ~-16 ~179 ~55 ~-16 ~179 minecraft:stone
+fill ~42 ~-16 ~180 ~56 ~-16 ~180 minecraft:stone
+fill ~66 ~-16 ~180 ~74 ~-16 ~180 minecraft:stone
+fill ~65 ~-16 ~181 ~75 ~-16 ~181 minecraft:stone
+fill ~41 ~-16 ~181 ~57 ~-16 ~182 minecraft:stone
+fill ~64 ~-16 ~182 ~75 ~-16 ~182 minecraft:stone
+fill ~63 ~-16 ~183 ~76 ~-16 ~183 minecraft:stone
+fill ~40 ~-16 ~183 ~59 ~-16 ~183 minecraft:stone
+fill ~39 ~-16 ~185 ~77 ~-1 ~185 minecraft:stone
+fill ~38 ~-15 ~158 ~39 ~-15 ~158 minecraft:moss_block
+fill ~38 ~-15 ~159 ~40 ~-15 ~159 minecraft:moss_block
+fill ~41 ~-15 ~160 ~41 ~-15 ~161 minecraft:moss_block
+fill ~40 ~-15 ~160 ~40 ~-15 ~161 minecraft:stone
+setblock ~42 ~-15 ~161 minecraft:shroomlight
+fill ~40 ~-15 ~162 ~41 ~-15 ~162 minecraft:stone
+setblock ~42 ~-15 ~162 minecraft:moss_block
+fill ~43 ~-15 ~163 ~43 ~-15 ~164 minecraft:moss_block
+fill ~40 ~-15 ~163 ~42 ~-15 ~164 minecraft:stone
+fill ~38 ~-15 ~160 ~39 ~-15 ~165 minecraft:moss_block
+fill ~40 ~-15 ~165 ~43 ~-15 ~165 minecraft:stone
+fill ~44 ~-15 ~165 ~44 ~-15 ~166 minecraft:moss_block
+fill ~39 ~-15 ~166 ~43 ~-15 ~166 minecraft:stone
+fill ~39 ~-15 ~167 ~45 ~-15 ~169 minecraft:stone
+fill ~38 ~-15 ~166 ~38 ~-15 ~170 minecraft:moss_block
+fill ~39 ~-15 ~170 ~46 ~-15 ~170 minecraft:stone
+fill ~38 ~-15 ~171 ~47 ~-15 ~172 minecraft:stone
+fill ~44 ~-15 ~173 ~48 ~-15 ~173 minecraft:stone
+fill ~38 ~-15 ~173 ~41 ~-1 ~174 minecraft:stone
+fill ~44 ~-15 ~174 ~49 ~-15 ~174 minecraft:stone
+fill ~44 ~-15 ~175 ~51 ~-15 ~175 minecraft:stone
+fill ~44 ~-15 ~176 ~54 ~-15 ~176 minecraft:stone
+fill ~43 ~-15 ~177 ~55 ~-15 ~177 minecraft:stone
+fill ~68 ~-15 ~178 ~71 ~-15 ~178 minecraft:stone
+fill ~43 ~-15 ~178 ~56 ~-15 ~178 minecraft:stone
+fill ~66 ~-15 ~179 ~73 ~-15 ~179 minecraft:stone
+fill ~42 ~-15 ~179 ~57 ~-15 ~180 minecraft:stone
+fill ~65 ~-15 ~180 ~74 ~-15 ~180 minecraft:stone
+fill ~64 ~-15 ~181 ~75 ~-15 ~181 minecraft:stone
+fill ~41 ~-15 ~181 ~58 ~-15 ~181 minecraft:stone
+fill ~41 ~-15 ~182 ~59 ~-15 ~182 minecraft:stone
+fill ~64 ~-15 ~182 ~76 ~-15 ~182 minecraft:stone
+setblock ~63 ~-15 ~182 minecraft:glowstone
+fill ~40 ~-15 ~183 ~77 ~-1 ~184 minecraft:stone
+fill ~40 ~-14 ~158 ~41 ~-14 ~158 minecraft:moss_block
+fill ~38 ~-14 ~158 ~39 ~-14 ~158 minecraft:stone
+setblock ~41 ~-14 ~159 minecraft:moss_block
+fill ~38 ~-14 ~159 ~40 ~-14 ~159 minecraft:stone
+setblock ~42 ~-14 ~160 minecraft:moss_block
+fill ~38 ~-14 ~160 ~41 ~-14 ~160 minecraft:stone
+fill ~43 ~-14 ~161 ~43 ~-14 ~162 minecraft:moss_block
+fill ~38 ~-14 ~161 ~42 ~-14 ~162 minecraft:stone
+fill ~44 ~-14 ~163 ~44 ~-14 ~164 minecraft:moss_block
+fill ~38 ~-14 ~163 ~43 ~-14 ~164 minecraft:stone
+fill ~38 ~-14 ~165 ~45 ~-14 ~166 minecraft:stone
+fill ~38 ~-14 ~167 ~46 ~-14 ~168 minecraft:stone
+fill ~38 ~-14 ~169 ~47 ~-14 ~170 minecraft:stone
+fill ~38 ~-14 ~171 ~48 ~-14 ~171 minecraft:stone
+fill ~38 ~-14 ~172 ~49 ~-14 ~172 minecraft:stone
+fill ~44 ~-14 ~173 ~50 ~-14 ~173 minecraft:stone
+fill ~44 ~-14 ~174 ~52 ~-14 ~174 minecraft:stone
+fill ~44 ~-14 ~175 ~55 ~-14 ~175 minecraft:stone
+setblock ~56 ~-14 ~175 minecraft:glowstone
+fill ~44 ~-14 ~176 ~57 ~-14 ~176 minecraft:stone
+fill ~43 ~-14 ~177 ~58 ~-14 ~178 minecraft:stone
+fill ~66 ~-14 ~178 ~72 ~-14 ~178 minecraft:stone
+fill ~42 ~-14 ~179 ~58 ~-14 ~179 minecraft:stone
+fill ~64 ~-14 ~179 ~74 ~-14 ~179 minecraft:stone
+fill ~64 ~-14 ~180 ~75 ~-14 ~180 minecraft:stone
+fill ~42 ~-14 ~180 ~59 ~-14 ~180 minecraft:stone
+fill ~41 ~-14 ~181 ~60 ~-14 ~181 minecraft:stone
+fill ~63 ~-14 ~181 ~76 ~-14 ~181 minecraft:stone
+fill ~41 ~-14 ~182 ~76 ~-14 ~182 minecraft:stone
+setblock ~77 ~-14 ~182 minecraft:glowstone
+fill ~38 ~-13 ~158 ~41 ~-13 ~159 minecraft:stone
+fill ~42 ~-13 ~158 ~43 ~-13 ~159 minecraft:moss_block
+fill ~43 ~-13 ~160 ~44 ~-13 ~160 minecraft:moss_block
+fill ~38 ~-13 ~160 ~42 ~-13 ~160 minecraft:stone
+fill ~44 ~-13 ~161 ~44 ~-13 ~162 minecraft:moss_block
+fill ~38 ~-13 ~161 ~43 ~-13 ~162 minecraft:stone
+setblock ~45 ~-13 ~162 minecraft:stone
+fill ~38 ~-13 ~163 ~45 ~-13 ~164 minecraft:stone
+fill ~38 ~-13 ~165 ~46 ~-13 ~166 minecraft:stone
+fill ~38 ~-13 ~167 ~47 ~-13 ~168 minecraft:stone
+fill ~38 ~-13 ~169 ~48 ~-13 ~169 minecraft:stone
+fill ~38 ~-13 ~170 ~49 ~-13 ~170 minecraft:stone
+fill ~38 ~-13 ~171 ~50 ~-13 ~171 minecraft:stone
+fill ~38 ~-13 ~172 ~51 ~-13 ~172 minecraft:stone
+fill ~44 ~-13 ~173 ~59 ~-13 ~173 minecraft:stone
+fill ~44 ~-13 ~174 ~60 ~-13 ~174 minecraft:stone
+fill ~44 ~-13 ~175 ~61 ~-13 ~176 minecraft:stone
+fill ~43 ~-13 ~177 ~62 ~-13 ~177 minecraft:stone
+fill ~64 ~-13 ~177 ~71 ~-13 ~177 minecraft:stone
+fill ~43 ~-13 ~178 ~74 ~-13 ~178 minecraft:stone
+fill ~42 ~-13 ~179 ~75 ~-13 ~179 minecraft:stone
+fill ~42 ~-13 ~180 ~76 ~-13 ~180 minecraft:stone
+fill ~41 ~-13 ~181 ~77 ~-1 ~182 minecraft:stone
+fill ~44 ~-12 ~158 ~44 ~-12 ~159 minecraft:moss_block
+fill ~45 ~-12 ~158 ~45 ~-12 ~159 minecraft:stone
+fill ~38 ~-12 ~158 ~43 ~-12 ~159 minecraft:stone
+fill ~38 ~-12 ~160 ~45 ~-12 ~160 minecraft:stone
+fill ~38 ~-12 ~161 ~46 ~-12 ~162 minecraft:stone
+fill ~38 ~-12 ~163 ~47 ~-12 ~164 minecraft:stone
+fill ~38 ~-12 ~165 ~48 ~-12 ~166 minecraft:stone
+fill ~38 ~-12 ~167 ~49 ~-12 ~167 minecraft:stone
+fill ~38 ~-12 ~168 ~48 ~-12 ~168 minecraft:stone
+setblock ~49 ~-12 ~168 minecraft:glowstone
+setblock ~50 ~-12 ~168 minecraft:stone
+fill ~38 ~-12 ~169 ~51 ~-12 ~169 minecraft:stone
+fill ~38 ~-12 ~170 ~53 ~-12 ~170 minecraft:stone
+fill ~38 ~-12 ~171 ~60 ~-12 ~171 minecraft:stone
+fill ~38 ~-12 ~172 ~61 ~-12 ~172 minecraft:stone
+fill ~44 ~-12 ~173 ~62 ~-12 ~173 minecraft:stone
+fill ~44 ~-12 ~174 ~63 ~-12 ~174 minecraft:stone
+fill ~64 ~-12 ~175 ~65 ~-12 ~175 minecraft:stone
+fill ~44 ~-12 ~175 ~62 ~-12 ~175 minecraft:stone
+setblock ~63 ~-12 ~175 minecraft:glowstone
+fill ~44 ~-12 ~176 ~70 ~-12 ~176 minecraft:stone
+fill ~43 ~-12 ~177 ~74 ~-12 ~177 minecraft:stone
+fill ~43 ~-12 ~178 ~76 ~-12 ~178 minecraft:stone
+fill ~42 ~-12 ~179 ~77 ~-1 ~180 minecraft:stone
+fill ~38 ~-11 ~158 ~48 ~-11 ~161 minecraft:stone
+fill ~38 ~-11 ~162 ~49 ~-11 ~163 minecraft:stone
+fill ~38 ~-11 ~164 ~50 ~-11 ~164 minecraft:stone
+fill ~38 ~-11 ~165 ~51 ~-11 ~165 minecraft:stone
+fill ~38 ~-11 ~166 ~52 ~-11 ~166 minecraft:stone
+fill ~38 ~-11 ~167 ~54 ~-11 ~167 minecraft:stone
+setblock ~56 ~-11 ~168 minecraft:glowstone
+fill ~38 ~-11 ~168 ~55 ~-11 ~168 minecraft:stone
+fill ~38 ~-11 ~169 ~60 ~-11 ~169 minecraft:stone
+fill ~38 ~-11 ~170 ~62 ~-11 ~170 minecraft:stone
+fill ~38 ~-11 ~171 ~63 ~-11 ~171 minecraft:stone
+fill ~38 ~-11 ~172 ~64 ~-11 ~172 minecraft:stone
+fill ~44 ~-11 ~173 ~65 ~-11 ~173 minecraft:stone
+fill ~44 ~-11 ~174 ~67 ~-11 ~174 minecraft:stone
+setblock ~70 ~-11 ~175 minecraft:glowstone
+setblock ~71 ~-11 ~175 minecraft:stone
+fill ~44 ~-11 ~175 ~69 ~-11 ~175 minecraft:stone
+fill ~44 ~-11 ~176 ~76 ~-11 ~176 minecraft:stone
+fill ~43 ~-11 ~177 ~77 ~-1 ~178 minecraft:stone
+fill ~38 ~-10 ~158 ~52 ~-10 ~158 minecraft:stone
+fill ~38 ~-10 ~159 ~53 ~-10 ~160 minecraft:stone
+fill ~38 ~-10 ~161 ~48 ~-10 ~161 minecraft:stone
+fill ~50 ~-10 ~161 ~53 ~-10 ~161 minecraft:stone
+setblock ~49 ~-10 ~161 minecraft:glowstone
+fill ~38 ~-10 ~162 ~54 ~-10 ~163 minecraft:stone
+fill ~38 ~-10 ~164 ~56 ~-10 ~164 minecraft:stone
+fill ~38 ~-10 ~165 ~57 ~-10 ~165 minecraft:stone
+fill ~38 ~-10 ~166 ~59 ~-10 ~166 minecraft:stone
+fill ~38 ~-10 ~167 ~62 ~-10 ~168 minecraft:stone
+fill ~64 ~-10 ~168 ~65 ~-10 ~168 minecraft:stone
+setblock ~63 ~-10 ~168 minecraft:glowstone
+fill ~38 ~-10 ~169 ~66 ~-10 ~170 minecraft:stone
+fill ~38 ~-10 ~171 ~67 ~-10 ~171 minecraft:stone
+fill ~38 ~-10 ~172 ~68 ~-10 ~172 minecraft:stone
+fill ~75 ~-10 ~173 ~77 ~-10 ~173 minecraft:stone
+fill ~44 ~-10 ~173 ~71 ~-10 ~173 minecraft:stone
+fill ~44 ~-10 ~174 ~77 ~-10 ~174 minecraft:stone
+fill ~44 ~-10 ~175 ~76 ~-10 ~175 minecraft:stone
+setblock ~77 ~-10 ~175 minecraft:glowstone
+fill ~44 ~-10 ~176 ~77 ~-10 ~176 minecraft:stone
+fill ~67 ~-9 ~158 ~69 ~-9 ~158 minecraft:stone
+fill ~38 ~-9 ~158 ~53 ~-9 ~159 minecraft:stone
+fill ~64 ~-9 ~159 ~71 ~-9 ~159 minecraft:stone
+fill ~38 ~-9 ~160 ~54 ~-9 ~160 minecraft:stone
+fill ~61 ~-9 ~160 ~73 ~-9 ~160 minecraft:stone
+fill ~38 ~-9 ~161 ~55 ~-9 ~161 minecraft:stone
+setblock ~70 ~-9 ~161 minecraft:glowstone
+fill ~64 ~-9 ~161 ~69 ~-9 ~161 minecraft:stone
+fill ~71 ~-9 ~161 ~74 ~-9 ~161 minecraft:stone
+setblock ~56 ~-9 ~161 minecraft:glowstone
+setblock ~63 ~-9 ~161 minecraft:glowstone
+fill ~57 ~-9 ~161 ~62 ~-9 ~161 minecraft:stone
+fill ~38 ~-9 ~162 ~75 ~-9 ~162 minecraft:stone
+fill ~38 ~-9 ~163 ~77 ~-9 ~167 minecraft:stone
+setblock ~70 ~-9 ~168 minecraft:glowstone
+fill ~71 ~-9 ~168 ~76 ~-9 ~168 minecraft:stone
+setblock ~77 ~-9 ~168 minecraft:glowstone
+fill ~38 ~-9 ~168 ~69 ~-9 ~168 minecraft:stone
+fill ~38 ~-9 ~169 ~77 ~-9 ~172 minecraft:stone
+fill ~44 ~-9 ~173 ~77 ~-1 ~176 minecraft:stone
+fill ~38 ~-8 ~158 ~77 ~-8 ~160 minecraft:stone
+fill ~38 ~-8 ~161 ~76 ~-8 ~161 minecraft:stone
+setblock ~77 ~-8 ~161 minecraft:glowstone
+fill ~38 ~-8 ~162 ~77 ~-8 ~172 minecraft:stone
+fill ~38 ~-7 ~158 ~77 ~-1 ~172 minecraft:stone
+fill ~38 ~0 ~158 ~77 ~0 ~202 minecraft:barrier
+fill ~64 ~-32 ~158 ~77 ~-32 ~158 minecraft:water
+fill ~66 ~-32 ~159 ~77 ~-32 ~159 minecraft:water
+fill ~67 ~-32 ~160 ~77 ~-32 ~160 minecraft:water
+fill ~69 ~-32 ~161 ~77 ~-32 ~161 minecraft:water
+fill ~71 ~-32 ~162 ~77 ~-32 ~162 minecraft:water
+fill ~73 ~-32 ~163 ~77 ~-32 ~163 minecraft:water
+fill ~75 ~-32 ~164 ~77 ~-32 ~164 minecraft:water
+fill ~57 ~-31 ~158 ~77 ~-31 ~158 minecraft:water
+fill ~58 ~-31 ~159 ~77 ~-31 ~159 minecraft:water
+fill ~60 ~-31 ~160 ~77 ~-31 ~160 minecraft:water
+fill ~61 ~-31 ~161 ~77 ~-31 ~161 minecraft:water
+fill ~63 ~-31 ~162 ~77 ~-31 ~162 minecraft:water
+fill ~64 ~-31 ~163 ~77 ~-31 ~163 minecraft:water
+fill ~66 ~-31 ~164 ~77 ~-31 ~164 minecraft:water
+fill ~68 ~-31 ~165 ~77 ~-31 ~165 minecraft:water
+fill ~70 ~-31 ~166 ~77 ~-31 ~166 minecraft:water
+fill ~72 ~-31 ~167 ~77 ~-31 ~167 minecraft:water
+fill ~75 ~-31 ~168 ~77 ~-31 ~168 minecraft:water

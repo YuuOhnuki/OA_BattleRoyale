@@ -1,17 +1,24 @@
+# 生成: scripts/build_map_end.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:maps/end/tiles/place/6
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~40 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=80,dz=39]
-execute positioned ~40 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=80,dz=39]
-execute positioned ~40 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
-execute positioned ~40 ~-40 ~-200 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
-execute positioned ~40 ~-40 ~-200 run kill @e[type=minecraft:end_crystal,tag=oa.mdeco,dx=39,dy=80,dz=39]
+execute positioned ~38 ~-36 ~-202 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=80,dz=39]
+execute positioned ~38 ~-36 ~-202 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=80,dz=39]
 scoreboard players set #stage oa.map2 2
+scoreboard players set #expectedc oa.map2 1
+scoreboard players set #expectedo oa.map2 2
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
-scoreboard players set #expectedc oa.map2 0
-scoreboard players set #expectedo oa.map2 0
-execute unless score #localc oa.map2 = #expectedc oa.map2 run return run function oa:map/internal/job/failed
-execute unless score #localo oa.map2 = #expectedo oa.map2 run return run function oa:map/internal/job/failed
+execute positioned ~47 ~3 ~-179 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~47 ~3 ~-180 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~47 ~2 ~-174 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
+execute if score #mode oa.map2 matches 0 positioned ~47 ~2 ~-174 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
+execute positioned ~38 ~-36 ~-202 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
+execute positioned ~38 ~-36 ~-202 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
+execute positioned ~38 ~-36 ~-202 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=39,dy=80,dz=39]
+execute positioned ~59 ~-29 ~-200 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["oa.gim","oa.gim_up","oa.gim_up_36"]}
+execute positioned ~65 ~-20 ~-173 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["oa.gim","oa.gim_warp"]}
+execute unless score #localc oa.map2 matches 1 run return run function oa:map/internal/job/failed
+execute unless score #localo oa.map2 matches 2 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2
 scoreboard players operation #ores oa.map2 += #localo oa.map2
 function oa:maps/end/tiles/release/6

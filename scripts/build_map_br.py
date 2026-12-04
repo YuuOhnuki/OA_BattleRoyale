@@ -1,987 +1,989 @@
 #!/usr/bin/env python3
-"""OA Battle Royale 1.9.305: 地上（oa:br）を 400×400 で作り直す。
+"""OA Battle Royale 1.9.306: 地上マップ「Green Valley（自然と都市の融合）」（oa:br）。
 使い方: py -3 scripts/build_map_br.py <repo root> [--png 真上.png] [--seed N]
 
-世界観：王都アルデンとその周辺。中央の城塞を囲んで、城下町・雪山と廃鉱山・風車の丘・鏡湖・大渓谷・古森・灰の村・水道橋。
-- 近距離（町・城・坑道）、中距離（村・森）、遠距離（湖・渓谷・丘）の場所を分けて置く。
-- 中央の城塞は上位チェストが多いが四方から攻められる（門4つ＋地下水路2本）。
-- 見張り台・塔の上はだれでもはしごで上がれる。平らで登れない高所は作らない。
-- 生成後に mapkit.validate でチェスト・開始地点の到達性を検査する。
-区画の枠（preload/wait/release と削除）もここで書き直す（ほかのマップはこの枠を写す）。
+地域（中心 0,0、x=東、z=南）：
+- 中央市街地（-70〜70, -60〜62）：碁盤の目の街路、高層オフィス・ショッピングモール（地下駐車場）・ホテル・飲食店・コンビニ・中央広場
+- 鉄道と駅（z=-92 の東西の線路）：駅舎・ホーム・跨線橋、川を渡る鉄橋、東の山を抜けるトンネル
+- ダムと貯水池（北東の山あい）：堤体の上を歩ける、管理塔の階段、放水路から川が始まる
+- 川（北東から南西へ）：道路橋・鉄橋、川辺の公園と下水道の出口
+- 工業地区（東、川の東岸）：倉庫・コンテナ置き場・工場と煙突・工事現場とクレーン
+- 農村（西）：畑・納屋・風車・サイロ・温室・農家
+- 住宅街と学校（南西）、東の住宅街（南東）：形・色・屋根の違う家、庭と柵、公園、給水塔、ガソリンスタンド
+- 森林公園（北西）：林・キャンプ場・丸太小屋・展望台／採石場（北）／山の展望台（北東の峰）
+中央に城や城壁は置かない。主要な建物はすべて中に入れる。
 """
-import sys, os, math, json
+import sys, os, math, json, time
 import numpy as np
-from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mapkit as mk
-from mapkit import Canvas, HALF, N, OFF
-from buildkit import Builder, M
-from mapkit import passable
+import citykit as ck
+import mapbase as mb
+from mapkit import Canvas, HALF, N, OFF, passable, PLAY_HALF
+from citykit import Kit, Frame, Pal, building, M
+from mapbase import X, Z, smooth, blob, poly_dist, flatten, Ground, level_site, road
 
+T0 = time.time()
 ROOT = sys.argv[1]
 def arg(name, d=None): return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else d
 SEED = int(arg('--seed', 20261205)); PNG = arg('--png')
 HEAD = '# 生成: scripts/build_map_br.py（直接編集しない）'
 rng = np.random.default_rng(SEED)
-Y0, TOP = -24, 48
-WL = -1   # 水面
+Y0, TOP = -24, 60
+WL = 0
 cv = Canvas(Y0, TOP)
-
-# ====================================================================== 地形の高さ
-def smooth(scale, seed):
-    r = np.random.default_rng(seed); k = N // scale + 3; a = r.random((k, k))
-    xs = np.linspace(0, k - 3, N); i = xs.astype(int); f = xs - i
-    f = f * f * (3 - 2 * f)
-    return (a[i][:, i] * (1 - f)[:, None] * (1 - f)[None, :] + a[i + 1][:, i] * f[:, None] * (1 - f)[None, :]
-            + a[i][:, i + 1] * (1 - f)[:, None] * f[None, :] + a[i + 1][:, i + 1] * f[:, None] * f[None, :])
-X, Z = np.meshgrid(np.arange(-OFF, OFF + 1), np.arange(-OFF, OFF + 1), indexing='ij')
-R = np.hypot(X, Z)
-n1 = smooth(70, SEED + 1) * 2 - 1; n2 = smooth(28, SEED + 2) * 2 - 1; n3 = smooth(14, SEED + 3); n4 = smooth(40, SEED + 4)
-Hf = 2.2 * n1 + 1.2 * n2
-def blob(cx, cz, rad, amp, power=1.5):
-    d = np.hypot(X - cx, Z - cz)
-    return amp * np.clip(1 - d / rad, 0, 1) ** power
-# 雪山（北東）：主峰と尾根
-MTN = blob(140, -140, 80, 34, 1.4) * (0.8 + 0.4 * n3) + blob(170, -90, 40, 16) + blob(95, -170, 38, 14) + blob(175, -175, 40, 12)
-Hf += MTN
-# 南西の丘（古森）と南の丘
-Hf += blob(-160, 160, 55, 9) + blob(-60, 100, 35, 3) + blob(160, 175, 30, 6)
-# 外周の尾根（会場の端を自然な崖で囲む）
-E = np.maximum(np.abs(X), np.abs(Z))
-Hf += np.clip(E - 184, 0, None) * 1.5 * (0.8 + 0.4 * n3)
-def flatten(cx, cz, rad, y, blend=14):
-    global Hf
-    d = np.hypot(X - cx, Z - cz)
-    w = np.clip((d - rad) / blend, 0, 1)
-    Hf = Hf * w + y * (1 - w)
-# POI の土台
-flatten(0, 0, 50, 6, 18)            # 城塞の丘
-flatten(-122, -112, 48, 1, 14)      # 城下町
-flatten(148, 22, 42, 1, 16)         # 風車の丘
-flatten(-158, -4, 30, 0, 12)        # 灰の村
-flatten(96, -98, 10, 4, 10)         # 廃鉱山の入口
-flatten(0, -125, 6, 0, 8)
-Hf = np.where(np.hypot(X, Z) < 50, 6, Hf)
-WATER = np.zeros((N, N), bool)
-# 鏡湖（南東）
-LX, LZ, LR = 112, 128, 44
-dl = np.hypot(X - LX, Z - LZ) / (LR * (0.9 + 0.2 * n4))
-lake = dl < 1
-Hf = np.where(lake, np.minimum(Hf, -1.5 - 6 * np.sqrt(np.clip(1 - dl, 0, 1))), Hf)
-shore = (dl >= 1) & (dl < 1.25)
-Hf = np.where(shore, np.minimum(Hf, 0 + (dl - 1) * 4), Hf)
-# 湖の中の島
-isl = np.hypot(X - (LX + 6), Z - (LZ - 4)) < 9
-Hf = np.where(isl, 1, Hf)
-WATER |= lake & ~isl
-def seg_dist(px, pz, ax, az, bx, bz):
-    vx, vz = bx - ax, bz - az; L2 = vx * vx + vz * vz
-    t = np.clip(((px - ax) * vx + (pz - az) * vz) / L2, 0, 1)
-    return np.hypot(px - (ax + vx * t), pz - (az + vz * t))
-def poly_dist(pts):
-    d = np.full((N, N), 1e9)
-    for (a, b) in zip(pts, pts[1:]): d = np.minimum(d, seg_dist(X, Z, a[0], a[1], b[0], b[1]))
-    return d
-# 川（雪山のふもと → 湖）
-RIVER = [(98, -150), (88, -110), (82, -60), (78, -10), (74, 35), (84, 80), (100, 104)]
-dr = poly_dist(RIVER) + 1.2 * n2
-riv = dr < 3.6
-Hf = np.where(riv, np.minimum(Hf, -4), np.where(dr < 7, np.minimum(Hf, -1 + (dr - 3.6) * 0.9), Hf))
-WATER |= riv
-# 大渓谷（南）
-CANYON = [(-88, 178), (-50, 160), (-10, 148), (30, 156), (62, 176)]
-dc = poly_dist(CANYON) + 1.5 * n2
-can = dc < 9
-canf = np.clip((9 - dc) / 5, 0, 1)
-Hf = np.where(can, np.minimum(Hf, Hf - 16 * canf), Hf)
-Hf = np.where(dc < 4.5, -14, Hf)
-H = np.round(Hf).astype(int)
-H = np.clip(H, Y0 + 4, TOP - 12)
-CANYON_MASK = can
-
-# ====================================================================== 地形をボクセルへ
-SNOWLINE = 20
-top = np.full((N, N), cv.P('minecraft:grass_block'), np.uint16)
-sub = np.full((N, N), cv.P('minecraft:dirt'), np.uint16)
-stone = cv.P('minecraft:stone')
-rn = rng.random((N, N))
-mtn_mask = MTN > 6
-top = np.where(mtn_mask & (H >= 10), np.where(rn < 0.7, cv.P('minecraft:stone'), cv.P('minecraft:andesite')), top)
-top = np.where(mtn_mask & (H >= SNOWLINE), cv.P('minecraft:snow_block'), top)
-sub = np.where(mtn_mask & (H >= 10), stone, sub)
-top = np.where((E > 186) & (H > 6), np.where(rn < 0.5, cv.P('minecraft:stone'), cv.P('minecraft:mossy_cobblestone')), top)
-sub = np.where((E > 186), stone, sub)
-top = np.where(WATER | (shore & (H <= 1)), np.where(rn < 0.7, cv.P('minecraft:sand'), cv.P('minecraft:gravel')), top)
-top = np.where(riv, cv.P('minecraft:gravel'), top)
-forest = np.hypot(X + 135, Z - 115) < 62
-top = np.where(forest & (rn < 0.35), cv.P('minecraft:podzol'), np.where(forest & (rn < 0.45), cv.P('minecraft:coarse_dirt'), top))
-top = np.where(forest & (rn > 0.93), cv.P('minecraft:moss_block'), top)
-# 渓谷の壁は地層
-band_ids = [cv.P(f'minecraft:{b}') for b in ('stone', 'andesite', 'tuff', 'stone', 'granite', 'stone', 'calcite', 'deepslate')]
-for iy in range(cv.ny):
-    y = iy + Y0
-    col = np.where(y <= H - 4, stone, np.where(y <= H - 1, sub, np.where(y == H, top, 0))).astype(np.uint16)
-    if y <= -6: col = np.where((col == stone), cv.P('minecraft:deepslate') if y <= -12 else stone, col)
-    cmask = CANYON_MASK & (y <= H) & (y > H - 4) & (y < 4)
-    col = np.where(CANYON_MASK & (y <= H) & (y >= H - 1), np.where(H <= -12, cv.P('minecraft:gravel'), col), col)
-    col = np.where(WATER & (y > H) & (y <= WL), cv.P('minecraft:water'), col)
-    cv.g[:, :, iy] = col
-# 渓谷の壁面（露出した所）に地層の色
-for x in range(-HALF, HALF + 1):
-    for z in range(-HALF, HALF + 1):
-        if not CANYON_MASK[x + OFF, z + OFF]: continue
-        h = H[x + OFF, z + OFF]
-        for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            u, v = x + dx, z + dz
-            if not cv.inb(u, v): continue
-            hn = H[u + OFF, v + OFF]
-            for y in range(h + 1, hn - 1):
-                cv.put(u, y, v, cv.pal[band_ids[(y // 2 + 40) % len(band_ids)]])
-
-B = Builder(cv, H, rng)
+kit = Kit(cv, rng, 'br')
 PLACES = []
-def place(x, z, name): PLACES.append((x, z, name))
+def place(x, z, name, size='small'):
+    PLACES.append((x, z, name)); kit.poi(x, z, name, size)
 
-# ====================================================================== 中央：アルデン城塞
-place(0, 0, 'アルデン城')
-GY = 6
-W_ = 36
-S1, S2 = 'minecraft:stone_bricks', 'minecraft:polished_andesite'
-def wmat(x, y, z):
-    v = (x * 7 + y * 13 + z * 5) % 11
-    return 'minecraft:mossy_stone_bricks' if v == 0 else 'minecraft:cracked_stone_bricks' if v == 1 else S1
-# 中庭（石畳と十字の大通り）
-for x in range(-W_ + 1, W_):
-    for z in range(-W_ + 1, W_):
-        b = 'minecraft:stone_bricks' if (x * 3 + z) % 7 else 'minecraft:andesite'
-        if abs(x) <= 2 or abs(z) <= 2: b = 'minecraft:polished_andesite' if (x + z) % 2 else 'minecraft:smooth_stone'
-        cv.put(x, GY, z, b)
-cv.box(-W_, GY + 1, -W_, W_, GY + 30, W_, 'minecraft:air')
-# 城壁（厚さ3、高さ9、上に通路と胸壁）
-for x in range(-W_, W_ + 1):
-    for z in range(-W_, W_ + 1):
-        e = max(abs(x), abs(z))
-        if e < W_ - 2: continue
-        cv.box(x, GY - 3, z, x, GY, z, S1)
-        for y in range(GY + 1, GY + 9): cv.put(x, y, z, wmat(x, y, z) if y != GY + 8 else 'minecraft:polished_andesite')
-        if e == W_:
-            cv.put(x, GY + 9, z, S1)
-            if (x + z) % 2 == 0: cv.put(x, GY + 10, z, 'minecraft:stone_brick_wall')
-        if e == W_ - 2: cv.put(x, GY + 9, z, 'minecraft:stone_brick_wall') if (x + z) % 4 == 0 else None
-# 門（4方向。幅5・高さ6、門楼）
-for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-    for k in range(0, 3):
-        for s in range(-2, 3):
-            px, pz = (dx * (W_ - k), s) if dx else (s, dz * (W_ - k))
-            cv.box(px, GY + 1, pz, px, GY + 6, pz, 'minecraft:air')
-            cv.put(px, GY, pz, 'minecraft:polished_andesite')
-    # 門のアーチ
-    for s in (-2, 2):
-        px, pz = (dx * W_, s) if dx else (s, dz * W_)
-        cv.put(px, GY + 6, pz, 'minecraft:stone_brick_stairs[facing=' + ('south' if s < 0 else 'north') + ',half=top]' if dx else 'minecraft:stone_brick_stairs[facing=' + ('east' if s < 0 else 'west') + ',half=top]')
-    # 門楼の小塔（はしごで城壁の上へ）
-    for sgn in (-1, 1):
-        tx, tz = (dx * (W_ - 1), sgn * 5) if dx else (sgn * 5, dz * (W_ - 1))
-        B.round_tower(tx, tz, 2, 13, y=GY, top='crenel', door={(1, 0): 'w', (-1, 0): 'e', (0, 1): 'n', (0, -1): 's'}[(dx, dz)], chest_top=sgn == 1)
-    # 旗
-    bx, bz = (dx * (W_ + 1), 0) if dx else (0, dz * (W_ + 1))
-    cv.box(bx, GY + 7, bz, bx, GY + 9, bz, 'minecraft:red_wool') if False else None
-# 城壁の上へ上がる階段（内側の4か所）
-for (sx_, sz_, ddx, ddz) in ((-20, -W_ + 3, 1, 0), (20, W_ - 3, -1, 0), (-W_ + 3, 20, 0, -1), (W_ - 3, -20, 0, 1)):
-    for i in range(9):
-        x, z = sx_ + ddx * i, sz_ + ddz * i
-        for w in (0, 1):
-            ox, oz = (0, w * (1 if sz_ < 0 else -1)) if ddz == 0 else (w * (1 if sx_ < 0 else -1), 0)
-            if i < 8: cv.box(x + ox, GY + 1, z + oz, x + ox, GY + 1 + i, z + oz, S1)
-# 角の大塔（円錐屋根、中に3階）
-for (sx_, sz_) in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
-    B.round_tower(sx_ * W_, sz_ * W_, 6, 20, y=GY, top='cone', roof='deepslate_tile', door='s' if sz_ < 0 else 'n', chest_top=True, floors_every=5)
-    # 中庭から塔へ入る口
-    for t in range(2, 9):
-        for (ox, oz) in ((0, 0), (sx_, 0), (0, sz_)):
-            px, pz = sx_ * (W_ - t) + ox, sz_ * (W_ - t) + oz
-            cv.box(px, GY + 1, pz, px, GY + 3, pz, 'minecraft:air'); cv.put(px, GY, pz, S1)
-    # 城壁の通路から塔の2階へ
-    for (ox, oz) in ((-sx_ * 6, 0), (0, -sz_ * 6)):
-        px, pz = sx_ * W_ + ox, sz_ * W_ + oz
-        cv.box(px, GY + 9, pz, px, GY + 10, pz, 'minecraft:air')
-# 天守（24×24、3階建て、四方に入口、中央に吹き抜けの階段）
-K = 12
-for x in range(-K, K + 1):
-    for z in range(-K, K + 1):
-        e = max(abs(x), abs(z))
-        cv.put(x, GY, z, 'minecraft:polished_deepslate' if e == K else ('minecraft:red_carpet' if False else ('minecraft:dark_oak_planks' if (x + z) % 2 else 'minecraft:spruce_planks')))
-        if e == K:
-            for y in range(GY + 1, GY + 16):
-                cv.put(x, y, z, 'minecraft:polished_deepslate' if (abs(x) == K and abs(z) == K) else ('minecraft:deepslate_bricks' if y % 5 == 1 else wmat(x, y, z)))
-for f in (1, 2):
-    fy = GY + 5 * f
-    cv.box(-K + 1, fy, -K + 1, K - 1, fy, K - 1, 'minecraft:dark_oak_planks')
-    # 吹き抜け（中央 5×5）と手すり
-    cv.box(-2, fy, -2, 2, fy, 2, 'minecraft:air')
-    for a in range(-3, 4):
-        for c in range(-3, 4):
-            if max(abs(a), abs(c)) == 3 and not (a == 3 and c in (-1, 0, 1)) : cv.put(a, fy + 1, c, 'minecraft:dark_oak_fence')
-    for a in range(-K + 2, K - 1, 4):
-        cv.put(a, fy - 1, -K + 1, 'minecraft:lantern[hanging=true]'); cv.put(a, fy - 1, K - 1, 'minecraft:lantern[hanging=true]')
-# 階段（1→2階は西の壁ぞい、2→3階は東の壁ぞい。2列、上の床に穴）
-for f, (sx_, dz_) in enumerate(((-K + 1, 1), (K - 2, -1))):
-    base = GY + 5 * f
-    for k in range(5):
-        z = (2 + k) * dz_
-        cv.box(sx_, base + 1, z, sx_ + 1, base + 1 + k, z, 'minecraft:polished_andesite')
-        cv.box(sx_, base + 2 + k, z, sx_ + 1, base + 4 + k, z, 'minecraft:air')
-# 入口（4方向、幅3）
-for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-    for s in (-1, 0, 1):
-        px, pz = (dx * K, s) if dx else (s, dz * K)
-        cv.box(px, GY + 1, pz, px, GY + 3, pz, 'minecraft:air')
-# 窓（各階）
-for f in range(3):
-    for s in range(-K + 3, K - 2, 4):
-        if abs(s) <= 1: continue
-        for (px, pz) in ((s, -K), (s, K), (-K, s), (K, s)):
-            cv.put(px, GY + 2 + 5 * f, pz, 'minecraft:iron_bars'); cv.put(px, GY + 3 + 5 * f, pz, 'minecraft:iron_bars')
-# 屋根（2段ずつ上がる四角すい：ジャンプで登れない。平らな頂上を作らない）
-for k in range(0, 8):
-    r_ = K + 1 - k
-    for a in range(-r_, r_ + 1):
-        for c in range(-r_, r_ + 1):
-            if max(abs(a), abs(c)) == r_:
-                for yy in (GY + 16 + 2 * k, GY + 17 + 2 * k): cv.put(a, yy, c, 'minecraft:deepslate_tiles' if k % 3 else 'minecraft:polished_blackstone_bricks')
-for k in range(0, 6):
-    r_ = K - 7 - k
-    if r_ < 0: break
-    for a in range(-r_, r_ + 1):
-        for c in range(-r_, r_ + 1):
-            if max(abs(a), abs(c)) == r_: cv.put(a, GY + 32 + k, c, 'minecraft:deepslate_tiles')
-cv.put(0, GY + 38, 0, 'minecraft:lightning_rod')
-cv.box(-K + 1, GY + 15, -K + 1, K - 1, GY + 15, K - 1, 'minecraft:dark_oak_planks')
-# 天守の中：玉座の間（1階）・書庫（2階）・宝物庫（3階）
-for (a, c, f) in ((-9, -9, 'south'), (9, 9, 'north')): cv.chest(a, GY + 1, c, f, rich=True)
-cv.chest(-9, GY + 11, 9, 'north', rich=True); cv.chest(9, GY + 11, -9, 'south', rich=True)
-cv.chest(9, GY + 6, 9, 'north'); cv.chest(-9, GY + 6, -9, 'south')
-for a in range(-10, 11, 2):
-    cv.put(a, GY + 6, -11, 'minecraft:bookshelf'); cv.put(a, GY + 7, -11, 'minecraft:bookshelf')
-    cv.put(a, GY + 6, 11, 'minecraft:bookshelf')
-cv.box(-1, GY + 1, -10, 1, GY + 1, -9, 'minecraft:red_carpet'); cv.put(0, GY + 1, -11, 'minecraft:gold_block'); cv.put(0, GY + 2, -11, 'minecraft:dark_oak_stairs[facing=south]')
-for (a, c) in ((-6, -6), (6, -6), (-6, 6), (6, 6)):
-    cv.box(a, GY + 1, c, a, GY + 14, c, 'minecraft:polished_deepslate') if (a, c) not in () else None
-cv.claim(-K - 1, -K - 1, K + 1, K + 1, 'keep')
-# 中庭：井戸・屋台・兵舎・厩舎
-for x in range(-W_ + 1, W_):
-    for z in range(-W_ + 1, W_): H[x + OFF, z + OFF] = GY
-for (x1, z1, x2, z2, d) in ((-31, -31, -19, -24, 's'), (19, 24, 31, 31, 'n'), (-31, 19, -24, 31, 'e'), (24, -31, 31, -19, 'w')):
-    B.house(x1, z1, x2, z2, door=d, floors=1, style='stone', y=GY)
-for (x, z, c) in ((-16, 6, 'red'), (-16, -6, 'blue'), (16, 6, 'yellow'), (16, -6, 'green')): B.stall(x, z, c)
-for (x, z) in ((-20, 16), (20, -16)): B.well(x, z)
-for (x, z) in ((-14, -20), (14, 20), (-24, 3), (24, -3)): B.barrel_stack(x, z, GY)
-for (x, z) in ((-8, -18), (8, 18), (18, 9), (-18, -9)): B.lantern_post(x, z, GY)
-cv.chest(-24, GY + 1, -14, 'east'); cv.chest(24, GY + 1, 14, 'west')
-# 城壁の上のチェスト（通路の内側）
-cv.chest(0, GY + 9, -W_ + 2, 'south') if False else None
-# 門の外の道（丘の斜面をそのまま下る）
-for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-    for k in range(1, 24):
-        for s_ in range(-2, 3):
-            px, pz = (dx * (W_ + k), s_) if dx else (s_, dz * (W_ + k))
-            h = B.h(px, pz)
-            if 'grass' in cv.get(px, h, pz) or 'dirt' in cv.get(px, h, pz): cv.put(px, h, pz, 'minecraft:dirt_path')
-# 地下水路（城の中庭 → 外の古井戸 2本）
-def tunnel(path, y, entrances):
-    cells = []
-    for (a, b) in zip(path, path[1:]):
-        L = int(max(abs(b[0] - a[0]), abs(b[1] - a[1])))
-        for i in range(L + 1):
-            cells.append((round(a[0] + (b[0] - a[0]) * i / L), round(a[1] + (b[1] - a[1]) * i / L)))
-    for (x, z) in cells: cv.box(x - 2, y - 1, z - 2, x + 2, y + 4, z + 2, 'minecraft:stone_bricks')
-    for i, (x, z) in enumerate(cells):
-        cv.box(x - 1, y, z - 1, x + 1, y + 3, z + 1, 'minecraft:air')
-        cv.box(x - 1, y - 1, z - 1, x + 1, y - 1, z + 1, 'minecraft:mossy_stone_bricks' if (x + z) % 3 else 'minecraft:stone_bricks')
-    for i, (x, z) in enumerate(cells):
-        if i % 8 == 4: cv.put(x, y + 3, z, 'minecraft:lantern[hanging=true]')
-    for (ex, ez, ey) in entrances:
-        # 階段の縦穴（はしご）
-        cv.box(ex - 2, y - 1, ez - 2, ex + 2, ey, ez + 2, 'minecraft:stone_bricks')
-        cv.box(ex - 1, y, ez - 1, ex + 1, ey + 3, ez + 1, 'minecraft:air')
-        cv.box(ex, y, ez - 1, ex, ey, ez - 1, 'minecraft:ladder[facing=south]')
-        cv.box(ex - 1, y + 4, ez - 1, ex + 1, ey, ez + 1, 'minecraft:air')
-        cv.box(ex, y, ez - 1, ex, ey, ez - 1, 'minecraft:ladder[facing=south]')
-        for a in range(-2, 3):
-            for c in range(-2, 3):
-                if max(abs(a), abs(c)) == 2 and (a, c) != (0, -2): cv.put(ex + a, ey + 1, ez + c, 'minecraft:stone_brick_wall')
-        cv.put(ex, ey + 1, ez - 2, 'minecraft:air'); cv.put(ex, ey + 2, ez - 2, 'minecraft:air')
-    for (x, z) in cells:
-        for a in range(-1, 2):
-            for c in range(-1, 2):
-                for yy in range(y, y + 3):
-                    if 'ladder' not in cv.get(x + a, yy, z + c): cv.put(x + a, yy, z + c, 'minecraft:air')
-TY = -8
-tunnel([(-22, 10), (-50, 10), (-50, 40), (-88, 40)], TY, [(-22, 10, GY), (-88, 40, B.h(-88, 40))])
-tunnel([(22, -10), (50, -10), (50, -55), (40, -78)], TY, [(22, -10, GY), (40, -78, B.h(40, -78))])
-cv.chest(-50, TY, 41, 'west'); cv.chest(51, TY, -9, 'west'); cv.chest(-36, TY, 11, 'north'); cv.chest(51, TY, -40, 'west')
-place(-88, 40, '西の古井戸'); place(40, -78, '北の古井戸')
-cv.claim(-W_ - 4, -W_ - 4, W_ + 4, W_ + 4, 'citadel')
+# ====================================================================== 地形
+n1 = smooth(70, SEED + 1) * 2 - 1; n2 = smooth(24, SEED + 2) * 2 - 1; n3 = smooth(9, SEED + 3)
+Hf = 4 + 2.4 * n1 + 1.1 * n2
+MTN = blob(178, -175, 62, 40, 1.25) + blob(92, -182, 48, 26, 1.3) + blob(188, -108, 34, 16, 1.2) + blob(140, -196, 40, 20)
+Hf += MTN * (0.85 + 0.3 * n3)
+Hf += blob(-155, -155, 75, 11, 1.1) + blob(-185, -110, 30, 6)       # 北西の丘（森林公園）
+Hf += blob(-40, 175, 50, 5) + blob(150, 170, 45, 6)                    # 南の丘
+RES_C = (140, -172); RES_R = 25
+res_d = np.hypot(X - RES_C[0], Z - RES_C[1])
+Hf = np.where(res_d < RES_R + 10, Hf * np.clip((res_d - RES_R) / 10, 0, 1) + 14 * (1 - np.clip((res_d - RES_R) / 10, 0, 1)), Hf)
+RESERVOIR = res_d < RES_R
+Hf = np.where((res_d >= RES_R) & (res_d < RES_R + 9), np.maximum(Hf, 23), Hf)      # 縁は水面より高く（水があふれない）
+Hf = np.where(RESERVOIR, 12, Hf)
+# 平らにする所（街・駅・農村・住宅街・工業地区）
+Hf = flatten(Hf, -74, -66, 74, 66, 4, 14)
+Hf = flatten(Hf, -48, -108, 48, -66, 4, 10)
+Hf = flatten(Hf, -192, -55, -105, 48, 4.5, 16)
+Hf = flatten(Hf, -190, 52, -72, 145, 5, 14)
+Hf = flatten(Hf, 104, 58, 190, 152, 5, 14)
+Hf = flatten(Hf, 116, -72, 192, 34, 4, 12)
+Hf = flatten(Hf, -200, -98, 140, -86, 4, 8)          # 線路の帯（東の山はトンネル）
+# 川
+RIVER = [(140, -140), (128, -112), (116, -86), (104, -55), (98, -8), (88, 42), (62, 78), (40, 104), (0, 128), (-36, 148), (-90, 164), (-130, 173), (-205, 186)]
+rd = poly_dist(RIVER)
+RW = 5.5 + 1.5 * (smooth(30, SEED + 9) * 2 - 1)
+bank = np.clip((rd - RW) / 9, 0, 1)
+Hf = np.where(rd < RW + 9, np.minimum(Hf, -3 * (1 - bank) + Hf * bank + 0 * bank), Hf)
+WATER = (rd < RW)
+Hf = np.where(WATER, -4 + 1.2 * (rd / RW), Hf)
+# 放水路（ダムの下から川へ）
+Hf = np.where((np.abs(X - 140) <= 3) & (Z > -146) & (Z < -136), np.minimum(Hf, -2), Hf)
+WATER |= (np.abs(X - 140) <= 2) & (Z > -142) & (Z < -136)
+H = np.round(Hf).astype(int)
+H = np.clip(H, Y0 + 6, TOP - 14)
+H[WATER] = np.minimum(H[WATER], -2)
 
-# ====================================================================== 道（城門から各地点へ）
-ROADS = [[(0, -58), (-30, -75), (-80, -95), (-110, -105)],           # 北西：城下町
-         [(0, -58), (5, -100), (0, -160)],                              # 北：水道橋の下
-         [(58, 0), (100, 10), (125, 18)],                               # 東：風車の丘
-         [(58, 0), (70, -40), (92, -88)],                               # 北東：廃鉱山
-         [(0, 58), (30, 85), (70, 100)],                                # 南東：湖
-         [(0, 58), (-10, 110), (-20, 138)],                             # 南：渓谷
-         [(-58, 0), (-90, 50), (-118, 92)],                             # 南西：古森
-         [(-58, 0), (-110, -3), (-140, -4)]]                            # 西：灰の村
-road_cells = set()
-for rd in ROADS:
-    for (a, b) in zip(rd, rd[1:]):
-        L = int(math.hypot(b[0] - a[0], b[1] - a[1]))
-        for i in range(L + 1):
-            x = a[0] + (b[0] - a[0]) * i / L; z = a[1] + (b[1] - a[1]) * i / L
-            for u in range(-2, 3):
-                for v in range(-2, 3):
-                    px, pz = round(x + u * 0.7), round(z + v * 0.7)
-                    if not cv.inb(px, pz) or max(abs(px), abs(pz)) <= W_ + 2: continue
-                    h = B.h(px, pz)
-                    if WATER[px + OFF, pz + OFF] or CANYON_MASK[px + OFF, pz + OFF]: continue
-                    if 'grass' in cv.get(px, h, pz) or 'dirt' in cv.get(px, h, pz) or 'podzol' in cv.get(px, h, pz):
-                        cv.put(px, h, pz, 'minecraft:dirt_path' if rng.random() < 0.8 else 'minecraft:coarse_dirt'); road_cells.add((px, pz))
-                        if passable(cv.get(px, h + 1, pz)): cv.put(px, h + 1, pz, 'minecraft:air')
-from mapkit import passable
-# 川の橋（道と川が交わる所）
-def bridge(ax, az, bx, bz, y, w=2, mat='spruce'):
-    L = int(math.hypot(bx - ax, bz - az)); ux, uz = (bx - ax) / L, (bz - az) / L
-    for i in range(L + 1):
-        x, z = ax + ux * i, az + uz * i
-        for s in range(-w, w + 1):
-            px, pz = round(x - uz * s), round(z + ux * s)
-            cv.put(px, y, pz, f'minecraft:{mat}_planks')
-            cv.box(px, y + 1, pz, px, y + 3, pz, 'minecraft:air')
-            if abs(s) == w: cv.put(px, y + 1, pz, f'minecraft:{mat}_fence')
-        if i % 4 == 0:
-            for s in (-w, w):
-                px, pz = round(x - uz * s), round(z + ux * s)
-                for yy in range(y - 1, y - 8, -1):
-                    if cv.get(px, yy, pz) in ('minecraft:air', 'minecraft:water'): cv.put(px, yy, pz, f'minecraft:{mat}_log')
-                    else: break
-    for (px, pz) in ((round(ax), round(az)), (round(bx), round(bz))):
-        for s in range(-w, w + 1): cv.box(px - round(uz * s), y + 1, pz + round(ux * s), px - round(uz * s), y + 1, pz + round(ux * s), 'minecraft:air')
-bridge(68, -44, 96, -36, 1)     # 鉱山への道
-bridge(64, 7, 92, 13, 1)        # 東の道
-bridge(64, 72, 88, 92, 1)       # 湖への道
-# 渓谷の橋（吊り橋 3本）
-bridge(-20, 126, -12, 168, 0, w=1)
-bridge(-60, 146, -66, 178, 2, w=1)
-bridge(40, 140, 34, 176, 2, w=1, mat='dark_oak')
-place(-16, 147, '大渓谷の吊り橋')
+# 地面の材料
+rn = rng.random((N, N))
+top = np.full((N, N), 'minecraft:grass_block', object); sub = np.full((N, N), 'minecraft:dirt', object)
+mtn = MTN > 8
+top[mtn & (H >= 14)] = np.where(rn[mtn & (H >= 14)] < 0.6, 'minecraft:stone', 'minecraft:andesite')
+top[mtn & (H >= 34)] = 'minecraft:snow_block'
+sub[mtn & (H >= 14)] = 'minecraft:stone'
+shore = (rd < RW + 2.5) | (res_d < RES_R + 2)
+top[shore & (H <= 2)] = np.where(rn[shore & (H <= 2)] < 0.7, 'minecraft:sand', 'minecraft:gravel')
+top[WATER] = 'minecraft:gravel'; top[RESERVOIR] = 'minecraft:gravel'
+forest = (np.hypot(X + 150, Z + 150) < 62)
+top[forest & (rn < 0.25) & ~mtn] = 'minecraft:podzol'; top[forest & (rn > 0.95) & ~mtn] = 'minecraft:moss_block'
+G = Ground(cv, H, top, sub)
+for (x, z) in zip(*np.nonzero(WATER)):
+    kit.col(int(x) - OFF, int(z) - OFF, int(H[x, z]) + 1, WL, 'minecraft:water', lock=False)
+for (x, z) in zip(*np.nonzero(RESERVOIR)):
+    kit.col(int(x) - OFF, int(z) - OFF, 13, 20, 'minecraft:water', lock=False)
+WMASK = WATER | RESERVOIR
+for (x, z) in zip(*np.nonzero(WMASK)): kit.claimed[x, z] = True    # 水の上には建てない（橋は別に作る）
 
-# ====================================================================== 北：水道橋
-place(0, -125, '水道橋')
-AQ_Y = 14
-AZ1, AZ2 = -186, -42
-for z in range(AZ1, AZ2 + 1):
-    for x in range(-3, 4):
-        cv.put(x, AQ_Y, z, 'minecraft:stone_bricks')
-        cv.box(x, AQ_Y + 1, z, x, AQ_Y + 4, z, 'minecraft:air')
-    cv.put(-3, AQ_Y + 1, z, 'minecraft:stone_bricks'); cv.put(3, AQ_Y + 1, z, 'minecraft:stone_bricks')
-    cv.box(-1, AQ_Y, z, 1, AQ_Y, z, 'minecraft:water') if AZ1 + 2 < z < AZ2 - 2 else None
-    cv.box(-1, AQ_Y - 1, z, 1, AQ_Y - 1, z, 'minecraft:stone_bricks')
-    if (z - AZ1) % 10 == 0:
-        h = B.h(0, z)
-        for x in (-3, -2, 2, 3):
-            cv.box(x, h - 2, z, x, AQ_Y - 1, z, 'minecraft:stone_bricks')
-            cv.box(x, h - 2, z + 1, x, AQ_Y - 1, z + 1, 'minecraft:stone_bricks')
-        cv.box(-1, h + 5 if h + 5 < AQ_Y - 2 else AQ_Y - 2, z, 1, AQ_Y - 2, z + 1, 'minecraft:stone_bricks')
-    else:
-        k = (z - AZ1) % 10
-        arch = AQ_Y - 2 - int(3 * math.sin(math.pi * k / 10))
-        cv.box(-3, arch, z, 3, AQ_Y - 2, z, 'minecraft:stone_bricks')
-# 水道橋の上り口（北の端は尾根から、中ほどは塔のはしご）
-B.round_tower(6, -110, 3, AQ_Y + 1, top='crenel', door='e', chest_top=True)
-cv.box(4, AQ_Y + 1, -110, 3, AQ_Y + 1, -110, 'minecraft:air')
-cv.box(3, AQ_Y + 1, -111, 3, AQ_Y + 2, -109, 'minecraft:air')
-B.round_tower(-6, -150, 3, AQ_Y + 1, top='crenel', door='w', chest_top=True)
-cv.box(-3, AQ_Y + 1, -151, -3, AQ_Y + 2, -149, 'minecraft:air')
-cv.claim(-4, AZ1, 4, AZ2, 'aqueduct')
-for z in range(AZ2 + 1, -W_):
-    for x in range(-3, 4): cv.put(x, AQ_Y, z, 'minecraft:stone_bricks'); cv.box(x, AQ_Y + 1, z, x, AQ_Y + 3, z, 'minecraft:air')
-    cv.put(-3, AQ_Y + 1, z, 'minecraft:stone_brick_wall'); cv.put(3, AQ_Y + 1, z, 'minecraft:stone_brick_wall')
-for z in range(-W_, -W_ + 3):
-    for x in range(-3, 4): cv.box(x, GY + 9, z, x, GY + 10, z, 'minecraft:air')
+# ====================================================================== 材料
+P_OFFICE = [Pal(wall='minecraft:light_gray_concrete', pillar='minecraft:smooth_stone', band='minecraft:polished_andesite', floor='minecraft:smooth_stone', flat='minecraft:smooth_stone',
+                glass='minecraft:light_blue_stained_glass_pane', door='iron', stair='minecraft:stone_brick_stairs', light='minecraft:sea_lantern', carpet='minecraft:gray_carpet'),
+            Pal(wall='minecraft:white_concrete', pillar='minecraft:polished_deepslate', band='minecraft:polished_deepslate', floor='minecraft:polished_andesite', flat='minecraft:polished_andesite',
+                glass='minecraft:gray_stained_glass_pane', door='iron', stair='minecraft:polished_andesite_stairs', light='minecraft:sea_lantern', carpet='minecraft:light_gray_carpet'),
+            Pal(wall='minecraft:bricks', pillar='minecraft:stone_bricks', band='minecraft:stone_bricks', floor='minecraft:spruce_planks', flat='minecraft:stone_bricks',
+                glass='minecraft:glass_pane', door='dark_oak', stair='minecraft:spruce_stairs', light='minecraft:lantern[hanging=true]', carpet='minecraft:green_carpet'),
+            Pal(wall='minecraft:cyan_terracotta', pillar='minecraft:quartz_pillar', band='minecraft:quartz_block', floor='minecraft:birch_planks', flat='minecraft:quartz_block',
+                glass='minecraft:light_blue_stained_glass_pane', door='birch', stair='minecraft:birch_stairs', light='minecraft:sea_lantern', carpet='minecraft:cyan_carpet')]
+P_HOUSE = [
+    Pal(wall='minecraft:white_terracotta', pillar='minecraft:stripped_dark_oak_log', band='minecraft:dark_oak_planks', roof='minecraft:dark_oak_stairs', roof_full='minecraft:dark_oak_planks', roof_slab='minecraft:dark_oak_slab', door='dark_oak', carpet='minecraft:red_carpet'),
+    Pal(wall='minecraft:bricks', pillar='minecraft:stone_bricks', band='minecraft:spruce_planks', roof='minecraft:deepslate_tile_stairs', roof_full='minecraft:deepslate_tiles', roof_slab='minecraft:deepslate_tile_slab', door='spruce', floor='minecraft:spruce_planks', carpet='minecraft:blue_carpet'),
+    Pal(wall='minecraft:birch_planks', pillar='minecraft:stripped_birch_log', band='minecraft:stripped_birch_log', roof='minecraft:spruce_stairs', roof_full='minecraft:spruce_planks', roof_slab='minecraft:spruce_slab', door='birch', floor='minecraft:oak_planks', carpet='minecraft:lime_carpet'),
+    Pal(wall='minecraft:yellow_terracotta', pillar='minecraft:stripped_spruce_log', band='minecraft:spruce_planks', roof='minecraft:brick_stairs', roof_full='minecraft:bricks', roof_slab='minecraft:brick_slab', door='spruce', carpet='minecraft:orange_carpet'),
+    Pal(wall='minecraft:light_blue_terracotta', pillar='minecraft:white_concrete', band='minecraft:white_concrete', roof='minecraft:cut_copper_stairs', roof_full='minecraft:cut_copper', roof_slab='minecraft:cut_copper_slab', door='oak', carpet='minecraft:white_carpet'),
+    Pal(wall='minecraft:mud_bricks', pillar='minecraft:stripped_oak_log', band='minecraft:oak_planks', roof='minecraft:mangrove_stairs', roof_full='minecraft:mangrove_planks', roof_slab='minecraft:mangrove_slab', door='mangrove', carpet='minecraft:brown_carpet'),
+    Pal(wall='minecraft:white_concrete', pillar='minecraft:gray_concrete', band='minecraft:gray_concrete', roof='minecraft:polished_blackstone_brick_stairs', roof_full='minecraft:polished_blackstone_bricks', roof_slab='minecraft:polished_blackstone_brick_slab', door='iron', flat='minecraft:gray_concrete', floor='minecraft:birch_planks', glass='minecraft:glass_pane', carpet='minecraft:gray_carpet'),
+    Pal(wall='minecraft:pink_terracotta', pillar='minecraft:stripped_cherry_log', band='minecraft:cherry_planks', roof='minecraft:cherry_stairs', roof_full='minecraft:cherry_planks', roof_slab='minecraft:cherry_slab', door='cherry', floor='minecraft:cherry_planks', carpet='minecraft:pink_carpet'),
+]
 
-# ====================================================================== 北西：城下町リーヴェル
-TX, TZ = -122, -112
-place(TX, TZ, '城下町リーヴェル')
-# 石畳の広場と通り
-for x in range(TX - 46, TX + 47):
-    for z in range(TZ - 46, TZ + 47):
-        if not cv.inb(x, z): continue
-        if (abs(x - TX) <= 9 and abs(z - TZ) <= 9) or abs(x - TX) <= 2 or abs(z - TZ) <= 2 or abs(x - (TX - 24)) <= 1 or abs(x - (TX + 24)) <= 1 or abs(z - (TZ + 24)) <= 1 or abs(z - (TZ - 24)) <= 1:
-            if max(abs(x - TX), abs(z - TZ)) > 44: continue
-            h = B.h(x, z)
-            cv.put(x, h, z, ['minecraft:cobblestone', 'minecraft:stone_bricks', 'minecraft:andesite', 'minecraft:gravel'][int(rng.integers(0, 4))] if not (abs(x - TX) <= 9 and abs(z - TZ) <= 9) else ('minecraft:polished_andesite' if (x + z) % 2 else 'minecraft:stone_bricks'))
-            cv.box(x, h + 1, z, x, h + 3, z, 'minecraft:air')
-# 噴水
-fy = B.h(TX, TZ)
-for a in range(-3, 4):
-    for c in range(-3, 4):
-        d = max(abs(a), abs(c))
-        if d == 3: cv.put(TX + a, fy + 1, TZ + c, 'minecraft:stone_brick_slab[type=bottom]')
-        elif d <= 2: cv.put(TX + a, fy, TZ + c, 'minecraft:water')
-cv.box(TX, fy, TZ, TX, fy + 3, TZ, 'minecraft:chiseled_stone_bricks'); cv.put(TX, fy + 4, TZ, 'minecraft:water')
-cv.claim(TX - 3, TZ - 3, TX + 3, TZ + 3, 'fountain')
-for (a, c, col) in ((-7, -6, 'red'), (7, 6, 'orange'), (-7, 6, 'light_blue'), (7, -6, 'lime')): B.stall(TX + a, TZ + c, col)
-# 教会（鐘楼が町の目印）
-CX_, CZ_ = TX + 12, TZ - 34
-B.house(CX_ - 6, CZ_ - 9, CX_ + 6, CZ_ + 9, door='s', floors=2, style='stone', rich=True)
-B.round_tower(CX_, CZ_ + 13, 4, 22, top='cone', roof='deepslate_tile', door='s', chest_top=True) if False else None
-bt_y = B.h(CX_, CZ_ - 13)
-for a in range(-3, 4):
-    for c in range(-3, 4):
-        e = max(abs(a), abs(c))
-        cv.box(CX_ + a, bt_y - 2, CZ_ - 13 + c, CX_ + a, bt_y, CZ_ - 13 + c, 'minecraft:stone_bricks')
-        if e == 3:
-            for y in range(bt_y + 1, bt_y + 24): cv.put(CX_ + a, y, CZ_ - 13 + c, 'minecraft:stone_bricks' if (y - bt_y) % 6 else 'minecraft:polished_andesite')
-        else: cv.box(CX_ + a, bt_y + 1, CZ_ - 13 + c, CX_ + a, bt_y + 23, CZ_ - 13 + c, 'minecraft:air')
-for y in (bt_y + 20, bt_y + 21):
-    for (a, c) in ((0, -3), (0, 3), (-3, 0), (3, 0)): cv.put(CX_ + a, y, CZ_ - 13 + c, 'minecraft:air')
-cv.box(CX_ - 2, bt_y + 19, CZ_ - 15, CX_ + 2, bt_y + 19, CZ_ - 11, 'minecraft:spruce_planks')
-cv.box(CX_ - 2, bt_y + 1, CZ_ - 11, CX_ - 2, bt_y + 19, CZ_ - 11, 'minecraft:ladder[facing=north]')
-cv.box(CX_ - 3, bt_y + 1, CZ_ - 13, CX_ - 3, bt_y + 2, CZ_ - 13, 'minecraft:air')
-cv.put(CX_, bt_y + 22, CZ_ - 13, 'minecraft:bell[attachment=ceiling,facing=north]')
-cv.box(CX_ - 2, bt_y + 23, CZ_ - 15, CX_ + 2, bt_y + 23, CZ_ - 11, 'minecraft:stone_bricks')
-for k in range(0, 9):
-    r_ = 3 - k // 3
-    if r_ < 0: break
-    for a in range(-r_, r_ + 1):
-        for c in range(-r_, r_ + 1):
-            if max(abs(a), abs(c)) == r_: cv.put(CX_ + a, bt_y + 24 + k, CZ_ - 13 + c, 'minecraft:deepslate_tiles')
-cv.put(CX_, bt_y + 33, CZ_ - 13, 'minecraft:lightning_rod')
-cv.chest(CX_ + 1, bt_y + 20, CZ_ - 14, 'south')
-cv.claim(CX_ - 4, CZ_ - 17, CX_ + 4, CZ_ - 9, 'belfry')
-place(CX_, CZ_ - 13, '鐘楼')
-# 家々（区画ごと）
-blocks = []
-for bx in (-36, -12, 12, 36):
-    for bz in (-36, -12, 12, 36):
-        blocks.append((TX + bx, TZ + bz))
-styles = ['timber', 'timber', 'timber', 'stone', 'farm']
-for (bx, bz) in blocks:
-    if abs(bx - CX_) < 14 and abs(bz - CZ_) < 22: continue
-    # 1区画に家2〜3軒
-    lots = [(-9, -9, -1, -2), (1, -9, 9, -2), (-9, 2, -1, 9), (1, 2, 9, 9)]
-    rng.shuffle(lots)
-    for (a1, c1, a2, c2) in lots[:int(rng.integers(2, 4))]:
-        x1, z1, x2, z2 = bx + a1, bz + c1, bx + a2 - int(rng.integers(0, 2)), bz + c2 - int(rng.integers(0, 2))
-        if not cv.free(x1, z1, x2, z2, 1): continue
-        if max(abs(x1), abs(z1), abs(x2), abs(z2)) > 186: continue
-        door = 'n' if c1 < 0 and abs(bz - TZ) < 30 and bz > TZ else ('s' if c1 > 0 else 'n')
-        door = ['n', 's', 'e', 'w'][int(np.argmin([abs(z1 - (TZ - 24 if bz < TZ else TZ + 24)), abs(z2 - (TZ - 24 if bz < TZ else TZ + 24)), 99, 99]))]
-        B.house(x1, z1, x2, z2, door=door, floors=int(rng.integers(1, 3)), style=styles[int(rng.integers(0, len(styles)))])
-# 宿屋（大きい、3つの入口）
-B.house(TX - 20, TZ + 4, TX - 11, TZ + 18, door='e', floors=2, style='timber')
-for (a, c) in ((-30, -30), (30, 30), (-30, 30), (30, -30), (0, 40), (40, 0)): B.lantern_post(TX + a, TZ + c)
-for _ in range(14):
-    a, c = int(rng.integers(-40, 41)), int(rng.integers(-40, 41))
-    if cv.free(TX + a - 1, TZ + c - 1, TX + a + 2, TZ + c + 2): B.barrel_stack(TX + a, TZ + c); cv.claim(TX + a - 1, TZ + c - 1, TX + a + 2, TZ + c + 2, 'crate')
-# 町の外壁（崩れた石垣、入口が多い）
-for x in range(TX - 46, TX + 47):
-    for z in (TZ - 46, TZ + 46):
-        if abs(x - TX) <= 4 or abs(x - TX - 24) <= 2 or abs(x - TX + 24) <= 2 or rng.random() < 0.18 or not cv.inb(x, z): continue
-        if max(abs(x), abs(z)) > 185: continue
-        h = B.h(x, z)
-        for k in range(1, 3 + int(rng.random() < 0.6)): cv.put(x, h + k, z, 'minecraft:cobblestone' if rng.random() < 0.7 else 'minecraft:mossy_cobblestone')
-for z in range(TZ - 46, TZ + 47):
-    for x in (TX - 46, TX + 46):
-        if abs(z - TZ) <= 4 or abs(z - TZ - 24) <= 2 or abs(z - TZ + 24) <= 2 or rng.random() < 0.18 or not cv.inb(x, z): continue
-        if max(abs(x), abs(z)) > 185: continue
-        h = B.h(x, z)
-        for k in range(1, 3 + int(rng.random() < 0.6)): cv.put(x, h + k, z, 'minecraft:cobblestone' if rng.random() < 0.7 else 'minecraft:mossy_cobblestone')
-cv.claim(TX - 47, TZ - 47, TX + 47, TZ + 47, 'town')
+def site_y(x1, z1, x2, z2):
+    hs = sorted(G.h(x, z) for x in range(x1, x2 + 1, 2) for z in range(z1, z2 + 1, 2))
+    return hs[len(hs) // 2]
 
-# ====================================================================== 北東：霜牙山と廃鉱山
-place(140, -140, '霜牙山'); place(96, -98, '廃鉱山')
-MX, MZ = 96, -98
-my = B.h(MX, MZ)
-# 入口の小屋と線路
-B.house(MX - 14, MZ + 2, MX - 7, MZ + 9, door='e', floors=1, style='farm')
-def mine_tunnel(pts, y, w=1, hgt=3):
-    cells = []
+def dims(w, d, r): return (w, d) if r % 2 == 0 else (d, w)
+
+def place_building(x0, z0, w, d, r, P, y=None, path_to=None, **kw):
+    """敷地をならしてから建てる。path_to=(x,z) なら扉の前から道まで小道。"""
+    W, D = dims(w, d, r)
+    if not kit.free(x0 - 1, z0 - 1, x0 + W, z0 + D, kw.get('margin', 1), kw.get('edge', 8)): return None
+    yy = site_y(x0, z0, x0 + W - 1, z0 + D - 1) if y is None else y
+    level_site(kit, G, x0 - 2, z0 - 2, x0 + W + 1, z0 + D + 1, yy, margin=3)
+    f = building(kit, x0, z0, w, d, r, yy, P, **kw)
+    if f is None: return None
+    for lx in range(w):
+        for lz in range(d):
+            xx, zz = f.xz(lx, lz); G.H[xx + OFF, zz + OFF] = yy
+    if path_to is not None:
+        fx, _, fz = f.at(w // 2, 0, d)
+        path(fx, fz, *path_to)
+    return f
+
+def path(x1, z1, x2, z2, mat='minecraft:dirt_path'):
+    for (x, z) in ck.line4((x1, z1), (x2, z2)):
+        if not cv.inb(x, z) or kit.claimed[x + OFF, z + OFF] and not cv.get(x, G.h(x, z), z).startswith('minecraft:grass'):
+            continue
+        y = G.h(x, z)
+        if 'grass' in cv.get(x, y, z) or 'dirt' in cv.get(x, y, z) or 'podzol' in cv.get(x, y, z):
+            cv.put(x, y, z, mat)
+            if not passable(cv.get(x, y + 1, z)) and not kit.locked(x, y + 1, z): cv.put(x, y + 1, z, 'minecraft:air')
+
+def garden_fence(x1, z1, x2, z2, gate, mat='minecraft:oak_fence'):
+    """敷地を柵で囲む（ゲート1つ）。"""
+    pts = [(x1, z1), (x2, z1), (x2, z2), (x1, z2), (x1, z1)]
+    def yf(x, z):
+        if kit.locked(x, G.h(x, z) + 1, z) or not passable(cv.get(x, G.h(x, z) + 1, z)): return None
+        return G.h(x, z) + 1
+    kit.fence_line(pts, yf, mat, gate_at={gate})
+    gx, gz = gate; kit.clear_need(gx, G.h(gx, gz) + 1, gz) if False else None
+
+# ====================================================================== 道路網
+ROADMASK = np.zeros((N, N), bool)
+CITY_X = [-66, -22, 22, 66]; CITY_Z = [-60, 0, 62]
+for x in CITY_X: road(kit, G, [(x, -60), (x, 62)], 5, 2, mark=ROADMASK)
+for z in CITY_Z: road(kit, G, [(-66, z), (66, z)], 5, 2, mark=ROADMASK)
+def span_road(pts, width=5, walk=1, lamps=18):
+    """川を渡る所は橋（水を埋めない）。それ以外は普通の道。"""
+    cen = []
     for (a, b) in zip(pts, pts[1:]):
-        L = int(max(abs(b[0] - a[0]), abs(b[1] - a[1])))
-        for i in range(L + 1):
-            x = round(a[0] + (b[0] - a[0]) * i / L); z = round(a[1] + (b[1] - a[1]) * i / L)
-            cv.box(x - w, y, z - w, x + w, y + hgt - 1, z + w, 'minecraft:air')
-            cv.box(x - w, y - 1, z - w, x + w, y - 1, z + w, 'minecraft:stone')
-            # 山の外に出たら天井を付けない
-            cells.append((x, z))
-    for i, (x, z) in enumerate(cells):
-        if i % 5 == 0:
-            for (a, c) in ((-w - 0, 0),):
-                pass
-            # 支柱
-            ax_ = 'x'
-            for s in (-w, w):
-                if passable(cv.get(x + s, y, z)) and passable(cv.get(x, y, z + s)):
-                    pass
-            cv.put(x, y + hgt - 1, z, 'minecraft:lantern[hanging=true]') if i % 10 == 0 else None
-        if i % 2 == 0 and passable(cv.get(x, y, z)): cv.put(x, y, z, 'minecraft:rail')
-    return cells
-c1 = mine_tunnel([(MX, MZ), (MX + 14, MZ - 14), (MX + 30, MZ - 18), (MX + 40, MZ - 34)], my + 1)
-c2 = mine_tunnel([(MX + 14, MZ - 14), (MX + 10, MZ - 34), (MX + 22, MZ - 50)], my + 1)
-c3 = mine_tunnel([(MX + 30, MZ - 18), (MX + 52, MZ - 8), (MX + 62, MZ + 8)], my + 1)
-# 大空洞（中心）
-RX, RZ = MX + 40, MZ - 40
-for a in range(-9, 10):
-    for c in range(-9, 10):
-        if a * a + c * c <= 81 + rng.random() * 10:
-            cv.box(RX + a, my + 1, RZ + c, RX + a, my + 9 - (a * a + c * c) // 20, RZ + c, 'minecraft:air')
-            cv.put(RX + a, my, RZ + c, 'minecraft:deepslate' if rng.random() < 0.5 else 'minecraft:stone')
-cv.chest(RX, my + 1, RZ - 7, 'south', rich=True); cv.chest(RX + 6, my + 1, RZ + 3, 'west', rich=True)
-cv.chest(MX + 22, my + 1, MZ - 49, 'south'); cv.chest(MX + 62, my + 1, MZ + 7, 'west'); cv.chest(MX + 10, my + 1, MZ - 33, 'east')
-for (a, c) in ((-4, -4), (4, 4), (-4, 4), (4, -4)): cv.box(RX + a, my + 1, RZ + c, RX + a, my + 6, RZ + c, 'minecraft:spruce_log')
-cv.put(RX, my + 7, RZ, 'minecraft:lantern[hanging=true]')
-place(RX, RZ, '鉱山の大空洞')
-mine_cells = set(c1 + c2 + c3)
-# 山の見晴らし台（つづら折りの道で上がる）
-LK = (150, -122)
-ly = B.h(*LK)
-B.watchtower(LK[0], LK[1], hgt=5, rich=False)
-place(LK[0], LK[1], '雪山の見晴らし台')
-for x, z in ((128, -60), (170, -60), (120, -175)): pass
+        c = ck.line4(a, b); cen += c if not cen else c[1:]
+    segs = []; cur = []; wet = None
+    for c in cen:
+        w_ = WATER[c[0] + OFF, c[1] + OFF] or any(WATER[c[0] + OFF + dx, c[1] + OFF + dz] for dx in (-3, 0, 3) for dz in (-3, 0, 3) if 0 <= c[0] + OFF + dx < N and 0 <= c[1] + OFF + dz < N)
+        if wet is None or w_ == wet: cur.append(c)
+        else: segs.append((wet, cur)); cur = [cur[-1], c]
+        wet = w_
+    segs.append((wet, cur))
+    for wet, sg in segs:
+        if len(sg) < 2: continue
+        if not wet:
+            road(kit, G, [sg[0], sg[-1]] if len(sg) == 2 else sg[::max(1, len(sg) // 6)] + [sg[-1]], width, walk, lamps=lamps, mark=ROADMASK)
+        else:
+            road_bridge(sg, width + 2 * walk)
 
-# ====================================================================== 東：風車の丘ミルベル
-FX, FZ = 148, 22
-place(FX, FZ, '風車の丘ミルベル')
-for (a, c, f) in ((-18, -22, 's'), (16, -18, 'w'), (2, 26, 'n')):
-    B.windmill(FX + a, FZ + c, face=f)
-B.house(FX - 26, FZ + 4, FX - 12, FZ + 15, door='e', floors=2, style='barn')
-B.house(FX + 18, FZ + 6, FX + 30, FZ + 16, door='w', floors=1, style='farm')
-B.house(FX - 4, FZ - 6, FX + 4, FZ + 2, door='s', floors=2, style='farm')
-# 畑（作物の列と水路）
+BRIDGES_DONE = []
+def road_bridge(sg, width):
+    """道路橋：両岸の高さを結ぶ平らな橋板、石の欄干（塀の線）、橋脚。"""
+    ya = G.h(*sg[0]); yb = G.h(*sg[-1]); y = max(ya, yb, 3)
+    hw = width // 2
+    major_x = abs(sg[-1][0] - sg[0][0]) >= abs(sg[-1][1] - sg[0][1])
+    deck = set()
+    for i, (x, z) in enumerate(sg):
+        for o in range(-hw, hw + 1):
+            c = (x, z + o) if major_x else (x + o, z)
+            deck.add(c)
+    for (x, z) in deck:
+        kit.put(x, y, z, 'minecraft:stone_bricks' if (x, z) not in set(sg) else 'minecraft:gray_concrete')
+        kit.col(x, z, y + 1, y + 5, 'minecraft:air'); kit.claimed[x + OFF, z + OFF] = True; ROADMASK[x + OFF, z + OFF] = True
+        G.H[x + OFF, z + OFF] = y
+    for (x, z) in deck:
+        if (x, z) in set(sg): continue
+        o = (z - [c for c in sg if c[0] == x][0][1]) if major_x and any(c[0] == x for c in sg) else 0
+    for i, (x, z) in enumerate(sg):
+        for o in (-hw - 1, hw + 1):
+            c = (x, z + o) if major_x else (x + o, z)
+            if c in deck: continue
+            kit.put(c[0], y, c[1], 'minecraft:stone_bricks'); kit.put(c[0], y + 1, c[1], 'minecraft:stone_brick_wall')
+            kit.claimed[c[0] + OFF, c[1] + OFF] = True
+            if i % 7 == 3:
+                kit.col(c[0], c[1], G.h(c[0], c[1]) - 3 if WATER[c[0] + OFF, c[1] + OFF] else G.h(c[0], c[1]), y - 1, 'minecraft:stone_bricks')
+        if i % 7 == 3:
+            for o in range(-hw, hw + 1):
+                c = (x, z + o) if major_x else (x + o, z)
+                for yy in range(y - 1, -6, -1):
+                    if cv.get(c[0], yy, c[1]) in ('minecraft:water', 'minecraft:air') or yy == y - 1: kit.put(c[0], yy, c[1], 'minecraft:stone_bricks' if yy < y - 1 else 'minecraft:stone_brick_slab[type=top]')
+                    else: break
+    for c in sg: kit.clear_need(c[0], y + 1, c[1])
+    BRIDGES_DONE.append((sg[0], sg[-1], y))
+    kit.bridges.append(dict(a=sg[0], b=sg[-1], ya=ya, yb=yb, length=len(sg), width=width, style='road', intrusion=0, bad=None if abs(ya - yb) <= 2 else [('段差', ya, yb)]))
+
+span_road([(-66, 0), (-110, 2), (-150, 0), (-186, 0)])                 # 西：農村へ
+span_road([(-66, 62), (-96, 78), (-130, 76), (-186, 76)])              # 南西：住宅街へ
+span_road([(66, 0), (98, -2), (126, -6), (188, -6)])                   # 東：川を渡って工業地区へ
+span_road([(66, 62), (88, 74), (112, 80), (186, 80)])                  # 南東：川を渡って東の住宅街へ
+span_road([(-66, -60), (-72, -84), (-84, -118), (-110, -140)])          # 北西：森林公園へ（踏切）
+span_road([(66, -60), (82, -84), (96, -118), (112, -132)])              # 北東：ダムへ
+span_road([(0, 62), (0, 100), (-10, 118)])                             # 南：川辺の公園へ
+span_road([(22, -60), (24, -66)])                                       # 駅前
+span_road([(-130, 76), (-130, 108)], 3, 1); span_road([(-160, 76), (-160, 140)], 3, 1); span_road([(-100, 76), (-100, 108)], 3, 1)
+span_road([(-186, 108), (-75, 108)], 3, 1)
+span_road([(140, 80), (140, 150)], 3, 1); span_road([(170, 80), (170, 150)], 3, 1); span_road([(112, 115), (186, 115)], 3, 1)
+span_road([(126, -6), (126, -64)], 5, 1); span_road([(126, -40), (188, -40)], 5, 1); span_road([(126, 24), (188, 24)], 3, 1)
+span_road([(-150, 0), (-150, -48)], 3, 1); span_road([(-150, 0), (-150, 44)], 3, 1)
+
+# ====================================================================== 鉄道（z=-92、東西）・駅・鉄橋・トンネル
+RAIL_Z = (-93, -90)
+TUNNEL = []
+for x in range(-PLAY_HALF + 3, PLAY_HALF - 2):
+    hh = G.h(x, -91)
+    over_water = WATER[x + OFF, -91 + OFF]
+    for z in range(-96, -86):
+        if WATER[x + OFF, z + OFF]: continue
+        if G.h(x, z) > 9:
+            # トンネル：線路の上を空け、石レンガの内壁と天井
+            kit.col(x, z, 5, 9, 'minecraft:air')
+            if z in (-96, -87): kit.col(x, z, 5, 9, 'minecraft:stone_bricks')
+            kit.put(x, 10, z, 'minecraft:stone_bricks'); TUNNEL.append((x, z))
+        else:
+            kit.col(x, z, 5, 9, 'minecraft:air', lock=False)
+        cv.put(x, 4, z, 'minecraft:gravel' if -94 <= z <= -89 else 'minecraft:coarse_dirt'); G.H[x + OFF, z + OFF] = 4
+        kit.claimed[x + OFF, z + OFF] = True
+    if not over_water:
+        for z in RAIL_Z: kit.put(x, 5, z, 'minecraft:rail[shape=east_west,waterlogged=false]')
+    if TUNNEL and (x, -91) in TUNNEL and x % 8 == 0:
+        kit.put(x, 9, -91, 'minecraft:lantern[hanging=true]')
+# 鉄橋（川の上）：鉄骨のトラス
+wx = [x for x in range(60, 160) if WATER[x + OFF, -91 + OFF]]
+if wx:
+    a, b = min(wx) - 3, max(wx) + 3
+    for x in range(a, b + 1):
+        for z in range(-96, -86):
+            kit.put(x, 4, z, 'minecraft:polished_blackstone_bricks' if z in (-96, -87) else 'minecraft:spruce_planks')
+            kit.col(x, z, 5, 10, 'minecraft:air'); kit.claimed[x + OFF, z + OFF] = True
+        for z in RAIL_Z: kit.put(x, 5, z, 'minecraft:rail[shape=east_west,waterlogged=false]')
+        for z in (-97, -86):
+            kit.put(x, 4, z, 'minecraft:polished_blackstone_bricks'); kit.put(x, 5, z, 'minecraft:iron_bars'); kit.claimed[x + OFF, z + OFF] = True
+            if (x - a) % 5 == 0:
+                kit.col(x, z, 5, 9, 'minecraft:polished_basalt[axis=y]')
+            kit.put(x, 10, z, 'minecraft:polished_blackstone_brick_slab')
+        if (x - a) % 5 == 0:
+            for z in range(-97, -85): kit.put(x, 10, z, 'minecraft:polished_blackstone_brick_slab')
+            for yy in range(3, -6, -1):
+                for z in (-95, -88):
+                    if cv.get(x, yy, z) in ('minecraft:water', 'minecraft:air', 'minecraft:gravel', 'minecraft:sand'): kit.put(x, yy, z, 'minecraft:polished_blackstone_bricks')
+    for x in range(a, b + 1): kit.clear_need(x, 6, -92)
+    kit.bridges.append(dict(a=(a, -91), b=(b, -91), ya=4, yb=4, length=b - a, width=10, style='iron_truss', intrusion=0, bad=None))
+    place((a + b) // 2, -91, '鉄橋', 'small')
+    kit.reserve(a, -97, b, -86, 'rail_bridge', '鉄橋', 'building', 0, 0, force=True)
+# 踏切（道が線路を渡る所は線路の上を道にする）
+for x in range(-PLAY_HALF + 3, PLAY_HALF - 2):
+    for z in range(-96, -86):
+        if ROADMASK[x + OFF, z + OFF]:
+            kit.put(x, 5, z, 'minecraft:air'); cv.put(x, 4, z, 'minecraft:gray_concrete')
+if TUNNEL:
+    tx = min(t[0] for t in TUNNEL); place(tx + 10, -91, '山のトンネル', 'medium')
+
+# 駅舎・ホーム・跨線橋
+STATION = place_building(-20, -84, 41, 11, 0, Pal(wall='minecraft:white_concrete', pillar='minecraft:red_concrete', band='minecraft:red_concrete', floor='minecraft:polished_andesite',
+                         flat='minecraft:red_concrete', glass='minecraft:glass_pane', door='iron', stair='minecraft:polished_andesite_stairs', light='minecraft:sea_lantern'),
+                         y=4, floors=1, fh=6, roof='flat', name='駅舎', kind='station', interior='hall', chests=3, win_step=4, edge=0, margin=0)
+for x in range(-28, 29):
+    for z in (-88, -87, -98, -97):
+        kit.put(x, 4, z, 'minecraft:smooth_stone'); kit.claimed[x + OFF, z + OFF] = True
+        kit.col(x, z, 5, 9, 'minecraft:air')
+    # 屋根（ホームの上）
+    for z in (-88, -87, -98, -97): kit.put(x, 10, z, 'minecraft:white_concrete')
+    if x % 6 == 0:
+        for z in (-88, -98):
+            kit.col(x, z, 5, 9, 'minecraft:andesite_wall'); [kit.post(x, yy, z) for yy in range(5, 10)]
+    if x % 9 == 0: kit.put(x, 9, -88, 'minecraft:lantern[hanging=true]'); kit.put(x, 9, -97, 'minecraft:lantern[hanging=true]')
+for x in range(-28, 29):
+    for z in (-87, -97): kit.clear_need(x, 5, z)
+place(0, -82, '駅', 'large')
+kit.reserve(-28, -99, 28, -96, 'platform', 'ホーム', 'cover', 0, 0, force=True)
+
+# 駅前広場
+for x in range(-17, 18):
+    for z in range(-72, -64):
+        if not ROADMASK[x + OFF, z + OFF]: cv.put(x, 4, z, 'minecraft:polished_andesite' if (x + z) % 2 else 'minecraft:smooth_stone')
+for (x, z) in ((-12, -70), (12, -70)):
+    kit.reserve(x - 1, z - 1, x + 1, z + 1, 'planter', '植え込み', 'cover', 0, 0)
+    kit.box(x - 1, 5, z - 1, x + 1, 5, z + 1, 'minecraft:stone_bricks'); kit.put(x, 6, z, 'minecraft:oak_log'); kit.box(x - 1, 7, z - 1, x + 1, 8, z + 1, 'minecraft:oak_leaves[persistent=true]')
+    for (a, b) in ((x - 1, z - 1), (x + 1, z - 1), (x - 1, z + 1), (x + 1, z + 1)): kit.put(a, 7, b, 'minecraft:air')
+kit.reserve(-2, -71, 2, -67, 'clock', '時計台', 'cover', 0, 0)
+kit.box(-1, 5, -70, 1, 12, -68, 'minecraft:red_concrete'); kit.put(0, 13, -69, 'minecraft:bell[attachment=floor,facing=north]')
+for (a, b) in ((0, -71), (0, -67)): kit.put(a, 10, b, 'minecraft:white_concrete')
+
+# ====================================================================== 中央市街地
+CITY = []
+def office(x0, z0, w, d, r, floors, p, name='オフィス', kind='office', chests=2, roof='terrace'):
+    f = place_building(x0, z0, w, d, r, p, y=4, floors=floors, fh=4, roof=roof, roof_access=(roof == 'terrace'), name=name, kind=kind, interior='office',
+                       chests=chests, win_step=3, edge=0, margin=0, back_door=True)
+    if f:
+        CITY.append(f)
+        if roof == 'terrace':   # 屋上の設備（室外機・給水タンク）。階段の出口と穴は避ける
+            H_ = floors * 4
+            for (lx, lz) in ((w - 4, d - 4), (w - 7, d - 4)):
+                if lx > 6 and f.get(lx, H_ + 1, lz) == 'minecraft:air' and f.get(lx + 1, H_ + 1, lz) == 'minecraft:air':
+                    f.put(lx, H_ + 1, lz, 'minecraft:light_gray_concrete'); f.put(lx + 1, H_ + 1, lz, 'minecraft:iron_block')
+            lx, lz = w - 3, 2
+            if f.get(lx, H_ + 1, lz) == 'minecraft:air': f.put(lx, H_ + 1, lz, 'minecraft:cauldron'); f.put(lx, H_ + 2, lz, 'minecraft:light_blue_terracotta')
+    return f
+def storefront(x0, z0, w, d, r, p, name, kind='shop', chests=1, roof='flat', floors=1):
+    f = place_building(x0, z0, w, d, r, p, y=4, floors=floors, fh=5, roof=roof, name=name, kind=kind, interior='shop', chests=chests, win_step=4, edge=0, margin=0, back_door=True)
+    if f:
+        col = ['red', 'orange', 'lime', 'blue', 'yellow', 'cyan', 'magenta'][sum(map(ord, name)) % 7]
+        for lx in range(1, w - 1): f.put(lx, 5, d - 1, f'minecraft:{col}_concrete')          # 看板の帯
+        for lx in range(w // 2 - 2, w // 2 + 3): f.put(lx, 4, d, f'minecraft:{col}_wool') if f.get(lx, 4, d) == 'minecraft:air' else None   # ひさし
+        # 看板（正面の上の帯）と日よけ
+        CITY.append(f)
+    return f
+
+# 北西の街区（-61..-27, -55..-5）：オフィス2棟とコンビニ
+office(-60, -54, 15, 13, 0, 6, P_OFFICE[0], 'オフィスA')
+office(-42, -54, 14, 12, 0, 5, P_OFFICE[1], 'オフィスB')
+storefront(-60, -22, 14, 10, 0, Pal(wall='minecraft:white_concrete', pillar='minecraft:lime_concrete', band='minecraft:lime_concrete', floor='minecraft:smooth_stone', flat='minecraft:lime_concrete',
+           glass='minecraft:glass_pane', door='iron', light='minecraft:sea_lantern'), 'コンビニ', 'store')
+storefront(-42, -24, 14, 12, 0, Pal(wall='minecraft:orange_terracotta', pillar='minecraft:dark_oak_log', band='minecraft:dark_oak_planks', floor='minecraft:spruce_planks', flat='minecraft:dark_oak_planks',
+           glass='minecraft:glass_pane', door='dark_oak', light='minecraft:lantern[hanging=true]'), 'レストラン', 'restaurant', 2)
+place(-44, -30, 'オフィス街', 'small')
+# 中央広場（-17..17, -55..-5）：噴水・植え込み・ベンチ・低い壁
+for x in range(-17, 18):
+    for z in range(-55, -4):
+        if not ROADMASK[x + OFF, z + OFF]: cv.put(x, 4, z, 'minecraft:stone_bricks' if (abs(x) + abs(z + 30)) % 7 else 'minecraft:chiseled_stone_bricks')
+kit.reserve(-5, -35, 5, -25, 'fountain', '噴水', 'cover', 0, 0)
+for x in range(-5, 6):
+    for z in range(-35, -24):
+        d = math.hypot(x, z + 30)
+        if 4 <= d <= 5.3: kit.put(x, 5, z, 'minecraft:stone_brick_wall')
+        elif d < 4: kit.put(x, 4, z, 'minecraft:water'); kit.put(x, 3, z, 'minecraft:stone_bricks')
+kit.box(-1, 5, -31, 1, 6, -29, 'minecraft:quartz_pillar'); kit.put(0, 7, -30, 'minecraft:sea_lantern')
+for (x, z, L, ax) in ((-14, -50, 7, 'x'), (8, -50, 7, 'x'), (-14, -10, 7, 'x'), (8, -10, 7, 'x'), (-15, -40, 6, 'z'), (14, -40, 6, 'z'), (-15, -24, 6, 'z'), (14, -24, 6, 'z')):
+    mb.low_wall(kit, G, x, z, L, ax, 'minecraft:stone_bricks', 'minecraft:moss_block', 'planter')
+    for i in range(L):
+        cx, cz = (x + i, z) if ax == 'x' else (x, z + i)
+        if i % 3 == 1: kit.put(cx, 6, cz, 'minecraft:azalea')
+for (x, z) in ((-10, -45), (10, -45), (-10, -15), (10, -15)): mb.tree(kit, G, x, z, 'birch', 6)
+place(0, -30, '中央広場', 'medium')
+
+# 北東の街区（27..61, -55..-5）：ショッピングモール（地下駐車場）
+P_MALL = Pal(wall='minecraft:white_concrete', pillar='minecraft:light_gray_concrete', band='minecraft:cyan_terracotta', floor='minecraft:polished_diorite', flat='minecraft:light_gray_concrete',
+             glass='minecraft:light_blue_stained_glass_pane', door='iron', stair='minecraft:quartz_stairs', light='minecraft:sea_lantern')
+MALL = place_building(28, -54, 33, 46, 0, P_MALL, y=4, floors=2, fh=5, roof='terrace', roof_access=True, name='ショッピングモール', kind='mall', interior='none', chests=0, win_step=4, edge=0, margin=0, back_door=True)
+if MALL:
+    f = MALL
+    # 中の店：両側に店。間仕切りは外壁の窓のない列（z=9,17,25,33）だけに付ける。入口は3マス
+    WALLS = (9, 17, 25, 33)
+    for k in range(2):
+        yb = k * 5
+        for side in (0, 1):
+            xa, xb, wallx = (1, 9, 10) if side == 0 else (23, 31, 22)
+            for lz in range(WALLS[0], WALLS[-1] + 1): f.box(wallx, yb + 1, lz, wallx, yb + 4, lz, 'minecraft:white_concrete')
+            for lz in WALLS: f.box(xa, yb + 1, lz, xb, yb + 4, lz, 'minecraft:white_concrete')
+            for si, (z1, z2) in enumerate(zip(WALLS, WALLS[1:])):
+                mz = (z1 + z2) // 2
+                f.box(wallx, yb + 1, mz - 1, wallx, yb + 3, mz + 1, 'minecraft:air')
+                for lz in (mz - 1, mz, mz + 1):
+                    kit.clear_need(*f.at(wallx - 1, yb + 1, lz)); kit.clear_need(*f.at(wallx + 1, yb + 1, lz))
+                cx = 2 if side == 0 else 30
+                for lz in range(z1 + 2, z2 - 1, 2): f.put(cx, yb + 1, lz, 'minecraft:barrel[facing=up]')
+                xw, yw, zw = f.at(cx + (3 if side == 0 else -3), yb + 1, z2 - 2)
+                kit.chest(xw, yw, zw, f.dir('north'), rich=(k == 1 and si == 1 and side == 0))
+        for lx in range(4, 30, 6):
+            for lz in range(6, 42, 6):
+                if f.get(lx, yb + 5, lz) != 'minecraft:air' and f.get(lx, yb + 4, lz) == 'minecraft:air': f.put(lx, yb + 4, lz, 'minecraft:sea_lantern')
+    # 吹き抜け（2階の床の真ん中）と手すり（角は柱）
+    for lx in range(13, 20):
+        for lz in range(14, 28): f.put(lx, 5, lz, 'minecraft:air')
+    for (lx, lz) in ((12, 13), (20, 13), (12, 28), (20, 28)): f.put(lx, 6, lz, 'minecraft:quartz_pillar')
+    for lx in range(13, 20):
+        for lz in (13, 28): kit.window(f, lx, 6, lz, 'x')
+    for lz in range(14, 28):
+        for lx in (12, 20): kit.window(f, lx, 6, lz, 'z')
+    f.box(15, 1, 19, 17, 1, 22, 'minecraft:quartz_block'); f.put(16, 2, 20, 'minecraft:azalea'); f.put(16, 2, 21, 'minecraft:flowering_azalea')
+    # 地下駐車場（床 y=-2、天井 y=3）：モールの中の階段（南東の角）から下りる
+    PY = -2
+    c1 = f.at(1, 0, 1); c2 = f.at(31, 0, 44)
+    xa, xb = sorted((c1[0], c2[0])); za, zb = sorted((c1[2], c2[2]))
+    kit.box(xa - 1, PY - 1, za - 1, xb + 1, PY + 5, zb + 1, 'minecraft:stone')
+    kit.box(xa, PY, za, xb, PY, zb, 'minecraft:smooth_stone')
+    kit.box(xa, PY + 1, za, xb, PY + 4, zb, 'minecraft:air')
+    for x in range(xa + 4, xb - 1, 6):
+        for z in range(za + 4, zb - 1, 7):
+            kit.col(x, z, PY + 1, PY + 4, 'minecraft:light_gray_concrete')
+    for x in range(xa + 2, xb, 5):
+        for z in range(za + 2, zb, 6):
+            if cv.get(x, PY + 4, z) == 'minecraft:air': kit.put(x, PY + 5, z, 'minecraft:sea_lantern')
+    GP = type('G', (), {'h': staticmethod(lambda x, z: PY)})()
+    for i, z in enumerate(range(za + 6, zb - 8, 8)):
+        for j_, x in enumerate((xa + 1, xb - 5)):
+            if (i + j_) % 3 != 2: mb.car(kit, GP, x, z, 'x', ['red', 'blue', 'white', 'black', 'yellow', 'gray'][(i + j_) % 6])
+    # 階段：ローカル x=28..24（上から下へ西向きに下る）、z=42,43
+    for lz in (42, 43):
+        for i in range(6):
+            lx = 28 - i; ytop = 4 - i     # 段の上面の高さ（立つ高さ ytop+1）
+            f.box(lx, -6, lz, lx, 3 - i, lz, 'minecraft:stone')
+            f.put(lx, 3 - i - 0, lz, 'minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]') if False else None
+            # ローカルの y は f.y0(=4) からの相対
+            f.put(lx, -1 - i, lz, 'minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]')
+            f.box(lx, -i, lz, lx, 1, lz, 'minecraft:air')
+            for h in (1, 2): kit.need_clear.add(f.at(lx, -1 - i + h, lz))
+        f.box(23, -6, lz, 23, -7, lz, 'minecraft:smooth_stone')
+    kit.chest(xa + 2, PY + 1, zb - 2, 'north'); kit.chest(xb - 3, PY + 1, za + 1, 'south', rich=True)
+    place(44, -30, 'ショッピングモール', 'medium')
+place(0, 0, '中央市街地', 'large')
+
+# 南西の街区（-61..-27, 5..57）：アパート・飲食店・本屋
+office(-60, 6, 14, 12, 0, 4, P_OFFICE[2], 'アパート', 'apartment', 2, 'gable')
+office(-42, 6, 14, 12, 0, 3, P_HOUSE[1], 'アパート', 'apartment', 2, 'hip')
+storefront(-60, 26, 13, 10, 0, Pal(wall='minecraft:red_terracotta', pillar='minecraft:dark_oak_log', band='minecraft:dark_oak_planks', floor='minecraft:dark_oak_planks', flat='minecraft:dark_oak_planks',
+           glass='minecraft:glass_pane', door='dark_oak', light='minecraft:lantern[hanging=true]'), 'ラーメン屋', 'restaurant')
+storefront(-44, 26, 16, 10, 0, P_OFFICE[3], '本屋', 'shop', 2, 'flat', 2)
+storefront(-60, 42, 15, 12, 0, Pal(wall='minecraft:light_gray_terracotta', pillar='minecraft:stone_bricks', band='minecraft:stone_bricks', floor='minecraft:oak_planks', flat='minecraft:stone_bricks',
+           glass='minecraft:glass_pane', door='oak'), '喫茶店', 'cafe')
+for (x, z) in ((-40, 44), (-32, 48)): mb.car(kit, G, x, z, 'x', ['blue', 'white'][x % 2])
+mb.crates(kit, G, -34, 52)
+place(-44, 30, '商店街', 'small')
+# 南の中央街区（-17..17, 5..57）：高層オフィスと銀行
+office(-16, 6, 17, 15, 0, 8, P_OFFICE[1], '高層オフィス', 'tower', 3)
+storefront(4, 6, 13, 12, 0, Pal(wall='minecraft:quartz_block', pillar='minecraft:quartz_pillar', band='minecraft:chiseled_quartz_block', floor='minecraft:polished_diorite', flat='minecraft:quartz_block',
+           glass='minecraft:glass_pane', door='iron', light='minecraft:sea_lantern'), '銀行', 'bank', 2)
+storefront(-16, 30, 14, 11, 0, P_OFFICE[3], '病院', 'clinic', 2, 'flat', 2)
+storefront(3, 30, 14, 12, 0, Pal(wall='minecraft:blue_terracotta', pillar='minecraft:smooth_stone', band='minecraft:smooth_stone', floor='minecraft:smooth_stone', flat='minecraft:smooth_stone',
+           glass='minecraft:glass_pane', door='iron', light='minecraft:sea_lantern'), '警察署', 'police', 2)
+for (x, z, ax) in ((-14, 48, 'x'), (-6, 52, 'x'), (6, 48, 'z'), (12, 49, 'x')): mb.car(kit, G, x, z, ax, ['black', 'white', 'gray', 'red'][abs(x) % 4])
+place(0, 30, 'ビジネス街', 'small')
+# 南東の街区（27..61, 5..57）：ホテル・駐車場
+office(28, 6, 18, 13, 0, 6, P_OFFICE[3], 'ホテル', 'hotel', 3)
+office(48, 6, 13, 12, 0, 3, P_OFFICE[2], 'アパート', 'apartment', 2, 'gable')
+for i, (x, z) in enumerate([(30, 30), (36, 30), (42, 30), (48, 30), (30, 42), (36, 42), (48, 42), (54, 30)]):
+    mb.car(kit, G, x, z, 'z', ['red', 'blue', 'white', 'black', 'yellow', 'green', 'gray', 'orange'][i])
+mb.van(kit, G, 42, 48, 'x', 'white')
+for x in range(28, 61):
+    for z in range(28, 57):
+        if not kit.claimed[x + OFF, z + OFF] and not ROADMASK[x + OFF, z + OFF]: cv.put(x, 4, z, 'minecraft:gray_concrete' if (x - 28) % 6 else 'minecraft:white_concrete')
+place(44, 30, '駐車場', 'small')
+
+# 下水道：市街地の下を南北に（マンホールのはしご）→ 川の土手の出口
+SEW_Y = -3
+sew = [(0, z) for z in range(-58, 120)]
+for (x, z) in sew:
+    for dx in range(-2, 3):
+        kit.col(x + dx, z, SEW_Y, SEW_Y + 3, 'minecraft:air')
+        kit.put(x + dx, SEW_Y - 1, z, 'minecraft:mossy_stone_bricks' if (z + dx) % 5 else 'minecraft:stone_bricks')
+        kit.put(x + dx, SEW_Y + 4, z, 'minecraft:stone_bricks')
+    for dx in (-3, 3): kit.col(x + dx, z, SEW_Y - 1, SEW_Y + 4, 'minecraft:stone_bricks')
+    kit.put(x, SEW_Y, z, 'minecraft:water') if False else None
+    if z % 10 == 0: kit.put(x - 2, SEW_Y + 3, z, 'minecraft:lantern[hanging=true]')
+for (x, z) in sew:
+    for dx in range(-2, 3): kit.clear_need(x + dx, SEW_Y, z) if dx in (-1, 1) else None
+# 出口：川の土手（北岸）へ階段で上がる
+ex = 0
+ez = max(z for (_, z) in sew)
+for i in range(1, 10):
+    z = ez + i; y = SEW_Y + i
+    if WATER[ex + OFF, z + OFF]: break
+    for dx in range(-2, 3):
+        kit.put(ex + dx, y - 1, z, 'minecraft:stone_bricks'); kit.col(ex + dx, z, y, y + 3, 'minecraft:air')
+    for dx in (-3, 3): kit.col(ex + dx, z, y - 1, y + 3, 'minecraft:stone_bricks')
+    if y >= G.h(ex, z): break
+    for dx in range(-2, 3): kit.put(ex + dx, y + 4, z, 'minecraft:stone_bricks')
+# マンホール（はしご）
+for z in (-55, 3, 59):
+    for y in range(SEW_Y, 5): kit.put(2, y, z, 'minecraft:ladder[facing=west,waterlogged=false]')
+    kit.put(3, SEW_Y + 4, z, 'minecraft:stone_bricks')
+    for y in range(SEW_Y + 4, 5): kit.put(3, y, z, 'minecraft:stone_bricks')
+    kit.put(2, 5, z, 'minecraft:air')
+for z in (-20, 40, 100): kit.chest(-2, SEW_Y, z, 'east')
+place(0, 110, '下水道の出口', 'small')
+
+# ====================================================================== ダムと貯水池
+DAM_Z = (-148, -144); DAM_Y = 22
+# 管理塔（下流側の西：地面から堤の高さまで階段）
+TW = place_building(112, -140, 11, 10, 2, Pal(wall='minecraft:light_gray_concrete', pillar='minecraft:smooth_stone', band='minecraft:smooth_stone', floor='minecraft:smooth_stone', flat='minecraft:smooth_stone',
+                    glass='minecraft:glass_pane', door='iron', stair='minecraft:stone_brick_stairs', light='minecraft:sea_lantern'),
+                    y=DAM_Y - 16, floors=4, fh=4, roof='terrace', roof_access=True, name='ダムの管理塔', kind='dam_tower', interior='office', chests=2, edge=0)
+for x in range(112, 169):
+    for z in range(DAM_Z[0], DAM_Z[1] + 1):
+        kit.col(x, z, -2, DAM_Y - 1, 'minecraft:smooth_stone' if z != DAM_Z[1] else 'minecraft:light_gray_concrete')
+        kit.put(x, DAM_Y, z, 'minecraft:polished_andesite'); kit.col(x, z, DAM_Y + 1, DAM_Y + 6, 'minecraft:air')
+        G.H[x + OFF, z + OFF] = DAM_Y; kit.claimed[x + OFF, z + OFF] = True
+    for z in (DAM_Z[0] - 1, DAM_Z[1] + 1):
+        kit.put(x, DAM_Y, z, 'minecraft:polished_andesite'); kit.put(x, DAM_Y + 1, z, 'minecraft:andesite_wall'); kit.claimed[x + OFF, z + OFF] = True
+        kit.col(x, z, -2, DAM_Y - 1, 'minecraft:smooth_stone')
+    for z in range(DAM_Z[0], DAM_Z[1] + 1): kit.clear_need(x, DAM_Y + 1, z) if z == -146 else None
+    if x % 8 == 0: kit.lamp(x, DAM_Y + 1, DAM_Z[1], 'minecraft:andesite_wall')
+# 堤の両端は山へつながる（端を山の斜面まで埋める）
+for x in list(range(104, 112)) + list(range(169, 177)):
+    for z in range(DAM_Z[0] - 1, DAM_Z[1] + 2):
+        if G.h(x, z) < DAM_Y:
+            kit.col(x, z, G.h(x, z) + 1, DAM_Y, 'minecraft:stone'); G.H[x + OFF, z + OFF] = DAM_Y
+        kit.col(x, z, G.h(x, z) + 1, G.h(x, z) + 6, 'minecraft:air', lock=False)
+# 放水口（滝）：堤の下流側の上から水を落とす（水源は一番上の列だけ）
+for x in range(138, 143):
+    kit.put(x, DAM_Y - 3, DAM_Z[1] + 1, 'minecraft:water')
+# 管理塔の屋上から堤の上へ渡る通路
+if TW:
+    tx = TW.at(5, 0, 0)[0]
+    for z in range(-142, -139):
+        kit.put(tx, DAM_Y, z, 'minecraft:polished_andesite'); kit.col(tx, z, DAM_Y + 1, DAM_Y + 3, 'minecraft:air'); kit.clear_need(tx, DAM_Y + 1, z)
+place(140, -160, 'ダムと貯水池', 'large')
+
+# ====================================================================== 工業地区（東：x 118..188, z -70..34）
+P_WARE = [Pal(wall='minecraft:light_gray_concrete', pillar='minecraft:gray_concrete', band='minecraft:gray_concrete', floor='minecraft:smooth_stone', roof='minecraft:cut_copper_stairs',
+              roof_full='minecraft:cut_copper', roof_slab='minecraft:cut_copper_slab', door='iron', light='minecraft:sea_lantern', flat='minecraft:gray_concrete'),
+          Pal(wall='minecraft:brown_terracotta', pillar='minecraft:dark_oak_log', band='minecraft:stone_bricks', floor='minecraft:smooth_stone', roof='minecraft:deepslate_tile_stairs',
+              roof_full='minecraft:deepslate_tiles', roof_slab='minecraft:deepslate_tile_slab', door='iron', light='minecraft:lantern[hanging=true]', flat='minecraft:stone_bricks')]
+def warehouse(x0, z0, w, d, r, p, name='倉庫'):
+    f = place_building(x0, z0, w, d, r, p, floors=1, fh=7, roof='gable', name=name, kind='warehouse', interior='none', chests=2, win_step=5, edge=6, back_door=True)
+    if not f: return None
+    # 棚の列（2マスの通路）
+    for lx in range(3, w - 3, 4):
+        for lz in range(2, d - 3):
+            if lz in (d // 2, d // 2 - 1): continue
+            f.put(lx, 1, lz, 'minecraft:barrel[facing=up]'); f.put(lx, 2, lz, 'minecraft:spruce_planks' if lz % 2 else 'minecraft:barrel[facing=up]')
+            f.put(lx, 3, lz, 'minecraft:spruce_slab')
+    for lx in range(2, w - 2, 4): f.put(lx, 6, d // 2, 'minecraft:sea_lantern') if f.get(lx, 7, d // 2) != 'minecraft:air' else None
+    return f
+warehouse(132, -66, 22, 14, 0, P_WARE[0], '倉庫1'); warehouse(160, -66, 22, 14, 0, P_WARE[1], '倉庫2')
+warehouse(132, -34, 20, 13, 0, P_WARE[1], '倉庫3')
+# 工場と煙突
+FAC = place_building(156, -33, 26, 16, 0, P_WARE[0], floors=1, fh=6, roof='flat', name='工場', kind='factory', interior='factory', chests=3, win_step=4, edge=6, back_door=True)
+if FAC:
+    cx, _, cz = FAC.at(22, 0, 3)
+    yb = FAC.y0 + 6
+    for y in range(yb + 1, yb + 18):
+        for (dx, dz) in ((-1, -1), (0, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (0, 1), (1, 1)):
+            kit.put(cx + dx, y, cz + dz, 'minecraft:bricks' if (y // 3) % 3 else 'minecraft:red_nether_bricks')
+    kit.put(cx, yb + 18, cz, 'minecraft:campfire[lit=true,signal_fire=true,facing=north,waterlogged=false]') if False else None
+    mb.pipe_run(kit, G, 158, -15, 10, 'x'); mb.pipe_run(kit, G, 172, -15, 8, 'x')
+# コンテナ置き場
+cols_ = ['blue', 'red', 'green', 'orange', 'white', 'cyan', 'yellow', 'brown']
+k = 0
+for gx in range(0, 4):
+    for gz in range(0, 3):
+        x0 = 132 + gx * 13; z0 = 1 + gz * 7
+        f = mb.container(kit, G, x0, z0, 'x', cols_[k % len(cols_)], stack=1 + (k % 3 == 0))
+        if f and k % 2 == 0:
+            xx, yy, zz = f.at(3, 1, 1); kit.chest(xx, yy, zz, f.dir('east'))
+        k += 1
+place(155, -20, '工業地区', 'large')
+# 工事現場（鉄骨の建物とクレーン）
+CS = (130, 30)
+if kit.reserve(CS[0], CS[1], CS[0] + 22, CS[1] + 14, 'construction', '工事現場', 'building', 1, 6):
+    y = site_y(CS[0], CS[1], CS[0] + 22, CS[1] + 14)
+    level_site(kit, G, CS[0], CS[1], CS[0] + 22, CS[1] + 14, y, top='minecraft:coarse_dirt', margin=3)
+    for x in range(CS[0], CS[0] + 23):
+        for z in range(CS[1], CS[1] + 15): cv.put(x, y, z, 'minecraft:coarse_dirt' if (x * 7 + z) % 5 else 'minecraft:gravel')
+    bx, bz = CS[0] + 3, CS[1] + 3
+    for fl in range(3):
+        yy = y + fl * 5
+        kit.box(bx, yy, bz, bx + 12, yy, bz + 8, 'minecraft:smooth_stone' if fl else 'minecraft:stone')
+        for (a, b) in ((0, 0), (12, 0), (0, 8), (12, 8), (6, 0), (6, 8)):
+            kit.col(bx + a, bz + b, yy + 1, yy + 4, 'minecraft:iron_block' if fl < 2 else 'minecraft:light_gray_concrete')
+    for fl in range(2):   # 床を全部置いてから、足場の階段と上の床の穴
+        yy = y + fl * 5
+        for i in range(5):
+            kit.put(bx + 2 + i, yy + 1 + i, bz + 1, 'minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]')
+            kit.col(bx + 2 + i, bz + 1, yy + 2 + i, yy + 4 + i, 'minecraft:air')
+            for h in (1, 2): kit.need_clear.add((bx + 2 + i, yy + 1 + i + h, bz + 1))
+        kit.clear_need(bx + 7, yy + 6, bz + 1)
+    kit.chest(bx + 9, y + 11, bz + 5, 'west', rich=True); kit.chest(bx + 9, y + 1, bz + 4, 'west')
+    # クレーン
+    cx, cz = CS[0] + 19, CS[1] + 11
+    for yy in range(y + 1, y + 26):
+        kit.put(cx, yy, cz, 'minecraft:yellow_concrete'); kit.put(cx + 1, yy, cz, 'minecraft:ladder[facing=east,waterlogged=false]') if False else None
+    for i in range(-20, 7): kit.put(cx + i, y + 26, cz, 'minecraft:yellow_concrete' if i % 3 else 'minecraft:yellow_terracotta')
+    for yy in range(y + 18, y + 26): kit.put(cx - 16, yy, cz, 'minecraft:iron_chain[axis=y]')
+    kit.put(cx - 16, y + 17, cz, 'minecraft:iron_block')
+    for (x, z) in ((CS[0] + 1, CS[1] + 13), (CS[0] + 16, CS[1] + 1)): mb.crates(kit, G, x, z, 4, 'minecraft:stripped_spruce_log[axis=x]', 'materials')
+    place(CS[0] + 11, CS[1] + 7, '工事現場', 'medium')
+
+# ====================================================================== 農村（西）
+P_FARM = Pal(wall='minecraft:red_terracotta', pillar='minecraft:stripped_spruce_log', band='minecraft:spruce_planks', floor='minecraft:spruce_planks', roof='minecraft:dark_oak_stairs',
+             roof_full='minecraft:dark_oak_planks', roof_slab='minecraft:dark_oak_slab', door='spruce', light='minecraft:lantern[hanging=true]')
+place_building(-176, -46, 17, 12, 0, P_FARM, floors=1, fh=6, roof='gable', name='納屋', kind='barn', interior='hall', chests=2, path_to=(-150, -40))
+place_building(-132, -46, 15, 11, 0, P_FARM, floors=1, fh=6, roof='gable', name='納屋', kind='barn', interior='hall', chests=2, path_to=(-150, -40))
+place_building(-174, 20, 11, 9, 0, P_HOUSE[5], floors=2, roof='gable', name='農家', kind='farmhouse', chests=2, path_to=(-160, 0))
+place_building(-134, 20, 10, 9, 2, P_HOUSE[0], floors=1, roof='gable', name='農家', kind='farmhouse', chests=1, path_to=(-140, 0))
+# 温室
+GH = place_building(-118, 34, 13, 9, 0, Pal(wall='minecraft:glass', pillar='minecraft:white_concrete', band='minecraft:white_concrete', floor='minecraft:dirt_path', flat='minecraft:glass',
+                    glass='minecraft:glass_pane', door='birch', roof='minecraft:quartz_stairs', roof_full='minecraft:glass', roof_slab='minecraft:quartz_slab'), floors=1, roof='gable',
+                    name='温室', kind='greenhouse', interior='none', chests=1)
+def silo(x, z, h=14):
+    if not kit.reserve(x - 3, z - 3, x + 3, z + 3, 'silo', 'サイロ', 'building', 1): return
+    y = G.h(x, z)
+    for yy in range(y + 1, y + h):
+        for dx in range(-3, 4):
+            for dz in range(-3, 4):
+                d = math.hypot(dx, dz)
+                if 2.2 <= d < 3.2: kit.put(x + dx, yy, z + dz, 'minecraft:white_terracotta' if (yy // 2) % 2 else 'minecraft:light_gray_terracotta')
+    for dx in range(-3, 4):
+        for dz in range(-3, 4):
+            if math.hypot(dx, dz) < 3.2: kit.put(x + dx, y + h, z + dz, 'minecraft:cut_copper'); kit.put(x + dx, y, z + dz, 'minecraft:stone')
+    kit.put(x, y + h + 1, z, 'minecraft:cut_copper_slab')
+    # 入口（南）
+    kit.door(Frame(kit, x, y, z + 3, 1, 1, 0), 0, 1, 0, 'south', 'spruce')
+    kit.put(x, y, z + 4, 'minecraft:stone'); kit.col(x, z + 4, y + 1, y + 3, 'minecraft:air')
+    kit.chest(x, y + 1, z - 1, 'south')
+silo(-136, -8); silo(-112, -30)
+def windmill(x, z):
+    if not kit.reserve(x - 4, z - 4, x + 4, z + 4, 'windmill', '風車', 'building', 1): return
+    y = site_y(x - 3, z - 3, x + 3, z + 3); level_site(kit, G, x - 4, z - 4, x + 4, z + 4, y, margin=2)
+    f = building(kit, x - 3, z - 3, 7, 7, 0, y, Pal(wall='minecraft:white_terracotta', pillar='minecraft:stripped_spruce_log', band='minecraft:spruce_planks', roof='minecraft:spruce_stairs',
+                 roof_full='minecraft:spruce_planks', roof_slab='minecraft:spruce_slab', door='spruce'), floors=1, fh=6, roof='hip', kind='windmill', interior='none', chests=1, reserve=False)
+    hx, hz = x, z - 4; hy = y + 8
+    kit.put(hx, hy, hz, 'minecraft:stripped_spruce_log[axis=z]'); kit.post(hx, hy, hz)
+    for i in range(1, 6):
+        for (dx, dy) in ((0, 1), (1, 0), (0, -1), (-1, 0)):
+            px_, py_ = hx + dx * i, hy + dy * i
+            if py_ <= y + 2: continue
+            kit.put(px_, py_, hz - 1, 'minecraft:stripped_spruce_log[axis=x]' if i == 1 else 'minecraft:white_wool')
+            if i >= 2:
+                sx_, sy_ = (px_ + dy, py_ - dx)
+                if sy_ > y + 2: kit.put(sx_, sy_, hz - 1, 'minecraft:white_wool')
+windmill(-180, -12); windmill(-120, -10)
+# 畑
 def field(x1, z1, x2, z2, crop):
-    y = B.h((x1 + x2) // 2, (z1 + z2) // 2)
-    if not cv.free(x1, z1, x2, z2): return
-    B.level(x1, z1, x2, z2, y, margin=1)
+    if not kit.reserve(x1, z1, x2, z2, 'field', '畑', 'area', 0): return
+    y = site_y(x1, z1, x2, z2); level_site(kit, G, x1, z1, x2, z2, y, margin=2)
     for x in range(x1, x2 + 1):
         for z in range(z1, z2 + 1):
-            if (z - z1) % 5 == 2: cv.put(x, y, z, 'minecraft:water')
-            else:
-                cv.put(x, y, z, 'minecraft:farmland[moisture=7]'); cv.put(x, y + 1, z, crop)
-    for x in range(x1 - 1, x2 + 2):
-        for z in (z1 - 1, z2 + 1):
-            if (x - x1) % 6 and rng.random() < 0.85: cv.put(x, B.h(x, z) + 1, z, 'minecraft:oak_fence')
-    cv.claim(x1, z1, x2, z2, 'field')
-field(FX - 30, FZ - 14, FX - 12, FZ - 2, 'minecraft:wheat[age=7]')
-field(FX + 8, FZ - 34, FX + 26, FZ - 24, 'minecraft:carrots[age=7]')
-field(FX - 34, FZ + 22, FX - 16, FZ + 34, 'minecraft:potatoes[age=7]')
-field(FX + 10, FZ + 24, FX + 26, FZ + 36, 'minecraft:wheat[age=7]')
-for _ in range(16):
-    a, c = int(rng.integers(-36, 37)), int(rng.integers(-36, 37))
-    x, z = FX + a, FZ + c
-    if cv.free(x - 1, z - 1, x + 1, z + 1, 1):
-        y = B.h(x, z)
-        for k in range(int(rng.integers(1, 3))): cv.put(x, y + 1 + k, z, 'minecraft:hay_block[axis=y]')
-        cv.put(x + 1, y + 1, z, 'minecraft:hay_block[axis=x]'); cv.claim(x - 1, z - 1, x + 1, z + 1, 'hay')
-for (a, c) in ((-6, -10), (10, 10)):
-    x, z = FX + a, FZ + c; y = B.h(x, z)
-    cv.box(x, y + 1, z, x, y + 2, z, 'minecraft:oak_fence'); cv.put(x, y + 3, z, 'minecraft:carved_pumpkin[facing=south]')
-    cv.put(x - 1, y + 2, z, 'minecraft:hay_block[axis=x]'); cv.put(x + 1, y + 2, z, 'minecraft:hay_block[axis=x]')
-cv.chest(FX + 1, B.h(FX + 1, FZ - 12) + 1, FZ - 12, 'south')
-cv.claim(FX - 38, FZ - 38, FX + 38, FZ + 38, 'farm')
+            if (x - x1) % 5 == 2: cv.put(x, y, z, 'minecraft:water'); kit.put(x, y + 1, z, 'minecraft:air', lock=False)
+            else: cv.put(x, y, z, 'minecraft:farmland[moisture=7]'); cv.put(x, y + 1, z, f'minecraft:{crop}[age=7]')
+    garden_fence(x1 - 1, z1 - 1, x2 + 1, z2 + 1, ((x1 + x2) // 2, z2 + 1), 'minecraft:spruce_fence')
+field(-186, -28, -164, -18, 'wheat'); field(-140, -28, -126, -18, 'carrots'); field(-186, 32, -176, 44, 'potatoes'); field(-112, 8, -100, 22, 'wheat')
+for (x, z) in ((-160, -18), (-168, 8), (-120, 4), (-142, 10), (-178, 2)): mb.hay(kit, G, x, z)
+place(-150, -5, '農村', 'large')
 
-# ====================================================================== 南東：鏡湖
-place(LX, LZ, '鏡湖')
-IX, IZ = LX + 6, LZ - 4
-B.round_tower(IX, IZ, 4, 16, y=1, wall='stone_bricks', wall2='mossy_stone_bricks', top='crenel', door='w', chest_top=True, rich=True)
-place(IX, IZ, '湖の塔')
-# 桟橋（岸から島へ）
-for i in range(0, 70):
-    x = LX - 60 + i; z = LZ - 4
-    if x > IX - 3: break
-    if not WATER[x + OFF, z + OFF] and B.h(x, z) >= 0 and x < LX - 20: continue
-    for s in (-1, 0, 1): cv.put(x, 0, z + s, 'minecraft:spruce_planks'); cv.box(x, 1, z + s, x, 3, z + s, 'minecraft:air')
-    if i % 4 == 0:
-        for s in (-2, 2): cv.box(x, -6, z + s, x, 1, z + s, 'minecraft:spruce_log')
-# 舟小屋・漁師の小屋
-for (x1, z1, x2, z2, d) in ((LX - 50, LZ - 22, LX - 43, LZ - 15, 'e'), (LX - 18, LZ + 44, LX - 11, LZ + 51, 'n'), (LX + 30, LZ - 52, LX + 38, LZ - 45, 's')):
-    if cv.free(x1, z1, x2, z2, 1): B.house(x1, z1, x2, z2, door=d, floors=1, style='farm')
-cv.claim(LX - 60, LZ - 6, IX - 5, LZ - 2, 'pier')
+# ====================================================================== 住宅街（南西）と学校
+HOUSES = []
+HOUSE_PLANS = [  # (w, d, floors, roof)
+    (9, 7, 1, 'gable'), (11, 9, 2, 'gable'), (12, 10, 2, 'terrace'), (10, 10, 2, 'hip'), (13, 8, 1, 'hip'), (9, 9, 2, 'gable'), (10, 8, 1, 'gable'), (12, 9, 2, 'hip')]
+def house_lot(x0, z0, r, plan, pal, road_pt):
+    w, d, fl, roof = plan
+    f = place_building(x0, z0, w, d, r, pal, floors=fl, roof=roof, roof_access=(roof == 'terrace'), name='家', kind='house', interior='house', chests=1, back_door=False, path_to=road_pt)
+    if not f: return None
+    HOUSES.append((f, w, d))
+    # 煙突（切妻・寄棟の家）
+    if roof != 'terrace':
+        cx, cz = f.xz(1, 1); yt = f.y0 + fl * 4 + max(w, d) // 2 + 2
+        cells = {(cx, yy, cz) for yy in range(f.y0 + fl * 4 + 1, yt)}
+        for c in cells: kit.put(*c, 'minecraft:bricks')
+        kit.roofs[:] = [r_ for r_ in kit.roofs if r_[:3] not in cells]
+    # 玄関のひさし（扉の上に板）
+    dxl = w // 2
+    for a in (dxl - 1, dxl, dxl + 1): f.put(a, 4 if fl == 1 else 4, d, pal.roof_slab) if True else None
+    # 庭：柵で囲む（扉の前にゲート）
+    bx1, bz1, bx2, bz2 = f.bbox()
+    fx, _, fz = f.at(dxl, 0, d + 2)
+    return f
+def house_row(zr, half, xs, skip=(), seed=0):
+    """道の両側に家を並べる（幅に合わせて詰める。間は3マス以上）。"""
+    n = 0
+    x_start, x_end = xs.start, xs.stop
+    for side in (0, 1):
+        xr = x_start; i = 0
+        while xr < x_end:
+            plan = HOUSE_PLANS[(i * 3 + side * 5 + seed) % len(HOUSE_PLANS)]; pal = P_HOUSE[(i * 5 + side * 3 + seed) % len(P_HOUSE)]
+            w, d, fl, roof = plan
+            i += 1
+            if any(a <= xr <= b or a <= xr + w <= b for a, b in skip): xr += 4; continue
+            if xr + w > x_end: break
+            if side == 0: z0, r = zr - half - 3 - (d - 1), 0
+            else: z0, r = zr + half + 3, 2
+            f = house_lot(xr, z0, r, plan, pal, (xr + w // 2, zr - half - 1 if side == 0 else zr + half + 1))
+            if f is not None: n += 1; xr += w + 4
+            else: xr += 3
+    return n
+print('houses SW', house_row(76, 3, range(-186, -96, 15), seed=1) + house_row(108, 2, range(-186, -80, 15), skip=((-136, -88),), seed=4))
+place(-130, 96, '住宅街', 'large')
+# 学校（-126..-86, 112..148）：校舎（3階）・体育館・校庭
+SC = place_building(-132, 114, 30, 11, 0, Pal(wall='minecraft:white_concrete', pillar='minecraft:light_gray_concrete', band='minecraft:light_gray_concrete', floor='minecraft:birch_planks',
+                    flat='minecraft:light_gray_concrete', glass='minecraft:glass_pane', door='birch', stair='minecraft:birch_stairs', light='minecraft:sea_lantern'),
+                    floors=3, fh=4, roof='terrace', roof_access=True, name='学校', kind='school', interior='office', chests=4, win_step=3, edge=6, back_door=True)
+GYM = place_building(-132, 129, 18, 13, 0, Pal(wall='minecraft:light_gray_concrete', pillar='minecraft:white_concrete', band='minecraft:white_concrete', floor='minecraft:oak_planks',
+                     roof='minecraft:cut_copper_stairs', roof_full='minecraft:cut_copper', roof_slab='minecraft:cut_copper_slab', door='iron', light='minecraft:sea_lantern'),
+                     floors=1, fh=7, roof='gable', name='体育館', kind='gym', interior='none', chests=2, win_step=4, edge=6)
+if kit.reserve(-110, 129, -88, 146, 'field', '校庭', 'area', 1, 6):
+    for x in range(-110, -87):
+        for z in range(129, 147): cv.put(x, G.h(x, z), z, 'minecraft:coarse_dirt' if x in (-110, -88) or z in (129, 146) else 'minecraft:grass_block')
+    for (gz, fc) in ((129, 'south'), (145, 'north')):
+        gzz = gz if gz == 129 else 146
+        for x in range(-101, -96): kit.put(x, G.h(x, gzz) + 3, gzz, 'minecraft:white_concrete')
+        for x in (-101, -97): kit.col(x, gzz, G.h(x, gzz) + 1, G.h(x, gzz) + 2, 'minecraft:white_concrete')
+place(-106, 128, '学校', 'medium')
 
-# ====================================================================== 南：大渓谷（谷底に上位チェスト、はしごで出入り）
-place(0, 152, '大渓谷')
-for (x, z, rich) in ((-48, 160, True), (12, 150, False), (50, 168, True), (-80, 176, False), (30, 156, False)):
-    h = B.h(x, z)
-    if h > -10: continue
-    cv.chest(x, h + 1, z, 'north', rich=rich)
-    # 谷底の野営地
-    for (a, c) in ((2, 1), (-2, 1)): cv.put(x + a, h + 1, z + c, 'minecraft:barrel[facing=up]')
-    cv.put(x, h + 1, z + 2, 'minecraft:campfire[lit=false]')
-# はしご（谷の両側）：谷底の壁ぎわに板の柱とはしご、上で縁へ渡す
-def canyon_ladder(x, zc, dz):
-    hf = B.h(x, zc); zl = zc
-    while B.h(x, zl + dz) <= hf + 1 and abs(zl - zc) < 10: zl += dz
-    zb = zl + dz
-    hr = max(B.h(x, zb + dz * k) for k in range(0, 12))
-    for y in range(hf + 1, hr + 1):
-        if passable(cv.get(x, y, zb)): cv.put(x, y, zb, 'minecraft:spruce_planks')
-        cv.put(x, y, zl, f'minecraft:ladder[facing={"north" if dz > 0 else "south"}]')
-    cv.put(x, hr + 1, zl, f'minecraft:ladder[facing={"north" if dz > 0 else "south"}]')
-    cv.box(x, hr + 2, zl, x, hr + 3, zl, 'minecraft:air')
-    k = 1
-    while B.h(x, zb + dz * k) < hr and k < 12:
-        cv.put(x, hr, zb + dz * k, 'minecraft:spruce_planks'); cv.box(x, hr + 1, zb + dz * k, x, hr + 2, zb + dz * k, 'minecraft:air'); k += 1
-    cv.box(x, hr + 1, zb, x, hr + 2, zb, 'minecraft:air')
-for (x, zc) in ((-30, 152), (20, 154), (-70, 170), (46, 166), (-50, 160), (0, 150)):
-    if B.h(x, zc) > -10:
-        # 谷の中心を探す
-        best = min(range(zc - 10, zc + 11), key=lambda z: B.h(x, z)); zc = best
-    canyon_ladder(x, zc, -1); canyon_ladder(x + 3, zc, 1)
-# ====================================================================== 南西：古森と遺跡
-FOX, FOZ = -135, 115
-place(FOX, FOZ, '古森'); place(FOX - 8, FOZ + 22, '森の遺跡')
-SX_, SZ_ = FOX - 8, FOZ + 22
-sy = B.h(SX_, SZ_)
-B.level(SX_ - 12, SZ_ - 12, SX_ + 12, SZ_ + 12, sy, top='minecraft:moss_block', margin=3)
-for k in range(10):
-    a = k * math.tau / 10; x, z = SX_ + round(math.cos(a) * 10), SZ_ + round(math.sin(a) * 10)
-    hh = [7, 3, 6, 7, 2, 7, 5, 7, 4, 6][k]
-    cv.box(x, sy + 1, z, x, sy + hh, z, 'minecraft:mossy_stone_bricks')
-    cv.put(x, sy + 1, z, 'minecraft:chiseled_stone_bricks')
-    if hh == 7:
-        b = (k + 1) % 10; a2 = b * math.tau / 10
-        nx, nz = SX_ + round(math.cos(a2) * 10), SZ_ + round(math.sin(a2) * 10)
-        if [7, 3, 6, 7, 2, 7, 5, 7, 4, 6][b] == 7:
-            L = max(abs(nx - x), abs(nz - z))
-            for i in range(L + 1): cv.put(round(x + (nx - x) * i / L), sy + 8, round(z + (nz - z) * i / L), 'minecraft:mossy_stone_brick_slab[type=bottom]')
-for a in range(-3, 4):
-    for c in range(-3, 4):
-        if max(abs(a), abs(c)) <= 3: cv.put(SX_ + a, sy, SZ_ + c, 'minecraft:mossy_stone_bricks' if (a + c) % 2 else 'minecraft:stone_bricks')
-cv.box(SX_ - 1, sy + 1, SZ_ - 1, SX_ + 1, sy + 1, SZ_ + 1, 'minecraft:mossy_stone_brick_slab[type=bottom]')
-cv.chest(SX_, sy + 2, SZ_, 'north', rich=True)
-for (a, c) in ((-2, 0), (2, 0), (0, -2), (0, 2)): cv.put(SX_ + a, sy + 1, SZ_ + c, 'minecraft:moss_carpet')
-cv.claim(SX_ - 12, SZ_ - 12, SX_ + 12, SZ_ + 12, 'shrine')
-# 木こりの小屋・ツリーハウス代わりの見張り台
-B.house(FOX + 18, FOZ - 18, FOX + 26, FOZ - 10, door='n', floors=1, style='snow')
-B.watchtower(FOX - 30, FOZ - 10, hgt=9)
+# 東の住宅街（南東 x 104..188, z 80..150）
+print('houses SE', house_row(80, 3, range(102, 188, 15), skip=((131, 146), (161, 176)), seed=2) + house_row(115, 2, range(102, 188, 15), skip=((131, 146), (161, 176)), seed=7))
+place(146, 110, '東の住宅街', 'medium')
+# 給水塔
+def water_tower(x, z):
+    if not kit.reserve(x - 4, z - 4, x + 4, z + 4, 'water_tower', '給水塔', 'building', 1, 6): return
+    y = G.h(x, z)
+    for (dx, dz) in ((-3, -3), (3, -3), (-3, 3), (3, 3)): kit.col(x + dx, z + dz, y + 1, y + 14, 'minecraft:iron_block')
+    for yy in range(y + 15, y + 21):
+        for dx in range(-4, 5):
+            for dz in range(-4, 5):
+                d = math.hypot(dx, dz)
+                if d < 4.3 and (d > 3.2 or yy in (y + 15, y + 20)): kit.put(x + dx, yy, z + dz, 'minecraft:light_blue_terracotta' if yy != y + 20 else 'minecraft:cut_copper')
+    for yy in range(y + 1, y + 15): kit.put(x, yy, z - 3, 'minecraft:ladder[facing=north,waterlogged=false]') if False else None
+water_tower(176, 136)
+place(176, 136, '給水塔', 'small')
+# ガソリンスタンド（南東の道ぞい）
+GS = place_building(118, 92 - 2, 11, 8, 2, Pal(wall='minecraft:white_concrete', pillar='minecraft:red_concrete', band='minecraft:red_concrete', floor='minecraft:smooth_stone', flat='minecraft:red_concrete',
+                    glass='minecraft:glass_pane', door='iron', light='minecraft:sea_lantern'), floors=1, roof='flat', name='ガソリンスタンド', kind='gas_station', interior='shop', chests=1)
+place(122, 92, 'ガソリンスタンド', 'small')
 
-# ====================================================================== 西：灰の村（廃村）
-VX, VZ = -158, -4
-place(VX, VZ, '灰の村')
-for (a, c, w, d, dr) in ((-14, -14, 7, 6, 's'), (2, -18, 8, 7, 's'), (14, -6, 6, 8, 'w'), (-18, 2, 7, 7, 'e'), (4, 8, 8, 6, 'n'), (-6, 16, 7, 6, 'n'), (14, 14, 6, 6, 'w')):
-    x1, z1 = VX + a, VZ + c
-    if max(abs(x1), abs(z1), abs(x1 + w), abs(z1 + d)) > 185: continue
-    if cv.free(x1, z1, x1 + w, z1 + d, 1): B.house(x1, z1, x1 + w, z1 + d, door=dr, floors=1 if rng.random() < 0.6 else 2, style='burnt', ruined=0.35)
-B.well(VX, VZ - 2, ruined=True)
-for (a, c, ax) in ((8, 0, 'x'), (-10, 10, 'z'), (0, -26, 'x')):
-    if cv.free(VX + a - 1, VZ + c - 1, VX + a + 4, VZ + c + 4): B.cart(VX + a, VZ + c, ax); cv.claim(VX + a - 1, VZ + c - 1, VX + a + 4, VZ + c + 4, 'cart')
-cv.claim(VX - 26, VZ - 26, VX + 26, VZ + 26, 'village')
+# ====================================================================== 森林公園（北西）
+for t in range(1100):
+    x, z = int(rng.integers(-196, -96)), int(rng.integers(-196, -102))
+    if math.hypot(x + 150, z + 150) > 62 or rng.random() < 0.35: continue
+    mb.tree(kit, G, x, z, ['oak', 'birch', 'spruce', 'dark'][int(rng.integers(0, 4))])
+def cabin(x0, z0, r):
+    return place_building(x0, z0, 9, 7, r, Pal(wall='minecraft:spruce_planks', pillar='minecraft:spruce_log', band='minecraft:stripped_spruce_log', floor='minecraft:spruce_planks',
+                          roof='minecraft:spruce_stairs', roof_full='minecraft:spruce_planks', roof_slab='minecraft:spruce_slab', door='spruce'), floors=1, roof='gable', name='丸太小屋', kind='cabin', chests=1, edge=10)
+for (x, z, r) in ((-176, -176, 0), (-150, -184, 0), (-126, -168, 1), (-180, -140, 3), (-140, -128, 2), (-112, -186, 0)): cabin(x, z, r)
+# 展望台（森の中）
+def lookout(x, z, h=12):
+    if not kit.reserve(x - 2, z - 2, x + 3, z + 3, 'lookout', '展望台', 'building', 2, 8): return
+    y = G.h(x, z)
+    for (dx, dz) in ((0, 0), (3, 0), (0, 3), (3, 3)): kit.col(x + dx, z + dz, y + 1, y + h, 'minecraft:stripped_spruce_log')
+    kit.box(x - 1, y + h + 1, z - 1, x + 4, y + h + 1, z + 4, 'minecraft:spruce_planks')
+    for yy in range(y + 1, y + h + 2): kit.put(x + 1, yy, z + 1, 'minecraft:ladder[facing=south,waterlogged=false]') if False else None
+    # はしご（中の柱に沿って）
+    kit.col(x + 1, z + 2, y + 1, y + h, 'minecraft:spruce_planks')
+    for yy in range(y + 1, y + h + 2): kit.put(x + 1, yy, z + 1, 'minecraft:ladder[facing=north,waterlogged=false]')
+    for a in range(-1, 5):
+        for b in (-1, 4):
+            kit.put(x + a, y + h + 2, z + b, 'minecraft:spruce_fence'); kit.put(x + b, y + h + 2, z + a, 'minecraft:spruce_fence')
+    kit.put(x + 1, y + h + 2, z + 1, 'minecraft:air')
+    kit.box(x - 1, y + h + 4, z - 1, x + 4, y + h + 4, z + 4, 'minecraft:spruce_slab')
+    for (dx, dz) in ((-1, -1), (4, -1), (-1, 4), (4, 4)): kit.col(x + dx, z + dz, y + h + 2, y + h + 3, 'minecraft:spruce_fence')
+    kit.chest(x + 2, y + h + 2, z + 2, 'west')
+lookout(-150, -150); lookout(-104, -110, 10)
+for (x, z) in ((-162, -164), (-132, -150), (-170, -120)):
+    if kit.reserve(x - 2, z - 2, x + 2, z + 2, 'tent', 'テント', 'cover', 1):
+        y = G.h(x, z)
+        for i in range(-2, 3):
+            for k_ in range(0, 3 - abs(i)):
+                pass
+        for dz in range(-1, 2):
+            kit.put(x - 1, y + 1, z + dz, 'minecraft:white_wool'); kit.put(x + 1, y + 1, z + dz, 'minecraft:white_wool'); kit.put(x, y + 2, z + dz, 'minecraft:white_wool')
+        kit.put(x, y, z + 2, 'minecraft:campfire[lit=false,signal_fire=false,facing=north,waterlogged=false]') if False else None
+place(-150, -150, '森林公園', 'medium')
+place(-160, -165, 'キャンプ場', 'small')
 
-# ====================================================================== 小さな地点（見張り台・野営地・物資置き場）
-small = [(-60, -40, 'watch'), (60, 120, 'watch'), (-70, -160, 'watch'), (175, 100, 'watch'), (-180, 60, 'watch'),
-         (60, -140, 'camp'), (-100, 160, 'camp'), (120, -40, 'camp'), (-40, 75, 'camp'), (160, 160, 'camp'), (-170, -120, 'camp'),
-         (-90, -40, 'cache'), (90, 60, 'cache'), (-30, -105, 'cache'), (115, 70, 'cache'), (-110, 45, 'cache'), (45, -110, 'cache'), (-30, 128, 'cache'),
-         (150, -20, 'ruin'), (-40, -175, 'ruin'), (-175, 150, 'ruin'), (60, -175, 'ruin')]
-names = {'watch': '見張り台', 'camp': '野営地', 'cache': '物資置き場', 'ruin': '崩れた砦'}
-for (x, z, kind) in small:
-    if WATER[x + OFF, z + OFF] or CANYON_MASK[x + OFF, z + OFF]:
-        continue
-    if not cv.free(x - 6, z - 6, x + 6, z + 6): continue
-    if kind == 'watch':
-        B.watchtower(x, z, hgt=7 + int(rng.integers(0, 3)))
-    elif kind == 'camp':
-        cols = ['white', 'brown', 'green', 'gray']
-        B.tent(x - 3, z, cols[int(rng.integers(0, 4))]); B.tent(x + 3, z + 2, cols[int(rng.integers(0, 4))])
-        y = B.h(x, z - 4); cv.put(x, y + 1, z - 4, 'minecraft:campfire[lit=false]')
-        cv.chest(x - 3, B.h(x - 3, z) + 1, z, 'south')
-        B.barrel_stack(x + 4, z - 4); cv.claim(x - 6, z - 6, x + 6, z + 6, 'camp')
-    elif kind == 'cache':
-        y = B.h(x, z); B.level(x - 3, z - 3, x + 3, z + 3, y, margin=2)
-        for (a, c) in ((-2, -2), (2, 1), (-1, 2)): B.barrel_stack(x + a, z + c, y)
-        cv.chest(x + 1, y + 1, z - 1, 'north'); cv.claim(x - 4, z - 4, x + 4, z + 4, 'cache')
-    elif kind == 'ruin':
-        y = B.h(x, z); B.level(x - 6, z - 6, x + 6, z + 6, y, margin=2)
-        for a in range(-6, 7):
-            for c in range(-6, 7):
-                if max(abs(a), abs(c)) == 6 and not (min(abs(a), abs(c)) <= 1):
-                    hh = int(rng.integers(1, 6)) if rng.random() < 0.8 else 0
-                    for k in range(hh): cv.put(x + a, y + 1 + k, z + c, 'minecraft:cobblestone' if rng.random() < 0.6 else 'minecraft:mossy_stone_bricks')
-        cv.chest(x, y + 1, z, 'north', rich=False); cv.claim(x - 7, z - 7, x + 7, z + 7, 'ruin')
-    place(x, z, names[kind])
+# ====================================================================== 採石場（北：中心 10,-160）
+QC = (10, -160)
+if kit.reserve(QC[0] - 30, QC[1] - 24, QC[0] + 30, QC[1] + 24, 'quarry', '採石場', 'area', 0, 6):
+    for x in range(QC[0] - 30, QC[0] + 31):
+        for z in range(QC[1] - 24, QC[1] + 25):
+            e = max(abs(x - QC[0]) / 30, abs(z - QC[1]) / 24)
+            if e > 1: continue
+            step = int((1 - e) * 7)   # 1マスずつの段々（跳んで上り下りできる）
+            y = G.h(x, z) - step
+            if step == 0: continue
+            kit.col(x, z, y + 1, G.h(x, z) + 6, 'minecraft:air', lock=False)
+            cv.put(x, y, z, 'minecraft:stone' if (x + z) % 3 else 'minecraft:andesite'); kit.col(x, z, y - 3, y - 1, 'minecraft:stone', lock=False)
+            G.H[x + OFF, z + OFF] = y
+    # 段の間の坂（東西に）
+    for i in range(10):
+        for z in range(QC[1] - 1, QC[1] + 2):
+            pass
+    for (x, z) in ((QC[0] - 6, QC[1] - 3), (QC[0] + 4, QC[1] + 2)): mb.boulder(kit, G, x, z, 2.2, ('stone', 'andesite', 'diorite'), 'rock', ore=(1, 3))
+    place(QC[0], QC[1], '採石場', 'medium')
+def quarry_ramps():
+    for k_ in range(4):
+        pass
+# 採石場の小屋と機械
+place_building(QC[0] + 34, QC[1] - 6, 10, 8, 3, P_WARE[1], floors=1, roof='gable', name='採石場の事務所', kind='office_shed', chests=2)
 
-# ====================================================================== 中規模の地点
-# 石切り場（北西の奥）：段々の採石穴、鉱石が多い、出入り口は斜路と階段
-QX, QZ = -55, -150
-place(QX, QZ, '石切り場')
-qy = B.h(QX, QZ)
-for a_ in range(-16, 17):
-    for c_ in range(-12, 13):
-        x, z = QX + a_, QZ + c_
-        e = max(abs(a_) / 16, abs(c_) / 12)
-        if e > 1: continue
-        depth = int(10 * (1 - e) ** 0.6)
-        d = qy - depth
-        d = qy - (depth // 3) * 3   # 3段ずつの段々
-        if d < B.h(x, z):
-            cv.box(x, d + 1, z, x, B.h(x, z) + 6, z, 'minecraft:air')
-            cv.put(x, d, z, 'minecraft:stone' if rng.random() < 0.7 else 'minecraft:andesite')
-            for yy in range(d - 3, d): cv.put(x, yy, z, 'minecraft:stone')
-            H[x + OFF, z + OFF] = d
-# 段をつなぐ斜路（南側）
-for k in range(0, 14):
-    x, z = QX - 6 + k, QZ + 9 - (k * 9) // 13
-    t = qy - (k * 9) // 13
-    for w_ in (0, 1, 2):
-        cv.box(x, t - 3, z + w_, x, t, z + w_, 'minecraft:cobblestone'); cv.box(x, t + 1, z + w_, x, t + 4, z + w_, 'minecraft:air'); H[x + OFF, z + w_ + OFF] = t
-for (a_, c_) in ((-10, -6), (8, -7), (12, 4), (-12, 5), (0, 0)):
-    x, z = QX + a_, QZ + c_; y_ = B.h(x, z)
-    if rng.random() < 0.7: B.barrel_stack(x, z)
-cv.chest(QX, B.h(QX, QZ) + 1, QZ, 'north', rich=True)
-cv.chest(QX + 10, B.h(QX + 10, QZ + 2) + 1, QZ + 2, 'west')
-# クレーン（木の腕）
-cx_, cz_ = QX + 17, QZ - 4; cy_ = B.h(cx_, cz_)
-cv.box(cx_, cy_ + 1, cz_, cx_, cy_ + 9, cz_, 'minecraft:spruce_log')
-for k in range(1, 8): cv.put(cx_ - k, cy_ + 9, cz_, 'minecraft:spruce_fence')
-cv.box(cx_ - 7, cy_ + 5, cz_, cx_ - 7, cy_ + 8, cz_, 'minecraft:iron_chain[axis=y]')
-cv.claim(QX - 18, QZ - 14, QX + 18, QZ + 14, 'quarry')
+# ====================================================================== 山の展望台（北東の峰）
+PK = (176, -176)
+OB = place_building(PK[0] - 5, PK[1] - 5, 11, 11, 0, Pal(wall='minecraft:white_concrete', pillar='minecraft:light_gray_concrete', band='minecraft:light_gray_concrete', floor='minecraft:smooth_stone',
+                    roof='minecraft:quartz_stairs', roof_full='minecraft:quartz_block', roof_slab='minecraft:quartz_slab', door='iron', light='minecraft:sea_lantern'),
+                    floors=1, fh=5, roof='hip', name='山の展望台', kind='observatory', interior='lab', chests=2, rich=True, edge=6)
+if OB: place(PK[0], PK[1], '山の展望台', 'small')
 
-# 墓地と礼拝堂（南西寄り）
-GX_, GZ_ = -72, 74
-place(GX_, GZ_, '墓地と礼拝堂')
-gy_ = B.h(GX_, GZ_)
-B.level(GX_ - 16, GZ_ - 12, GX_ + 16, GZ_ + 12, gy_, margin=3)
-B.house(GX_ + 4, GZ_ - 7, GX_ + 14, GZ_ + 5, door='w', floors=1, style='stone', rich=False)
-for a_ in range(-14, 1, 3):
-    for c_ in range(-9, 10, 3):
-        if rng.random() < 0.8:
-            cv.put(GX_ + a_, gy_ + 1, GZ_ + c_, ['minecraft:cobblestone_wall', 'minecraft:mossy_cobblestone_wall', 'minecraft:stone_brick_wall'][int(rng.integers(0, 3))])
-            if rng.random() < 0.4: cv.put(GX_ + a_, gy_ + 2, GZ_ + c_, 'minecraft:stone_button[face=floor,facing=north]')
-for a_ in range(-16, 17):
-    for c_ in (-12, 12):
-        if abs(a_) > 2 and rng.random() < 0.85: cv.put(GX_ + a_, gy_ + 1, GZ_ + c_, 'minecraft:iron_bars')
-for c_ in range(-12, 13):
-    if abs(c_) > 2 and rng.random() < 0.85: cv.put(GX_ - 16, gy_ + 1, GZ_ + c_, 'minecraft:iron_bars')
-B.tree(GX_ - 8, GZ_ - 4, 'dark'); B.tree(GX_ - 3, GZ_ + 7, 'spruce')
-cv.chest(GX_ - 6, gy_ + 1, GZ_ + 1, 'east')
-cv.claim(GX_ - 17, GZ_ - 13, GX_ + 17, GZ_ + 13, 'graveyard')
+# ====================================================================== 川辺の公園（南）
+RP = (-14, 116)
+if kit.reserve(RP[0] - 10, RP[1] - 5, RP[0] + 10, RP[1] + 5, 'park', '川辺の公園', 'area', 0, 6):
+    for x in range(RP[0] - 10, RP[0] + 11):
+        for z in range(RP[1] - 5, RP[1] + 6):
+            if not WATER[x + OFF, z + OFF] and 'grass' in cv.get(x, G.h(x, z), z): cv.put(x, G.h(x, z), z, 'minecraft:grass_block')
+    place(RP[0], RP[1], '川辺の公園', 'small')
+place_building(-40, 128, 9, 7, 0, P_HOUSE[2], floors=1, roof='gable', name='釣り小屋', kind='hut', chests=1, edge=6)
+place_building(30, 88, 9, 8, 1, P_HOUSE[4], floors=1, roof='gable', name='ボート小屋', kind='boathouse', chests=1, edge=6)
 
-# 古戦場（西）：壊れた攻城塔・投石機・塹壕と土嚢
-BX_, BZ_ = -100, -58
-place(BX_, BZ_, '古戦場')
-by_ = B.h(BX_, BZ_)
-B.level(BX_ - 22, BZ_ - 16, BX_ + 22, BZ_ + 16, by_, margin=4)
-for (z0, a0, a1) in ((BZ_ - 8, -18, 18), (BZ_ + 8, -18, 18)):
-    for x in range(BX_ + a0, BX_ + a1 + 1):
-        if (x - BX_) % 9 == 0: continue   # 塹壕の切れ目（行き来できる）
-        for w_ in (0, 1):
-            cv.box(x, by_ - 1, z0 + w_, x, by_, z0 + w_, 'minecraft:air'); cv.put(x, by_ - 2, z0 + w_, 'minecraft:coarse_dirt')
-        cv.put(x, by_ + 1, z0 - 1, 'minecraft:mud_bricks' if rng.random() < 0.5 else 'minecraft:packed_mud')
-        if rng.random() < 0.3: cv.put(x, by_ + 2, z0 - 1, 'minecraft:spruce_fence')
-for (x, z) in ((BX_ - 12, BZ_), (BX_ + 12, BZ_ - 1)):
-    # 壊れた攻城塔（はしごで上へ、上は低い手すり）
-    cv.box(x - 2, by_ + 1, z - 2, x + 2, by_ + 1, z + 2, 'minecraft:spruce_planks')
-    for (a_, c_) in ((-2, -2), (2, -2), (-2, 2), (2, 2)): cv.box(x + a_, by_ + 2, z + c_, x + a_, by_ + 8 - (2 if a_ > 0 else 0), z + c_, 'minecraft:stripped_spruce_log')
-    cv.box(x - 2, by_ + 6, z - 2, x + 2, by_ + 6, z + 2, 'minecraft:spruce_planks'); cv.box(x + 1, by_ + 6, z + 1, x + 2, by_ + 6, z + 2, 'minecraft:air')
-    cv.box(x, by_ + 2, z - 1, x, by_ + 6, z - 1, 'minecraft:ladder[facing=south]'); cv.box(x, by_ + 2, z - 2, x, by_ + 6, z - 2, 'minecraft:spruce_planks')
-    cv.put(x - 1, by_ + 7, z + 1, 'minecraft:chest[facing=north,type=single,waterlogged=false]'); cv.chests.append((x - 1, by_ + 7, z + 1))
-    for (a_, c_) in ((-3, -3), (3, 3)): cv.put(x + a_, by_ + 1, z + c_, 'minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true]')
-# 投石機
-tx_, tz_ = BX_, BZ_ + 1
-cv.box(tx_ - 2, by_ + 1, tz_ - 1, tx_ + 2, by_ + 1, tz_ + 1, 'minecraft:dark_oak_planks')
-cv.box(tx_ - 2, by_ + 2, tz_, tx_ - 2, by_ + 4, tz_, 'minecraft:dark_oak_log'); cv.box(tx_ + 2, by_ + 2, tz_, tx_ + 2, by_ + 4, tz_, 'minecraft:dark_oak_log')
-for k in range(-4, 6): cv.put(tx_, by_ + 5 + (k // 3), tz_ + k, 'minecraft:stripped_dark_oak_log[axis=z]')
-cv.put(tx_, by_ + 2, tz_ - 4, 'minecraft:cobblestone'); cv.put(tx_, by_ + 2, tz_ + 3, 'minecraft:chest[facing=south,type=single,waterlogged=false]'); cv.chests.append((tx_, by_ + 2, tz_ + 3))
-for _ in range(10):
-    a_, c_ = int(rng.integers(-20, 21)), int(rng.integers(-14, 15))
-    x, z = BX_ + a_, BZ_ + c_
-    if passable(cv.get(x, B.h(x, z) + 1, z)) and abs(c_ - 8) > 2 and abs(c_ + 8) > 2: cv.put(x, B.h(x, z) + 1, z, ['minecraft:skeleton_skull[rotation=3]', 'minecraft:iron_bars', 'minecraft:anvil[facing=north]', 'minecraft:cobweb'][int(rng.integers(0, 4))])
-cv.claim(BX_ - 23, BZ_ - 17, BX_ + 23, BZ_ + 17, 'battlefield')
+# ====================================================================== 小さな探索地点（街道ぞい・野山）
+SMALL = [((-104, -60), 'バス停'), ((96, 40), 'バス停'), ((-100, 60), 'コンビニ'), ((96, -40), 'ドライブイン'), ((-70, 150), 'キャンプ場'), ((60, 150), '牧場'),
+         ((-60, -150), '物置'), ((70, -140), '山小屋'), ((-190, 70), '小屋'), ((186, 60), '小屋'), ((-30, 175), '見張り台'), ((120, 170), '見張り台'), ((-80, -175), '見張り台'),
+         ((40, -120), '廃屋'), ((-110, -84), '信号所'), ((150, -120), '山小屋'), ((100, 175), '果樹園')]
+for (x, z), name in SMALL:
+    ok = False
+    for dx, dz in ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (12, 12), (-12, -12), (12, -12), (-12, 12)):
+        xx, zz = x + dx, z + dz
+        if name == '見張り台':
+            if kit.free(xx - 3, zz - 3, xx + 4, zz + 4, 2, 10): lookout(xx, zz, 9); ok = True; break
+            continue
+        p = P_HOUSE[(abs(xx) + abs(zz)) % len(P_HOUSE)] if name not in ('コンビニ', 'ドライブイン', 'バス停', '信号所') else P_OFFICE[(abs(xx)) % 4]
+        w, d = (9, 7) if name != 'ドライブイン' else (13, 9)
+        if name == 'バス停':
+            if kit.reserve(xx - 3, zz - 1, xx + 3, zz + 1, 'bus_stop', name, 'cover', 1, 8):
+                y = G.h(xx, zz)
+                for a in range(-3, 4): kit.put(xx + a, y + 1, zz - 1, 'minecraft:glass_pane'); kit.put(xx + a, y + 3, zz, 'minecraft:smooth_stone_slab'); kit.put(xx + a, y + 3, zz - 1, 'minecraft:smooth_stone_slab')
+                for a in (-3, 3): kit.col(xx + a, zz - 1, y + 1, y + 2, 'minecraft:iron_block')
+                for a in range(-2, 3): kit.put(xx + a, y + 2, zz - 1, 'minecraft:glass_pane'); kit.windows.append((xx + a, y + 1, zz - 1, 'x')); kit.windows.append((xx + a, y + 2, zz - 1, 'x'))
+                kit.chest(xx, y + 1, zz, 'south'); ok = True; break
+            continue
+        f = place_building(xx, zz, w, d, int(rng.integers(0, 4)), p, floors=1, roof='gable' if name not in ('コンビニ', 'ドライブイン', '信号所') else 'flat', name=name, kind='small_' + name, chests=1 + (name == 'ドライブイン'), edge=10)
+        if f: ok = True; break
+    if ok: kit.poi(x, z, name, 'small'); PLACES.append((x, z, name))
 
-# 宿場（湖への道ぞい）：宿・厩舎・荷車
-IX2, IZ2 = 42, 92
-place(IX2, IZ2, '宿場')
-B.house(IX2 - 8, IZ2 - 6, IX2 + 4, IZ2 + 4, door='n', floors=2, style='timber')
-B.house(IX2 + 8, IZ2 - 4, IX2 + 16, IZ2 + 4, door='w', floors=1, style='farm')
-for k in range(3):
-    x = IX2 + 9 + k * 3; y_ = B.h(x, IZ2 + 7)
-    if cv.free(x, IZ2 + 6, x + 1, IZ2 + 8): cv.put(x, y_ + 1, IZ2 + 7, 'minecraft:hay_block[axis=y]')
-B.cart(IX2 - 4, IZ2 + 9, 'x'); B.lantern_post(IX2 - 10, IZ2 - 8); B.lantern_post(IX2 + 6, IZ2 + 8)
-cv.claim(IX2 - 10, IZ2 - 8, IX2 + 18, IZ2 + 11, 'inn')
+# ====================================================================== 追加の地点（空いた所をなくす）
+# 3本目の住宅の通り（南西の西側）
+span_road([(-190, 140), (-140, 140)], 3, 1)
+print('houses SW3', house_row(140, 2, range(-186, -140, 15), seed=11))
+# 南の牧場（川の南）
+def paddock(x1, z1, x2, z2, gate):
+    if not kit.reserve(x1, z1, x2, z2, 'paddock', '放牧場', 'area', 0, 8): return False
+    def yf(x, z):
+        y = G.h(x, z)
+        return None if kit.locked(x, y + 1, z) else y + 1
+    kit.fence_line([(x1, z1), (x2, z1), (x2, z2), (x1, z2), (x1, z1)], yf, 'minecraft:oak_fence', gate_at={gate})
+    return True
+place_building(-38, 166, 15, 11, 0, P_FARM, floors=1, fh=6, roof='gable', name='牧場の納屋', kind='barn', interior='hall', chests=2)
+place_building(-12, 168, 10, 8, 1, P_HOUSE[0], floors=2, roof='gable', name='牧場の家', kind='farmhouse', chests=1)
+paddock(-62, 160, -44, 186, (-44, 172)); paddock(4, 160, 26, 184, (4, 170))
+for (x, z) in ((-56, 166), (-50, 180), (14, 166), (20, 178)): mb.hay(kit, G, x, z)
+place(-25, 175, '南の牧場', 'medium')
+# 南の集落（南東の丘）：礼拝堂と家
+P_CHAPEL = Pal(wall='minecraft:stone_bricks', pillar='minecraft:polished_andesite', band='minecraft:polished_andesite', floor='minecraft:spruce_planks', roof='minecraft:deepslate_tile_stairs',
+               roof_full='minecraft:deepslate_tiles', roof_slab='minecraft:deepslate_tile_slab', door='spruce', glass='minecraft:light_blue_stained_glass_pane', light='minecraft:lantern[hanging=true]')
+place_building(92, 160, 9, 15, 0, P_CHAPEL, floors=1, fh=7, roof='gable', name='礼拝堂', kind='chapel', interior='hall', chests=2, rich=True)
+for i, (x, z) in enumerate(((60, 160), (60, 178), (110, 178), (128, 160), (128, 178))):
+    place_building(x, z, *HOUSE_PLANS[(i * 3) % 8][:2], i % 4, P_HOUSE[(i * 3 + 1) % 8], floors=HOUSE_PLANS[(i * 3) % 8][2], roof=HOUSE_PLANS[(i * 3) % 8][3] if HOUSE_PLANS[(i * 3) % 8][3] != 'terrace' else 'gable', name='家', kind='house', chests=1)
+place(96, 172, '南の集落', 'medium')
+# 高原の別荘地（北）
+for i, (x, z) in enumerate(((52, -190), (74, -178), (52, -160), (78, -150))):
+    place_building(x, z, 12, 10, i % 4, P_HOUSE[(i * 2 + 4) % 8], floors=2, roof=['terrace', 'hip', 'gable', 'terrace'][i], roof_access=True, name='別荘', kind='villa', chests=2, edge=6)
+place(66, -170, '高原の別荘地', 'small')
+# 丘の上の礼拝堂と墓地（北西寄り）
+place_building(-66, -176, 9, 13, 0, P_CHAPEL, floors=1, fh=6, roof='gable', name='丘の礼拝堂', kind='chapel', interior='hall', chests=2)
+for i in range(5): mb.low_wall(kit, G, -86 + (i % 3) * 6, -150 + (i // 3) * 6, 4, 'x', 'minecraft:mossy_stone_bricks', 'minecraft:mossy_stone_brick_slab', 'grave')
+place(-66, -165, '丘の礼拝堂', 'small')
+# 変電所（南東の角）
+if kit.reserve(150, 160, 176, 182, 'substation', '変電所', 'building', 1, 8):
+    y = site_y(150, 160, 176, 182); level_site(kit, G, 150, 160, 176, 182, y, top='minecraft:gravel', margin=3)
+    def yf(x, z): return y + 1
+    kit.fence_line([(150, 160), (176, 160), (176, 182), (150, 182), (150, 160)], yf, 'minecraft:iron_bars', h=2, gate_at=set())
+    kit.put(163, y + 1, 182, 'minecraft:air'); kit.put(163, y + 2, 182, 'minecraft:air'); kit.put(162, y + 1, 182, 'minecraft:air'); kit.put(162, y + 2, 182, 'minecraft:air')
+    for gx in range(154, 174, 6):
+        for gz in range(164, 180, 6):
+            kit.box(gx, y + 1, gz, gx + 2, y + 3, gz + 1, 'minecraft:light_gray_concrete'); kit.put(gx + 1, y + 4, gz, 'minecraft:lightning_rod'); kit.post(gx + 1, y + 4, gz)
+            kit.covers['transformer'] += 1
+    kit.chest(160, y + 1, 170, 'north'); kit.chest(169, y + 1, 176, 'west')
+    place(163, 171, '変電所', 'small')
+# 市街地の空き地を舗装（芝生と街路樹の植え込みを残す）
+for x in range(-62, 63):
+    for z in range(-56, 59):
+        if kit.claimed[x + OFF, z + OFF] or ROADMASK[x + OFF, z + OFF]: continue
+        b = cv.get(x, 4, z)
+        if 'grass' in b or 'dirt' in b:
+            cv.put(x, 4, z, 'minecraft:smooth_stone' if (x + z) % 2 else 'minecraft:polished_andesite')
+            if not kit.locked(x, 5, z) and cv.get(x, 5, z) != 'minecraft:air' and passable(cv.get(x, 5, z)): cv.put(x, 5, z, 'minecraft:air')
+# 屋上の設備（平屋根）と、店の看板・ひさし
+for st in kit.sites:
+    pass
+# 家の裏庭の柵（家の後ろに2マス、他の敷地・道に重ならない所だけ）
+def back_yard(f, w, d):
+    pts_l = [(0, -1), (0, -3), (w - 1, -3), (w - 1, -1)]
+    cells = []
+    for (a, b), (c, e) in zip(pts_l, pts_l[1:]):
+        for (lx, lz) in ck.line4((a, b), (c, e)): cells.append(f.xz(lx, lz))
+    for (x, z) in cells:
+        if not cv.inb(x, z) or ROADMASK[x + OFF, z + OFF] or WMASK[x + OFF, z + OFF]: return
+        y = G.h(x, z)
+        if kit.locked(x, y + 1, z) or abs(y - f.y0) > 1 or not passable(cv.get(x, y + 1, z)): return
+        for st in kit.sites:
+            x1, z1, x2, z2 = st['bbox']
+            if x1 <= x <= x2 and z1 <= z <= z2 and st['bbox'] != (f.bbox()[0] - 1, f.bbox()[1] - 1, f.bbox()[2] + 1, f.bbox()[3] + 1): return
+    gate = cells[len(cells) // 2]
+    for (x, z) in cells:
+        y = G.h(x, z)
+        if (x, z) == gate: kit.put(x, y + 1, z, 'minecraft:oak_fence_gate[facing=north,open=false,in_wall=false,powered=false]')
+        else: kit.put(x, y + 1, z, 'minecraft:oak_fence')
+    # 庭の花壇
+    for lx in range(1, w - 1, 3):
+        x, z = f.xz(lx, -2); y = G.h(x, z)
+        if cv.get(x, y + 1, z) == 'minecraft:air': kit.put(x, y + 1, z, ['minecraft:rose_bush[half=lower]', 'minecraft:peony[half=lower]', 'minecraft:azalea'][lx % 3] if lx % 3 == 2 else 'minecraft:azalea')
+        if 'rose_bush' in cv.get(x, y + 1, z) or 'peony' in cv.get(x, y + 1, z): kit.put(x, y + 2, z, cv.get(x, y + 1, z).replace('lower', 'upper'))
+for f, w, d in HOUSES: back_yard(f, w, d)
 
-# ====================================================================== 自然物（木・岩・倒木・茂み・花）
-def ok_ground(x, z, slope=1):
-    if not cv.inb(x, z) or max(abs(x), abs(z)) > 186: return False
-    if WATER[x + OFF, z + OFF] or (x, z) in road_cells: return False
-    if not cv.free(x - 1, z - 1, x + 1, z + 1): return False
-    h = B.h(x, z)
-    return all(abs(B.h(x + a, z + c) - h) <= slope for a, c in ((1, 0), (-1, 0), (0, 1), (0, -1)))
-# 古森（大きな木と暗い森）
-for _ in range(900):
-    a = rng.random() * math.tau; r = math.sqrt(rng.random()) * 62
-    x, z = int(FOX + math.cos(a) * r), int(FOZ + math.sin(a) * r)
-    if not ok_ground(x, z): continue
-    k = rng.random()
-    if k < 0.08 and cv.free(x - 4, z - 4, x + 5, z + 5): B.big_oak(x, z); cv.claim(x - 1, z - 1, x + 2, z + 2, 'tree')
-    elif k < 0.45: B.tree(x, z, 'dark'); cv.claim(x - 1, z - 1, x + 2, z + 2, 'tree')
-    elif k < 0.75: B.tree(x, z, 'oak'); cv.claim(x, z, x, z, 'tree')
-    elif k < 0.85: B.fallen_log(x, z, int(rng.integers(4, 8)), 'x' if rng.random() < 0.5 else 'z', 'minecraft:dark_oak_log')
-    else: B.bush(x, z, 'minecraft:azalea_leaves[persistent=true]')
-# 雪山のトウヒ
-for _ in range(500):
-    x, z = int(rng.integers(60, 195)), int(rng.integers(-195, -40))
-    if MTN[x + OFF, z + OFF] < 3 or not ok_ground(x, z, 2) or (x, z) in mine_cells: continue
-    if B.h(x, z) > 26: continue
-    if rng.random() < 0.6: B.tree(x, z, 'spruce'); cv.claim(x, z, x, z, 'tree')
-# 草原の木立（散らばった林と1本の木）
-for _ in range(3200):
-    x, z = int(rng.integers(-190, 191)), int(rng.integers(-190, 191))
-    if not ok_ground(x, z): continue
-    if math.hypot(x, z) < 62: continue
-    if MTN[x + OFF, z + OFF] > 3: continue
-    if math.hypot(x - FOX, z - FOZ) < 64: continue
-    if 'grass' not in cv.get(x, B.h(x, z), z): continue
-    v = n4[x + OFF, z + OFF]
-    k = rng.random()
-    if v > 0.55 and k < 0.55: B.tree(x, z, 'birch' if rng.random() < 0.45 else 'oak'); cv.claim(x, z, x, z, 'tree')
-    elif k < 0.07: B.tree(x, z, 'oak' if rng.random() < 0.7 else 'birch'); cv.claim(x, z, x, z, 'tree')
-    elif k < 0.15: B.bush(x, z)
-# 桜（湖の周り）
-for _ in range(120):
-    a = rng.random() * math.tau; r = LR * (1.15 + rng.random() * 0.4)
-    x, z = int(LX + math.cos(a) * r), int(LZ + math.sin(a) * r)
-    if ok_ground(x, z) and 'grass' in cv.get(x, B.h(x, z), z) and rng.random() < 0.5: B.tree(x, z, 'cherry'); cv.claim(x, z, x, z, 'tree')
-# 岩・倒木・崩れた壁（遮蔽物：開けた所に多めに、射線を切る）
-for _ in range(240):
-    x, z = int(rng.integers(-185, 186)), int(rng.integers(-185, 186))
-    if math.hypot(x, z) < 58 or not ok_ground(x, z, 2): continue
-    k = rng.random()
-    if k < 0.45: B.boulder(x, z, 1.5 + rng.random() * 2.2); cv.claim(x - 2, z - 2, x + 2, z + 2, 'rock')
-    elif k < 0.65: B.fallen_log(x, z, int(rng.integers(4, 7)), 'x' if rng.random() < 0.5 else 'z'); cv.claim(x, z, x + 6, z + 6, 'log')
-    elif k < 0.8 and cv.free(x - 1, z - 1, x + 8, z + 8): B.broken_wall(x, z, int(rng.integers(5, 9)), 'x' if rng.random() < 0.5 else 'z'); cv.claim(x, z, x + 8, z + 8, 'wall')
-    else: B.bush(x, z)
+# ====================================================================== 遮蔽物（野外）：岩・倒木・木箱・車・低い壁
+def scatter(fn, n, area, tries=4000):
+    c = 0; t = 0
+    while c < n and t < tries:
+        t += 1; x, z = int(rng.integers(-PLAY_HALF + 10, PLAY_HALF - 10)), int(rng.integers(-PLAY_HALF + 10, PLAY_HALF - 10))
+        if not area(x, z) or WMASK[x + OFF, z + OFF]: continue
+        if fn(x, z): c += 1
+    return c
+open_land = lambda x, z: not (-75 <= x <= 75 and -66 <= z <= 66) and G.h(x, z) < 30
+scatter(lambda x, z: mb.boulder(kit, G, x, z, 1.6 + rng.random() * 1.6, kind='rock', ore=(1 if rng.random() < .5 else 3, 2) if rng.random() < 0.35 else None), 140, open_land)
+scatter(lambda x, z: mb.fallen_log(kit, G, x, z, int(rng.integers(4, 8)), ['x', 'z'][int(rng.integers(0, 2))], ['minecraft:oak_log', 'minecraft:birch_log', 'minecraft:spruce_log'][int(rng.integers(0, 3))]), 70, open_land)
+scatter(lambda x, z: mb.crates(kit, G, x, z), 60, lambda x, z: open_land(x, z) and not forest[x + OFF, z + OFF])
+scatter(lambda x, z: mb.low_wall(kit, G, x, z, int(rng.integers(4, 8)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:cobblestone', 'minecraft:cobblestone_slab', 'stone_wall'), 50, open_land)
+scatter(lambda x, z: mb.car(kit, G, x, z, ['x', 'z'][int(rng.integers(0, 2))], ['red', 'blue', 'white', 'black', 'gray'][int(rng.integers(0, 5))]), 40, lambda x, z: ROADMASK[x + OFF, z + OFF] is not None and any(ROADMASK[x + OFF + dx, z + OFF + dz] for dx in (-3, 3) for dz in (-3, 3) if 0 <= x + OFF + dx < N and 0 <= z + OFF + dz < N) and open_land(x, z))
+scatter(lambda x, z: mb.hay(kit, G, x, z), 25, lambda x, z: -195 < x < -100 and -60 < z < 50)
+# 街の中の遮蔽物（歩道の端の植え込み・資材・自販機）
+for x in range(-70, 71, 11):
+    for z in (-64, -4, 4, 58, 66):
+        if rng.random() < 0.5: mb.crates(kit, G, x, z, 3, 'minecraft:barrel[facing=up]', 'street_crates')
+# 木（街路樹・野山）
+for t in range(2600):
+    x, z = int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5)), int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5))
+    if WMASK[x + OFF, z + OFF] or (-75 <= x <= 75 and -66 <= z <= 66) or forest[x + OFF, z + OFF]: continue
+    if G.h(x, z) > 30 or rng.random() < 0.55: continue
+    mb.tree(kit, G, x, z, ['oak', 'birch', 'oak', 'spruce' if G.h(x, z) > 12 else 'oak', 'dark', 'cherry' if rng.random() < 0.15 else 'birch'][int(rng.integers(0, 6))])
 # 草花
-FLOW = ['minecraft:short_grass'] * 14 + ['minecraft:poppy', 'minecraft:dandelion', 'minecraft:cornflower', 'minecraft:oxeye_daisy', 'minecraft:azure_bluet', 'minecraft:allium']
-for x in range(-188, 189):
-    for z in range(-188, 189):
-        h = B.h(x, z)
-        if cv.get(x, h, z) != 'minecraft:grass_block' or cv.get(x, h + 1, z) != 'minecraft:air': continue
-        if rng.random() < 0.10: cv.put(x, h + 1, z, FLOW[int(rng.integers(0, len(FLOW)))])
-for x in range(FOX - 60, FOX + 61):
-    for z in range(FOZ - 60, FOZ + 61):
-        if not cv.inb(x, z): continue
-        h = B.h(x, z)
-        if cv.get(x, h + 1, z) == 'minecraft:air' and any(k in cv.get(x, h, z) for k in ('podzol', 'moss', 'grass')) and rng.random() < 0.06:
-            cv.put(x, h + 1, z, ['minecraft:fern', 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:moss_carpet'][int(rng.integers(0, 4))])
-# 雪山の雪
-for x in range(40, 201):
-    for z in range(-200, -30):
-        if not cv.inb(x, z): continue
-        h = B.h(x, z)
-        if h >= SNOWLINE - 4 and cv.get(x, h + 1, z) == 'minecraft:air' and not passable(cv.get(x, h, z)): cv.put(x, h + 1, z, 'minecraft:snow[layers=1]')
+for t in range(9000):
+    x, z = int(rng.integers(-HALF, HALF + 1)), int(rng.integers(-HALF, HALF + 1))
+    y = G.h(x, z)
+    if cv.get(x, y, z) == 'minecraft:grass_block' and cv.get(x, y + 1, z) == 'minecraft:air' and not kit.claimed[x + OFF, z + OFF]:
+        cv.put(x, y + 1, z, 'minecraft:short_grass' if rng.random() < 0.8 else ['minecraft:poppy', 'minecraft:dandelion', 'minecraft:cornflower', 'minecraft:oxeye_daisy'][int(rng.integers(0, 4))])
 
-# ====================================================================== チェストを足す（足りない地域へ）
-WANT_CHEST, WANT_RICH = 150, 14
-def add_ground_chests(n, area_fn, tries=4000):
-    added = 0; t = 0
-    while added < n and t < tries:
-        t += 1; x, z = area_fn()
-        if not ok_ground(x, z) or math.hypot(x, z) < 50: continue
-        h = B.h(x, z)
-        if not passable(cv.get(x, h + 1, z)) or not passable(cv.get(x, h + 2, z)) or 'water' in cv.get(x, h + 1, z): continue
-        if any(abs(x - c[0]) + abs(z - c[2]) < 18 for c in cv.chests + cv.riches): continue
-        # 小さな遮蔽物を添える
-        cv.chest(x, h + 1, z, ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))])
-        bx, bz = x + (1 if rng.random() < .5 else -1), z
-        if passable(cv.get(bx, h + 1, bz)) and ok_ground(bx, bz): cv.put(bx, h + 1, bz, 'minecraft:barrel[facing=up]')
-        cv.claim(x - 1, z - 1, x + 1, z + 1, 'chest'); added += 1
-    return added
-need = WANT_CHEST - len(cv.chests)
-if need > 0: add_ground_chests(need, lambda: (int(rng.integers(-185, 186)), int(rng.integers(-185, 186))))
+# ====================================================================== チェスト（足りない分は野外の物陰に）
+WANT = 165
+def ground_chest(x, z):
+    y = G.h(x, z)
+    if kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any() or WMASK[x + OFF, z + OFF] or y > 32: return False
+    if any(abs(x - c[0]) + abs(z - c[2]) < 18 for c in cv.chests + cv.riches): return False
+    if not cv.get(x, y, z).startswith('minecraft:grass') and 'dirt' not in cv.get(x, y, z) and 'podzol' not in cv.get(x, y, z): return False
+    cv.put(x, y + 1, z, 'minecraft:air')
+    if not kit.chest(x, y + 1, z, ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))]): return False
+    kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF] = True
+    # 物陰：チェストの後ろ（前の反対側）に樽
+    face = [k_ for k_ in ('north', 'south', 'east', 'west') if f'facing={k_}' in cv.get(x, y + 1, z)][0]
+    bx_, bz_ = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}[face]
+    if cv.get(x + bx_, y + 1, z + bz_) == 'minecraft:air' and not any('chest' in cv.get(x + bx_ + a, y + 1, z + bz_ + b) for a in (-1, 0, 1) for b in (-1, 0, 1) if (a, b) != (-bx_, -bz_)):
+        kit.put(x + bx_, y + 1, z + bz_, 'minecraft:barrel[facing=up]')
+    return True
+t = 0
+while len(cv.chests) + len(cv.riches) < WANT and t < 20000:
+    t += 1; x, z = int(rng.integers(-185, 186)), int(rng.integers(-185, 186))
+    ground_chest(x, z)
+# 特別チェスト（金色の粒）：大きな地点の目立つ所。足りなければ既存のチェストを格上げ
+riches_want = 9
+while len(cv.riches) < riches_want and cv.chests:
+    c = cv.chests.pop(int(rng.integers(0, len(cv.chests)))); cv.riches.append(c)
 
-# ====================================================================== 鉱石（山肌・渓谷の壁・坑道の壁）
-def add_ores(target):
-    cand = []
-    for x in range(-195, 196):
-        for z in range(-195, 196):
-            h = B.h(x, z)
-            for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                u, v = x + dx, z + dz
-                if not cv.inb(u, v): continue
-                hn = B.h(u, v)
-                # 隣の地面が自分より2以上低い＝自分の側面が露出（壁）
-                if h - hn >= 2:
-                    y = hn + 1
-                    if cv.get(x, y, z) in ('minecraft:stone', 'minecraft:andesite', 'minecraft:deepslate', 'minecraft:tuff', 'minecraft:granite') and passable(cv.get(u, y, v)) and not WATER[u + OFF, v + OFF]:
-                        cand.append((x, y, z))
-    # 坑道の壁
-    for (x, z) in mine_cells:
-        for dx, dz in ((2, 0), (-2, 0), (0, 2), (0, -2)):
-            if cv.get(x + dx, my + 2, z + dz) in ('minecraft:stone', 'minecraft:andesite', 'minecraft:snow_block', 'minecraft:dirt'): cand.append((x + dx, my + 2, z + dz))
-    rng.shuffle(cand); placed = 0; used = []
-    for (x, y, z) in cand:
-        if placed >= target: break
-        if any(abs(x - a) + abs(z - c) < 3 and abs(y - b) < 3 for a, b, c in used): continue
-        if any(abs(x - c[0]) + abs(z - c[2]) <= 2 for c in cv.chests + cv.riches): continue
-        deep = y <= -8
-        k = (2 if rng.random() < 0.6 else 4) if deep else (1 if rng.random() < 0.6 else 3)
-        cv.ore(x, y, z, k); used.append((x, y, z)); placed += 1
-    return placed
-print('ores', add_ores(190))
+# ====================================================================== 鉱石（山の岩肌・岩・採石場）
+mb.ores_on_faces(kit, G, 190 - len(cv.ores), lambda x, z: MTN[x + OFF, z + OFF] > 8 or (abs(x - QC[0]) < 30 and abs(z - QC[1]) < 24) or True, kinds=(1, 3))
 
-# ====================================================================== 開始地点（外周の環 r=115〜175、なるべく均等に）
-SP = []
-for k in range(48):
-    base_a = k * math.tau / 48
-    for t in range(200):
-        a = base_a + (rng.random() - .5) * 0.1; r = 115 + rng.random() * 62
-        x, z = int(round(math.cos(a) * r)), int(round(math.sin(a) * r))
-        if not ok_ground(x, z) or max(abs(x), abs(z)) > 182: continue
-        h = B.h(x, z)
-        if not (passable(cv.get(x, h + 1, z)) and passable(cv.get(x, h + 2, z)) and passable(cv.get(x, h + 3, z))): continue
-        if 'water' in cv.get(x, h + 1, z) or 'leaves' in cv.get(x, h, z) or CANYON_MASK[x + OFF, z + OFF] or h > 18: continue
-        if any(math.hypot(x - a2, z - c2) < 14 for a2, _, c2 in SP): continue
-        SP.append((x, h + 1, z)); break
-    if len(SP) >= 40: break
-cv.spawns = SP
+# ====================================================================== 開始地点（建物と地形のあとで決める）
+cands = mb.spawn_candidates(kit, G, lambda x, z: G.h(x, z) < 26 and not WMASK[x + OFF, z + OFF], step=5)
+sp = kit.pick_spawns(cands, n=20, min_sep=34, center_avoid=55)
+sp = [p for p in sp if mb.near_chest(cv, p, 40)]
+cv.spawns = sp
+print('spawn candidates', len(cands), 'chosen', len(sp))
 
-B.connect()
-
-# ====================================================================== 検証と修正
-rep, bad_c, un_c, un_s = mk.validate(cv, 'br', start=(0, 30))
-# 届かない・置けないチェストは近くの地面へ移す
-moved = 0
-for (x, y, z) in set(bad_c + un_c):
-    lst = cv.riches if (x, y, z) in cv.riches else cv.chests
-    lst.remove((x, y, z)); cv.put(x, y, z, 'minecraft:air')
-    for d in range(1, 12):
-        done = False
-        for a in range(-d, d + 1):
-            for c in (-d, d):
-                for (u, v) in ((x + a, z + c), (x + c, z + a)):
-                    if ok_ground(u, v):
-                        h = B.h(u, v)
-                        if passable(cv.get(u, h + 1, v)) and passable(cv.get(u, h + 2, v)) and 'water' not in cv.get(u, h + 1, v):
-                            cv.put(u, h + 1, v, f'minecraft:chest[facing=north,type=single,waterlogged=false]'); lst.append((u, h + 1, v)); done = True; moved += 1; break
-                if done: break
-            if done: break
-        if done: break
-print('moved chests', moved)
-rep, bad_c, un_c, un_s = mk.validate(cv, 'br', start=(0, 30))
-assert rep['spawns'] >= 36, rep
-assert rep['bad_spawns'] == 0, rep
-
-# ====================================================================== 書き出し
-mk.write_framework(ROOT)
-OUT = f"{ROOT}/data/oa/function/map/internal/tiles"
-for d in ('water', 'water_apply'):
-    import shutil
-    shutil.rmtree(f"{OUT}/{d}", ignore_errors=True)
-lines = mk.write_tiles(ROOT, OUT, 'oa:map/internal/tiles', cv, head=HEAD)
-MD = f"{ROOT}/data/oa/function/maps/br"; os.makedirs(MD, exist_ok=True)
-mk.write_post(f"{MD}/post.mcfunction", 'oa:br', '地上', cv.spawns, PLACES, HEAD)
-mk.write_supply_region(f"{MD}/supply_region.mcfunction", [p for p in PLACES if p[2] not in ('見張り台', '野営地', '物資置き場', '崩れた砦')] + [p for p in PLACES if p[2] in ('崩れた砦',)], HEAD)
-np.savez_compressed(f"{ROOT}/source/map_br_target.npz", grid=cv.g, palette=np.array(cv.pal), y0=Y0)
-json.dump({'size': [N, N], 'half': HALF, 'y_range': [Y0, TOP], 'seed': SEED, 'chests': cv.chests, 'rich': cv.riches, 'ores': cv.ores,
-           'spawn_points': cv.spawns, 'places': PLACES, 'validation': rep}, open(f"{ROOT}/MAP_MANIFEST.json", 'w', encoding='utf-8'), ensure_ascii=False)
-if PNG: mk.render(cv, PNG, 2)
-print(json.dumps({'lines': lines, 'palette': len(cv.pal), 'chests': len(cv.chests), 'rich': len(cv.riches), 'ores': len(cv.ores), 'spawns': len(cv.spawns), 'places': len(PLACES)}, ensure_ascii=False))
+mb.export(ROOT, 'br', 'oa:br', '地上', cv, kit, PLACES, HEAD, Y0, TOP, SEED, f"{ROOT}/data/oa/function/map/internal/tiles", 'oa:map/internal/tiles',
+          supply_skip=('バス停', '見張り台', '物置', '小屋'), png=PNG, t0=T0, framework=True,
+          check_kw=dict(spawns_min=16, border_continuous=True, start=(0, -45)))

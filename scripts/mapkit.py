@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """OA Battle Royale 1.9.305: BR会場の共通部品（大きさ・区画・関数の書き出し・生成後の検証）。
 
-- 会場の大きさの正本は scripts/map_size.json（half=200 → 401×401、中心 0,0）。
-- 区画は 10×10＝100（1区画 40×40、端の列だけ 41）。区画の番号は x が先に増える（0 が北西の角）。
+- 会場の大きさの正本は scripts/map_size.json（1.9.306：生成 gen_half=202 → 405×405、ボーダー 400、中心 0,0）。
+  このファイルの HALF は生成範囲の半分（202）、PLAY_HALF は遊べる範囲の半分（200）。
+- 区画は 10×10＝100（1区画 40×40、端の列だけ 45）。区画の番号は x が先に増える（0 が北西の角）。
 - fill は1回 32768 ブロック以下に分ける。
 - 検証（validate）：チェスト・開始地点の足場と頭上、会場の外へのはみ出し、中央から歩いて届くか（簡易）。
 """
@@ -12,12 +13,13 @@ from pathlib import Path
 import numpy as np
 
 CFG = json.loads(Path(__file__).with_name('map_size.json').read_text(encoding='utf-8'))
-HALF = int(CFG['half']); N = 2 * HALF + 1; OFF = HALF; TPS = int(CFG['tiles_per_side']); ORIGIN_Y = int(CFG['origin_y'])
+PLAY_HALF = int(CFG['half']); BORDER = int(CFG.get('border', 2 * PLAY_HALF))
+HALF = int(CFG.get('gen_half', PLAY_HALF)); N = 2 * HALF + 1; OFF = HALF; TPS = int(CFG['tiles_per_side']); ORIGIN_Y = int(CFG['origin_y'])
 MAXVOL = 32768
 
 
 def edges():
-    step = (2 * HALF) // TPS
+    step = (2 * PLAY_HALF) // TPS
     return [-HALF + step * i for i in range(TPS)] + [HALF + 1]
 
 
@@ -36,7 +38,7 @@ def inrect(r, x, z): return r[0] <= x <= r[2] and r[1] <= z <= r[3]
 
 
 # ------------------------------------------------------------------ 格子
-PASSABLE_PARTS = ('air', 'short_grass', 'tall_grass', 'fern', 'flower', 'dandelion', 'poppy', 'orchid', 'allium', 'bluet', 'tulip',
+PASSABLE_PARTS = ('short_grass', 'tall_grass', 'fern', 'flower', 'dandelion', 'poppy', 'orchid', 'allium', 'bluet', 'tulip',
                   'daisy', 'cornflower', 'lily_of', 'rose_bush', 'peony', 'lilac', 'sunflower', 'carpet', 'torch', 'rail', 'snow[',
                   'button', 'pressure_plate', 'sapling', 'mushroom[', 'brown_mushroom', 'red_mushroom', 'roots', 'sprouts', 'vine',
                   'wheat', 'carrots', 'potatoes', 'beetroots', 'sweet_berry', 'dead_bush', 'water', 'ladder', 'sign', 'banner',
@@ -44,9 +46,12 @@ PASSABLE_PARTS = ('air', 'short_grass', 'tall_grass', 'fern', 'flower', 'dandeli
 
 
 def passable(b):
+    # 1.9.306: 以前は 'air' を部分一致で調べていて、st「air」s（階段）がすべて通れる扱いになっていた（検証の抜け）
     n = b.split('[')[0]
-    if n in ('minecraft:snow',):
+    if n in ('minecraft:snow', 'minecraft:air', 'minecraft:cave_air', 'minecraft:void_air'):
         return True
+    if n.endswith('_stairs'):
+        return False
     return any(p in b for p in PASSABLE_PARTS) and 'leaves' not in b and 'wool' not in b
 
 
@@ -306,7 +311,7 @@ def write_supply_region(path, places, head):
 
 
 # ------------------------------------------------------------------ 検証
-def validate(cv, name, start=(0, 0), need_reach=0.9, log=print, start_y=None):
+def validate(cv, name, start=(0, 0), need_reach=0.9, log=print, start_y=None, strict=False):
     """生成後の検査。戻り値は dict（問題の数など）。致命的な問題は AssertionError。"""
     rep = {'map': name, 'chests': len(cv.chests), 'riches': len(cv.riches), 'ores': len(cv.ores), 'spawns': len(cv.spawns)}
     # 敷地の重なり
@@ -331,7 +336,8 @@ def validate(cv, name, start=(0, 0), need_reach=0.9, log=print, start_y=None):
     # 歩いて届くか（立てるセル：足もとが固体、足と頭が通れる。段差 ±1、落下は4まで、水は泳げる）
     stand = {}
     S = np.zeros(cv.g.shape, bool)
-    pas = np.array([passable(b) for b in cv.pal]); water = np.array(['water' in b.split('[')[0] and 'waterlogged' not in b for b in cv.pal])
+    # 1.9.306: 扉・柵のゲートは開けて通れる（以前は通れない扱いで、建物の中へは壁越しの近さで「届く」と数えていた）
+    pas = np.array([passable(b) or (strict and (('_door' in b and 'trapdoor' not in b) or 'fence_gate' in b)) for b in cv.pal]); water = np.array(['water' in b.split('[')[0] and 'waterlogged' not in b for b in cv.pal])
     P = pas[cv.g]; Wt = water[cv.g]
     S[:, :, 1:-1] = (~P[:, :, :-2]) & P[:, :, 1:-1] & P[:, :, 2:]
     S[:, :, 1:-1] |= Wt[:, :, 1:-1] & P[:, :, 2:]
@@ -375,9 +381,10 @@ def validate(cv, name, start=(0, 0), need_reach=0.9, log=print, start_y=None):
             w = y + dy
             if 0 <= w < ny and S[x, z, w] and not seen[x, z, w] and (onl or Ld[x, z, w] or (inw and Wt[x, z, w])):
                 seen[x, z, w] = True; q.append((x, z, w))
-    def reached(x, y, z, r=2):
+    def reached(x, y, z, r=1 if strict else 2):
         X, Z = x + OFF, z + OFF; Y = y - cv.y0
-        return seen[max(0, X - r):X + r + 1, max(0, Z - r):Z + r + 1, max(0, Y - 2):Y + 3].any()
+        dy = 1 if strict else 2
+        return seen[max(0, X - r):X + r + 1, max(0, Z - r):Z + r + 1, max(0, Y - dy):Y + dy + 1].any()
     un_c = [c for c in cv.chests + cv.riches if not reached(*c)]
     un_s = [s for s in cv.spawns if not reached(*s)]
     rep['unreached_chests'] = len(un_c); rep['unreached_spawns'] = len(un_s)

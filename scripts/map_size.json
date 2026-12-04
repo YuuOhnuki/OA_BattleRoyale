@@ -1,6 +1,8 @@
 {
-  "_comment": "BR会場の大きさの正本（1.9.305）。変えたら scripts/build_all_maps.py で全マップを作り直し、プラグインの MapSize.HALF もそろえる。",
+  "_comment": "BR会場の大きさの正本（1.9.306）。half=遊べる範囲の半分（ワールドボーダー border=400、中心はブロック0の中央＝0.5）。gen_half=生成範囲の半分（405×405＝-202〜202、ボーダーの外に2.5ブロックの余白）。変えたら scripts/build_all_maps.py で全マップを作り直し、プラグインの MapSize.HALF・GEN_HALF もそろえる。",
   "half": 200,
+  "gen_half": 202,
+  "border": 400,
   "tiles_per_side": 10,
   "origin_y": 80
 }

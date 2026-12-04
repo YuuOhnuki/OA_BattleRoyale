@@ -1,888 +1,838 @@
 #!/usr/bin/env python3
-"""OA Battle Royale 1.9.167: 洞窟会場 (oa:br_cave) の生成。トンネル網＋5つのエリア＋中央の地下神殿。
-使い方: py -3 scripts/build_map_cave.py <repo root> [--png 出力PNG]
-- data/oa/function/maps/cave/tiles/{preload,wait,release,apply,place}/0..99 と maps/cave/post を書き出す
-- モデル全体を source/map_cave_target.npz、配置一覧を MAP_CAVE_MANIFEST.json に保存
-座標は中心(0,0)基準 x,z∈[-152,152]、y∈[-40,0]（会場の原点 y=80 に置くので絶対座標は 40〜80）。
-y=0 はバリア（天井の上へ抜けないように）、y=-40 は岩盤。床はおおむね y=-30（絶対50）前後。
-エリア：中央=地下神殿、1=紫水晶の晶洞、2=繁茂した洞窟、3=鍾乳洞と地底湖、4=廃坑とディープダーク、5=古代都市。
-明るさはやや暗め（1.9.170 で明るくした。トンネルはヒカリゴケ・ランタン、エリアは結晶・ベリー・魂のランタン・ろうそくなど）。
+"""OA Battle Royale 1.9.306: 地下マップ「Deep Civilization（地底文明）」（oa:br_cave）。
+使い方: py -3 scripts/build_map_cave.py <repo root> [--png 真上.png] [--seed N]
+
+広い空洞と太いトンネルでつないだ地下の世界。y は会場の原点（絶対 80）からの相対で -40〜0（絶対 40〜80）。
+y=0 はバリア（天井の上へ抜けない）、-40 は岩盤。床はおおむね -30（絶対 50）。途中参加の配置（spawn_cave_try）は絶対 45〜78 の床を探す。
+- 中央：地底の大広場（8本の石柱・市場の屋台・ランプの輪。終盤演出の立ち位置は床の中心＝絶対 y51）
+- 北西：地底都市（下の街と、12マス上の段の上の街。階段・はしごの昇降路でつなぐ）
+- 北東：紫水晶の晶洞（研究所）／東：廃坑（坑道の下の段・トロッコの線路・坑夫の小屋）
+- 南東：地底湖（湖の上の橋・島の遺跡・舟小屋）／南西：古代遺跡（深層岩の遺跡とスカルク）
+- 南：繁茂した洞窟（キノコ農場の村）／西：鍾乳洞（地熱発電所）／北：地底鉄道の駅
+- まわりのトンネルの途中に、小さな部屋（野営地・倉庫・祠など）
+明るさ：空洞の天井に光る石を等間隔で埋め、トンネルはランタン（暗すぎて進めない所を作らない）。
 """
-import sys, os, re, glob, json, math
-from collections import deque
+import sys, os, math, json, time
 import numpy as np
-
-ROOT = sys.argv[1]
-PNG = sys.argv[sys.argv.index('--png') + 1] if '--png' in sys.argv else None
-OUT = f"{ROOT}/data/oa/function/maps/cave/tiles"
-SRC = f"{ROOT}/data/oa/function/map/internal/tiles"
-SEED = int(sys.argv[sys.argv.index('--seed')+1]) if '--seed' in sys.argv else 20261115
-rng = np.random.default_rng(SEED)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mapkit as mk
-N = mk.N; OFF = mk.OFF; Y0 = -40; NY = 41; TOP = 0
-SC = mk.HALF / 152   # 1.9.305：400×400 にあわせて配置の半径を広げる
-NCH = 170    # 通常チェスト（1.9.169 で88→100。中央の神殿と中間の空洞に足した）
-NORE = 420   # 鉱石（1.9.169 で108→180）
+import citykit as ck
+import mapbase as mb
+from mapkit import Canvas, HALF, N, OFF, passable, PLAY_HALF
+from citykit import Kit, Frame, Pal, building, M
+from mapbase import X, Z, smooth, poly_dist, level_site
 
-pal = ['minecraft:air']; pid = {'minecraft:air': 0}
-def P(b):
-    if b not in pid: pid[b] = len(pal); pal.append(b)
-    return pid[b]
-AIR = 0
-STONE = P('minecraft:stone')
-g = np.full((N, N, NY), STONE, np.uint16)
+T0 = time.time()
+ROOT = sys.argv[1]
+def arg(name, d=None): return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else d
+SEED = int(arg('--seed', 20261207)); PNG = arg('--png')
+HEAD = '# 生成: scripts/build_map_cave.py（直接編集しない）'
+rng = np.random.default_rng(SEED)
+Y0, TOP = -40, 0
+cv = Canvas(Y0, TOP)
+kit = Kit(cv, rng, 'cave')
+PLACES = []
+def place(x, z, name, size='small'):
+    PLACES.append((x, z, name)); kit.poi(x, z, name, size)
 
-def inb(x, z): return -OFF <= x <= OFF and -OFF <= z <= OFF
-def put(x, y, z, b):
-    if inb(x, z) and Y0 <= y <= TOP: g[x + OFF, z + OFF, y - Y0] = P(b)
-def get(x, y, z): return pal[g[x + OFF, z + OFF, y - Y0]] if inb(x, z) and Y0 <= y <= TOP else 'minecraft:stone'
+# ====================================================================== 空洞とトンネル（床 FL・天井 CE：天井は最初の固体の y）
+OPEN = np.zeros((N, N), bool); FL = np.full((N, N), -30, int); CE = np.full((N, N), -30, int)
+AREA = np.zeros((N, N), int)   # 0 = トンネル・小部屋
+TERR = np.zeros((N, N), bool)  # 都市の上の段
+nE = smooth(10, SEED + 5); nF = smooth(16, SEED + 6)
+AREAS = {}
+def cavern(aid, name, cx, cz, rx, rz, floor, height, noise=0.12):
+    d = np.hypot((X - cx) / rx, (Z - cz) / rz) * (1 + noise * (nE * 2 - 1))
+    m = d < 1
+    fl = floor + np.round((nF - 0.5) * 2).astype(int)
+    ce = fl + 4 + np.round((height - 4) * np.sqrt(np.clip(1 - d ** 6, 0, 1))).astype(int)
+    FL[m] = fl[m]; CE[m] = np.maximum(np.where(OPEN[m], CE[m], -99), ce[m]); OPEN[m] = True; AREA[m] = aid
+    AREAS[aid] = dict(name=name, c=(cx, cz), rx=rx, rz=rz, floor=floor, mask=m)
+    return m
 
-def smooth(scale, seed):
-    r = np.random.default_rng(seed); k = N // scale + 3; a = r.random((k, k))
-    xs = np.linspace(0, k - 3, N); i = xs.astype(int); f = xs - i
-    return (a[i][:, i] * (1 - f)[:, None] * (1 - f)[None, :] + a[i + 1][:, i] * f[:, None] * (1 - f)[None, :]
-            + a[i][:, i + 1] * (1 - f)[:, None] * f[None, :] + a[i + 1][:, i + 1] * f[:, None] * f[None, :])
+def poly_param(pts):
+    """折れ線までの距離と、線に沿った位置（0〜1）。"""
+    L = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(pts, pts[1:])]; tot = sum(L)
+    dist = np.full(X.shape, 1e9); tt = np.zeros(X.shape); acc = 0
+    for (a, b), l in zip(zip(pts, pts[1:]), L):
+        vx, vz = b[0] - a[0], b[1] - a[1]; ll = vx * vx + vz * vz or 1
+        t = np.clip(((X - a[0]) * vx + (Z - a[1]) * vz) / ll, 0, 1)
+        dd = np.hypot(X - (a[0] + t * vx), Z - (a[1] + t * vz))
+        better = dd < dist
+        dist = np.where(better, dd, dist); tt = np.where(better, (acc + t * l) / tot, tt); acc += l
+    return dist, tt
 
-X, Z = np.meshgrid(np.arange(-OFF, OFF + 1), np.arange(-OFF, OFF + 1), indexing='ij')
-R = np.hypot(X, Z)
-nA = smooth(18, 11); nB = smooth(9, 12); nC = smooth(30, 13); nR = smooth(14, 14)
+TUN = []
+def tunnel(pts, fa, fb, width=9, height=7):
+    dist, t = poly_param(pts)
+    hw = width / 2
+    m = dist < hw * (1 + 0.15 * (nE * 2 - 1))
+    s = t * t * (3 - 2 * t)
+    fl = np.round(fa + (fb - fa) * s).astype(int)
+    ce = fl + 3 + np.round((height - 3) * np.sqrt(np.clip(1 - (dist / hw) ** 2, 0, 1))).astype(int)
+    new = m & ~OPEN
+    FL[new] = fl[new]; CE[new] = ce[new]
+    both = m & OPEN
+    CE[both] = np.maximum(CE[both], np.minimum(ce[both], FL[both] + height))
+    OPEN[m] = True
+    TUN.append((pts, width))
+    return m
 
-# ---------------- 岩（地の材質） ----------------
-for y in range(Y0, TOP + 1):
-    yi = y - Y0
-    if y <= -34: g[:, :, yi] = P('minecraft:deepslate')
-    else:
-        t = nR + 0.03 * (y + 30)
-        layer = np.full((N, N), STONE, np.uint16)
-        layer[t > 0.70] = P('minecraft:tuff'); layer[t < 0.18] = P('minecraft:andesite')
-        layer[(nB > 0.83)] = P('minecraft:granite')
-        g[:, :, yi] = layer
-g[:, :, 0] = P('minecraft:bedrock')
-g[:, :, NY - 1] = P('minecraft:barrier')
+cavern(1, '地底の大広場', 0, 0, 36, 36, -30, 20, 0.05)
+cavern(2, '地底都市', -112, -108, 78, 62, -30, 27, 0.08)
+cavern(3, '紫水晶の晶洞', 118, -118, 52, 48, -27, 19)
+cavern(4, '廃坑', 145, 30, 44, 62, -28, 14)
+cavern(5, '地底湖', 98, 136, 72, 52, -30, 22)
+cavern(6, '古代遺跡', -118, 118, 68, 62, -31, 22)
+cavern(7, '繁茂した洞窟', 4, 160, 40, 34, -28, 16)
+cavern(8, '鍾乳洞', -160, 16, 36, 46, -28, 20)
+cavern(9, '地底鉄道の駅', 6, -152, 50, 28, -28, 15)
+# 都市の上の段（北側）
+CITY = AREAS[2]
+TERR = CITY['mask'] & (Z < CITY['c'][1] - 26)
+FL[TERR] = -18; CE[TERR] = np.maximum(CE[TERR], -3)
+# 中央の床は平ら（終盤演出のランプ・立ち位置）
+cm = AREAS[1]['mask']; FL[cm] = -30
+d0 = np.hypot(X, Z); CE[cm] = np.where(d0[cm] < 26, -10, CE[cm])
+# トンネル（外周の輪と、中央への道）
+OUTER = [(9, (6, -152)), (3, (118, -118)), (4, (145, 30)), (5, (98, 136)), (7, (4, 160)), (6, (-118, 118)), (8, (-160, 16)), (2, (-112, -108))]
+FLOOR = {k: AREAS[k]['floor'] for k in AREAS}
+for i in range(len(OUTER)):
+    (a, pa), (b, pb) = OUTER[i], OUTER[(i + 1) % len(OUTER)]
+    mx, mz = (pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2
+    # 外へふくらませる（中央の広場から離す）
+    r = math.hypot(mx, mz) or 1; push = 18
+    mid = (mx + mx / r * push + rng.integers(-8, 9), mz + mz / r * push + rng.integers(-8, 9))
+    tunnel([pa, mid, pb], FLOOR[a], FLOOR[b], 9, 7)
+for (k, p) in OUTER[::2] + [OUTER[3], OUTER[5]]:
+    mid = (p[0] * 0.5 + rng.integers(-10, 11), p[1] * 0.5 + rng.integers(-10, 11))
+    tunnel([(0, 0), mid, p], -30, FLOOR[k], 9, 7)
+# 小さな部屋（トンネルの途中の横に）
+ROOMS = []
+for i in range(26):
+    for t_ in range(200):
+        x, z = int(rng.integers(-180, 181)), int(rng.integers(-180, 181))
+        if not OPEN[x + OFF, z + OFF] or AREA[x + OFF, z + OFF] != 0: continue
+        ang = rng.random() * 2 * math.pi; cx_, cz_ = int(x + 13 * math.cos(ang)), int(z + 13 * math.sin(ang))
+        if not (-182 < cx_ < 182 and -182 < cz_ < 182): continue
+        if any(math.hypot(cx_ - a, cz_ - b) < 30 for a, b, _ in ROOMS): continue
+        if (AREA[cx_ - 18 + OFF:cx_ + 19 + OFF, cz_ - 18 + OFF:cz_ + 19 + OFF] > 0).any(): continue
+        f0 = int(FL[x + OFF, z + OFF])
+        rr = 9 + int(rng.integers(0, 4))
+        dd = np.hypot(X - cx_, Z - cz_)
+        m = (dd < rr) & ~OPEN
+        FL[m] = f0; CE[m] = f0 + 4 + np.round(5 * np.sqrt(np.clip(1 - (dd[m] / rr) ** 4, 0, 1))).astype(int); OPEN[m] = True
+        tunnel([(x, z), (cx_, cz_)], f0, f0, 5, 5)
+        ROOMS.append((cx_, cz_, f0)); break
+# 都市の段の縁より内側を、床の段差 ±1 にならす（段の崖は残す）
+for it in range(6):
+    F = FL.copy()
+    for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        nb = np.roll(np.roll(FL, dx, 0), dz, 1); ob = np.roll(np.roll(OPEN, dx, 0), dz, 1); tb = np.roll(np.roll(TERR, dx, 0), dz, 1)
+        ok = OPEN & ob & (TERR == tb)
+        F = np.where(ok & (F > nb + 1), nb + 1, F)
+    FL = F
+CE = np.where(OPEN, np.clip(np.maximum(CE, FL + 4), None, -3), CE)
+FL = np.clip(FL, Y0 + 3, -10)
+# 外周の端（生成範囲の外側 4 マス）は岩のまま
+edge = (np.abs(X) > PLAY_HALF - 6) | (np.abs(Z) > PLAY_HALF - 6)
+OPEN &= ~edge
 
-# ---------------- 空間の設計（2D：開いた場所・床の高さ・天井までの高さ・エリア） ----------------
-OPEN = np.zeros((N, N), bool)
-FLT = np.full((N, N), -30.0)          # 床の高さの目標
-HT = np.zeros((N, N), int)             # 床から天井までの空き（ブロック数）
-AREA = np.full((N, N), -1, int)        # 0神殿 1晶洞 2繁茂 3鍾乳洞 4廃坑/深層 5町 6トンネル 7小部屋 8中間空洞
-PRI = np.zeros((N, N), int)
-AREA_NAME = {0: '地下神殿', 1: '紫水晶の晶洞', 2: '繁茂した洞窟', 3: '鍾乳洞と地底湖', 4: '廃坑とディープダーク', 5: '古代都市'}
+# ====================================================================== ボクセル
+AREA_FLOOR = {0: ('minecraft:stone', 'minecraft:andesite', 'minecraft:gravel'), 1: ('minecraft:polished_deepslate', 'minecraft:deepslate_tiles'),
+              2: ('minecraft:stone_bricks', 'minecraft:polished_andesite'), 3: ('minecraft:calcite', 'minecraft:smooth_basalt'),
+              4: ('minecraft:gravel', 'minecraft:coarse_dirt', 'minecraft:stone'), 5: ('minecraft:stone', 'minecraft:clay', 'minecraft:gravel'),
+              6: ('minecraft:deepslate', 'minecraft:sculk', 'minecraft:cobbled_deepslate'), 7: ('minecraft:moss_block', 'minecraft:rooted_dirt', 'minecraft:moss_block'),
+              8: ('minecraft:dripstone_block', 'minecraft:tuff', 'minecraft:stone'), 9: ('minecraft:polished_andesite', 'minecraft:stone')}
+AREA_WALL = {0: 'minecraft:stone', 1: 'minecraft:deepslate', 2: 'minecraft:stone', 3: 'minecraft:calcite', 4: 'minecraft:stone', 5: 'minecraft:stone',
+             6: 'minecraft:deepslate', 7: 'minecraft:moss_block', 8: 'minecraft:dripstone_block', 9: 'minecraft:stone'}
+STONE = cv.P('minecraft:stone'); DEEP = cv.P('minecraft:deepslate'); AIR = 0
+yy = np.arange(Y0, TOP + 1)
+cv.g[:, :, :] = np.where(yy[None, None, :] < -26, DEEP, STONE).astype(np.uint16)
+cv.g[:, :, 0] = cv.P('minecraft:bedrock')
+# 空洞のまわり（2マス以内）の壁の材料
+near = np.zeros((N, N), int)
+from scipy import ndimage as ndi
+dist_in, (ix, iz) = ndi.distance_transform_edt(~OPEN, return_indices=True)
+nearA = AREA[ix, iz]
+shell = (dist_in > 0) & (dist_in <= 3)
+rn = rng.random((N, N))
+for aid, mat in AREA_WALL.items():
+    m = shell & (nearA == aid)
+    if not m.any() or mat == 'minecraft:stone': continue
+    v = cv.P(mat)
+    xs, zs = np.nonzero(m)
+    cv.g[xs, zs, 4:] = np.where(cv.g[xs, zs, 4:] != 0, v, 0)
+for (x, z) in zip(*np.nonzero(OPEN)):
+    f, c, a = int(FL[x, z]), int(CE[x, z]), int(AREA[x, z])
+    cv.g[x, z, f + 1 - Y0:c - Y0] = AIR
+    mats = AREA_FLOOR[a]; cv.g[x, z, f - Y0] = cv.P(mats[int(rn[x, z] * len(mats)) % len(mats)] if rn[x, z] < 0.85 else mats[0])
+    wm = AREA_WALL[a]
+    if wm != 'minecraft:stone': cv.g[x, z, c - Y0] = cv.P(wm)
+    cv.g[x, z, f - 1 - Y0] = cv.P(wm if a else 'minecraft:stone')
+# 地底湖の水（湖の中は床を下げる）
+LAKE = AREAS[5]['mask'].copy()
+lc = AREAS[5]['c']; ld = np.hypot((X - lc[0]) / 52, (Z - lc[1]) / 36)
+WATERM = LAKE & (ld < 1)
+WL = -31
+for (x, z) in zip(*np.nonzero(WATERM)):
+    depth = int(round(1 + 5 * (1 - ld[x, z])))
+    f = WL - depth
+    FL[x, z] = f
+    cv.g[x, z, WL + 1 - Y0:int(CE[x, z]) - Y0] = AIR
+    cv.g[x, z, f + 1 - Y0:WL + 1 - Y0] = cv.P('minecraft:water')
+    cv.g[x, z, f - Y0] = cv.P('minecraft:clay' if rn[x, z] < 0.5 else 'minecraft:gravel')
+    cv.g[x, z, f - 1 - Y0] = STONE
+# 湖の岸は水面＋1（上がりやすく）
+shore = LAKE & ~WATERM & (ld < 1.25)
+FL[shore] = WL + 1
+for (x, z) in zip(*np.nonzero(shore)):
+    cv.g[x, z, WL + 2 - Y0:int(CE[x, z]) - Y0] = AIR; cv.g[x, z, WL + 1 - Y0] = cv.P('minecraft:gravel' if rn[x, z] < 0.5 else 'minecraft:stone')
+# 湖の島（遺跡を置く）
+ISLE = (np.hypot(X - (lc[0] + 8), Z - (lc[1] + 2)) < 11)
+for (x, z) in zip(*np.nonzero(ISLE)):
+    FL[x, z] = WL + 1; cv.g[x, z, Y0 + 1 - Y0:WL + 2 - Y0] = STONE; cv.g[x, z, WL + 1 - Y0] = cv.P('minecraft:moss_block')
+    cv.g[x, z, WL + 2 - Y0:int(CE[x, z]) - Y0] = AIR
+WATERM &= ~ISLE
 
-def carve_blob(cx, cz, r, floor, hmax, hmin, area, pri, wob=0.22):
-    x1, x2 = int(cx - r * 1.4) - 2, int(cx + r * 1.4) + 2
-    z1, z2 = int(cz - r * 1.4) - 2, int(cz + r * 1.4) + 2
-    for x in range(max(x1, -OFF + 3), min(x2, OFF - 3) + 1):
-        for z in range(max(z1, -OFF + 3), min(z2, OFF - 3) + 1):
-            dx, dz = x - cx, z - cz; d = math.hypot(dx, dz)
-            ang = math.atan2(dz, dx)
-            rr = r * (1 + wob * (math.sin(3 * ang + cx * 0.1) * 0.5 + (nA[x + OFF, z + OFF] - 0.5)))
-            if d > rr: continue
-            xi, zi = x + OFF, z + OFF
-            q = d / rr
-            h = int(round(hmin + (hmax - hmin) * (1 - q * q)))
-            OPEN[xi, zi] = True
-            if pri >= PRI[xi, zi]:
-                PRI[xi, zi] = pri; AREA[xi, zi] = area; FLT[xi, zi] = floor
-                HT[xi, zi] = max(h, HT[xi, zi] if PRI[xi, zi] == pri else 0)
-            else:
-                HT[xi, zi] = max(HT[xi, zi], min(h, 6))
+class CaveG:
+    def __init__(self): self.cv = cv; self.H = FL
+    def h(self, x, z):
+        x = max(-HALF, min(HALF, int(x))); z = max(-HALF, min(HALF, int(z)))
+        return int(self.H[x + OFF, z + OFF])
+G = CaveG()
+kit.claimed[~OPEN] = True
+kit.claimed[WATERM] = True
 
-def tunnel(p0, p1, f0, f1, hw=2.4, ht=5, pri=1, seed=0):
-    (x0, z0), (x1, z1) = p0, p1
-    L = math.hypot(x1 - x0, z1 - z0); nx, nz = -(z1 - z0) / L, (x1 - x0) / L
-    r = np.random.default_rng(SEED + seed)
-    amp = min(10.0, L * 0.12); ph1, ph2 = r.random() * 6.28, r.random() * 6.28
-    steps = int(L * 2) + 1
-    for s in range(steps + 1):
-        t = s / steps
-        off = amp * (math.sin(math.pi * t) * (0.7 * math.sin(2 * math.pi * t * 1.3 + ph1) + 0.3 * math.sin(2 * math.pi * t * 3.1 + ph2)))
-        cx = x0 + (x1 - x0) * t + nx * off; cz = z0 + (z1 - z0) * t + nz * off
-        w = hw + 0.8 * math.sin(t * 17 + ph2)
-        fl = f0 + (f1 - f0) * t
-        for x in range(int(cx - w) - 1, int(cx + w) + 2):
-            for z in range(int(cz - w) - 1, int(cz + w) + 2):
-                if not (-OFF + 3 <= x <= OFF - 3 and -OFF + 3 <= z <= OFF - 3): continue
-                if math.hypot(x - cx, z - cz) > w: continue
-                xi, zi = x + OFF, z + OFF
-                OPEN[xi, zi] = True
-                if pri >= PRI[xi, zi]:
-                    if PRI[xi, zi] < pri or AREA[xi, zi] == -1:
-                        AREA[xi, zi] = 6; FLT[xi, zi] = fl
-                    PRI[xi, zi] = pri
-                HT[xi, zi] = max(HT[xi, zi], ht)
-    return
+def headroom(x1, z1, x2, z2, need):
+    """足場の範囲がすべて空洞で、天井まで need 以上あるか。"""
+    x1, x2 = sorted((x1, x2)); z1, z2 = sorted((z1, z2))
+    if not (-HALF <= x1 and x2 <= HALF and -HALF <= z1 and z2 <= HALF): return False
+    sl = (slice(x1 + OFF, x2 + OFF + 1), slice(z1 + OFF, z2 + OFF + 1))
+    if not OPEN[sl].all() or WATERM[sl].any(): return False
+    f = FL[sl]; return int((CE[sl] - f.max()).min()) >= need and int(f.max() - f.min()) <= 3
 
+# ====================================================================== 材料
+P_CITY = [Pal(found='minecraft:stone_bricks', floor='minecraft:spruce_planks', wall='minecraft:stone_bricks', pillar='minecraft:polished_andesite', band='minecraft:chiseled_stone_bricks',
+              roof='minecraft:deepslate_tile_stairs', roof_full='minecraft:deepslate_tiles', roof_slab='minecraft:deepslate_tile_slab', door='spruce', glass='minecraft:glass_pane',
+              light='minecraft:lantern[hanging=true]', stair='minecraft:spruce_stairs', flat='minecraft:polished_andesite', rail='minecraft:spruce_fence'),
+          Pal(found='minecraft:cobbled_deepslate', floor='minecraft:dark_oak_planks', wall='minecraft:deepslate_bricks', pillar='minecraft:polished_deepslate', band='minecraft:chiseled_deepslate',
+              roof='minecraft:cobbled_deepslate_stairs', roof_full='minecraft:cobbled_deepslate', roof_slab='minecraft:cobbled_deepslate_slab', door='dark_oak', glass='minecraft:yellow_stained_glass_pane',
+              light='minecraft:lantern[hanging=true]', stair='minecraft:dark_oak_stairs', flat='minecraft:polished_deepslate', rail='minecraft:dark_oak_fence'),
+          Pal(found='minecraft:tuff', floor='minecraft:oak_planks', wall='minecraft:tuff_bricks', pillar='minecraft:polished_tuff', band='minecraft:chiseled_tuff',
+              roof='minecraft:tuff_brick_stairs', roof_full='minecraft:tuff_bricks', roof_slab='minecraft:tuff_brick_slab', door='oak', glass='minecraft:glass_pane',
+              light='minecraft:lantern[hanging=true]', stair='minecraft:oak_stairs', flat='minecraft:polished_tuff', rail='minecraft:oak_fence'),
+          Pal(found='minecraft:stone', floor='minecraft:birch_planks', wall='minecraft:mud_bricks', pillar='minecraft:stripped_spruce_log', band='minecraft:stripped_spruce_log',
+              roof='minecraft:spruce_stairs', roof_full='minecraft:spruce_planks', roof_slab='minecraft:spruce_slab', door='birch', glass='minecraft:glass_pane',
+              light='minecraft:lantern[hanging=true]', stair='minecraft:birch_stairs', flat='minecraft:packed_mud', rail='minecraft:birch_fence'),
+          Pal(found='minecraft:stone', floor='minecraft:spruce_planks', wall='minecraft:polished_granite', pillar='minecraft:stripped_dark_oak_log', band='minecraft:stripped_dark_oak_log',
+              roof='minecraft:brick_stairs', roof_full='minecraft:bricks', roof_slab='minecraft:brick_slab', door='spruce', glass='minecraft:orange_stained_glass_pane',
+              light='minecraft:lantern[hanging=true]', stair='minecraft:spruce_stairs', flat='minecraft:smooth_stone', rail='minecraft:spruce_fence')]
+P_ANC = Pal(found='minecraft:cobbled_deepslate', floor='minecraft:deepslate_tiles', wall='minecraft:deepslate_bricks', pillar='minecraft:polished_deepslate', band='minecraft:chiseled_deepslate',
+            roof='minecraft:deepslate_brick_stairs', roof_full='minecraft:deepslate_bricks', roof_slab='minecraft:deepslate_brick_slab', door='dark_oak', glass='minecraft:cyan_stained_glass_pane',
+            light='minecraft:soul_lantern[hanging=true]', stair='minecraft:deepslate_brick_stairs', flat='minecraft:deepslate_tiles', rail='minecraft:dark_oak_fence')
+P_MINE = Pal(found='minecraft:cobblestone', floor='minecraft:spruce_planks', wall='minecraft:spruce_planks', pillar='minecraft:stripped_spruce_log', band='minecraft:stripped_spruce_log',
+             roof='minecraft:spruce_stairs', roof_full='minecraft:spruce_planks', roof_slab='minecraft:spruce_slab', door='spruce', glass='minecraft:glass_pane',
+             light='minecraft:lantern[hanging=true]', stair='minecraft:spruce_stairs', flat='minecraft:spruce_planks', rail='minecraft:spruce_fence')
+P_LAB = Pal(found='minecraft:calcite', floor='minecraft:smooth_quartz', wall='minecraft:white_concrete', pillar='minecraft:polished_diorite', band='minecraft:amethyst_block',
+            roof='minecraft:quartz_stairs', roof_full='minecraft:quartz_block', roof_slab='minecraft:quartz_slab', door='birch', glass='minecraft:purple_stained_glass_pane',
+            light='minecraft:sea_lantern', stair='minecraft:quartz_stairs', flat='minecraft:smooth_quartz', rail='minecraft:iron_bars')
+P_MUSH = Pal(found='minecraft:moss_block', floor='minecraft:oak_planks', wall='minecraft:mushroom_stem', pillar='minecraft:oak_log', band='minecraft:stripped_oak_log',
+             roof='minecraft:mangrove_stairs', roof_full='minecraft:red_mushroom_block', roof_slab='minecraft:mangrove_slab', door='mangrove', glass='minecraft:glass_pane',
+             light='minecraft:shroomlight', stair='minecraft:oak_stairs', flat='minecraft:moss_block', rail='minecraft:mangrove_fence')
+
+def site_y(x1, z1, x2, z2):
+    hs = sorted(G.h(x, z) for x in range(x1, x2 + 1) for z in range(z1, z2 + 1))
+    return hs[len(hs) // 2]
+def dims(w, d, r): return (w, d) if r % 2 == 0 else (d, w)
+def tall(floors, fh, roof, w, d):
+    return floors * fh + (2 if roof in ('flat', 'terrace') else (min(w, d) + 3) // 2 + 2) + 1
+def place_building(x0, z0, w, d, r, P, y=None, **kw):
+    W, D = dims(w, d, r)
+    need = tall(kw.get('floors', 1), kw.get('fh', 4), kw.get('roof', 'gable'), W, D) + (2 if kw.get('roof_access') else 0)
+    if not headroom(x0 - 2, z0 - 2, x0 + W + 1, z0 + D + 1, need): return None
+    if not kit.free(x0 - 1, z0 - 1, x0 + W, z0 + D, kw.get('margin', 1), kw.get('edge', 8)): return None
+    yy = site_y(x0, z0, x0 + W - 1, z0 + D - 1) if y is None else y
+    level_site(kit, G, x0 - 2, z0 - 2, x0 + W + 1, z0 + D + 1, yy, 'minecraft:stone', P.found, 1, clear_to=yy + need)
+    f = building(kit, x0, z0, w, d, r, yy, P, **kw)
+    if f is None: return None
+    return f
+
+def try_build(cx, cz, rad, w, d, P, tries=60, **kw):
+    for t in range(tries):
+        a = rng.random() * 2 * math.pi; rr = rad * math.sqrt(rng.random())
+        x, z = int(cx + rr * math.cos(a)), int(cz + rr * math.sin(a))
+        f = place_building(x, z, w, d, int(rng.integers(0, 4)), P, **kw)
+        if f: return f
+    return None
+
+CHEST_BUDGET = [160]
+def nch(k=1):
+    c = max(0, min(k, CHEST_BUDGET[0])); CHEST_BUDGET[0] -= c; return c
+
+def lamp_post(x, z, mat='minecraft:stone_brick_wall', light='minecraft:lantern[hanging=false]', force=False):
+    if kit.claimed[x + OFF, z + OFF] and not force: return False
+    if not OPEN[x + OFF, z + OFF]: return False
+    y = G.h(x, z)
+    if CE[x + OFF, z + OFF] - y < 6: return False
+    kit.lamp(x, y + 1, z, mat, light)
+    kit.claimed[x + OFF, z + OFF] = True
+    return True
+
+# ====================================================================== 中央：地底の大広場（8本の石柱・ランプの輪・屋台）
+TF = -30
 def pol(r, deg): return (r * math.cos(math.radians(deg)), r * math.sin(math.radians(deg)))
-
-# エリア（角度は +x から z 方向へ）
-AREAS = {1: dict(ang=18, r=96, rad=25, floor=-27, hmax=16, hmin=7),
-         2: dict(ang=90, r=98, rad=26, floor=-29, hmax=14, hmin=7),
-         3: dict(ang=162, r=98, rad=29, floor=-31, hmax=18, hmin=7),
-         4: dict(ang=234, r=98, rad=27, floor=-34, hmax=13, hmin=6),
-         5: dict(ang=306, r=98, rad=36, floor=-30, hmax=20, hmin=9)}
-for _d in AREAS.values(): _d['r'] = round(_d['r'] * SC); _d['rad'] = round(_d['rad'] * 1.2)   # 1.9.170: 古代都市を広げた（31→36）
-for a, d in AREAS.items():
-    d['c'] = pol(d['r'], d['ang'])
-
-# 中央の地下神殿
-carve_blob(0, 0, 25, -30, 22, 10, 0, 5, wob=0.06)
-for a, d in AREAS.items():
-    carve_blob(d['c'][0], d['c'][1], d['rad'], d['floor'], d['hmax'], d['hmin'], a, 4)
-# 中間の空洞（補給が落ちる高さのある部屋）：放射トンネルの間、半径40付近
-MIDS = []
-for k in range(5):
-    ang = 54 + 72 * k; c = pol(round(41 * SC), ang); MIDS.append(c)
-    carve_blob(c[0], c[1], 10, -30 + (1 if k % 2 else -1), 12, 6, 8, 3, wob=0.2)
-# 内側の環（半径62）と外側の環（半径128）のつなぎ目
-IN = [pol(round(62 * SC), 36 * k) for k in range(10)]
-OUTR = [pol(round(128 * SC), 36 * k + 18) for k in range(10)]
-infl = [-30 + int(3 * math.sin(k * 1.7)) for k in range(10)]
-outfl = [-30 + int(3 * math.sin(k * 2.3 + 1)) for k in range(10)]
-sd = 1
-# 放射トンネル：神殿→内環（偶数）、神殿→中間空洞
-for k in range(0, 10, 2):
-    tunnel((0, 0), IN[k], -30, infl[k], hw=2.8, ht=6, seed=sd); sd += 1
-for k, c in enumerate(MIDS):
-    tunnel((0, 0), c, -30, -30, hw=2.4, ht=5, seed=sd); sd += 1
-    tunnel(c, IN[(2 * k + 1) % 10], -30, infl[(2 * k + 1) % 10], hw=2.4, ht=5, seed=sd); sd += 1
-# 内環の環状トンネル
-for k in range(10):
-    tunnel(IN[k], IN[(k + 1) % 10], infl[k], infl[(k + 1) % 10], hw=2.3, ht=5, seed=sd); sd += 1
-# 内環→エリア（各エリアに2本）、エリア→外環
-for a, d in AREAS.items():
-    ka = int(round(d['ang'] / 36)) % 10
-    for k in (ka, (ka + 1) % 10 if (d['ang'] % 36) > 18 else (ka - 1) % 10):
-        tunnel(IN[k], d['c'], infl[k], d['floor'], hw=2.5, ht=5, seed=sd); sd += 1
-    ko = int(round((d['ang'] - 18) / 36)) % 10
-    for k in (ko, (ko + 1) % 10):
-        tunnel(d['c'], OUTR[k], d['floor'], outfl[k], hw=2.3, ht=5, seed=sd); sd += 1
-# 外環の環状トンネル
-for k in range(10):
-    tunnel(OUTR[k], OUTR[(k + 1) % 10], outfl[k], outfl[(k + 1) % 10], hw=2.2, ht=5, seed=sd); sd += 1
-# 内環と外環を、エリアのない所でもつなぐ（外周に閉じ込められないように）
-for k in range(10):
-    tunnel(IN[k], OUTR[k], infl[k], outfl[k], hw=2.1, ht=5, seed=sd); sd += 1
-# 小部屋（チェストの部屋）：トンネル沿いに
-CHAMBERS = []
-rc = np.random.default_rng(SEED + 5)
-tries = 0
-while len(CHAMBERS) < 44 and tries < 8000:
-    tries += 1
-    x = int(rc.integers(-185, 186)); z = int(rc.integers(-185, 186))
-    r0 = math.hypot(x, z)
-    if r0 < 36 or r0 > 187: continue
-    xi, zi = x + OFF, z + OFF
-    if not OPEN[xi, zi] or AREA[xi, zi] != 6: continue
-    if any(math.hypot(x - a, z - b) < 22 for a, b in CHAMBERS): continue
-    if any(math.hypot(x - d['c'][0], z - d['c'][1]) < d['rad'] + 12 for d in AREAS.values()): continue
-    if any(math.hypot(x - a, z - b) < 18 for a, b in MIDS): continue
-    # トンネルの横にずらして作る（通り道をふさがない）
-    ang = rc.random() * 6.28; cx, cz = x + 6 * math.cos(ang), z + 6 * math.sin(ang)
-    carve_blob(cx, cz, 6 + rc.random() * 2, FLT[xi, zi], 8, 5, 7, 2, wob=0.3)
-    CHAMBERS.append((int(round(cx)), int(round(cz))))
-
-# ---------------- 床の高さを歩ける傾き（隣と1段以内）にならす ----------------
-FL = np.round(FLT).astype(int)
-FL[~OPEN] = 0
-for it in range(200):
-    big = np.where(OPEN, FL, -999); small = np.where(OPEN, FL, 999)
-    mx = np.full_like(FL, -999); mn = np.full_like(FL, 999)
-    for sx, sz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        mx = np.maximum(mx, np.roll(np.roll(big, sx, 0), sz, 1))
-        mn = np.minimum(mn, np.roll(np.roll(small, sx, 0), sz, 1))
-    lo = np.where(mx > -999, mx - 1, FL); hi = np.where(mn < 999, mn + 1, FL)
-    new = np.where(lo <= hi, np.clip(FL, lo, hi), (lo + hi) // 2)
-    new = np.where(OPEN, new, 0)
-    if (new == FL).all(): break
-    FL = new
-print('relax iterations', it)
-FL = np.clip(FL, -37, -12)
-HT = np.maximum(HT, 4)
-CE = FL + HT + 1
-CE = np.minimum(CE, -2)
-
-# 地底湖（鍾乳洞の中、中心から少し外寄り、島を残す）
-WATER = np.zeros((N, N), bool)
-c3 = AREAS[3]['c']
-lake_c = (c3[0] - 9 * math.cos(math.radians(162)) * -1, c3[1] - 9 * math.sin(math.radians(162)) * -1)
-ISLANDS = [pol(1, 0)]
-isl = (lake_c[0] + 2, lake_c[1] - 2)
-for xi, zi in zip(*np.nonzero(OPEN & (AREA == 3))):
-    x, z = xi - OFF, zi - OFF
-    d = math.hypot(x - lake_c[0], z - lake_c[1])
-    if d < 16 + 3 * (nA[xi, zi] - 0.5) and math.hypot(x - isl[0], z - isl[1]) > 3.5:
-        WATER[xi, zi] = True
-LAKE_LEVEL = int(np.median(FL[OPEN & (AREA == 3)]))
-
-# ---------------- ボクセルに起こす ----------------
-FLOOR_MAT = {0: ['minecraft:deepslate_tiles'] * 3 + ['minecraft:polished_deepslate'],
-             1: ['minecraft:calcite'] * 3 + ['minecraft:amethyst_block'] * 2 + ['minecraft:smooth_basalt'],
-             2: ['minecraft:moss_block'] * 6 + ['minecraft:clay'] + ['minecraft:rooted_dirt'],
-             3: ['minecraft:dripstone_block'] * 4 + ['minecraft:stone'] * 2 + ['minecraft:gravel'],
-             4: ['minecraft:sculk'] * 4 + ['minecraft:deepslate'] * 2 + ['minecraft:cobbled_deepslate'],
-             5: ['minecraft:polished_deepslate'] * 3 + ['minecraft:deepslate_tiles'] + ['minecraft:cobbled_deepslate'],
-             6: ['minecraft:stone'] * 4 + ['minecraft:gravel'] + ['minecraft:tuff'] + ['minecraft:andesite'],
-             7: ['minecraft:stone'] * 3 + ['minecraft:cobbled_deepslate'] + ['minecraft:tuff'],
-             8: ['minecraft:tuff'] * 3 + ['minecraft:stone'] * 2 + ['minecraft:calcite']}
-hsh = rng.random((N, N))
-for xi, zi in zip(*np.nonzero(OPEN)):
-    f, c, a = int(FL[xi, zi]), int(CE[xi, zi]), int(AREA[xi, zi])
-    g[xi, zi, f + 1 - Y0:c - Y0] = AIR
-    mats = FLOOR_MAT.get(a, FLOOR_MAT[6])
-    g[xi, zi, f - Y0] = P(mats[int(hsh[xi, zi] * len(mats)) % len(mats)])
-    if WATER[xi, zi]:
-        g[xi, zi, LAKE_LEVEL - 3 - Y0] = P('minecraft:clay')
-        g[xi, zi, LAKE_LEVEL - 2 - Y0:LAKE_LEVEL + 1 - Y0] = P('minecraft:water')
-        g[xi, zi, LAKE_LEVEL + 1 - Y0:c - Y0] = AIR
-        FL[xi, zi] = LAKE_LEVEL
-
-# 水が横の空気に接している所（岸が水面より低い所）は鍾乳石のブロックで埋める（水があふれないように）
-_W = np.array(['water' in p for p in pal])[g]
-for xi, zi, yi in zip(*np.nonzero(_W)):
-    for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        if g[xi + a, zi + b, yi] == AIR:
-            g[xi + a, zi + b, yi] = P('minecraft:dripstone_block')
-            if FL[xi + a, zi + b] < yi + Y0: FL[xi + a, zi + b] = yi + Y0
-
-# エリアの壁の材質（開いた場所から近い岩）
-def dist_map(mask, steps):
-    d = np.where(mask, 0, 99)
-    cur = mask.copy()
-    for s in range(1, steps + 1):
-        nb = cur.copy()
-        for sx, sz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            nb |= np.roll(np.roll(cur, sx, 0), sz, 1)
-        d = np.where(nb & (d == 99), s, d); cur = nb
-    return d
-# 見える面の近く（空気から2ブロック以内）の岩だけ塗る（奥の岩はそのまま。コマンドを増やさない）
-AIRM = (g == AIR)
-NEAR = AIRM.copy()
-for _ in range(2):
-    nb = NEAR.copy()
-    for ax in (0, 1, 2):
-        nb |= np.roll(NEAR, 1, ax) | np.roll(NEAR, -1, ax)
-    NEAR = nb
-def themed_rock(a, fn):
-    dm = dist_map(OPEN & (AREA == a), 6)
-    for xi, zi in zip(*np.nonzero(dm <= 6)):
-        for yi in range(1, NY - 1):
-            if not NEAR[xi, zi, yi]: continue
-            if g[xi, zi, yi] == AIR or pal[g[xi, zi, yi]] in ('minecraft:water',): continue
-            b = fn(int(dm[xi, zi]), yi + Y0, xi, zi)
-            if b: g[xi, zi, yi] = P(b)
-themed_rock(1, lambda d, y, xi, zi: 'minecraft:amethyst_block' if d <= 1 and hsh[xi, zi] > 0.25 else ('minecraft:calcite' if d <= 3 else 'minecraft:smooth_basalt'))
-themed_rock(2, lambda d, y, xi, zi: ('minecraft:moss_block' if (d <= 1 and hsh[xi, zi] > 0.4) else ('minecraft:mossy_cobblestone' if d <= 2 and hsh[xi, zi] > 0.7 else None)))
-themed_rock(3, lambda d, y, xi, zi: 'minecraft:dripstone_block' if d <= 2 or hsh[xi, zi] > 0.6 else None)
-themed_rock(4, lambda d, y, xi, zi: ('minecraft:sculk' if d <= 1 and hsh[xi, zi] > 0.55 else 'minecraft:deepslate'))
-themed_rock(5, lambda d, y, xi, zi: 'minecraft:deepslate' if d <= 3 else None)
-themed_rock(0, lambda d, y, xi, zi: 'minecraft:deepslate_bricks' if d <= 1 else ('minecraft:deepslate' if d <= 3 else None))
-
-def is_air(x, y, z): return get(x, y, z) == 'minecraft:air'
-def is_solid(x, y, z):
-    b = get(x, y, z)
-    return b not in ('minecraft:air', 'minecraft:water') and 'lantern' not in b and 'vine' not in b and 'lichen' not in b and 'carpet' not in b and 'cluster' not in b and 'dripstone' != b.split(':')[1]
-
-def fl(x, z): return int(FL[x + OFF, z + OFF])
-def ce(x, z): return int(CE[x + OFF, z + OFF])
-def opn(x, z): return inb(x, z) and bool(OPEN[x + OFF, z + OFF])
-def area(x, z): return int(AREA[x + OFF, z + OFF]) if inb(x, z) else -1
-
-used = np.zeros((N, N), bool)   # 物を置いた床（チェスト・建物）
-chests = []; riches = []; ores = []
-
-# ---------------- 中央の地下神殿 ----------------
-TF = fl(0, 0)
-# 床を平らに（半径22）
-for x in range(-22, 23):
-    for z in range(-22, 23):
-        if math.hypot(x, z) <= 21.5 and opn(x, z):
-            xi, zi = x + OFF, z + OFF
-            g[xi, zi, TF - Y0] = P('minecraft:polished_deepslate' if (abs(x) + abs(z)) % 6 == 0 else 'minecraft:deepslate_tiles')
-            g[xi, zi, TF + 1 - Y0:ce(x, z) - Y0] = AIR
-            FL[xi, zi] = TF
-# 柱の環（半径15、8本、2×2）
-for k in range(8):
-    px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)), int(round(pz))
-    top = min(ce(px, pz), ce(px + 1, pz + 1)) - 1
-    for a in (0, 1):
-        for c in (0, 1):
-            for y in range(TF + 1, top + 1):
-                put(px + a, y, pz + c, 'minecraft:chiseled_deepslate' if y in (TF + 1, top) else 'minecraft:polished_deepslate')
-            used[px + a + OFF, pz + c + OFF] = True
-    put(px, TF + 5, pz - 1, 'minecraft:soul_lantern[hanging=false]') if False else None
-    for a, c in ((-1, 0), (2, 1), (0, 2), (1, -1)):
-        put(px + a, TF + 4, pz + c, 'minecraft:soul_lantern[hanging=true]') if is_air(px + a, TF + 4, pz + c) and is_air(px + a, TF + 3, pz + c) and False else None
-# 中央の祭壇（7×7、1段）
-for x in range(-3, 4):
-    for z in range(-3, 4):
-        put(x, TF, z, 'minecraft:polished_deepslate')
-        put(x, TF + 1, z, 'minecraft:polished_deepslate_slab[type=bottom]' if max(abs(x), abs(z)) == 3 else 'minecraft:deepslate_tile_slab[type=bottom]')
-put(0, TF + 1, 0, 'minecraft:chiseled_deepslate')
-put(0, TF + 2, 0, 'minecraft:soul_lantern')
-for x, z in ((2, 0), (-2, 0), (0, 2), (0, -2)):
-    put(x, TF + 1, z, 'minecraft:polished_deepslate'); put(x, TF + 2, z, 'minecraft:chest[facing=%s]' % {(2, 0): 'east', (-2, 0): 'west', (0, 2): 'south', (0, -2): 'north'}[(x, z)])
-    riches.append((x, TF + 2, z))
-for x in range(-3, 4):
-    for z in range(-3, 4): used[x + OFF, z + OFF] = True
-# 天井の明かり（魂のランタンを吊る：半径9の環、8個）
-for k in range(8):
-    x, z = pol(9, 45 * k); x, z = int(round(x)), int(round(z))
-    c = ce(x, z)
-    for y in range(c - 1, c - 4, -1): put(x, y, z, 'minecraft:iron_chain[axis=y]')
-    put(x, c - 4, z, 'minecraft:soul_lantern[hanging=true]')
-# 神殿の普通のチェスト（壁ぎわ4つ。1.9.169 で3→8、1.9.172 で8→4：中央付近を減らした）
-for k in range(4):
-    x, z = pol(19, 45 + 90 * k); x, z = int(round(x)), int(round(z))
-    if opn(x, z): put(x, TF + 1, z, 'minecraft:chest'); chests.append((x, TF + 1, z)); used[x + OFF, z + OFF] = True
-
-# 1.9.171: 終盤演出で点滅させるランプ（シーランタン）を神殿に埋め込む。床に3重の輪（A 半径6・B 半径11・C 半径21）、天井に1重（D 半径8）
-# 点滅は oa:maps/cave/finale_lamps（finale/cave から0.4秒ごと）、試合の終わりに oa:maps/cave/finale_all_on で全部つける
 LAMP = 'minecraft:sea_lantern'
-LAMPS = {}   # 輪の名前 -> [(x, y, z, 消灯時のブロック)]
-def ring_pts(r, n, ph):
-    out = []
-    for k in range(n):
-        x, z = pol(r, ph + 360 * k / n); x, z = int(round(x)), int(round(z))
-        if (x, z) not in [(p[0], p[2]) for p in out]: out.append((x, 0, z))
-    return out
-for name, r, n, ph in (('A', 6, 16, 0), ('B', 11, 24, 7.5), ('C', 21, 32, 5.625)):
+LAMPS = {}
+for name, r_, n_ in (('A', 6, 12), ('B', 11, 18), ('C', 21, 30)):
     pts = []
-    for (x, _, z) in ring_pts(r, n, ph):
-        if used[x + OFF, z + OFF] or not opn(x, z) or fl(x, z) != TF: continue
-        if not is_air(x, TF + 1, z): continue
-        put(x, TF, z, LAMP); pts.append((x, TF, z, 'minecraft:polished_deepslate'))
+    for k in range(n_):
+        x, z = pol(r_, 360 * k / n_); x, z = int(round(x)), int(round(z))
+        if any((x, z) == (p[0], p[2]) for p in pts): continue
+        kit.put(x, TF, z, LAMP); pts.append((x, TF, z, 'minecraft:polished_deepslate'))
     LAMPS[name] = pts
 pts = []
-for (x, _, z) in ring_pts(8, 16, 11.25):
-    c = ce(x, z)
-    if not opn(x, z) or c - TF < 12 or not is_air(x, c - 1, z): continue
-    put(x, c, z, LAMP); pts.append((x, c, z, 'minecraft:deepslate'))
+for k in range(12):
+    x, z = pol(8, 30 * k); x, z = int(round(x)), int(round(z))
+    c = int(CE[x + OFF, z + OFF]); kit.put(x, c, z, LAMP); pts.append((x, c, z, 'minecraft:deepslate'))
 LAMPS['D'] = pts
-print('lamps', {k: len(v) for k, v in LAMPS.items()})
+for k in range(8):   # 天井まで届く石柱（3×3）
+    px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)), int(round(pz))
+    for a in range(3):
+        for b in range(3):
+            x, z = px + a, pz + b
+            kit.col(x, z, TF + 1, int(CE[x + OFF, z + OFF]) - 1, 'minecraft:polished_deepslate' if (a, b) != (1, 1) else 'minecraft:deepslate_tiles')
+            kit.claimed[x + OFF, z + OFF] = True
+    kit.put(px + 1, TF + 4, pz - 1, 'minecraft:soul_lantern[hanging=false]') if cv.get(px + 1, TF + 4, pz - 1) == 'minecraft:air' else None
+kit.claimed[np.hypot(X, Z) < 24] = True
+# 市場の屋台（外側の輪 r 26〜32）
+def stall(x, z, r, col):
+    f = Frame(kit, x, TF, z, 5, 4, r)
+    if not kit.reserve(*f.bbox(), 'stall', '屋台', 'cover', 1, 0): return False
+    for (a, b) in ((0, 0), (4, 0), (0, 3), (4, 3)): f.box(a, 1, b, a, 3, b, 'minecraft:spruce_fence')
+    for a in range(5):
+        for b in range(4): f.put(a, 4, b, f'minecraft:{col}_wool')
+    for a in range(1, 4): f.put(a, 1, 3, 'minecraft:barrel[facing=up,open=false]')
+    for (a, b) in ((0, 0), (4, 0), (0, 3), (4, 3)): kit.post(*f.at(a, 1, b)); kit.post(*f.at(a, 2, b)); kit.post(*f.at(a, 3, b))
+    return f
+for k in range(10):
+    x, z = pol(29, 18 + 36 * k); stall(int(x) - 2, int(z) - 2, k % 4, ['red', 'yellow', 'blue', 'lime', 'orange'][k % 5])
+for (x, z, f_) in ((0, 18, 'south'), (18, 0, 'east'), (-18, 0, 'west'), (0, -18, 'north')):
+    if kit.chest(x, TF + 1, z, f_, rich=True): nch()
+place(0, 0, '地底の大広場', 'large')
 
-# ---------------- エリアの飾り ----------------
-rd = np.random.default_rng(SEED + 7)
-def cells(a):
-    return [(xi - OFF, zi - OFF) for xi, zi in zip(*np.nonzero(OPEN & (AREA == a) & ~WATER))]
-def hang(x, z, b, length=1, chain=None):
-    c = ce(x, z)
-    for i in range(length - 1):
-        if chain and is_air(x, c - 1 - i, z): put(x, c - 1 - i, z, chain)
-    if is_air(x, c - length, z): put(x, c - length, z, b)
+# ====================================================================== 北西：地底都市（下の街・上の段の街）
+cx, cz = CITY['c']
+# 下の街：通り（石レンガの道）に沿って家と店。通りは2本（x方向・z方向）
+for x in range(cx - 70, cx + 70):
+    for z in range(cz - 2, cz + 3):
+        if OPEN[x + OFF, z + OFF] and not TERR[x + OFF, z + OFF]: cv.put(x, G.h(x, z), z, 'minecraft:polished_andesite' if abs(z - cz) < 2 else 'minecraft:stone_bricks'); kit.claimed[x + OFF, z + OFF] = True
+for z in range(cz - 24, cz + 60):
+    for x in range(cx - 2, cx + 3):
+        if OPEN[x + OFF, z + OFF] and not TERR[x + OFF, z + OFF]: cv.put(x, G.h(x, z), z, 'minecraft:polished_andesite' if abs(x - cx) < 2 else 'minecraft:stone_bricks'); kit.claimed[x + OFF, z + OFF] = True
+for i in range(-64, 66, 12):
+    lamp_post(cx + i, cz - 2, force=True); lamp_post(cx + i + 6, cz + 2, force=True)
+CITY_PLANS = [(11, 9, 2, 'gable', 'house'), (13, 10, 3, 'flat', 'office'), (12, 9, 2, 'hip', 'house'), (14, 11, 2, 'gable', 'shop'), (10, 8, 2, 'gable', 'house'), (12, 12, 3, 'terrace', 'office')]
+NAMES = {'house': '家', 'office': '集会所', 'shop': '店'}
+cb = 0
+for row in (-1, 1):
+    for xs in range(cx - 68, cx + 60, 15):
+        if abs(xs - cx) < 8: continue
+        plan = CITY_PLANS[cb % len(CITY_PLANS)]; w, d, fl, rf, it = plan
+        z0 = cz - 4 - d if row < 0 else cz + 4
+        f = place_building(xs, z0, w, d, 0 if row > 0 else 2, P_CITY[cb % len(P_CITY)], floors=fl, roof=rf, roof_access=(rf == 'terrace'), name=NAMES[it], kind='cave_' + it,
+                           interior=it if it != 'shop' else 'shop', chests=nch(1), edge=8)
+        cb += 1
+for zs in range(cz + 10, cz + 56, 15):
+    for side in (-1, 1):
+        plan = CITY_PLANS[cb % len(CITY_PLANS)]; w, d, fl, rf, it = plan
+        x0 = cx - 4 - d if side < 0 else cx + 4
+        place_building(x0, zs, w, d, 1 if side > 0 else 3, P_CITY[cb % len(P_CITY)], floors=fl, roof=rf, roof_access=(rf == 'terrace'), name=NAMES[it], kind='cave_' + it,
+                       interior=it, chests=nch(1), edge=8)
+        cb += 1
+# 都市の中央の時計塔の広場（大通りの交差点）
+for (dx, dz) in ((6, 6), (-6, 6), (6, -6), (-6, -6)): lamp_post(cx + dx, cz + dz)
+# 上の段の街
+TZ0 = CITY['c'][1] - 26
+ty = -18
+for xs in range(cx - 60, cx + 60, 14):
+    plan = CITY_PLANS[(cb + 2) % len(CITY_PLANS)]; w, d, fl, rf, it = plan
+    for zz in (TZ0 - 3 - d, TZ0 - 17 - d):
+        f = place_building(xs, zz, w, d, 2, P_CITY[(cb + 1) % len(P_CITY)], floors=min(fl, 2), roof='flat', name=NAMES[it], kind='cave_' + it, interior=it, chests=nch(1), edge=8)
+        cb += 1
+# 上の段の縁の手すり（壁）と、下から上がる階段・はしご
+def cliff_cells():
+    out = []
+    for (x, z) in zip(*np.nonzero(TERR)):
+        x, z = int(x) - OFF, int(z) - OFF
+        if OPEN[x + OFF, z + 1 + OFF] and not TERR[x + OFF, z + 1 + OFF]: out.append((x, z))
+    return out
+CLIFF = sorted(cliff_cells())
+def stair_ramp(x0, zc):
+    """上の段の縁 (x0..x0+2, zc) へ、南の下の街から12段の階段（3マス幅）。"""
+    yb = G.h(x0 + 1, zc + 13); yt = -18
+    rise = yt - yb
+    if rise < 4 or rise > 14: return False
+    for a in range(3):
+        if not all(OPEN[x0 + a + OFF, zc + k + OFF] and not TERR[x0 + a + OFF, zc + k + OFF] for k in range(1, rise + 2)): return False
+    if kit.claimed[x0 - 1 + OFF:x0 + 4 + OFF, zc + 1 + OFF:zc + rise + 2 + OFF].any(): return False
+    for i in range(rise):
+        z = zc + rise - i; y = yb + 1 + i
+        for a in range(3):
+            x = x0 + a
+            kit.col(x, z, yb, y - 1, 'minecraft:stone_bricks')
+            kit.put(x, y, z, 'minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]')
+            kit.col(x, z, y + 1, y + 3, 'minecraft:air')
+            kit.clear_need(x, y + 1, z)
+        for a in (-1, 3):   # 両側の壁
+            x = x0 + a
+            kit.col(x, z, yb, y, 'minecraft:stone_bricks'); kit.put(x, y + 1, z, 'minecraft:stone_brick_wall')
+    for k in range(1, rise + 2): kit.claimed[x0 - 1 + OFF:x0 + 4 + OFF, zc + k + OFF] = True
+    for a in range(3): kit.col(x0 + a, zc, yt + 1, yt + 3, 'minecraft:air')
+    return True
+ramps = 0; lifts = 0
+for xs in (cx - 46, cx - 6, cx + 34):
+    for dx in range(0, 14):
+        cand = [c for c in CLIFF if c[0] == xs + dx]
+        if cand and stair_ramp(cand[0][0], cand[0][1]): ramps += 1; break
+for xs in (cx - 26, cx + 14, cx + 54, cx - 62):
+    for dx in range(0, 10):
+        cand = [c for c in CLIFF if c[0] == xs + dx]
+        if not cand: continue
+        x, z = cand[0]
+        if kit.claimed[x + OFF, z + 1 + OFF] or kit.claimed[x + OFF, z + 2 + OFF]: continue
+        yb = G.h(x, z + 1)
+        for yy_ in range(yb + 1, -17): kit.put(x, yy_, z + 1, 'minecraft:ladder[facing=south,waterlogged=false]')
+        kit.put(x, -17, z, 'minecraft:air'); kit.put(x, -16, z, 'minecraft:air')
+        kit.claimed[x - 1 + OFF:x + 2 + OFF, z + 1 + OFF:z + 3 + OFF] = True
+        lifts += 1; break
+# 段の縁に手すり（はしご・階段の所は空ける）
+for (x, z) in CLIFF:
+    if cv.get(x, -17, z) == 'minecraft:air' and not kit.claimed[x + OFF, z + 1 + OFF] and 'ladder' not in cv.get(x, -18, z + 1):
+        if not any('ladder' in cv.get(x, -18, z + 1 + q) or 'stairs' in cv.get(x, -18, z + 1 + q) for q in (0, 1)):
+            kit.put(x, -17, z, 'minecraft:stone_brick_wall')
+print('city ramps', ramps, 'lifts', lifts)
+place(cx, cz + 10, '地底都市', 'large'); place(cx, TZ0 - 20, '都市の上の段', 'medium')
 
-# 1 晶洞：天井から下向きの紫水晶の結晶、床の結晶（壁ぎわ）、方解石の柱
-for x, z in cells(1):
-    h = rd.random()
-    if h < 0.05 and ce(x, z) - fl(x, z) > 6: hang(x, z, 'minecraft:amethyst_cluster[facing=down]')
-    elif h < 0.07 and ce(x, z) - fl(x, z) > 6: hang(x, z, 'minecraft:large_amethyst_bud[facing=down]')
-    elif h < 0.085 and not used[x + OFF, z + OFF]:
-        near_wall = any(not opn(x + a, z + c) for a, c in ((1, 0), (-1, 0), (0, 1), (0, -1)))
-        if near_wall: put(x, fl(x, z) + 1, z, 'minecraft:amethyst_cluster[facing=up]')
-d1 = AREAS[1]
-for k in range(5):
-    x, z = d1['c'][0] + 12 * math.cos(k * 1.26), d1['c'][1] + 12 * math.sin(k * 1.26); x, z = int(round(x)), int(round(z))
-    if opn(x, z):
-        for y in range(fl(x, z) + 1, ce(x, z)): put(x, y, z, 'minecraft:calcite' if y % 4 else 'minecraft:amethyst_block')
-        used[x + OFF, z + OFF] = True
+# ====================================================================== 北東：紫水晶の晶洞
+ac = AREAS[3]['c']
+LAB = try_build(ac[0], ac[1], 22, 16, 12, P_LAB, floors=2, fh=4, roof='flat', name='結晶研究所', kind='crystal_lab', interior='lab', chests=nch(2), rich=True)
+for t in range(900):
+    x, z = int(ac[0] + rng.integers(-50, 51)), int(ac[1] + rng.integers(-48, 49))
+    if not cv.inb(x, z) or not OPEN[x + OFF, z + OFF] or AREA[x + OFF, z + OFF] != 3: continue
+    c = int(CE[x + OFF, z + OFF])
+    if rng.random() < 0.5:   # 天井の結晶
+        kit.put(x, c, z, 'minecraft:amethyst_block' if rng.random() < .7 else 'minecraft:budding_amethyst')
+        if cv.get(x, c - 1, z) == 'minecraft:air' and c - 1 - G.h(x, z) > 4: kit.put(x, c - 1, z, 'minecraft:amethyst_cluster[facing=down,waterlogged=false]')
+    elif not kit.claimed[x + OFF, z + OFF] and rng.random() < 0.25:   # 床の結晶の柱（遮蔽物）
+        if mb._fp(kit, x, z, x + 1, z + 1, 'crystal', 1):
+            y = G.h(x, z); h = int(rng.integers(3, 7))
+            for (a, b) in ((0, 0), (1, 0), (0, 1), (1, 1)):
+                if (a, b) == (0, 0) or rng.random() < 0.6: kit.col(x + a, z + b, G.h(x + a, z + b) + 1, y + h - (a + b), 'minecraft:amethyst_block')
+            kit.put(x, y + h + 1, z, 'minecraft:amethyst_cluster[facing=up,waterlogged=false]')
+for i in range(3): try_build(ac[0], ac[1], 34, 9, 7, P_LAB, floors=1, fh=5, roof='flat', name='採掘小屋', kind='crystal_hut', interior='lab', chests=nch(1))
+place(ac[0], ac[1], '紫水晶の晶洞', 'large')
 
-# 2 繁茂：苔のじゅうたん、ツツジ、垂れ下がるベリーのツタ、胞子の花
-for x, z in cells(2):
-    h = rd.random(); f = fl(x, z); c = ce(x, z)
-    if used[x + OFF, z + OFF]: continue
-    if h < 0.30: put(x, f + 1, z, 'minecraft:moss_carpet')
-    elif h < 0.34: put(x, f + 1, z, 'minecraft:azalea' if h < 0.32 else 'minecraft:flowering_azalea'); used[x + OFF, z + OFF] = True
-    elif h < 0.36: put(x, f + 1, z, 'minecraft:small_dripleaf[half=lower,facing=north]'); put(x, f + 2, z, 'minecraft:small_dripleaf[half=upper,facing=north]')
-    if c - f > 7:
-        v = rd.random()
-        if v < 0.06:
-            L = int(rd.integers(2, 4))
-            for i in range(1, L): put(x, c - i, z, 'minecraft:cave_vines_plant[berries=%s]' % ('true' if i % 2 else 'false'))
-            put(x, c - L, z, 'minecraft:cave_vines[age=25,berries=true]')
-        elif v < 0.07: put(x, c - 1, z, 'minecraft:spore_blossom')
+# ====================================================================== 東：廃坑（坑木・線路・下の坑道）
+mc = AREAS[4]['c']
+for t in range(140):
+    x, z = int(mc[0] + rng.integers(-40, 41)), int(mc[1] + rng.integers(-58, 59))
+    if not cv.inb(x, z) or AREA[x + OFF, z + OFF] != 4 or kit.claimed[x - 2 + OFF:x + 3 + OFF, z + OFF].any(): continue
+    y = G.h(x, z); c = int(CE[x + OFF, z + OFF])
+    if c - y < 6 or c - y > 14: continue
+    if not all(OPEN[x + a + OFF, z + OFF] and abs(G.h(x + a, z) - y) <= 1 for a in range(-2, 3)): continue
+    if not mb._fp(kit, x - 2, z, x + 2, z, 'mine_support', 1): continue
+    top_ = min(int(CE[x + a + OFF, z + OFF]) for a in range(-2, 3)) - 1
+    for a in (-2, 2): kit.col(x + a, z, G.h(x + a, z) + 1, top_, 'minecraft:stripped_spruce_log[axis=y]')
+    for a in range(-2, 3): kit.put(x + a, top_, z, 'minecraft:spruce_planks')
+    kit.put(x, top_ - 1, z, 'minecraft:lantern[hanging=true]')
+# 線路（南北）
+for z in range(mc[1] - 56, mc[1] + 57):
+    x = mc[0] - 6
+    if OPEN[x + OFF, z + OFF] and AREA[x + OFF, z + OFF] == 4 and not kit.claimed[x + OFF, z + OFF]:
+        kit.put(x, G.h(x, z) + 1, z, 'minecraft:rail[shape=north_south,waterlogged=false]'); kit.claimed[x + OFF, z + OFF] = True
+for i in range(5): try_build(mc[0], mc[1], 40, 9 + i % 3, 7, P_MINE, floors=1, fh=5, roof='gable', name=['坑夫の小屋', '道具小屋', '詰所', '倉庫', '選鉱場'][i], kind='mine_hut', interior=['house', 'factory', 'hall', 'factory', 'factory'][i], chests=nch(1))
+# 下の坑道（床 -37）：廃坑の真下を南北に。はしご2本と坂でつなぐ
+GY = -37
+gal = []
+for z in range(mc[1] - 46, mc[1] + 47):
+    for x in range(mc[0] + 8, mc[0] + 13):
+        kit.col(x, z, GY + 1, GY + 4, 'minecraft:air'); cv.put(x, GY, z, 'minecraft:gravel' if (x + z) % 3 else 'minecraft:cobblestone')
+    if z % 10 == 0:
+        for x in (mc[0] + 8, mc[0] + 12): kit.col(x, z, GY + 1, GY + 3, 'minecraft:stripped_spruce_log[axis=y]')
+        for x in range(mc[0] + 8, mc[0] + 13): kit.put(x, GY + 4, z, 'minecraft:spruce_planks')
+        kit.put(mc[0] + 10, GY + 3, z, 'minecraft:lantern[hanging=true]')
+    kit.put(mc[0] + 10, GY + 1, z, 'minecraft:rail[shape=north_south,waterlogged=false]') if z % 10 else None
+    gal.append(z)
+# はしご（上の床からの縦穴、北と南の端）
+for zs in (mc[1] - 44, mc[1] + 44):
+    x = mc[0] + 13
+    top_y = G.h(x, zs) if OPEN[x + OFF, zs + OFF] else None
+    if top_y is None: continue
+    kit.col(x, zs, GY + 1, top_y + 3, 'minecraft:air')
+    kit.col(x + 1, zs, GY + 1, top_y, 'minecraft:stone')
+    for yy_ in range(GY + 1, top_y + 1): kit.put(x, yy_, zs, 'minecraft:ladder[facing=west,waterlogged=false]')
+    kit.claimed[x - 1 + OFF:x + 2 + OFF, zs - 1 + OFF:zs + 2 + OFF] = True
+# 坂（中ほど：西から東へ下る）
+zr = mc[1]
+yb = G.h(mc[0] - 14, zr)
+for i in range(0, 2 * (yb - GY) + 2):
+    x = mc[0] - 14 + i; y = yb - i // 2
+    if y < GY: y = GY
+    for dz in (-1, 0, 1):
+        kit.col(x, zr + dz, y + 1, y + 4, 'minecraft:air'); cv.put(x, y, zr + dz, 'minecraft:cobblestone')
+        kit.claimed[x + OFF, zr + dz + OFF] = True
+    if x >= mc[0] + 12: break
+for zc_ in (mc[1] - 30, mc[1] - 10, mc[1] + 20, mc[1] + 38):
+    if CHEST_BUDGET[0] > 0 and kit.chest(mc[0] + 9, GY + 1, zc_, 'east'): nch()
+place(mc[0], mc[1], '廃坑', 'large'); place(mc[0] + 10, mc[1], '下の坑道', 'medium')
 
-# 3 鍾乳洞：天井からつらら、床から石筍（壁ぎわ寄り）
-def drip(x, y, z, up, L):
-    names = ['tip', 'frustum', 'middle', 'base'] if L >= 4 else (['tip', 'frustum', 'base'] if L == 3 else (['tip', 'base'] if L == 2 else ['tip']))
-    for i, t in enumerate(names):
-        yy = y + (i if not up else -i)
-        put(x, yy, z, 'minecraft:pointed_dripstone[vertical_direction=%s,thickness=%s]' % ('up' if up else 'down', t))
-for x, z in cells(3):
-    h = rd.random(); f = fl(x, z); c = ce(x, z)
-    if c - f > 8 and h < 0.07:
-        L = int(rd.integers(1, 5)); drip(x, c - L, z, False, L)
-    elif h < 0.10 and not used[x + OFF, z + OFF] and any(not opn(x + a, z + cc) for a, cc in ((2, 0), (-2, 0), (0, 2), (0, -2))):
-        L = int(rd.integers(1, 3)); drip(x, f + L, z, True, L); used[x + OFF, z + OFF] = True
-# 島のチェスト（特別2）と、湖のまわりのヒカリゴケの代わりの明かり（シーピクル）
-for xi, zi in zip(*np.nonzero(WATER)):
-    if rd.random() < 0.03: g[xi, zi, LAKE_LEVEL - 2 - Y0] = P('minecraft:sea_pickle[pickles=3,waterlogged=true]')
-ix, iz = int(round(isl[0])), int(round(isl[1]))
-for x, z in ((ix, iz), (ix + 1, iz)):
-    if opn(x, z) and not WATER[x + OFF, z + OFF]:
-        put(x, fl(x, z) + 1, z, 'minecraft:chest'); riches.append((x, fl(x, z) + 1, z)); used[x + OFF, z + OFF] = True
-
-# 4 廃坑とディープダーク：中心の西半分は坑道の木組み、東半分はスカルク
-d4 = AREAS[4]
-for x, z in cells(4):
-    f = fl(x, z); c = ce(x, z); h = rd.random()
-    if used[x + OFF, z + OFF]: continue
-    side = (x - d4['c'][0]) * math.cos(math.radians(d4['ang'])) + (z - d4['c'][1]) * math.sin(math.radians(d4['ang']))
-    if side < -2:   # 坑道側（神殿寄り）
-        if h < 0.18: put(x, f, z, 'minecraft:oak_planks' if False else 'minecraft:cobbled_deepslate')
-        if h > 0.985: put(x, f + 1, z, 'minecraft:rail')
-    else:           # ディープダーク側
-        if h < 0.25: put(x, f + 1, z, 'minecraft:sculk_vein[down=true]')
-        elif h < 0.27: put(x, f + 1, z, 'minecraft:sculk_sensor'); used[x + OFF, z + OFF] = True
-        if c - f > 7 and rd.random() < 0.012: hang(x, z, 'minecraft:soul_lantern[hanging=true]', 3, 'minecraft:iron_chain[axis=y]')
-# 坑道の木組み：エリア4へ向かうトンネルと、エリア4の坑道側に4ブロックおき
-def frame(x, z, axis):
-    f = fl(x, z); c = min(ce(x, z), f + 5)
-    # 柱は通路の両脇、梁は天井
-    if axis == 'x':
-        pts = [(x, z + o) for o in range(-4, 5)]
-    else:
-        pts = [(x + o, z) for o in range(-4, 5)]
-    op = [p for p in pts if opn(*p) and abs(fl(*p) - f) <= 1]
-    if len(op) < 3: return
-    a, b = op[0], op[-1]
-    for p in (a, b):
-        for y in range(fl(*p) + 1, fl(*p) + 4): put(p[0], y, p[1], 'minecraft:oak_fence')
-    for p in op:
-        put(p[0], fl(*p) + 4, p[1], 'minecraft:stripped_oak_log[axis=%s]' % ('z' if axis == 'x' else 'x'))
-    put(x, fl(x, z) + 3, z, 'minecraft:lantern[hanging=true]') if rd.random() < 0.3 else None
-for x, z in cells(6):
-    if math.hypot(x - d4['c'][0], z - d4['c'][1]) < d4['rad'] + 30 and (x % 5 == 0 and z % 9 == 0):
-        if ce(x, z) - fl(x, z) >= 5: frame(x, z, 'x' if rd.random() < 0.5 else 'z')
-
-# 5 古代都市（1.9.170 で建物と飾りを増やした）：通りの格子（9ブロックごと、幅2）、区画ごとに建物（家・塔・廃墟）、
-#   魂のランタンの街灯、ろうそく、玄武岩の柱、スカルク、ドクロ、広場の大門とじゅうたん
-d5 = AREAS[5]; cx5, cz5 = int(round(d5['c'][0])), int(round(d5['c'][1]))
-F5 = fl(cx5, cz5)
-rt = np.random.default_rng(SEED + 55)
-for x, z in cells(5):
-    if abs(fl(x, z) - F5) <= 2:
-        on_street = ((x - cx5) % 9 in (0, 1)) or ((z - cz5) % 9 in (0, 1))
-        put(x, fl(x, z), z, 'minecraft:polished_deepslate' if on_street else ('minecraft:deepslate_tiles' if rt.random() < 0.8 else 'minecraft:cracked_deepslate_tiles'))
-houses = []   # (hx, hz, base, size, height, kind)
-for gx in range(-4, 5):
-    for gz in range(-4, 5):
-        if gx in (-1, 0) and gz in (-1, 0): continue   # 中央の交差点のまわり4区画は広場（約16×16）
-        size = int(rt.choice([5, 6, 7]))
-        kind = str(rt.choice(['house', 'house', 'house', 'tower', 'ruin']))
-        if kind == 'tower': size = 5
-        hx = cx5 + gx * 9 + 2 + int(rt.integers(0, 8 - size))
-        hz = cz5 + gz * 9 + 2 + int(rt.integers(0, 8 - size))
-        cs = [(hx + a, hz + c) for a in range(size) for c in range(size)]
-        if not all(opn(*p) and area(*p) == 5 for p in cs): continue
-        base = fl(hx, hz)
-        if any(abs(fl(*p) - base) > 1 for p in cs): continue
-        hgt = {'house': int(rt.integers(4, 7)), 'tower': int(rt.integers(8, 11)), 'ruin': int(rt.integers(3, 5))}[kind]
-        if min(ce(*p) for p in cs) - base < hgt + 3: continue
-        houses.append((hx, hz, base, size, hgt, kind))
-for (hx, hz, base, size, hgt, kind) in houses:
-    L = size - 1; mid = L // 2
-    for a in range(size):
-        for c in range(size):
-            x, z = hx + a, hz + c
-            put(x, base, z, 'minecraft:polished_deepslate')
-            edge = a in (0, L) or c in (0, L)
-            corner = a in (0, L) and c in (0, L)
-            for y in range(base + 1, base + hgt + 1):
-                if not edge: b = 'minecraft:air'
-                elif corner: b = 'minecraft:polished_deepslate' if kind != 'tower' else 'minecraft:polished_basalt[axis=y]'
-                elif kind == 'tower' and (y - base) % 4 == 0: b = 'minecraft:chiseled_deepslate'
-                else: b = 'minecraft:deepslate_bricks' if rt.random() > 0.15 else 'minecraft:cracked_deepslate_bricks'
-                if kind == 'ruin' and edge and not corner and y > base + 1 and rt.random() < 0.45: b = 'minecraft:air'
-                put(x, y, z, b)
-            if kind != 'ruin':
-                put(x, base + hgt + 1, z, 'minecraft:chiseled_deepslate' if corner else 'minecraft:deepslate_tile_slab[type=bottom]')
-            FL[x + OFF, z + OFF] = base
-            used[x + OFF, z + OFF] = edge and not (c == L and a in (mid, mid + 1))
-    # 入口（南側の中央2マス）と窓（東西の目の高さ）
-    for a in (mid, mid + 1):
-        put(hx + a, base + 1, hz + L, 'minecraft:air'); put(hx + a, base + 2, hz + L, 'minecraft:air')
-    put(hx, base + 2, hz + mid, 'minecraft:air'); put(hx + L, base + 2, hz + mid, 'minecraft:air')
-    if kind == 'tower':
-        for y in range(base + 5, base + hgt, 3):
-            put(hx + mid, y, hz, 'minecraft:air'); put(hx + mid, y, hz + L, 'minecraft:air')
-    if kind != 'ruin':
-        put(hx + mid, base + hgt, hz + mid, 'minecraft:soul_lantern[hanging=true]')
-        for (a, c) in ((0, 0), (L, 0), (0, L), (L, L)):     # 屋根の四隅（模様入りの深層岩）の上にろうそく
-            if rt.random() < 0.6: put(hx + a, base + hgt + 2, hz + c, 'minecraft:candle[candles=%d,lit=true]' % int(rt.integers(1, 5)))
-    elif rt.random() < 0.5:
-        put(hx + 1, base + 1, hz + 1, 'minecraft:skeleton_skull[rotation=%d]' % int(rt.integers(0, 16)))
-# チェスト：廃墟以外の3軒に1軒（最初の3つは特別）
-k = 0
-for (hx, hz, base, size, hgt, kind) in houses:
-    if kind == 'ruin': continue
-    if k % 3 == 0:
-        put(hx + 1, base + 1, hz + 1, 'minecraft:chest'); (riches if k < 6 else chests).append((hx + 1, base + 1, hz + 1))
-    k += 1
-# 街灯（通りの交差点に、魂のランタン）
-for gx in range(-4, 5):
-    for gz in range(-4, 5):
-        x, z = cx5 + gx * 9, cz5 + gz * 9
-        if opn(x, z) and area(x, z) == 5 and not used[x + OFF, z + OFF] and ce(x, z) - fl(x, z) > 6:
-            f = fl(x, z)
-            put(x, f + 1, z, 'minecraft:polished_deepslate_wall'); put(x, f + 2, z, 'minecraft:polished_deepslate_wall'); put(x, f + 3, z, 'minecraft:soul_lantern')
-            used[x + OFF, z + OFF] = True
-# 通りの飾り：スカルクのしみ、スカルクの筋、ドクロ、ろうそく
-for x, z in cells(5):
-    if used[x + OFF, z + OFF] or not is_air(x, fl(x, z) + 1, z): continue
-    h = rt.random()
-    nb_wall = any(not opn(x + a, z + b) or used[x + a + OFF, z + b + OFF] for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)))
-    if h < 0.04: put(x, fl(x, z), z, 'minecraft:sculk')
-    elif h < 0.07: put(x, fl(x, z) + 1, z, 'minecraft:sculk_vein[down=true]')
-    elif h < 0.075 and nb_wall:
-        put(x, fl(x, z) + 1, z, 'minecraft:skeleton_skull[rotation=%d]' % int(rt.integers(0, 16))); used[x + OFF, z + OFF] = True
-    elif h < 0.09 and nb_wall:
-        put(x, fl(x, z) + 1, z, 'minecraft:candle[candles=%d,lit=true]' % int(rt.integers(2, 5))); used[x + OFF, z + OFF] = True
-# 広場：じゅうたん（空色と灰色の市松）
-for a in range(-5, 6):
-    for b in range(-5, 6):
-        x, z = cx5 + a, cz5 + b
-        if opn(x, z) and not used[x + OFF, z + OFF] and abs(fl(x, z) - F5) <= 1 and is_air(x, fl(x, z) + 1, z):
-            put(x, fl(x, z) + 1, z, 'minecraft:light_blue_carpet' if (a + b) % 2 == 0 else 'minecraft:gray_carpet')
-# 広場の北の大門（幅13・高さ9。玄武岩の柱、模様入りの深層岩、魂のランタン）
-GZ = cz5 - 7
-for o in (-6, 6):
-    for y in range(F5 + 1, F5 + 9):
-        put(cx5 + o, y, GZ, 'minecraft:chiseled_deepslate' if y in (F5 + 1, F5 + 8) else 'minecraft:polished_basalt[axis=y]')
-    put(cx5 + o, F5 + 10, GZ, 'minecraft:soul_lantern')
-    used[cx5 + o + OFF, GZ + OFF] = True
-for a in range(-6, 7):
-    put(cx5 + a, F5 + 9, GZ, 'minecraft:chiseled_deepslate' if a in (-6, 6) else 'minecraft:deepslate_tiles')
-    if abs(a) <= 5: put(cx5 + a, F5 + 8, GZ, 'minecraft:deepslate_tile_slab[type=top]') if abs(a) >= 4 else None
-for a in (-3, 0, 3):
-    put(cx5 + a, F5 + 8, GZ, 'minecraft:soul_lantern[hanging=true]')
-# 広場の四隅の玄武岩の柱（高さ4、上にろうそく）
-for a, b in ((-5, -5), (5, -5), (-5, 5), (5, 5)):
-    x, z = cx5 + a, cz5 + b
-    if opn(x, z) and not used[x + OFF, z + OFF]:
-        for y in range(fl(x, z) + 1, fl(x, z) + 5): put(x, y, z, 'minecraft:polished_basalt[axis=y]')
-        put(x, fl(x, z) + 5, z, 'minecraft:candle[candles=4,lit=true]'); used[x + OFF, z + OFF] = True
-
-# ---------------- トンネルと小部屋の明かり（暗め）・チェスト ----------------
-LIGHT_FACES = {(1, 0): 'east', (-1, 0): 'west', (0, 1): 'south', (0, -1): 'north'}
-for x, z in cells(6) + cells(7) + cells(8):
-    if used[x + OFF, z + OFF]: continue
-    f = fl(x, z); c = ce(x, z); h = rd.random()
-    if h < 0.03:   # 壁のヒカリゴケ（目の高さ）。1.9.170 で 0.012→0.03（明るく）
-        for (a, b), face in LIGHT_FACES.items():
-            if not opn(x + a, z + b) and is_air(x, f + 2, z):
-                put(x, f + 2, z, f'minecraft:glow_lichen[{face}=true]'); break
-    elif h < 0.04 and c - f >= 5:   # 吊りランタン（1.9.170 で約2.5倍）
-        hang(x, z, 'minecraft:lantern[hanging=true]')
-    elif h < 0.06:
-        put(x, f + 1, z, 'minecraft:air')
-# エリアの明かりの補い（晶洞はヒカリゴケ、町と深層は少なめ）
-for a, p in ((1, 0.025), (3, 0.02), (4, 0.012), (5, 0.012), (8, 0.025), (0, 0.01)):   # 1.9.170: 約2.5倍、深層・神殿にも
-    for x, z in cells(a):
-        if rd.random() < p and not used[x + OFF, z + OFF]:
-            for (dx, dz), face in LIGHT_FACES.items():
-                if not opn(x + dx, z + dz) and is_air(x, fl(x, z) + 2, z):
-                    put(x, fl(x, z) + 2, z, f'minecraft:glow_lichen[{face}=true]'); break
-
-def wall_spot(cands, k, kind, lst):
-    """壁ぎわ（となりが岩）の床にチェストを置く"""
-    rd.shuffle(cands); n = 0
-    for x, z in cands:
-        if n >= k: break
-        if used[x + OFF, z + OFF] or WATER[x + OFF, z + OFF]: continue
-        if not any(not opn(x + a, z + b) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1))): continue
-        if any(abs(x - c[0]) + abs(z - c[2]) < 6 for c in chests + riches): continue
-        f = fl(x, z)
-        if not is_air(x, f + 1, z) or not is_air(x, f + 2, z): continue
-        put(x, f + 1, z, 'minecraft:chest'); lst.append((x, f + 1, z)); used[x + OFF, z + OFF] = True; n += 1
-    return n
-# 小部屋に各2、中間空洞に各2、エリアに各3〜5、深層は特別3、晶洞は特別2
-for (cx, cz) in CHAMBERS:
-    cs = [(x, z) for x, z in cells(7) if math.hypot(x - cx, z - cz) < 9]
-    wall_spot(cs, 2, 'n', chests)
-for (cx, cz) in MIDS:   # 1.9.169: 中間の空洞は各2→3、1.9.172 で3→2
-    cs = [(x, z) for x, z in cells(8) if math.hypot(x - cx, z - cz) < 12]
-    wall_spot(cs, 2, 'n', chests)
-for a, k in ((1, 4), (2, 5), (3, 4), (4, 4)):
-    wall_spot(cells(a), k, 'n', chests)
-side4 = [(x, z) for x, z in cells(4) if (x - d4['c'][0]) * math.cos(math.radians(d4['ang'])) + (z - d4['c'][1]) * math.sin(math.radians(d4['ang'])) >= 0]
-wall_spot(side4, 2, 'r', riches)   # 1.9.172: ディープダーク 3→2
-wall_spot(cells(1), 1, 'r', riches)   # 1.9.172: 晶洞 2→1
-# 1.9.172: 祭壇の4つ（十字に並ぶ）のうち、東西の2つを特別、南北の2つを通常に。地底湖の島は1つだけ特別に
-for c in [c for c in riches if (abs(c[0]), abs(c[2])) == (0, 2)]:
-    riches.remove(c); chests.insert(0, c)
-_isl = [c for c in riches if math.hypot(c[0] - isl[0], c[2] - isl[1]) <= 4]
-for c in _isl[1:]:
-    riches.remove(c); chests.insert(0, c)
-# 足りない分はトンネルの壁ぎわに
-need = NCH - len(chests)
-if need > 0:
-    cs = [(x, z) for x, z in cells(6) if 40 < math.hypot(x, z) < 190]
-    wall_spot(cs, need, 'n', chests)
-while len(chests) > NCH:
-    x, y, z = chests.pop(); put(x, y, z, 'minecraft:air'); used[x + OFF, z + OFF] = False
-print('chests', len(chests), 'rich', len(riches), 'houses', len(houses), 'chambers', len(CHAMBERS))
-
-# ---------------- 鉱石（トンネル・小部屋の壁の、足と目の高さ） ----------------
-oc = []
-cand = cells(6) + cells(7)
-rd.shuffle(cand)
-for x, z in cand:
-    if len(oc) >= 180: break
-    if math.hypot(x, z) < 30: continue
-    f = fl(x, z)
-    for (a, b) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        wx, wz = x + a, z + b
-        if opn(wx, wz): continue
-        y = f + 1 + int(rd.random() < 0.5)
-        if get(wx, y, wz) in ('minecraft:air', 'minecraft:water') or 'ore' in get(wx, y, wz): continue
-        if any(abs(wx - o[0]) + abs(wz - o[2]) < 6 for o in oc): continue
-        k = 1 if len(oc) % 9 < 5 else 3
-        put(wx, y, wz, 'minecraft:coal_ore' if k == 1 else 'minecraft:redstone_ore')
-        oc.append((wx, y, wz, k)); break
-# 3..8-block wall veins; preserve the original 5:4 coal/redstone ratio.
-for x,y,z,k in list(oc):
-    if len(oc)>=NORE:break
-    budget=min(NORE-len(oc),int(rd.integers(2,8)))
-    for dx,dy,dz in ((0,1,0),(0,-1,0),(1,0,0),(-1,0,0),(0,0,1),(0,0,-1),(1,1,0),(0,1,1)):
-        if budget<=0:break
-        a,b,c=x+dx,y+dy,z+dz
-        if get(a,b,c) not in ('minecraft:stone','minecraft:tuff','minecraft:deepslate'):continue
-        if not any(opn(a+u,c+v) for u,v in ((1,0),(-1,0),(0,1),(0,-1))):continue
-        if any(abs(a-u)+abs(c-w)<3 for u,_,w in chests+riches):continue
-        kind=1 if sum(o[3]==1 for o in oc)<round((len(oc)+1)*5/9) else 3
-        put(a,b,c,'minecraft:coal_ore' if kind==1 else 'minecraft:redstone_ore');oc.append((a,b,c,kind));budget-=1
-ores = oc
-
-# ---------------- 開始地点 ----------------
-def headroom(x, z, n=3):
-    f = fl(x, z)
-    return all(is_air(x, y, z) for y in range(f + 1, f + 1 + n))
-sp = []
-cand = [(x, z) for x, z in cells(6) + cells(7) + cells(8) + cells(1) + cells(2) + cells(3) + cells(4) + cells(5)
-        if 60 <= math.hypot(x, z) <= 185 and not used[x + OFF, z + OFF]]
-rs = np.random.default_rng(SEED + 9); rs.shuffle(cand)
-for x, z in cand:
-    if len(sp) >= 40: break
-    if any(math.hypot(x - a, z - c) < 17 for a, _, c in sp): continue
-    if not all(opn(x + a, z + b) and abs(fl(x + a, z + b) - fl(x, z)) <= 1 and headroom(x + a, z + b) for a in (-1, 0, 1) for b in (-1, 0, 1)): continue
-    sp.append((x, fl(x, z) + 1, z))
-assert len(sp) == 40, len(sp)
-
-# ---------------- 到達性（中央から歩いて行けるか） ----------------
-def walk(x, z):
-    if not opn(x, z) or WATER[x + OFF, z + OFF] or used[x + OFF, z + OFF]: return False
-    f = fl(x, z)
-    return is_air(x, f + 1, z) and is_air(x, f + 2, z) or (get(x, f + 1, z) in ('minecraft:moss_carpet', 'minecraft:rail') or 'sculk_vein' in get(x, f + 1, z) or 'lichen' in get(x, f + 1, z)) and is_air(x, f + 2, z)
-start = (10, 0)
-assert walk(*start)
-seen = {start}; q = deque([start])
-while q:
-    cx, cz = q.popleft()
-    for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        k = (cx + dx, cz + dz)
-        if k not in seen and walk(*k) and abs(fl(*k) - fl(cx, cz)) <= 1: seen.add(k); q.append(k)
-def reach(x, z):
-    if any((x + a, z + b) in seen for a, b in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1))): return True
-    if max(abs(x), abs(z)) <= 3:   # 神殿の祭壇の上（1段上がって取る）：祭壇の外側から2マス
-        return any((x + a, z + b) in seen for a in range(-2, 3) for b in range(-2, 3))
-    if math.hypot(x - isl[0], z - isl[1]) <= 4:   # 地底湖の島（泳いで渡る）：岸から湖を渡れるか
-        return any(WATER[x + a + OFF, z + b + OFF] for a in range(-3, 4) for b in range(-3, 4)) and any((xx, zz) in seen for xx in range(x - 22, x + 23) for zz in range(z - 22, z + 23) if math.hypot(xx - lake_c[0], zz - lake_c[1]) < 19)
-    return False
-bad_sp = [p for p in sp if (p[0], p[2]) not in seen]
-bad_ch = [c for c in chests + riches if not reach(c[0], c[2])]
-# 1.9.280：空気に面していない鉱石（岩に埋まった鉱石）も置き直す。鉱脈は「横の列が開いている」だけで見ていて、床や天井の高さでは岩に囲まれることがあった
-def exposed(x, y, z):
-    return any(is_air(x + a, y + b, z + c) or get(x + a, y + b, z + c) == 'minecraft:water' for a, b, c in ((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1)))
-bad_or = [o for o in ores if not reach(o[0], o[2]) or not exposed(o[0], o[1], o[2])]
-print('buried ores', sum(1 for o in ores if not exposed(o[0], o[1], o[2])))
-# 届かない鉱石は岩に戻し、歩ける場所の横に置き直す
-for o in bad_or:
-    put(o[0], o[1], o[2], 'minecraft:stone'); ores.remove(o)
-cand = [k for k in seen if area(*k) in (6, 7) and math.hypot(*k) > 30]
-rd.shuffle(cand)
-for x, z in cand:
-    if len(ores) >= NORE: break
-    f = fl(x, z)
-    for (a, b) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        wx, wz = x + a, z + b
-        if opn(wx, wz): continue
-        y = f + 1
-        if get(wx, y, wz) in ('minecraft:air', 'minecraft:water') or 'ore' in get(wx, y, wz): continue
-        if any(abs(wx - o[0]) + abs(wz - o[2]) < 6 for o in ores): continue
-        k = 1 if len(ores) % 9 < 5 else 3
-        put(wx, y, wz, 'minecraft:coal_ore' if k == 1 else 'minecraft:redstone_ore'); ores.append((wx, y, wz, k)); break
-ores = [(int(a), int(b), int(c), int(d)) for a, b, c, d in ores]
-assert all(exposed(o[0], o[1], o[2]) for o in ores), [o for o in ores if not exposed(o[0], o[1], o[2])][:5]
-bad_or = [o for o in ores if not reach(o[0], o[2])]
-openwalk = sum(1 for xi, zi in zip(*np.nonzero(OPEN & ~WATER)) if walk(xi - OFF, zi - OFF))
-print('bad_or', [o for o in ores if not reach(o[0], o[2])][:5])
-print('reach', len(seen), '/', openwalk, 'bad spawn/chest/ore', len(bad_sp), len(bad_ch), len(bad_or))
-if bad_ch: print('bad_ch', bad_ch[:10])
-if bad_sp: print('bad_sp', bad_sp[:10])
-assert not bad_sp and not bad_ch and not bad_or
-assert len(chests) == NCH and len(riches) >= 8 and len(ores) >= NORE - 20, (len(chests), len(riches), len(ores))
-
-# ---------------- 画像（確認用） ----------------
-if PNG:
-    from PIL import Image
-    col = {0: (120, 110, 140), 1: (170, 110, 220), 2: (90, 170, 80), 3: (150, 130, 100), 4: (40, 70, 80), 5: (90, 90, 110), 6: (110, 110, 110), 7: (140, 125, 100), 8: (130, 150, 150)}
-    img = np.zeros((N, N, 3), np.uint8); img[:] = (25, 22, 20)
-    for xi, zi in zip(*np.nonzero(OPEN)):
-        c = np.array(col.get(int(AREA[xi, zi]), (100, 100, 100)), float)
-        sh = 0.75 + 0.06 * (FL[xi, zi] + 30)
-        img[zi, xi] = np.clip(c * sh, 0, 255)
-        if WATER[xi, zi]: img[zi, xi] = (40, 80, 170)
-        if (xi - OFF, zi - OFF) in seen and False: pass
-        if used[xi, zi]: img[zi, xi] = (60, 50, 45)
-    for x, y, z in chests: img[z + OFF, x + OFF] = (240, 200, 60)
-    for x, y, z in riches: img[z + OFF, x + OFF] = (255, 80, 60)
-    for x, y, z in sp: img[z + OFF, x + OFF] = (60, 220, 255)
-    for x, y, z, k in ores: img[z + OFF, x + OFF] = (0, 0, 0) if k == 1 else (200, 0, 0)
-    Image.fromarray(img).resize((N * 3, N * 3), Image.NEAREST).save(PNG)
-    print('png', PNG)
-if '--check' in sys.argv and __name__ == '__main__': sys.exit(0)
-
-# ---------------- 保存 ----------------
-os.makedirs(f"{ROOT}/source", exist_ok=True)
-np.savez_compressed(f"{ROOT}/source/map_cave_target.npz", grid=g, palette=np.array(pal))
-json.dump({"size": [N, N], "y_range": [Y0, TOP], "origin_y": 80, "areas": {str(a): AREA_NAME[a] for a in AREA_NAME},
-           "area_centers": {str(a): [round(d['c'][0]), round(d['c'][1])] for a, d in AREAS.items()},
-           "chests": chests, "rich": riches, "ores": ores, "houses": len(houses), "chambers": CHAMBERS, "mids": [[round(a), round(b)] for a, b in MIDS],
-           "spawn_points": sp, "lake_level": LAKE_LEVEL}, open(f"{ROOT}/MAP_CAVE_MANIFEST.json", "w", encoding="utf8"), ensure_ascii=False, indent=1, default=int)
-
-# ---------------- 関数の書き出し（ネザーと同じ形） ----------------
-os.makedirs(OUT, exist_ok=True)
-for d in ('preload', 'wait', 'release', 'apply', 'place'): os.makedirs(f"{OUT}/{d}", exist_ok=True)
-rects = {}
-for p in glob.glob(SRC + '/preload/*.mcfunction'):
-    n = int(os.path.basename(p)[:-11]); s = open(p, encoding='utf8').read()
-    m = re.search(r'forceload add ~(-?\d+) ~(-?\d+) ~(-?\d+) ~(-?\d+)', s); rects[n] = tuple(map(int, m.groups()))
-    for d in ('preload', 'wait', 'release'):
-        t = open(f"{SRC}/{d}/{n}.mcfunction", encoding='utf8').read().replace('oa:map/internal/tiles/', 'oa:maps/cave/tiles/')
-        open(f"{OUT}/{d}/{n}.mcfunction", 'w', encoding='utf8').write(t)
-assert len(rects) == 100
-
-def tile_cmds(n):
-    x1, z1, x2, z2 = rects[n]
-    sub = g[x1 + OFF:x2 + OFF + 1, z1 + OFF:z2 + OFF + 1, :]
-    nx, nz, ny = sub.shape
-    rects_y = {}
-    for y in range(ny):
-        layer = sub[:, :, y]; rows = []
-        for z in range(nz):
-            runs = []; x = 0
-            while x < nx:
-                v = layer[x, z]
-                if v == 0: x += 1; continue
-                x2_ = x
-                while x2_ + 1 < nx and layer[x2_ + 1, z] == v: x2_ += 1
-                runs.append((x, x2_, int(v))); x = x2_ + 1
-            rows.append(runs)
-        cur = {}
-        for z in range(nz + 1):
-            now = set(rows[z]) if z < nz else set()
-            for key in list(cur):
-                if key not in now:
-                    rects_y.setdefault((key[0], cur[key], key[1], z - 1, key[2]), []).append(y); del cur[key]
-            for key in now:
-                if key not in cur: cur[key] = z
-    # 高さ41は1回の fill（32768）に収まらないので2回に分けて空にする
-    lines = ['scoreboard players set #stage oa.map2 1',
-             f"fill ~{x1} ~{Y0} ~{z1} ~{x2} ~-21 ~{z2} minecraft:air",
-             f"fill ~{x1} ~-20 ~{z1} ~{x2} ~0 ~{z2} minecraft:air"]
-    for (a, za, b, zb, v), ys in rects_y.items():
-        ys.sort(); s = ys[0]; prev = ys[0]
-        for yy in ys[1:] + [None]:
-            if yy is not None and yy == prev + 1: prev = yy; continue
-            X1, X2 = x1 + a, x1 + b; Z1, Z2 = z1 + za, z1 + zb; Y1, Y2 = Y0 + s, Y0 + prev
-            bl = pal[v]
-            vol = (X2 - X1 + 1) * (Z2 - Z1 + 1) * (Y2 - Y1 + 1)
-            if vol == 1: lines.append(f"setblock ~{X1} ~{Y1} ~{Z1} {bl}")
-            else:
-                if vol > 32768:   # 縦に割る
-                    step = max(1, 32768 // ((X2 - X1 + 1) * (Z2 - Z1 + 1)))
-                    yy0 = Y1
-                    while yy0 <= Y2:
-                        yy1 = min(Y2, yy0 + step - 1)
-                        lines.append(f"fill ~{X1} ~{yy0} ~{Z1} ~{X2} ~{yy1} ~{Z2} {bl}"); yy0 = yy1 + 1
-                else:
-                    lines.append(f"fill ~{X1} ~{Y1} ~{Z1} ~{X2} ~{Y2} ~{Z2} {bl}")
-            if yy is not None: s = prev = yy
-    return lines
-def inrect(r, x, z): return r[0] <= x <= r[2] and r[1] <= z <= r[3]
-for n in range(100):
-    r = rects[n]; x1, z1, x2, z2 = r
-    open(f"{OUT}/place/{n}.mcfunction", 'w', encoding='utf8').write('\n'.join(tile_cmds(n)) + '\n')
-    cs = [c for c in chests if inrect(r, c[0], c[2])]; rs_ = [c for c in riches if inrect(r, c[0], c[2])]; os_ = [o for o in ores if inrect(r, o[0], o[2])]
-    A = [f"execute if score #mode oa.map2 matches 0 run function oa:maps/cave/tiles/place/{n}",
-         "execute if score #state oa.map2 matches 2 run return 0",
-         f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:marker,tag=br.chest,dx={x2 - x1},dy={NY - 1},dz={z2 - z1}]",
-         f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:marker,tag=br.ore,dx={x2 - x1},dy={NY - 1},dz={z2 - z1}]",
-         "scoreboard players set #stage oa.map2 2", f"scoreboard players set #expectedc oa.map2 {len(cs) + len(rs_)}",
-         f"scoreboard players set #expectedo oa.map2 {len(os_)}", "scoreboard players set #localc oa.map2 0", "scoreboard players set #localo oa.map2 0"]
-    for (x, y, z, k) in os_: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:{'coal_ore' if k == 1 else 'redstone_ore'} align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_{k}")
-    for (x, y, z) in rs_: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest_rich")
-    for (x, y, z) in cs: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest")
-    for (x, y, z) in rs_: A.append(f"execute if score #mode oa.map2 matches 0 positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_site")
-    for (x, y, z) in cs: A.append(f"execute if score #mode oa.map2 matches 0 positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic")
-    A += [f"execute unless score #localc oa.map2 matches {len(cs) + len(rs_)} run return run function oa:map/internal/job/failed",
-          f"execute unless score #localo oa.map2 matches {len(os_)} run return run function oa:map/internal/job/failed",
-          "scoreboard players operation #chests oa.map2 += #localc oa.map2", "scoreboard players operation #ores oa.map2 += #localo oa.map2",
-          f"function oa:maps/cave/tiles/release/{n}", "scoreboard players add #tile oa.map2 1",
-          "execute store result storage oa_map2:args tile int 1 run scoreboard players get #tile oa.map2",
-          "execute if score #tile oa.map2 matches 100.. run return run function oa:map/internal/job/finish",
-          "schedule function oa:map/internal/job/next 1t replace"]
-    open(f"{OUT}/apply/{n}.mcfunction", 'w', encoding='utf8').write('\n'.join(A) + '\n')
-pts = ",".join(f"{{x:{x}.5d,y:{y + 80}.0d,z:{z}.5d}}" for x, y, z in sp)
-open(f"{ROOT}/data/oa/function/maps/cave/post.mcfunction", 'w', encoding='utf8').write(
-    "# 生成: scripts/build_map_cave.py（直接編集しない）。洞窟会場の生成完了後に呼ばれる（開始地点の登録）\n"
-    "data modify storage oa:spawn_points dim set value \"oa:br_cave\"\n"
-    f"data modify storage oa:spawn_points points set value [{pts}]\n"
-    "data modify storage oa:maps layout.cave set value []\n"
-    + "".join(f'data modify storage oa:maps layout.cave append value {{x:{round(d["c"][0])},z:{round(d["c"][1])},name:"{AREA_NAME[a_]}"}}\n' for a_, d in AREAS.items())
-    + 'data modify storage oa:maps layout.cave append value {x:0,z:0,name:"地下神殿"}\n'
-    "tellraw @a[tag=br.admin] {text:\"洞窟会場の開始地点を40か所登録しました。\",color:\"green\"}\n")
-print(json.dumps({"palette": len(pal), "chests": len(chests), "rich": len(riches), "ores": len(ores), "houses": len(houses), "spawn": len(sp)}))
-
-# ---------------- 空中補給の場所名（いちばん近いエリア） ----------------
-L = ["# 生成: scripts/build_map_cave.py（直接編集しない）。洞窟会場の空中補給の場所名（中心からの相対座標 #rx,#rz は br/supply/region で計算済み）。いちばん近いエリアの名前",
-     "scoreboard players set #rbest br.tmp 2147483647"]
-for a, d in AREAS.items():
-    cx, cz = round(d['c'][0]), round(d['c'][1])
-    L += ["scoreboard players operation #rdx br.tmp = #rx br.tmp", f"scoreboard players remove #rdx br.tmp {cx}" if cx >= 0 else f"scoreboard players add #rdx br.tmp {-cx}",
-          "scoreboard players operation #rdx br.tmp *= #rdx br.tmp",
-          "scoreboard players operation #rdz br.tmp = #rz br.tmp", f"scoreboard players remove #rdz br.tmp {cz}" if cz >= 0 else f"scoreboard players add #rdz br.tmp {-cz}",
-          "scoreboard players operation #rdz br.tmp *= #rdz br.tmp",
-          "scoreboard players operation #rdx br.tmp += #rdz br.tmp",
-          f'execute if score #rdx br.tmp < #rbest br.tmp run data modify storage oa:supply region set value "{AREA_NAME[a]}のあたり"',
-          "execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp"]
-L.append('execute if score #rx br.tmp matches -27..27 if score #rz br.tmp matches -27..27 run data modify storage oa:supply region set value "地下神殿"')
-open(f"{ROOT}/data/oa/function/maps/cave/supply_region.mcfunction", 'w', encoding='utf8').write('\n'.join(L) + '\n')
-
-# ---------------- 1.9.171: 終盤演出のランプの点滅（神殿の床の立ち位置＝絶対 y51 を原点にした相対座標） ----------------
-def lamp_lines(x, y, z, off, on_cond, off_cond):
-    pos = f"~{x} ~{y + 80 - 51} ~{z}"
-    return [f"execute {on_cond} if block {pos} {off} run setblock {pos} {LAMP}",
-            f"execute {off_cond} if block {pos} {LAMP} run setblock {pos} {off}"]
-FL_ = ["# 生成: scripts/build_map_cave.py（直接編集しない）。洞窟の終盤演出のランプの点滅（finale/cave から、神殿の床の立ち位置で0.4秒ごと）",
-       "# A（床・半径6）：#fstep 0 だけ点灯／B（床・半径11）：3つおきに回る／C（床・半径21）：逆回り／D（天井・半径8）：#fstep 1 だけ消灯"]
-for (x, y, z, off) in LAMPS['A']:
-    FL_ += lamp_lines(x, y, z, off, 'if score #fstep br.tmp matches 0', 'unless score #fstep br.tmp matches 0')
-for k, (x, y, z, off) in enumerate(LAMPS['B']):
-    FL_ += lamp_lines(x, y, z, off, f'if score #fstep br.tmp matches {k % 3}', f'unless score #fstep br.tmp matches {k % 3}')
-for k, (x, y, z, off) in enumerate(LAMPS['C']):
-    FL_ += lamp_lines(x, y, z, off, f'if score #fstep br.tmp matches {(2 - k) % 3}', f'unless score #fstep br.tmp matches {(2 - k) % 3}')
-for (x, y, z, off) in LAMPS['D']:
-    FL_ += lamp_lines(x, y, z, off, 'unless score #fstep br.tmp matches 1', 'if score #fstep br.tmp matches 1')
-open(f"{ROOT}/data/oa/function/maps/cave/finale_lamps.mcfunction", 'w', encoding='utf8').write('\n'.join(FL_) + '\n')
-ON = ["# 生成: scripts/build_map_cave.py（直接編集しない）。終盤演出のランプを全部つけた状態に戻す（br/finale/lamps_on から、神殿の床の立ち位置で）"]
-for name in 'ABCD':
-    for (x, y, z, off) in LAMPS[name]:
-        pos = f"~{x} ~{y + 80 - 51} ~{z}"
-        ON.append(f"execute if block {pos} {off} run setblock {pos} {LAMP}")
-open(f"{ROOT}/data/oa/function/maps/cave/finale_all_on.mcfunction", 'w', encoding='utf8').write('\n'.join(ON) + '\n')
-# 光の柱を立てる8本の柱の位置（finale/cave から）
-PL = ["# 生成: scripts/build_map_cave.py（直接編集しない）。神殿の8本の柱に沿って光の柱（finale/cave から、神殿の床の立ち位置で）"]
+# ====================================================================== 南東：地底湖（橋・島の遺跡・舟小屋）
+landM = OPEN & ~WATERM & LAKE
+isleM = ISLE.copy()
+shoreM = landM & ~ISLE
+TOPL = lambda x, z: (int(FL[x + OFF, z + OFF]) + 1) if cv.inb(x, z) and OPEN[x + OFF, z + OFF] and not WATERM[x + OFF, z + OFF] else None
+nbr = 0
+kit.claimed[WATERM] = False
 for k in range(8):
-    px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)) + 1, int(round(pz)) + 1
-    PL.append(f"particle minecraft:end_rod ~{px} ~6 ~{pz} 0.2 5 0.2 0.01 18 force @a[tag=br.playing,distance=..160]")
-open(f"{ROOT}/data/oa/function/maps/cave/finale_pillars.mcfunction", 'w', encoding='utf8').write('\n'.join(PL) + '\n')
+    if nbr >= 3: break
+    ang = 20 + 45 * k
+    ex, ez = lc[0] + 52 * 1.1 * math.cos(math.radians(ang)), lc[1] + 36 * 1.1 * math.sin(math.radians(ang))
+    r_ = ck.bridge_between(kit, shoreM, isleM, (int(ex), int(ez)), (lc[0] + 8, lc[1] + 2), TOPL, 3, ['wood', 'stone', 'rope', 'deep'][nbr % 4], max_slope=0.15)
+    nbr += 1 if r_ else 0
+kit.claimed[WATERM] = True
+print('lake bridges', nbr)
+# 島の遺跡（崩れた柱の輪と、中央の祠）
+ic = (lc[0] + 8, lc[1] + 2)
+for k in range(10):
+    x, z = pol(8, 36 * k); x, z = int(round(x)) + ic[0], int(round(z)) + ic[1]
+    if ISLE[x + OFF, z + OFF] and not kit.claimed[x + OFF, z + OFF]:
+        h = int(rng.integers(2, 6)); kit.col(x, z, WL + 2, WL + 1 + h, 'minecraft:mossy_stone_bricks' if k % 2 else 'minecraft:cracked_stone_bricks')
+        kit.claimed[x + OFF, z + OFF] = True; kit.covers['ruin_pillar'] += 1
+SHR = place_building(ic[0] - 3, ic[1] - 3, 7, 7, 0, P_CITY[2], y=WL + 1, floors=1, fh=5, roof='hip', name='島の祠', kind='shrine', interior='hall', chests=nch(1), rich=True, edge=0, margin=0)
+for i in range(3): try_build(lc[0] - 30 + i * 30, lc[1] - 42 + (i % 2) * 6, 10, 9, 7, P_MINE, floors=1, fh=5, roof='gable', name='舟小屋' if i == 1 else '漁師の小屋', kind='boathouse', interior='house', chests=nch(1))
+place(lc[0], lc[1], '地底湖', 'large')
+
+# ====================================================================== 南西：古代遺跡（深層岩の神殿・崩れた家・スカルク）
+an = AREAS[6]['c']
+TEM = try_build(an[0], an[1], 10, 21, 15, P_ANC, floors=2, fh=5, roof='flat', name='古代の神殿', kind='ancient_temple', interior='hall', chests=nch(2), rich=True)
+for i in range(7):
+    try_build(an[0], an[1], 46, [9, 11, 10][i % 3], [8, 9, 7][i % 3], P_ANC, floors=1 + (i % 2), fh=5, roof=['flat', 'hip', 'gable'][i % 3], name=['崩れた家', '古代の倉', '古代の塔'][i % 3], kind='ancient_house', interior=['hall', 'factory', 'house'][i % 3], chests=nch(1))
+for t in range(500):
+    x, z = int(an[0] + rng.integers(-66, 67)), int(an[1] + rng.integers(-60, 61))
+    if not cv.inb(x, z) or AREA[x + OFF, z + OFF] != 6 or kit.claimed[x + OFF, z + OFF]: continue
+    y = G.h(x, z)
+    r = rng.random()
+    if r < 0.5: cv.put(x, y, z, 'minecraft:sculk')
+    elif r < 0.56 and cv.get(x, y + 1, z) == 'minecraft:air': kit.put(x, y + 1, z, 'minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false]'); kit.claimed[x + OFF, z + OFF] = True
+    elif r < 0.62 and cv.get(x, y + 1, z) == 'minecraft:air': kit.put(x, y + 1, z, 'minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false]')
+    elif r < 0.8:   # 崩れた深層岩の壁（遮蔽物）
+        mb.low_wall(kit, G, x, z, int(rng.integers(3, 7)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:cracked_deepslate_bricks', 'minecraft:deepslate_brick_slab', 'ruin_wall')
+place(an[0], an[1], '古代遺跡', 'large'); place(TEM.at(10, 0, 7)[0] if TEM else an[0], TEM.at(10, 0, 7)[2] if TEM else an[1], '古代の神殿', 'medium')
+
+# ====================================================================== 南：繁茂した洞窟（キノコ農場の村）
+lu = AREAS[7]['c']
+for i in range(5): try_build(lu[0], lu[1], 28, [9, 10, 11][i % 3], [8, 8, 9][i % 3], P_MUSH, floors=1 + (i == 2), fh=5, roof=['gable', 'hip', 'gable'][i % 3], name=['キノコ農家', '倉', '村長の家', '農家', '物置'][i], kind='mush_house', interior='house', chests=nch(1))
+for t in range(700):
+    x, z = int(lu[0] + rng.integers(-40, 41)), int(lu[1] + rng.integers(-34, 35))
+    if not cv.inb(x, z) or AREA[x + OFF, z + OFF] != 7 or kit.claimed[x + OFF, z + OFF]: continue
+    y = G.h(x, z); c = int(CE[x + OFF, z + OFF]); r = rng.random()
+    if r < 0.35 and cv.get(x, y + 1, z) == 'minecraft:air': kit.soft_put(x, y + 1, z, ['minecraft:moss_carpet', 'minecraft:azalea', 'minecraft:flowering_azalea', 'minecraft:short_grass'][int(rng.integers(0, 4))])
+    elif r < 0.55:   # 天井からのつる（光る実）
+        for k in range(1, min(5, c - y - 4)):
+            kit.soft_put(x, c - k, z, 'minecraft:cave_vines[berries=true,age=25]' if k == min(4, c - y - 5) else 'minecraft:cave_vines_plant[berries=true]')
+    elif r < 0.62:   # 巨大キノコ（遮蔽物）
+        if kit.claimed[x - 3 + OFF:x + 4 + OFF, z - 3 + OFF:z + 4 + OFF].any() or c - y < 9: continue
+        h = int(rng.integers(4, 7)); red = rng.random() < 0.5
+        kit.col(x, z, y + 1, y + h, 'minecraft:mushroom_stem')
+        for a in range(-2, 3):
+            for b in range(-2, 3):
+                if abs(a) + abs(b) <= 3: kit.soft_put(x + a, y + h + 1, z + b, 'minecraft:red_mushroom_block' if red else 'minecraft:brown_mushroom_block')
+        kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF] = True; kit.covers['huge_mushroom'] += 1
+place(lu[0], lu[1], '繁茂した洞窟', 'medium')
+
+# ====================================================================== 西：鍾乳洞（地熱発電所）
+dr = AREAS[8]['c']
+GEO = try_build(dr[0], dr[1], 12, 15, 11, P_CITY[1], floors=2, fh=5, roof='flat', name='地熱発電所', kind='geothermal', interior='factory', chests=nch(2))
+for i in range(2): try_build(dr[0], dr[1], 30, 9, 7, P_CITY[1], floors=1, fh=5, roof='gable', name='作業員の小屋', kind='geo_hut', interior='house', chests=nch(1))
+for t in range(600):
+    x, z = int(dr[0] + rng.integers(-36, 37)), int(dr[1] + rng.integers(-46, 47))
+    if not cv.inb(x, z) or AREA[x + OFF, z + OFF] != 8: continue
+    y = G.h(x, z); c = int(CE[x + OFF, z + OFF])
+    if rng.random() < 0.6:   # 天井のつらら
+        L = int(rng.integers(1, 4))
+        if c - y - L < 5: continue
+        for k in range(L):
+            th = 'tip' if k == L - 1 else ('frustum' if k else 'base')
+            kit.soft_put(x, c - 1 - k, z, f'minecraft:pointed_dripstone[vertical_direction=down,thickness={th},waterlogged=false]')
+    elif not kit.claimed[x - 1 + OFF:x + 3 + OFF, z - 1 + OFF:z + 3 + OFF].any():   # 床の石筍の柱（遮蔽物）
+        if mb._fp(kit, x, z, x + 1, z + 1, 'stalagmite', 1):
+            h = int(rng.integers(3, 8))
+            for (a, b) in ((0, 0), (1, 0), (0, 1), (1, 1)):
+                if (a, b) == (0, 0) or rng.random() < 0.7: kit.col(x + a, z + b, G.h(x + a, z + b) + 1, y + h - (a + b) * 2, 'minecraft:dripstone_block')
+place(dr[0], dr[1], '鍾乳洞', 'medium')
+
+# ====================================================================== 北：地底鉄道の駅
+st = AREAS[9]['c']
+SY = G.h(st[0], st[1])
+if kit.reserve(st[0] - 34, st[1] - 6, st[0] + 34, st[1] + 6, 'station', '地底鉄道の駅', 'building', 0, 6):
+    for x in range(st[0] - 46, st[0] + 47):
+        for dz in range(-6, 7):
+            z = st[1] + dz
+            if not OPEN[x + OFF, z + OFF]: continue
+            if abs(dz) <= 1:   # 線路の溝
+                cv.put(x, SY - 1, z, 'minecraft:gravel'); kit.col(x, z, SY, SY + 4, 'minecraft:air')
+                if dz == 0: kit.put(x, SY, z, 'minecraft:rail[shape=east_west,waterlogged=false]')
+                kit.claimed[x + OFF, z + OFF] = True
+            elif abs(x - st[0]) <= 34:   # ホーム（線路より1段高い）
+                cv.put(x, SY, z, 'minecraft:smooth_stone' if abs(dz) > 2 else 'minecraft:yellow_concrete')
+                kit.col(x, z, SY + 1, SY + 4, 'minecraft:air')
+                kit.claimed[x + OFF, z + OFF] = True
+    for x in range(st[0] - 30, st[0] + 31, 10):   # ホームの屋根の柱（ランタン）
+        for dz in (-5, 5):
+            kit.col(x, st[1] + dz, SY + 1, SY + 4, 'minecraft:polished_andesite'); kit.put(x, SY + 5, st[1] + dz, 'minecraft:smooth_stone_slab') if cv.get(x, SY + 5, st[1] + dz) == 'minecraft:air' else None
+            kit.put(x, SY + 3, st[1] + dz + (1 if dz < 0 else -1), 'minecraft:lantern[hanging=false]') if False else None
+            kit.post(x, SY + 1, st[1] + dz)
+    # 止まった地下鉄の車両（中に入れる、チェスト）
+    tx0 = st[0] - 20
+    for x in range(tx0, tx0 + 16):
+        for dz in (-1, 0, 1):
+            z = st[1] + dz
+            kit.put(x, SY, z, 'minecraft:iron_block')
+            for y in (SY + 1, SY + 2, SY + 3):
+                edge_ = abs(dz) == 1 or x in (tx0, tx0 + 15)
+                kit.put(x, y, z, ('minecraft:light_gray_concrete' if y != SY + 2 or x % 4 == 0 else 'minecraft:glass') if edge_ else 'minecraft:air')
+            kit.put(x, SY + 4, z, 'minecraft:light_gray_concrete')
+    for xd in (tx0 + 4, tx0 + 11):
+        for y in (SY + 1, SY + 2): kit.put(xd, y, st[1] - 1, 'minecraft:air'); kit.put(xd, y, st[1] + 1, 'minecraft:air')
+        kit.clear_need(xd, SY + 1, st[1] - 1); kit.clear_need(xd, SY + 1, st[1] + 1)
+    if kit.chest(tx0 + 7, SY + 1, st[1], 'north'): nch()
+    kit.covers['subway_car'] += 1
+for i in range(3): try_build(st[0], st[1] - 16 if i % 2 else st[1] + 16, 26, 10, 8, P_CITY[i % 3], floors=1, fh=5, roof='flat', name=['駅舎', '切符売り場', '倉庫'][i], kind='station_house', interior='shop', chests=nch(1))
+place(st[0], st[1], '地底鉄道の駅', 'medium')
+
+# 空洞のあちこちに追加の建物（作るたびに場所が変わる）
+EXTRA = [(2, 6, P_CITY, '家'), (4, 3, [P_MINE], '坑夫の小屋'), (5, 3, [P_MINE, P_CITY[2]], '湖畔の家'), (8, 2, [P_CITY[1]], '観測小屋'), (3, 2, [P_LAB], '採掘小屋'), (9, 2, P_CITY, '詰所'), (7, 2, [P_MUSH], '農家')]
+for aid, n, pals, nm in EXTRA:
+    c = AREAS[aid]['c']; rad = min(AREAS[aid]['rx'], AREAS[aid]['rz']) - 10
+    for i in range(n):
+        w, d = [(9, 7), (10, 8), (11, 9), (9, 9)][i % 4]
+        try_build(c[0], c[1], rad, w, d, pals[i % len(pals)], tries=40, floors=1 + (i % 2), fh=4, roof=['flat', 'gable', 'hip', 'flat'][i % 4], name=nm, kind='cave_extra',
+                  interior=['house', 'hall', 'factory', 'shop'][i % 4], chests=nch(1), edge=8)
+
+# ====================================================================== 小さな部屋（野営地・倉庫・祠など）
+ROOM_KINDS = ['野営地', '倉庫', '祠', '見張り小屋', '物置', '休憩所', '採掘場', '避難所']
+for i, (rx, rz, f0) in enumerate(ROOMS):
+    name = ROOM_KINDS[i % len(ROOM_KINDS)]
+    f = None
+    if name in ('倉庫', '見張り小屋', '物置', '避難所', '祠'):
+        f = try_build(rx, rz, 3, [8, 9, 7][i % 3], 7, [P_CITY[i % 5], P_MINE, P_ANC][i % 3], tries=20, floors=1, fh=4, roof=['flat', 'gable', 'hip'][i % 3], name=name, kind='room_hut',
+                      interior=['factory', 'house', 'hall'][i % 3], chests=nch(1), edge=6)
+    if f is None:   # 野営地：たき火のかわりにランタン、テントの布、木箱
+        if kit.reserve(rx - 3, rz - 3, rx + 3, rz + 3, 'camp', name, 'cover', 0, 6):
+            y = G.h(rx, rz)
+            for a in range(-2, 3): kit.put(rx + a, y + 3, rz - 2, 'minecraft:white_wool'); kit.put(rx + a, y + 2, rz - 3, 'minecraft:white_wool')
+            for a in (-2, 2): kit.col(rx + a, rz - 2, y + 1, y + 2, 'minecraft:spruce_fence'); kit.post(rx + a, y + 1, rz - 2); kit.post(rx + a, y + 2, rz - 2)
+            kit.put(rx, y + 1, rz + 2, 'minecraft:lantern[hanging=false]')
+            kit.put(rx + 2, y + 1, rz + 1, 'minecraft:barrel[facing=up,open=false]')
+            if CHEST_BUDGET[0] > 0 and kit.chest(rx - 2, y + 1, rz + 1, 'east'): nch()
+    place(rx, rz, name, 'small')
+
+# ====================================================================== 空洞の中の小さな地点（井戸・野営地・見張り台・祠）
+def free_spot(aid, r=4, tries=200):
+    c = AREAS[aid]['c']; rad = min(AREAS[aid]['rx'], AREAS[aid]['rz']) - 8
+    for t in range(tries):
+        a = rng.random() * 2 * math.pi; rr = rad * math.sqrt(rng.random())
+        x, z = int(c[0] + rr * math.cos(a)), int(c[1] + rr * math.sin(a))
+        if headroom(x - r, z - r, x + r, z + r, 7) and kit.free(x - r, z - r, x + r, z + r, 1, 8): return x, z
+    return None
+def well(x, z):
+    y = G.h(x, z); kit.reserve(x - 2, z - 2, x + 2, z + 2, 'well', '井戸', 'cover', 1, 6)
+    level_site(kit, G, x - 2, z - 2, x + 2, z + 2, y, 'minecraft:stone', 'minecraft:cobblestone', 1)
+    for a in range(-1, 2):
+        for b in range(-1, 2):
+            if (a, b) == (0, 0): kit.col(x, z, y - 3, y - 1, 'minecraft:water'); kit.put(x, y, z, 'minecraft:water')
+            else: kit.put(x + a, y + 1, z + b, 'minecraft:cobblestone_wall' if False else 'minecraft:mossy_cobblestone')
+    for (a, b) in ((-1, -1), (1, 1)): kit.col(x + a, z + b, y + 2, y + 3, 'minecraft:spruce_fence'); kit.post(x + a, y + 2, z + b); kit.post(x + a, y + 3, z + b)
+    for a in range(-1, 2):
+        for b in range(-1, 2): kit.put(x + a, y + 4, z + b, 'minecraft:spruce_slab')
+    kit.put(x, y + 3, z, 'minecraft:lantern[hanging=true]')
+    if CHEST_BUDGET[0] > 0 and kit.chest(x + 2, y + 1, z, 'west'): nch()
+def lookout(x, z):
+    """見張り台（はしごで上る台。上にチェスト）。"""
+    y = G.h(x, z); kit.reserve(x - 2, z - 2, x + 2, z + 2, 'lookout', '見張り台', 'building', 1, 6)
+    level_site(kit, G, x - 2, z - 2, x + 2, z + 2, y, 'minecraft:stone', 'minecraft:cobblestone', 1)
+    H_ = 5
+    for (a, b) in ((-1, -1), (1, -1), (-1, 1), (1, 1)): kit.col(x + a, z + b, y + 1, y + H_, 'minecraft:stripped_spruce_log[axis=y]')
+    for a in range(-1, 2):
+        for b in range(-1, 2): kit.put(x + a, y + H_ + 1, z + b, 'minecraft:spruce_planks')
+    for a in range(-1, 2):
+        for b in (-2, 2): kit.put(x + a, y + H_ + 2, z + b, 'minecraft:spruce_fence')
+    for b in range(-1, 2): kit.put(x - 2, y + H_ + 2, z + b, 'minecraft:spruce_fence')
+    kit.put(x + 2, y + H_ + 2, z - 1, 'minecraft:spruce_fence'); kit.put(x + 2, y + H_ + 2, z + 1, 'minecraft:spruce_fence')
+    for (a, b) in ((-2, -2), (2, -2), (-2, 2), (2, 2)): kit.put(x + a, y + H_ + 2, z + b, 'minecraft:spruce_fence')
+    for yy_ in range(y + 1, y + H_ + 2): kit.put(x + 2, yy_, z, 'minecraft:ladder[facing=east,waterlogged=false]')
+    kit.col(x + 1, z, y + 1, y + H_, 'minecraft:spruce_planks')
+    kit.put(x + 2, y + H_ + 2, z, 'minecraft:air')
+    if CHEST_BUDGET[0] > 0 and kit.chest(x - 1, y + H_ + 2, z, 'east'): nch()
+def shrine(x, z):
+    y = G.h(x, z); kit.reserve(x - 2, z - 2, x + 2, z + 2, 'shrine_s', '祠', 'cover', 1, 6)
+    level_site(kit, G, x - 2, z - 2, x + 2, z + 2, y, 'minecraft:stone', 'minecraft:polished_deepslate', 1)
+    for (a, b) in ((-2, -2), (2, -2), (-2, 2), (2, 2)): kit.col(x + a, z + b, y + 1, y + 3, 'minecraft:deepslate_brick_wall'); [kit.post(x + a, y + k, z + b) for k in (1, 2, 3)]
+    for a in range(-2, 3):
+        for b in range(-2, 3): kit.put(x + a, y + 4, z + b, 'minecraft:deepslate_brick_slab')
+    kit.put(x, y + 1, z - 1, 'minecraft:lodestone'); kit.put(x, y + 2, z - 1, 'minecraft:candle[candles=3,lit=true,waterlogged=false]')
+    if CHEST_BUDGET[0] > 0 and kit.chest(x, y + 1, z + 1, 'south'): nch()
+SPOTS = [(2, '市場の井戸', well), (2, '都市の見張り台', lookout), (4, '坑道の見張り台', lookout), (5, '釣り場の井戸', well), (6, '遺跡の祠', shrine), (3, '晶洞の祠', shrine),
+         (8, '鍾乳洞の見張り台', lookout), (7, '村の井戸', well), (9, '駅の見張り台', lookout), (6, '遺跡の見張り台', lookout), (5, '湖畔の祠', shrine), (4, '坑夫の井戸', well)]
+for aid, name, fn in SPOTS:
+    p_ = free_spot(aid)
+    if p_: fn(*p_); place(p_[0], p_[1], name, 'small')
+
+# ====================================================================== 光（天井に光る石、トンネルにランタン）
+for (x, z) in zip(*np.nonzero(OPEN)):
+    xx, zz = int(x) - OFF, int(z) - OFF
+    a = AREA[x, z]; c = int(CE[x, z])
+    stepv = 7 if a else 6
+    if (xx * 3 + zz * 5) % stepv or (xx - zz) % stepv: continue
+    if cv.get(xx, c, zz) == 'minecraft:air' or kit.locked(xx, c, zz): continue
+    if cv.get(xx, c - 1, zz) != 'minecraft:air': continue
+    lt = {3: 'minecraft:amethyst_block', 6: 'minecraft:ochre_froglight', 7: 'minecraft:shroomlight'}.get(a, 'minecraft:glowstone' if a else 'minecraft:shroomlight')
+    if a == 3: lt = 'minecraft:pearlescent_froglight'
+    if a == 6: lt = 'minecraft:verdant_froglight'
+    kit.put(xx, c, zz, lt)
+for (pts, w) in TUN:
+    for (x, z) in ck.line4((int(pts[0][0]), int(pts[0][1])), (int(pts[-1][0]), int(pts[-1][1]))) if len(pts) == 2 else []:
+        pass
+# トンネルの床の端（光る苔）
+for t in range(3000):
+    x, z = int(rng.integers(-195, 196)), int(rng.integers(-195, 196))
+    if not OPEN[x + OFF, z + OFF] or AREA[x + OFF, z + OFF] != 0 or kit.claimed[x + OFF, z + OFF]: continue
+    y = G.h(x, z)
+    if cv.get(x, y + 1, z) == 'minecraft:air' and any(not OPEN[x + a + OFF, z + b + OFF] for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+        kit.soft_put(x, y + 1, z, 'minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false]')
+
+# ====================================================================== 遮蔽物（空洞とトンネル）
+def scatter(fn, n, area, tries=9000):
+    c = 0; t = 0
+    while c < n and t < tries:
+        t += 1; x, z = int(rng.integers(-PLAY_HALF + 8, PLAY_HALF - 8)), int(rng.integers(-PLAY_HALF + 8, PLAY_HALF - 8))
+        if not OPEN[x + OFF, z + OFF] or WATERM[x + OFF, z + OFF] or not area(x, z): continue
+        if CE[x + OFF, z + OFF] - FL[x + OFF, z + OFF] < 6: continue
+        if fn(x, z): c += 1
+    return c
+ANY = lambda x, z: True
+INA = lambda *aids: (lambda x, z: AREA[x + OFF, z + OFF] in aids)
+STONES = {0: ('stone', 'andesite', 'cobblestone', 'tuff'), 2: ('stone', 'cobblestone', 'andesite'), 4: ('stone', 'cobblestone', 'gravel'), 5: ('stone', 'mossy_cobblestone', 'andesite'),
+          6: ('cobbled_deepslate', 'deepslate', 'tuff'), 7: ('moss_block', 'mossy_cobblestone', 'stone'), 8: ('dripstone_block', 'tuff', 'stone'), 9: ('stone', 'andesite'), 3: ('calcite', 'smooth_basalt', 'tuff'), 1: ('deepslate', 'tuff')}
+scatter(lambda x, z: mb.boulder(kit, G, x, z, 1.4 + rng.random() * 1.4, STONES[int(AREA[x + OFF, z + OFF])], 'rock', ore=((1 if rng.random() < .5 else 3), 2) if rng.random() < 0.35 else None), 260, ANY)
+scatter(lambda x, z: mb.crates(kit, G, x, z, None, 'minecraft:barrel[facing=up,open=false]', 'crates'), 120, INA(0, 2, 4, 9, 1))
+scatter(lambda x, z: mb.low_wall(kit, G, x, z, int(rng.integers(3, 7)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:stone_bricks', 'minecraft:stone_brick_slab', 'low_wall'), 100, INA(2, 9, 1, 0))
+scatter(lambda x, z: mb.low_wall(kit, G, x, z, int(rng.integers(3, 6)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:mossy_cobblestone', 'minecraft:mossy_cobblestone_slab', 'ruin_wall'), 80, INA(0, 5, 7))
+def minecart(x, z):
+    if not mb._fp(kit, x, z, x + 1, z, 'ore_cart', 1): return False
+    y = max(G.h(x, z), G.h(x + 1, z)) + 1
+    kit.col(x, z, G.h(x, z) + 1, y, 'minecraft:spruce_planks'); kit.col(x + 1, z, G.h(x + 1, z) + 1, y, 'minecraft:barrel[facing=up,open=false]')
+    kit.put(x, y + 1, z, 'minecraft:coal_block')
+    return True
+scatter(minecart, 70, INA(4, 0, 9))
+def column(x, z):
+    """天井まで届く岩の柱（3×3の欠けた柱）。"""
+    if not mb._fp(kit, x - 1, z - 1, x + 1, z + 1, 'rock_column', 1): return False
+    for a in (-1, 0, 1):
+        for b in (-1, 0, 1):
+            if abs(a) + abs(b) == 2 and rng.random() < 0.6: continue
+            c = int(CE[x + a + OFF, z + b + OFF])
+            kit.col(x + a, z + b, G.h(x + a, z + b) + 1, c - 1, AREA_WALL[int(AREA[x + OFF, z + OFF])] if AREA_WALL[int(AREA[x + OFF, z + OFF])] != 'minecraft:moss_block' else 'minecraft:stone')
+    return True
+scatter(column, 70, lambda x, z: AREA[x + OFF, z + OFF] in (2, 4, 5, 6, 8) and CE[x + OFF, z + OFF] - FL[x + OFF, z + OFF] < 20)
+
+# ====================================================================== チェスト（足りない分は物陰に）・鉱石
+def ground_chest(x, z):
+    if not OPEN[x + OFF, z + OFF] or WATERM[x + OFF, z + OFF]: return False
+    y = G.h(x, z)
+    if kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any(): return False
+    if CE[x + OFF, z + OFF] - y < 4: return False
+    if any(abs(x - c[0]) + abs(z - c[2]) < 16 for c in cv.chests + cv.riches): return False
+    if cv.get(x, y + 1, z) != 'minecraft:air' or not cv.solid(x, y, z): return False
+    face = ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))]
+    if not kit.chest(x, y + 1, z, face): return False
+    kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF] = True
+    bx_, bz_ = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}[face]
+    if cv.get(x + bx_, y + 1, z + bz_) == 'minecraft:air': kit.put(x + bx_, y + 1, z + bz_, 'minecraft:barrel[facing=up,open=false]')
+    return True
+t = 0
+while len(cv.chests) + len(cv.riches) < 165 and t < 40000:
+    t += 1; ground_chest(int(rng.integers(-186, 187)), int(rng.integers(-186, 187)))
+while len(cv.riches) < 9 and cv.chests:
+    cv.riches.append(cv.chests.pop(int(rng.integers(0, len(cv.chests)))))
+# 鉱石：空洞の壁の面（床から1〜3段上で、横が空気の岩）
+placed = 0; t = 0; used = []
+while placed < 220 and t < 60000:
+    t += 1
+    x, z = int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5)), int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5))
+    if OPEN[x + OFF, z + OFF]: continue
+    nb_ = [(a, b) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)) if OPEN[x + a + OFF, z + b + OFF] and not WATERM[x + a + OFF, z + b + OFF]]
+    if not nb_: continue
+    a, b = nb_[0]; y = int(FL[x + a + OFF, z + b + OFF]) + 1 + int(rng.integers(0, 3))
+    bl = cv.get(x, y, z)
+    if kit.locked(x, y, z) or cv.get(x + a, y, z + b) != 'minecraft:air': continue
+    if not any(h in bl for h in ('stone', 'deepslate', 'tuff', 'calcite', 'dripstone', 'andesite')) or any(s in bl for s in ('brick', 'stairs', 'slab', 'wall', 'polished')): continue
+    if any(abs(x - p) + abs(z - q) < 5 for p, q in used[-300:]): continue
+    deep = 'deepslate' in bl
+    cv.ore(x, y, z, (2 if deep else 1) if placed % 2 == 0 else (4 if deep else 3)); used.append((x, z)); placed += 1
+
+# ====================================================================== 開始地点
+cands = []
+for x in range(-PLAY_HALF + 16, PLAY_HALF - 15, 4):
+    for z in range(-PLAY_HALF + 16, PLAY_HALF - 15, 4):
+        if not OPEN[x + OFF, z + OFF] or WATERM[x + OFF, z + OFF] or kit.claimed[x + OFF, z + OFF]: continue
+        y = int(FL[x + OFF, z + OFF])
+        if CE[x + OFF, z + OFF] - y < 5 or y + 1 + 80 < 46: continue
+        b = cv.get(x, y, z)
+        if any(k in b for k in ('slab', 'stairs', 'fence', 'wall', 'chest', 'leaves', 'water', 'sculk_sensor')): continue
+        if kit.spawn_ok(x, y + 1, z): cands.append((x, y + 1, z))
+sp = kit.pick_spawns(cands, n=20, min_sep=34, center_avoid=40)
+cv.spawns = [p for p in sp if mb.near_chest(cv, p, 45)]
+print('spawn candidates', len(cands), 'chosen', len(cv.spawns))
+
+# 天井のバリア（会場の上へ抜けない）
+cv.g[:, :, TOP - Y0] = cv.P('minecraft:barrier')
+
+# ====================================================================== 書き出し
+def png_out(path):
+    g2 = cv.g.copy()
+    yi = np.arange(cv.ny)[None, None, :] + Y0
+    cut = np.where(OPEN, CE, Y0 - 1)[:, :, None]
+    g2[yi >= cut] = 0
+    cv2 = Canvas(Y0, TOP); cv2.g = g2; cv2.pal = cv.pal
+    mk.render(cv2, path, 2)
+FIN = {}
+def finale_files():
+    D = f"{ROOT}/data/oa/function/maps/cave"
+    def lamp_lines(x, y, z, off, on_cond, off_cond):
+        pos = f"~{x} ~{y + 80 - 51} ~{z}"
+        return [f"execute {on_cond} if block {pos} {off} run setblock {pos} {LAMP}",
+                f"execute {off_cond} if block {pos} {LAMP} run setblock {pos} {off}"]
+    FL_ = [f"{HEAD}。洞窟の終盤演出のランプの点滅（finale/cave から、広場の床の立ち位置で0.4秒ごと）",
+           "# A（床・半径6）：#fstep 0 だけ点灯／B（床・半径11）：3つおきに回る／C（床・半径21）：逆回り／D（天井・半径8）：#fstep 1 だけ消灯"]
+    for (x, y, z, off) in LAMPS['A']: FL_ += lamp_lines(x, y, z, off, 'if score #fstep br.tmp matches 0', 'unless score #fstep br.tmp matches 0')
+    for k, (x, y, z, off) in enumerate(LAMPS['B']): FL_ += lamp_lines(x, y, z, off, f'if score #fstep br.tmp matches {k % 3}', f'unless score #fstep br.tmp matches {k % 3}')
+    for k, (x, y, z, off) in enumerate(LAMPS['C']): FL_ += lamp_lines(x, y, z, off, f'if score #fstep br.tmp matches {(2 - k) % 3}', f'unless score #fstep br.tmp matches {(2 - k) % 3}')
+    for (x, y, z, off) in LAMPS['D']: FL_ += lamp_lines(x, y, z, off, 'unless score #fstep br.tmp matches 1', 'if score #fstep br.tmp matches 1')
+    open(f"{D}/finale_lamps.mcfunction", 'w', encoding='utf8').write('\n'.join(FL_) + '\n')
+    ON = [f"{HEAD}。終盤演出のランプを全部つけた状態に戻す（br/finale/lamps_on から、広場の床の立ち位置で）"]
+    for name in 'ABCD':
+        for (x, y, z, off) in LAMPS[name]:
+            pos = f"~{x} ~{y + 80 - 51} ~{z}"; ON.append(f"execute if block {pos} {off} run setblock {pos} {LAMP}")
+    open(f"{D}/finale_all_on.mcfunction", 'w', encoding='utf8').write('\n'.join(ON) + '\n')
+    PL = [f"{HEAD}。広場の8本の石柱に沿って光の柱（finale/cave から、広場の床の立ち位置で）"]
+    for k in range(8):
+        px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)) + 1, int(round(pz)) + 1
+        PL.append(f"particle minecraft:end_rod ~{px} ~6 ~{pz} 0.2 5 0.2 0.01 18 force @a[tag=br.playing,distance=..160]")
+    open(f"{D}/finale_pillars.mcfunction", 'w', encoding='utf8').write('\n'.join(PL) + '\n')
+rep = mb.export(ROOT, 'cave', 'oa:br_cave', '地下会場', cv, kit, PLACES, HEAD, Y0, TOP, SEED, f"{ROOT}/data/oa/function/maps/cave/tiles", 'oa:maps/cave/tiles',
+                supply_skip=(), png=None, t0=T0, check_kw=dict(spawns_min=16, border_continuous=False, start=(0, 0)))
+finale_files()
+if PNG: png_out(PNG)
+np.savez_compressed(f"{ROOT}/work/renewal/cave_open.npz", OPEN=OPEN, FL=FL, CE=CE, AREA=AREA)

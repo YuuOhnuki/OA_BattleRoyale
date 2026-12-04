@@ -1,8 +1,8 @@
 # 生成: scripts/build_map_br.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:map/internal/tiles/place/37
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~80 ~-24 ~-80 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=72,dz=39]
-execute positioned ~80 ~-24 ~-80 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=72,dz=39]
+execute positioned ~78 ~-24 ~-82 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=84,dz=39]
+execute positioned ~78 ~-24 ~-82 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=84,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0
