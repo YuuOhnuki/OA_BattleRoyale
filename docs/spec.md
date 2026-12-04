@@ -1,4 +1,4 @@
-# OA Battle Royale 仕様書（1.9.303 時点）
+# OA Battle Royale 仕様書（1.9.304 時点）
 
 ## 1.9.240 修正
 
