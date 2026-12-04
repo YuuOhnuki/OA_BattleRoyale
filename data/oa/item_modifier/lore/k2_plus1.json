@@ -119,7 +119,7 @@
                 "font": "oa:icons"
               },
               {
-                "text": "×1.5。",
+                "text": "×1.5と",
                 "color": "white",
                 "italic": false
               }
@@ -130,7 +130,18 @@
             "italic": false,
             "extra": [
               {
-                "text": "  地面か敵に当たるとすぐ手元（元の場所）へ戻る。",
+                "text": "  5秒間跳ねさせる。地面か敵に当たるとすぐ手元（元の場所）",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "  へ戻る。",
                 "color": "white",
                 "italic": false
               }
