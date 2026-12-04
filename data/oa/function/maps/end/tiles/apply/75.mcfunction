@@ -1,28 +1,28 @@
 execute if score #mode oa.map2 matches 0 run function oa:maps/end/tiles/place/75
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~8 ~-40 ~72 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=80,dz=31]
-execute positioned ~8 ~-40 ~72 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=80,dz=31]
-execute positioned ~8 ~-40 ~72 run kill @e[type=minecraft:marker,tag=oa.gim,dx=31,dy=80,dz=31]
-execute positioned ~8 ~-40 ~72 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=31,dy=80,dz=31]
-execute positioned ~8 ~-40 ~72 run kill @e[type=minecraft:end_crystal,tag=oa.mdeco,dx=31,dy=80,dz=31]
+execute positioned ~0 ~-40 ~80 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=80,dz=39]
+execute positioned ~0 ~-40 ~80 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=80,dz=39]
+execute positioned ~0 ~-40 ~80 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
+execute positioned ~0 ~-40 ~80 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
+execute positioned ~0 ~-40 ~80 run kill @e[type=minecraft:end_crystal,tag=oa.mdeco,dx=39,dy=80,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0
-execute positioned ~10 ~1 ~73 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["oa.gim","oa.gim_tp","oa.gim_tp_-21_0_-142"]}
-execute if score #sv2 oa.map2 matches 0 run scoreboard players add #expectedc oa.map2 1
-execute if score #sv2 oa.map2 matches 0 run scoreboard players add #expectedo oa.map2 3
-execute if score #sv2 oa.map2 matches 0 positioned ~8 ~1 ~95 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute if score #sv2 oa.map2 matches 0 positioned ~9 ~1 ~95 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute if score #sv2 oa.map2 matches 0 positioned ~8 ~1 ~96 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute if score #sv2 oa.map2 matches 0 positioned ~11 ~2 ~85 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
-execute if score #sv2 oa.map2 matches 0 if score #mode oa.map2 matches 0 positioned ~11 ~2 ~85 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
+execute positioned ~11 ~1 ~108 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["oa.gim","oa.gim_tp","oa.gim_tp_-23_0_-211"]}
+execute if score #sv2 oa.map2 matches 0 run scoreboard players add #expectedo oa.map2 1
+execute if score #sv2 oa.map2 matches 0 positioned ~8 ~1 ~116 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
 execute if score #sv2 oa.map2 matches 1 run scoreboard players add #expectedo oa.map2 1
-execute if score #sv2 oa.map2 matches 1 positioned ~8 ~1 ~92 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv2 oa.map2 matches 1 positioned ~1 ~1 ~103 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv2 oa.map2 matches 1 positioned ~1 ~7 ~116 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:block_display ~ ~ ~ {Tags:["oa.mdeco"],block_state:"minecraft:amethyst_block",view_range:6.0f,Rotation:[0.0f,0.0f],transformation:{translation:[-0.700f,0.000f,-0.700f],left_rotation:[0.2706f,0.0000f,0.2706f,0.9239f],scale:[1.400f,1.400f,1.400f],right_rotation:[0.0f,0.0f,0.0f,1.0f]},brightness:{block:15,sky:15}}
+execute if score #sv2 oa.map2 matches 1 positioned ~1 ~7 ~116 align xyz positioned ~0.5 ~0 ~0.5 run summon minecraft:block_display ~ ~ ~ {Tags:["oa.mdeco"],block_state:"minecraft:end_rod",view_range:6.0f,Rotation:[0.0f,0.0f],transformation:{translation:[-0.150f,-0.840f,-0.150f],left_rotation:[0.0000f,0.0000f,0.0000f,1.0000f],scale:[0.300f,3.080f,0.300f],right_rotation:[0.0f,0.0f,0.0f,1.0f]},brightness:{block:15,sky:15}}
+execute if score #sv2 oa.map2 matches 2 run scoreboard players add #expectedc oa.map2 1
 execute if score #sv2 oa.map2 matches 2 run scoreboard players add #expectedo oa.map2 2
-execute if score #sv2 oa.map2 matches 2 positioned ~8 ~1 ~89 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute if score #sv2 oa.map2 matches 2 positioned ~13 ~1 ~81 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv2 oa.map2 matches 2 positioned ~11 ~1 ~117 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv2 oa.map2 matches 2 positioned ~3 ~1 ~116 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv2 oa.map2 matches 2 positioned ~2 ~1 ~104 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
+execute if score #sv2 oa.map2 matches 2 if score #mode oa.map2 matches 0 positioned ~2 ~1 ~104 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
 execute unless score #localc oa.map2 = #expectedc oa.map2 run return run function oa:map/internal/job/failed
 execute unless score #localo oa.map2 = #expectedo oa.map2 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2

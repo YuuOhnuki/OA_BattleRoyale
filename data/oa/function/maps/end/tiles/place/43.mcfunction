@@ -1,366 +1,167 @@
 scoreboard players set #stage oa.map2 1
-fill ~-56 ~-40 ~-24 ~-25 ~-14 ~7 minecraft:air
-fill ~-56 ~-13 ~-24 ~-25 ~13 ~7 minecraft:air
-fill ~-56 ~14 ~-24 ~-25 ~40 ~7 minecraft:air
-setblock ~-26 ~-34 ~5 minecraft:obsidian
-fill ~-26 ~-33 ~5 ~-25 ~-33 ~5 minecraft:obsidian
-setblock ~-26 ~-33 ~6 minecraft:obsidian
-fill ~-26 ~-32 ~4 ~-25 ~-30 ~6 minecraft:obsidian
-fill ~-26 ~-31 ~7 ~-26 ~-30 ~7 minecraft:obsidian
-fill ~-25 ~-30 ~3 ~-25 ~-27 ~3 minecraft:obsidian
-setblock ~-25 ~-29 ~-11 minecraft:obsidian
-fill ~-26 ~-29 ~4 ~-25 ~-27 ~7 minecraft:obsidian
-fill ~-25 ~-28 ~-11 ~-25 ~-23 ~-10 minecraft:obsidian
-fill ~-25 ~-26 ~2 ~-25 ~-23 ~2 minecraft:obsidian
-fill ~-26 ~-26 ~3 ~-25 ~-25 ~7 minecraft:obsidian
-fill ~-32 ~-26 ~6 ~-32 ~-26 ~7 minecraft:obsidian
-fill ~-26 ~-25 ~-5 ~-25 ~-23 ~-4 minecraft:obsidian
-fill ~-33 ~-25 ~5 ~-32 ~-25 ~6 minecraft:obsidian
-setblock ~-32 ~-25 ~7 minecraft:obsidian
-fill ~-26 ~-24 ~3 ~-25 ~-23 ~4 minecraft:obsidian
-fill ~-27 ~-24 ~5 ~-25 ~-23 ~5 minecraft:obsidian
-fill ~-34 ~-24 ~5 ~-32 ~-23 ~6 minecraft:obsidian
-fill ~-26 ~-24 ~6 ~-25 ~-23 ~7 minecraft:obsidian
-fill ~-33 ~-24 ~7 ~-32 ~-23 ~7 minecraft:obsidian
-fill ~-26 ~-22 ~-11 ~-25 ~-21 ~-10 minecraft:end_stone
-fill ~-25 ~-22 ~-7 ~-25 ~-22 ~-6 minecraft:end_stone
-fill ~-26 ~-22 ~-5 ~-25 ~-22 ~-4 minecraft:end_stone
-fill ~-25 ~-22 ~-3 ~-25 ~-22 ~-2 minecraft:end_stone
-setblock ~-28 ~-22 ~-2 minecraft:end_stone
-fill ~-25 ~-22 ~2 ~-25 ~-21 ~2 minecraft:end_stone
-fill ~-26 ~-22 ~3 ~-25 ~-21 ~3 minecraft:end_stone
-fill ~-27 ~-22 ~4 ~-25 ~-22 ~5 minecraft:end_stone
-fill ~-34 ~-22 ~5 ~-31 ~-22 ~6 minecraft:end_stone
-fill ~-26 ~-22 ~6 ~-25 ~-22 ~7 minecraft:end_stone
-fill ~-34 ~-22 ~7 ~-32 ~-22 ~7 minecraft:end_stone
-setblock ~-25 ~-21 ~-12 minecraft:end_stone
-fill ~-25 ~-21 ~-9 ~-25 ~-21 ~-6 minecraft:end_stone
-fill ~-29 ~-21 ~-2 ~-28 ~-21 ~-2 minecraft:end_stone
-fill ~-26 ~-21 ~-5 ~-25 ~-21 ~1 minecraft:end_stone
-setblock ~-33 ~-21 ~4 minecraft:end_stone
-fill ~-27 ~-21 ~4 ~-25 ~-21 ~6 minecraft:end_stone
-fill ~-34 ~-21 ~5 ~-31 ~-21 ~7 minecraft:end_stone
-fill ~-26 ~-21 ~7 ~-25 ~-20 ~7 minecraft:end_stone
-fill ~-29 ~-20 ~-14 ~-28 ~-18 ~-14 minecraft:end_stone
-fill ~-25 ~-20 ~-16 ~-25 ~-20 ~-12 minecraft:end_stone
-fill ~-26 ~-20 ~-11 ~-25 ~-20 ~-4 minecraft:end_stone
-fill ~-27 ~-20 ~-3 ~-25 ~-20 ~-3 minecraft:end_stone
-fill ~-29 ~-20 ~-2 ~-25 ~-20 ~-2 minecraft:end_stone
-fill ~-27 ~-20 ~-1 ~-25 ~-20 ~1 minecraft:end_stone
-fill ~-28 ~-20 ~2 ~-25 ~-20 ~3 minecraft:end_stone
-fill ~-29 ~-20 ~4 ~-25 ~-20 ~4 minecraft:end_stone
-fill ~-34 ~-20 ~4 ~-32 ~-20 ~4 minecraft:end_stone
-fill ~-35 ~-20 ~5 ~-25 ~-20 ~5 minecraft:end_stone
-fill ~-34 ~-20 ~6 ~-25 ~-20 ~6 minecraft:end_stone
-fill ~-34 ~-20 ~7 ~-31 ~-20 ~7 minecraft:end_stone
-fill ~-25 ~-19 ~-18 ~-25 ~-19 ~-15 minecraft:end_stone
-fill ~-26 ~-19 ~-14 ~-25 ~-19 ~-8 minecraft:end_stone
-fill ~-27 ~-19 ~-7 ~-25 ~-19 ~-3 minecraft:end_stone
-fill ~-29 ~-19 ~-2 ~-25 ~-19 ~1 minecraft:end_stone
-fill ~-30 ~-19 ~2 ~-25 ~-19 ~2 minecraft:end_stone
-fill ~-31 ~-19 ~3 ~-25 ~-19 ~3 minecraft:end_stone
-fill ~-34 ~-19 ~4 ~-25 ~-18 ~4 minecraft:end_stone
-fill ~-35 ~-19 ~5 ~-25 ~-18 ~6 minecraft:end_stone
-fill ~-34 ~-19 ~7 ~-25 ~-18 ~7 minecraft:end_stone
-fill ~-25 ~-18 ~-20 ~-25 ~-18 ~-18 minecraft:end_stone
-fill ~-26 ~-18 ~-17 ~-25 ~-18 ~-13 minecraft:end_stone
-setblock ~-28 ~-18 ~-13 minecraft:end_stone
-fill ~-32 ~-18 ~-8 ~-32 ~-17 ~-8 minecraft:end_stone
-fill ~-27 ~-18 ~-12 ~-25 ~-18 ~-6 minecraft:end_stone
-fill ~-28 ~-18 ~-5 ~-25 ~-18 ~-3 minecraft:end_stone
-fill ~-29 ~-18 ~-2 ~-25 ~-18 ~-1 minecraft:end_stone
-fill ~-30 ~-18 ~0 ~-25 ~-18 ~0 minecraft:end_stone
-fill ~-31 ~-18 ~1 ~-25 ~-18 ~1 minecraft:end_stone
-fill ~-32 ~-18 ~2 ~-25 ~-18 ~3 minecraft:end_stone
-fill ~-25 ~-17 ~-21 ~-25 ~-17 ~-20 minecraft:end_stone
-fill ~-26 ~-17 ~-19 ~-25 ~-17 ~-17 minecraft:end_stone
-fill ~-27 ~-17 ~-16 ~-25 ~-17 ~-15 minecraft:end_stone
-fill ~-29 ~-17 ~-14 ~-25 ~-16 ~-13 minecraft:end_stone
-fill ~-27 ~-17 ~-12 ~-25 ~-17 ~-10 minecraft:end_stone
-fill ~-28 ~-17 ~-9 ~-25 ~-17 ~-5 minecraft:end_stone
-fill ~-29 ~-17 ~-4 ~-25 ~-17 ~-3 minecraft:end_stone
-fill ~-30 ~-17 ~-2 ~-25 ~-17 ~-2 minecraft:end_stone
-fill ~-31 ~-17 ~-1 ~-25 ~-17 ~-1 minecraft:end_stone
-fill ~-32 ~-17 ~0 ~-25 ~-17 ~0 minecraft:end_stone
-fill ~-33 ~-17 ~1 ~-25 ~-17 ~1 minecraft:end_stone
-fill ~-34 ~-17 ~2 ~-25 ~-17 ~3 minecraft:end_stone
-fill ~-35 ~-17 ~4 ~-25 ~-17 ~7 minecraft:end_stone
-setblock ~-25 ~-16 ~-22 minecraft:end_stone
-fill ~-26 ~-16 ~-21 ~-25 ~-16 ~-19 minecraft:end_stone
-setblock ~-32 ~-16 ~-19 minecraft:end_stone
-fill ~-27 ~-16 ~-18 ~-25 ~-16 ~-15 minecraft:end_stone
-fill ~-32 ~-16 ~-8 ~-32 ~-16 ~-7 minecraft:end_stone
-fill ~-28 ~-16 ~-12 ~-25 ~-16 ~-6 minecraft:end_stone
-fill ~-29 ~-16 ~-5 ~-25 ~-16 ~-4 minecraft:end_stone
-fill ~-30 ~-16 ~-3 ~-25 ~-16 ~-3 minecraft:end_stone
-fill ~-32 ~-16 ~-2 ~-25 ~-16 ~-2 minecraft:end_stone
-fill ~-33 ~-16 ~-1 ~-25 ~-16 ~-1 minecraft:end_stone
-fill ~-34 ~-16 ~0 ~-25 ~-16 ~0 minecraft:end_stone
-fill ~-35 ~-16 ~1 ~-25 ~-16 ~2 minecraft:end_stone
-fill ~-36 ~-16 ~3 ~-25 ~-16 ~7 minecraft:end_stone
-fill ~-25 ~-15 ~-24 ~-25 ~-15 ~-23 minecraft:end_stone
-fill ~-26 ~-15 ~-22 ~-25 ~-15 ~-21 minecraft:end_stone
-fill ~-32 ~-15 ~-19 ~-31 ~-14 ~-19 minecraft:end_stone
-fill ~-27 ~-15 ~-20 ~-25 ~-15 ~-18 minecraft:end_stone
-fill ~-28 ~-15 ~-17 ~-25 ~-15 ~-15 minecraft:end_stone
-fill ~-30 ~-15 ~-14 ~-25 ~-13 ~-14 minecraft:end_stone
-fill ~-29 ~-15 ~-13 ~-25 ~-15 ~-13 minecraft:end_stone
-fill ~-29 ~-13 ~-13 ~-25 ~-13 ~-13 minecraft:end_stone
-fill ~-38 ~-15 ~-13 ~-36 ~-15 ~-13 minecraft:end_stone
-fill ~-28 ~-15 ~-12 ~-25 ~-15 ~-12 minecraft:end_stone
-setblock ~-37 ~-15 ~-12 minecraft:end_stone
-fill ~-38 ~-15 ~-11 ~-38 ~-14 ~-11 minecraft:end_stone
-fill ~-32 ~-15 ~-8 ~-31 ~-14 ~-8 minecraft:end_stone
-fill ~-32 ~-15 ~-7 ~-32 ~-14 ~-7 minecraft:end_stone
-fill ~-29 ~-15 ~-11 ~-25 ~-15 ~-5 minecraft:end_stone
-fill ~-30 ~-15 ~-4 ~-25 ~-15 ~-4 minecraft:end_stone
-fill ~-32 ~-15 ~-3 ~-25 ~-15 ~-3 minecraft:end_stone
-fill ~-34 ~-15 ~-2 ~-25 ~-15 ~-2 minecraft:end_stone
-fill ~-35 ~-15 ~-1 ~-25 ~-15 ~-1 minecraft:end_stone
-fill ~-36 ~-15 ~0 ~-25 ~-15 ~1 minecraft:end_stone
-fill ~-37 ~-15 ~2 ~-25 ~-15 ~4 minecraft:end_stone
-fill ~-38 ~-15 ~5 ~-25 ~-15 ~6 minecraft:end_stone
-fill ~-37 ~-15 ~7 ~-25 ~-15 ~7 minecraft:end_stone
-fill ~-26 ~-14 ~-24 ~-25 ~-14 ~-23 minecraft:end_stone
-fill ~-27 ~-14 ~-22 ~-25 ~-14 ~-21 minecraft:end_stone
-setblock ~-32 ~-14 ~-20 minecraft:end_stone
-fill ~-28 ~-14 ~-20 ~-25 ~-14 ~-16 minecraft:end_stone
-fill ~-29 ~-14 ~-15 ~-25 ~-14 ~-15 minecraft:end_stone
-fill ~-38 ~-14 ~-13 ~-35 ~-14 ~-13 minecraft:end_stone
-fill ~-38 ~-14 ~-12 ~-37 ~-14 ~-12 minecraft:end_stone
-fill ~-29 ~-14 ~-13 ~-25 ~-14 ~-6 minecraft:end_stone
-fill ~-30 ~-14 ~-5 ~-25 ~-14 ~-5 minecraft:end_stone
-fill ~-33 ~-14 ~-4 ~-25 ~-14 ~-4 minecraft:end_stone
-fill ~-35 ~-14 ~-3 ~-25 ~-14 ~-3 minecraft:end_stone
-fill ~-36 ~-14 ~-2 ~-25 ~-14 ~-2 minecraft:end_stone
-fill ~-37 ~-14 ~-1 ~-25 ~-14 ~-1 minecraft:end_stone
-fill ~-38 ~-14 ~0 ~-25 ~-14 ~2 minecraft:end_stone
-fill ~-39 ~-14 ~3 ~-25 ~-14 ~6 minecraft:end_stone
-fill ~-38 ~-14 ~7 ~-25 ~-14 ~7 minecraft:end_stone
-fill ~-27 ~-13 ~-24 ~-25 ~-13 ~-23 minecraft:end_stone
-fill ~-28 ~-13 ~-22 ~-25 ~-13 ~-19 minecraft:end_stone
-fill ~-32 ~-13 ~-20 ~-31 ~-13 ~-19 minecraft:end_stone
-fill ~-29 ~-13 ~-18 ~-25 ~-13 ~-15 minecraft:end_stone
-fill ~-35 ~-13 ~-14 ~-34 ~-13 ~-14 minecraft:end_stone
-fill ~-38 ~-13 ~-13 ~-34 ~-13 ~-13 minecraft:end_stone
-fill ~-38 ~-13 ~-12 ~-37 ~-12 ~-11 minecraft:end_stone
-fill ~-38 ~-13 ~-10 ~-38 ~-12 ~-10 minecraft:end_stone
-fill ~-30 ~-13 ~-12 ~-25 ~-13 ~-9 minecraft:end_stone
-fill ~-33 ~-13 ~-8 ~-25 ~-12 ~-8 minecraft:end_stone
-fill ~-32 ~-13 ~-7 ~-25 ~-12 ~-7 minecraft:end_stone
-fill ~-30 ~-13 ~-6 ~-25 ~-13 ~-6 minecraft:end_stone
-fill ~-33 ~-13 ~-5 ~-25 ~-13 ~-5 minecraft:end_stone
-fill ~-36 ~-13 ~-4 ~-25 ~-13 ~-4 minecraft:end_stone
-fill ~-37 ~-13 ~-3 ~-25 ~-13 ~-3 minecraft:end_stone
-fill ~-38 ~-13 ~-2 ~-25 ~-13 ~-2 minecraft:end_stone
-fill ~-39 ~-13 ~-1 ~-25 ~-13 ~1 minecraft:end_stone
-fill ~-40 ~-13 ~2 ~-25 ~-13 ~7 minecraft:end_stone
-fill ~-28 ~-12 ~-24 ~-25 ~-12 ~-22 minecraft:end_stone
-fill ~-32 ~-12 ~-20 ~-31 ~-12 ~-18 minecraft:end_stone
-fill ~-29 ~-12 ~-21 ~-25 ~-12 ~-17 minecraft:end_stone
-fill ~-37 ~-12 ~-14 ~-34 ~-12 ~-14 minecraft:end_stone
-fill ~-39 ~-12 ~-13 ~-34 ~-11 ~-13 minecraft:end_stone
-fill ~-30 ~-12 ~-16 ~-25 ~-12 ~-12 minecraft:end_stone
-fill ~-31 ~-12 ~-11 ~-25 ~-12 ~-10 minecraft:end_stone
-fill ~-32 ~-12 ~-9 ~-25 ~-12 ~-9 minecraft:end_stone
-fill ~-33 ~-12 ~-6 ~-25 ~-12 ~-6 minecraft:end_stone
-fill ~-37 ~-12 ~-5 ~-25 ~-12 ~-5 minecraft:end_stone
-fill ~-39 ~-12 ~-4 ~-25 ~-12 ~-3 minecraft:end_stone
-fill ~-40 ~-12 ~-2 ~-25 ~-12 ~-1 minecraft:end_stone
-fill ~-41 ~-12 ~0 ~-25 ~-12 ~7 minecraft:end_stone
-fill ~-29 ~-11 ~-24 ~-25 ~-11 ~-21 minecraft:end_stone
-fill ~-32 ~-11 ~-20 ~-25 ~-11 ~-18 minecraft:end_stone
-fill ~-30 ~-11 ~-17 ~-25 ~-11 ~-17 minecraft:end_stone
-fill ~-30 ~-3 ~-17 ~-25 ~0 ~-17 minecraft:end_stone
-fill ~-31 ~-11 ~-16 ~-25 ~-11 ~-15 minecraft:end_stone
-fill ~-38 ~-11 ~-14 ~-25 ~-10 ~-14 minecraft:end_stone
-fill ~-32 ~-11 ~-13 ~-25 ~-11 ~-13 minecraft:end_stone
-fill ~-39 ~-11 ~-12 ~-36 ~-11 ~-12 minecraft:end_stone
-fill ~-33 ~-11 ~-12 ~-25 ~-11 ~-11 minecraft:end_stone
-fill ~-38 ~-11 ~-11 ~-37 ~-11 ~-10 minecraft:end_stone
-fill ~-34 ~-11 ~-10 ~-25 ~-11 ~-10 minecraft:end_stone
-fill ~-35 ~-11 ~-9 ~-25 ~-11 ~-8 minecraft:end_stone
-fill ~-37 ~-11 ~-7 ~-25 ~-11 ~-7 minecraft:end_stone
-fill ~-38 ~-11 ~-6 ~-25 ~-11 ~-6 minecraft:end_stone
-fill ~-40 ~-11 ~-5 ~-25 ~-11 ~-5 minecraft:end_stone
-fill ~-41 ~-11 ~-4 ~-25 ~-11 ~-4 minecraft:end_stone
-setblock ~-45 ~-11 ~2 minecraft:end_stone
-fill ~-42 ~-11 ~-3 ~-25 ~-11 ~7 minecraft:end_stone
-fill ~-29 ~-10 ~-24 ~-25 ~-10 ~-24 minecraft:end_stone
-fill ~-30 ~-10 ~-23 ~-25 ~-10 ~-22 minecraft:end_stone
-fill ~-31 ~-10 ~-21 ~-25 ~-10 ~-21 minecraft:end_stone
-fill ~-33 ~-10 ~-20 ~-25 ~-10 ~-19 minecraft:end_stone
-fill ~-32 ~-10 ~-18 ~-25 ~-10 ~-16 minecraft:end_stone
-fill ~-33 ~-10 ~-15 ~-25 ~-10 ~-15 minecraft:end_stone
-fill ~-39 ~-10 ~-13 ~-25 ~-10 ~-12 minecraft:end_stone
-fill ~-38 ~-10 ~-11 ~-25 ~-10 ~-10 minecraft:end_stone
-fill ~-37 ~-10 ~-9 ~-25 ~-10 ~-9 minecraft:end_stone
-fill ~-39 ~-10 ~-8 ~-25 ~-10 ~-8 minecraft:end_stone
-fill ~-40 ~-10 ~-7 ~-25 ~-10 ~-7 minecraft:end_stone
-fill ~-42 ~-10 ~-6 ~-25 ~-10 ~-4 minecraft:end_stone
-fill ~-43 ~-10 ~-3 ~-25 ~-10 ~0 minecraft:end_stone
-fill ~-44 ~-10 ~1 ~-25 ~-10 ~1 minecraft:end_stone
-fill ~-46 ~-10 ~2 ~-25 ~-10 ~2 minecraft:end_stone
-fill ~-43 ~-10 ~3 ~-25 ~-10 ~7 minecraft:end_stone
-fill ~-31 ~-9 ~-24 ~-25 ~-9 ~-24 minecraft:end_stone
-fill ~-32 ~-9 ~-23 ~-25 ~-9 ~-21 minecraft:end_stone
-fill ~-33 ~-9 ~-20 ~-25 ~-9 ~-18 minecraft:end_stone
-fill ~-34 ~-9 ~-17 ~-25 ~-9 ~-16 minecraft:end_stone
-fill ~-35 ~-9 ~-15 ~-25 ~-9 ~-15 minecraft:end_stone
-fill ~-39 ~-9 ~-14 ~-25 ~-9 ~-14 minecraft:end_stone
-fill ~-40 ~-9 ~-13 ~-25 ~-9 ~-13 minecraft:end_stone
-fill ~-39 ~-9 ~-12 ~-25 ~-9 ~-10 minecraft:end_stone
-setblock ~-44 ~-9 ~-10 minecraft:end_stone
-fill ~-40 ~-9 ~-9 ~-25 ~-9 ~-9 minecraft:end_stone
-fill ~-42 ~-9 ~-8 ~-25 ~-9 ~-7 minecraft:end_stone
-fill ~-43 ~-9 ~-6 ~-25 ~-9 ~-1 minecraft:end_stone
-fill ~-44 ~-9 ~0 ~-25 ~-9 ~0 minecraft:end_stone
-fill ~-46 ~-9 ~1 ~-25 ~-8 ~2 minecraft:end_stone
-fill ~-44 ~-9 ~3 ~-25 ~-9 ~7 minecraft:end_stone
-fill ~-33 ~-8 ~-24 ~-25 ~-8 ~-24 minecraft:end_stone
-fill ~-34 ~-8 ~-23 ~-25 ~-8 ~-18 minecraft:end_stone
-fill ~-35 ~-8 ~-17 ~-25 ~-8 ~-17 minecraft:end_stone
-fill ~-36 ~-8 ~-16 ~-25 ~-8 ~-15 minecraft:end_stone
-fill ~-40 ~-8 ~-14 ~-25 ~-8 ~-13 minecraft:end_stone
-fill ~-39 ~-8 ~-12 ~-25 ~-8 ~-12 minecraft:end_stone
-fill ~-40 ~-8 ~-11 ~-25 ~-8 ~-11 minecraft:end_stone
-fill ~-44 ~-8 ~-10 ~-43 ~-8 ~-10 minecraft:end_stone
-fill ~-41 ~-8 ~-10 ~-25 ~-8 ~-10 minecraft:end_stone
-fill ~-44 ~-8 ~-9 ~-25 ~-8 ~-9 minecraft:end_stone
-fill ~-43 ~-8 ~-8 ~-25 ~-8 ~-5 minecraft:end_stone
-fill ~-44 ~-8 ~-4 ~-25 ~-8 ~0 minecraft:end_stone
-fill ~-45 ~-8 ~3 ~-25 ~-8 ~7 minecraft:end_stone
-fill ~-36 ~-7 ~-24 ~-25 ~-7 ~-17 minecraft:end_stone
-fill ~-37 ~-7 ~-16 ~-25 ~-7 ~-16 minecraft:end_stone
-fill ~-38 ~-7 ~-15 ~-25 ~-7 ~-15 minecraft:end_stone
-fill ~-40 ~-7 ~-14 ~-25 ~-7 ~-12 minecraft:end_stone
-fill ~-42 ~-7 ~-11 ~-25 ~-7 ~-11 minecraft:end_stone
-fill ~-44 ~-7 ~-10 ~-25 ~-7 ~-9 minecraft:end_stone
-fill ~-43 ~-7 ~-8 ~-25 ~-7 ~-7 minecraft:end_stone
-fill ~-44 ~-7 ~-6 ~-25 ~-7 ~-2 minecraft:end_stone
-fill ~-45 ~-7 ~-1 ~-25 ~-7 ~0 minecraft:end_stone
-fill ~-46 ~-7 ~1 ~-25 ~-6 ~1 minecraft:end_stone
-fill ~-47 ~-7 ~2 ~-25 ~-6 ~2 minecraft:end_stone
-fill ~-46 ~-7 ~3 ~-25 ~-7 ~7 minecraft:end_stone
-fill ~-38 ~-6 ~-24 ~-25 ~-6 ~-24 minecraft:end_stone
-fill ~-37 ~-6 ~-23 ~-25 ~-6 ~-17 minecraft:end_stone
-fill ~-38 ~-6 ~-16 ~-25 ~-6 ~-16 minecraft:end_stone
-fill ~-39 ~-6 ~-15 ~-25 ~-6 ~-15 minecraft:end_stone
-fill ~-40 ~-6 ~-14 ~-25 ~-6 ~-14 minecraft:end_stone
-fill ~-41 ~-6 ~-13 ~-25 ~-6 ~-13 minecraft:end_stone
-fill ~-42 ~-6 ~-12 ~-25 ~-6 ~-11 minecraft:end_stone
-fill ~-44 ~-6 ~-10 ~-25 ~-6 ~-4 minecraft:end_stone
-fill ~-45 ~-6 ~-3 ~-25 ~-6 ~0 minecraft:end_stone
-fill ~-46 ~-6 ~3 ~-25 ~-6 ~4 minecraft:end_stone
-fill ~-47 ~-6 ~5 ~-25 ~-6 ~6 minecraft:end_stone
-fill ~-46 ~-6 ~7 ~-25 ~-6 ~7 minecraft:end_stone
-fill ~-39 ~-5 ~-24 ~-25 ~-5 ~-23 minecraft:end_stone
-fill ~-38 ~-5 ~-22 ~-25 ~-5 ~-17 minecraft:end_stone
-fill ~-39 ~-5 ~-16 ~-25 ~-5 ~-16 minecraft:end_stone
-fill ~-40 ~-5 ~-15 ~-25 ~-5 ~-15 minecraft:end_stone
-fill ~-41 ~-5 ~-14 ~-25 ~-5 ~-14 minecraft:end_stone
-fill ~-42 ~-5 ~-13 ~-25 ~-5 ~-12 minecraft:end_stone
-fill ~-43 ~-5 ~-11 ~-25 ~-5 ~-11 minecraft:end_stone
-fill ~-44 ~-5 ~-10 ~-25 ~-5 ~-5 minecraft:end_stone
-fill ~-45 ~-5 ~-4 ~-25 ~-5 ~-1 minecraft:end_stone
-fill ~-46 ~-5 ~0 ~-25 ~-5 ~1 minecraft:end_stone
-fill ~-47 ~-5 ~2 ~-25 ~-5 ~5 minecraft:end_stone
-fill ~-48 ~-5 ~6 ~-25 ~-5 ~6 minecraft:end_stone
-fill ~-47 ~-5 ~7 ~-25 ~-4 ~7 minecraft:end_stone
-fill ~-40 ~-4 ~-24 ~-25 ~-4 ~-23 minecraft:end_stone
-fill ~-39 ~-4 ~-22 ~-25 ~-4 ~-20 minecraft:end_stone
-fill ~-38 ~-4 ~-19 ~-25 ~-4 ~-18 minecraft:end_stone
-fill ~-39 ~-4 ~-17 ~-25 ~-4 ~-17 minecraft:end_stone
-fill ~-40 ~-4 ~-16 ~-25 ~-4 ~-16 minecraft:end_stone
-fill ~-41 ~-4 ~-15 ~-25 ~-4 ~-15 minecraft:end_stone
-fill ~-42 ~-4 ~-14 ~-25 ~-4 ~-13 minecraft:end_stone
-fill ~-43 ~-4 ~-12 ~-25 ~-4 ~-12 minecraft:end_stone
-fill ~-44 ~-4 ~-11 ~-25 ~-4 ~-6 minecraft:end_stone
-fill ~-52 ~-4 ~-4 ~-50 ~-2 ~-4 minecraft:quartz_pillar
-fill ~-45 ~-4 ~-5 ~-25 ~-4 ~-2 minecraft:end_stone
-fill ~-52 ~-4 ~-1 ~-51 ~-2 ~-1 minecraft:quartz_pillar
-fill ~-46 ~-4 ~-1 ~-25 ~-4 ~0 minecraft:end_stone
-fill ~-47 ~-4 ~1 ~-25 ~-4 ~4 minecraft:end_stone
-fill ~-48 ~-4 ~5 ~-25 ~-4 ~6 minecraft:end_stone
-fill ~-41 ~-3 ~-24 ~-25 ~-3 ~-24 minecraft:end_stone
-fill ~-40 ~-3 ~-23 ~-25 ~-3 ~-21 minecraft:end_stone
-fill ~-39 ~-3 ~-20 ~-25 ~0 ~-18 minecraft:end_stone
-fill ~-40 ~-3 ~-17 ~-34 ~0 ~-17 minecraft:end_stone
-fill ~-33 ~-3 ~-17 ~-31 ~20 ~-17 minecraft:obsidian
-fill ~-40 ~-3 ~-16 ~-36 ~0 ~-16 minecraft:end_stone
-fill ~-35 ~-3 ~-16 ~-29 ~20 ~-15 minecraft:obsidian
-fill ~-28 ~-3 ~-16 ~-25 ~0 ~-15 minecraft:end_stone
-fill ~-41 ~-3 ~-15 ~-36 ~0 ~-15 minecraft:end_stone
-fill ~-42 ~-3 ~-14 ~-37 ~0 ~-14 minecraft:end_stone
-fill ~-27 ~-3 ~-14 ~-25 ~0 ~-12 minecraft:end_stone
-fill ~-36 ~-3 ~-14 ~-28 ~20 ~-12 minecraft:obsidian
-fill ~-43 ~-3 ~-13 ~-37 ~0 ~-12 minecraft:end_stone
-fill ~-44 ~-3 ~-11 ~-36 ~0 ~-10 minecraft:end_stone
-fill ~-35 ~-3 ~-11 ~-29 ~20 ~-10 minecraft:obsidian
-fill ~-28 ~-3 ~-11 ~-25 ~0 ~-10 minecraft:end_stone
-fill ~-30 ~-3 ~-9 ~-25 ~0 ~-9 minecraft:end_stone
-fill ~-44 ~-3 ~-9 ~-34 ~0 ~-9 minecraft:end_stone
-fill ~-33 ~-3 ~-9 ~-31 ~20 ~-9 minecraft:obsidian
-fill ~-44 ~-3 ~-8 ~-25 ~-3 ~-6 minecraft:end_stone
-fill ~-45 ~-3 ~-5 ~-25 ~-3 ~-3 minecraft:end_stone
-fill ~-46 ~-3 ~-2 ~-25 ~0 ~0 minecraft:end_stone
-fill ~-47 ~-3 ~1 ~-25 ~0 ~3 minecraft:end_stone
-fill ~-48 ~-3 ~4 ~-25 ~0 ~7 minecraft:end_stone
-fill ~-41 ~-2 ~-24 ~-25 ~0 ~-23 minecraft:end_stone
-fill ~-40 ~-2 ~-22 ~-25 ~0 ~-21 minecraft:end_stone
-fill ~-44 ~-2 ~-8 ~-25 ~0 ~-7 minecraft:end_stone
-fill ~-45 ~-2 ~-6 ~-25 ~0 ~-3 minecraft:end_stone
-fill ~-56 ~-1 ~-4 ~-46 ~-1 ~-3 minecraft:quartz_pillar
-fill ~-56 ~-1 ~-2 ~-47 ~-1 ~-1 minecraft:quartz_pillar
-fill ~-55 ~0 ~-5 ~-47 ~0 ~-5 minecraft:quartz_bricks
-fill ~-56 ~0 ~-4 ~-46 ~0 ~-3 minecraft:quartz_bricks
-fill ~-56 ~0 ~-2 ~-47 ~0 ~-1 minecraft:quartz_bricks
-fill ~-55 ~0 ~0 ~-47 ~0 ~0 minecraft:quartz_bricks
-setblock ~-32 ~1 ~-24 minecraft:chest[facing=north]
-fill ~-36 ~1 ~-22 ~-35 ~1 ~-22 minecraft:end_stone
-fill ~-36 ~1 ~-21 ~-33 ~1 ~-21 minecraft:end_stone
-fill ~-36 ~1 ~-20 ~-30 ~1 ~-20 minecraft:end_stone
-fill ~-36 ~1 ~-19 ~-29 ~1 ~-19 minecraft:end_stone
-fill ~-35 ~1 ~-18 ~-28 ~1 ~-18 minecraft:end_stone
-fill ~-35 ~1 ~-17 ~-34 ~1 ~-17 minecraft:end_stone
-fill ~-30 ~1 ~-17 ~-29 ~1 ~-17 minecraft:end_stone
-setblock ~-36 ~1 ~-16 minecraft:end_stone
-fill ~-37 ~1 ~-15 ~-36 ~1 ~-15 minecraft:end_stone
-fill ~-38 ~1 ~-14 ~-37 ~1 ~-12 minecraft:end_stone
-fill ~-37 ~1 ~-11 ~-36 ~1 ~-11 minecraft:end_stone
-setblock ~-36 ~1 ~-10 minecraft:chest[facing=north]
-fill ~-55 ~1 ~-5 ~-47 ~1 ~-5 minecraft:end_stone_brick_wall
-fill ~-55 ~1 ~0 ~-47 ~1 ~0 minecraft:end_stone_brick_wall
-fill ~-34 ~1 ~2 ~-33 ~1 ~2 minecraft:end_stone
-fill ~-35 ~1 ~3 ~-32 ~1 ~3 minecraft:end_stone
-fill ~-37 ~1 ~4 ~-32 ~1 ~4 minecraft:end_stone
-fill ~-40 ~1 ~5 ~-32 ~1 ~5 minecraft:end_stone
-fill ~-41 ~1 ~6 ~-40 ~1 ~6 minecraft:end_stone
-fill ~-38 ~1 ~6 ~-31 ~1 ~6 minecraft:end_stone
-setblock ~-39 ~1 ~6 minecraft:obsidian
-fill ~-46 ~1 ~6 ~-46 ~5 ~6 minecraft:chorus_plant[up=true,down=true]
-fill ~-42 ~1 ~7 ~-31 ~1 ~7 minecraft:end_stone
-fill ~-33 ~2 ~-21 ~-33 ~5 ~-21 minecraft:chorus_plant[up=true,down=true]
-setblock ~-55 ~2 ~-5 minecraft:end_rod
-fill ~-35 ~2 ~4 ~-34 ~2 ~4 minecraft:end_stone
-fill ~-37 ~2 ~5 ~-33 ~2 ~5 minecraft:end_stone
-setblock ~-38 ~2 ~6 minecraft:obsidian
-fill ~-37 ~2 ~6 ~-32 ~2 ~6 minecraft:end_stone
-fill ~-38 ~2 ~7 ~-32 ~2 ~7 minecraft:end_stone
-fill ~-36 ~3 ~6 ~-33 ~3 ~6 minecraft:end_stone
-fill ~-37 ~3 ~7 ~-32 ~3 ~7 minecraft:end_stone
-fill ~-36 ~4 ~7 ~-33 ~4 ~7 minecraft:end_stone
-setblock ~-33 ~5 ~-20 minecraft:chorus_plant[up=true]
-setblock ~-46 ~5 ~7 minecraft:chorus_plant[up=true]
-fill ~-33 ~5 ~7 ~-33 ~8 ~7 minecraft:chorus_plant[up=true,down=true]
-setblock ~-33 ~6 ~-21 minecraft:chorus_flower[age=5]
-fill ~-33 ~6 ~-20 ~-33 ~7 ~-20 minecraft:chorus_plant[up=true,down=true]
-setblock ~-46 ~6 ~6 minecraft:chorus_flower[age=5]
-fill ~-46 ~6 ~7 ~-46 ~7 ~7 minecraft:chorus_plant[up=true,down=true]
-setblock ~-47 ~7 ~7 minecraft:chorus_plant[up=true]
-setblock ~-33 ~8 ~-20 minecraft:chorus_flower[age=5]
-setblock ~-46 ~8 ~7 minecraft:chorus_flower[age=5]
-setblock ~-47 ~8 ~7 minecraft:chorus_plant[up=true,down=true]
-setblock ~-33 ~9 ~7 minecraft:chorus_flower[age=5]
-setblock ~-47 ~9 ~7 minecraft:chorus_flower[age=5]
-setblock ~-32 ~21 ~-13 minecraft:bedrock
+fill ~-80 ~-40 ~-40 ~-41 ~-14 ~-1 minecraft:air
+fill ~-80 ~-13 ~-40 ~-41 ~13 ~-1 minecraft:air
+fill ~-80 ~14 ~-40 ~-41 ~40 ~-1 minecraft:air
+setblock ~-43 ~-20 ~-7 minecraft:end_stone
+fill ~-41 ~-19 ~-14 ~-41 ~-19 ~-13 minecraft:end_stone
+fill ~-43 ~-19 ~-7 ~-42 ~-19 ~-7 minecraft:end_stone
+fill ~-42 ~-18 ~-14 ~-41 ~-18 ~-14 minecraft:end_stone
+setblock ~-41 ~-18 ~-13 minecraft:end_stone
+fill ~-43 ~-18 ~-8 ~-42 ~-18 ~-7 minecraft:end_stone
+fill ~-44 ~-18 ~-6 ~-43 ~-17 ~-6 minecraft:end_stone
+setblock ~-44 ~-18 ~-5 minecraft:end_stone
+fill ~-42 ~-17 ~-14 ~-41 ~-17 ~-13 minecraft:end_stone
+fill ~-43 ~-17 ~-8 ~-41 ~-14 ~-8 minecraft:end_stone
+fill ~-44 ~-17 ~-7 ~-42 ~-17 ~-7 minecraft:end_stone
+fill ~-44 ~-17 ~-5 ~-44 ~-17 ~-4 minecraft:end_stone
+fill ~-43 ~-16 ~-14 ~-41 ~-16 ~-14 minecraft:end_stone
+fill ~-42 ~-16 ~-13 ~-41 ~-16 ~-13 minecraft:end_stone
+fill ~-44 ~-16 ~-7 ~-41 ~-14 ~-7 minecraft:end_stone
+fill ~-44 ~-16 ~-6 ~-43 ~-15 ~-5 minecraft:end_stone
+fill ~-44 ~-16 ~-4 ~-44 ~-15 ~-4 minecraft:end_stone
+fill ~-43 ~-15 ~-14 ~-41 ~-13 ~-13 minecraft:end_stone
+fill ~-41 ~-14 ~-15 ~-41 ~-13 ~-15 minecraft:end_stone
+fill ~-44 ~-14 ~-6 ~-43 ~-14 ~-4 minecraft:end_stone
+fill ~-44 ~-13 ~-8 ~-41 ~-12 ~-7 minecraft:end_stone
+fill ~-44 ~-13 ~-6 ~-42 ~-12 ~-6 minecraft:end_stone
+fill ~-44 ~-13 ~-5 ~-43 ~-13 ~-4 minecraft:end_stone
+setblock ~-44 ~-13 ~-3 minecraft:end_stone
+fill ~-42 ~-12 ~-15 ~-41 ~-10 ~-15 minecraft:end_stone
+fill ~-44 ~-12 ~-14 ~-41 ~-12 ~-14 minecraft:end_stone
+fill ~-44 ~-8 ~-14 ~-41 ~-8 ~-14 minecraft:end_stone
+fill ~-43 ~-12 ~-13 ~-41 ~-12 ~-13 minecraft:end_stone
+fill ~-41 ~-12 ~-12 ~-41 ~-11 ~-12 minecraft:end_stone
+fill ~-45 ~-12 ~-5 ~-43 ~-12 ~-4 minecraft:end_stone
+fill ~-41 ~-12 ~-5 ~-41 ~-12 ~-3 minecraft:end_stone
+fill ~-44 ~-12 ~-3 ~-43 ~-12 ~-3 minecraft:end_stone
+fill ~-42 ~-12 ~-2 ~-41 ~-12 ~-1 minecraft:end_stone
+fill ~-44 ~-11 ~-14 ~-41 ~-10 ~-13 minecraft:end_stone
+fill ~-42 ~-11 ~-11 ~-41 ~-11 ~-10 minecraft:end_stone
+fill ~-43 ~-11 ~-9 ~-41 ~-11 ~-9 minecraft:end_stone
+fill ~-44 ~-11 ~-8 ~-41 ~-11 ~-6 minecraft:end_stone
+fill ~-45 ~-11 ~-5 ~-41 ~-11 ~-4 minecraft:end_stone
+fill ~-44 ~-11 ~-3 ~-41 ~-11 ~-3 minecraft:end_stone
+fill ~-43 ~-11 ~-2 ~-41 ~-11 ~-2 minecraft:end_stone
+fill ~-44 ~-11 ~-1 ~-41 ~-11 ~-1 minecraft:end_stone
+fill ~-43 ~-10 ~-12 ~-41 ~-10 ~-12 minecraft:end_stone
+fill ~-44 ~-10 ~-11 ~-41 ~-10 ~-6 minecraft:end_stone
+fill ~-45 ~-10 ~-5 ~-41 ~-10 ~-1 minecraft:end_stone
+fill ~-41 ~-9 ~-17 ~-41 ~-9 ~-16 minecraft:end_stone
+fill ~-43 ~-9 ~-15 ~-41 ~-8 ~-15 minecraft:end_stone
+fill ~-44 ~-9 ~-14 ~-41 ~-9 ~-12 minecraft:end_stone
+fill ~-45 ~-9 ~-11 ~-41 ~-9 ~-10 minecraft:end_stone
+fill ~-46 ~-9 ~-9 ~-41 ~-9 ~-2 minecraft:end_stone
+fill ~-45 ~-9 ~-1 ~-41 ~-9 ~-1 minecraft:end_stone
+setblock ~-41 ~-8 ~-17 minecraft:end_stone
+fill ~-42 ~-8 ~-16 ~-41 ~-8 ~-16 minecraft:end_stone
+fill ~-45 ~-8 ~-13 ~-41 ~-8 ~-13 minecraft:end_stone
+fill ~-46 ~-8 ~-12 ~-41 ~-8 ~-10 minecraft:end_stone
+fill ~-47 ~-8 ~-9 ~-41 ~-8 ~-4 minecraft:end_stone
+fill ~-46 ~-8 ~-3 ~-41 ~-8 ~-1 minecraft:end_stone
+setblock ~-41 ~-7 ~-18 minecraft:end_stone
+fill ~-42 ~-7 ~-17 ~-41 ~-6 ~-17 minecraft:end_stone
+fill ~-43 ~-7 ~-16 ~-41 ~-7 ~-16 minecraft:end_stone
+fill ~-44 ~-7 ~-15 ~-41 ~-7 ~-15 minecraft:end_stone
+fill ~-45 ~-7 ~-14 ~-41 ~-7 ~-14 minecraft:end_stone
+fill ~-46 ~-7 ~-13 ~-41 ~-7 ~-13 minecraft:end_stone
+fill ~-47 ~-7 ~-12 ~-41 ~-7 ~-10 minecraft:end_stone
+fill ~-48 ~-7 ~-9 ~-41 ~-7 ~-5 minecraft:end_stone
+fill ~-47 ~-7 ~-4 ~-41 ~-7 ~-1 minecraft:end_stone
+fill ~-41 ~-6 ~-19 ~-41 ~-5 ~-18 minecraft:end_stone
+fill ~-44 ~-6 ~-16 ~-41 ~-6 ~-16 minecraft:end_stone
+fill ~-45 ~-6 ~-15 ~-41 ~-6 ~-15 minecraft:end_stone
+fill ~-46 ~-6 ~-14 ~-41 ~-6 ~-14 minecraft:end_stone
+fill ~-47 ~-6 ~-13 ~-41 ~-6 ~-12 minecraft:end_stone
+fill ~-48 ~-6 ~-11 ~-41 ~-6 ~-8 minecraft:end_stone
+fill ~-49 ~-6 ~-7 ~-41 ~-6 ~-4 minecraft:end_stone
+fill ~-48 ~-6 ~-3 ~-41 ~-6 ~-3 minecraft:end_stone
+fill ~-47 ~-6 ~-2 ~-41 ~-6 ~-1 minecraft:end_stone
+fill ~-43 ~-5 ~-17 ~-41 ~-5 ~-17 minecraft:end_stone
+fill ~-45 ~-5 ~-16 ~-41 ~-5 ~-16 minecraft:end_stone
+fill ~-46 ~-5 ~-15 ~-41 ~-5 ~-15 minecraft:end_stone
+fill ~-47 ~-5 ~-14 ~-41 ~-5 ~-14 minecraft:end_stone
+fill ~-48 ~-5 ~-13 ~-41 ~-5 ~-11 minecraft:end_stone
+fill ~-49 ~-5 ~-10 ~-41 ~-5 ~-4 minecraft:end_stone
+fill ~-48 ~-5 ~-3 ~-41 ~-2 ~-2 minecraft:end_stone
+fill ~-47 ~-5 ~-1 ~-41 ~-5 ~-1 minecraft:end_stone
+fill ~-41 ~-4 ~-19 ~-41 ~-3 ~-19 minecraft:end_stone
+fill ~-42 ~-4 ~-18 ~-41 ~0 ~-18 minecraft:end_stone
+fill ~-44 ~-4 ~-17 ~-41 ~-3 ~-17 minecraft:end_stone
+fill ~-46 ~-4 ~-16 ~-41 ~0 ~-16 minecraft:end_stone
+fill ~-47 ~-4 ~-15 ~-41 ~0 ~-15 minecraft:end_stone
+fill ~-48 ~-4 ~-14 ~-41 ~-4 ~-13 minecraft:end_stone
+fill ~-49 ~-4 ~-12 ~-41 ~-4 ~-7 minecraft:end_stone
+fill ~-75 ~-4 ~-6 ~-73 ~-2 ~-6 minecraft:quartz_pillar
+fill ~-65 ~-4 ~-6 ~-64 ~-2 ~-6 minecraft:quartz_pillar
+fill ~-50 ~-4 ~-6 ~-41 ~-4 ~-6 minecraft:end_stone
+fill ~-64 ~-4 ~-5 ~-63 ~-2 ~-5 minecraft:quartz_pillar
+fill ~-49 ~-4 ~-5 ~-41 ~-2 ~-5 minecraft:end_stone
+fill ~-55 ~-4 ~-5 ~-53 ~-2 ~-5 minecraft:quartz_pillar
+fill ~-43 ~-4 ~-4 ~-41 ~-2 ~-4 minecraft:end_stone
+fill ~-45 ~-4 ~-4 ~-44 ~-2 ~-4 minecraft:quartz_pillar
+fill ~-49 ~-4 ~-4 ~-46 ~-2 ~-4 minecraft:end_stone
+fill ~-65 ~-4 ~-3 ~-64 ~-2 ~-3 minecraft:quartz_pillar
+fill ~-75 ~-4 ~-3 ~-74 ~-2 ~-3 minecraft:quartz_pillar
+fill ~-55 ~-4 ~-2 ~-54 ~-2 ~-2 minecraft:quartz_pillar
+fill ~-64 ~-4 ~-2 ~-64 ~-2 ~-2 minecraft:quartz_pillar
+fill ~-43 ~-4 ~-1 ~-41 ~-2 ~-1 minecraft:end_stone
+fill ~-45 ~-4 ~-1 ~-44 ~-2 ~-1 minecraft:quartz_pillar
+fill ~-48 ~-4 ~-1 ~-46 ~-2 ~-1 minecraft:end_stone
+fill ~-48 ~-3 ~-14 ~-41 ~0 ~-14 minecraft:end_stone
+fill ~-49 ~-3 ~-13 ~-41 ~-3 ~-10 minecraft:end_stone
+fill ~-50 ~-3 ~-9 ~-41 ~-3 ~-6 minecraft:end_stone
+fill ~-41 ~-2 ~-20 ~-41 ~0 ~-19 minecraft:end_stone
+fill ~-45 ~-2 ~-17 ~-41 ~0 ~-17 minecraft:end_stone
+fill ~-49 ~-2 ~-13 ~-41 ~0 ~-11 minecraft:end_stone
+fill ~-50 ~-2 ~-10 ~-41 ~0 ~-6 minecraft:end_stone
+setblock ~-80 ~-1 ~-7 minecraft:quartz_pillar
+fill ~-80 ~-1 ~-6 ~-64 ~-1 ~-6 minecraft:quartz_pillar
+fill ~-80 ~-1 ~-5 ~-50 ~-1 ~-4 minecraft:quartz_pillar
+fill ~-49 ~-1 ~-5 ~-41 ~0 ~-4 minecraft:end_stone
+fill ~-80 ~-1 ~-3 ~-49 ~-1 ~-3 minecraft:quartz_pillar
+fill ~-64 ~-1 ~-2 ~-49 ~-1 ~-2 minecraft:quartz_pillar
+fill ~-48 ~-1 ~-3 ~-41 ~0 ~-1 minecraft:end_stone
+fill ~-44 ~0 ~-40 ~-41 ~0 ~-40 minecraft:purpur_block
+fill ~-43 ~0 ~-39 ~-41 ~0 ~-39 minecraft:purpur_block
+fill ~-42 ~0 ~-38 ~-41 ~0 ~-38 minecraft:purpur_block
+setblock ~-41 ~0 ~-37 minecraft:purpur_block
+setblock ~-80 ~0 ~-8 minecraft:quartz_bricks
+fill ~-80 ~0 ~-7 ~-64 ~0 ~-7 minecraft:quartz_bricks
+fill ~-80 ~0 ~-6 ~-51 ~0 ~-6 minecraft:quartz_bricks
+fill ~-80 ~0 ~-5 ~-50 ~0 ~-4 minecraft:quartz_bricks
+fill ~-80 ~0 ~-3 ~-49 ~0 ~-2 minecraft:quartz_bricks
+fill ~-64 ~0 ~-1 ~-49 ~0 ~-1 minecraft:quartz_bricks
+fill ~-44 ~1 ~-40 ~-43 ~1 ~-40 minecraft:white_stained_glass_pane
+fill ~-43 ~1 ~-39 ~-42 ~1 ~-39 minecraft:white_stained_glass_pane
+fill ~-42 ~1 ~-38 ~-41 ~1 ~-38 minecraft:white_stained_glass_pane
+setblock ~-41 ~1 ~-37 minecraft:white_stained_glass_pane
+fill ~-43 ~1 ~-17 ~-43 ~4 ~-17 minecraft:chorus_plant[up=true,down=true]
+setblock ~-80 ~1 ~-8 minecraft:end_stone_brick_wall
+fill ~-79 ~1 ~-7 ~-64 ~1 ~-7 minecraft:end_stone_brick_wall
+fill ~-63 ~1 ~-6 ~-51 ~1 ~-6 minecraft:end_stone_brick_wall
+setblock ~-80 ~1 ~-3 minecraft:end_stone_brick_wall
+fill ~-80 ~1 ~-2 ~-64 ~1 ~-2 minecraft:end_stone_brick_wall
+fill ~-64 ~1 ~-1 ~-49 ~1 ~-1 minecraft:end_stone_brick_wall
+fill ~-48 ~1 ~-1 ~-48 ~6 ~-1 minecraft:chorus_plant[up=true,down=true]
+fill ~-48 ~8 ~-1 ~-48 ~10 ~-1 minecraft:chorus_plant[up=true,down=true]
+fill ~-65 ~2 ~-7 ~-64 ~2 ~-7 minecraft:end_rod
+fill ~-77 ~2 ~-7 ~-76 ~2 ~-7 minecraft:end_rod
+fill ~-53 ~2 ~-6 ~-52 ~2 ~-6 minecraft:end_rod
+setblock ~-65 ~2 ~-2 minecraft:end_rod
+setblock ~-77 ~2 ~-2 minecraft:end_rod
+setblock ~-53 ~2 ~-1 minecraft:end_rod
+setblock ~-44 ~4 ~-17 minecraft:chorus_plant[up=true]
+setblock ~-43 ~5 ~-17 minecraft:chorus_flower[age=5]
+fill ~-44 ~5 ~-17 ~-44 ~6 ~-17 minecraft:chorus_plant[up=true,down=true]
+setblock ~-45 ~6 ~-17 minecraft:chorus_plant[up=true]
+setblock ~-47 ~6 ~-1 minecraft:chorus_plant[up=true]
+setblock ~-45 ~7 ~-17 minecraft:chorus_plant[up=true,down=true]
+setblock ~-44 ~7 ~-17 minecraft:chorus_flower[age=5]
+setblock ~-47 ~7 ~-2 minecraft:chorus_plant[up=true]
+setblock ~-48 ~7 ~-1 minecraft:chorus_flower[age=5]
+setblock ~-48 ~11 ~-1 minecraft:chorus_flower[age=5]
+setblock ~-47 ~7 ~-1 minecraft:chorus_plant[up=true,down=true]
+setblock ~-45 ~8 ~-17 minecraft:chorus_flower[age=5]
+fill ~-47 ~8 ~-2 ~-47 ~9 ~-2 minecraft:chorus_plant[up=true,down=true]
+setblock ~-47 ~8 ~-1 minecraft:chorus_flower[age=5]
+setblock ~-47 ~10 ~-2 minecraft:chorus_flower[age=5]

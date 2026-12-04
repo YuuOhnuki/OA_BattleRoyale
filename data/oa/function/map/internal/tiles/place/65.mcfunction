@@ -1,1163 +1,928 @@
+# 生成: scripts/build_map_br.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~8 ~-20 ~40 ~39 ~0 ~71 minecraft:air
-fill ~8 ~-20 ~40 ~39 ~-20 ~71 minecraft:bedrock
-fill ~8 ~-19 ~40 ~39 ~-19 ~68 minecraft:stone
-fill ~8 ~-19 ~69 ~26 ~-19 ~69 minecraft:stone
-fill ~27 ~-19 ~69 ~29 ~-19 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-19 ~69 ~39 ~-19 ~69 minecraft:stone
-fill ~8 ~-19 ~70 ~25 ~-19 ~70 minecraft:stone
-fill ~26 ~-19 ~70 ~30 ~-19 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-19 ~70 ~39 ~-19 ~70 minecraft:stone
-fill ~8 ~-19 ~71 ~24 ~-19 ~71 minecraft:stone
-fill ~25 ~-19 ~71 ~31 ~-19 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-19 ~71 ~39 ~-19 ~71 minecraft:stone
-fill ~8 ~-18 ~40 ~39 ~-18 ~68 minecraft:stone
-fill ~8 ~-18 ~69 ~26 ~-18 ~69 minecraft:stone
-fill ~27 ~-18 ~69 ~29 ~-18 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-18 ~69 ~39 ~-18 ~69 minecraft:stone
-fill ~8 ~-18 ~70 ~25 ~-18 ~70 minecraft:stone
-fill ~26 ~-18 ~70 ~30 ~-18 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-18 ~70 ~39 ~-18 ~70 minecraft:stone
-fill ~8 ~-18 ~71 ~24 ~-18 ~71 minecraft:stone
-fill ~25 ~-18 ~71 ~31 ~-18 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-18 ~71 ~39 ~-18 ~71 minecraft:stone
-fill ~8 ~-17 ~40 ~39 ~-17 ~68 minecraft:stone
-fill ~8 ~-17 ~69 ~26 ~-17 ~69 minecraft:stone
-fill ~27 ~-17 ~69 ~29 ~-17 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-17 ~69 ~39 ~-17 ~69 minecraft:stone
-fill ~8 ~-17 ~70 ~25 ~-17 ~70 minecraft:stone
-fill ~26 ~-17 ~70 ~30 ~-17 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-17 ~70 ~39 ~-17 ~70 minecraft:stone
-fill ~8 ~-17 ~71 ~24 ~-17 ~71 minecraft:stone
-fill ~25 ~-17 ~71 ~31 ~-17 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-17 ~71 ~39 ~-17 ~71 minecraft:stone
-fill ~8 ~-16 ~40 ~39 ~-16 ~68 minecraft:stone
-fill ~8 ~-16 ~69 ~26 ~-16 ~69 minecraft:stone
-fill ~27 ~-16 ~69 ~29 ~-16 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-16 ~69 ~39 ~-16 ~69 minecraft:stone
-fill ~8 ~-16 ~70 ~25 ~-16 ~70 minecraft:stone
-fill ~26 ~-16 ~70 ~30 ~-16 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-16 ~70 ~39 ~-16 ~70 minecraft:stone
-fill ~8 ~-16 ~71 ~24 ~-16 ~71 minecraft:stone
-fill ~25 ~-16 ~71 ~31 ~-16 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-16 ~71 ~39 ~-16 ~71 minecraft:stone
-fill ~8 ~-15 ~40 ~39 ~-15 ~66 minecraft:stone
-fill ~8 ~-15 ~67 ~28 ~-15 ~67 minecraft:stone
-fill ~29 ~-15 ~67 ~34 ~-15 ~67 minecraft:dirt
-fill ~35 ~-15 ~67 ~39 ~-15 ~67 minecraft:stone
-fill ~8 ~-15 ~68 ~26 ~-15 ~68 minecraft:stone
-fill ~27 ~-15 ~68 ~36 ~-15 ~68 minecraft:dirt
-fill ~37 ~-15 ~68 ~39 ~-15 ~68 minecraft:stone
-fill ~8 ~-15 ~69 ~24 ~-15 ~69 minecraft:stone
-fill ~25 ~-15 ~69 ~26 ~-15 ~69 minecraft:dirt
-fill ~27 ~-15 ~69 ~29 ~-15 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-15 ~69 ~38 ~-15 ~69 minecraft:dirt
-fill ~39 ~-15 ~69 ~39 ~-15 ~69 minecraft:stone
-fill ~8 ~-15 ~70 ~23 ~-15 ~70 minecraft:stone
-fill ~24 ~-15 ~70 ~25 ~-15 ~70 minecraft:dirt
-fill ~26 ~-15 ~70 ~30 ~-15 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-15 ~70 ~39 ~-15 ~70 minecraft:dirt
-fill ~8 ~-15 ~71 ~22 ~-15 ~71 minecraft:stone
-fill ~23 ~-15 ~71 ~24 ~-15 ~71 minecraft:dirt
-fill ~25 ~-15 ~71 ~31 ~-15 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-15 ~71 ~39 ~-15 ~71 minecraft:dirt
-fill ~8 ~-14 ~40 ~14 ~-14 ~40 minecraft:stone
-fill ~15 ~-14 ~40 ~39 ~-14 ~40 minecraft:dirt
-fill ~8 ~-14 ~41 ~11 ~-14 ~41 minecraft:stone
-fill ~12 ~-14 ~41 ~39 ~-14 ~41 minecraft:dirt
-fill ~8 ~-14 ~42 ~39 ~-14 ~68 minecraft:dirt
-fill ~8 ~-14 ~69 ~26 ~-14 ~69 minecraft:dirt
-fill ~27 ~-14 ~69 ~29 ~-14 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-14 ~69 ~39 ~-14 ~69 minecraft:dirt
-fill ~8 ~-14 ~70 ~25 ~-14 ~70 minecraft:dirt
-fill ~26 ~-14 ~70 ~30 ~-14 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-14 ~70 ~39 ~-14 ~70 minecraft:dirt
-fill ~8 ~-14 ~71 ~24 ~-14 ~71 minecraft:dirt
-fill ~25 ~-14 ~71 ~31 ~-14 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-14 ~71 ~39 ~-14 ~71 minecraft:dirt
-fill ~8 ~-13 ~40 ~39 ~-13 ~66 minecraft:dirt
-fill ~8 ~-13 ~67 ~28 ~-13 ~67 minecraft:dirt
-fill ~29 ~-13 ~67 ~34 ~-13 ~67 minecraft:grass_block
-fill ~35 ~-13 ~67 ~39 ~-13 ~67 minecraft:dirt
-fill ~8 ~-13 ~68 ~26 ~-13 ~68 minecraft:dirt
-fill ~27 ~-13 ~68 ~36 ~-13 ~68 minecraft:grass_block
-fill ~37 ~-13 ~68 ~39 ~-13 ~68 minecraft:dirt
-fill ~8 ~-13 ~69 ~24 ~-13 ~69 minecraft:dirt
-fill ~25 ~-13 ~69 ~26 ~-13 ~69 minecraft:grass_block
-fill ~27 ~-13 ~69 ~29 ~-13 ~69 minecraft:deepslate[axis=y]
-fill ~30 ~-13 ~69 ~38 ~-13 ~69 minecraft:grass_block
-fill ~39 ~-13 ~69 ~39 ~-13 ~69 minecraft:dirt
-fill ~8 ~-13 ~70 ~23 ~-13 ~70 minecraft:dirt
-fill ~24 ~-13 ~70 ~25 ~-13 ~70 minecraft:grass_block
-fill ~26 ~-13 ~70 ~30 ~-13 ~70 minecraft:deepslate[axis=y]
-fill ~31 ~-13 ~70 ~39 ~-13 ~70 minecraft:grass_block
-fill ~8 ~-13 ~71 ~22 ~-13 ~71 minecraft:dirt
-fill ~23 ~-13 ~71 ~24 ~-13 ~71 minecraft:grass_block
-fill ~25 ~-13 ~71 ~31 ~-13 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-13 ~71 ~39 ~-13 ~71 minecraft:grass_block
-fill ~8 ~-12 ~40 ~14 ~-12 ~40 minecraft:dirt
-fill ~15 ~-12 ~40 ~39 ~-12 ~40 minecraft:grass_block
-fill ~8 ~-12 ~41 ~11 ~-12 ~41 minecraft:dirt
-fill ~12 ~-12 ~41 ~39 ~-12 ~41 minecraft:grass_block
-fill ~8 ~-12 ~42 ~39 ~-12 ~66 minecraft:grass_block
-fill ~8 ~-12 ~67 ~28 ~-12 ~67 minecraft:grass_block
-fill ~35 ~-12 ~67 ~39 ~-12 ~67 minecraft:grass_block
-fill ~8 ~-12 ~68 ~26 ~-12 ~68 minecraft:grass_block
-fill ~37 ~-12 ~68 ~39 ~-12 ~68 minecraft:grass_block
-fill ~8 ~-12 ~69 ~24 ~-12 ~69 minecraft:grass_block
-fill ~39 ~-12 ~69 ~39 ~-12 ~69 minecraft:grass_block
-fill ~8 ~-12 ~70 ~23 ~-12 ~70 minecraft:grass_block
-fill ~28 ~-12 ~70 ~28 ~-12 ~70 minecraft:deepslate[axis=y]
-fill ~8 ~-12 ~71 ~22 ~-12 ~71 minecraft:grass_block
-fill ~27 ~-12 ~71 ~29 ~-12 ~71 minecraft:deepslate[axis=y]
-fill ~8 ~-11 ~40 ~14 ~-11 ~40 minecraft:grass_block
-fill ~32 ~-11 ~40 ~38 ~-11 ~40 minecraft:mossy_stone_bricks
-fill ~8 ~-11 ~41 ~11 ~-11 ~41 minecraft:grass_block
-fill ~13 ~-11 ~42 ~13 ~-11 ~42 minecraft:azure_bluet
-fill ~21 ~-11 ~42 ~21 ~-11 ~42 minecraft:dandelion
-fill ~24 ~-11 ~42 ~24 ~-11 ~42 minecraft:dandelion
-fill ~17 ~-11 ~43 ~17 ~-11 ~43 minecraft:mossy_stone_bricks
-fill ~18 ~-11 ~43 ~18 ~-11 ~43 minecraft:cobblestone
-fill ~19 ~-11 ~43 ~20 ~-11 ~43 minecraft:mossy_stone_bricks
-fill ~21 ~-11 ~43 ~21 ~-11 ~43 minecraft:cobblestone
-fill ~22 ~-11 ~43 ~23 ~-11 ~43 minecraft:mossy_stone_bricks
-fill ~17 ~-11 ~44 ~17 ~-11 ~44 minecraft:cobblestone
-fill ~18 ~-11 ~44 ~19 ~-11 ~44 minecraft:mossy_stone_bricks
-fill ~20 ~-11 ~44 ~20 ~-11 ~44 minecraft:cobblestone
-fill ~21 ~-11 ~44 ~22 ~-11 ~44 minecraft:mossy_stone_bricks
-fill ~23 ~-11 ~44 ~23 ~-11 ~44 minecraft:cobblestone
-fill ~13 ~-11 ~45 ~13 ~-11 ~45 minecraft:poppy
-fill ~17 ~-11 ~45 ~18 ~-11 ~45 minecraft:mossy_stone_bricks
-fill ~19 ~-11 ~45 ~19 ~-11 ~45 minecraft:cobblestone
-fill ~20 ~-11 ~45 ~21 ~-11 ~45 minecraft:mossy_stone_bricks
-fill ~22 ~-11 ~45 ~22 ~-11 ~45 minecraft:cobblestone
-fill ~23 ~-11 ~45 ~23 ~-11 ~45 minecraft:mossy_stone_bricks
-fill ~10 ~-11 ~46 ~10 ~-11 ~46 minecraft:dandelion
-fill ~27 ~-11 ~48 ~27 ~-11 ~48 minecraft:andesite
-fill ~28 ~-11 ~48 ~28 ~-11 ~48 minecraft:gravel
-fill ~28 ~-11 ~49 ~28 ~-11 ~49 minecraft:cobblestone
-fill ~29 ~-11 ~49 ~29 ~-11 ~49 minecraft:andesite
-fill ~30 ~-11 ~49 ~30 ~-11 ~49 minecraft:gravel
-fill ~31 ~-11 ~49 ~31 ~-11 ~49 minecraft:cobblestone
-fill ~22 ~-11 ~50 ~22 ~-11 ~50 minecraft:dandelion
-fill ~37 ~-11 ~50 ~37 ~-11 ~50 minecraft:poppy
-fill ~14 ~-11 ~51 ~14 ~-11 ~52 minecraft:poppy
-fill ~9 ~-11 ~54 ~15 ~-11 ~54 minecraft:mossy_stone_bricks
-fill ~12 ~-11 ~56 ~12 ~-11 ~56 minecraft:dandelion
-fill ~18 ~-11 ~57 ~18 ~-11 ~57 minecraft:azure_bluet
-fill ~34 ~-11 ~57 ~34 ~-11 ~57 minecraft:dandelion
-fill ~39 ~-11 ~58 ~39 ~-11 ~58 minecraft:azure_bluet
-fill ~20 ~-11 ~59 ~20 ~-11 ~60 minecraft:poppy
-fill ~26 ~-11 ~62 ~26 ~-11 ~62 minecraft:poppy
-fill ~29 ~-11 ~64 ~29 ~-11 ~64 minecraft:azure_bluet
-fill ~27 ~-11 ~71 ~29 ~-11 ~71 minecraft:deepslate[axis=y]
-fill ~32 ~-10 ~40 ~38 ~-10 ~40 minecraft:mossy_stone_bricks
-fill ~17 ~-10 ~43 ~17 ~-10 ~43 minecraft:mossy_stone_bricks
-fill ~18 ~-10 ~43 ~18 ~-10 ~43 minecraft:cobblestone
-fill ~19 ~-10 ~43 ~20 ~-10 ~43 minecraft:mossy_stone_bricks
-fill ~21 ~-10 ~43 ~21 ~-10 ~43 minecraft:cobblestone
-fill ~22 ~-10 ~43 ~23 ~-10 ~43 minecraft:mossy_stone_bricks
-fill ~17 ~-10 ~44 ~17 ~-10 ~44 minecraft:cobblestone
-fill ~18 ~-10 ~44 ~19 ~-10 ~44 minecraft:mossy_stone_bricks
-fill ~20 ~-10 ~44 ~20 ~-10 ~44 minecraft:cobblestone
-fill ~21 ~-10 ~44 ~22 ~-10 ~44 minecraft:mossy_stone_bricks
-fill ~23 ~-10 ~44 ~23 ~-10 ~44 minecraft:cobblestone
-fill ~17 ~-10 ~45 ~18 ~-10 ~45 minecraft:mossy_stone_bricks
-fill ~19 ~-10 ~45 ~19 ~-10 ~45 minecraft:cobblestone
-fill ~20 ~-10 ~45 ~21 ~-10 ~45 minecraft:mossy_stone_bricks
-fill ~22 ~-10 ~45 ~22 ~-10 ~45 minecraft:cobblestone
-fill ~23 ~-10 ~45 ~23 ~-10 ~45 minecraft:mossy_stone_bricks
-fill ~28 ~-10 ~48 ~28 ~-10 ~48 minecraft:cobblestone
-fill ~28 ~-10 ~49 ~28 ~-10 ~49 minecraft:andesite
-fill ~9 ~-10 ~54 ~15 ~-10 ~54 minecraft:mossy_stone_bricks
-fill ~32 ~-9 ~40 ~38 ~-9 ~40 minecraft:mossy_stone_bricks
-fill ~9 ~-9 ~54 ~15 ~-9 ~54 minecraft:mossy_stone_bricks
-# 1.9.97 map update patches
-fill ~34 ~-12 ~71 ~34 ~-12 ~71 minecraft:fern
-fill ~8 ~-11 ~46 ~8 ~-11 ~46 minecraft:fern
-fill ~8 ~-11 ~49 ~8 ~-11 ~49 minecraft:fern
-fill ~11 ~-11 ~46 ~11 ~-11 ~46 minecraft:fern
-fill ~11 ~-11 ~48 ~11 ~-11 ~48 minecraft:fern
-fill ~12 ~-11 ~62 ~12 ~-11 ~62 minecraft:fern
-fill ~13 ~-11 ~43 ~13 ~-11 ~44 minecraft:fern
-fill ~27 ~-11 ~66 ~27 ~-11 ~66 minecraft:fern
-fill ~28 ~-11 ~60 ~28 ~-11 ~62 minecraft:fern
-fill ~29 ~-11 ~63 ~29 ~-11 ~63 minecraft:fern
-fill ~9 ~-11 ~58 ~9 ~-11 ~58 minecraft:short_grass
-fill ~10 ~-11 ~43 ~10 ~-11 ~43 minecraft:short_grass
-fill ~11 ~-11 ~66 ~11 ~-11 ~66 minecraft:short_grass
-fill ~12 ~-11 ~57 ~12 ~-11 ~57 minecraft:short_grass
-fill ~13 ~-11 ~59 ~13 ~-11 ~59 minecraft:short_grass
-fill ~14 ~-11 ~60 ~14 ~-11 ~60 minecraft:short_grass
-fill ~14 ~-11 ~65 ~14 ~-11 ~65 minecraft:short_grass
-fill ~15 ~-11 ~44 ~15 ~-11 ~44 minecraft:short_grass
-fill ~15 ~-11 ~51 ~15 ~-11 ~51 minecraft:short_grass
-fill ~17 ~-11 ~62 ~17 ~-11 ~62 minecraft:short_grass
-fill ~18 ~-11 ~41 ~18 ~-11 ~41 minecraft:short_grass
-fill ~18 ~-11 ~48 ~18 ~-11 ~48 minecraft:short_grass
-fill ~20 ~-11 ~63 ~20 ~-11 ~63 minecraft:short_grass
-fill ~20 ~-11 ~65 ~20 ~-11 ~65 minecraft:short_grass
-fill ~22 ~-11 ~52 ~22 ~-11 ~52 minecraft:short_grass
-fill ~22 ~-11 ~68 ~22 ~-11 ~68 minecraft:short_grass
-fill ~23 ~-11 ~60 ~23 ~-11 ~60 minecraft:short_grass
-fill ~24 ~-11 ~64 ~24 ~-11 ~64 minecraft:short_grass
-fill ~25 ~-11 ~67 ~25 ~-11 ~67 minecraft:short_grass
-fill ~27 ~-11 ~51 ~27 ~-11 ~51 minecraft:short_grass
-fill ~29 ~-11 ~66 ~30 ~-11 ~66 minecraft:short_grass
-fill ~30 ~-11 ~63 ~30 ~-11 ~63 minecraft:short_grass
-fill ~30 ~-11 ~52 ~31 ~-11 ~52 minecraft:short_grass
-fill ~32 ~-11 ~43 ~32 ~-11 ~43 minecraft:short_grass
-fill ~32 ~-11 ~63 ~32 ~-11 ~63 minecraft:short_grass
-fill ~33 ~-11 ~55 ~33 ~-11 ~55 minecraft:short_grass
-fill ~35 ~-11 ~42 ~35 ~-11 ~42 minecraft:short_grass
-fill ~37 ~-11 ~44 ~37 ~-11 ~44 minecraft:short_grass
-fill ~37 ~-11 ~57 ~37 ~-11 ~57 minecraft:short_grass
-fill ~37 ~-11 ~62 ~37 ~-11 ~62 minecraft:short_grass
-fill ~37 ~-11 ~64 ~37 ~-11 ~64 minecraft:short_grass
-fill ~38 ~-11 ~43 ~38 ~-11 ~43 minecraft:short_grass
-fill ~11 ~-11 ~58 ~11 ~-11 ~58 minecraft:tall_grass[half=lower]
-fill ~23 ~-11 ~58 ~23 ~-11 ~58 minecraft:tall_grass[half=lower]
-fill ~25 ~-11 ~55 ~25 ~-11 ~55 minecraft:tall_grass[half=lower]
-fill ~26 ~-11 ~51 ~26 ~-11 ~51 minecraft:tall_grass[half=lower]
-fill ~28 ~-11 ~54 ~28 ~-11 ~54 minecraft:tall_grass[half=lower]
-fill ~38 ~-11 ~57 ~38 ~-11 ~57 minecraft:tall_grass[half=lower]
-fill ~11 ~-10 ~58 ~11 ~-10 ~58 minecraft:tall_grass[half=upper]
-fill ~23 ~-10 ~58 ~23 ~-10 ~58 minecraft:tall_grass[half=upper]
-fill ~25 ~-10 ~55 ~25 ~-10 ~55 minecraft:tall_grass[half=upper]
-fill ~26 ~-10 ~51 ~26 ~-10 ~51 minecraft:tall_grass[half=upper]
-fill ~28 ~-10 ~54 ~28 ~-10 ~54 minecraft:tall_grass[half=upper]
-fill ~38 ~-10 ~57 ~38 ~-10 ~57 minecraft:tall_grass[half=upper]
-# 1.9.99 map update patches
-fill ~11 ~-12 ~63 ~17 ~-12 ~69 minecraft:stone_bricks
-fill ~31 ~-12 ~53 ~37 ~-12 ~59 minecraft:stone_bricks
-fill ~14 ~-11 ~65 ~14 ~-11 ~65 minecraft:air
-fill ~33 ~-11 ~55 ~33 ~-11 ~55 minecraft:air
-fill ~34 ~-11 ~57 ~34 ~-11 ~57 minecraft:air
-fill ~11 ~-11 ~64 ~11 ~-11 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-11 ~63 ~13 ~-11 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-11 ~69 ~16 ~-11 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-11 ~67 ~17 ~-11 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-11 ~54 ~31 ~-11 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-11 ~53 ~33 ~-11 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-11 ~59 ~36 ~-11 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-11 ~57 ~37 ~-11 ~57 minecraft:cracked_stone_bricks
-fill ~14 ~-11 ~68 ~14 ~-11 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-11 ~58 ~34 ~-11 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~14 ~-11 ~66 ~14 ~-11 ~66 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~34 ~-11 ~56 ~34 ~-11 ~56 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~11 ~-11 ~67 ~11 ~-11 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-11 ~69 ~13 ~-11 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-11 ~63 ~17 ~-11 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-11 ~66 ~17 ~-11 ~66 minecraft:mossy_stone_bricks
-fill ~31 ~-11 ~57 ~31 ~-11 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-11 ~59 ~33 ~-11 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-11 ~53 ~37 ~-11 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-11 ~56 ~37 ~-11 ~56 minecraft:mossy_stone_bricks
-fill ~11 ~-11 ~65 ~11 ~-11 ~66 minecraft:stone_bricks
-fill ~11 ~-11 ~68 ~11 ~-11 ~68 minecraft:stone_bricks
-fill ~11 ~-11 ~63 ~12 ~-11 ~63 minecraft:stone_bricks
-fill ~11 ~-11 ~69 ~12 ~-11 ~69 minecraft:stone_bricks
-fill ~14 ~-11 ~69 ~15 ~-11 ~69 minecraft:stone_bricks
-fill ~15 ~-11 ~63 ~16 ~-11 ~63 minecraft:stone_bricks
-fill ~17 ~-11 ~64 ~17 ~-11 ~65 minecraft:stone_bricks
-fill ~17 ~-11 ~68 ~17 ~-11 ~69 minecraft:stone_bricks
-fill ~31 ~-11 ~55 ~31 ~-11 ~56 minecraft:stone_bricks
-fill ~31 ~-11 ~58 ~31 ~-11 ~58 minecraft:stone_bricks
-fill ~31 ~-11 ~53 ~32 ~-11 ~53 minecraft:stone_bricks
-fill ~31 ~-11 ~59 ~32 ~-11 ~59 minecraft:stone_bricks
-fill ~34 ~-11 ~59 ~35 ~-11 ~59 minecraft:stone_bricks
-fill ~35 ~-11 ~53 ~36 ~-11 ~53 minecraft:stone_bricks
-fill ~37 ~-11 ~54 ~37 ~-11 ~55 minecraft:stone_bricks
-fill ~37 ~-11 ~58 ~37 ~-11 ~59 minecraft:stone_bricks
-fill ~11 ~-10 ~66 ~11 ~-10 ~66 minecraft:cracked_stone_bricks
-fill ~11 ~-10 ~69 ~11 ~-10 ~69 minecraft:cracked_stone_bricks
-fill ~14 ~-10 ~69 ~14 ~-10 ~69 minecraft:cracked_stone_bricks
-fill ~15 ~-10 ~63 ~15 ~-10 ~63 minecraft:cracked_stone_bricks
-fill ~17 ~-10 ~65 ~17 ~-10 ~65 minecraft:cracked_stone_bricks
-fill ~31 ~-10 ~56 ~31 ~-10 ~56 minecraft:cracked_stone_bricks
-fill ~31 ~-10 ~59 ~31 ~-10 ~59 minecraft:cracked_stone_bricks
-fill ~34 ~-10 ~59 ~34 ~-10 ~59 minecraft:cracked_stone_bricks
-fill ~35 ~-10 ~53 ~35 ~-10 ~53 minecraft:cracked_stone_bricks
-fill ~37 ~-10 ~55 ~37 ~-10 ~55 minecraft:cracked_stone_bricks
-fill ~14 ~-10 ~68 ~14 ~-10 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-10 ~58 ~34 ~-10 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-10 ~65 ~11 ~-10 ~65 minecraft:mossy_stone_bricks
-fill ~12 ~-10 ~63 ~12 ~-10 ~63 minecraft:mossy_stone_bricks
-fill ~15 ~-10 ~69 ~15 ~-10 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-10 ~68 ~17 ~-10 ~68 minecraft:mossy_stone_bricks
-fill ~31 ~-10 ~55 ~31 ~-10 ~55 minecraft:mossy_stone_bricks
-fill ~32 ~-10 ~53 ~32 ~-10 ~53 minecraft:mossy_stone_bricks
-fill ~35 ~-10 ~59 ~35 ~-10 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-10 ~58 ~37 ~-10 ~58 minecraft:mossy_stone_bricks
-fill ~11 ~-10 ~63 ~11 ~-10 ~64 minecraft:stone_bricks
-fill ~11 ~-10 ~67 ~11 ~-10 ~68 minecraft:stone_bricks
-fill ~12 ~-10 ~69 ~13 ~-10 ~69 minecraft:stone_bricks
-fill ~13 ~-10 ~63 ~13 ~-10 ~63 minecraft:stone_bricks
-fill ~16 ~-10 ~63 ~17 ~-10 ~63 minecraft:stone_bricks
-fill ~16 ~-10 ~69 ~17 ~-10 ~69 minecraft:stone_bricks
-fill ~17 ~-10 ~64 ~17 ~-10 ~64 minecraft:stone_bricks
-fill ~17 ~-10 ~66 ~17 ~-10 ~67 minecraft:stone_bricks
-fill ~31 ~-10 ~53 ~31 ~-10 ~54 minecraft:stone_bricks
-fill ~31 ~-10 ~57 ~31 ~-10 ~58 minecraft:stone_bricks
-fill ~32 ~-10 ~59 ~33 ~-10 ~59 minecraft:stone_bricks
-fill ~33 ~-10 ~53 ~33 ~-10 ~53 minecraft:stone_bricks
-fill ~36 ~-10 ~53 ~37 ~-10 ~53 minecraft:stone_bricks
-fill ~36 ~-10 ~59 ~37 ~-10 ~59 minecraft:stone_bricks
-fill ~37 ~-10 ~54 ~37 ~-10 ~54 minecraft:stone_bricks
-fill ~37 ~-10 ~56 ~37 ~-10 ~57 minecraft:stone_bricks
-fill ~11 ~-9 ~64 ~11 ~-9 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-9 ~63 ~13 ~-9 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-9 ~69 ~16 ~-9 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-9 ~67 ~17 ~-9 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-9 ~54 ~31 ~-9 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-9 ~53 ~33 ~-9 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-9 ~59 ~36 ~-9 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-9 ~57 ~37 ~-9 ~57 minecraft:cracked_stone_bricks
-fill ~14 ~-9 ~68 ~14 ~-9 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-9 ~58 ~34 ~-9 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-9 ~67 ~11 ~-9 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-9 ~69 ~13 ~-9 ~69 minecraft:mossy_stone_bricks
-fill ~14 ~-9 ~63 ~14 ~-9 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-9 ~63 ~17 ~-9 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-9 ~66 ~17 ~-9 ~66 minecraft:mossy_stone_bricks
-fill ~31 ~-9 ~57 ~31 ~-9 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-9 ~59 ~33 ~-9 ~59 minecraft:mossy_stone_bricks
-fill ~34 ~-9 ~53 ~34 ~-9 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-9 ~53 ~37 ~-9 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-9 ~56 ~37 ~-9 ~56 minecraft:mossy_stone_bricks
-fill ~11 ~-9 ~65 ~11 ~-9 ~66 minecraft:stone_bricks
-fill ~11 ~-9 ~68 ~11 ~-9 ~68 minecraft:stone_bricks
-fill ~11 ~-9 ~63 ~12 ~-9 ~63 minecraft:stone_bricks
-fill ~11 ~-9 ~69 ~12 ~-9 ~69 minecraft:stone_bricks
-fill ~14 ~-9 ~69 ~15 ~-9 ~69 minecraft:stone_bricks
-fill ~15 ~-9 ~63 ~16 ~-9 ~63 minecraft:stone_bricks
-fill ~17 ~-9 ~64 ~17 ~-9 ~65 minecraft:stone_bricks
-fill ~17 ~-9 ~68 ~17 ~-9 ~69 minecraft:stone_bricks
-fill ~31 ~-9 ~55 ~31 ~-9 ~56 minecraft:stone_bricks
-fill ~31 ~-9 ~58 ~31 ~-9 ~58 minecraft:stone_bricks
-fill ~31 ~-9 ~53 ~32 ~-9 ~53 minecraft:stone_bricks
-fill ~31 ~-9 ~59 ~32 ~-9 ~59 minecraft:stone_bricks
-fill ~34 ~-9 ~59 ~35 ~-9 ~59 minecraft:stone_bricks
-fill ~35 ~-9 ~53 ~36 ~-9 ~53 minecraft:stone_bricks
-fill ~37 ~-9 ~54 ~37 ~-9 ~55 minecraft:stone_bricks
-fill ~37 ~-9 ~58 ~37 ~-9 ~59 minecraft:stone_bricks
-fill ~11 ~-8 ~66 ~11 ~-8 ~66 minecraft:cracked_stone_bricks
-fill ~11 ~-8 ~69 ~11 ~-8 ~69 minecraft:cracked_stone_bricks
-fill ~14 ~-8 ~69 ~14 ~-8 ~69 minecraft:cracked_stone_bricks
-fill ~15 ~-8 ~63 ~15 ~-8 ~63 minecraft:cracked_stone_bricks
-fill ~17 ~-8 ~65 ~17 ~-8 ~65 minecraft:cracked_stone_bricks
-fill ~31 ~-8 ~56 ~31 ~-8 ~56 minecraft:cracked_stone_bricks
-fill ~31 ~-8 ~59 ~31 ~-8 ~59 minecraft:cracked_stone_bricks
-fill ~34 ~-8 ~59 ~34 ~-8 ~59 minecraft:cracked_stone_bricks
-fill ~35 ~-8 ~53 ~35 ~-8 ~53 minecraft:cracked_stone_bricks
-fill ~37 ~-8 ~55 ~37 ~-8 ~55 minecraft:cracked_stone_bricks
-fill ~14 ~-8 ~68 ~14 ~-8 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-8 ~58 ~34 ~-8 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-8 ~65 ~11 ~-8 ~65 minecraft:mossy_stone_bricks
-fill ~12 ~-8 ~63 ~12 ~-8 ~63 minecraft:mossy_stone_bricks
-fill ~15 ~-8 ~69 ~15 ~-8 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-8 ~68 ~17 ~-8 ~68 minecraft:mossy_stone_bricks
-fill ~31 ~-8 ~55 ~31 ~-8 ~55 minecraft:mossy_stone_bricks
-fill ~32 ~-8 ~53 ~32 ~-8 ~53 minecraft:mossy_stone_bricks
-fill ~35 ~-8 ~59 ~35 ~-8 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-8 ~58 ~37 ~-8 ~58 minecraft:mossy_stone_bricks
-fill ~11 ~-8 ~63 ~11 ~-8 ~64 minecraft:stone_bricks
-fill ~11 ~-8 ~67 ~11 ~-8 ~68 minecraft:stone_bricks
-fill ~12 ~-8 ~69 ~13 ~-8 ~69 minecraft:stone_bricks
-fill ~13 ~-8 ~63 ~14 ~-8 ~63 minecraft:stone_bricks
-fill ~16 ~-8 ~63 ~17 ~-8 ~63 minecraft:stone_bricks
-fill ~16 ~-8 ~69 ~17 ~-8 ~69 minecraft:stone_bricks
-fill ~17 ~-8 ~64 ~17 ~-8 ~64 minecraft:stone_bricks
-fill ~17 ~-8 ~66 ~17 ~-8 ~67 minecraft:stone_bricks
-fill ~31 ~-8 ~53 ~31 ~-8 ~54 minecraft:stone_bricks
-fill ~31 ~-8 ~57 ~31 ~-8 ~58 minecraft:stone_bricks
-fill ~32 ~-8 ~59 ~33 ~-8 ~59 minecraft:stone_bricks
-fill ~33 ~-8 ~53 ~34 ~-8 ~53 minecraft:stone_bricks
-fill ~36 ~-8 ~53 ~37 ~-8 ~53 minecraft:stone_bricks
-fill ~36 ~-8 ~59 ~37 ~-8 ~59 minecraft:stone_bricks
-fill ~37 ~-8 ~54 ~37 ~-8 ~54 minecraft:stone_bricks
-fill ~37 ~-8 ~56 ~37 ~-8 ~57 minecraft:stone_bricks
-fill ~11 ~-7 ~64 ~11 ~-7 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-7 ~63 ~13 ~-7 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-7 ~69 ~16 ~-7 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-7 ~67 ~17 ~-7 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-7 ~54 ~31 ~-7 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-7 ~53 ~33 ~-7 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-7 ~59 ~36 ~-7 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-7 ~57 ~37 ~-7 ~57 minecraft:cracked_stone_bricks
-fill ~14 ~-7 ~68 ~14 ~-7 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-7 ~58 ~34 ~-7 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-7 ~67 ~11 ~-7 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-7 ~69 ~13 ~-7 ~69 minecraft:mossy_stone_bricks
-fill ~14 ~-7 ~63 ~14 ~-7 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-7 ~63 ~17 ~-7 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-7 ~66 ~17 ~-7 ~66 minecraft:mossy_stone_bricks
-fill ~31 ~-7 ~57 ~31 ~-7 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-7 ~59 ~33 ~-7 ~59 minecraft:mossy_stone_bricks
-fill ~34 ~-7 ~53 ~34 ~-7 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-7 ~53 ~37 ~-7 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-7 ~56 ~37 ~-7 ~56 minecraft:mossy_stone_bricks
-fill ~11 ~-7 ~65 ~11 ~-7 ~66 minecraft:stone_bricks
-fill ~11 ~-7 ~68 ~11 ~-7 ~68 minecraft:stone_bricks
-fill ~11 ~-7 ~63 ~12 ~-7 ~63 minecraft:stone_bricks
-fill ~11 ~-7 ~69 ~12 ~-7 ~69 minecraft:stone_bricks
-fill ~14 ~-7 ~69 ~15 ~-7 ~69 minecraft:stone_bricks
-fill ~15 ~-7 ~63 ~16 ~-7 ~63 minecraft:stone_bricks
-fill ~17 ~-7 ~64 ~17 ~-7 ~65 minecraft:stone_bricks
-fill ~17 ~-7 ~68 ~17 ~-7 ~69 minecraft:stone_bricks
-fill ~31 ~-7 ~55 ~31 ~-7 ~56 minecraft:stone_bricks
-fill ~31 ~-7 ~58 ~31 ~-7 ~58 minecraft:stone_bricks
-fill ~31 ~-7 ~53 ~32 ~-7 ~53 minecraft:stone_bricks
-fill ~31 ~-7 ~59 ~32 ~-7 ~59 minecraft:stone_bricks
-fill ~34 ~-7 ~59 ~35 ~-7 ~59 minecraft:stone_bricks
-fill ~35 ~-7 ~53 ~36 ~-7 ~53 minecraft:stone_bricks
-fill ~37 ~-7 ~54 ~37 ~-7 ~55 minecraft:stone_bricks
-fill ~37 ~-7 ~58 ~37 ~-7 ~59 minecraft:stone_bricks
-fill ~11 ~-6 ~66 ~11 ~-6 ~66 minecraft:cracked_stone_bricks
-fill ~11 ~-6 ~69 ~11 ~-6 ~69 minecraft:cracked_stone_bricks
-fill ~14 ~-6 ~69 ~14 ~-6 ~69 minecraft:cracked_stone_bricks
-fill ~15 ~-6 ~63 ~15 ~-6 ~63 minecraft:cracked_stone_bricks
-fill ~17 ~-6 ~65 ~17 ~-6 ~65 minecraft:cracked_stone_bricks
-fill ~31 ~-6 ~56 ~31 ~-6 ~56 minecraft:cracked_stone_bricks
-fill ~31 ~-6 ~59 ~31 ~-6 ~59 minecraft:cracked_stone_bricks
-fill ~34 ~-6 ~59 ~34 ~-6 ~59 minecraft:cracked_stone_bricks
-fill ~35 ~-6 ~53 ~35 ~-6 ~53 minecraft:cracked_stone_bricks
-fill ~37 ~-6 ~55 ~37 ~-6 ~55 minecraft:cracked_stone_bricks
-fill ~14 ~-6 ~68 ~14 ~-6 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-6 ~58 ~34 ~-6 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-6 ~65 ~11 ~-6 ~65 minecraft:mossy_stone_bricks
-fill ~12 ~-6 ~63 ~12 ~-6 ~63 minecraft:mossy_stone_bricks
-fill ~15 ~-6 ~69 ~15 ~-6 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-6 ~68 ~17 ~-6 ~68 minecraft:mossy_stone_bricks
-fill ~31 ~-6 ~55 ~31 ~-6 ~55 minecraft:mossy_stone_bricks
-fill ~32 ~-6 ~53 ~32 ~-6 ~53 minecraft:mossy_stone_bricks
-fill ~35 ~-6 ~59 ~35 ~-6 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-6 ~58 ~37 ~-6 ~58 minecraft:mossy_stone_bricks
-fill ~11 ~-6 ~63 ~11 ~-6 ~64 minecraft:stone_bricks
-fill ~11 ~-6 ~67 ~11 ~-6 ~68 minecraft:stone_bricks
-fill ~12 ~-6 ~69 ~13 ~-6 ~69 minecraft:stone_bricks
-fill ~13 ~-6 ~63 ~14 ~-6 ~63 minecraft:stone_bricks
-fill ~16 ~-6 ~63 ~17 ~-6 ~63 minecraft:stone_bricks
-fill ~16 ~-6 ~69 ~17 ~-6 ~69 minecraft:stone_bricks
-fill ~17 ~-6 ~64 ~17 ~-6 ~64 minecraft:stone_bricks
-fill ~17 ~-6 ~66 ~17 ~-6 ~67 minecraft:stone_bricks
-fill ~31 ~-6 ~53 ~31 ~-6 ~54 minecraft:stone_bricks
-fill ~31 ~-6 ~57 ~31 ~-6 ~58 minecraft:stone_bricks
-fill ~32 ~-6 ~59 ~33 ~-6 ~59 minecraft:stone_bricks
-fill ~33 ~-6 ~53 ~34 ~-6 ~53 minecraft:stone_bricks
-fill ~36 ~-6 ~53 ~37 ~-6 ~53 minecraft:stone_bricks
-fill ~36 ~-6 ~59 ~37 ~-6 ~59 minecraft:stone_bricks
-fill ~37 ~-6 ~54 ~37 ~-6 ~54 minecraft:stone_bricks
-fill ~37 ~-6 ~56 ~37 ~-6 ~57 minecraft:stone_bricks
-fill ~11 ~-5 ~64 ~11 ~-5 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-5 ~63 ~13 ~-5 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-5 ~69 ~16 ~-5 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-5 ~67 ~17 ~-5 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-5 ~54 ~31 ~-5 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-5 ~53 ~33 ~-5 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-5 ~59 ~36 ~-5 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-5 ~57 ~37 ~-5 ~57 minecraft:cracked_stone_bricks
-fill ~14 ~-5 ~68 ~14 ~-5 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-5 ~58 ~34 ~-5 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-5 ~67 ~11 ~-5 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-5 ~69 ~13 ~-5 ~69 minecraft:mossy_stone_bricks
-fill ~14 ~-5 ~63 ~14 ~-5 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-5 ~63 ~17 ~-5 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-5 ~66 ~17 ~-5 ~66 minecraft:mossy_stone_bricks
-fill ~31 ~-5 ~57 ~31 ~-5 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-5 ~59 ~33 ~-5 ~59 minecraft:mossy_stone_bricks
-fill ~34 ~-5 ~53 ~34 ~-5 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-5 ~53 ~37 ~-5 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-5 ~56 ~37 ~-5 ~56 minecraft:mossy_stone_bricks
-fill ~11 ~-5 ~63 ~12 ~-5 ~63 minecraft:stone_bricks
-fill ~11 ~-5 ~69 ~12 ~-5 ~69 minecraft:stone_bricks
-fill ~11 ~-5 ~68 ~13 ~-5 ~68 minecraft:stone_bricks
-fill ~11 ~-5 ~66 ~16 ~-5 ~66 minecraft:stone_bricks
-fill ~11 ~-5 ~65 ~17 ~-5 ~65 minecraft:stone_bricks
-fill ~12 ~-5 ~67 ~16 ~-5 ~67 minecraft:stone_bricks
-fill ~12 ~-5 ~64 ~17 ~-5 ~64 minecraft:stone_bricks
-fill ~14 ~-5 ~69 ~15 ~-5 ~69 minecraft:stone_bricks
-fill ~15 ~-5 ~63 ~16 ~-5 ~63 minecraft:stone_bricks
-fill ~15 ~-5 ~68 ~17 ~-5 ~68 minecraft:stone_bricks
-fill ~17 ~-5 ~69 ~17 ~-5 ~69 minecraft:stone_bricks
-fill ~31 ~-5 ~53 ~32 ~-5 ~53 minecraft:stone_bricks
-fill ~31 ~-5 ~59 ~32 ~-5 ~59 minecraft:stone_bricks
-fill ~31 ~-5 ~58 ~33 ~-5 ~58 minecraft:stone_bricks
-fill ~31 ~-5 ~56 ~36 ~-5 ~56 minecraft:stone_bricks
-fill ~31 ~-5 ~55 ~37 ~-5 ~55 minecraft:stone_bricks
-fill ~32 ~-5 ~57 ~36 ~-5 ~57 minecraft:stone_bricks
-fill ~32 ~-5 ~54 ~37 ~-5 ~54 minecraft:stone_bricks
-fill ~34 ~-5 ~59 ~35 ~-5 ~59 minecraft:stone_bricks
-fill ~35 ~-5 ~53 ~36 ~-5 ~53 minecraft:stone_bricks
-fill ~35 ~-5 ~58 ~37 ~-5 ~58 minecraft:stone_bricks
-fill ~37 ~-5 ~59 ~37 ~-5 ~59 minecraft:stone_bricks
-fill ~14 ~-4 ~64 ~14 ~-4 ~64 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~34 ~-4 ~54 ~34 ~-4 ~54 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~11 ~-4 ~66 ~11 ~-4 ~66 minecraft:cracked_stone_bricks
-fill ~11 ~-4 ~69 ~11 ~-4 ~69 minecraft:cracked_stone_bricks
-fill ~14 ~-4 ~69 ~14 ~-4 ~69 minecraft:cracked_stone_bricks
-fill ~15 ~-4 ~63 ~15 ~-4 ~63 minecraft:cracked_stone_bricks
-fill ~17 ~-4 ~65 ~17 ~-4 ~65 minecraft:cracked_stone_bricks
-fill ~31 ~-4 ~56 ~31 ~-4 ~56 minecraft:cracked_stone_bricks
-fill ~31 ~-4 ~59 ~31 ~-4 ~59 minecraft:cracked_stone_bricks
-fill ~34 ~-4 ~59 ~34 ~-4 ~59 minecraft:cracked_stone_bricks
-fill ~35 ~-4 ~53 ~35 ~-4 ~53 minecraft:cracked_stone_bricks
-fill ~37 ~-4 ~55 ~37 ~-4 ~55 minecraft:cracked_stone_bricks
-fill ~14 ~-4 ~68 ~14 ~-4 ~68 minecraft:ladder[facing=north,waterlogged=false]
-fill ~34 ~-4 ~58 ~34 ~-4 ~58 minecraft:ladder[facing=north,waterlogged=false]
-fill ~11 ~-4 ~65 ~11 ~-4 ~65 minecraft:mossy_stone_bricks
-fill ~12 ~-4 ~63 ~12 ~-4 ~63 minecraft:mossy_stone_bricks
-fill ~15 ~-4 ~69 ~15 ~-4 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-4 ~68 ~17 ~-4 ~68 minecraft:mossy_stone_bricks
-fill ~31 ~-4 ~55 ~31 ~-4 ~55 minecraft:mossy_stone_bricks
-fill ~32 ~-4 ~53 ~32 ~-4 ~53 minecraft:mossy_stone_bricks
-fill ~35 ~-4 ~59 ~35 ~-4 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-4 ~58 ~37 ~-4 ~58 minecraft:mossy_stone_bricks
-fill ~11 ~-4 ~63 ~11 ~-4 ~64 minecraft:stone_bricks
-fill ~11 ~-4 ~67 ~11 ~-4 ~68 minecraft:stone_bricks
-fill ~12 ~-4 ~69 ~13 ~-4 ~69 minecraft:stone_bricks
-fill ~13 ~-4 ~63 ~14 ~-4 ~63 minecraft:stone_bricks
-fill ~16 ~-4 ~63 ~17 ~-4 ~63 minecraft:stone_bricks
-fill ~16 ~-4 ~69 ~17 ~-4 ~69 minecraft:stone_bricks
-fill ~17 ~-4 ~64 ~17 ~-4 ~64 minecraft:stone_bricks
-fill ~17 ~-4 ~66 ~17 ~-4 ~67 minecraft:stone_bricks
-fill ~31 ~-4 ~53 ~31 ~-4 ~54 minecraft:stone_bricks
-fill ~31 ~-4 ~57 ~31 ~-4 ~58 minecraft:stone_bricks
-fill ~32 ~-4 ~59 ~33 ~-4 ~59 minecraft:stone_bricks
-fill ~33 ~-4 ~53 ~34 ~-4 ~53 minecraft:stone_bricks
-fill ~36 ~-4 ~53 ~37 ~-4 ~53 minecraft:stone_bricks
-fill ~36 ~-4 ~59 ~37 ~-4 ~59 minecraft:stone_bricks
-fill ~37 ~-4 ~54 ~37 ~-4 ~54 minecraft:stone_bricks
-fill ~37 ~-4 ~56 ~37 ~-4 ~57 minecraft:stone_bricks
-fill ~11 ~-3 ~64 ~11 ~-3 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-3 ~63 ~13 ~-3 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-3 ~69 ~16 ~-3 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-3 ~67 ~17 ~-3 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-3 ~54 ~31 ~-3 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-3 ~53 ~33 ~-3 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-3 ~59 ~36 ~-3 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-3 ~57 ~37 ~-3 ~57 minecraft:cracked_stone_bricks
-fill ~11 ~-3 ~67 ~11 ~-3 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-3 ~69 ~13 ~-3 ~69 minecraft:mossy_stone_bricks
-fill ~14 ~-3 ~63 ~14 ~-3 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-3 ~63 ~17 ~-3 ~63 minecraft:mossy_stone_bricks
-fill ~31 ~-3 ~57 ~31 ~-3 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-3 ~59 ~33 ~-3 ~59 minecraft:mossy_stone_bricks
-fill ~34 ~-3 ~53 ~34 ~-3 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-3 ~53 ~37 ~-3 ~53 minecraft:mossy_stone_bricks
-fill ~11 ~-3 ~65 ~11 ~-3 ~65 minecraft:stone_bricks
-fill ~11 ~-3 ~68 ~11 ~-3 ~68 minecraft:stone_bricks
-fill ~11 ~-3 ~63 ~12 ~-3 ~63 minecraft:stone_bricks
-fill ~11 ~-3 ~69 ~12 ~-3 ~69 minecraft:stone_bricks
-fill ~14 ~-3 ~69 ~15 ~-3 ~69 minecraft:stone_bricks
-fill ~15 ~-3 ~63 ~16 ~-3 ~63 minecraft:stone_bricks
-fill ~17 ~-3 ~64 ~17 ~-3 ~65 minecraft:stone_bricks
-fill ~17 ~-3 ~68 ~17 ~-3 ~69 minecraft:stone_bricks
-fill ~31 ~-3 ~55 ~31 ~-3 ~55 minecraft:stone_bricks
-fill ~31 ~-3 ~58 ~31 ~-3 ~58 minecraft:stone_bricks
-fill ~31 ~-3 ~53 ~32 ~-3 ~53 minecraft:stone_bricks
-fill ~31 ~-3 ~59 ~32 ~-3 ~59 minecraft:stone_bricks
-fill ~34 ~-3 ~59 ~35 ~-3 ~59 minecraft:stone_bricks
-fill ~35 ~-3 ~53 ~36 ~-3 ~53 minecraft:stone_bricks
-fill ~37 ~-3 ~54 ~37 ~-3 ~55 minecraft:stone_bricks
-fill ~37 ~-3 ~58 ~37 ~-3 ~59 minecraft:stone_bricks
-fill ~11 ~-2 ~69 ~11 ~-2 ~69 minecraft:cracked_stone_bricks
-fill ~14 ~-2 ~69 ~14 ~-2 ~69 minecraft:cracked_stone_bricks
-fill ~15 ~-2 ~63 ~15 ~-2 ~63 minecraft:cracked_stone_bricks
-fill ~17 ~-2 ~65 ~17 ~-2 ~65 minecraft:cracked_stone_bricks
-fill ~31 ~-2 ~59 ~31 ~-2 ~59 minecraft:cracked_stone_bricks
-fill ~34 ~-2 ~59 ~34 ~-2 ~59 minecraft:cracked_stone_bricks
-fill ~35 ~-2 ~53 ~35 ~-2 ~53 minecraft:cracked_stone_bricks
-fill ~37 ~-2 ~55 ~37 ~-2 ~55 minecraft:cracked_stone_bricks
-fill ~11 ~-2 ~65 ~11 ~-2 ~65 minecraft:mossy_stone_bricks
-fill ~12 ~-2 ~63 ~12 ~-2 ~63 minecraft:mossy_stone_bricks
-fill ~15 ~-2 ~69 ~15 ~-2 ~69 minecraft:mossy_stone_bricks
-fill ~17 ~-2 ~68 ~17 ~-2 ~68 minecraft:mossy_stone_bricks
-fill ~31 ~-2 ~55 ~31 ~-2 ~55 minecraft:mossy_stone_bricks
-fill ~32 ~-2 ~53 ~32 ~-2 ~53 minecraft:mossy_stone_bricks
-fill ~35 ~-2 ~59 ~35 ~-2 ~59 minecraft:mossy_stone_bricks
-fill ~37 ~-2 ~58 ~37 ~-2 ~58 minecraft:mossy_stone_bricks
-fill ~11 ~-2 ~63 ~11 ~-2 ~64 minecraft:stone_bricks
-fill ~11 ~-2 ~67 ~11 ~-2 ~68 minecraft:stone_bricks
-fill ~12 ~-2 ~69 ~13 ~-2 ~69 minecraft:stone_bricks
-fill ~13 ~-2 ~63 ~14 ~-2 ~63 minecraft:stone_bricks
-fill ~16 ~-2 ~63 ~17 ~-2 ~63 minecraft:stone_bricks
-fill ~16 ~-2 ~69 ~17 ~-2 ~69 minecraft:stone_bricks
-fill ~17 ~-2 ~64 ~17 ~-2 ~64 minecraft:stone_bricks
-fill ~17 ~-2 ~67 ~17 ~-2 ~67 minecraft:stone_bricks
-fill ~31 ~-2 ~53 ~31 ~-2 ~54 minecraft:stone_bricks
-fill ~31 ~-2 ~57 ~31 ~-2 ~58 minecraft:stone_bricks
-fill ~32 ~-2 ~59 ~33 ~-2 ~59 minecraft:stone_bricks
-fill ~33 ~-2 ~53 ~34 ~-2 ~53 minecraft:stone_bricks
-fill ~36 ~-2 ~53 ~37 ~-2 ~53 minecraft:stone_bricks
-fill ~36 ~-2 ~59 ~37 ~-2 ~59 minecraft:stone_bricks
-fill ~37 ~-2 ~54 ~37 ~-2 ~54 minecraft:stone_bricks
-fill ~37 ~-2 ~57 ~37 ~-2 ~57 minecraft:stone_bricks
-fill ~11 ~-1 ~64 ~11 ~-1 ~64 minecraft:cracked_stone_bricks
-fill ~13 ~-1 ~63 ~13 ~-1 ~63 minecraft:cracked_stone_bricks
-fill ~16 ~-1 ~69 ~16 ~-1 ~69 minecraft:cracked_stone_bricks
-fill ~17 ~-1 ~67 ~17 ~-1 ~67 minecraft:cracked_stone_bricks
-fill ~31 ~-1 ~54 ~31 ~-1 ~54 minecraft:cracked_stone_bricks
-fill ~33 ~-1 ~53 ~33 ~-1 ~53 minecraft:cracked_stone_bricks
-fill ~36 ~-1 ~59 ~36 ~-1 ~59 minecraft:cracked_stone_bricks
-fill ~37 ~-1 ~57 ~37 ~-1 ~57 minecraft:cracked_stone_bricks
-fill ~14 ~-1 ~66 ~14 ~-1 ~66 minecraft:lantern[hanging=true,waterlogged=false]
-fill ~34 ~-1 ~56 ~34 ~-1 ~56 minecraft:lantern[hanging=true,waterlogged=false]
-fill ~11 ~-1 ~67 ~11 ~-1 ~67 minecraft:mossy_stone_bricks
-fill ~13 ~-1 ~69 ~13 ~-1 ~69 minecraft:mossy_stone_bricks
-fill ~14 ~-1 ~63 ~14 ~-1 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-1 ~63 ~17 ~-1 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-1 ~66 ~17 ~-1 ~66 minecraft:mossy_stone_bricks
-fill ~31 ~-1 ~57 ~31 ~-1 ~57 minecraft:mossy_stone_bricks
-fill ~33 ~-1 ~59 ~33 ~-1 ~59 minecraft:mossy_stone_bricks
-fill ~34 ~-1 ~53 ~34 ~-1 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-1 ~53 ~37 ~-1 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-1 ~56 ~37 ~-1 ~56 minecraft:mossy_stone_bricks
-fill ~11 ~-1 ~65 ~11 ~-1 ~66 minecraft:stone_bricks
-fill ~11 ~-1 ~68 ~11 ~-1 ~68 minecraft:stone_bricks
-fill ~11 ~-1 ~63 ~12 ~-1 ~63 minecraft:stone_bricks
-fill ~11 ~-1 ~69 ~12 ~-1 ~69 minecraft:stone_bricks
-fill ~14 ~-1 ~69 ~15 ~-1 ~69 minecraft:stone_bricks
-fill ~15 ~-1 ~63 ~16 ~-1 ~63 minecraft:stone_bricks
-fill ~17 ~-1 ~64 ~17 ~-1 ~65 minecraft:stone_bricks
-fill ~17 ~-1 ~68 ~17 ~-1 ~69 minecraft:stone_bricks
-fill ~31 ~-1 ~55 ~31 ~-1 ~56 minecraft:stone_bricks
-fill ~31 ~-1 ~58 ~31 ~-1 ~58 minecraft:stone_bricks
-fill ~31 ~-1 ~53 ~32 ~-1 ~53 minecraft:stone_bricks
-fill ~31 ~-1 ~59 ~32 ~-1 ~59 minecraft:stone_bricks
-fill ~34 ~-1 ~59 ~35 ~-1 ~59 minecraft:stone_bricks
-fill ~35 ~-1 ~53 ~36 ~-1 ~53 minecraft:stone_bricks
-fill ~37 ~-1 ~54 ~37 ~-1 ~55 minecraft:stone_bricks
-fill ~37 ~-1 ~58 ~37 ~-1 ~59 minecraft:stone_bricks
-fill ~11 ~0 ~63 ~17 ~0 ~69 minecraft:stone_bricks
-fill ~31 ~0 ~53 ~37 ~0 ~59 minecraft:stone_bricks
-# 1.9.105 map update patches
-fill ~10 ~-11 ~63 ~10 ~-11 ~63 minecraft:cracked_deepslate_bricks
-fill ~17 ~-11 ~62 ~17 ~-11 ~62 minecraft:cracked_deepslate_bricks
-fill ~17 ~-11 ~70 ~17 ~-11 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-11 ~63 ~18 ~-11 ~63 minecraft:cracked_deepslate_bricks
-fill ~30 ~-11 ~53 ~30 ~-11 ~53 minecraft:cracked_deepslate_bricks
-fill ~37 ~-11 ~52 ~37 ~-11 ~52 minecraft:cracked_deepslate_bricks
-fill ~37 ~-11 ~60 ~37 ~-11 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-11 ~53 ~38 ~-11 ~53 minecraft:cracked_deepslate_bricks
-fill ~10 ~-11 ~64 ~10 ~-11 ~65 minecraft:deepslate_bricks
-fill ~10 ~-11 ~67 ~10 ~-11 ~69 minecraft:deepslate_bricks
-fill ~11 ~-11 ~62 ~13 ~-11 ~62 minecraft:deepslate_bricks
-fill ~11 ~-11 ~70 ~13 ~-11 ~70 minecraft:deepslate_bricks
-fill ~15 ~-11 ~62 ~16 ~-11 ~62 minecraft:deepslate_bricks
-fill ~15 ~-11 ~70 ~16 ~-11 ~70 minecraft:deepslate_bricks
-fill ~18 ~-11 ~64 ~18 ~-11 ~65 minecraft:deepslate_bricks
-fill ~18 ~-11 ~67 ~18 ~-11 ~69 minecraft:deepslate_bricks
-fill ~30 ~-11 ~54 ~30 ~-11 ~55 minecraft:deepslate_bricks
-fill ~30 ~-11 ~57 ~30 ~-11 ~59 minecraft:deepslate_bricks
-fill ~31 ~-11 ~52 ~33 ~-11 ~52 minecraft:deepslate_bricks
-fill ~31 ~-11 ~60 ~33 ~-11 ~60 minecraft:deepslate_bricks
-fill ~35 ~-11 ~52 ~36 ~-11 ~52 minecraft:deepslate_bricks
-fill ~35 ~-11 ~60 ~36 ~-11 ~60 minecraft:deepslate_bricks
-fill ~38 ~-11 ~54 ~38 ~-11 ~55 minecraft:deepslate_bricks
-fill ~38 ~-11 ~57 ~38 ~-11 ~59 minecraft:deepslate_bricks
-fill ~10 ~-11 ~62 ~10 ~-11 ~62 minecraft:mossy_stone_bricks
-fill ~10 ~-11 ~66 ~10 ~-11 ~66 minecraft:mossy_stone_bricks
-fill ~10 ~-11 ~70 ~10 ~-11 ~70 minecraft:mossy_stone_bricks
-fill ~14 ~-11 ~70 ~14 ~-11 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-11 ~62 ~18 ~-11 ~62 minecraft:mossy_stone_bricks
-fill ~18 ~-11 ~66 ~18 ~-11 ~66 minecraft:mossy_stone_bricks
-fill ~18 ~-11 ~70 ~18 ~-11 ~70 minecraft:mossy_stone_bricks
-fill ~30 ~-11 ~52 ~30 ~-11 ~52 minecraft:mossy_stone_bricks
-fill ~30 ~-11 ~56 ~30 ~-11 ~56 minecraft:mossy_stone_bricks
-fill ~30 ~-11 ~60 ~30 ~-11 ~60 minecraft:mossy_stone_bricks
-fill ~34 ~-11 ~60 ~34 ~-11 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-11 ~52 ~38 ~-11 ~52 minecraft:mossy_stone_bricks
-fill ~38 ~-11 ~56 ~38 ~-11 ~56 minecraft:mossy_stone_bricks
-fill ~38 ~-11 ~60 ~38 ~-11 ~60 minecraft:mossy_stone_bricks
-fill ~10 ~-10 ~62 ~10 ~-10 ~62 minecraft:cracked_deepslate_bricks
-fill ~10 ~-10 ~66 ~10 ~-10 ~66 minecraft:cracked_deepslate_bricks
-fill ~10 ~-10 ~70 ~10 ~-10 ~70 minecraft:cracked_deepslate_bricks
-fill ~14 ~-10 ~70 ~14 ~-10 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-10 ~62 ~18 ~-10 ~62 minecraft:cracked_deepslate_bricks
-fill ~18 ~-10 ~66 ~18 ~-10 ~66 minecraft:cracked_deepslate_bricks
-fill ~18 ~-10 ~70 ~18 ~-10 ~70 minecraft:cracked_deepslate_bricks
-fill ~30 ~-10 ~52 ~30 ~-10 ~52 minecraft:cracked_deepslate_bricks
-fill ~30 ~-10 ~56 ~30 ~-10 ~56 minecraft:cracked_deepslate_bricks
-fill ~30 ~-10 ~60 ~30 ~-10 ~60 minecraft:cracked_deepslate_bricks
-fill ~34 ~-10 ~60 ~34 ~-10 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-10 ~52 ~38 ~-10 ~52 minecraft:cracked_deepslate_bricks
-fill ~38 ~-10 ~56 ~38 ~-10 ~56 minecraft:cracked_deepslate_bricks
-fill ~38 ~-10 ~60 ~38 ~-10 ~60 minecraft:cracked_deepslate_bricks
-fill ~10 ~-10 ~63 ~10 ~-10 ~64 minecraft:deepslate_bricks
-fill ~10 ~-10 ~68 ~10 ~-10 ~68 minecraft:deepslate_bricks
-fill ~12 ~-10 ~70 ~12 ~-10 ~70 minecraft:deepslate_bricks
-fill ~13 ~-10 ~62 ~13 ~-10 ~62 minecraft:deepslate_bricks
-fill ~15 ~-10 ~62 ~15 ~-10 ~62 minecraft:deepslate_bricks
-fill ~16 ~-10 ~70 ~17 ~-10 ~70 minecraft:deepslate_bricks
-fill ~17 ~-10 ~62 ~17 ~-10 ~62 minecraft:deepslate_bricks
-fill ~18 ~-10 ~63 ~18 ~-10 ~64 minecraft:deepslate_bricks
-fill ~18 ~-10 ~68 ~18 ~-10 ~68 minecraft:deepslate_bricks
-fill ~30 ~-10 ~53 ~30 ~-10 ~54 minecraft:deepslate_bricks
-fill ~30 ~-10 ~58 ~30 ~-10 ~58 minecraft:deepslate_bricks
-fill ~32 ~-10 ~60 ~32 ~-10 ~60 minecraft:deepslate_bricks
-fill ~33 ~-10 ~52 ~33 ~-10 ~52 minecraft:deepslate_bricks
-fill ~35 ~-10 ~52 ~35 ~-10 ~52 minecraft:deepslate_bricks
-fill ~36 ~-10 ~60 ~37 ~-10 ~60 minecraft:deepslate_bricks
-fill ~37 ~-10 ~52 ~37 ~-10 ~52 minecraft:deepslate_bricks
-fill ~38 ~-10 ~53 ~38 ~-10 ~54 minecraft:deepslate_bricks
-fill ~38 ~-10 ~58 ~38 ~-10 ~58 minecraft:deepslate_bricks
-fill ~10 ~-10 ~69 ~10 ~-10 ~69 minecraft:mossy_stone_bricks
-fill ~11 ~-10 ~62 ~11 ~-10 ~62 minecraft:mossy_stone_bricks
-fill ~11 ~-10 ~70 ~11 ~-10 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-10 ~69 ~18 ~-10 ~69 minecraft:mossy_stone_bricks
-fill ~30 ~-10 ~59 ~30 ~-10 ~59 minecraft:mossy_stone_bricks
-fill ~31 ~-10 ~52 ~31 ~-10 ~52 minecraft:mossy_stone_bricks
-fill ~31 ~-10 ~60 ~31 ~-10 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-10 ~59 ~38 ~-10 ~59 minecraft:mossy_stone_bricks
-fill ~10 ~-9 ~69 ~10 ~-9 ~69 minecraft:cracked_deepslate_bricks
-fill ~11 ~-9 ~62 ~11 ~-9 ~62 minecraft:cracked_deepslate_bricks
-fill ~11 ~-9 ~70 ~11 ~-9 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-9 ~69 ~18 ~-9 ~69 minecraft:cracked_deepslate_bricks
-fill ~30 ~-9 ~59 ~30 ~-9 ~59 minecraft:cracked_deepslate_bricks
-fill ~31 ~-9 ~52 ~31 ~-9 ~52 minecraft:cracked_deepslate_bricks
-fill ~31 ~-9 ~60 ~31 ~-9 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-9 ~59 ~38 ~-9 ~59 minecraft:cracked_deepslate_bricks
-fill ~14 ~-9 ~62 ~14 ~-9 ~62 minecraft:deepslate_brick_slab[type=bottom,waterlogged=false]
-fill ~34 ~-9 ~52 ~34 ~-9 ~52 minecraft:deepslate_brick_slab[type=bottom,waterlogged=false]
-fill ~10 ~-9 ~62 ~10 ~-9 ~63 minecraft:deepslate_bricks
-fill ~10 ~-9 ~66 ~10 ~-9 ~66 minecraft:deepslate_bricks
-fill ~10 ~-9 ~70 ~10 ~-9 ~70 minecraft:deepslate_bricks
-fill ~13 ~-9 ~62 ~13 ~-9 ~62 minecraft:deepslate_bricks
-fill ~14 ~-9 ~70 ~14 ~-9 ~70 minecraft:deepslate_bricks
-fill ~15 ~-9 ~62 ~15 ~-9 ~62 minecraft:deepslate_bricks
-fill ~17 ~-9 ~62 ~18 ~-9 ~62 minecraft:deepslate_bricks
-fill ~17 ~-9 ~70 ~18 ~-9 ~70 minecraft:deepslate_bricks
-fill ~18 ~-9 ~63 ~18 ~-9 ~63 minecraft:deepslate_bricks
-fill ~18 ~-9 ~66 ~18 ~-9 ~66 minecraft:deepslate_bricks
-fill ~30 ~-9 ~52 ~30 ~-9 ~53 minecraft:deepslate_bricks
-fill ~30 ~-9 ~56 ~30 ~-9 ~56 minecraft:deepslate_bricks
-fill ~30 ~-9 ~60 ~30 ~-9 ~60 minecraft:deepslate_bricks
-fill ~33 ~-9 ~52 ~33 ~-9 ~52 minecraft:deepslate_bricks
-fill ~34 ~-9 ~60 ~34 ~-9 ~60 minecraft:deepslate_bricks
-fill ~35 ~-9 ~52 ~35 ~-9 ~52 minecraft:deepslate_bricks
-fill ~37 ~-9 ~52 ~38 ~-9 ~52 minecraft:deepslate_bricks
-fill ~37 ~-9 ~60 ~38 ~-9 ~60 minecraft:deepslate_bricks
-fill ~38 ~-9 ~53 ~38 ~-9 ~53 minecraft:deepslate_bricks
-fill ~38 ~-9 ~56 ~38 ~-9 ~56 minecraft:deepslate_bricks
-fill ~10 ~-9 ~64 ~10 ~-9 ~64 minecraft:mossy_stone_bricks
-fill ~10 ~-9 ~68 ~10 ~-9 ~68 minecraft:mossy_stone_bricks
-fill ~12 ~-9 ~70 ~12 ~-9 ~70 minecraft:mossy_stone_bricks
-fill ~16 ~-9 ~70 ~16 ~-9 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-9 ~64 ~18 ~-9 ~64 minecraft:mossy_stone_bricks
-fill ~18 ~-9 ~68 ~18 ~-9 ~68 minecraft:mossy_stone_bricks
-fill ~30 ~-9 ~54 ~30 ~-9 ~54 minecraft:mossy_stone_bricks
-fill ~30 ~-9 ~58 ~30 ~-9 ~58 minecraft:mossy_stone_bricks
-fill ~32 ~-9 ~60 ~32 ~-9 ~60 minecraft:mossy_stone_bricks
-fill ~36 ~-9 ~60 ~36 ~-9 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-9 ~54 ~38 ~-9 ~54 minecraft:mossy_stone_bricks
-fill ~38 ~-9 ~58 ~38 ~-9 ~58 minecraft:mossy_stone_bricks
-fill ~10 ~-8 ~64 ~10 ~-8 ~64 minecraft:cracked_deepslate_bricks
-fill ~10 ~-8 ~68 ~10 ~-8 ~68 minecraft:cracked_deepslate_bricks
-fill ~12 ~-8 ~70 ~12 ~-8 ~70 minecraft:cracked_deepslate_bricks
-fill ~16 ~-8 ~70 ~16 ~-8 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-8 ~64 ~18 ~-8 ~64 minecraft:cracked_deepslate_bricks
-fill ~18 ~-8 ~68 ~18 ~-8 ~68 minecraft:cracked_deepslate_bricks
-fill ~30 ~-8 ~54 ~30 ~-8 ~54 minecraft:cracked_deepslate_bricks
-fill ~30 ~-8 ~58 ~30 ~-8 ~58 minecraft:cracked_deepslate_bricks
-fill ~32 ~-8 ~60 ~32 ~-8 ~60 minecraft:cracked_deepslate_bricks
-fill ~36 ~-8 ~60 ~36 ~-8 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-8 ~54 ~38 ~-8 ~54 minecraft:cracked_deepslate_bricks
-fill ~38 ~-8 ~58 ~38 ~-8 ~58 minecraft:cracked_deepslate_bricks
-fill ~10 ~-8 ~66 ~10 ~-8 ~66 minecraft:deepslate_bricks
-fill ~10 ~-8 ~69 ~10 ~-8 ~69 minecraft:deepslate_bricks
-fill ~10 ~-8 ~62 ~11 ~-8 ~62 minecraft:deepslate_bricks
-fill ~10 ~-8 ~70 ~11 ~-8 ~70 minecraft:deepslate_bricks
-fill ~14 ~-8 ~70 ~14 ~-8 ~70 minecraft:deepslate_bricks
-fill ~18 ~-8 ~62 ~18 ~-8 ~62 minecraft:deepslate_bricks
-fill ~18 ~-8 ~66 ~18 ~-8 ~66 minecraft:deepslate_bricks
-fill ~18 ~-8 ~69 ~18 ~-8 ~70 minecraft:deepslate_bricks
-fill ~30 ~-8 ~56 ~30 ~-8 ~56 minecraft:deepslate_bricks
-fill ~30 ~-8 ~59 ~30 ~-8 ~59 minecraft:deepslate_bricks
-fill ~30 ~-8 ~52 ~31 ~-8 ~52 minecraft:deepslate_bricks
-fill ~30 ~-8 ~60 ~31 ~-8 ~60 minecraft:deepslate_bricks
-fill ~34 ~-8 ~60 ~34 ~-8 ~60 minecraft:deepslate_bricks
-fill ~38 ~-8 ~52 ~38 ~-8 ~52 minecraft:deepslate_bricks
-fill ~38 ~-8 ~56 ~38 ~-8 ~56 minecraft:deepslate_bricks
-fill ~38 ~-8 ~59 ~38 ~-8 ~60 minecraft:deepslate_bricks
-fill ~13 ~-8 ~62 ~13 ~-8 ~62 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~15 ~-8 ~62 ~15 ~-8 ~62 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~33 ~-8 ~52 ~33 ~-8 ~52 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~35 ~-8 ~52 ~35 ~-8 ~52 minecraft:lantern[hanging=false,waterlogged=false]
-fill ~10 ~-8 ~63 ~10 ~-8 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-8 ~62 ~17 ~-8 ~62 minecraft:mossy_stone_bricks
-fill ~17 ~-8 ~70 ~17 ~-8 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-8 ~63 ~18 ~-8 ~63 minecraft:mossy_stone_bricks
-fill ~30 ~-8 ~53 ~30 ~-8 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-8 ~52 ~37 ~-8 ~52 minecraft:mossy_stone_bricks
-fill ~37 ~-8 ~60 ~37 ~-8 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-8 ~53 ~38 ~-8 ~53 minecraft:mossy_stone_bricks
-fill ~10 ~-7 ~63 ~10 ~-7 ~63 minecraft:cracked_deepslate_bricks
-fill ~17 ~-7 ~62 ~17 ~-7 ~62 minecraft:cracked_deepslate_bricks
-fill ~17 ~-7 ~70 ~17 ~-7 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-7 ~63 ~18 ~-7 ~63 minecraft:cracked_deepslate_bricks
-fill ~30 ~-7 ~53 ~30 ~-7 ~53 minecraft:cracked_deepslate_bricks
-fill ~37 ~-7 ~52 ~37 ~-7 ~52 minecraft:cracked_deepslate_bricks
-fill ~37 ~-7 ~60 ~37 ~-7 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-7 ~53 ~38 ~-7 ~53 minecraft:cracked_deepslate_bricks
-fill ~10 ~-7 ~64 ~10 ~-7 ~64 minecraft:deepslate_bricks
-fill ~10 ~-7 ~68 ~10 ~-7 ~69 minecraft:deepslate_bricks
-fill ~11 ~-7 ~62 ~11 ~-7 ~62 minecraft:deepslate_bricks
-fill ~11 ~-7 ~70 ~12 ~-7 ~70 minecraft:deepslate_bricks
-fill ~16 ~-7 ~70 ~16 ~-7 ~70 minecraft:deepslate_bricks
-fill ~18 ~-7 ~64 ~18 ~-7 ~64 minecraft:deepslate_bricks
-fill ~18 ~-7 ~68 ~18 ~-7 ~69 minecraft:deepslate_bricks
-fill ~30 ~-7 ~54 ~30 ~-7 ~54 minecraft:deepslate_bricks
-fill ~30 ~-7 ~58 ~30 ~-7 ~59 minecraft:deepslate_bricks
-fill ~31 ~-7 ~52 ~31 ~-7 ~52 minecraft:deepslate_bricks
-fill ~31 ~-7 ~60 ~32 ~-7 ~60 minecraft:deepslate_bricks
-fill ~36 ~-7 ~60 ~36 ~-7 ~60 minecraft:deepslate_bricks
-fill ~38 ~-7 ~54 ~38 ~-7 ~54 minecraft:deepslate_bricks
-fill ~38 ~-7 ~58 ~38 ~-7 ~59 minecraft:deepslate_bricks
-fill ~10 ~-7 ~62 ~10 ~-7 ~62 minecraft:mossy_stone_bricks
-fill ~10 ~-7 ~66 ~10 ~-7 ~66 minecraft:mossy_stone_bricks
-fill ~10 ~-7 ~70 ~10 ~-7 ~70 minecraft:mossy_stone_bricks
-fill ~14 ~-7 ~70 ~14 ~-7 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-7 ~62 ~18 ~-7 ~62 minecraft:mossy_stone_bricks
-fill ~18 ~-7 ~66 ~18 ~-7 ~66 minecraft:mossy_stone_bricks
-fill ~18 ~-7 ~70 ~18 ~-7 ~70 minecraft:mossy_stone_bricks
-fill ~30 ~-7 ~52 ~30 ~-7 ~52 minecraft:mossy_stone_bricks
-fill ~30 ~-7 ~56 ~30 ~-7 ~56 minecraft:mossy_stone_bricks
-fill ~30 ~-7 ~60 ~30 ~-7 ~60 minecraft:mossy_stone_bricks
-fill ~34 ~-7 ~60 ~34 ~-7 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-7 ~52 ~38 ~-7 ~52 minecraft:mossy_stone_bricks
-fill ~38 ~-7 ~56 ~38 ~-7 ~56 minecraft:mossy_stone_bricks
-fill ~38 ~-7 ~60 ~38 ~-7 ~60 minecraft:mossy_stone_bricks
-fill ~11 ~-6 ~64 ~11 ~-6 ~68 minecraft:chiseled_stone_bricks
-fill ~11 ~-6 ~63 ~13 ~-6 ~63 minecraft:chiseled_stone_bricks
-fill ~11 ~-6 ~69 ~17 ~-6 ~69 minecraft:chiseled_stone_bricks
-fill ~15 ~-6 ~63 ~17 ~-6 ~63 minecraft:chiseled_stone_bricks
-fill ~17 ~-6 ~64 ~17 ~-6 ~68 minecraft:chiseled_stone_bricks
-fill ~31 ~-6 ~54 ~31 ~-6 ~58 minecraft:chiseled_stone_bricks
-fill ~31 ~-6 ~53 ~33 ~-6 ~53 minecraft:chiseled_stone_bricks
-fill ~31 ~-6 ~59 ~37 ~-6 ~59 minecraft:chiseled_stone_bricks
-fill ~35 ~-6 ~53 ~37 ~-6 ~53 minecraft:chiseled_stone_bricks
-fill ~37 ~-6 ~54 ~37 ~-6 ~58 minecraft:chiseled_stone_bricks
-fill ~10 ~-6 ~62 ~10 ~-6 ~62 minecraft:cracked_deepslate_bricks
-fill ~10 ~-6 ~66 ~10 ~-6 ~66 minecraft:cracked_deepslate_bricks
-fill ~10 ~-6 ~70 ~10 ~-6 ~70 minecraft:cracked_deepslate_bricks
-fill ~14 ~-6 ~70 ~14 ~-6 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-6 ~62 ~18 ~-6 ~62 minecraft:cracked_deepslate_bricks
-fill ~18 ~-6 ~66 ~18 ~-6 ~66 minecraft:cracked_deepslate_bricks
-fill ~18 ~-6 ~70 ~18 ~-6 ~70 minecraft:cracked_deepslate_bricks
-fill ~30 ~-6 ~52 ~30 ~-6 ~52 minecraft:cracked_deepslate_bricks
-fill ~30 ~-6 ~56 ~30 ~-6 ~56 minecraft:cracked_deepslate_bricks
-fill ~30 ~-6 ~60 ~30 ~-6 ~60 minecraft:cracked_deepslate_bricks
-fill ~34 ~-6 ~60 ~34 ~-6 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-6 ~52 ~38 ~-6 ~52 minecraft:cracked_deepslate_bricks
-fill ~38 ~-6 ~56 ~38 ~-6 ~56 minecraft:cracked_deepslate_bricks
-fill ~38 ~-6 ~60 ~38 ~-6 ~60 minecraft:cracked_deepslate_bricks
-fill ~10 ~-6 ~63 ~10 ~-6 ~64 minecraft:deepslate_bricks
-fill ~10 ~-6 ~68 ~10 ~-6 ~68 minecraft:deepslate_bricks
-fill ~12 ~-6 ~70 ~12 ~-6 ~70 minecraft:deepslate_bricks
-fill ~16 ~-6 ~70 ~17 ~-6 ~70 minecraft:deepslate_bricks
-fill ~17 ~-6 ~62 ~17 ~-6 ~62 minecraft:deepslate_bricks
-fill ~18 ~-6 ~63 ~18 ~-6 ~64 minecraft:deepslate_bricks
-fill ~18 ~-6 ~68 ~18 ~-6 ~68 minecraft:deepslate_bricks
-fill ~30 ~-6 ~53 ~30 ~-6 ~54 minecraft:deepslate_bricks
-fill ~30 ~-6 ~58 ~30 ~-6 ~58 minecraft:deepslate_bricks
-fill ~32 ~-6 ~60 ~32 ~-6 ~60 minecraft:deepslate_bricks
-fill ~36 ~-6 ~60 ~37 ~-6 ~60 minecraft:deepslate_bricks
-fill ~37 ~-6 ~52 ~37 ~-6 ~52 minecraft:deepslate_bricks
-fill ~38 ~-6 ~53 ~38 ~-6 ~54 minecraft:deepslate_bricks
-fill ~38 ~-6 ~58 ~38 ~-6 ~58 minecraft:deepslate_bricks
-fill ~10 ~-6 ~69 ~10 ~-6 ~69 minecraft:mossy_stone_bricks
-fill ~11 ~-6 ~62 ~11 ~-6 ~62 minecraft:mossy_stone_bricks
-fill ~11 ~-6 ~70 ~11 ~-6 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-6 ~69 ~18 ~-6 ~69 minecraft:mossy_stone_bricks
-fill ~30 ~-6 ~59 ~30 ~-6 ~59 minecraft:mossy_stone_bricks
-fill ~31 ~-6 ~52 ~31 ~-6 ~52 minecraft:mossy_stone_bricks
-fill ~31 ~-6 ~60 ~31 ~-6 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-6 ~59 ~38 ~-6 ~59 minecraft:mossy_stone_bricks
-fill ~10 ~-5 ~69 ~10 ~-5 ~69 minecraft:cracked_deepslate_bricks
-fill ~11 ~-5 ~62 ~11 ~-5 ~62 minecraft:cracked_deepslate_bricks
-fill ~11 ~-5 ~70 ~11 ~-5 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-5 ~69 ~18 ~-5 ~69 minecraft:cracked_deepslate_bricks
-fill ~30 ~-5 ~59 ~30 ~-5 ~59 minecraft:cracked_deepslate_bricks
-fill ~31 ~-5 ~52 ~31 ~-5 ~52 minecraft:cracked_deepslate_bricks
-fill ~31 ~-5 ~60 ~31 ~-5 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-5 ~59 ~38 ~-5 ~59 minecraft:cracked_deepslate_bricks
-fill ~10 ~-5 ~62 ~10 ~-5 ~63 minecraft:deepslate_bricks
-fill ~10 ~-5 ~66 ~10 ~-5 ~66 minecraft:deepslate_bricks
-fill ~10 ~-5 ~70 ~10 ~-5 ~70 minecraft:deepslate_bricks
-fill ~14 ~-5 ~70 ~14 ~-5 ~70 minecraft:deepslate_bricks
-fill ~17 ~-5 ~62 ~18 ~-5 ~62 minecraft:deepslate_bricks
-fill ~17 ~-5 ~70 ~18 ~-5 ~70 minecraft:deepslate_bricks
-fill ~18 ~-5 ~63 ~18 ~-5 ~63 minecraft:deepslate_bricks
-fill ~18 ~-5 ~66 ~18 ~-5 ~66 minecraft:deepslate_bricks
-fill ~30 ~-5 ~52 ~30 ~-5 ~53 minecraft:deepslate_bricks
-fill ~30 ~-5 ~56 ~30 ~-5 ~56 minecraft:deepslate_bricks
-fill ~30 ~-5 ~60 ~30 ~-5 ~60 minecraft:deepslate_bricks
-fill ~34 ~-5 ~60 ~34 ~-5 ~60 minecraft:deepslate_bricks
-fill ~37 ~-5 ~52 ~38 ~-5 ~52 minecraft:deepslate_bricks
-fill ~37 ~-5 ~60 ~38 ~-5 ~60 minecraft:deepslate_bricks
-fill ~38 ~-5 ~53 ~38 ~-5 ~53 minecraft:deepslate_bricks
-fill ~38 ~-5 ~56 ~38 ~-5 ~56 minecraft:deepslate_bricks
-fill ~10 ~-5 ~64 ~10 ~-5 ~64 minecraft:mossy_stone_bricks
-fill ~10 ~-5 ~68 ~10 ~-5 ~68 minecraft:mossy_stone_bricks
-fill ~12 ~-5 ~70 ~12 ~-5 ~70 minecraft:mossy_stone_bricks
-fill ~16 ~-5 ~70 ~16 ~-5 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-5 ~64 ~18 ~-5 ~64 minecraft:mossy_stone_bricks
-fill ~18 ~-5 ~68 ~18 ~-5 ~68 minecraft:mossy_stone_bricks
-fill ~30 ~-5 ~54 ~30 ~-5 ~54 minecraft:mossy_stone_bricks
-fill ~30 ~-5 ~58 ~30 ~-5 ~58 minecraft:mossy_stone_bricks
-fill ~32 ~-5 ~60 ~32 ~-5 ~60 minecraft:mossy_stone_bricks
-fill ~36 ~-5 ~60 ~36 ~-5 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-5 ~54 ~38 ~-5 ~54 minecraft:mossy_stone_bricks
-fill ~38 ~-5 ~58 ~38 ~-5 ~58 minecraft:mossy_stone_bricks
-fill ~10 ~-4 ~64 ~10 ~-4 ~64 minecraft:chiseled_stone_bricks
-fill ~10 ~-4 ~66 ~10 ~-4 ~66 minecraft:chiseled_stone_bricks
-fill ~10 ~-4 ~68 ~10 ~-4 ~68 minecraft:chiseled_stone_bricks
-fill ~12 ~-4 ~70 ~12 ~-4 ~70 minecraft:chiseled_stone_bricks
-fill ~14 ~-4 ~70 ~14 ~-4 ~70 minecraft:chiseled_stone_bricks
-fill ~16 ~-4 ~70 ~16 ~-4 ~70 minecraft:chiseled_stone_bricks
-fill ~18 ~-4 ~64 ~18 ~-4 ~64 minecraft:chiseled_stone_bricks
-fill ~18 ~-4 ~66 ~18 ~-4 ~66 minecraft:chiseled_stone_bricks
-fill ~18 ~-4 ~68 ~18 ~-4 ~68 minecraft:chiseled_stone_bricks
-fill ~30 ~-4 ~54 ~30 ~-4 ~54 minecraft:chiseled_stone_bricks
-fill ~30 ~-4 ~56 ~30 ~-4 ~56 minecraft:chiseled_stone_bricks
-fill ~30 ~-4 ~58 ~30 ~-4 ~58 minecraft:chiseled_stone_bricks
-fill ~32 ~-4 ~60 ~32 ~-4 ~60 minecraft:chiseled_stone_bricks
-fill ~34 ~-4 ~60 ~34 ~-4 ~60 minecraft:chiseled_stone_bricks
-fill ~36 ~-4 ~60 ~36 ~-4 ~60 minecraft:chiseled_stone_bricks
-fill ~38 ~-4 ~54 ~38 ~-4 ~54 minecraft:chiseled_stone_bricks
-fill ~38 ~-4 ~56 ~38 ~-4 ~56 minecraft:chiseled_stone_bricks
-fill ~38 ~-4 ~58 ~38 ~-4 ~58 minecraft:chiseled_stone_bricks
-fill ~10 ~-4 ~69 ~10 ~-4 ~69 minecraft:deepslate_bricks
-fill ~10 ~-4 ~62 ~11 ~-4 ~62 minecraft:deepslate_bricks
-fill ~10 ~-4 ~70 ~11 ~-4 ~70 minecraft:deepslate_bricks
-fill ~18 ~-4 ~62 ~18 ~-4 ~62 minecraft:deepslate_bricks
-fill ~18 ~-4 ~69 ~18 ~-4 ~70 minecraft:deepslate_bricks
-fill ~30 ~-4 ~59 ~30 ~-4 ~59 minecraft:deepslate_bricks
-fill ~30 ~-4 ~52 ~31 ~-4 ~52 minecraft:deepslate_bricks
-fill ~30 ~-4 ~60 ~31 ~-4 ~60 minecraft:deepslate_bricks
-fill ~38 ~-4 ~52 ~38 ~-4 ~52 minecraft:deepslate_bricks
-fill ~38 ~-4 ~59 ~38 ~-4 ~60 minecraft:deepslate_bricks
-fill ~10 ~-4 ~63 ~10 ~-4 ~63 minecraft:mossy_stone_bricks
-fill ~17 ~-4 ~62 ~17 ~-4 ~62 minecraft:mossy_stone_bricks
-fill ~17 ~-4 ~70 ~17 ~-4 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-4 ~63 ~18 ~-4 ~63 minecraft:mossy_stone_bricks
-fill ~30 ~-4 ~53 ~30 ~-4 ~53 minecraft:mossy_stone_bricks
-fill ~37 ~-4 ~52 ~37 ~-4 ~52 minecraft:mossy_stone_bricks
-fill ~37 ~-4 ~60 ~37 ~-4 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-4 ~53 ~38 ~-4 ~53 minecraft:mossy_stone_bricks
-fill ~10 ~-3 ~63 ~10 ~-3 ~63 minecraft:cracked_deepslate_bricks
-fill ~17 ~-3 ~62 ~17 ~-3 ~62 minecraft:cracked_deepslate_bricks
-fill ~17 ~-3 ~70 ~17 ~-3 ~70 minecraft:cracked_deepslate_bricks
-fill ~18 ~-3 ~63 ~18 ~-3 ~63 minecraft:cracked_deepslate_bricks
-fill ~30 ~-3 ~53 ~30 ~-3 ~53 minecraft:cracked_deepslate_bricks
-fill ~37 ~-3 ~52 ~37 ~-3 ~52 minecraft:cracked_deepslate_bricks
-fill ~37 ~-3 ~60 ~37 ~-3 ~60 minecraft:cracked_deepslate_bricks
-fill ~38 ~-3 ~53 ~38 ~-3 ~53 minecraft:cracked_deepslate_bricks
-fill ~10 ~-3 ~69 ~10 ~-3 ~69 minecraft:deepslate_bricks
-fill ~11 ~-3 ~62 ~11 ~-3 ~62 minecraft:deepslate_bricks
-fill ~11 ~-3 ~70 ~11 ~-3 ~70 minecraft:deepslate_bricks
-fill ~18 ~-3 ~69 ~18 ~-3 ~69 minecraft:deepslate_bricks
-fill ~30 ~-3 ~59 ~30 ~-3 ~59 minecraft:deepslate_bricks
-fill ~31 ~-3 ~52 ~31 ~-3 ~52 minecraft:deepslate_bricks
-fill ~31 ~-3 ~60 ~31 ~-3 ~60 minecraft:deepslate_bricks
-fill ~38 ~-3 ~59 ~38 ~-3 ~59 minecraft:deepslate_bricks
-fill ~10 ~-3 ~62 ~10 ~-3 ~62 minecraft:mossy_stone_bricks
-fill ~10 ~-3 ~70 ~10 ~-3 ~70 minecraft:mossy_stone_bricks
-fill ~18 ~-3 ~62 ~18 ~-3 ~62 minecraft:mossy_stone_bricks
-fill ~18 ~-3 ~70 ~18 ~-3 ~70 minecraft:mossy_stone_bricks
-fill ~30 ~-3 ~52 ~30 ~-3 ~52 minecraft:mossy_stone_bricks
-fill ~30 ~-3 ~60 ~30 ~-3 ~60 minecraft:mossy_stone_bricks
-fill ~38 ~-3 ~52 ~38 ~-3 ~52 minecraft:mossy_stone_bricks
-fill ~38 ~-3 ~60 ~38 ~-3 ~60 minecraft:mossy_stone_bricks
-fill ~10 ~-2 ~63 ~10 ~-2 ~63 minecraft:chiseled_stone_bricks
-fill ~10 ~-2 ~69 ~10 ~-2 ~69 minecraft:chiseled_stone_bricks
-fill ~10 ~-2 ~62 ~11 ~-2 ~62 minecraft:chiseled_stone_bricks
-fill ~10 ~-2 ~70 ~11 ~-2 ~70 minecraft:chiseled_stone_bricks
-fill ~17 ~-2 ~62 ~18 ~-2 ~62 minecraft:chiseled_stone_bricks
-fill ~17 ~-2 ~70 ~18 ~-2 ~70 minecraft:chiseled_stone_bricks
-fill ~18 ~-2 ~63 ~18 ~-2 ~63 minecraft:chiseled_stone_bricks
-fill ~18 ~-2 ~69 ~18 ~-2 ~69 minecraft:chiseled_stone_bricks
-fill ~30 ~-2 ~53 ~30 ~-2 ~53 minecraft:chiseled_stone_bricks
-fill ~30 ~-2 ~59 ~30 ~-2 ~59 minecraft:chiseled_stone_bricks
-fill ~30 ~-2 ~52 ~31 ~-2 ~52 minecraft:chiseled_stone_bricks
-fill ~30 ~-2 ~60 ~31 ~-2 ~60 minecraft:chiseled_stone_bricks
-fill ~37 ~-2 ~52 ~38 ~-2 ~52 minecraft:chiseled_stone_bricks
-fill ~37 ~-2 ~60 ~38 ~-2 ~60 minecraft:chiseled_stone_bricks
-fill ~38 ~-2 ~53 ~38 ~-2 ~53 minecraft:chiseled_stone_bricks
-fill ~38 ~-2 ~59 ~38 ~-2 ~59 minecraft:chiseled_stone_bricks
-fill ~11 ~-1 ~64 ~11 ~-1 ~68 minecraft:deepslate_bricks
-fill ~11 ~-1 ~63 ~17 ~-1 ~63 minecraft:deepslate_bricks
-fill ~11 ~-1 ~69 ~17 ~-1 ~69 minecraft:deepslate_bricks
-fill ~17 ~-1 ~64 ~17 ~-1 ~68 minecraft:deepslate_bricks
-fill ~31 ~-1 ~54 ~31 ~-1 ~58 minecraft:deepslate_bricks
-fill ~31 ~-1 ~53 ~37 ~-1 ~53 minecraft:deepslate_bricks
-fill ~31 ~-1 ~59 ~37 ~-1 ~59 minecraft:deepslate_bricks
-fill ~37 ~-1 ~54 ~37 ~-1 ~58 minecraft:deepslate_bricks
-fill ~11 ~0 ~63 ~11 ~0 ~63 minecraft:chiseled_stone_bricks
-fill ~11 ~0 ~69 ~11 ~0 ~69 minecraft:chiseled_stone_bricks
-fill ~17 ~0 ~63 ~17 ~0 ~63 minecraft:chiseled_stone_bricks
-fill ~17 ~0 ~69 ~17 ~0 ~69 minecraft:chiseled_stone_bricks
-fill ~31 ~0 ~53 ~31 ~0 ~53 minecraft:chiseled_stone_bricks
-fill ~31 ~0 ~59 ~31 ~0 ~59 minecraft:chiseled_stone_bricks
-fill ~37 ~0 ~53 ~37 ~0 ~53 minecraft:chiseled_stone_bricks
-fill ~37 ~0 ~59 ~37 ~0 ~59 minecraft:chiseled_stone_bricks
-fill ~11 ~0 ~64 ~11 ~0 ~68 minecraft:deepslate_bricks
-fill ~12 ~0 ~63 ~16 ~0 ~63 minecraft:deepslate_bricks
-fill ~12 ~0 ~69 ~16 ~0 ~69 minecraft:deepslate_bricks
-fill ~17 ~0 ~64 ~17 ~0 ~68 minecraft:deepslate_bricks
-fill ~31 ~0 ~54 ~31 ~0 ~58 minecraft:deepslate_bricks
-fill ~32 ~0 ~53 ~36 ~0 ~53 minecraft:deepslate_bricks
-fill ~32 ~0 ~59 ~36 ~0 ~59 minecraft:deepslate_bricks
-fill ~37 ~0 ~54 ~37 ~0 ~58 minecraft:deepslate_bricks
-# 1.9.117 relief map update patches
-fill ~30 ~-14 ~67 ~34 ~-14 ~67 minecraft:grass_block
-fill ~31 ~-14 ~68 ~36 ~-14 ~68 minecraft:grass_block
-fill ~32 ~-14 ~69 ~37 ~-14 ~69 minecraft:grass_block
-fill ~33 ~-14 ~70 ~37 ~-14 ~70 minecraft:grass_block
-fill ~34 ~-14 ~71 ~37 ~-14 ~71 minecraft:grass_block
-fill ~30 ~-13 ~67 ~34 ~-13 ~67 minecraft:air
-fill ~31 ~-13 ~68 ~36 ~-13 ~68 minecraft:air
-fill ~32 ~-13 ~69 ~37 ~-13 ~69 minecraft:air
-fill ~33 ~-13 ~70 ~37 ~-13 ~70 minecraft:air
-fill ~35 ~-13 ~71 ~37 ~-13 ~71 minecraft:air
-fill ~34 ~-13 ~71 ~34 ~-13 ~71 minecraft:fern
-fill ~8 ~-13 ~58 ~8 ~-13 ~59 minecraft:grass_block
-fill ~9 ~-13 ~49 ~16 ~-13 ~49 minecraft:grass_block
-fill ~10 ~-13 ~45 ~12 ~-13 ~45 minecraft:grass_block
-fill ~10 ~-13 ~46 ~13 ~-13 ~46 minecraft:grass_block
-fill ~10 ~-13 ~48 ~15 ~-13 ~48 minecraft:grass_block
-fill ~11 ~-13 ~47 ~14 ~-13 ~47 minecraft:grass_block
-fill ~16 ~-13 ~50 ~27 ~-13 ~50 minecraft:grass_block
-fill ~17 ~-13 ~57 ~25 ~-13 ~57 minecraft:grass_block
-fill ~17 ~-13 ~51 ~26 ~-13 ~51 minecraft:grass_block
-fill ~18 ~-13 ~52 ~25 ~-13 ~52 minecraft:grass_block
-fill ~18 ~-13 ~56 ~25 ~-13 ~56 minecraft:grass_block
-fill ~19 ~-13 ~49 ~19 ~-13 ~49 minecraft:grass_block
-fill ~19 ~-13 ~53 ~25 ~-13 ~53 minecraft:grass_block
-fill ~19 ~-13 ~55 ~25 ~-13 ~55 minecraft:grass_block
-fill ~19 ~-13 ~58 ~25 ~-13 ~58 minecraft:grass_block
-fill ~20 ~-13 ~54 ~25 ~-13 ~54 minecraft:grass_block
-fill ~20 ~-13 ~59 ~25 ~-13 ~59 minecraft:grass_block
-fill ~21 ~-13 ~60 ~25 ~-13 ~60 minecraft:grass_block
-fill ~22 ~-13 ~49 ~22 ~-13 ~49 minecraft:grass_block
-fill ~22 ~-13 ~71 ~22 ~-13 ~71 minecraft:grass_block
-fill ~22 ~-13 ~61 ~26 ~-13 ~61 minecraft:grass_block
-fill ~23 ~-13 ~70 ~23 ~-13 ~70 minecraft:grass_block
-fill ~23 ~-13 ~69 ~24 ~-13 ~69 minecraft:grass_block
-fill ~23 ~-13 ~68 ~25 ~-13 ~68 minecraft:grass_block
-fill ~23 ~-13 ~67 ~26 ~-13 ~67 minecraft:grass_block
-fill ~23 ~-13 ~62 ~27 ~-13 ~62 minecraft:grass_block
-fill ~23 ~-13 ~63 ~28 ~-13 ~63 minecraft:grass_block
-fill ~23 ~-13 ~64 ~29 ~-13 ~64 minecraft:grass_block
-fill ~23 ~-13 ~65 ~38 ~-13 ~65 minecraft:grass_block
-fill ~23 ~-13 ~66 ~39 ~-13 ~66 minecraft:grass_block
-fill ~24 ~-13 ~49 ~26 ~-13 ~49 minecraft:grass_block
-fill ~25 ~-13 ~48 ~25 ~-13 ~48 minecraft:grass_block
-fill ~25 ~-13 ~40 ~27 ~-13 ~40 minecraft:grass_block
-fill ~26 ~-13 ~47 ~26 ~-13 ~47 minecraft:grass_block
-fill ~26 ~-13 ~41 ~28 ~-13 ~41 minecraft:grass_block
-fill ~27 ~-13 ~46 ~27 ~-13 ~46 minecraft:grass_block
-fill ~27 ~-13 ~42 ~29 ~-13 ~42 minecraft:grass_block
-fill ~27 ~-13 ~44 ~31 ~-13 ~44 minecraft:grass_block
-fill ~28 ~-13 ~43 ~30 ~-13 ~43 minecraft:grass_block
-fill ~28 ~-13 ~45 ~37 ~-13 ~45 minecraft:grass_block
-fill ~29 ~-13 ~46 ~37 ~-13 ~46 minecraft:grass_block
-fill ~30 ~-13 ~47 ~30 ~-13 ~47 minecraft:grass_block
-fill ~32 ~-13 ~47 ~37 ~-13 ~47 minecraft:grass_block
-fill ~35 ~-13 ~67 ~39 ~-13 ~67 minecraft:grass_block
-fill ~37 ~-13 ~68 ~38 ~-13 ~68 minecraft:grass_block
-fill ~8 ~-12 ~58 ~8 ~-12 ~59 minecraft:air
-fill ~9 ~-12 ~49 ~16 ~-12 ~49 minecraft:air
-fill ~10 ~-12 ~48 ~10 ~-12 ~48 minecraft:air
-fill ~10 ~-12 ~45 ~12 ~-12 ~45 minecraft:air
-fill ~11 ~-12 ~47 ~14 ~-12 ~47 minecraft:air
-fill ~12 ~-12 ~46 ~13 ~-12 ~46 minecraft:air
-fill ~12 ~-12 ~48 ~15 ~-12 ~48 minecraft:air
-fill ~16 ~-12 ~50 ~21 ~-12 ~50 minecraft:air
-fill ~17 ~-12 ~57 ~17 ~-12 ~57 minecraft:air
-fill ~17 ~-12 ~51 ~25 ~-12 ~51 minecraft:air
-fill ~18 ~-12 ~52 ~21 ~-12 ~52 minecraft:air
-fill ~18 ~-12 ~56 ~25 ~-12 ~56 minecraft:air
-fill ~19 ~-12 ~49 ~19 ~-12 ~49 minecraft:air
-fill ~19 ~-12 ~58 ~22 ~-12 ~58 minecraft:air
-fill ~19 ~-12 ~55 ~24 ~-12 ~55 minecraft:air
-fill ~19 ~-12 ~53 ~25 ~-12 ~53 minecraft:air
-fill ~19 ~-12 ~57 ~25 ~-12 ~57 minecraft:air
-fill ~20 ~-12 ~54 ~25 ~-12 ~54 minecraft:air
-fill ~21 ~-12 ~60 ~22 ~-12 ~60 minecraft:air
-fill ~21 ~-12 ~59 ~25 ~-12 ~59 minecraft:air
-fill ~22 ~-12 ~49 ~22 ~-12 ~49 minecraft:air
-fill ~22 ~-12 ~71 ~22 ~-12 ~71 minecraft:air
-fill ~22 ~-12 ~61 ~26 ~-12 ~61 minecraft:air
-fill ~23 ~-12 ~64 ~23 ~-12 ~64 minecraft:air
-fill ~23 ~-12 ~70 ~23 ~-12 ~70 minecraft:air
-fill ~23 ~-12 ~67 ~24 ~-12 ~67 minecraft:air
-fill ~23 ~-12 ~69 ~24 ~-12 ~69 minecraft:air
-fill ~23 ~-12 ~52 ~25 ~-12 ~52 minecraft:air
-fill ~23 ~-12 ~62 ~25 ~-12 ~62 minecraft:air
-fill ~23 ~-12 ~68 ~25 ~-12 ~68 minecraft:air
-fill ~23 ~-12 ~66 ~26 ~-12 ~66 minecraft:air
-fill ~23 ~-12 ~50 ~27 ~-12 ~50 minecraft:air
-fill ~23 ~-12 ~63 ~28 ~-12 ~63 minecraft:air
-fill ~23 ~-12 ~65 ~38 ~-12 ~65 minecraft:air
-fill ~24 ~-12 ~58 ~25 ~-12 ~58 minecraft:air
-fill ~24 ~-12 ~60 ~25 ~-12 ~60 minecraft:air
-fill ~24 ~-12 ~49 ~26 ~-12 ~49 minecraft:air
-fill ~25 ~-12 ~48 ~25 ~-12 ~48 minecraft:air
-fill ~25 ~-12 ~40 ~27 ~-12 ~40 minecraft:air
-fill ~25 ~-12 ~64 ~28 ~-12 ~64 minecraft:air
-fill ~26 ~-12 ~47 ~26 ~-12 ~47 minecraft:air
-fill ~26 ~-12 ~67 ~26 ~-12 ~67 minecraft:air
-fill ~26 ~-12 ~41 ~28 ~-12 ~41 minecraft:air
-fill ~27 ~-12 ~46 ~27 ~-12 ~46 minecraft:air
-fill ~27 ~-12 ~62 ~27 ~-12 ~62 minecraft:air
-fill ~27 ~-12 ~42 ~29 ~-12 ~42 minecraft:air
-fill ~27 ~-12 ~44 ~31 ~-12 ~44 minecraft:air
-fill ~28 ~-12 ~66 ~28 ~-12 ~66 minecraft:air
-fill ~28 ~-12 ~43 ~30 ~-12 ~43 minecraft:air
-fill ~28 ~-12 ~45 ~37 ~-12 ~45 minecraft:air
-fill ~29 ~-12 ~46 ~37 ~-12 ~46 minecraft:air
-fill ~30 ~-12 ~47 ~30 ~-12 ~47 minecraft:air
-fill ~31 ~-12 ~66 ~39 ~-12 ~66 minecraft:air
-fill ~32 ~-12 ~47 ~37 ~-12 ~47 minecraft:air
-fill ~34 ~-12 ~71 ~34 ~-12 ~71 minecraft:air
-fill ~35 ~-12 ~67 ~39 ~-12 ~67 minecraft:air
-fill ~37 ~-12 ~68 ~38 ~-12 ~68 minecraft:air
-fill ~18 ~-12 ~57 ~18 ~-12 ~57 minecraft:azure_bluet
-fill ~29 ~-12 ~64 ~29 ~-12 ~64 minecraft:azure_bluet
-fill ~10 ~-12 ~46 ~10 ~-12 ~46 minecraft:dandelion
-fill ~22 ~-12 ~50 ~22 ~-12 ~50 minecraft:dandelion
-fill ~11 ~-12 ~46 ~11 ~-12 ~46 minecraft:fern
-fill ~11 ~-12 ~48 ~11 ~-12 ~48 minecraft:fern
-fill ~27 ~-12 ~66 ~27 ~-12 ~66 minecraft:fern
-fill ~20 ~-12 ~59 ~20 ~-12 ~59 minecraft:poppy
-fill ~26 ~-12 ~62 ~26 ~-12 ~62 minecraft:poppy
-fill ~22 ~-12 ~52 ~22 ~-12 ~52 minecraft:short_grass
-fill ~23 ~-12 ~58 ~23 ~-12 ~58 minecraft:short_grass
-fill ~23 ~-12 ~60 ~23 ~-12 ~60 minecraft:short_grass
-fill ~24 ~-12 ~64 ~24 ~-12 ~64 minecraft:short_grass
-fill ~25 ~-12 ~55 ~25 ~-12 ~55 minecraft:short_grass
-fill ~25 ~-12 ~67 ~25 ~-12 ~67 minecraft:short_grass
-fill ~26 ~-12 ~51 ~26 ~-12 ~51 minecraft:short_grass
-fill ~29 ~-12 ~66 ~30 ~-12 ~66 minecraft:short_grass
-fill ~10 ~-11 ~46 ~11 ~-11 ~46 minecraft:air
-fill ~11 ~-11 ~48 ~11 ~-11 ~48 minecraft:air
-fill ~18 ~-11 ~57 ~18 ~-11 ~57 minecraft:air
-fill ~20 ~-11 ~59 ~20 ~-11 ~59 minecraft:air
-fill ~22 ~-11 ~50 ~22 ~-11 ~50 minecraft:air
-fill ~22 ~-11 ~52 ~22 ~-11 ~52 minecraft:air
-fill ~23 ~-11 ~58 ~23 ~-11 ~58 minecraft:air
-fill ~23 ~-11 ~60 ~23 ~-11 ~60 minecraft:air
-fill ~24 ~-11 ~64 ~24 ~-11 ~64 minecraft:air
-fill ~25 ~-11 ~55 ~25 ~-11 ~55 minecraft:air
-fill ~25 ~-11 ~67 ~25 ~-11 ~67 minecraft:air
-fill ~26 ~-11 ~51 ~26 ~-11 ~51 minecraft:air
-fill ~26 ~-11 ~62 ~26 ~-11 ~62 minecraft:air
-fill ~27 ~-11 ~66 ~27 ~-11 ~66 minecraft:air
-fill ~29 ~-11 ~64 ~29 ~-11 ~64 minecraft:air
-fill ~29 ~-11 ~66 ~30 ~-11 ~66 minecraft:air
-fillbiome ~8 ~-20 ~40 ~23 ~8 ~55 minecraft:plains
-fillbiome ~24 ~-20 ~40 ~39 ~8 ~55 minecraft:plains
-fillbiome ~8 ~-20 ~56 ~23 ~8 ~71 minecraft:plains
-fillbiome ~24 ~-20 ~56 ~39 ~8 ~71 minecraft:plains
+fill ~0 ~-24 ~40 ~39 ~-5 ~79 minecraft:air
+fill ~0 ~-4 ~40 ~39 ~15 ~79 minecraft:air
+fill ~0 ~16 ~40 ~39 ~35 ~79 minecraft:air
+fill ~0 ~36 ~40 ~39 ~48 ~79 minecraft:air
+fill ~0 ~-24 ~40 ~39 ~-12 ~79 minecraft:deepslate
+fill ~0 ~-11 ~40 ~39 ~-5 ~79 minecraft:stone
+fill ~0 ~-4 ~40 ~39 ~-4 ~53 minecraft:stone
+setblock ~39 ~-4 ~54 minecraft:dirt
+fill ~0 ~-4 ~54 ~38 ~-4 ~54 minecraft:stone
+fill ~0 ~-4 ~55 ~37 ~-4 ~55 minecraft:stone
+fill ~38 ~-4 ~55 ~39 ~-4 ~55 minecraft:dirt
+fill ~0 ~-4 ~56 ~36 ~-4 ~56 minecraft:stone
+fill ~37 ~-4 ~56 ~39 ~-4 ~56 minecraft:dirt
+fill ~36 ~-4 ~57 ~39 ~-4 ~57 minecraft:dirt
+fill ~0 ~-4 ~57 ~35 ~-4 ~57 minecraft:stone
+fill ~0 ~-4 ~58 ~33 ~-4 ~58 minecraft:stone
+fill ~34 ~-4 ~58 ~39 ~-4 ~58 minecraft:dirt
+fill ~0 ~-4 ~59 ~32 ~-4 ~59 minecraft:stone
+fill ~33 ~-4 ~59 ~39 ~-4 ~59 minecraft:dirt
+fill ~31 ~-4 ~60 ~39 ~-4 ~60 minecraft:dirt
+fill ~0 ~-4 ~60 ~30 ~-4 ~60 minecraft:stone
+fill ~29 ~-4 ~61 ~39 ~-4 ~61 minecraft:dirt
+fill ~0 ~-4 ~61 ~28 ~-4 ~61 minecraft:stone
+fill ~27 ~-4 ~62 ~39 ~-4 ~62 minecraft:dirt
+fill ~0 ~-4 ~62 ~26 ~-4 ~62 minecraft:stone
+fill ~25 ~-4 ~63 ~39 ~-4 ~63 minecraft:dirt
+fill ~0 ~-4 ~63 ~24 ~-4 ~63 minecraft:stone
+fill ~0 ~-4 ~64 ~22 ~-4 ~66 minecraft:stone
+fill ~23 ~-4 ~64 ~39 ~-4 ~66 minecraft:dirt
+fill ~22 ~-4 ~67 ~39 ~-4 ~68 minecraft:dirt
+fill ~0 ~-4 ~67 ~21 ~-4 ~68 minecraft:stone
+fill ~0 ~-4 ~69 ~20 ~-4 ~69 minecraft:stone
+fill ~21 ~-4 ~69 ~39 ~-4 ~69 minecraft:dirt
+fill ~20 ~-4 ~70 ~39 ~-4 ~70 minecraft:dirt
+fill ~0 ~-4 ~70 ~19 ~-4 ~70 minecraft:stone
+fill ~19 ~-4 ~71 ~39 ~-4 ~71 minecraft:dirt
+fill ~0 ~-4 ~71 ~18 ~-4 ~71 minecraft:stone
+fill ~0 ~-4 ~72 ~16 ~-4 ~72 minecraft:stone
+fill ~17 ~-4 ~72 ~39 ~-4 ~72 minecraft:dirt
+fill ~13 ~-4 ~73 ~39 ~-4 ~73 minecraft:dirt
+fill ~0 ~-4 ~73 ~12 ~-4 ~73 minecraft:stone
+fill ~0 ~-4 ~74 ~7 ~-4 ~74 minecraft:stone
+fill ~8 ~-4 ~74 ~39 ~-4 ~74 minecraft:dirt
+fill ~0 ~-4 ~75 ~2 ~-4 ~75 minecraft:stone
+fill ~3 ~-4 ~75 ~39 ~-4 ~75 minecraft:dirt
+fill ~0 ~-4 ~76 ~39 ~-4 ~79 minecraft:dirt
+fill ~0 ~-3 ~40 ~39 ~-3 ~50 minecraft:stone
+setblock ~39 ~-3 ~51 minecraft:dirt
+fill ~0 ~-3 ~51 ~38 ~-3 ~51 minecraft:stone
+fill ~0 ~-3 ~52 ~37 ~-3 ~52 minecraft:stone
+fill ~38 ~-3 ~52 ~39 ~-3 ~52 minecraft:dirt
+fill ~0 ~-3 ~53 ~36 ~-3 ~53 minecraft:stone
+fill ~37 ~-3 ~53 ~39 ~-3 ~53 minecraft:dirt
+fill ~35 ~-3 ~54 ~39 ~-3 ~54 minecraft:dirt
+fill ~0 ~-3 ~54 ~34 ~-3 ~54 minecraft:stone
+fill ~0 ~-3 ~55 ~33 ~-3 ~55 minecraft:stone
+fill ~34 ~-3 ~55 ~39 ~-3 ~55 minecraft:dirt
+fill ~0 ~-3 ~56 ~31 ~-3 ~56 minecraft:stone
+fill ~32 ~-3 ~56 ~39 ~-3 ~56 minecraft:dirt
+fill ~31 ~-3 ~57 ~39 ~-3 ~57 minecraft:dirt
+fill ~0 ~-3 ~57 ~30 ~-3 ~57 minecraft:stone
+fill ~29 ~-3 ~58 ~39 ~-3 ~58 minecraft:dirt
+fill ~0 ~-3 ~58 ~28 ~-3 ~58 minecraft:stone
+fill ~27 ~-3 ~59 ~39 ~-3 ~59 minecraft:dirt
+fill ~0 ~-3 ~59 ~26 ~-3 ~59 minecraft:stone
+fill ~25 ~-3 ~60 ~39 ~-3 ~60 minecraft:dirt
+fill ~0 ~-3 ~60 ~24 ~-3 ~60 minecraft:stone
+fill ~24 ~-3 ~61 ~39 ~-3 ~61 minecraft:dirt
+fill ~0 ~-3 ~61 ~23 ~-3 ~61 minecraft:stone
+fill ~22 ~-3 ~62 ~39 ~-3 ~62 minecraft:dirt
+fill ~0 ~-3 ~62 ~21 ~-3 ~62 minecraft:stone
+fill ~19 ~-3 ~63 ~39 ~-3 ~63 minecraft:dirt
+fill ~0 ~-3 ~63 ~18 ~-3 ~63 minecraft:stone
+fill ~0 ~-3 ~64 ~16 ~-3 ~64 minecraft:stone
+fill ~17 ~-3 ~64 ~39 ~-3 ~64 minecraft:dirt
+fill ~0 ~-3 ~65 ~13 ~-3 ~65 minecraft:stone
+fill ~14 ~-3 ~65 ~39 ~-3 ~65 minecraft:dirt
+fill ~0 ~-3 ~66 ~10 ~-3 ~66 minecraft:stone
+fill ~11 ~-3 ~66 ~39 ~-3 ~66 minecraft:dirt
+fill ~6 ~-3 ~67 ~39 ~-3 ~67 minecraft:dirt
+fill ~0 ~-3 ~67 ~5 ~-3 ~67 minecraft:stone
+fill ~0 ~-3 ~68 ~39 ~-3 ~79 minecraft:dirt
+fill ~0 ~-2 ~40 ~39 ~-2 ~47 minecraft:stone
+setblock ~39 ~-2 ~48 minecraft:dirt
+fill ~0 ~-2 ~48 ~38 ~-2 ~48 minecraft:stone
+fill ~0 ~-2 ~49 ~36 ~-2 ~49 minecraft:stone
+fill ~37 ~-2 ~49 ~39 ~-2 ~49 minecraft:dirt
+fill ~36 ~-2 ~50 ~39 ~-2 ~50 minecraft:dirt
+fill ~0 ~-2 ~50 ~35 ~-2 ~50 minecraft:stone
+fill ~35 ~-2 ~51 ~39 ~-2 ~51 minecraft:dirt
+fill ~0 ~-2 ~51 ~34 ~-2 ~51 minecraft:stone
+fill ~0 ~-2 ~52 ~33 ~-2 ~52 minecraft:stone
+fill ~34 ~-2 ~52 ~39 ~-2 ~52 minecraft:dirt
+fill ~0 ~-2 ~53 ~31 ~-2 ~53 minecraft:stone
+fill ~32 ~-2 ~53 ~39 ~-2 ~53 minecraft:dirt
+fill ~31 ~-2 ~54 ~39 ~-2 ~54 minecraft:dirt
+fill ~0 ~-2 ~54 ~30 ~-2 ~54 minecraft:stone
+fill ~29 ~-2 ~55 ~39 ~-2 ~55 minecraft:dirt
+fill ~0 ~-2 ~55 ~28 ~-2 ~55 minecraft:stone
+fill ~27 ~-2 ~56 ~39 ~-2 ~56 minecraft:dirt
+fill ~0 ~-2 ~56 ~26 ~-2 ~56 minecraft:stone
+fill ~25 ~-2 ~57 ~39 ~-2 ~57 minecraft:dirt
+fill ~0 ~-2 ~57 ~24 ~-2 ~57 minecraft:stone
+fill ~24 ~-2 ~58 ~39 ~-2 ~58 minecraft:dirt
+fill ~0 ~-2 ~58 ~23 ~-2 ~58 minecraft:stone
+fill ~22 ~-2 ~59 ~39 ~-2 ~59 minecraft:dirt
+fill ~0 ~-2 ~59 ~21 ~-2 ~59 minecraft:stone
+fill ~20 ~-2 ~60 ~39 ~-2 ~60 minecraft:dirt
+fill ~0 ~-2 ~60 ~19 ~-2 ~60 minecraft:stone
+fill ~0 ~-2 ~61 ~16 ~-2 ~61 minecraft:stone
+fill ~17 ~-2 ~61 ~39 ~-2 ~61 minecraft:dirt
+fill ~0 ~-2 ~62 ~14 ~-2 ~62 minecraft:stone
+fill ~15 ~-2 ~62 ~39 ~-2 ~62 minecraft:dirt
+fill ~12 ~-2 ~63 ~39 ~-2 ~63 minecraft:dirt
+fill ~0 ~-2 ~63 ~11 ~-2 ~63 minecraft:stone
+fill ~0 ~-2 ~64 ~7 ~-2 ~64 minecraft:stone
+fill ~8 ~-2 ~64 ~39 ~-2 ~64 minecraft:dirt
+fill ~0 ~-2 ~65 ~2 ~-2 ~65 minecraft:stone
+fill ~3 ~-2 ~65 ~39 ~-2 ~65 minecraft:dirt
+fill ~0 ~-2 ~66 ~39 ~-2 ~79 minecraft:dirt
+fill ~0 ~-1 ~40 ~39 ~-1 ~43 minecraft:stone
+setblock ~39 ~-1 ~44 minecraft:dirt
+setblock ~39 ~3 ~44 minecraft:dirt
+fill ~0 ~-1 ~44 ~38 ~-1 ~44 minecraft:stone
+fill ~0 ~-1 ~45 ~37 ~-1 ~45 minecraft:stone
+fill ~38 ~-1 ~45 ~39 ~-1 ~45 minecraft:dirt
+fill ~0 ~-1 ~46 ~36 ~-1 ~46 minecraft:stone
+fill ~37 ~-1 ~46 ~39 ~-1 ~46 minecraft:dirt
+fill ~36 ~-1 ~47 ~39 ~-1 ~47 minecraft:dirt
+fill ~0 ~-1 ~47 ~35 ~-1 ~47 minecraft:stone
+fill ~35 ~-1 ~48 ~39 ~-1 ~48 minecraft:dirt
+fill ~0 ~-1 ~48 ~34 ~-1 ~48 minecraft:stone
+fill ~0 ~-1 ~49 ~32 ~-1 ~49 minecraft:stone
+fill ~33 ~-1 ~49 ~39 ~-1 ~49 minecraft:dirt
+fill ~0 ~-1 ~50 ~31 ~-1 ~50 minecraft:stone
+fill ~32 ~-1 ~50 ~39 ~-1 ~50 minecraft:dirt
+fill ~30 ~-1 ~51 ~39 ~-1 ~51 minecraft:dirt
+fill ~0 ~-1 ~51 ~29 ~-1 ~51 minecraft:stone
+fill ~29 ~-1 ~52 ~39 ~-1 ~52 minecraft:dirt
+fill ~0 ~-1 ~52 ~28 ~-1 ~52 minecraft:stone
+fill ~27 ~-1 ~53 ~39 ~-1 ~53 minecraft:dirt
+fill ~0 ~-1 ~53 ~26 ~-1 ~53 minecraft:stone
+setblock ~39 ~-1 ~54 minecraft:grass_block
+fill ~25 ~-1 ~54 ~38 ~-1 ~54 minecraft:dirt
+fill ~0 ~-1 ~54 ~24 ~-1 ~54 minecraft:stone
+fill ~38 ~-1 ~55 ~39 ~-1 ~55 minecraft:grass_block
+fill ~0 ~-1 ~55 ~23 ~-1 ~55 minecraft:stone
+fill ~24 ~-1 ~55 ~37 ~-1 ~55 minecraft:dirt
+fill ~37 ~-1 ~56 ~39 ~-1 ~56 minecraft:grass_block
+fill ~22 ~-1 ~56 ~36 ~-1 ~56 minecraft:dirt
+fill ~0 ~-1 ~56 ~21 ~-1 ~56 minecraft:stone
+fill ~19 ~-1 ~57 ~35 ~-1 ~57 minecraft:dirt
+fill ~36 ~-1 ~57 ~39 ~-1 ~57 minecraft:grass_block
+fill ~0 ~-1 ~57 ~18 ~-1 ~57 minecraft:stone
+fill ~17 ~-1 ~58 ~33 ~-1 ~58 minecraft:dirt
+fill ~34 ~-1 ~58 ~39 ~-1 ~58 minecraft:grass_block
+fill ~0 ~-1 ~58 ~16 ~-1 ~58 minecraft:stone
+fill ~0 ~-1 ~59 ~14 ~-1 ~59 minecraft:stone
+fill ~15 ~-1 ~59 ~32 ~-1 ~59 minecraft:dirt
+fill ~33 ~-1 ~59 ~39 ~-1 ~59 minecraft:grass_block
+fill ~31 ~-1 ~60 ~39 ~-1 ~60 minecraft:grass_block
+fill ~0 ~-1 ~60 ~11 ~-1 ~60 minecraft:stone
+fill ~12 ~-1 ~60 ~30 ~-1 ~60 minecraft:dirt
+fill ~9 ~-1 ~61 ~28 ~-1 ~61 minecraft:dirt
+fill ~0 ~-1 ~61 ~8 ~-1 ~61 minecraft:stone
+fill ~29 ~-1 ~61 ~39 ~-1 ~61 minecraft:grass_block
+fill ~27 ~-1 ~62 ~39 ~-1 ~62 minecraft:grass_block
+fill ~4 ~-1 ~62 ~26 ~-1 ~62 minecraft:dirt
+fill ~0 ~-1 ~62 ~3 ~-1 ~62 minecraft:stone
+fill ~0 ~-1 ~63 ~24 ~-1 ~63 minecraft:dirt
+fill ~25 ~-1 ~63 ~39 ~-1 ~63 minecraft:grass_block
+fill ~23 ~-1 ~64 ~39 ~-1 ~66 minecraft:grass_block
+fill ~0 ~-1 ~64 ~22 ~-1 ~66 minecraft:dirt
+fill ~22 ~-1 ~67 ~39 ~-1 ~68 minecraft:grass_block
+fill ~0 ~-1 ~67 ~21 ~-1 ~68 minecraft:dirt
+fill ~0 ~-1 ~69 ~20 ~-1 ~69 minecraft:dirt
+fill ~21 ~-1 ~69 ~39 ~-1 ~69 minecraft:grass_block
+fill ~20 ~-1 ~70 ~39 ~-1 ~70 minecraft:grass_block
+fill ~0 ~-1 ~70 ~19 ~-1 ~70 minecraft:dirt
+fill ~0 ~-1 ~71 ~18 ~-1 ~71 minecraft:dirt
+fill ~19 ~-1 ~71 ~39 ~-1 ~71 minecraft:grass_block
+fill ~20 ~-1 ~72 ~39 ~-1 ~72 minecraft:grass_block
+setblock ~17 ~-1 ~72 minecraft:coarse_dirt
+fill ~0 ~-1 ~72 ~16 ~-1 ~72 minecraft:dirt
+fill ~18 ~-1 ~72 ~19 ~-1 ~72 minecraft:dirt_path
+fill ~18 ~-1 ~73 ~19 ~-1 ~73 minecraft:coarse_dirt
+fill ~14 ~-1 ~73 ~16 ~-1 ~73 minecraft:coarse_dirt
+setblock ~17 ~-1 ~73 minecraft:dirt_path
+fill ~0 ~-1 ~73 ~12 ~-1 ~73 minecraft:dirt
+fill ~21 ~-1 ~73 ~39 ~-1 ~73 minecraft:grass_block
+setblock ~20 ~-1 ~73 minecraft:dirt_path
+setblock ~13 ~-1 ~73 minecraft:grass_block
+setblock ~21 ~-1 ~74 minecraft:dirt_path
+setblock ~20 ~-1 ~74 minecraft:coarse_dirt
+fill ~8 ~-1 ~74 ~13 ~-1 ~74 minecraft:grass_block
+fill ~22 ~-1 ~74 ~39 ~-1 ~74 minecraft:grass_block
+fill ~0 ~-1 ~74 ~7 ~-1 ~74 minecraft:dirt
+fill ~14 ~-1 ~74 ~19 ~-1 ~74 minecraft:dirt_path
+setblock ~19 ~-1 ~75 minecraft:coarse_dirt
+fill ~3 ~-1 ~75 ~15 ~-1 ~75 minecraft:grass_block
+fill ~23 ~-1 ~75 ~39 ~-1 ~75 minecraft:grass_block
+fill ~20 ~-1 ~75 ~22 ~-1 ~75 minecraft:dirt_path
+fill ~16 ~-1 ~75 ~18 ~-1 ~75 minecraft:dirt_path
+fill ~0 ~-1 ~75 ~2 ~-1 ~75 minecraft:dirt
+setblock ~17 ~-1 ~76 minecraft:coarse_dirt
+fill ~18 ~-1 ~76 ~23 ~-1 ~76 minecraft:dirt_path
+fill ~0 ~-1 ~76 ~16 ~-1 ~76 minecraft:grass_block
+fill ~24 ~-1 ~76 ~39 ~-1 ~76 minecraft:grass_block
+fill ~25 ~-1 ~77 ~39 ~-1 ~77 minecraft:grass_block
+fill ~21 ~-1 ~77 ~24 ~-1 ~77 minecraft:dirt_path
+setblock ~20 ~-1 ~77 minecraft:coarse_dirt
+fill ~0 ~-1 ~77 ~17 ~-1 ~77 minecraft:grass_block
+fill ~18 ~-1 ~77 ~19 ~-1 ~77 minecraft:dirt_path
+fill ~0 ~-1 ~78 ~18 ~-1 ~78 minecraft:grass_block
+fill ~20 ~-1 ~78 ~22 ~-1 ~78 minecraft:coarse_dirt
+setblock ~19 ~-1 ~78 minecraft:dirt_path
+setblock ~25 ~-1 ~78 minecraft:coarse_dirt
+fill ~23 ~-1 ~78 ~24 ~-1 ~78 minecraft:dirt_path
+fill ~26 ~-1 ~78 ~39 ~-1 ~78 minecraft:grass_block
+fill ~27 ~-1 ~79 ~39 ~-1 ~79 minecraft:grass_block
+fill ~0 ~-1 ~79 ~19 ~-1 ~79 minecraft:grass_block
+fill ~25 ~-1 ~79 ~26 ~-1 ~79 minecraft:dirt_path
+fill ~20 ~-1 ~79 ~23 ~-1 ~79 minecraft:dirt_path
+setblock ~24 ~-1 ~79 minecraft:coarse_dirt
+fill ~0 ~0 ~40 ~39 ~0 ~40 minecraft:stone
+setblock ~39 ~0 ~41 minecraft:dirt
+fill ~0 ~0 ~41 ~38 ~0 ~41 minecraft:stone
+fill ~0 ~0 ~42 ~37 ~0 ~42 minecraft:stone
+fill ~38 ~0 ~42 ~39 ~0 ~42 minecraft:dirt
+fill ~0 ~0 ~43 ~36 ~0 ~43 minecraft:stone
+fill ~37 ~0 ~43 ~39 ~0 ~43 minecraft:dirt
+fill ~37 ~4 ~43 ~39 ~4 ~43 minecraft:dirt
+fill ~35 ~0 ~44 ~39 ~0 ~44 minecraft:dirt
+fill ~0 ~0 ~44 ~34 ~0 ~44 minecraft:stone
+fill ~0 ~0 ~45 ~33 ~0 ~45 minecraft:stone
+fill ~34 ~0 ~45 ~39 ~0 ~45 minecraft:dirt
+fill ~0 ~0 ~46 ~32 ~0 ~46 minecraft:stone
+fill ~33 ~0 ~46 ~39 ~0 ~46 minecraft:dirt
+fill ~0 ~0 ~47 ~31 ~0 ~47 minecraft:stone
+fill ~32 ~0 ~47 ~39 ~0 ~47 minecraft:dirt
+fill ~30 ~0 ~48 ~39 ~0 ~48 minecraft:dirt
+fill ~0 ~0 ~48 ~29 ~0 ~48 minecraft:stone
+fill ~29 ~0 ~49 ~39 ~0 ~49 minecraft:dirt
+fill ~0 ~0 ~49 ~28 ~0 ~49 minecraft:stone
+fill ~27 ~0 ~50 ~39 ~0 ~50 minecraft:dirt
+fill ~0 ~0 ~50 ~26 ~0 ~50 minecraft:stone
+setblock ~39 ~0 ~51 minecraft:grass_block
+fill ~25 ~0 ~51 ~38 ~0 ~51 minecraft:dirt
+fill ~0 ~0 ~51 ~24 ~0 ~51 minecraft:stone
+fill ~0 ~0 ~52 ~22 ~0 ~52 minecraft:stone
+fill ~38 ~0 ~52 ~39 ~0 ~52 minecraft:grass_block
+fill ~23 ~0 ~52 ~37 ~0 ~52 minecraft:dirt
+fill ~37 ~0 ~53 ~39 ~0 ~53 minecraft:grass_block
+fill ~0 ~0 ~53 ~20 ~0 ~53 minecraft:stone
+fill ~21 ~0 ~53 ~36 ~0 ~53 minecraft:dirt
+fill ~19 ~0 ~54 ~34 ~0 ~54 minecraft:dirt
+fill ~0 ~0 ~54 ~18 ~0 ~54 minecraft:stone
+fill ~35 ~0 ~54 ~38 ~0 ~54 minecraft:grass_block
+fill ~17 ~0 ~55 ~33 ~0 ~55 minecraft:dirt
+fill ~0 ~0 ~55 ~16 ~0 ~55 minecraft:stone
+fill ~34 ~0 ~55 ~37 ~0 ~55 minecraft:grass_block
+fill ~32 ~0 ~56 ~36 ~0 ~56 minecraft:grass_block
+fill ~0 ~0 ~56 ~13 ~0 ~56 minecraft:stone
+fill ~14 ~0 ~56 ~31 ~0 ~56 minecraft:dirt
+fill ~0 ~0 ~57 ~10 ~0 ~57 minecraft:stone
+fill ~11 ~0 ~57 ~30 ~0 ~57 minecraft:dirt
+fill ~31 ~0 ~57 ~35 ~0 ~57 minecraft:grass_block
+fill ~29 ~0 ~58 ~33 ~0 ~58 minecraft:grass_block
+fill ~0 ~0 ~58 ~7 ~0 ~58 minecraft:stone
+fill ~8 ~0 ~58 ~28 ~0 ~58 minecraft:dirt
+setblock ~36 ~0 ~58 minecraft:short_grass
+fill ~0 ~0 ~59 ~1 ~0 ~59 minecraft:stone
+fill ~27 ~0 ~59 ~32 ~0 ~59 minecraft:grass_block
+fill ~2 ~0 ~59 ~26 ~0 ~59 minecraft:dirt
+setblock ~37 ~0 ~59 minecraft:azure_bluet
+setblock ~32 ~0 ~60 minecraft:azure_bluet
+fill ~25 ~0 ~60 ~30 ~0 ~60 minecraft:grass_block
+fill ~0 ~0 ~60 ~24 ~0 ~60 minecraft:dirt
+fill ~0 ~0 ~61 ~23 ~0 ~61 minecraft:dirt
+fill ~24 ~0 ~61 ~28 ~0 ~61 minecraft:grass_block
+fill ~30 ~0 ~61 ~30 ~0 ~62 minecraft:short_grass
+fill ~22 ~0 ~62 ~26 ~0 ~62 minecraft:grass_block
+fill ~0 ~0 ~62 ~21 ~0 ~62 minecraft:dirt
+fill ~25 ~0 ~63 ~25 ~4 ~63 minecraft:birch_log
+fill ~0 ~0 ~63 ~18 ~0 ~63 minecraft:dirt
+fill ~19 ~0 ~63 ~24 ~0 ~63 minecraft:grass_block
+fill ~17 ~0 ~64 ~22 ~0 ~64 minecraft:grass_block
+fill ~0 ~0 ~64 ~16 ~0 ~64 minecraft:dirt
+setblock ~32 ~0 ~65 minecraft:short_grass
+fill ~14 ~0 ~65 ~22 ~0 ~65 minecraft:grass_block
+fill ~0 ~0 ~65 ~13 ~0 ~65 minecraft:dirt
+fill ~39 ~0 ~65 ~39 ~6 ~65 minecraft:oak_log
+fill ~13 ~0 ~66 ~22 ~0 ~66 minecraft:grass_block
+fill ~38 ~0 ~66 ~39 ~0 ~66 minecraft:short_grass
+setblock ~35 ~0 ~66 minecraft:short_grass
+fill ~0 ~0 ~66 ~10 ~0 ~66 minecraft:dirt
+fill ~11 ~0 ~66 ~12 ~0 ~66 minecraft:dirt_path
+setblock ~31 ~0 ~67 minecraft:short_grass
+fill ~10 ~0 ~67 ~13 ~0 ~67 minecraft:dirt_path
+fill ~14 ~0 ~67 ~21 ~0 ~67 minecraft:grass_block
+setblock ~6 ~0 ~67 minecraft:grass_block
+fill ~0 ~0 ~67 ~5 ~0 ~67 minecraft:dirt
+fill ~8 ~0 ~67 ~9 ~0 ~67 minecraft:coarse_dirt
+setblock ~7 ~0 ~67 minecraft:dirt_path
+fill ~11 ~0 ~68 ~13 ~0 ~68 minecraft:dirt_path
+setblock ~28 ~0 ~68 minecraft:short_grass
+fill ~1 ~0 ~68 ~7 ~0 ~68 minecraft:grass_block
+setblock ~10 ~0 ~68 minecraft:coarse_dirt
+setblock ~30 ~0 ~68 minecraft:allium
+setblock ~0 ~0 ~68 minecraft:dirt_path
+setblock ~14 ~0 ~68 minecraft:coarse_dirt
+fill ~15 ~0 ~68 ~21 ~0 ~68 minecraft:grass_block
+fill ~8 ~0 ~68 ~9 ~0 ~68 minecraft:dirt_path
+setblock ~34 ~0 ~69 minecraft:dandelion
+fill ~0 ~0 ~69 ~8 ~0 ~69 minecraft:grass_block
+setblock ~12 ~0 ~69 minecraft:coarse_dirt
+fill ~17 ~0 ~69 ~20 ~0 ~69 minecraft:grass_block
+fill ~13 ~0 ~69 ~16 ~0 ~69 minecraft:dirt_path
+fill ~9 ~0 ~69 ~11 ~0 ~69 minecraft:dirt_path
+setblock ~28 ~0 ~70 minecraft:short_grass
+setblock ~38 ~0 ~70 minecraft:oxeye_daisy
+fill ~17 ~0 ~70 ~19 ~0 ~70 minecraft:grass_block
+fill ~10 ~0 ~70 ~16 ~0 ~70 minecraft:dirt_path
+fill ~20 ~0 ~70 ~23 ~0 ~70 minecraft:oak_log[axis=x]
+fill ~0 ~0 ~70 ~9 ~0 ~70 minecraft:grass_block
+fill ~33 ~0 ~70 ~34 ~0 ~70 minecraft:short_grass
+fill ~11 ~0 ~71 ~15 ~0 ~71 minecraft:dirt_path
+fill ~0 ~0 ~71 ~10 ~0 ~71 minecraft:grass_block
+fill ~17 ~0 ~71 ~18 ~0 ~71 minecraft:dirt_path
+setblock ~22 ~0 ~71 minecraft:short_grass
+fill ~16 ~0 ~71 ~16 ~0 ~72 minecraft:coarse_dirt
+setblock ~13 ~0 ~72 minecraft:coarse_dirt
+fill ~0 ~0 ~72 ~11 ~0 ~72 minecraft:grass_block
+setblock ~12 ~0 ~72 minecraft:dirt_path
+setblock ~29 ~0 ~72 minecraft:short_grass
+setblock ~25 ~0 ~72 minecraft:short_grass
+fill ~36 ~0 ~72 ~36 ~4 ~72 minecraft:birch_log
+fill ~14 ~0 ~72 ~15 ~0 ~72 minecraft:dirt_path
+setblock ~38 ~0 ~73 minecraft:cornflower
+setblock ~28 ~0 ~73 minecraft:short_grass
+fill ~24 ~0 ~73 ~24 ~6 ~73 minecraft:oak_log
+fill ~0 ~0 ~73 ~12 ~0 ~73 minecraft:grass_block
+fill ~0 ~0 ~74 ~7 ~0 ~74 minecraft:grass_block
+fill ~0 ~0 ~75 ~2 ~0 ~75 minecraft:grass_block
+setblock ~32 ~0 ~75 minecraft:azure_bluet
+fill ~35 ~0 ~75 ~36 ~0 ~75 minecraft:short_grass
+setblock ~39 ~0 ~75 minecraft:short_grass
+setblock ~13 ~0 ~76 minecraft:short_grass
+setblock ~9 ~0 ~76 minecraft:short_grass
+setblock ~28 ~0 ~77 minecraft:short_grass
+fill ~10 ~0 ~77 ~11 ~0 ~77 minecraft:short_grass
+setblock ~26 ~0 ~77 minecraft:cornflower
+setblock ~30 ~0 ~77 minecraft:cornflower
+setblock ~16 ~0 ~77 minecraft:azure_bluet
+setblock ~17 ~0 ~77 minecraft:short_grass
+setblock ~3 ~0 ~78 minecraft:short_grass
+setblock ~0 ~0 ~78 minecraft:azure_bluet
+setblock ~35 ~0 ~79 minecraft:allium
+fill ~30 ~0 ~79 ~30 ~5 ~79 minecraft:birch_log
+fill ~36 ~1 ~40 ~39 ~1 ~40 minecraft:dirt
+fill ~0 ~1 ~40 ~35 ~1 ~40 minecraft:stone
+fill ~35 ~1 ~41 ~39 ~1 ~41 minecraft:dirt
+fill ~0 ~1 ~41 ~34 ~1 ~41 minecraft:stone
+fill ~0 ~1 ~42 ~33 ~1 ~42 minecraft:stone
+fill ~34 ~1 ~42 ~39 ~1 ~42 minecraft:dirt
+fill ~0 ~1 ~43 ~32 ~1 ~43 minecraft:stone
+fill ~33 ~1 ~43 ~39 ~1 ~43 minecraft:dirt
+fill ~31 ~1 ~44 ~39 ~1 ~44 minecraft:dirt
+fill ~0 ~1 ~44 ~30 ~1 ~44 minecraft:stone
+fill ~30 ~1 ~45 ~39 ~1 ~45 minecraft:dirt
+fill ~0 ~1 ~45 ~29 ~1 ~45 minecraft:stone
+fill ~29 ~1 ~46 ~39 ~1 ~46 minecraft:dirt
+fill ~0 ~1 ~46 ~28 ~1 ~46 minecraft:stone
+fill ~27 ~1 ~47 ~39 ~1 ~47 minecraft:dirt
+fill ~0 ~1 ~47 ~26 ~1 ~47 minecraft:stone
+setblock ~39 ~1 ~48 minecraft:grass_block
+fill ~25 ~1 ~48 ~38 ~1 ~48 minecraft:dirt
+fill ~0 ~1 ~48 ~24 ~1 ~48 minecraft:stone
+fill ~0 ~1 ~49 ~22 ~1 ~49 minecraft:stone
+fill ~37 ~1 ~49 ~39 ~1 ~49 minecraft:grass_block
+fill ~23 ~1 ~49 ~36 ~1 ~49 minecraft:dirt
+fill ~21 ~1 ~50 ~35 ~1 ~50 minecraft:dirt
+fill ~0 ~1 ~50 ~20 ~1 ~50 minecraft:stone
+fill ~36 ~1 ~50 ~39 ~1 ~50 minecraft:grass_block
+fill ~19 ~1 ~51 ~34 ~1 ~51 minecraft:dirt
+fill ~0 ~1 ~51 ~18 ~1 ~51 minecraft:stone
+fill ~35 ~1 ~51 ~38 ~1 ~51 minecraft:grass_block
+fill ~0 ~1 ~52 ~15 ~1 ~52 minecraft:stone
+fill ~16 ~1 ~52 ~33 ~1 ~52 minecraft:dirt
+fill ~34 ~1 ~52 ~37 ~1 ~52 minecraft:grass_block
+fill ~32 ~1 ~53 ~36 ~1 ~53 minecraft:grass_block
+fill ~0 ~1 ~53 ~13 ~1 ~53 minecraft:stone
+fill ~14 ~1 ~53 ~31 ~1 ~53 minecraft:dirt
+fill ~0 ~1 ~54 ~9 ~1 ~54 minecraft:stone
+fill ~31 ~1 ~54 ~34 ~1 ~54 minecraft:grass_block
+fill ~10 ~1 ~54 ~30 ~1 ~54 minecraft:dirt
+setblock ~36 ~1 ~54 minecraft:short_grass
+fill ~0 ~1 ~55 ~4 ~1 ~55 minecraft:stone
+fill ~5 ~1 ~55 ~28 ~1 ~55 minecraft:dirt
+fill ~29 ~1 ~55 ~33 ~1 ~55 minecraft:grass_block
+fill ~27 ~1 ~56 ~31 ~1 ~56 minecraft:grass_block
+fill ~0 ~1 ~56 ~26 ~1 ~56 minecraft:dirt
+fill ~25 ~1 ~57 ~30 ~1 ~57 minecraft:grass_block
+fill ~0 ~1 ~57 ~24 ~1 ~57 minecraft:dirt
+setblock ~32 ~1 ~57 minecraft:allium
+fill ~0 ~1 ~58 ~23 ~1 ~58 minecraft:dirt
+fill ~33 ~1 ~58 ~33 ~7 ~58 minecraft:oak_log
+fill ~30 ~1 ~58 ~30 ~7 ~58 minecraft:oak_log
+fill ~24 ~1 ~58 ~28 ~1 ~58 minecraft:grass_block
+fill ~22 ~1 ~59 ~26 ~1 ~59 minecraft:grass_block
+fill ~0 ~1 ~59 ~21 ~1 ~59 minecraft:dirt
+fill ~20 ~1 ~60 ~24 ~1 ~60 minecraft:grass_block
+fill ~0 ~1 ~60 ~19 ~1 ~60 minecraft:dirt
+fill ~0 ~1 ~61 ~16 ~1 ~61 minecraft:dirt
+setblock ~28 ~1 ~61 minecraft:azure_bluet
+fill ~17 ~1 ~61 ~23 ~1 ~61 minecraft:grass_block
+fill ~15 ~1 ~62 ~21 ~1 ~62 minecraft:grass_block
+fill ~0 ~1 ~62 ~14 ~1 ~62 minecraft:dirt
+fill ~12 ~1 ~63 ~18 ~1 ~63 minecraft:grass_block
+setblock ~20 ~1 ~63 minecraft:short_grass
+fill ~0 ~1 ~63 ~11 ~1 ~63 minecraft:dirt
+setblock ~8 ~1 ~64 minecraft:dirt_path
+fill ~11 ~1 ~64 ~16 ~1 ~64 minecraft:grass_block
+setblock ~10 ~1 ~64 minecraft:dirt_path
+fill ~0 ~1 ~64 ~7 ~1 ~64 minecraft:dirt
+setblock ~9 ~1 ~64 minecraft:coarse_dirt
+fill ~5 ~1 ~65 ~6 ~1 ~65 minecraft:dirt_path
+fill ~12 ~1 ~65 ~13 ~1 ~65 minecraft:grass_block
+fill ~7 ~1 ~65 ~8 ~1 ~65 minecraft:coarse_dirt
+fill ~3 ~1 ~65 ~4 ~1 ~65 minecraft:grass_block
+fill ~9 ~1 ~65 ~11 ~1 ~65 minecraft:dirt_path
+fill ~0 ~1 ~65 ~2 ~1 ~65 minecraft:dirt
+setblock ~0 ~1 ~66 minecraft:coarse_dirt
+setblock ~17 ~1 ~66 minecraft:poppy
+fill ~6 ~1 ~66 ~10 ~1 ~66 minecraft:dirt_path
+fill ~13 ~1 ~66 ~13 ~6 ~66 minecraft:oak_log
+setblock ~16 ~1 ~66 minecraft:allium
+fill ~1 ~1 ~66 ~5 ~1 ~67 minecraft:grass_block
+setblock ~6 ~1 ~67 minecraft:short_grass
+setblock ~0 ~1 ~67 minecraft:dirt_path
+setblock ~15 ~1 ~67 minecraft:cornflower
+fill ~16 ~1 ~68 ~17 ~1 ~68 minecraft:short_grass
+setblock ~4 ~1 ~69 minecraft:short_grass
+fill ~0 ~1 ~69 ~0 ~7 ~69 minecraft:oak_log
+setblock ~18 ~1 ~69 minecraft:short_grass
+setblock ~21 ~1 ~70 minecraft:moss_carpet
+setblock ~4 ~1 ~71 minecraft:poppy
+setblock ~5 ~1 ~72 minecraft:cornflower
+setblock ~3 ~1 ~73 minecraft:cornflower
+setblock ~0 ~1 ~75 minecraft:short_grass
+fill ~0 ~2 ~40 ~32 ~2 ~40 minecraft:stone
+fill ~33 ~2 ~40 ~39 ~2 ~40 minecraft:dirt
+fill ~31 ~2 ~41 ~39 ~2 ~41 minecraft:dirt
+fill ~0 ~2 ~41 ~30 ~2 ~41 minecraft:stone
+fill ~30 ~2 ~42 ~39 ~2 ~42 minecraft:dirt
+fill ~0 ~2 ~42 ~29 ~2 ~42 minecraft:stone
+fill ~28 ~2 ~43 ~39 ~2 ~43 minecraft:dirt
+fill ~0 ~2 ~43 ~27 ~2 ~43 minecraft:stone
+setblock ~39 ~2 ~44 minecraft:grass_block
+fill ~0 ~2 ~44 ~26 ~2 ~44 minecraft:stone
+fill ~27 ~2 ~44 ~38 ~2 ~44 minecraft:dirt
+fill ~25 ~2 ~45 ~39 ~2 ~45 minecraft:dirt
+fill ~0 ~2 ~45 ~24 ~2 ~45 minecraft:stone
+fill ~0 ~2 ~46 ~22 ~2 ~46 minecraft:stone
+fill ~37 ~2 ~46 ~39 ~2 ~46 minecraft:grass_block
+fill ~23 ~2 ~46 ~36 ~2 ~46 minecraft:dirt
+fill ~21 ~2 ~47 ~35 ~2 ~47 minecraft:dirt
+fill ~0 ~2 ~47 ~20 ~2 ~47 minecraft:stone
+fill ~36 ~2 ~47 ~39 ~2 ~47 minecraft:grass_block
+fill ~19 ~2 ~48 ~34 ~2 ~48 minecraft:dirt
+fill ~0 ~2 ~48 ~18 ~2 ~48 minecraft:stone
+fill ~35 ~2 ~48 ~38 ~2 ~48 minecraft:grass_block
+fill ~16 ~2 ~49 ~32 ~2 ~49 minecraft:dirt
+fill ~0 ~2 ~49 ~15 ~2 ~49 minecraft:stone
+fill ~33 ~2 ~49 ~36 ~2 ~49 minecraft:grass_block
+fill ~0 ~2 ~50 ~12 ~2 ~50 minecraft:stone
+fill ~13 ~2 ~50 ~31 ~2 ~50 minecraft:dirt
+fill ~32 ~2 ~50 ~35 ~2 ~50 minecraft:grass_block
+fill ~30 ~2 ~51 ~34 ~2 ~51 minecraft:grass_block
+fill ~0 ~2 ~51 ~7 ~2 ~51 minecraft:stone
+setblock ~38 ~2 ~51 minecraft:short_grass
+fill ~8 ~2 ~51 ~29 ~2 ~51 minecraft:dirt
+fill ~34 ~2 ~52 ~35 ~2 ~52 minecraft:short_grass
+fill ~29 ~2 ~52 ~33 ~2 ~52 minecraft:grass_block
+fill ~0 ~2 ~52 ~28 ~2 ~52 minecraft:dirt
+fill ~27 ~2 ~53 ~31 ~2 ~53 minecraft:grass_block
+fill ~0 ~2 ~53 ~26 ~2 ~53 minecraft:dirt
+setblock ~36 ~2 ~53 minecraft:dandelion
+fill ~25 ~2 ~54 ~30 ~2 ~54 minecraft:grass_block
+fill ~0 ~2 ~54 ~24 ~2 ~54 minecraft:dirt
+fill ~0 ~2 ~55 ~23 ~2 ~55 minecraft:dirt
+fill ~24 ~2 ~55 ~28 ~2 ~55 minecraft:grass_block
+fill ~22 ~2 ~56 ~26 ~2 ~56 minecraft:grass_block
+fill ~0 ~2 ~56 ~21 ~2 ~56 minecraft:dirt
+fill ~0 ~2 ~57 ~18 ~2 ~57 minecraft:dirt
+setblock ~26 ~2 ~57 minecraft:short_grass
+fill ~19 ~2 ~57 ~24 ~2 ~57 minecraft:grass_block
+fill ~17 ~2 ~58 ~23 ~2 ~58 minecraft:grass_block
+fill ~0 ~2 ~58 ~16 ~2 ~58 minecraft:dirt
+setblock ~27 ~2 ~58 minecraft:short_grass
+fill ~15 ~2 ~59 ~21 ~2 ~59 minecraft:grass_block
+fill ~0 ~2 ~59 ~14 ~2 ~59 minecraft:dirt
+fill ~12 ~2 ~60 ~19 ~2 ~60 minecraft:grass_block
+fill ~0 ~2 ~60 ~11 ~2 ~60 minecraft:dirt
+setblock ~23 ~2 ~60 minecraft:short_grass
+fill ~0 ~2 ~61 ~8 ~2 ~61 minecraft:dirt
+fill ~9 ~2 ~61 ~16 ~2 ~61 minecraft:grass_block
+fill ~24 ~2 ~61 ~26 ~3 ~61 minecraft:birch_leaves[persistent=true]
+fill ~23 ~2 ~62 ~27 ~3 ~62 minecraft:birch_leaves[persistent=true]
+fill ~4 ~2 ~62 ~7 ~2 ~62 minecraft:dirt_path
+fill ~8 ~2 ~62 ~14 ~2 ~62 minecraft:grass_block
+fill ~0 ~2 ~62 ~3 ~2 ~62 minecraft:dirt
+fill ~6 ~2 ~63 ~7 ~2 ~63 minecraft:coarse_dirt
+fill ~0 ~2 ~63 ~1 ~2 ~63 minecraft:dirt_path
+fill ~23 ~2 ~63 ~24 ~3 ~63 minecraft:birch_leaves[persistent=true]
+setblock ~3 ~2 ~63 minecraft:dirt_path
+fill ~10 ~2 ~63 ~11 ~2 ~63 minecraft:grass_block
+fill ~26 ~2 ~63 ~27 ~3 ~63 minecraft:birch_leaves[persistent=true]
+setblock ~4 ~2 ~63 minecraft:coarse_dirt
+setblock ~2 ~2 ~63 minecraft:coarse_dirt
+fill ~8 ~2 ~63 ~9 ~2 ~63 minecraft:dirt_path
+setblock ~5 ~2 ~63 minecraft:dirt_path
+fill ~23 ~2 ~64 ~27 ~2 ~64 minecraft:birch_leaves[persistent=true]
+fill ~4 ~2 ~64 ~7 ~2 ~64 minecraft:dirt_path
+fill ~1 ~2 ~64 ~3 ~2 ~64 minecraft:grass_block
+fill ~0 ~2 ~64 ~0 ~2 ~65 minecraft:dirt_path
+fill ~1 ~2 ~65 ~2 ~2 ~65 minecraft:grass_block
+fill ~24 ~2 ~65 ~26 ~3 ~65 minecraft:birch_leaves[persistent=true]
+fill ~36 ~2 ~70 ~37 ~2 ~70 minecraft:birch_leaves[persistent=true]
+fill ~34 ~2 ~71 ~38 ~2 ~71 minecraft:birch_leaves[persistent=true]
+fill ~37 ~2 ~72 ~38 ~3 ~72 minecraft:birch_leaves[persistent=true]
+fill ~34 ~2 ~72 ~35 ~3 ~72 minecraft:birch_leaves[persistent=true]
+fill ~34 ~2 ~73 ~38 ~3 ~73 minecraft:birch_leaves[persistent=true]
+fill ~35 ~2 ~74 ~37 ~3 ~74 minecraft:birch_leaves[persistent=true]
+fill ~31 ~3 ~40 ~39 ~6 ~40 minecraft:stone_bricks
+fill ~0 ~3 ~40 ~30 ~5 ~40 minecraft:dirt
+fill ~0 ~3 ~41 ~31 ~5 ~41 minecraft:dirt
+fill ~32 ~3 ~41 ~39 ~6 ~41 minecraft:stone_bricks
+setblock ~39 ~3 ~42 minecraft:grass_block
+setblock ~39 ~6 ~42 minecraft:grass_block
+fill ~34 ~3 ~42 ~38 ~8 ~42 minecraft:stone_bricks
+fill ~34 ~23 ~42 ~38 ~23 ~42 minecraft:stone_bricks
+fill ~34 ~26 ~42 ~38 ~26 ~42 minecraft:stone_bricks
+fill ~0 ~3 ~42 ~33 ~5 ~42 minecraft:dirt
+fill ~37 ~3 ~43 ~39 ~3 ~43 minecraft:grass_block
+fill ~0 ~3 ~43 ~36 ~3 ~43 minecraft:dirt
+fill ~0 ~3 ~44 ~34 ~3 ~44 minecraft:dirt
+fill ~35 ~3 ~44 ~38 ~3 ~44 minecraft:grass_block
+fill ~38 ~3 ~45 ~39 ~3 ~45 minecraft:grass_block
+fill ~0 ~3 ~45 ~37 ~3 ~45 minecraft:dirt
+fill ~33 ~3 ~46 ~36 ~3 ~46 minecraft:grass_block
+fill ~0 ~3 ~46 ~32 ~3 ~46 minecraft:dirt
+fill ~0 ~3 ~47 ~31 ~3 ~47 minecraft:dirt
+fill ~32 ~3 ~47 ~35 ~3 ~47 minecraft:grass_block
+fill ~37 ~3 ~47 ~38 ~3 ~47 minecraft:short_grass
+fill ~30 ~3 ~48 ~34 ~3 ~48 minecraft:grass_block
+fill ~0 ~3 ~48 ~29 ~3 ~48 minecraft:dirt
+setblock ~35 ~3 ~48 minecraft:short_grass
+setblock ~37 ~3 ~48 minecraft:short_grass
+fill ~29 ~3 ~49 ~32 ~3 ~49 minecraft:grass_block
+fill ~0 ~3 ~49 ~28 ~3 ~49 minecraft:dirt
+fill ~27 ~3 ~50 ~31 ~3 ~50 minecraft:grass_block
+fill ~0 ~3 ~50 ~26 ~3 ~50 minecraft:dirt
+setblock ~31 ~3 ~51 minecraft:short_grass
+fill ~25 ~3 ~51 ~29 ~3 ~51 minecraft:grass_block
+fill ~0 ~3 ~51 ~24 ~3 ~51 minecraft:dirt
+fill ~0 ~3 ~52 ~22 ~3 ~52 minecraft:dirt
+fill ~23 ~3 ~52 ~28 ~3 ~52 minecraft:grass_block
+fill ~0 ~3 ~53 ~20 ~3 ~53 minecraft:dirt
+fill ~21 ~3 ~53 ~26 ~3 ~53 minecraft:grass_block
+fill ~0 ~3 ~54 ~18 ~3 ~54 minecraft:dirt
+fill ~19 ~3 ~54 ~24 ~3 ~54 minecraft:grass_block
+setblock ~27 ~3 ~55 minecraft:short_grass
+fill ~0 ~3 ~55 ~16 ~3 ~55 minecraft:dirt
+fill ~17 ~3 ~55 ~23 ~3 ~55 minecraft:grass_block
+fill ~0 ~3 ~56 ~13 ~3 ~56 minecraft:dirt
+setblock ~26 ~3 ~56 minecraft:short_grass
+fill ~14 ~3 ~56 ~21 ~3 ~56 minecraft:grass_block
+fill ~11 ~3 ~57 ~18 ~3 ~57 minecraft:grass_block
+fill ~0 ~3 ~57 ~10 ~3 ~57 minecraft:dirt
+fill ~8 ~3 ~58 ~16 ~3 ~58 minecraft:grass_block
+setblock ~23 ~3 ~58 minecraft:short_grass
+setblock ~22 ~3 ~58 minecraft:azure_bluet
+fill ~0 ~3 ~58 ~7 ~3 ~58 minecraft:dirt
+fill ~0 ~3 ~59 ~1 ~3 ~59 minecraft:dirt
+setblock ~20 ~3 ~59 minecraft:short_grass
+fill ~5 ~3 ~59 ~14 ~3 ~59 minecraft:grass_block
+fill ~2 ~3 ~59 ~4 ~3 ~59 minecraft:dirt_path
+fill ~0 ~3 ~60 ~1 ~3 ~60 minecraft:dirt_path
+fill ~6 ~3 ~60 ~11 ~3 ~60 minecraft:grass_block
+setblock ~3 ~3 ~60 minecraft:dirt_path
+setblock ~14 ~3 ~60 minecraft:short_grass
+setblock ~4 ~3 ~60 minecraft:coarse_dirt
+setblock ~2 ~3 ~60 minecraft:coarse_dirt
+setblock ~5 ~3 ~60 minecraft:dirt_path
+setblock ~15 ~3 ~61 minecraft:short_grass
+setblock ~8 ~3 ~61 minecraft:grass_block
+fill ~1 ~3 ~61 ~5 ~3 ~61 minecraft:dirt_path
+setblock ~7 ~3 ~61 minecraft:dirt_path
+setblock ~6 ~3 ~61 minecraft:coarse_dirt
+fill ~0 ~3 ~61 ~0 ~3 ~62 minecraft:coarse_dirt
+setblock ~1 ~3 ~62 minecraft:dirt_path
+setblock ~13 ~3 ~62 minecraft:allium
+fill ~2 ~3 ~62 ~3 ~3 ~62 minecraft:coarse_dirt
+fill ~24 ~3 ~64 ~27 ~3 ~64 minecraft:birch_leaves[persistent=true]
+fill ~35 ~3 ~70 ~37 ~3 ~70 minecraft:birch_leaves[persistent=true]
+fill ~34 ~3 ~71 ~37 ~3 ~71 minecraft:birch_leaves[persistent=true]
+fill ~39 ~3 ~71 ~39 ~3 ~73 minecraft:oak_leaves[persistent=true]
+fill ~29 ~3 ~77 ~30 ~3 ~77 minecraft:birch_leaves[persistent=true]
+fill ~28 ~3 ~78 ~32 ~4 ~78 minecraft:birch_leaves[persistent=true]
+fill ~31 ~3 ~79 ~32 ~4 ~79 minecraft:birch_leaves[persistent=true]
+fill ~28 ~3 ~79 ~29 ~3 ~79 minecraft:birch_leaves[persistent=true]
+fill ~39 ~4 ~42 ~39 ~5 ~42 minecraft:dirt
+fill ~33 ~4 ~43 ~36 ~4 ~43 minecraft:grass_block
+fill ~0 ~4 ~43 ~32 ~4 ~43 minecraft:dirt
+fill ~0 ~4 ~44 ~39 ~4 ~44 minecraft:dirt
+fill ~0 ~4 ~45 ~33 ~4 ~45 minecraft:dirt
+fill ~34 ~4 ~45 ~37 ~4 ~45 minecraft:grass_block
+fill ~29 ~4 ~46 ~32 ~4 ~46 minecraft:grass_block
+fill ~0 ~4 ~46 ~28 ~4 ~46 minecraft:dirt
+fill ~27 ~4 ~47 ~31 ~4 ~47 minecraft:grass_block
+fill ~0 ~4 ~47 ~26 ~4 ~47 minecraft:dirt
+setblock ~35 ~4 ~47 minecraft:allium
+fill ~25 ~4 ~48 ~29 ~4 ~48 minecraft:grass_block
+fill ~0 ~4 ~48 ~24 ~4 ~48 minecraft:dirt
+setblock ~30 ~4 ~48 minecraft:short_grass
+fill ~0 ~4 ~49 ~22 ~4 ~49 minecraft:dirt
+fill ~23 ~4 ~49 ~28 ~4 ~49 minecraft:grass_block
+fill ~0 ~4 ~50 ~20 ~4 ~50 minecraft:dirt
+fill ~21 ~4 ~50 ~26 ~4 ~50 minecraft:grass_block
+fill ~0 ~4 ~51 ~18 ~4 ~51 minecraft:dirt
+fill ~19 ~4 ~51 ~24 ~4 ~51 minecraft:grass_block
+fill ~0 ~4 ~52 ~15 ~4 ~52 minecraft:dirt
+fill ~16 ~4 ~52 ~22 ~4 ~52 minecraft:grass_block
+fill ~14 ~4 ~53 ~20 ~4 ~53 minecraft:grass_block
+fill ~0 ~4 ~53 ~13 ~4 ~53 minecraft:dirt
+fill ~0 ~4 ~54 ~9 ~4 ~54 minecraft:dirt
+fill ~10 ~4 ~54 ~18 ~4 ~54 minecraft:grass_block
+fill ~0 ~4 ~55 ~4 ~4 ~55 minecraft:dirt
+fill ~5 ~4 ~55 ~16 ~4 ~55 minecraft:grass_block
+setblock ~22 ~4 ~55 minecraft:oxeye_daisy
+fill ~3 ~4 ~56 ~13 ~4 ~56 minecraft:grass_block
+setblock ~17 ~4 ~56 minecraft:short_grass
+fill ~0 ~4 ~56 ~2 ~4 ~57 minecraft:dirt_path
+fill ~3 ~4 ~57 ~10 ~4 ~57 minecraft:grass_block
+setblock ~16 ~4 ~57 minecraft:poppy
+setblock ~11 ~4 ~58 minecraft:dandelion
+setblock ~8 ~4 ~58 minecraft:short_grass
+fill ~4 ~4 ~58 ~7 ~4 ~58 minecraft:grass_block
+fill ~1 ~4 ~58 ~3 ~4 ~58 minecraft:dirt_path
+fill ~0 ~4 ~58 ~0 ~4 ~59 minecraft:coarse_dirt
+setblock ~1 ~4 ~59 minecraft:dirt_path
+setblock ~13 ~4 ~59 minecraft:short_grass
+setblock ~7 ~4 ~59 minecraft:short_grass
+fill ~39 ~4 ~58 ~39 ~5 ~60 minecraft:birch_leaves[persistent=true]
+fill ~24 ~4 ~62 ~26 ~4 ~62 minecraft:birch_leaves[persistent=true]
+setblock ~24 ~4 ~63 minecraft:birch_leaves[persistent=true]
+setblock ~26 ~4 ~63 minecraft:birch_leaves[persistent=true]
+fill ~38 ~4 ~63 ~39 ~4 ~63 minecraft:oak_leaves[persistent=true]
+fill ~37 ~4 ~64 ~39 ~5 ~64 minecraft:oak_leaves[persistent=true]
+fill ~24 ~4 ~64 ~26 ~4 ~64 minecraft:birch_leaves[persistent=true]
+fill ~12 ~4 ~64 ~14 ~5 ~64 minecraft:oak_leaves[persistent=true]
+fill ~37 ~4 ~65 ~38 ~4 ~65 minecraft:oak_leaves[persistent=true]
+fill ~11 ~4 ~65 ~15 ~5 ~65 minecraft:oak_leaves[persistent=true]
+fill ~14 ~4 ~66 ~15 ~5 ~66 minecraft:oak_leaves[persistent=true]
+fill ~11 ~4 ~66 ~12 ~4 ~66 minecraft:oak_leaves[persistent=true]
+fill ~38 ~4 ~66 ~39 ~4 ~67 minecraft:oak_leaves[persistent=true]
+fill ~11 ~4 ~67 ~15 ~5 ~67 minecraft:oak_leaves[persistent=true]
+fill ~13 ~4 ~68 ~14 ~4 ~68 minecraft:oak_leaves[persistent=true]
+fill ~23 ~4 ~71 ~25 ~4 ~71 minecraft:oak_leaves[persistent=true]
+fill ~35 ~4 ~71 ~37 ~4 ~71 minecraft:birch_leaves[persistent=true]
+setblock ~37 ~4 ~72 minecraft:birch_leaves[persistent=true]
+setblock ~39 ~4 ~72 minecraft:oak_leaves[persistent=true]
+fill ~22 ~4 ~72 ~26 ~5 ~72 minecraft:oak_leaves[persistent=true]
+fill ~35 ~4 ~72 ~35 ~4 ~73 minecraft:birch_leaves[persistent=true]
+fill ~22 ~4 ~73 ~23 ~5 ~73 minecraft:oak_leaves[persistent=true]
+setblock ~25 ~4 ~73 minecraft:oak_leaves[persistent=true]
+setblock ~25 ~6 ~73 minecraft:oak_leaves[persistent=true]
+fill ~23 ~4 ~74 ~26 ~4 ~74 minecraft:oak_leaves[persistent=true]
+fill ~23 ~4 ~75 ~25 ~4 ~75 minecraft:oak_leaves[persistent=true]
+fill ~29 ~4 ~77 ~31 ~4 ~77 minecraft:birch_leaves[persistent=true]
+fill ~11 ~4 ~79 ~13 ~4 ~79 minecraft:birch_leaves[persistent=true]
+fill ~29 ~4 ~79 ~29 ~5 ~79 minecraft:birch_leaves[persistent=true]
+fill ~0 ~5 ~43 ~39 ~5 ~43 minecraft:dirt
+fill ~28 ~5 ~44 ~30 ~5 ~44 minecraft:dirt
+fill ~0 ~5 ~44 ~26 ~5 ~44 minecraft:dirt
+setblock ~27 ~5 ~44 minecraft:grass_block
+fill ~31 ~5 ~44 ~39 ~5 ~44 minecraft:grass_block
+setblock ~34 ~5 ~45 minecraft:short_grass
+fill ~0 ~5 ~45 ~24 ~5 ~45 minecraft:dirt
+fill ~25 ~5 ~45 ~33 ~5 ~45 minecraft:grass_block
+setblock ~29 ~5 ~46 minecraft:cornflower
+fill ~0 ~5 ~46 ~22 ~5 ~46 minecraft:dirt
+fill ~23 ~5 ~46 ~28 ~5 ~46 minecraft:grass_block
+fill ~0 ~5 ~47 ~20 ~5 ~47 minecraft:dirt
+fill ~21 ~5 ~47 ~26 ~5 ~47 minecraft:grass_block
+setblock ~30 ~5 ~47 minecraft:short_grass
+fill ~0 ~5 ~48 ~18 ~5 ~48 minecraft:dirt
+setblock ~27 ~5 ~48 minecraft:azure_bluet
+fill ~19 ~5 ~48 ~24 ~5 ~48 minecraft:grass_block
+fill ~0 ~5 ~49 ~15 ~5 ~49 minecraft:dirt
+fill ~16 ~5 ~49 ~22 ~5 ~49 minecraft:grass_block
+fill ~0 ~5 ~50 ~12 ~5 ~50 minecraft:dirt
+fill ~13 ~5 ~50 ~20 ~5 ~50 minecraft:grass_block
+fill ~0 ~5 ~51 ~7 ~5 ~51 minecraft:dirt
+fill ~8 ~5 ~51 ~18 ~5 ~51 minecraft:grass_block
+fill ~3 ~5 ~52 ~15 ~5 ~52 minecraft:grass_block
+fill ~3 ~5 ~53 ~13 ~5 ~53 minecraft:grass_block
+setblock ~18 ~5 ~54 minecraft:short_grass
+fill ~3 ~5 ~54 ~9 ~5 ~54 minecraft:grass_block
+fill ~0 ~5 ~52 ~2 ~5 ~55 minecraft:dirt_path
+setblock ~10 ~5 ~55 minecraft:azure_bluet
+fill ~3 ~5 ~55 ~4 ~5 ~55 minecraft:grass_block
+fill ~29 ~5 ~56 ~31 ~5 ~56 minecraft:oak_leaves[persistent=true]
+fill ~33 ~5 ~56 ~34 ~5 ~56 minecraft:oak_leaves[persistent=true]
+setblock ~7 ~5 ~57 minecraft:short_grass
+fill ~28 ~5 ~57 ~35 ~6 ~57 minecraft:oak_leaves[persistent=true]
+fill ~28 ~5 ~58 ~29 ~6 ~58 minecraft:oak_leaves[persistent=true]
+fill ~31 ~5 ~58 ~32 ~6 ~58 minecraft:oak_leaves[persistent=true]
+fill ~34 ~5 ~58 ~35 ~6 ~58 minecraft:oak_leaves[persistent=true]
+fill ~28 ~5 ~59 ~35 ~6 ~59 minecraft:oak_leaves[persistent=true]
+fill ~29 ~5 ~60 ~34 ~6 ~60 minecraft:oak_leaves[persistent=true]
+fill ~24 ~5 ~62 ~26 ~5 ~63 minecraft:birch_leaves[persistent=true]
+setblock ~39 ~5 ~63 minecraft:oak_leaves[persistent=true]
+setblock ~26 ~5 ~64 minecraft:birch_leaves[persistent=true]
+setblock ~38 ~5 ~65 minecraft:oak_leaves[persistent=true]
+fill ~12 ~5 ~66 ~12 ~6 ~66 minecraft:oak_leaves[persistent=true]
+fill ~37 ~5 ~66 ~39 ~5 ~66 minecraft:oak_leaves[persistent=true]
+fill ~0 ~5 ~67 ~1 ~6 ~67 minecraft:oak_leaves[persistent=true]
+fill ~38 ~5 ~67 ~39 ~5 ~67 minecraft:oak_leaves[persistent=true]
+fill ~0 ~5 ~68 ~2 ~6 ~68 minecraft:oak_leaves[persistent=true]
+fill ~12 ~5 ~68 ~14 ~5 ~68 minecraft:oak_leaves[persistent=true]
+fill ~1 ~5 ~69 ~2 ~6 ~69 minecraft:oak_leaves[persistent=true]
+fill ~0 ~5 ~70 ~2 ~6 ~70 minecraft:oak_leaves[persistent=true]
+fill ~23 ~5 ~71 ~24 ~5 ~71 minecraft:oak_leaves[persistent=true]
+setblock ~0 ~5 ~71 minecraft:oak_leaves[persistent=true]
+fill ~35 ~5 ~71 ~37 ~5 ~73 minecraft:birch_leaves[persistent=true]
+fill ~25 ~5 ~73 ~26 ~5 ~73 minecraft:oak_leaves[persistent=true]
+fill ~22 ~5 ~74 ~26 ~5 ~74 minecraft:oak_leaves[persistent=true]
+fill ~24 ~5 ~75 ~25 ~5 ~75 minecraft:oak_leaves[persistent=true]
+fill ~29 ~5 ~78 ~30 ~5 ~78 minecraft:birch_leaves[persistent=true]
+setblock ~31 ~5 ~79 minecraft:birch_leaves[persistent=true]
+fill ~11 ~5 ~79 ~12 ~5 ~79 minecraft:birch_leaves[persistent=true]
+fill ~3 ~6 ~40 ~30 ~6 ~40 minecraft:grass_block
+fill ~3 ~6 ~41 ~31 ~6 ~41 minecraft:grass_block
+fill ~3 ~6 ~42 ~33 ~6 ~42 minecraft:grass_block
+fill ~3 ~6 ~43 ~39 ~6 ~43 minecraft:grass_block
+fill ~28 ~6 ~44 ~30 ~6 ~44 minecraft:grass_block
+setblock ~32 ~6 ~44 minecraft:short_grass
+fill ~3 ~6 ~44 ~26 ~6 ~44 minecraft:grass_block
+fill ~3 ~6 ~45 ~24 ~6 ~45 minecraft:grass_block
+setblock ~27 ~6 ~46 minecraft:short_grass
+fill ~3 ~6 ~46 ~22 ~6 ~46 minecraft:grass_block
+fill ~3 ~6 ~47 ~20 ~6 ~47 minecraft:grass_block
+setblock ~23 ~6 ~47 minecraft:short_grass
+fill ~3 ~6 ~48 ~18 ~6 ~48 minecraft:grass_block
+fill ~3 ~6 ~49 ~15 ~6 ~49 minecraft:grass_block
+setblock ~18 ~6 ~50 minecraft:short_grass
+fill ~3 ~6 ~50 ~12 ~6 ~50 minecraft:grass_block
+fill ~0 ~6 ~40 ~2 ~6 ~51 minecraft:dirt_path
+setblock ~14 ~6 ~51 minecraft:short_grass
+fill ~3 ~6 ~51 ~7 ~6 ~51 minecraft:grass_block
+setblock ~8 ~6 ~54 minecraft:short_grass
+setblock ~6 ~6 ~54 minecraft:allium
+setblock ~29 ~6 ~56 minecraft:oak_leaves[persistent=true]
+fill ~31 ~6 ~56 ~34 ~6 ~56 minecraft:oak_leaves[persistent=true]
+setblock ~25 ~6 ~63 minecraft:birch_leaves[persistent=true]
+fill ~38 ~6 ~64 ~38 ~6 ~65 minecraft:oak_leaves[persistent=true]
+fill ~12 ~6 ~65 ~14 ~6 ~65 minecraft:oak_leaves[persistent=true]
+setblock ~14 ~6 ~66 minecraft:oak_leaves[persistent=true]
+fill ~38 ~6 ~66 ~39 ~6 ~66 minecraft:oak_leaves[persistent=true]
+fill ~12 ~6 ~67 ~14 ~6 ~67 minecraft:oak_leaves[persistent=true]
+setblock ~1 ~6 ~71 minecraft:oak_leaves[persistent=true]
+fill ~23 ~6 ~72 ~25 ~6 ~72 minecraft:oak_leaves[persistent=true]
+setblock ~36 ~6 ~72 minecraft:birch_leaves[persistent=true]
+setblock ~23 ~6 ~73 minecraft:oak_leaves[persistent=true]
+fill ~23 ~6 ~74 ~25 ~6 ~74 minecraft:oak_leaves[persistent=true]
+fill ~29 ~6 ~78 ~31 ~6 ~78 minecraft:birch_leaves[persistent=true]
+fill ~30 ~6 ~79 ~31 ~6 ~79 minecraft:birch_leaves[persistent=true]
+fill ~31 ~7 ~40 ~32 ~7 ~40 minecraft:stone_bricks
+fill ~31 ~9 ~40 ~32 ~13 ~40 minecraft:stone_bricks
+fill ~31 ~16 ~40 ~32 ~16 ~40 minecraft:stone_bricks
+fill ~31 ~18 ~40 ~32 ~19 ~40 minecraft:stone_bricks
+fill ~31 ~23 ~40 ~32 ~24 ~40 minecraft:stone_bricks
+fill ~31 ~26 ~40 ~32 ~26 ~40 minecraft:stone_bricks
+fill ~32 ~7 ~41 ~33 ~8 ~41 minecraft:stone_bricks
+fill ~32 ~11 ~41 ~33 ~11 ~41 minecraft:stone_bricks
+fill ~32 ~13 ~41 ~33 ~13 ~41 minecraft:stone_bricks
+fill ~32 ~17 ~41 ~33 ~21 ~41 minecraft:stone_bricks
+fill ~32 ~23 ~41 ~33 ~24 ~41 minecraft:stone_bricks
+fill ~32 ~26 ~41 ~33 ~26 ~41 minecraft:stone_bricks
+setblock ~17 ~7 ~41 minecraft:oxeye_daisy
+setblock ~12 ~7 ~41 minecraft:short_grass
+fill ~36 ~7 ~41 ~36 ~21 ~41 minecraft:ladder[facing=north]
+fill ~39 ~7 ~41 ~39 ~14 ~41 minecraft:stone_bricks
+fill ~39 ~16 ~41 ~39 ~17 ~41 minecraft:stone_bricks
+fill ~39 ~20 ~41 ~39 ~24 ~41 minecraft:stone_bricks
+setblock ~39 ~26 ~41 minecraft:stone_bricks
+setblock ~11 ~7 ~42 minecraft:short_grass
+setblock ~8 ~7 ~42 minecraft:short_grass
+setblock ~22 ~7 ~42 minecraft:cornflower
+setblock ~8 ~7 ~43 minecraft:dandelion
+setblock ~19 ~7 ~43 minecraft:azure_bluet
+setblock ~10 ~7 ~43 minecraft:azure_bluet
+setblock ~20 ~7 ~43 minecraft:short_grass
+setblock ~5 ~7 ~43 minecraft:short_grass
+fill ~26 ~7 ~43 ~26 ~7 ~44 minecraft:short_grass
+setblock ~10 ~7 ~44 minecraft:short_grass
+setblock ~16 ~7 ~45 minecraft:short_grass
+setblock ~20 ~7 ~46 minecraft:short_grass
+setblock ~5 ~7 ~46 minecraft:short_grass
+setblock ~7 ~7 ~49 minecraft:short_grass
+setblock ~14 ~7 ~49 minecraft:short_grass
+fill ~29 ~7 ~57 ~34 ~7 ~57 minecraft:oak_leaves[persistent=true]
+setblock ~34 ~7 ~58 minecraft:oak_leaves[persistent=true]
+setblock ~29 ~7 ~58 minecraft:oak_leaves[persistent=true]
+setblock ~32 ~7 ~58 minecraft:oak_leaves[persistent=true]
+fill ~29 ~7 ~59 ~34 ~7 ~59 minecraft:oak_leaves[persistent=true]
+fill ~12 ~7 ~65 ~13 ~7 ~65 minecraft:oak_leaves[persistent=true]
+fill ~38 ~7 ~64 ~39 ~7 ~66 minecraft:oak_leaves[persistent=true]
+fill ~12 ~7 ~66 ~14 ~7 ~67 minecraft:oak_leaves[persistent=true]
+fill ~0 ~7 ~68 ~1 ~7 ~68 minecraft:oak_leaves[persistent=true]
+fill ~1 ~7 ~69 ~1 ~7 ~70 minecraft:oak_leaves[persistent=true]
+fill ~23 ~7 ~72 ~25 ~7 ~74 minecraft:oak_leaves[persistent=true]
+setblock ~30 ~7 ~79 minecraft:birch_leaves[persistent=true]
+setblock ~32 ~8 ~40 minecraft:stone_bricks
+setblock ~32 ~15 ~40 minecraft:stone_bricks
+setblock ~32 ~17 ~40 minecraft:stone_bricks
+fill ~32 ~20 ~40 ~32 ~22 ~40 minecraft:stone_bricks
+setblock ~31 ~8 ~40 minecraft:mossy_stone_bricks
+setblock ~31 ~15 ~40 minecraft:mossy_stone_bricks
+setblock ~31 ~17 ~40 minecraft:mossy_stone_bricks
+fill ~31 ~20 ~40 ~31 ~22 ~40 minecraft:mossy_stone_bricks
+fill ~29 ~8 ~57 ~32 ~8 ~57 minecraft:oak_leaves[persistent=true]
+setblock ~34 ~8 ~57 minecraft:oak_leaves[persistent=true]
+fill ~29 ~8 ~58 ~34 ~8 ~58 minecraft:oak_leaves[persistent=true]
+fill ~29 ~8 ~59 ~32 ~8 ~59 minecraft:oak_leaves[persistent=true]
+setblock ~34 ~8 ~59 minecraft:oak_leaves[persistent=true]
+setblock ~39 ~8 ~65 minecraft:oak_leaves[persistent=true]
+setblock ~13 ~8 ~66 minecraft:oak_leaves[persistent=true]
+setblock ~1 ~8 ~68 minecraft:oak_leaves[persistent=true]
+fill ~0 ~8 ~69 ~1 ~8 ~70 minecraft:oak_leaves[persistent=true]
+setblock ~24 ~8 ~73 minecraft:oak_leaves[persistent=true]
+setblock ~33 ~9 ~41 minecraft:stone_bricks
+setblock ~33 ~12 ~41 minecraft:stone_bricks
+setblock ~33 ~16 ~41 minecraft:stone_bricks
+setblock ~33 ~22 ~41 minecraft:stone_bricks
+setblock ~33 ~25 ~41 minecraft:stone_bricks
+setblock ~32 ~9 ~41 minecraft:mossy_stone_bricks
+setblock ~32 ~12 ~41 minecraft:mossy_stone_bricks
+setblock ~32 ~16 ~41 minecraft:mossy_stone_bricks
+setblock ~32 ~22 ~41 minecraft:mossy_stone_bricks
+setblock ~34 ~9 ~42 minecraft:mossy_stone_bricks
+setblock ~34 ~12 ~42 minecraft:mossy_stone_bricks
+setblock ~34 ~22 ~42 minecraft:mossy_stone_bricks
+setblock ~34 ~24 ~42 minecraft:mossy_stone_bricks
+setblock ~35 ~9 ~42 minecraft:stone_bricks
+setblock ~35 ~24 ~42 minecraft:stone_bricks
+fill ~37 ~9 ~42 ~38 ~10 ~42 minecraft:stone_bricks
+fill ~37 ~15 ~42 ~38 ~17 ~42 minecraft:stone_bricks
+setblock ~33 ~9 ~58 minecraft:oak_leaves[persistent=true]
+setblock ~30 ~9 ~58 minecraft:oak_leaves[persistent=true]
+setblock ~0 ~9 ~69 minecraft:oak_leaves[persistent=true]
+setblock ~32 ~10 ~41 minecraft:stone_bricks
+setblock ~32 ~14 ~41 minecraft:stone_bricks
+setblock ~33 ~10 ~41 minecraft:mossy_stone_bricks
+setblock ~33 ~14 ~41 minecraft:mossy_stone_bricks
+setblock ~34 ~10 ~42 minecraft:stone_bricks
+setblock ~34 ~13 ~42 minecraft:stone_bricks
+setblock ~34 ~18 ~42 minecraft:stone_bricks
+setblock ~34 ~21 ~42 minecraft:stone_bricks
+setblock ~35 ~10 ~42 minecraft:mossy_stone_bricks
+setblock ~35 ~13 ~42 minecraft:mossy_stone_bricks
+setblock ~35 ~18 ~42 minecraft:mossy_stone_bricks
+setblock ~35 ~21 ~42 minecraft:mossy_stone_bricks
+fill ~33 ~11 ~40 ~39 ~11 ~40 minecraft:spruce_planks
+fill ~33 ~16 ~40 ~39 ~16 ~40 minecraft:spruce_planks
+fill ~33 ~21 ~40 ~39 ~21 ~40 minecraft:spruce_planks
+fill ~34 ~11 ~41 ~35 ~11 ~41 minecraft:spruce_planks
+fill ~34 ~16 ~41 ~35 ~16 ~41 minecraft:spruce_planks
+fill ~34 ~21 ~41 ~35 ~21 ~41 minecraft:spruce_planks
+fill ~37 ~11 ~41 ~38 ~11 ~41 minecraft:spruce_planks
+fill ~37 ~16 ~41 ~38 ~16 ~41 minecraft:spruce_planks
+fill ~37 ~21 ~41 ~38 ~21 ~41 minecraft:spruce_planks
+setblock ~38 ~11 ~42 minecraft:mossy_stone_bricks
+setblock ~38 ~14 ~42 minecraft:mossy_stone_bricks
+fill ~38 ~19 ~42 ~38 ~20 ~42 minecraft:mossy_stone_bricks
+setblock ~38 ~25 ~42 minecraft:mossy_stone_bricks
+fill ~34 ~11 ~42 ~37 ~11 ~42 minecraft:stone_bricks
+setblock ~38 ~12 ~42 minecraft:stone_bricks
+setblock ~38 ~24 ~42 minecraft:stone_bricks
+setblock ~37 ~12 ~42 minecraft:mossy_stone_bricks
+setblock ~37 ~24 ~42 minecraft:mossy_stone_bricks
+fill ~35 ~12 ~42 ~36 ~12 ~42 minecraft:stone_bricks
+fill ~36 ~13 ~42 ~38 ~13 ~42 minecraft:stone_bricks
+fill ~36 ~18 ~42 ~38 ~18 ~42 minecraft:stone_bricks
+fill ~36 ~21 ~42 ~38 ~21 ~42 minecraft:stone_bricks
+setblock ~31 ~14 ~40 minecraft:stone_bricks
+setblock ~31 ~25 ~40 minecraft:stone_bricks
+setblock ~32 ~14 ~40 minecraft:mossy_stone_bricks
+setblock ~37 ~14 ~42 minecraft:stone_bricks
+fill ~37 ~19 ~42 ~37 ~20 ~42 minecraft:stone_bricks
+setblock ~37 ~25 ~42 minecraft:stone_bricks
+fill ~34 ~14 ~42 ~35 ~17 ~42 minecraft:stone_bricks
+fill ~34 ~19 ~42 ~35 ~20 ~42 minecraft:stone_bricks
+fill ~34 ~25 ~42 ~35 ~25 ~42 minecraft:stone_bricks
+setblock ~39 ~15 ~41 minecraft:mossy_stone_bricks
+fill ~39 ~18 ~41 ~39 ~19 ~41 minecraft:mossy_stone_bricks
+setblock ~39 ~25 ~41 minecraft:mossy_stone_bricks
+fill ~32 ~15 ~41 ~33 ~15 ~41 minecraft:mossy_stone_bricks
+fill ~36 ~16 ~42 ~36 ~17 ~42 minecraft:mossy_stone_bricks
+fill ~35 ~22 ~42 ~38 ~22 ~42 minecraft:stone_bricks
+fill ~32 ~25 ~40 ~32 ~25 ~41 minecraft:mossy_stone_bricks
+fill ~30 ~27 ~40 ~39 ~27 ~40 minecraft:deepslate_tiles
+fill ~31 ~27 ~41 ~39 ~27 ~41 minecraft:deepslate_tiles
+fill ~32 ~27 ~42 ~39 ~27 ~42 minecraft:deepslate_tiles
+fill ~34 ~27 ~43 ~38 ~27 ~43 minecraft:deepslate_tiles
+fill ~31 ~28 ~40 ~39 ~28 ~40 minecraft:deepslate_tiles
+fill ~32 ~28 ~41 ~39 ~28 ~41 minecraft:deepslate_tiles
+fill ~33 ~28 ~42 ~39 ~28 ~42 minecraft:deepslate_tiles
+fill ~32 ~29 ~40 ~39 ~29 ~40 minecraft:deepslate_tiles
+fill ~33 ~29 ~41 ~39 ~29 ~41 minecraft:deepslate_tiles
+fill ~35 ~29 ~42 ~37 ~29 ~42 minecraft:deepslate_tiles
+fill ~33 ~30 ~40 ~39 ~30 ~40 minecraft:deepslate_tiles
+fill ~34 ~30 ~41 ~38 ~30 ~41 minecraft:deepslate_tiles
+fill ~34 ~31 ~40 ~38 ~31 ~40 minecraft:deepslate_tiles

@@ -10,7 +10,7 @@ execute unless score #state br.state matches 1 run return 0
 # 1.9.213: 開始のカウントダウン中は試合時間を進めない
 execute if score #countdown br.tmp matches 1.. run return run function oa:br/countdown/tick
 scoreboard players add #time br.time 1
-# 1.9.218: 安全地帯（円形・収縮・安置外ダメージ・赤い壁・知らせ）はプラグインの zone/SafeZoneManager。ワールドボーダーは試合中も 300 のまま動かさない
+# 1.9.218: 安全地帯（円形・収縮・安置外ダメージ・赤い壁・知らせ）はプラグインの zone/SafeZoneManager。ワールドボーダーは試合中も 400（1.9.305 まで 300）のまま動かさない
 function oa:br/day/tick
 function oa:br/weather/tick
 scoreboard players add #pulse br.tmp 1

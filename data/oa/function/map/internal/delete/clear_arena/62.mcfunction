@@ -1,15 +1,18 @@
-# BR専用5次元の生成範囲Y=0..160。各fillは32768ブロック以下。
-fill ~-88 0 ~40 ~-57 31 ~71 minecraft:air
-fill ~-88 32 ~40 ~-57 63 ~71 minecraft:air
-fill ~-88 64 ~40 ~-57 95 ~71 minecraft:air
-fill ~-88 96 ~40 ~-57 127 ~71 minecraft:air
-fill ~-88 128 ~40 ~-57 159 ~71 minecraft:air
-fill ~-88 160 ~40 ~-57 160 ~71 minecraft:air
-execute positioned ~-88 0 ~40 run kill @e[tag=br.chest,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=br.ore,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=br.matchloot,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=br.supply_wait,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=br.supply_crate,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=oa.gim,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=oa.mdeco,dx=31,dy=160,dz=31]
-execute positioned ~-88 0 ~40 run kill @e[tag=oa.isle,dx=31,dy=160,dz=31]
+# 生成: scripts/mapkit.py（直接編集しない）。BR専用ディメンションの生成範囲 Y=0..160。各 fill は32768ブロック以下。
+fill ~-120 0 ~40 ~-81 19 ~79 minecraft:air
+fill ~-120 20 ~40 ~-81 39 ~79 minecraft:air
+fill ~-120 40 ~40 ~-81 59 ~79 minecraft:air
+fill ~-120 60 ~40 ~-81 79 ~79 minecraft:air
+fill ~-120 80 ~40 ~-81 99 ~79 minecraft:air
+fill ~-120 100 ~40 ~-81 119 ~79 minecraft:air
+fill ~-120 120 ~40 ~-81 139 ~79 minecraft:air
+fill ~-120 140 ~40 ~-81 159 ~79 minecraft:air
+fill ~-120 160 ~40 ~-81 160 ~79 minecraft:air
+execute positioned ~-120 0 ~40 run kill @e[tag=br.chest,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=br.ore,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=br.matchloot,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=br.supply_wait,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=br.supply_crate,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=oa.gim,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=oa.mdeco,dx=39,dy=160,dz=39]
+execute positioned ~-120 0 ~40 run kill @e[tag=oa.isle,dx=39,dy=160,dz=39]

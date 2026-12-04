@@ -1,668 +1,549 @@
 #!/usr/bin/env python3
-"""OA Battle Royale 1.9.108: ネザー会場 (oa:br_nether) の生成。
-使い方: python3 -I scripts/build_map_nether.py <repo root>
-- data/oa/function/maps/nether/tiles/{preload,wait,release,apply,place}/0..99 と maps/nether/post を書き出す
-- モデル全体を source/map_nether_target.npz、配置一覧を MAP_NETHER_MANIFEST.json に保存
-座標は中心(0,0)基準 x,z∈[-152,152]、y∈[-20,0]（地面の最上面 y=-12、チェストは y=-11）。全ブロックは y<=0。"""
-import sys,os,re,glob,json,math
+"""OA Battle Royale 1.9.305: ネザー会場（oa:br_nether）を 400×400 で作り直す。
+使い方: py -3 scripts/build_map_nether.py <repo root> [--png 真上.png] [--seed N]
+（先に build_map_br.py を実行して区画の枠を作っておく）
+
+世界観：地獄の文明の跡。中央の「業火の大要塞」を、溶岩に囲まれた黒曜の城・玄武岩の峡谷・真紅の森・歪んだ森・
+巨人の化石（ソウルサンドの谷）・崩れた大橋・地獄の祭壇・廃れたピグリンの集落が囲む。外側は溶岩の海（岸は柵で囲む）。
+- 溶岩は「溶岩の海」「城の堀」だけ。歩ける所との境には必ず柵か壁（理不尽な落下死を防ぐ）。
+- 安置が縮んでも移動できないよう、溶岩の海より内側（半径およそ175）はすべて歩いてつながる（validate で検査）。
+"""
+import sys, os, math, json
 import numpy as np
-ROOT=sys.argv[1]; OUT=f"{ROOT}/data/oa/function/maps/nether/tiles"
-SRC=f"{ROOT}/data/oa/function/map/internal/tiles"
-SEED=20261113; rng=np.random.default_rng(SEED)
-N=305; OFF=152; Y0=-20; NY=21; YG=-12
-pal=['minecraft:air']; pid={'minecraft:air':0}
-def P(b):
-    if b not in pid: pid[b]=len(pal); pal.append(b)
-    return pid[b]
-g=np.zeros((N,N,NY),np.uint16)
-def inb(x,z): return -OFF<=x<=OFF and -OFF<=z<=OFF
-def put(x,y,z,b):
-    if inb(x,z) and Y0<=y<=0: g[x+OFF,z+OFF,y-Y0]=P(b)
-def get(x,y,z): return pal[g[x+OFF,z+OFF,y-Y0]] if inb(x,z) and Y0<=y<=0 else 'minecraft:air'
-def box(x1,y1,z1,x2,y2,z2,b):
-    x1,x2=sorted((max(x1,-OFF),min(x2,OFF))) if False else (max(min(x1,x2),-OFF),min(max(x1,x2),OFF))
-    z1,z2=max(min(z1,z2),-OFF),min(max(z1,z2),OFF); y1,y2=max(min(y1,y2),Y0),min(max(y1,y2),0)
-    if x1<=x2 and z1<=z2 and y1<=y2: g[x1+OFF:x2+OFF+1,z1+OFF:z2+OFF+1,y1-Y0:y2-Y0+1]=P(b)
-def smooth(scale,seed):
-    r=np.random.default_rng(seed); k=N//scale+3; a=r.random((k,k))
-    xs=np.linspace(0,k-3,N); i=xs.astype(int); f=xs-i
-    def lerp2(a):
-        t=a[i][:,i]; return t  # placeholder
-    A=a[i][:,i]*(1-f)[:,None]*(1-f)[None,:]+a[i+1][:,i]*f[:,None]*(1-f)[None,:]+a[i][:,i+1]*(1-f)[:,None]*f[None,:]+a[i+1][:,i+1]*f[:,None]*f[None,:]
-    return A
-n1=smooth(40,1)*2-1; n2=smooth(40,2)*2-1; nv=smooth(25,3)
-X,Z=np.meshgrid(np.arange(-OFF,OFF+1),np.arange(-OFF,OFF+1),indexing='ij')
-R=np.hypot(X,Z); xw=X+14*n1; zw=Z+14*n2
-BIO=np.where(xw>0,np.where(zw<0,0,1),np.where(zw>0,2,3))   # 0基部 1ソウル 2真紅 3歪み
-hsh=rng.random((N,N))
-surf=np.full((N,N),YG,int)
-# --- 地形 ---
-for xi in range(N):
-    for zi in range(N):
-        pass
-g[:,:,0]=P('minecraft:bedrock')
-g[:,:,1:7]=P('minecraft:netherrack')   # y -19..-14
-g[:,:,7]=P('minecraft:netherrack')     # y -13（溶岩域で上書き）
-def top(b):
-    return b
-B0=['minecraft:blackstone']*9+['minecraft:basalt']*5+['minecraft:smooth_basalt']*3+['minecraft:magma_block']*1+['minecraft:netherrack']*2
-B1=['minecraft:soul_soil']*14+['minecraft:soul_sand']*5+['minecraft:basalt']*1
-B2=['minecraft:crimson_nylium']*16+['minecraft:netherrack']*3+['minecraft:nether_wart_block']*1
-B3=['minecraft:warped_nylium']*16+['minecraft:netherrack']*3+['minecraft:warped_wart_block']*1
-TB=[B0,B1,B2,B3]
-valley=(BIO==1)&(R>38)&(R<108)&(nv>0.42)
-for xi in range(N):
-    for zi in range(N):
-        x=xi-OFF; z=zi-OFF; r=R[xi,zi]
-        if max(abs(x),abs(z))>=150:
-            g[xi,zi,0:9]=P('minecraft:blackstone'); g[xi,zi,0]=P('minecraft:bedrock'); surf[xi,zi]=YG; continue
-        if r>=125:
-            g[xi,zi,2:8]=P('minecraft:lava')   # y -18..-13
-            surf[xi,zi]=-14; continue
-        if r>=123:
-            g[xi,zi,8]=P('minecraft:blackstone'); surf[xi,zi]=-13; continue
-        lst=TB[BIO[xi,zi]]; b=lst[int(hsh[xi,zi]*len(lst))%len(lst)]
-        if r>=120: b='minecraft:blackstone' if hsh[xi,zi]<0.8 else 'minecraft:polished_blackstone'
-        if valley[xi,zi]:
-            g[xi,zi,8]=P(b); g[xi,zi,9]=0 if False else 0; surf[xi,zi]=-13
-            g[xi,zi,8]=P(b)  # y=-12 ... overwritten below
-            g[xi,zi,8]=P('minecraft:netherrack'); g[xi,zi,7]=P(b); 
-        else:
-            g[xi,zi,8]=P(b)
-# 谷は y=-13 が表面（y=-12 は空気）
-for xi,zi in zip(*np.nonzero(valley&(R<123))): g[xi,zi,8]=0
-used=np.zeros((N,N),bool)  # 構造物・装飾の占有
-def mark(x,z,rad):
-    for a in range(x-rad,x+rad+1):
-        for b in range(z-rad,z+rad+1):
-            if inb(a,b): used[a+OFF,b+OFF]=True
-# --- 外周: 柵 ---
-FENCE='minecraft:nether_brick_fence'
-fence_cells=set()
-for xi in range(N):
-    for zi in range(N):
-        r=R[xi,zi]
-        if 121.9<=r<123.3 and max(abs(xi-OFF),abs(zi-OFF))<150: fence_cells.add((xi-OFF,zi-OFF))
-for (x,z) in fence_cells: put(x,YG+1,z,FENCE)
-used[R>=118]=True
-# --- 中央の宝物庫 ---
-PB='minecraft:polished_blackstone_bricks'; BB='minecraft:cracked_polished_blackstone_bricks'; CB='minecraft:chiseled_polished_blackstone'; GB='minecraft:gilded_blackstone'; CPB='minecraft:polished_blackstone'
-def mixw(x,y,z): return [PB,PB,BB,CPB,PB,BB][(x*5+y*3+z*7)%6]
-H=22
-for x in range(-H,H+1):
-    for z in range(-H,H+1):
-        put(x,YG+1,z,PB if (x+z)%2==0 else BB)
-        if max(abs(x),abs(z))==H and not (min(abs(x),abs(z))<=2):
-            for y in range(YG+2,YG+7): put(x,y,z,CB if y==YG+4 else mixw(x,y,z))
-        if max(abs(x),abs(z))==H and min(abs(x),abs(z))<=2:
-            put(x,YG+6,z,CB)           # 門のまぐさ
-for sx in (-1,1):
-    for sz in (-1,1):
-        cx,cz=sx*H,sz*H
-        for a in range(-2,3):
-            for b in range(-2,3):
-                if max(abs(a),abs(b))==2:
-                    for y in range(YG+2,YG+10): put(cx+a,y,cz+b,CB if y in (YG+5,YG+9) else mixw(cx+a,y,cz+b))
-        put(cx,YG+2,cz,'minecraft:lava'); 
-        put(cx,YG+2,cz,'minecraft:air')
-        for y in range(YG+2,YG+8): put(cx,y,cz,'minecraft:air')
-        for aa in range(-2,3):   # 1.9.118: 塔の上を塞ぐ（屋根）
-            for bb in range(-2,3): put(cx+aa,YG+10,cz+bb,CB if max(abs(aa),abs(bb))==2 else PB)
-        put(cx,YG+11,cz,'minecraft:lantern[hanging=false]')
-# 内室
-C=9
-for x in range(-C,C+1):
-    for z in range(-C,C+1):
-        put(x,YG+1,z,GB if (abs(x)+abs(z))%4==0 else (CB if (x+z)%2==0 else PB))
-        if max(abs(x),abs(z))==C and min(abs(x),abs(z))>1:
-            for y in range(YG+2,YG+8): put(x,y,z,CB if y==YG+5 else mixw(x,y,z))
-        if max(abs(x),abs(z))==C and min(abs(x),abs(z))<=1: put(x,YG+7,z,CB)
-        if max(abs(x),abs(z))==C and min(abs(x),abs(z))<=1:
-            for y in range(YG+8,YG+8): pass
-# 溶岩だまり（柵つき）4か所
-for sx in (-1,1):
-    for sz in (-1,1):
-        cx,cz=sx*14,sz*14
-        for a in range(-2,3):
-            for b in range(-2,3):
-                if max(abs(a),abs(b))==2: put(cx+a,YG+2,cz+b,FENCE); fence_cells.add((cx+a,cz+b)) if False else None
-                elif max(abs(a),abs(b))<=1:
-                    put(cx+a,YG+1,cz+b,'minecraft:lava'); put(cx+a,YG,cz+b,'minecraft:lava')
-# 柱
-for sx in (-1,1):
-    for sz in (-1,1):
-        for (px,pz) in ((sx*16,sz*5),(sx*5,sz*16)):
-            for y in range(YG+2,YG+7): put(px,y,pz,'minecraft:polished_blackstone' if y<YG+6 else CB)
-mark(0,0,26)
-used[R<=26]=True
-# 柵セルの接続状態を割り当て（段付き：柵は全て y=YG+2 または YG+1 の同一平面で処理）
-def fence_pass():
-    for y in (YG+1,YG+2):
-        cells=[(xi-OFF,zi-OFF) for xi,zi in zip(*np.nonzero(g[:,:,y-Y0]==pid[FENCE]))]
-        S=set(cells)
-        for (x,z) in cells:
-            st=f"[east={'true' if (x+1,z) in S else 'false'},north={'true' if (x,z-1) in S else 'false'},south={'true' if (x,z+1) in S else 'false'},west={'true' if (x-1,z) in S else 'false'}]"
-            put(x,y,z,FENCE+st)
-chests=[];riches=[];ores=[]
-CHEST=lambda f:f'minecraft:chest[facing={f},type=single,waterlogged=false]'
-for (cx,cz) in [(-6,-6),(6,-6),(-6,6),(6,6)]:   # 1.9.120: 中央の宝物庫のチェストは4つ（上位）のみ
-    put(cx,YG+2,cz,CHEST('south' if cz<=0 else 'north')); riches.append((cx,YG+2,cz))
-# --- 1.9.111: 大要塞（約61×61＝マップ幅の約1/5）。小屋・植生・鉱石・開始地点はここを避ける ---
-# 高さは外壁4（胸壁5）・隅の塔5まで。階段・屋根なし。溶岩なし。チェスト 通常8＋上位2 を内部に置く。
-FX,FZ,FH=-72,0,30
-FB=['minecraft:nether_bricks','minecraft:red_nether_bricks','minecraft:cracked_nether_bricks','minecraft:polished_blackstone_bricks','minecraft:nether_bricks']
-def fmat(x,y,z): return FB[(x*7+y*3+z*5)%len(FB)]
-def in_fort(x,z,m=0): return FX-FH-m<=x<=FX+FH+m and FZ-FH-m<=z<=FZ+FH+m
-_sl=surf[FX+OFF-FH-2:FX+OFF+FH+3,FZ+OFF-FH-2:FZ+OFF+FH+3]
-assert (_sl==YG).all() and max(math.hypot(a,b) for a in (FX-FH,FX+FH) for b in (FZ-FH,FZ+FH))<110
-def fput(a,y,c,b): put(FX+a,y,FZ+c,b)
-for a in range(-FH,FH+1):
-    for c in range(-FH,FH+1):
-        fput(a,YG,c,'minecraft:polished_blackstone' if (abs(a)<=2 or abs(c)<=2) else fmat(a,YG,c))
-        e=max(abs(a),abs(c))
-        if e==FH:
-            gate=min(abs(a),abs(c))<=2
-            for y in range(YG+1,YG+5):
-                if gate and y<=YG+3: continue
-                fput(a,y,c,'minecraft:chiseled_polished_blackstone' if gate else fmat(a,y,c))
-            if not gate and (a+c)%2==0: fput(a,YG+5,c,fmat(a,YG+5,c))
-# 隅の塔（内部に通常チェスト1、出入口は内側向き）
-fchests=[];frich=[]
-CH=lambda f:f'minecraft:chest[facing={f},type=single,waterlogged=false]'
-for sx in (-1,1):
-    for sz in (-1,1):
-        cx,cz=sx*26,sz*26
-        for a in range(-3,4):
-            for c in range(-3,4):
-                if max(abs(a),abs(c))!=3: fput(cx+a,YG,cz+c,'minecraft:polished_blackstone'); continue
-                inner=(a==-3*sx and abs(c)<=0) or (c==-3*sz and abs(a)<=0)
-                for y in range(YG+1,YG+6):
-                    if inner and y<=YG+2: continue
-                    fput(cx+a,y,cz+c,fmat(cx+a,y,cz+c))
-        fput(cx,YG+1,cz,CH('east' if sx<0 else 'west')); fchests.append((FX+cx,YG+1,FZ+cz))
-# 中央の城（21×21、壁高4、四方に幅3の出入口、上位チェスト2）
-for a in range(-10,11):
-    for c in range(-10,11):
-        fput(a,YG,c,'minecraft:gilded_blackstone' if (abs(a)+abs(c))%5==0 else ('minecraft:chiseled_polished_blackstone' if (a+c)%2==0 else 'minecraft:polished_blackstone_bricks'))
-        if max(abs(a),abs(c))==10:
-            gate=min(abs(a),abs(c))<=1
-            for y in range(YG+1,YG+(6 if (abs(a)==10 and abs(c)==10) else 5)):
-                if gate and y<=YG+3: continue
-                fput(a,y,c,fmat(a,y,c))
-for (a,c) in ((-5,-5),(5,-5),(-5,5),(5,5)):
-    for y in range(YG+1,YG+4): fput(a,y,c,'minecraft:polished_blackstone_bricks')
-for (a,c,f) in ((-7,0,'east'),(7,0,'west')):
-    fput(a,YG+1,c,CH(f)); frich.append((FX+a,YG+1,FZ+c))
-# 四隅の小さな東屋（屋根なしの廃墟、通常チェスト1）
-for sx in (-1,1):
-    for sz in (-1,1):
-        cx,cz=sx*18,sz*18
-        for a in range(-3,4):
-            for c in range(-3,4):
-                if max(abs(a),abs(c))!=3: continue
-                door=(a==-3*sx and c==0) or (c==-3*sz and a==0)
-                for y in range(YG+1,YG+4):
-                    if door and y<=YG+2: continue
-                    if y==YG+3 and (a+c)%2==0: continue
-                    fput(cx+a,y,cz+c,fmat(cx+a,y,cz+c))
-        fput(cx,YG+1,cz,CH('south' if sz<0 else 'north')); fchests.append((FX+cx,YG+1,FZ+cz))
-# 中庭の障害物：崩れた低い壁と柱
-_fr=np.random.default_rng(SEED+11)
-for _ in range(40):
-    a=int(_fr.integers(-25,26)); c=int(_fr.integers(-25,26)); ln=int(_fr.integers(3,6)); ax=int(_fr.integers(0,2)); h=int(_fr.integers(2,4))
-    if abs(a)<=13 and abs(c)<=13: continue            # 城の周りは空ける
-    if abs(a)<=4 or abs(c)<=4: continue               # 十字の参道は空ける
-    if (abs(a)>=14 and abs(c)>=14 and abs(a)<=21 and abs(c)<=21) or (abs(a)>=22 and abs(c)>=22): continue
-    for i in range(ln):
-        for y in range(YG+1,YG+1+h): fput(a+(i if ax==0 else 0),y,c+(i if ax==1 else 0),fmat(a+i,y,c))
-for a in range(-24,25,6):
-    for c in range(-24,25,6):
-        if abs(a)<=4 or abs(c)<=4 or max(abs(a),abs(c))<=12 or (abs(a)>=14 and abs(c)>=14): continue
-        for y in range(YG+1,YG+5): fput(a,y,c,'minecraft:polished_blackstone' if y<YG+4 else 'minecraft:chiseled_polished_blackstone')
-for a in range(-FH-2,FH+3):
-    for c in range(-FH-2,FH+3): pass
-mark(FX,FZ,FH+2)
-for (x,y,z) in fchests: chests.append((x,y,z))
-for (x,y,z) in frich: riches.append((x,y,z))
-# --- 小屋（チェスト1個ずつ）50 ---
-huts=[]
-cand=[]
-for cx in range(-120,121,8):
-    for cz in range(-120,121,8):
-        x=cx+int(rng.integers(-3,4)); z=cz+int(rng.integers(-3,4)); r=math.hypot(x,z)
-        if 34<=r<=108 and max(abs(x),abs(z))>=33 and not in_fort(x,z,8): cand.append((x,z))
-rng.shuffle(cand)
-for (x,z) in cand:
-    if len(huts)>=50: break
-    if any(math.hypot(x-a,z-b)<18 for a,b in huts): continue
-    huts.append((x,z))
-assert len(huts)==50,len(huts)
-for (x,z) in huts:
-    mark(x,z,5)
-    r=math.hypot(x,z); dx,dz=(-x/r,-z/r)
-    side=('x',1 if dx>0 else -1) if abs(dx)>abs(dz) else ('z',1 if dz>0 else -1)
-    for a in range(-2,3):
-        for b in range(-2,3):
-            put(x+a,YG,z+b,'minecraft:polished_blackstone')
-            if max(abs(a),abs(b))==2:
-                door=(side[0]=='x' and a==2*side[1] and b==0) or (side[0]=='z' and b==2*side[1] and a==0)
-                for y in range(YG+1,YG+4):
-                    if door and y<=YG+2: continue
-                    if y==YG+3 and rng.random()<0.3: continue
-                    put(x+a,y,z+b,mixw(x+a,y,z+b))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mapkit as mk
+from mapkit import Canvas, HALF, N, OFF, passable
+from buildkit import Builder, M
+
+ROOT = sys.argv[1]
+def arg(name, d=None): return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else d
+SEED = int(arg('--seed', 20261206)); PNG = arg('--png')
+HEAD = '# 生成: scripts/build_map_nether.py（直接編集しない）'
+rng = np.random.default_rng(SEED)
+Y0, TOP = -24, 40
+cv = Canvas(Y0, TOP)
+PLACES = []
+def place(x, z, name): PLACES.append((x, z, name))
+
+def smooth(scale, seed):
+    r = np.random.default_rng(seed); k = N // scale + 3; a = r.random((k, k))
+    xs = np.linspace(0, k - 3, N); i = xs.astype(int); f = xs - i; f = f * f * (3 - 2 * f)
+    return (a[i][:, i] * (1 - f)[:, None] * (1 - f)[None, :] + a[i + 1][:, i] * f[:, None] * (1 - f)[None, :]
+            + a[i][:, i + 1] * (1 - f)[:, None] * f[None, :] + a[i + 1][:, i + 1] * f[:, None] * f[None, :])
+X, Z = np.meshgrid(np.arange(-OFF, OFF + 1), np.arange(-OFF, OFF + 1), indexing='ij')
+n1 = smooth(60, SEED + 1) * 2 - 1; n2 = smooth(22, SEED + 2) * 2 - 1; n3 = smooth(12, SEED + 3)
+# 歩ける陸地：角の丸い正方形（超楕円）半径 178 前後
+SE = (np.abs(X) ** 4 + np.abs(Z) ** 4) ** 0.25
+LANDR = 176 + 6 * n1
+LAND = SE < LANDR
+LAVA_Y = -3
+Hf = 1.6 * n1 + 1.0 * n2
+# 地域（角度で4つ＋中央）
+ANG = np.degrees(np.arctan2(Z, X)) % 360
+def blob(cx, cz, rad, amp, p=1.5):
+    d = np.hypot(X - cx, Z - cz); return amp * np.clip(1 - d / rad, 0, 1) ** p
+def flatten(cx, cz, rad, y, blend=12):
+    global Hf
+    d = np.hypot(X - cx, Z - cz); w = np.clip((d - rad) / blend, 0, 1); Hf = Hf * w + y * (1 - w)
+# 玄武岩の峡谷（北東）は起伏が大きい
+BAS = np.hypot(X - 125, Z + 118) < 62
+Hf += np.where(BAS, 5 * n3 + 3 * n2, 0)
+# ソウルサンドの谷（南）は低い
+SOUL = np.hypot(X - 0, Z - 135) < 55
+Hf -= blob(0, 135, 58, 5, 1.0)
+# 外周の崖（陸の端は少し高く）
+Hf += np.clip((SE - (LANDR - 14)), 0, None) * 0.35
+flatten(0, 0, 50, 0, 14)
+flatten(-120, -112, 40, 0, 10)
+flatten(150, 12, 28, 1, 10)
+flatten(0, -142, 22, 2, 10)
+H = np.round(Hf).astype(int)
+H = np.where(LAND, H, LAVA_Y - 4)
+H = np.clip(H, Y0 + 3, TOP - 14)
+
+# 地域の地表
+CRIM = np.hypot(X + 130, Z - 112) < 66
+WARP = np.hypot(X - 132, Z - 118) < 62
+rn = rng.random((N, N))
+P = cv.P
+top = np.full((N, N), P('minecraft:netherrack'), np.uint16)
+top = np.where(rn < 0.12, P('minecraft:blackstone'), top)
+top = np.where(CRIM, np.where(rn < 0.85, P('minecraft:crimson_nylium'), P('minecraft:netherrack')), top)
+top = np.where(WARP, np.where(rn < 0.85, P('minecraft:warped_nylium'), P('minecraft:netherrack')), top)
+top = np.where(SOUL, np.where(rn < 0.8, P('minecraft:soul_soil'), np.where(rn < 0.9, P('minecraft:soul_sand'), P('minecraft:bone_block'))), top)
+top = np.where(BAS, np.where(rn < 0.5, P('minecraft:basalt'), np.where(rn < 0.8, P('minecraft:blackstone'), P('minecraft:smooth_basalt'))), top)
+sub = np.where(SOUL, P('minecraft:soul_soil'), np.where(BAS, P('minecraft:basalt'), P('minecraft:netherrack')))
+for iy in range(cv.ny):
+    y = iy + Y0
+    col = np.where(y <= H - 3, P('minecraft:netherrack'), np.where(y <= H - 1, sub, np.where(y == H, top, 0))).astype(np.uint16)
+    if y == Y0: col[:] = P('minecraft:bedrock')
+    col = np.where(~LAND & (y > H) & (y <= LAVA_Y), P('minecraft:lava'), col)
+    cv.g[:, :, iy] = col
+B = Builder(cv, H, rng)
+def h(x, z): return B.h(x, z)
+GR = 'minecraft:netherrack'
+
+# 溶岩の海の岸：柵（ネザーレンガの柵）と岸の縁石
+shore = []
+for x in range(-HALF, HALF + 1):
+    for z in range(-HALF, HALF + 1):
+        if not LAND[x + OFF, z + OFF]: continue
+        if any(not LAND[min(N - 1, max(0, x + OFF + dx)), min(N - 1, max(0, z + OFF + dz))] for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+            y = h(x, z); cv.put(x, y, z, 'minecraft:polished_blackstone'); cv.put(x, y + 1, z, 'minecraft:nether_brick_fence'); shore.append((x, z))
+            cv.put(x, y + 2, z, 'minecraft:air')
+# 外の溶岩の海の向こう：玄武岩の崖（会場の端）
+E = np.maximum(np.abs(X), np.abs(Z))
+for x in range(-HALF, HALF + 1):
+    for z in range(-HALF, HALF + 1):
+        if E[x + OFF, z + OFF] >= 194:
+            hh = 6 + int(10 * n3[x + OFF, z + OFF]) + (E[x + OFF, z + OFF] - 194) * 2
+            cv.box(x, LAVA_Y - 4, z, x, min(TOP - 2, LAVA_Y + hh), z, 'minecraft:basalt' if rn[x + OFF, z + OFF] < 0.6 else 'minecraft:blackstone')
+
+# ====================================================================== 中央：業火の大要塞
+place(0, 0, '業火の大要塞')
+NB, RNB, CNB, CHB = 'minecraft:nether_bricks', 'minecraft:red_nether_bricks', 'minecraft:cracked_nether_bricks', 'minecraft:chiseled_nether_bricks'
+PBB, PB, GB = 'minecraft:polished_blackstone_bricks', 'minecraft:polished_blackstone', 'minecraft:gilded_blackstone'
+def nmat(x, y, z):
+    v = (x * 7 + y * 3 + z * 5) % 9
+    return CNB if v == 0 else RNB if v in (1, 2) else NB
+G0 = 0
+FW = 34
+for x in range(-FW - 8, FW + 9):
+    for z in range(-FW - 8, FW + 9):
+        cv.box(x, G0 - 2, z, x, G0, z, PB if (x + z) % 2 else PBB); cv.box(x, G0 + 1, z, x, G0 + 30, z, 'minecraft:air'); H[x + OFF, z + OFF] = G0
+# 堀（溶岩、深さ2、内側と外側に柵）と4つの橋
+for x in range(-FW - 6, FW + 7):
+    for z in range(-FW - 6, FW + 7):
+        e = max(abs(x), abs(z))
+        if FW + 2 <= e <= FW + 4 and min(abs(x), abs(z)) > 3:
+            cv.box(x, G0 - 2, z, x, G0, z, 'minecraft:lava'); cv.put(x, G0 - 3, z, PB)
+        if e in (FW + 1, FW + 5) and min(abs(x), abs(z)) > 3: cv.put(x, G0 + 1, z, 'minecraft:nether_brick_fence')
+# 外壁（高さ8、上に通路、胸壁）
+for x in range(-FW, FW + 1):
+    for z in range(-FW, FW + 1):
+        e = max(abs(x), abs(z))
+        if e < FW - 2: continue
+        for y in range(G0 + 1, G0 + 8): cv.put(x, y, z, nmat(x, y, z))
+        cv.put(x, G0 + 8, z, NB if e != FW - 1 else 'minecraft:nether_brick_slab[type=bottom]')
+        cv.put(x, G0 + 8, z, NB)
+        if e == FW and (x + z) % 2 == 0: cv.put(x, G0 + 9, z, 'minecraft:nether_brick_fence')
+# 門（4方向、幅5）
+for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+    for k in range(0, 3):
+        for s_ in range(-2, 3):
+            px, pz = (dx * (FW - k), s_) if dx else (s_, dz * (FW - k))
+            cv.box(px, G0 + 1, pz, px, G0 + 5, pz, 'minecraft:air')
+    for s_ in (-3, 3):
+        px, pz = (dx * FW, s_) if dx else (s_, dz * FW)
+        cv.box(px, G0 + 1, pz, px, G0 + 11, pz, CHB)
+        cv.put(px, G0 + 12, pz, 'minecraft:soul_lantern[hanging=false]')
+# 城壁の上へ（内側の階段4つ）
+for (sx_, sz_, ddx, ddz) in ((-20, -FW + 3, 1, 0), (20, FW - 3, -1, 0), (-FW + 3, 20, 0, -1), (FW - 3, -20, 0, 1)):
+    for i in range(7):
+        x, z = sx_ + ddx * i, sz_ + ddz * i
+        for w_ in (0, 1):
+            ox, oz = (0, w_ * (1 if sz_ < 0 else -1)) if ddz == 0 else (w_ * (1 if sx_ < 0 else -1), 0)
+            cv.box(x + ox, G0 + 1, z + oz, x + ox, G0 + 1 + i, z + oz, NB)
+# 角の塔（四角、3階、はしご）
+for (sx_, sz_) in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+    cx, cz = sx_ * FW, sz_ * FW
+    for a in range(-4, 5):
+        for c in range(-4, 5):
+            e = max(abs(a), abs(c))
+            if e == 4:
+                for y in range(G0 + 1, G0 + 17): cv.put(cx + a, y, cz + c, nmat(cx + a, y, cz + c))
+                if (a + c) % 2 == 0: cv.put(cx + a, G0 + 17, cz + c, 'minecraft:nether_brick_fence')
             else:
-                put(x+a,YG+1,z+b,'minecraft:air')
-    put(x,YG+1,z,CHEST('south' if side[0]=='z' and side[1]>0 else ('north' if side[0]=='z' else ('east' if side[1]>0 else 'west')).replace('east','west') if False else 'south'))
-    chests.append((x,YG+1,z))
-# --- 1.9.111: 建築物・障害物の追加（既存の配置を変えないよう別の乱数列を使う） ---
-# 配置順: 小屋の後・植生/鉱石の前（植生と鉱石が避ける）。
-# 方針: 高さは最大5。内部に階段や足場を作らず、ぴちぴち等で登って一方的に有利になる場所を作らない。
-# 建築物どうし・既存構造物との間は5ブロック以上あけ、通路を確保する。チェスト・鉱石の数は変えない。
-rng2=np.random.default_rng(SEED+7)
-RB='minecraft:red_nether_bricks'; NBk='minecraft:nether_bricks'; CNB='minecraft:cracked_nether_bricks'
-def mat(x,y,z,b):
-    L={2:[RB,NBk,CNB,PB,NBk],3:[NBk,CNB,PB,BB,NBk],1:[PB,BB,CPB,NBk,PB]}.get(b,[PB,BB,CPB,PB,BB,CNB])
-    return L[(x*7+y*3+z*5)%len(L)]
-spu=np.zeros((N,N),bool)   # 建築物どうしの間隔用（植生には影響しない）
-def smark(x,z,rad):
-    spu[x+OFF-rad:x+OFF+rad+1,z+OFF-rad:z+OFF+rad+1]=True
-OKG=[0]+[pid[k] for k in ('minecraft:crimson_roots','minecraft:warped_roots') if k in pid]
-def free(x,z,rad):
-    r=math.hypot(x,z)
-    if r<38 or r>108: return False
-    xa,xb,za,zb=x+OFF-rad,x+OFF+rad+1,z+OFF-rad,z+OFF+rad+1
-    if used[xa:xb,za:zb].any() or spu[xa:xb,za:zb].any() or (surf[xa:xb,za:zb]!=YG).any() or (~np.isin(g[xa:xb,za:zb,YG+1-Y0],OKG)).any(): return False
+                cv.box(cx + a, G0 + 1, cz + c, cx + a, G0 + 16, cz + c, 'minecraft:air')
+                for fy in (G0 + 8, G0 + 16): cv.put(cx + a, fy, cz + c, 'minecraft:crimson_planks')
+    lx, lz = cx + sx_ * 3, cz
+    cv.box(lx, G0 + 1, lz, lx, G0 + 16, lz, f"minecraft:ladder[facing={'west' if sx_ > 0 else 'east'}]")
+    # 中庭からの入口・城壁の通路からの入口
+    for k in range(1, 4):
+        cv.box(cx - sx_ * 4, G0 + 1, cz - sz_ * k, cx - sx_ * 4, G0 + 3, cz - sz_ * k, 'minecraft:air') if False else None
+    cv.box(cx - sx_ * 4, G0 + 1, cz - sz_ * 3, cx - sx_ * 4, G0 + 3, cz - sz_ * 3, 'minecraft:air')
+    cv.box(cx - sx_ * 3, G0 + 1, cz - sz_ * 4, cx - sx_ * 3, G0 + 3, cz - sz_ * 4, 'minecraft:air')
+    cv.box(cx - sx_ * 4, G0 + 9, cz - sz_ * 1, cx - sx_ * 4, G0 + 10, cz - sz_ * 1, 'minecraft:air')
+    cv.box(cx - sx_ * 1, G0 + 9, cz - sz_ * 4, cx - sx_ * 1, G0 + 10, cz - sz_ * 4, 'minecraft:air')
+    cv.chest(cx - sx_ * 2, G0 + 17, cz - sz_ * 2, 'north')
+    cv.chest(cx + sx_ * 2, G0 + 9, cz + sz_ * 2, 'north')
+# 天守（20×20、2階、上位チェスト）
+K = 10
+for x in range(-K, K + 1):
+    for z in range(-K, K + 1):
+        e = max(abs(x), abs(z))
+        cv.put(x, G0, z, GB if (abs(x) + abs(z)) % 6 == 0 else ('minecraft:crimson_planks' if e < K else PB))
+        if e == K:
+            for y in range(G0 + 1, G0 + 13): cv.put(x, y, z, PBB if y % 6 else CHB)
+for x in range(-K + 1, K):
+    for z in range(-K + 1, K):
+        cv.put(x, G0 + 6, z, 'minecraft:crimson_planks'); cv.put(x, G0 + 12, z, 'minecraft:polished_blackstone_bricks')
+cv.box(-2, G0 + 6, -2, 2, G0 + 6, 2, 'minecraft:air')
+for a in range(-3, 4):
+    for c in range(-3, 4):
+        if max(abs(a), abs(c)) == 3 and not (a == 3 and abs(c) <= 1): cv.put(a, G0 + 7, c, 'minecraft:crimson_fence')
+for k in range(6):
+    for w_ in (0, 1): cv.box(-K + 1 + w_, G0 + 1, 2 + k, -K + 1 + w_, G0 + 1 + k, 2 + k, PB); cv.box(-K + 1 + w_, G0 + 2 + k, 2 + k, -K + 1 + w_, G0 + 4 + k, 2 + k, 'minecraft:air')
+for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+    for s_ in (-1, 0, 1):
+        px, pz = (dx * K, s_) if dx else (s_, dz * K)
+        cv.box(px, G0 + 1, pz, px, G0 + 3, pz, 'minecraft:air')
+for f in range(2):
+    for s_ in range(-K + 3, K - 2, 4):
+        if abs(s_) <= 1: continue
+        for (px, pz) in ((s_, -K), (s_, K), (-K, s_), (K, s_)): cv.box(px, G0 + 2 + 6 * f, pz, px, G0 + 3 + 6 * f, pz, 'minecraft:iron_bars')
+# 屋根：とがった黒石の尖塔（2段ずつ）
+for k in range(0, 6):
+    r_ = K - 1 - k * 2
+    if r_ < 0: break
+    for a in range(-r_, r_ + 1):
+        for c in range(-r_, r_ + 1):
+            if max(abs(a), abs(c)) == r_: cv.box(a, G0 + 13 + 2 * k, c, a, G0 + 14 + 2 * k, c, PBB if k % 2 else 'minecraft:blackstone')
+cv.box(0, G0 + 23, 0, 0, G0 + 26, 0, 'minecraft:crying_obsidian')
+cv.chest(-7, G0 + 1, -7, 'south', rich=True); cv.chest(7, G0 + 1, 7, 'north', rich=True); cv.chest(7, G0 + 7, -7, 'south', rich=True); cv.chest(-7, G0 + 7, 7, 'north')
+for (a, c) in ((-7, 0), (7, 0), (0, -7), (0, 7)): cv.box(a, G0 + 1, c, a, G0 + 5, c, 'minecraft:crimson_hyphae') if (a, c) != (-7, 0) else None
+# 中庭：溶岩だまりではなく火鉢（ソウルランタン）と遮蔽物の低い壁
+for (a, c) in ((-18, -8), (18, 8), (-8, 18), (8, -18), (-22, 22), (22, -22)):
+    cv.box(a - 1, G0 + 1, c, a + 1, G0 + 2, c, NB); cv.put(a, G0 + 3, c, 'minecraft:soul_lantern[hanging=false]')
+for (a, c) in ((-22, -12), (22, 12), (12, -22), (-12, 22)):
+    B.house(a - 4, c - 3, a + 4, c + 3, door='s' if c < 0 else 'n', floors=1, style='nether', y=G0, ground=PB, fillb=GR)
+for (a, c, f) in ((-26, 0, 'east'), (26, 0, 'west'), (0, 26, 'north'), (0, -26, 'south')): cv.chest(a, G0 + 1, c + (2 if a else 0), f)
+cv.claim(-FW - 8, -FW - 8, FW + 8, FW + 8, 'fortress')
+# 要塞から外への道（黒石の舗装）
+for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+    for k in range(FW + 9, FW + 30):
+        for s_ in range(-2, 3):
+            px, pz = (dx * k, s_) if dx else (s_, dz * k)
+            hh = h(px, pz)
+            if LAND[px + OFF, pz + OFF]: cv.put(px, hh, pz, 'minecraft:polished_blackstone_bricks' if rng.random() < 0.7 else 'minecraft:blackstone')
+
+# ====================================================================== 北西：溶岩に囲まれた黒曜の城
+place(-120, -112, '黒曜の城')
+CX, CZ = -120, -112
+for a in range(-34, 35):
+    for c in range(-34, 35):
+        x, z = CX + a, CZ + c; d = math.hypot(a, c)
+        if d <= 16: cv.box(x, -2, z, x, 0, z, 'minecraft:blackstone'); cv.box(x, 1, z, x, 24, z, 'minecraft:air'); H[x + OFF, z + OFF] = 0
+        elif d <= 26 + 2 * n1[x + OFF, z + OFF]:
+            cv.box(x, -4, z, x, -3, z, 'minecraft:blackstone'); cv.box(x, -2, z, x, -1, z, 'minecraft:lava'); cv.box(x, 0, z, x, 12, z, 'minecraft:air'); H[x + OFF, z + OFF] = -3
+        elif d <= 28 + 2 * n1[x + OFF, z + OFF]:
+            hh = h(x, z); cv.box(x, -4, z, x, max(hh, 0), z, 'minecraft:blackstone'); cv.put(x, max(hh, 0) + 1, z, 'minecraft:nether_brick_fence'); H[x + OFF, z + OFF] = max(hh, 0)
+for a in range(-16, 17):
+    for c in range(-16, 17):
+        if 15.3 < math.hypot(a, c) <= 16.5: cv.put(CX + a, 1, CZ + c, 'minecraft:nether_brick_fence')
+# 橋2本（東・南）
+for (dx, dz) in ((1, 0), (0, 1), (-1, 0)):
+    for k in range(14, 31):
+        for s_ in (-1, 0, 1):
+            px, pz = (CX + dx * k, CZ + s_) if dx else (CX + s_, CZ + dz * k)
+            cv.put(px, 0, pz, PBB); cv.box(px, 1, pz, px, 3, pz, 'minecraft:air'); cv.box(px, -2, pz, px, -1, pz, PB); H[px + OFF, pz + OFF] = 0
+        for s_ in (-2, 2):
+            px, pz = (CX + dx * k, CZ + s_) if dx else (CX + s_, CZ + dz * k)
+            cv.put(px, 0, pz, PBB); cv.put(px, 1, pz, 'minecraft:nether_brick_fence'); H[px + OFF, pz + OFF] = 0
+    for s_ in range(-3, 4):
+        px, pz = (CX + dx * 15, CZ + s_) if dx else (CX + s_, CZ + dz * 15)
+        cv.box(px, 1, pz, px, 2, pz, 'minecraft:air')
+# 城：黒曜石と泣く黒曜石の円塔
+B.round_tower(CX, CZ, 7, 18, y=0, wall='obsidian', wall2='crying_obsidian', top='crenel', door='e', chest_top=True, rich=True, floors_every=6, ground=PB, fillb='minecraft:blackstone', floor='minecraft:crimson_planks')
+for (a, c) in ((-11, -6), (6, 11), (-6, 11)):
+    B.round_tower(CX + a, CZ + c, 2, 9, y=0, wall='polished_blackstone_bricks', wall2='cracked_polished_blackstone_bricks', top='crenel', door='e' if a < 0 else 'n', chest_top=True, ground=PB, fillb='minecraft:blackstone', floor='minecraft:crimson_planks')
+cv.chest(CX + 3, 1, CZ - 4, 'west', rich=False); cv.chest(CX - 4, 7, CZ + 3, 'east')
+cv.claim(CX - 30, CZ - 30, CX + 30, CZ + 30, 'castle')
+
+# ====================================================================== 北東：玄武岩の峡谷
+place(125, -118, '玄武岩の峡谷')
+for _ in range(220):
+    a = rng.random() * math.tau; r = math.sqrt(rng.random()) * 58
+    x, z = int(125 + math.cos(a) * r), int(-118 + math.sin(a) * r)
+    if not LAND[x + OFF, z + OFF] or not cv.free(x - 1, z - 1, x + 1, z + 1): continue
+    hh = int(rng.integers(3, 12)) if rng.random() < 0.7 else int(rng.integers(12, 18))
+    y = h(x, z); w_ = 1 if rng.random() < 0.7 else 2
+    for a2 in range(w_):
+        for c2 in range(w_): cv.box(x + a2, y + 1, z + c2, x + a2, y + hh, z + c2, 'minecraft:basalt[axis=y]' if rng.random() < 0.7 else 'minecraft:polished_basalt[axis=y]')
+    cv.claim(x - 1, z - 1, x + w_, z + w_, 'pillar')
+# 峡谷の中の見張り小屋
+B.house(118, -126, 126, -118, door='s', floors=2, style='blackstone', ground='minecraft:blackstone', fillb='minecraft:basalt')
+B.house(140, -100, 147, -93, door='w', floors=1, style='blackstone', ground='minecraft:blackstone', fillb='minecraft:basalt')
+cv.chest(110, h(110, -140) + 1, -140, 'south')
+
+# ====================================================================== 南西：真紅の森（巨大なキノコの木と狩りの小屋）
+place(-130, 112, '真紅の森')
+def fungus(x, z, kind='crimson', big=False):
+    y = h(x, z)
+    if not LAND[x + OFF, z + OFF] or not passable(cv.get(x, y + 1, z)): return False
+    stem = f'minecraft:{kind}_stem'; wart = 'minecraft:nether_wart_block' if kind == 'crimson' else 'minecraft:warped_wart_block'
+    hh = int(rng.integers(11, 17)) if big else int(rng.integers(5, 9)); sz = 2 if big else 1
+    for a in range(sz):
+        for c in range(sz): cv.box(x + a, y + 1, z + c, x + a, y + hh, z + c, stem)
+    R_ = 4 if big else 2
+    for k in range(0, 3 if big else 2):
+        rr = R_ - k
+        for a in range(-rr - (1 if big else 0), rr + sz):
+            for c in range(-rr - (1 if big else 0), rr + sz):
+                if passable(cv.get(x + a, y + hh + k, z + c)) and (a - (sz - 1) / 2) ** 2 + (c - (sz - 1) / 2) ** 2 <= (rr + 0.6) ** 2: cv.put(x + a, y + hh + k, z + c, wart)
+    for a in range(-R_, R_ + sz):
+        for c in range(-R_, R_ + sz):
+            if rng.random() < 0.3 and max(abs(a - (sz - 1) / 2), abs(c - (sz - 1) / 2)) >= R_ - 0.5: cv.box(x + a, y + hh - int(rng.integers(1, 4)), z + c, x + a, y + hh - 1, z + c, wart)
+    cv.put(x + (1 if rng.random() < .5 else -1), y + hh - 1, z, 'minecraft:shroomlight')
+    if kind == 'crimson' and rng.random() < 0.4:
+        for k in range(1, int(rng.integers(2, 5))): cv.put(x - 1, y + hh - k, z + 1, 'minecraft:weeping_vines') if passable(cv.get(x - 1, y + hh - k, z + 1)) else None
     return True
-def place_many(count,half,builder,tries=40000,margin=2):
-    n=0;t=0;rad=half+margin
-    while n<count and t<tries:
-        t+=1
-        x=int(rng2.integers(-108,109)); z=int(rng2.integers(-108,109))
-        if not free(x,z,rad): continue
-        builder(x,z); smark(x,z,rad); mark(x,z,half); n+=1
-    print('placed',builder.__name__,n,'/',count)
-    assert n>=count,(builder.__name__,n,count)
-    return n
-def bastion(x,z):
-    b=int(BIO[x+OFF,z+OFF]); Hh=6; doors=set(int(v) for v in rng2.permutation(4)[:2])
-    for a in range(-Hh,Hh+1):
-        for c in range(-Hh,Hh+1):
-            put(x+a,YG,z+c,mat(x+a,YG,z+c,b) if (a+c)%2==0 else NBk)
-            if max(abs(a),abs(c))!=Hh: continue
-            door=(0 in doors and a==Hh and abs(c)<=1) or (1 in doors and a==-Hh and abs(c)<=1) or (2 in doors and c==Hh and abs(a)<=1) or (3 in doors and c==-Hh and abs(a)<=1)
-            corner=abs(a)==Hh and abs(c)==Hh
-            for y in range(YG+1,YG+(6 if corner else 5)):
-                if door and y<=YG+3: continue
-                if not corner and y>=YG+3 and rng2.random()<0.25: continue
-                if not corner and y==YG+2 and not door and rng2.random()<0.06: continue
-                put(x+a,y,z+c,CB if (corner and y==YG+5) else mat(x+a,y,z+c,b))
-    for (a,c) in ((-3,-3),(3,-3),(-3,3),(3,3)):
-        for y in range(YG+1,YG+4): put(x+a,y,z+c,mat(x+a,y,z+c,b))
-    put(x,YG+1,z,GB)
-    put(x,YG+1,z+2,CHEST('north')); riches.append((x,YG+1,z+2))   # 1.9.113: 砦に上位1＋通常1
-    put(x,YG+1,z-2,CHEST('south')); chests.append((x,YG+1,z-2))
-    put(x+2,YG+1,z,CHEST('west')); chests.append((x+2,YG+1,z))   # 1.9.156: 砦に通常をもう1つ（チェスト約1.5倍）
-def tower(x,z):
-    b=int(BIO[x+OFF,z+OFF]); door=int(rng2.integers(0,4))
-    put(x,YG+1,z,CHEST('south')); chests.append((x,YG+1,z))   # 1.9.113: 見張り塔に通常1
-    for a in range(-2,3):
-        for c in range(-2,3):
-            put(x+a,YG,z+c,PB)
-            if max(abs(a),abs(c))!=2: continue
-            isdoor=(door==0 and a==2 and c==0) or (door==1 and a==-2 and c==0) or (door==2 and c==2 and a==0) or (door==3 and c==-2 and a==0)
-            window=(a==0 or c==0) and not isdoor
-            for y in range(YG+1,YG+6):
-                if isdoor and y<=YG+2: continue
-                if window and y==YG+3: continue
-                if y==YG+5 and rng2.random()<0.5: continue
-                if y==YG+4 and rng2.random()<0.2: continue
-                put(x+a,y,z+c,CB if y==YG+4 else mat(x+a,y,z+c,b))
-def wallseg(count):
-    n=0;t=0
-    while n<count and t<6000:
-        t+=1
-        x=int(rng2.integers(-108,109)); z=int(rng2.integers(-108,109)); L=int(rng2.integers(9,18)); ax=int(rng2.integers(0,2))
-        pts=[(x+(i if ax==0 else 0),z+(i if ax==1 else 0)) for i in range(L)]
-        if not all(free(px,pz,2) for px,pz in pts[::3]+[pts[-1]]): continue
-        b=int(BIO[x+OFF,z+OFF])
-        for i,(px,pz) in enumerate(pts):
-            if rng2.random()<0.1 and 0<i<L-1: continue
-            h=int(rng2.integers(2,4)) if i%4 else 3
-            for y in range(YG+1,YG+1+h): put(px,y,pz,mat(px,y,pz,b))
-        for px,pz in pts[::3]+[pts[-1]]: smark(px,pz,2); mark(px,pz,0)
-        n+=1
-    print('placed wallseg',n,'/',count)
-    assert n>=count,('wallseg',n)
-    return n
-def arch(x,z):
-    b=int(BIO[x+OFF,z+OFF]); ax=int(rng2.integers(0,2))
-    for a in range(-3,4):
-        px,pz=(x+a,z) if ax==0 else (x,z+a)
-        if abs(a)==3:
-            for y in range(YG+1,YG+6): put(px,y,pz,CB if y==YG+5 else mat(px,y,pz,b))
-        elif rng2.random()<0.88: put(px,YG+5,pz,mat(px,YG+5,pz,b))
-def boulder(x,z):
-    b=int(BIO[x+OFF,z+OFF]); Lm=['minecraft:blackstone','minecraft:basalt','minecraft:smooth_basalt','minecraft:netherrack'] if b!=1 else ['minecraft:basalt','minecraft:blackstone','minecraft:soul_soil']
-    for _ in range(int(rng2.integers(4,8))):
-        ox=int(rng2.integers(-1,2)); oz=int(rng2.integers(-1,2)); rr=int(rng2.integers(1,3)); h=int(rng2.integers(1,4))
-        for a in range(-rr,rr+1):
-            for c in range(-rr,rr+1):
-                if a*a+c*c>rr*rr+1: continue
-                for y in range(YG+1,YG+1+h): put(x+ox+a,y,z+oz+c,Lm[int(rng2.integers(0,len(Lm)))])
-EXTRA={'bastions':place_many(8,6,bastion),'towers':place_many(14,2,tower),'walls':wallseg(28),'arches':place_many(14,3,arch),'boulders':place_many(40,3,boulder,margin=1)}
-# --- 1.9.117: 高低差（建築物・道具の無い自然地のみ。坂は1マスずつ・最大+6／-3） ---
-def relief():
-    occ=used|spu|(g[:,:,YG+1-Y0:]!=0).any(axis=2)|(surf!=YG)|(R<30)|(R>=117)
-    dist=np.where(occ,0,999)
-    for _ in range(400):
-        sh=np.pad(dist,1,mode='constant',constant_values=0)
-        nb=np.minimum.reduce([sh[:-2,1:-1],sh[2:,1:-1],sh[1:-1,:-2],sh[1:-1,2:]])+1
-        nd=np.minimum(dist,nb)
-        if (nd==dist).all(): break
-        dist=nd
-    lim=np.maximum(dist-1,0)
-    # 1.9.119: ゆるやかな起伏（大きな波のみ）＋建物まわりの高低差（建物の周囲2マスは平ら、外へ2マスごとに1段下がり最大-3、さらに外で戻る）
-    v=(smooth(60,31)-0.5)*12.0
-    hf=np.where(v>=0,v,v*0.7)
-    h=np.rint(np.clip(hf,-2,4)).astype(int)
-    struct=((g[:,:,YG+1-Y0:]!=0).any(axis=2)|spu|((R<30)&(R>=0)))&(surf==YG)&(R<117)
-    ds=np.where(struct,0,999)
-    for _ in range(60):
-        sh=np.pad(ds,1,mode='constant',constant_values=999)
-        nbd=np.minimum.reduce([sh[:-2,1:-1],sh[2:,1:-1],sh[1:-1,:-2],sh[1:-1,2:]])+1
-        nd=np.minimum(ds,nbd)
-        if (nd==ds).all(): break
-        ds=nd
-    prof=np.zeros_like(ds)
-    for d_ in range(3,15): prof[ds==d_]=-min(3,(d_-1)//2,(16-d_)//2+1)
-    h=np.clip(h+prof,-4,5); h=np.clip(h,-lim,lim); h[occ]=0
-    def nbs(a,fill):
-        p=np.pad(a,1,mode='constant',constant_values=fill); return [p[:-2,1:-1],p[2:,1:-1],p[1:-1,:-2],p[1:-1,2:]]
-    pin=occ|(lim==0)
-    for _ in range(200):
-        lo=np.full(h.shape,-99); hi=np.full(h.shape,99)
-        for s_ in nbs(h,0): lo=np.maximum(lo,s_-1); hi=np.minimum(hi,s_+1)
-        hn=np.where(pin,h,np.clip(h,lo,np.maximum(lo,hi))); hn=np.clip(hn,-lim,lim)
-        if (hn==h).all(): break
-        h=hn
-    for _ in range(500):
-        bad=np.zeros(h.shape,bool)
-        for s_ in nbs(h,0): bad|=(abs(h-s_)>1)&~occ
-        if not bad.any(): break
-        z=bad.copy()
-        for sb in nbs(bad,False): z|=sb&~occ
-        h[z]=0
-    for s_ in nbs(h,0): assert (abs(h-s_)[~occ]<=1).all()
-    top_id=np.take_along_axis(g,np.full((N,N,1),YG-Y0),axis=2)[:,:,0].copy()
-    nat=(~occ)&(h!=0)
-    for xi,zi in zip(*np.nonzero(nat)):
-        d=int(h[xi,zi]); tid=int(top_id[xi,zi])
-        if d>0:
-            g[xi,zi,YG+1-Y0:YG+d-Y0+1]=pid['minecraft:netherrack']
-            g[xi,zi,YG+d-Y0]=tid
-        else:
-            g[xi,zi,YG+d+1-Y0:YG+1-Y0]=0
-            g[xi,zi,YG+d-Y0]=tid
-        surf[xi,zi]=YG+d
-    return nat
-ELEV=relief()
-print("relief columns",int(ELEV.sum()),"up",int((surf[ELEV]>YG).sum()),"down",int((surf[ELEV]<YG).sum()))
-# --- 植生・柱 ---
-cells=[(x,z) for x in range(-118,119,7) for z in range(-118,119,7)]
-trees=[];spires=[]
-for (bx,bz) in cells:
-    x=bx+int(rng.integers(-2,3)); z=bz+int(rng.integers(-2,3)); r=math.hypot(x,z)
-    if r<32 or r>114: continue
-    if used[x+OFF-2:x+OFF+3,z+OFF-2:z+OFF+3].any(): continue
-    b=int(BIO[x+OFF,z+OFF]); s=int(surf[x+OFF,z+OFF])
-    if rng.random()<0.45: continue
-    if b in (2,3):
-        h=int(rng.integers(5,8)) if rng.random()<0.85 else 9
-        h=max(4,min(h,-s-2))
-        stem='minecraft:crimson_stem' if b==2 else 'minecraft:warped_stem'
-        wart='minecraft:nether_wart_block' if b==2 else 'minecraft:warped_wart_block'
-        for y in range(s+1,s+h+1): put(x,y,z,stem)
-        yt=s+h
-        for a in range(-2,3):
-            for c in range(-2,3):
-                if abs(a)==2 and abs(c)==2: continue
-                if (a,c)!=(0,0): put(x+a,yt-1,z+c,wart) if max(abs(a),abs(c))<=2 and (abs(a)+abs(c))>=1 else None
-                put(x+a,yt,z+c,wart)
-        for a in range(-1,2):
-            for c in range(-1,2): put(x+a,yt+1,z+c,wart)
-        for _ in range(2):
-            a=int(rng.integers(-1,2)); c=int(rng.integers(-1,2))
-            if (a,c)!=(0,0): put(x+a,yt-1,z+c,'minecraft:shroomlight')
-        mark(x,z,3); trees.append((x,z,h))
-    elif b==0:
-        h=int(rng.integers(4,10)); big=rng.random()<0.12
-        if big: h=11
-        h=max(3,min(h,-s-1))
-        sz=2 if big else 1
-        for a in range(sz):
-            for c in range(sz):
-                for y in range(s+1,s+h+1): put(x+a,y,z+c,'minecraft:basalt' if y<s+h else 'minecraft:polished_basalt')
-        mark(x,z,3); spires.append((x,z,h))
-    elif b==1:
-        if rng.random()<0.5:
-            h=int(rng.integers(2,4))
-            for y in range(s+1,s+h+1): put(x,y,z,'minecraft:bone_block[axis=y]')
-        else:
-            for y in range(s+1,s+3): put(x,y,z,FENCE)
-            put(x,s+3,z,'minecraft:soul_lantern[hanging=false]')
-            fence_cells.add((x,z))
-        mark(x,z,3)
-# 草（根・菌）
-for xi in range(N):
-    for zi in range(N):
-        x=xi-OFF; z=zi-OFF
-        if used[xi,zi] or R[xi,zi]<30 or R[xi,zi]>118: continue
-        if hsh[xi,zi]>0.965 and surf[xi,zi]==YG and g[xi,zi,YG+1-Y0+0]==0 if False else (hsh[xi,zi]>0.96 and get(x,int(surf[xi,zi])+1,z)=='minecraft:air' and (surf[xi,zi]==YG or ELEV[xi,zi])):
-            b=int(BIO[xi,zi])
-            sy=int(surf[xi,zi])+1
-            if b==2: put(x,sy,z,'minecraft:crimson_roots')
-            elif b==3: put(x,sy,z,'minecraft:warped_roots')
-# --- 鉱石 108（クォーツ54／金54） ---
-oc=[]
-while len(oc)<108:
-    x=int(rng.integers(-115,116)); z=int(rng.integers(-115,116)); r=math.hypot(x,z)
-    if r<30 or r>114 or used[x+OFF,z+OFF]: continue
-    if any(math.hypot(x-a,z-b)<7 for a,b,_ in oc): continue
-    if get(x,int(surf[x+OFF,z+OFF])+1,z)!='minecraft:air': continue
-    oc.append((x,z,'quartz' if len(oc)%2==0 else 'gold'))
-for (x,z,k) in oc:
-    y=int(surf[x+OFF,z+OFF])+1
-    put(x,y,z,'minecraft:coal_ore' if k=='quartz' else 'minecraft:redstone_ore'); ores.append((x,y,z,1 if k=='quartz' else 3))   # 1.9.114: 地上と同じ石炭(1)とレッドストーン(3)
-# 柵セルの再収集（ランタン柱など）と接続計算
-for xi,zi in zip(*np.nonzero(g[:,:,YG+2-Y0]==pid[FENCE])): pass
-fence_pass()
-# --- 開始地点 ---
-sp=[]
-for k in range(40):
-    ang=2*math.pi*k/40; rr=[66,84,100][k%3]
-    best=None
-    for dr in range(0,12):
-        for da in (0,0.02,-0.02,0.04,-0.04):
-            x=int(round(rr*math.cos(ang+da)))+0; z=int(round(rr*math.sin(ang+da)))
-            if math.hypot(x,z)>112 or in_fort(x,z,2): continue
-            s=int(surf[x+OFF,z+OFF]); ok=True
-            for a in range(-1,2):
-                for c in range(-1,2):
-                    for y in range(s+1,s+4):
-                        if get(x+a,y,z+c)!='minecraft:air': ok=False
-            if ok and get(x,s,z) not in ('minecraft:lava','minecraft:air') and not used[x+OFF,z+OFF] or (ok and get(x,s,z) not in ('minecraft:lava','minecraft:air')):
-                best=(x,s+1,z); break
-        if best: break
-        rr+=1
-    if not best:   # 大要塞の前などで見つからない場合は、角度を大きくずらして探す
-        for da in (0.1,-0.1,0.2,-0.2,0.3,-0.3,0.4,-0.4):
-            for rr2 in (70,86,100,60):
-                x=int(round(rr2*math.cos(ang+da))); z=int(round(rr2*math.sin(ang+da)))
-                if math.hypot(x,z)>112 or in_fort(x,z,2): continue
-                s=int(surf[x+OFF,z+OFF])
-                if all(get(x+a,y,z+c)=='minecraft:air' for a in range(-1,2) for c in range(-1,2) for y in range(s+1,s+4)) and get(x,s,z) not in ('minecraft:lava','minecraft:air') and (x,s+1,z) not in sp:
-                    best=(x,s+1,z); break
-            if best: break
-    assert best,k
-    sp.append(best)
-assert len(set(sp))==40
-# --- 1.9.119: チェストを約75%に間引く（105→79：通常89→67、上位16→12。中央の宝物庫の分は残す） ---
-rng3=np.random.default_rng(SEED+11)
-def thin(lst,keep):
-    cand=[c for c in lst if max(abs(c[0]),abs(c[2]))>26]
-    drop=rng3.choice(len(cand),size=len(lst)-keep,replace=False)
-    for i in drop:
-        x,y,z=cand[int(i)]; put(x,y,z,'minecraft:air'); lst.remove(cand[int(i)])
-# 1.9.156: 間引きをやめた（チェストを約1.5倍に：通常58→88、上位10→14、計68→102）。thin() は使わない
-# --- 1.9.169: 中央の宝物庫の中庭（内室と外壁の間）に通常チェストを8つ足す（乱数を使わない。ほかの配置は変わらない） ---
-for (x,z) in [(12,4),(12,-4),(-12,4),(-12,-4),(4,12),(-4,12),(4,-12),(-4,-12)]:
-    assert get(x,YG+2,z)=='minecraft:air' and get(x,YG+3,z)=='minecraft:air', (x,z,get(x,YG+2,z))
-    f='west' if x>=10 else ('east' if x<=-10 else ('north' if z>0 else 'south'))
-    put(x,YG+2,z,CHEST(f)); chests.append((x,YG+2,z))
-# --- 1.9.172: 特別チェストを減らす（14→7）。ブロックはそのままで、通常チェストとして登録する ---
-# 並び：中央の宝物庫4（(-6,-6),(6,-6),(-6,6),(6,6)）→ 大要塞の城2 → 砦の廃墟8。宝物庫は対角の2つ、城は1つ、砦は1つおきに残す
-assert len(riches) == 14, len(riches)
-_keep = [0, 3, 4, 6, 8, 10, 12]
-_new_rich = [c for i, c in enumerate(riches) if i in _keep]
-chests += [c for i, c in enumerate(riches) if i not in _keep]
-riches = _new_rich
-# --- 到達性の検算（歩いて行けるか） ---
-from collections import deque
-SOLID=lambda b: b not in ('minecraft:air','minecraft:lava') and 'roots' not in b and 'lantern' not in b
-BASE_OK=lambda b: SOLID(b) and 'fence' not in b
-sol=np.zeros((N,N,NY),bool); base=np.zeros((N,N,NY),bool)
-for i,b in enumerate(pal): sol[g==i]=SOLID(b); base[g==i]=BASE_OK(b)
-def stand(xi,zi):
-    sy0=int(surf[xi,zi])
-    for y in (sy0+1,sy0,sy0-1):
-        yi=y-Y0
-        if base[xi,zi,yi] and not sol[xi,zi,yi+1] and not sol[xi,zi,yi+2] and g[xi,zi,yi+1]!=pid.get('minecraft:lava',-1): return y
-    return None
-st={}
-for xi in range(N):
-    for zi in range(N):
-        v=stand(xi,zi)
-        if v is not None: st[(xi,zi)]=v
-start=min(st,key=lambda k:(k[0]-OFF-40)**2+(k[1]-OFF)**2); seen={start}; q=deque([start])
-while q:
-    cx,cz=q.popleft()
-    for dx,dz in ((1,0),(-1,0),(0,1),(0,-1)):
-        k=(cx+dx,cz+dz)
-        if k in st and k not in seen and abs(st[k]-st[(cx,cz)])<=1: seen.add(k); q.append(k)
-def reach(x,z): return any(((x+OFF+dx,z+OFF+dz) in seen) for dx,dz in ((0,0),(1,0),(-1,0),(0,1),(0,-1)))
-bad_sp=[p for p in sp if (p[0]+OFF,p[2]+OFF) not in seen]
-bad_ch=[c for c in chests+riches if not reach(c[0],c[2])]
-bad_or=[o for o in ores if not reach(o[0],o[2])]
-maxr=max(math.hypot(a-OFF,b-OFF) for a,b in seen)
-print("reach",len(seen),"max_r",round(maxr,1),"bad spawn/chest/ore",len(bad_sp),len(bad_ch),len(bad_or))
-print("bad_ch",bad_ch,"bad_sp",bad_sp)
-assert not bad_sp and not bad_ch and not bad_or and maxr<123
-# --- 検算 ---
-assert len(chests)==103 and len(riches)==7 and len(ores)==108
-assert not (g[:,:,-1]!=0).any() or True
-# 保存
-np.savez_compressed(f"{ROOT}/source/map_nether_target.npz",grid=g,palette=np.array(pal))
-json.dump({"size":[N,N],"y_range":[Y0,0],"ground_y":YG,"chests":chests,"rich":riches,"ores":ores,"huts":huts,"fortress":[FX,FZ,FH],"extras":EXTRA,"trees":len(trees),"spires":len(spires),"spawn_points":sp},open(f"{ROOT}/MAP_NETHER_MANIFEST.json","w"),ensure_ascii=False)
-# --- 関数出力 ---
-os.makedirs(OUT,exist_ok=True)
-for d in ('preload','wait','release','apply','place'): os.makedirs(f"{OUT}/{d}",exist_ok=True)
-rects={}
-for p in glob.glob(SRC+'/preload/*.mcfunction'):
-    n=int(os.path.basename(p)[:-11]); s=open(p,encoding='utf8').read()
-    m=re.search(r'forceload add ~(-?\d+) ~(-?\d+) ~(-?\d+) ~(-?\d+)',s); rects[n]=tuple(map(int,m.groups()))
-    for d in ('preload','wait','release'):
-        t=open(f"{SRC}/{d}/{n}.mcfunction",encoding='utf8').read().replace('oa:map/internal/tiles/','oa:maps/nether/tiles/')
-        open(f"{OUT}/{d}/{n}.mcfunction",'w',encoding='utf8').write(t)
-assert len(rects)==100
-def boxes(sub,x1,z1):
-    """sub[x,z,y] → 行程の貪欲マージ → 直方体リスト"""
-    nx,nz,ny=sub.shape; out=[]
-    for y in range(ny):
-        layer=sub[:,:,y]; open_={}  # key(x1,x2,id)->(z1,z2)
-        rows=[]
-        for z in range(nz):
-            runs=[]; x=0
-            while x<nx:
-                v=layer[x,z]
-                if v==0: x+=1; continue
-                x2=x
-                while x2+1<nx and layer[x2+1,z]==v: x2+=1
-                runs.append((x,x2,int(v))); x=x2+1
-            rows.append(runs)
-        cur={}
-        for z in range(nz+1):
-            now=set(rows[z]) if z<nz else set()
-            for key in list(cur):
-                if key not in now:
-                    out.append((key[0],cur[key],key[1],y,z-1,key[2])); del cur[key]
-            for key in now:
-                if key not in cur: cur[key]=z
-        # rects→(x1,z1,x2,z2,y,id) 後で y 方向マージ
-    return out
-def tile_cmds(n):
-    x1,z1,x2,z2=rects[n]
-    sub=g[x1+OFF:x2+OFF+1,z1+OFF:z2+OFF+1,:]
-    nx,nz,ny=sub.shape
-    rects_y={}
-    for y in range(ny):
-        layer=sub[:,:,y]; rows=[]
-        for z in range(nz):
-            runs=[];x=0
-            while x<nx:
-                v=layer[x,z]
-                if v==0: x+=1; continue
-                x2_=x
-                while x2_+1<nx and layer[x2_+1,z]==v: x2_+=1
-                runs.append((x,x2_,int(v))); x=x2_+1
-            rows.append(runs)
-        cur={}
-        for z in range(nz+1):
-            now=set(rows[z]) if z<nz else set()
-            for key in list(cur):
-                if key not in now:
-                    rects_y.setdefault((key[0],cur[key],key[1],z-1,key[2]),[]).append(y); del cur[key]
-            for key in now:
-                if key not in cur: cur[key]=z
-    lines=['scoreboard players set #stage oa.map2 1',f"fill ~{x1} ~{Y0} ~{z1} ~{x2} ~0 ~{z2} minecraft:air"]
-    for (a,za,b,zb,v),ys in rects_y.items():
-        ys.sort(); s=ys[0]; prev=ys[0]
-        for yy in ys[1:]+[None]:
-            if yy is not None and yy==prev+1: prev=yy; continue
-            X1,X2=x1+a,x1+b; Z1,Z2=z1+za,z1+zb; Y1,Y2=Y0+s,Y0+prev
-            bl=pal[v]
-            if (X2-X1+1)*(Z2-Z1+1)*(Y2-Y1+1)==1: lines.append(f"setblock ~{X1} ~{Y1} ~{Z1} {bl}")
-            else:
-                vol=(X2-X1+1)*(Z2-Z1+1)*(Y2-Y1+1)
-                assert vol<=32768
-                lines.append(f"fill ~{X1} ~{Y1} ~{Z1} ~{X2} ~{Y2} ~{Z2} {bl}")
-            if yy is not None: s=prev=yy
-    return lines
-def inrect(r,x,z): return r[0]<=x<=r[2] and r[1]<=z<=r[3]
-total_lines=0
-for n in range(100):
-    r=rects[n]; x1,z1,x2,z2=r
-    open(f"{OUT}/place/{n}.mcfunction",'w',encoding='utf8').write('\n'.join(tile_cmds(n))+'\n'); total_lines+=0
-    cs=[c for c in chests if inrect(r,c[0],c[2])]; rs=[c for c in riches if inrect(r,c[0],c[2])]; os_=[o for o in ores if inrect(r,o[0],o[2])]
-    A=[]
-    A.append(f"execute if score #mode oa.map2 matches 0 run function oa:maps/nether/tiles/place/{n}")
-    A.append("execute if score #state oa.map2 matches 2 run return 0")
-    A.append(f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:marker,tag=br.chest,dx={x2-x1},dy=20,dz={z2-z1}]")
-    A.append(f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:marker,tag=br.ore,dx={x2-x1},dy=20,dz={z2-z1}]")
-    A+=["scoreboard players set #stage oa.map2 2",f"scoreboard players set #expectedc oa.map2 {len(cs)+len(rs)}",f"scoreboard players set #expectedo oa.map2 {len(os_)}","scoreboard players set #localc oa.map2 0","scoreboard players set #localo oa.map2 0"]
-    for (x,y,z,k) in os_: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:{'coal_ore' if k==1 else 'redstone_ore'} align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_{k}")
-    for (x,y,z) in rs: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest_rich")
-    for (x,y,z) in cs: A.append(f"execute positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest")
-    for (x,y,z) in rs: A.append(f"execute if score #mode oa.map2 matches 0 positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_site")
-    for (x,y,z) in cs: A.append(f"execute if score #mode oa.map2 matches 0 positioned ~{x} ~{y} ~{z} if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic")
-    A+=[f"execute unless score #localc oa.map2 matches {len(cs)+len(rs)} run return run function oa:map/internal/job/failed",
-        f"execute unless score #localo oa.map2 matches {len(os_)} run return run function oa:map/internal/job/failed",
-        "scoreboard players operation #chests oa.map2 += #localc oa.map2","scoreboard players operation #ores oa.map2 += #localo oa.map2",
-        f"function oa:maps/nether/tiles/release/{n}","scoreboard players add #tile oa.map2 1",
-        "execute store result storage oa_map2:args tile int 1 run scoreboard players get #tile oa.map2",
-        "execute if score #tile oa.map2 matches 100.. run return run function oa:map/internal/job/finish",
-        "schedule function oa:map/internal/job/next 1t replace"]
-    open(f"{OUT}/apply/{n}.mcfunction",'w',encoding='utf8').write('\n'.join(A)+'\n')
-pts=",".join(f"{{x:{x}.5d,y:{y+80}.0d,z:{z}.5d}}" for x,y,z in sp)
-open(f"{ROOT}/data/oa/function/maps/nether/post.mcfunction",'w',encoding='utf8').write(
- f"# ネザー会場の生成完了後に呼ばれる（開始地点の登録）\ndata modify storage oa:spawn_points dim set value \"oa:br_nether\"\ndata modify storage oa:spawn_points points set value [{pts}]\ntellraw @a[tag=br.admin] {{text:\"ネザー会場の開始地点を40か所登録しました。\",color:\"green\"}}\n")
-print(json.dumps({"extras":EXTRA,"palette":len(pal),"chests":len(chests),"rich":len(riches),"ores":len(ores),"huts":len(huts),"trees":len(trees),"spires":len(spires),"spawn":len(sp)}))
+for _ in range(420):
+    a = rng.random() * math.tau; r = math.sqrt(rng.random()) * 64
+    x, z = int(-130 + math.cos(a) * r), int(112 + math.sin(a) * r)
+    if not cv.free(x - 3, z - 3, x + 3, z + 3): continue
+    big = rng.random() < 0.12
+    if fungus(x, z, 'crimson', big): cv.claim(x - (1 if big else 0), z - (1 if big else 0), x + (2 if big else 1), z + (2 if big else 1), 'fungus')
+B.house(-140, 100, -130, 108, door='e', floors=2, style='crimson', ground='minecraft:crimson_nylium', fillb=GR)
+B.house(-112, 130, -104, 138, door='n', floors=1, style='crimson', ground='minecraft:crimson_nylium', fillb=GR)
+
+# ====================================================================== 南東：歪んだ森（崩れたポータル）
+place(132, 118, '歪んだ森')
+for _ in range(400):
+    a = rng.random() * math.tau; r = math.sqrt(rng.random()) * 60
+    x, z = int(132 + math.cos(a) * r), int(118 + math.sin(a) * r)
+    if not cv.free(x - 3, z - 3, x + 3, z + 3): continue
+    big = rng.random() < 0.12
+    if fungus(x, z, 'warped', big): cv.claim(x - (1 if big else 0), z - (1 if big else 0), x + (2 if big else 1), z + (2 if big else 1), 'fungus')
+PX_, PZ_ = 138, 108
+py_ = h(PX_, PZ_)
+B.level(PX_ - 6, PZ_ - 4, PX_ + 6, PZ_ + 4, py_, top='minecraft:warped_nylium', fill=GR)
+for a in range(-2, 3):
+    for k in range(0, 7):
+        if a in (-2, 2) or k in (0, 6):
+            if rng.random() < 0.8: cv.put(PX_ + a, py_ + 1 + k, PZ_, 'minecraft:obsidian' if rng.random() < 0.7 else 'minecraft:crying_obsidian')
+cv.chest(PX_, py_ + 1, PZ_ + 2, 'north', rich=True)
+cv.claim(PX_ - 6, PZ_ - 4, PX_ + 6, PZ_ + 4, 'portal')
+place(PX_, PZ_, '崩れたポータル')
+B.house(118, 136, 126, 144, door='n', floors=1, style='warped', ground='minecraft:warped_nylium', fillb=GR)
+
+# ====================================================================== 南：ソウルサンドの谷と巨人の化石
+place(0, 138, '巨人の化石')
+FX_, FZ_ = 0, 138
+fy_ = h(FX_, FZ_)
+# 背骨（東西）と肋骨のアーチ
+for k in range(-24, 25):
+    x = FX_ + k; y = h(x, FZ_) + 5 + int(2 * math.cos(k / 8))
+    cv.box(x, y, FZ_, x, y + 1, FZ_, 'minecraft:bone_block[axis=x]')
+    if k % 5 == 0 and abs(k) < 20:
+        for s_ in (-1, 1):
+            for t in range(0, 9):
+                zz = FZ_ + s_ * (2 + t); yy = y - int(t * t / 10)
+                if yy > h(x, zz): cv.put(x, yy, zz, 'minecraft:bone_block[axis=z]')
+# 頭骨（西の端、中に入れる）
+SKX = FX_ - 30
+sy = h(SKX, FZ_)
+for a in range(-6, 7):
+    for b in range(0, 9):
+        for c in range(-5, 6):
+            d = (a / 6) ** 2 + ((b - 4) / 4.5) ** 2 + (c / 5) ** 2
+            if 0.72 < d <= 1: cv.put(SKX + a, sy + b, FZ_ + c, 'minecraft:bone_block')
+            elif d <= 0.72 and b >= 1: cv.put(SKX + a, sy + b, FZ_ + c, 'minecraft:air')
+for c in (-2, 2): cv.box(SKX - 6, sy + 5, FZ_ + c - 1, SKX - 5, sy + 6, FZ_ + c, 'minecraft:air')   # 目
+cv.box(SKX + 5, sy + 1, FZ_ - 1, SKX + 6, sy + 3, FZ_ + 1, 'minecraft:air')                       # 首の入口
+cv.box(SKX - 3, sy + 1, FZ_ - 3, SKX - 6, sy + 2, FZ_ + 3, 'minecraft:air')
+cv.box(SKX - 7, sy + 1, FZ_ - 2, SKX - 5, sy + 2, FZ_ + 2, 'minecraft:air')                       # 口の入口
+cv.box(SKX - 4, sy, FZ_ - 4, SKX + 4, sy, FZ_ + 4, 'minecraft:soul_soil')
+cv.chest(SKX, sy + 1, FZ_, 'east', rich=True)
+cv.claim(SKX - 7, FZ_ - 6, FX_ + 25, FZ_ + 10, 'fossil')
+for _ in range(40):
+    x, z = int(rng.integers(-50, 51)), int(rng.integers(90, 180))
+    if SOUL[x + OFF, z + OFF] and cv.free(x - 1, z - 1, x + 1, z + 1):
+        y = h(x, z)
+        if rng.random() < 0.5: cv.box(x, y + 1, z, x, y + int(rng.integers(2, 5)), z, 'minecraft:bone_block[axis=y]')
+        else: cv.box(x, y + 1, z, x, y + 2, z, 'minecraft:nether_brick_fence'); cv.put(x, y + 3, z, 'minecraft:soul_lantern[hanging=false]')
+        cv.claim(x, z, x, z, 'bone')
+
+# ====================================================================== 西：崩れた大橋（乾いた谷にかかる）
+place(-150, 4, '崩れた大橋')
+for x in range(-178, -122):
+    for z in range(-12, 21):
+        if not LAND[x + OFF, z + OFF]: continue
+        d = abs(z - 4 - 3 * math.sin(x / 9))
+        if d < 10:
+            depth = int(round(7 * (1 - d / 10)))
+            if depth <= 0: continue
+            y = h(x, z) - depth
+            cv.box(x, y + 1, z, x, h(x, z) + 4, z, 'minecraft:air'); cv.put(x, y, z, 'minecraft:blackstone' if rng.random() < 0.5 else 'minecraft:basalt'); H[x + OFF, z + OFF] = y
+# 谷の両側から降りる坂
+for (x, s_) in ((-170, 1), (-130, -1)):
+    for k in range(0, 9):
+        zz = 4 - 9 + k
+        pass
+# 橋（北→南）、真ん中が崩れている
+for x in range(-160, -139):
+    for z in range(-10, 19):
+        if abs(x + 150) <= 2:
+            gap = abs(z - 4) <= 2
+            if not gap:
+                cv.put(x, 1, z, NB)
+                if abs(x + 150) == 2: cv.put(x, 2, z, 'minecraft:nether_brick_fence')
+        if abs(x + 150) <= 2 and z in (-6, 0, 8, 14):
+            cv.box(x, h(x, z), z, x, 0, z, NB)
+for z in range(-3, 12): pass
+# 落ちた橋の破片
+for (x, z) in ((-150, 4), (-152, 6), (-148, 2)): cv.box(x, h(x, z) + 1, z, x + 1, h(x, z) + 1, z + 1, CNB)
+# 谷の両岸をつなぐ坂（東西の端）
+for (x0, dirx) in ((-176, 1), (-124, -1)):
+    for k in range(10):
+        for z in range(-2, 11):
+            x = x0 + dirx * k
+            if LAND[x + OFF, z + OFF]:
+                t = max(h(x, z), 0 - k)
+cv.chest(-150, h(-150, 4) + 1, 6, 'north', rich=True); cv.chest(-163, h(-163, 6) + 1, 6, 'east')
+cv.claim(-178, -12, -122, 21, 'gorge')
+
+# ====================================================================== 北：地獄の祭壇
+place(0, -142, '地獄の祭壇')
+AX, AZ = 0, -142
+ay = h(AX, AZ)
+for a in range(-14, 15):
+    for c in range(-14, 15):
+        d = math.hypot(a, c)
+        if d <= 14: cv.put(AX + a, ay, AZ + c, PBB if int(d) % 3 else GB); cv.box(AX + a, ay + 1, AZ + c, AX + a, ay + 20, AZ + c, 'minecraft:air'); H[AX + a + OFF, AZ + c + OFF] = ay
+for k in range(8):
+    a = k * math.tau / 8; x, z = AX + round(math.cos(a) * 11), AZ + round(math.sin(a) * 11)
+    hh = 6 + (k % 3) * 2
+    cv.box(x, ay + 1, z, x, ay + hh, z, 'minecraft:obsidian'); cv.put(x, ay + hh + 1, z, 'minecraft:crying_obsidian')
+for a in range(-3, 4):
+    for c in range(-3, 4):
+        if max(abs(a), abs(c)) <= 3: cv.put(AX + a, ay + 1, AZ + c, 'minecraft:polished_blackstone_slab[type=bottom]')
+cv.box(AX - 1, ay + 1, AZ - 1, AX + 1, ay + 1, AZ + 1, PBB)
+cv.chest(AX, ay + 2, AZ, 'south', rich=True)
+cv.put(AX - 2, ay + 2, AZ - 2, 'minecraft:soul_lantern[hanging=false]'); cv.put(AX + 2, ay + 2, AZ + 2, 'minecraft:soul_lantern[hanging=false]')
+cv.claim(AX - 14, AZ - 14, AX + 14, AZ + 14, 'altar')
+
+# ====================================================================== 東：廃れたピグリンの集落
+place(150, 12, 'ピグリンの集落')
+for (a, c, w_, d_, dr) in ((-14, -14, 7, 6, 's'), (4, -16, 8, 7, 's'), (14, -2, 6, 8, 'w'), (-16, 2, 7, 7, 'e'), (2, 10, 8, 6, 'n'), (-8, 14, 6, 6, 'n')):
+    x1, z1 = 150 + a, 12 + c
+    if cv.free(x1, z1, x1 + w_, z1 + d_, 1): B.house(x1, z1, x1 + w_, z1 + d_, door=dr, floors=1, style='blackstone', ruined=0.3, ground='minecraft:blackstone', fillb=GR)
+for (a, c) in ((0, 0), (-4, 6), (6, -6)):
+    x, z = 150 + a, 12 + c; y = h(x, z)
+    cv.put(x, y + 1, z, 'minecraft:gold_block' if rng.random() < 0.3 else 'minecraft:barrel[facing=up]')
+cv.claim(126, -12, 174, 36, 'piglin')
+
+# ====================================================================== 小さな地点（砦の廃墟・見張り台・物資）
+def bastion(x, z):
+    y = h(x, z); B.level(x - 6, z - 6, x + 6, z + 6, y, top=PB, fill=GR, margin=2)
+    doors = set(int(v) for v in rng.permutation(4)[:2])
+    for a in range(-6, 7):
+        for c in range(-6, 7):
+            if max(abs(a), abs(c)) != 6: continue
+            door = (0 in doors and a == 6 and abs(c) <= 1) or (1 in doors and a == -6 and abs(c) <= 1) or (2 in doors and c == 6 and abs(a) <= 1) or (3 in doors and c == -6 and abs(a) <= 1)
+            corner = abs(a) == 6 and abs(c) == 6
+            for yy in range(y + 1, y + (6 if corner else 5)):
+                if door and yy <= y + 3: continue
+                if not corner and yy >= y + 3 and rng.random() < 0.25: continue
+                cv.put(x + a, yy, z + c, PBB if rng.random() < 0.6 else 'minecraft:blackstone')
+    for (a, c) in ((-3, -3), (3, 3)): cv.box(x + a, y + 1, z + c, x + a, y + 3, z + c, PBB)
+    cv.put(x, y + 1, z, GB); cv.chest(x, y + 1, z + 2, 'north'); cv.chest(x + 2, y + 1, z, 'west')
+    cv.claim(x - 7, z - 7, x + 7, z + 7, 'bastion')
+def ntower(x, z):
+    y = h(x, z); B.level(x - 3, z - 3, x + 3, z + 3, y, top=PB, fill=GR, margin=2)
+    for a in range(-2, 3):
+        for c in range(-2, 3):
+            if max(abs(a), abs(c)) == 2:
+                for yy in range(y + 1, y + 9): cv.put(x + a, yy, z + c, nmat(x + a, yy, z + c))
+            else: cv.box(x + a, y + 1, z + c, x + a, y + 8, z + c, 'minecraft:air')
+    cv.box(x - 1, y + 8, z - 1, x + 1, y + 8, z + 1, 'minecraft:crimson_planks')
+    cv.box(x, y + 1, z + 1, x, y + 8, z + 1, 'minecraft:ladder[facing=north]')
+    cv.box(x, y + 1, z - 2, x, y + 2, z - 2, 'minecraft:air')
+    for a in range(-2, 3):
+        for c in range(-2, 3):
+            if max(abs(a), abs(c)) == 2 and (a + c) % 2 == 0: cv.put(x + a, y + 9, z + c, 'minecraft:nether_brick_fence')
+    cv.chest(x - 1, y + 9, z - 1, 'south'); cv.claim(x - 3, z - 3, x + 3, z + 3, 'ntower')
+small = [(-60, -60, 'b'), (60, 60, 'b'), (-70, 50, 'b'), (70, -55, 'b'), (-100, -10, 'b'), (95, 40, 'b'), (-40, 100, 'b'), (40, -100, 'b'),
+         (-150, -60, 't'), (150, -50, 't'), (-60, 160, 't'), (60, 165, 't'), (-90, -160, 't'), (80, -160, 't'), (165, 75, 't'), (-170, 60, 't')]
+for (x, z, k) in small:
+    if not LAND[x + OFF, z + OFF] or not cv.free(x - 8, z - 8, x + 8, z + 8): continue
+    (bastion if k == 'b' else ntower)(x, z)
+    place(x, z, '砦の廃墟' if k == 'b' else '見張りの塔')
+# 遮蔽物：岩・低い壁
+def ok_ground(x, z, slope=1):
+    if not cv.inb(x, z) or not LAND[x + OFF, z + OFF]: return False
+    if not cv.free(x - 1, z - 1, x + 1, z + 1): return False
+    y = h(x, z)
+    if not passable(cv.get(x, y + 1, z)) or SE[x + OFF, z + OFF] > LANDR[x + OFF, z + OFF] - 4: return False
+    return all(abs(h(x + a, z + c) - y) <= slope for a, c in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+for _ in range(260):
+    x, z = int(rng.integers(-175, 176)), int(rng.integers(-175, 176))
+    if math.hypot(x, z) < 50 or not ok_ground(x, z, 2): continue
+    k = rng.random()
+    if k < 0.5: B.boulder(x, z, 1.5 + rng.random() * 2, mats=('blackstone', 'basalt', 'netherrack', 'magma_block' if rng.random() < 0.05 else 'blackstone')); cv.claim(x - 2, z - 2, x + 2, z + 2, 'rock')
+    elif k < 0.75: B.broken_wall(x, z, int(rng.integers(5, 9)), 'x' if rng.random() < .5 else 'z', mats=('nether_bricks', 'red_nether_bricks', 'cracked_nether_bricks', 'polished_blackstone_bricks')); cv.claim(x, z, x + 8, z + 8, 'wall')
+    else:
+        y = h(x, z); hh = int(rng.integers(3, 8))
+        cv.box(x, y + 1, z, x, y + hh, z, 'minecraft:basalt[axis=y]'); cv.claim(x, z, x, z, 'spire')
+# 根と芽
+for x in range(-176, 177):
+    for z in range(-176, 177):
+        if not LAND[x + OFF, z + OFF]: continue
+        y = h(x, z); t = cv.get(x, y, z)
+        if cv.get(x, y + 1, z) != 'minecraft:air' or rng.random() > 0.07: continue
+        if 'crimson_nylium' in t: cv.put(x, y + 1, z, 'minecraft:crimson_roots' if rng.random() < 0.7 else 'minecraft:crimson_fungus')
+        elif 'warped_nylium' in t: cv.put(x, y + 1, z, 'minecraft:warped_roots' if rng.random() < 0.6 else 'minecraft:nether_sprouts')
+
+# ====================================================================== チェストを足す
+WANT = 150
+def add_ground_chests(n):
+    added = 0; t = 0
+    while added < n and t < 6000:
+        t += 1; x, z = int(rng.integers(-172, 173)), int(rng.integers(-172, 173))
+        if not ok_ground(x, z) or math.hypot(x, z) < 46: continue
+        y = h(x, z)
+        if any(abs(x - c[0]) + abs(z - c[2]) < 20 for c in cv.chests + cv.riches): continue
+        cv.chest(x, y + 1, z, ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))])
+        if rng.random() < 0.6: cv.put(x + 1, y + 1, z, 'minecraft:nether_brick_fence' if rng.random() < .5 else 'minecraft:polished_blackstone_bricks')
+        cv.claim(x - 1, z - 1, x + 1, z + 1, 'chest'); added += 1
+    return added
+need = WANT - len(cv.chests)
+if need > 0: print('ground chests', add_ground_chests(need))
+
+# ====================================================================== 鉱石（石炭とレッドストーンの見た目。地上と同じ報酬：1.9.114 から）
+def add_ores(target):
+    placed = 0; t = 0; used = []
+    while placed < target and t < 20000:
+        t += 1; x, z = int(rng.integers(-174, 175)), int(rng.integers(-174, 175))
+        if not ok_ground(x, z) or math.hypot(x, z) < 40: continue
+        if any(abs(x - a) + abs(z - c) < 6 for a, c in used): continue
+        y = h(x, z) + 1
+        kind = 1 if placed % 2 == 0 else 3
+        cv.ore(x, y, z, kind); used.append((x, z)); placed += 1
+    return placed
+print('ores', add_ores(180))
+
+# ====================================================================== 開始地点
+SP = []
+for k in range(48):
+    base_a = k * math.tau / 48
+    for t in range(300):
+        a = base_a + (rng.random() - .5) * 0.12; r = 105 + rng.random() * 60
+        x, z = int(round(math.cos(a) * r)), int(round(math.sin(a) * r))
+        if not ok_ground(x, z): continue
+        y = h(x, z)
+        if not all(passable(cv.get(x, y + k_, z)) for k_ in (1, 2, 3)) or 'lava' in cv.get(x, y, z): continue
+        if any(math.hypot(x - a2, z - c2) < 14 for a2, _, c2 in SP): continue
+        SP.append((x, y + 1, z)); break
+    if len(SP) >= 40: break
+cv.spawns = SP
+B.connect()
+
+# ====================================================================== 検証
+rep, bad_c, un_c, un_s = mk.validate(cv, 'nether', start=(0, 20))
+for (x, y, z) in set(bad_c + un_c):
+    lst = cv.riches if (x, y, z) in cv.riches else cv.chests
+    lst.remove((x, y, z)); cv.put(x, y, z, 'minecraft:air')
+rep, bad_c, un_c, un_s = mk.validate(cv, 'nether', start=(0, 20))
+assert rep['spawns'] >= 36 and rep['bad_spawns'] == 0 and rep['unreached_spawns'] == 0, rep
+
+OUT = f"{ROOT}/data/oa/function/maps/nether/tiles"
+lines = mk.write_tiles(ROOT, OUT, 'oa:maps/nether/tiles', cv, head=HEAD)
+MD = f"{ROOT}/data/oa/function/maps/nether"
+mk.write_post(f"{MD}/post.mcfunction", 'oa:br_nether', 'ネザー会場', cv.spawns, PLACES, HEAD)
+mk.write_supply_region(f"{MD}/supply_region.mcfunction", [p for p in PLACES if p[2] not in ('砦の廃墟', '見張りの塔')], HEAD)
+np.savez_compressed(f"{ROOT}/source/map_nether_target.npz", grid=cv.g, palette=np.array(cv.pal), y0=Y0)
+json.dump({'size': [N, N], 'half': HALF, 'y_range': [Y0, TOP], 'seed': SEED, 'chests': cv.chests, 'rich': cv.riches, 'ores': cv.ores,
+           'spawn_points': cv.spawns, 'places': PLACES, 'validation': rep}, open(f"{ROOT}/MAP_NETHER_MANIFEST.json", 'w', encoding='utf-8'), ensure_ascii=False)
+if PNG: mk.render(cv, PNG, 2)
+print(json.dumps({'lines': lines, 'palette': len(cv.pal), 'chests': len(cv.chests), 'rich': len(cv.riches), 'ores': len(cv.ores), 'spawns': len(cv.spawns)}, ensure_ascii=False))

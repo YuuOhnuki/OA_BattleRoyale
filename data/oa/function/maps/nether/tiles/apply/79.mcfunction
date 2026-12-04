@@ -1,7 +1,8 @@
+# 生成: scripts/build_map_nether.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:maps/nether/tiles/place/79
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~136 ~-20 ~72 run kill @e[type=minecraft:marker,tag=br.chest,dx=16,dy=20,dz=31]
-execute positioned ~136 ~-20 ~72 run kill @e[type=minecraft:marker,tag=br.ore,dx=16,dy=20,dz=31]
+execute positioned ~160 ~-24 ~80 run kill @e[type=minecraft:marker,tag=br.chest,dx=40,dy=64,dz=39]
+execute positioned ~160 ~-24 ~80 run kill @e[type=minecraft:marker,tag=br.ore,dx=40,dy=64,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0

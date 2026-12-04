@@ -1,15 +1,18 @@
-# BR専用5次元の生成範囲Y=0..160。各fillは32768ブロック以下。
-fill ~-56 0 ~136 ~-25 31 ~152 minecraft:air
-fill ~-56 32 ~136 ~-25 63 ~152 minecraft:air
-fill ~-56 64 ~136 ~-25 95 ~152 minecraft:air
-fill ~-56 96 ~136 ~-25 127 ~152 minecraft:air
-fill ~-56 128 ~136 ~-25 159 ~152 minecraft:air
-fill ~-56 160 ~136 ~-25 160 ~152 minecraft:air
-execute positioned ~-56 0 ~136 run kill @e[tag=br.chest,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=br.ore,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=br.matchloot,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=br.supply_wait,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=br.supply_crate,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=oa.gim,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=oa.mdeco,dx=31,dy=160,dz=16]
-execute positioned ~-56 0 ~136 run kill @e[tag=oa.isle,dx=31,dy=160,dz=16]
+# 生成: scripts/mapkit.py（直接編集しない）。BR専用ディメンションの生成範囲 Y=0..160。各 fill は32768ブロック以下。
+fill ~-80 0 ~160 ~-41 18 ~200 minecraft:air
+fill ~-80 19 ~160 ~-41 37 ~200 minecraft:air
+fill ~-80 38 ~160 ~-41 56 ~200 minecraft:air
+fill ~-80 57 ~160 ~-41 75 ~200 minecraft:air
+fill ~-80 76 ~160 ~-41 94 ~200 minecraft:air
+fill ~-80 95 ~160 ~-41 113 ~200 minecraft:air
+fill ~-80 114 ~160 ~-41 132 ~200 minecraft:air
+fill ~-80 133 ~160 ~-41 151 ~200 minecraft:air
+fill ~-80 152 ~160 ~-41 160 ~200 minecraft:air
+execute positioned ~-80 0 ~160 run kill @e[tag=br.chest,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=br.ore,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=br.matchloot,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=br.supply_wait,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=br.supply_crate,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=oa.gim,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=oa.mdeco,dx=39,dy=160,dz=40]
+execute positioned ~-80 0 ~160 run kill @e[tag=oa.isle,dx=39,dy=160,dz=40]

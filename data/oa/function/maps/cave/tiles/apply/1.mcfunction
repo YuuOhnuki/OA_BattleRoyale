@@ -1,7 +1,7 @@
 execute if score #mode oa.map2 matches 0 run function oa:maps/cave/tiles/place/1
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~-120 ~-40 ~-152 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=40,dz=31]
-execute positioned ~-120 ~-40 ~-152 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=40,dz=31]
+execute positioned ~-160 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=40,dz=39]
+execute positioned ~-160 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=40,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0

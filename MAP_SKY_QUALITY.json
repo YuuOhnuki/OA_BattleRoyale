@@ -3,7 +3,7 @@
     {
       "kind": "center",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 14084,
+      "walkable_reached": 15546,
       "ladder_columns": 14,
       "geometry_repairs": 10,
       "relocated_chests": [
@@ -54,6 +54,18 @@
             14,
             33
           ]
+        },
+        {
+          "from": [
+            47,
+            6,
+            -13
+          ],
+          "to": [
+            46,
+            5,
+            -12
+          ]
         }
       ],
       "unreachable_chests": []
@@ -61,7 +73,7 @@
     {
       "kind": "desert",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2470,
+      "walkable_reached": 2458,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
@@ -70,20 +82,20 @@
     {
       "kind": "snow",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2490,
+      "walkable_reached": 2246,
       "ladder_columns": 1,
       "geometry_repairs": 0,
       "relocated_chests": [
         {
           "from": [
-            9,
-            5,
-            -4
+            11,
+            7,
+            8
           ],
           "to": [
             10,
-            5,
-            -5
+            6,
+            15
           ]
         }
       ],
@@ -92,7 +104,7 @@
     {
       "kind": "mesa",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2269,
+      "walkable_reached": 2261,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [
@@ -103,9 +115,45 @@
             5
           ],
           "to": [
-            1,
+            8,
             5,
+            11
+          ]
+        },
+        {
+          "from": [
+            9,
+            9,
+            3
+          ],
+          "to": [
+            6,
+            5,
+            11
+          ]
+        },
+        {
+          "from": [
+            8,
+            9,
             5
+          ],
+          "to": [
+            7,
+            5,
+            12
+          ]
+        },
+        {
+          "from": [
+            -13,
+            12,
+            -3
+          ],
+          "to": [
+            -12,
+            4,
+            -1
           ]
         },
         {
@@ -115,9 +163,9 @@
             -6
           ],
           "to": [
-            -1,
-            6,
-            -10
+            -2,
+            5,
+            -11
           ]
         }
       ],
@@ -126,7 +174,7 @@
     {
       "kind": "oasis",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2579,
+      "walkable_reached": 2497,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
@@ -135,7 +183,7 @@
     {
       "kind": "western",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2471,
+      "walkable_reached": 2453,
       "ladder_columns": 5,
       "geometry_repairs": 0,
       "relocated_chests": [],
@@ -144,18 +192,31 @@
     {
       "kind": "japan",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2505,
+      "walkable_reached": 2448,
       "ladder_columns": 0,
       "geometry_repairs": 0,
-      "relocated_chests": [],
+      "relocated_chests": [
+        {
+          "from": [
+            9,
+            3,
+            18
+          ],
+          "to": [
+            8,
+            2,
+            19
+          ]
+        }
+      ],
       "unreachable_chests": []
     },
     {
       "kind": "ship",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2444,
+      "walkable_reached": 2446,
       "ladder_columns": 1,
-      "geometry_repairs": 1,
+      "geometry_repairs": 2,
       "relocated_chests": [
         {
           "from": [
@@ -171,14 +232,38 @@
         },
         {
           "from": [
+            2,
+            1,
+            -3
+          ],
+          "to": [
+            1,
+            2,
+            -4
+          ]
+        },
+        {
+          "from": [
+            -8,
+            1,
+            3
+          ],
+          "to": [
+            -10,
+            1,
+            3
+          ]
+        },
+        {
+          "from": [
             -16,
             7,
             1
           ],
           "to": [
-            -19,
-            1,
-            1
+            -7,
+            4,
+            -2
           ]
         }
       ],
@@ -196,7 +281,7 @@
     {
       "kind": "temple",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2446,
+      "walkable_reached": 2513,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
@@ -205,7 +290,7 @@
     {
       "kind": "resort",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2515,
+      "walkable_reached": 2510,
       "ladder_columns": 2,
       "geometry_repairs": 1,
       "relocated_chests": [],
@@ -214,7 +299,7 @@
     {
       "kind": "grove",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 2509,
+      "walkable_reached": 2508,
       "ladder_columns": 1,
       "geometry_repairs": 0,
       "relocated_chests": [],

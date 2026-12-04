@@ -1,0 +1,6 @@
+{
+  "_comment": "BR会場の大きさの正本（1.9.305）。変えたら scripts/build_all_maps.py で全マップを作り直し、プラグインの MapSize.HALF もそろえる。",
+  "half": 200,
+  "tiles_per_side": 10,
+  "origin_y": 80
+}

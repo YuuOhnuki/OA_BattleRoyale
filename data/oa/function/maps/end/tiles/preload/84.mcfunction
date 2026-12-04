@@ -1,12 +1,13 @@
-execute store success score #had0 oa.map2 run forceload query ~-24 ~104
-execute store success score #had1 oa.map2 run forceload query ~-24 ~120
-execute store success score #had2 oa.map2 run forceload query ~-24 ~135
-execute store success score #had3 oa.map2 run forceload query ~-8 ~104
-execute store success score #had4 oa.map2 run forceload query ~-8 ~120
-execute store success score #had5 oa.map2 run forceload query ~-8 ~135
-execute store success score #had6 oa.map2 run forceload query ~7 ~104
-execute store success score #had7 oa.map2 run forceload query ~7 ~120
-execute store success score #had8 oa.map2 run forceload query ~7 ~135
-forceload add ~-24 ~104 ~7 ~135
+execute if score #mode oa.map2 matches 2 run return run function oa:map/internal/job/skip_water
+execute store success score #had0 oa.map2 run forceload query ~-40 ~120
+execute store success score #had1 oa.map2 run forceload query ~-40 ~128
+execute store success score #had2 oa.map2 run forceload query ~-40 ~144
+execute store success score #had3 oa.map2 run forceload query ~-32 ~120
+execute store success score #had4 oa.map2 run forceload query ~-32 ~128
+execute store success score #had5 oa.map2 run forceload query ~-32 ~144
+execute store success score #had6 oa.map2 run forceload query ~-16 ~120
+execute store success score #had7 oa.map2 run forceload query ~-16 ~128
+execute store success score #had8 oa.map2 run forceload query ~-16 ~144
+forceload add ~-40 ~120 ~-1 ~159
 data modify storage oa_map2:job holding set value 1b
 schedule function oa:map/internal/job/wait 1t replace

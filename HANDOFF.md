@@ -1,4 +1,14 @@
-# 引き継ぎメモ（1.9.304 時点）
+# 引き継ぎメモ（1.9.305 時点）
+
+## 1.9.305
+
+- 全マップを 400×400 に。大きさの正本 `scripts/map_size.json`、全部の作り直し `scripts/build_all_maps.py`（地上 → ネザー → 地下 → 天空島 → エンド → 清掃の区画 `gen_cleanup_tiles.py`）。地上が区画の枠（`map/internal/tiles` の preload/wait/release と `map/internal/delete`）を書き、ほかのマップはそれを写す。
+- 地上・ネザーは新しい生成（`mapkit.py`＋`buildkit.py`）。地上の水は地形と同じ回で置く（以前の水の回 `tiles/water*` は削除。`#mode oa.map2 2` の回は `skip_water` で飛ばす）。地上の生成後に `maps/br/post`（開始地点40・地点名）を呼ぶ（`job/finish`）。
+- 生成スクリプトの検査：`mapkit.validate`（床の上に2マスの空き・中心から歩いて届くか。はしご・水からの2段・1段上り/4段下り）。届かないチェストは消す。建物を足したら、PNG（`--png`）と検査の数（bad/unreached が0）を見る。
+- 天空島の小島の位置（半径150/166）・橋の始まり（`BRIDGE_START`、生成時に `bridge start` と出る）はプラグインの `MapDisasters.bridgePoints` と同じにする。生成の中身を変えると `BRIDGE_START` が変わることがある。
+- 安全地帯の既定はプラグインの `SafeZoneConfig`（初期283・時間割 200/125/72/40/10）。旧既定のままの config.yml は読み替える。データパックの `br/border/start` の `#half 283000`・`#zrb 283`、ボーダー400。
+- 注意：タイル関数が約2倍（合計約28MB）。テスト用サーバー（-Xmx1536M）では `/reload` がメモリ不足（起動は正常）。本番は4GB。今後さらに大きくするなら、区画の書き出しの圧縮（同じ並びのまとめ・構造物テンプレート化）を検討する。
+- 手編集の保存版（プラグインの templates）は旧305×305のBR会場では自動で使わない（`TemplateService` の起動時）。
 
 ## 1.9.304
 

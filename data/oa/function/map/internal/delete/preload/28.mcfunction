@@ -1,13 +1,13 @@
 scoreboard players set #delete_wait oa.map2 0
-execute store success score #had0 oa.map2 run forceload query ~104 ~-88
-execute store success score #had1 oa.map2 run forceload query ~104 ~-72
-execute store success score #had2 oa.map2 run forceload query ~104 ~-57
-execute store success score #had3 oa.map2 run forceload query ~120 ~-88
-execute store success score #had4 oa.map2 run forceload query ~120 ~-72
-execute store success score #had5 oa.map2 run forceload query ~120 ~-57
-execute store success score #had6 oa.map2 run forceload query ~135 ~-88
-execute store success score #had7 oa.map2 run forceload query ~135 ~-72
-execute store success score #had8 oa.map2 run forceload query ~135 ~-57
-forceload add ~104 ~-88 ~135 ~-57
+execute store success score #had0 oa.map2 run forceload query ~120 ~-120
+execute store success score #had1 oa.map2 run forceload query ~120 ~-112
+execute store success score #had2 oa.map2 run forceload query ~120 ~-96
+execute store success score #had3 oa.map2 run forceload query ~128 ~-120
+execute store success score #had4 oa.map2 run forceload query ~128 ~-112
+execute store success score #had5 oa.map2 run forceload query ~128 ~-96
+execute store success score #had6 oa.map2 run forceload query ~144 ~-120
+execute store success score #had7 oa.map2 run forceload query ~144 ~-112
+execute store success score #had8 oa.map2 run forceload query ~144 ~-96
+forceload add ~120 ~-120 ~159 ~-81
 data modify storage oa_map2:job holding set value 1b
 schedule function oa:map/internal/delete/wait 1t replace

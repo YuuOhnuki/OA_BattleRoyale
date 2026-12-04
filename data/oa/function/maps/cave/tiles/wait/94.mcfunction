@@ -1,9 +1,12 @@
 scoreboard players set #ready oa.map2 1
-execute unless loaded ~-24 ~0 ~136 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-24 ~0 ~152 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-8 ~0 ~136 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-8 ~0 ~152 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~7 ~0 ~136 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~7 ~0 ~152 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~176 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~192 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~176 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~192 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~176 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~192 run scoreboard players set #ready oa.map2 0
 execute if score #ready oa.map2 matches 0 run return run schedule function oa:map/internal/job/wait 2t replace
 function oa:maps/cave/tiles/apply/94

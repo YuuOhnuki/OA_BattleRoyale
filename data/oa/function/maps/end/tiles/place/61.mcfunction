@@ -1,32 +1,37 @@
 scoreboard players set #stage oa.map2 1
-fill ~-120 ~-40 ~40 ~-89 ~-14 ~71 minecraft:air
-fill ~-120 ~-13 ~40 ~-89 ~13 ~71 minecraft:air
-fill ~-120 ~14 ~40 ~-89 ~40 ~71 minecraft:air
-fill ~-108 ~-22 ~70 ~-108 ~-21 ~70 minecraft:obsidian
-fill ~-108 ~-20 ~69 ~-108 ~-19 ~69 minecraft:obsidian
-fill ~-109 ~-20 ~70 ~-107 ~-19 ~70 minecraft:obsidian
-fill ~-108 ~-20 ~71 ~-108 ~-19 ~71 minecraft:obsidian
-fill ~-108 ~-18 ~68 ~-108 ~-17 ~68 minecraft:obsidian
-fill ~-109 ~-18 ~69 ~-107 ~-17 ~69 minecraft:obsidian
-fill ~-110 ~-18 ~70 ~-106 ~-17 ~70 minecraft:obsidian
-fill ~-109 ~-18 ~71 ~-107 ~-17 ~71 minecraft:obsidian
-setblock ~-108 ~-16 ~67 minecraft:obsidian
-fill ~-109 ~-16 ~68 ~-107 ~-16 ~68 minecraft:obsidian
-fill ~-110 ~-16 ~69 ~-106 ~-16 ~69 minecraft:obsidian
-fill ~-111 ~-16 ~70 ~-105 ~-16 ~70 minecraft:obsidian
-fill ~-110 ~-16 ~71 ~-106 ~-16 ~71 minecraft:obsidian
-setblock ~-120 ~-15 ~59 minecraft:end_stone
-setblock ~-108 ~-15 ~67 minecraft:end_stone
-fill ~-109 ~-15 ~68 ~-107 ~-15 ~68 minecraft:end_stone
-fill ~-110 ~-15 ~69 ~-106 ~-15 ~69 minecraft:end_stone
-fill ~-111 ~-15 ~70 ~-105 ~-15 ~70 minecraft:end_stone
-fill ~-110 ~-15 ~71 ~-106 ~-15 ~71 minecraft:end_stone
-fill ~-120 ~-14 ~58 ~-120 ~-14 ~60 minecraft:end_stone
-setblock ~-120 ~-13 ~57 minecraft:end_stone
-fill ~-120 ~-13 ~58 ~-119 ~-13 ~60 minecraft:end_stone
-setblock ~-120 ~-13 ~61 minecraft:end_stone
-fill ~-120 ~-12 ~56 ~-120 ~-11 ~56 minecraft:end_stone
-fill ~-120 ~-12 ~57 ~-119 ~-11 ~57 minecraft:end_stone
-fill ~-120 ~-12 ~58 ~-118 ~-11 ~60 minecraft:end_stone
-fill ~-120 ~-12 ~61 ~-119 ~-11 ~61 minecraft:end_stone
-fill ~-120 ~-12 ~62 ~-120 ~-11 ~62 minecraft:end_stone
+fill ~-160 ~-40 ~40 ~-121 ~-14 ~79 minecraft:air
+fill ~-160 ~-13 ~40 ~-121 ~13 ~79 minecraft:air
+fill ~-160 ~14 ~40 ~-121 ~40 ~79 minecraft:air
+fill ~-147 ~-12 ~71 ~-147 ~-11 ~71 minecraft:end_stone
+fill ~-148 ~-10 ~70 ~-146 ~-10 ~72 minecraft:end_stone
+setblock ~-147 ~-9 ~69 minecraft:end_stone
+fill ~-148 ~-9 ~70 ~-146 ~-9 ~70 minecraft:end_stone
+fill ~-149 ~-9 ~71 ~-145 ~-9 ~71 minecraft:end_stone
+fill ~-148 ~-9 ~72 ~-146 ~-9 ~72 minecraft:end_stone
+setblock ~-147 ~-9 ~73 minecraft:end_stone
+fill ~-148 ~-8 ~69 ~-146 ~-8 ~69 minecraft:end_stone
+fill ~-149 ~-8 ~70 ~-145 ~-8 ~72 minecraft:end_stone
+fill ~-148 ~-8 ~73 ~-146 ~-8 ~73 minecraft:end_stone
+fill ~-148 ~-7 ~68 ~-146 ~-7 ~68 minecraft:end_stone
+fill ~-149 ~-7 ~69 ~-145 ~-7 ~69 minecraft:end_stone
+fill ~-150 ~-7 ~70 ~-144 ~-7 ~72 minecraft:end_stone
+fill ~-149 ~-7 ~73 ~-145 ~-7 ~73 minecraft:end_stone
+fill ~-148 ~-7 ~74 ~-146 ~-7 ~74 minecraft:end_stone
+fill ~-148 ~-6 ~67 ~-146 ~-5 ~67 minecraft:end_stone
+fill ~-150 ~-6 ~68 ~-144 ~-5 ~69 minecraft:end_stone
+fill ~-151 ~-6 ~70 ~-143 ~-5 ~72 minecraft:end_stone
+fill ~-150 ~-6 ~73 ~-144 ~-5 ~74 minecraft:end_stone
+fill ~-148 ~-6 ~75 ~-146 ~-5 ~75 minecraft:end_stone
+setblock ~-158 ~1 ~54 minecraft:end_stone
+setblock ~-158 ~2 ~53 minecraft:end_stone
+fill ~-159 ~2 ~54 ~-157 ~2 ~54 minecraft:end_stone
+setblock ~-158 ~2 ~55 minecraft:end_stone
+fill ~-159 ~3 ~53 ~-157 ~3 ~55 minecraft:end_stone
+fill ~-159 ~4 ~52 ~-157 ~4 ~52 minecraft:end_stone
+fill ~-160 ~4 ~53 ~-156 ~4 ~55 minecraft:end_stone
+fill ~-159 ~4 ~56 ~-157 ~4 ~56 minecraft:end_stone
+fill ~-159 ~5 ~51 ~-157 ~6 ~51 minecraft:end_stone
+fill ~-160 ~5 ~52 ~-156 ~6 ~52 minecraft:end_stone
+fill ~-160 ~5 ~53 ~-155 ~6 ~55 minecraft:end_stone
+fill ~-160 ~5 ~56 ~-156 ~6 ~56 minecraft:end_stone
+fill ~-159 ~5 ~57 ~-157 ~6 ~57 minecraft:end_stone

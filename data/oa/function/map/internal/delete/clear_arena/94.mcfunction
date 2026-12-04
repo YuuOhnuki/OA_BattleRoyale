@@ -1,15 +1,18 @@
-# BR専用5次元の生成範囲Y=0..160。各fillは32768ブロック以下。
-fill ~-24 0 ~136 ~7 31 ~152 minecraft:air
-fill ~-24 32 ~136 ~7 63 ~152 minecraft:air
-fill ~-24 64 ~136 ~7 95 ~152 minecraft:air
-fill ~-24 96 ~136 ~7 127 ~152 minecraft:air
-fill ~-24 128 ~136 ~7 159 ~152 minecraft:air
-fill ~-24 160 ~136 ~7 160 ~152 minecraft:air
-execute positioned ~-24 0 ~136 run kill @e[tag=br.chest,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=br.ore,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=br.matchloot,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=br.supply_wait,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=br.supply_crate,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=oa.gim,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=oa.mdeco,dx=31,dy=160,dz=16]
-execute positioned ~-24 0 ~136 run kill @e[tag=oa.isle,dx=31,dy=160,dz=16]
+# 生成: scripts/mapkit.py（直接編集しない）。BR専用ディメンションの生成範囲 Y=0..160。各 fill は32768ブロック以下。
+fill ~-40 0 ~160 ~-1 18 ~200 minecraft:air
+fill ~-40 19 ~160 ~-1 37 ~200 minecraft:air
+fill ~-40 38 ~160 ~-1 56 ~200 minecraft:air
+fill ~-40 57 ~160 ~-1 75 ~200 minecraft:air
+fill ~-40 76 ~160 ~-1 94 ~200 minecraft:air
+fill ~-40 95 ~160 ~-1 113 ~200 minecraft:air
+fill ~-40 114 ~160 ~-1 132 ~200 minecraft:air
+fill ~-40 133 ~160 ~-1 151 ~200 minecraft:air
+fill ~-40 152 ~160 ~-1 160 ~200 minecraft:air
+execute positioned ~-40 0 ~160 run kill @e[tag=br.chest,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=br.ore,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=br.matchloot,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=br.supply_wait,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=br.supply_crate,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=oa.gim,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=oa.mdeco,dx=39,dy=160,dz=40]
+execute positioned ~-40 0 ~160 run kill @e[tag=oa.isle,dx=39,dy=160,dz=40]

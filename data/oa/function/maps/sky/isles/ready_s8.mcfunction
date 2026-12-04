@@ -1,16 +1,6 @@
 # 生成: scripts/build_map_sky.py（直接編集しない）。範囲のチャンクがすべて読み込まれていれば 1（place template は範囲の全チャンクが要る）
-execute in oa:br_sky unless loaded -40 80 -184 run return 0
-execute in oa:br_sky unless loaded -40 80 -168 run return 0
-execute in oa:br_sky unless loaded -40 80 -152 run return 0
-execute in oa:br_sky unless loaded -40 80 -136 run return 0
-execute in oa:br_sky unless loaded -40 80 -120 run return 0
-execute in oa:br_sky unless loaded -40 80 -104 run return 0
-execute in oa:br_sky unless loaded -40 80 -88 run return 0
-execute in oa:br_sky unless loaded -40 80 -72 run return 0
-execute in oa:br_sky unless loaded -40 80 -56 run return 0
-execute in oa:br_sky unless loaded -40 80 -40 run return 0
-execute in oa:br_sky unless loaded -40 80 -24 run return 0
-execute in oa:br_sky unless loaded -40 80 -8 run return 0
+execute in oa:br_sky unless loaded -24 80 -216 run return 0
+execute in oa:br_sky unless loaded -24 80 -200 run return 0
 execute in oa:br_sky unless loaded -24 80 -184 run return 0
 execute in oa:br_sky unless loaded -24 80 -168 run return 0
 execute in oa:br_sky unless loaded -24 80 -152 run return 0
@@ -21,8 +11,8 @@ execute in oa:br_sky unless loaded -24 80 -88 run return 0
 execute in oa:br_sky unless loaded -24 80 -72 run return 0
 execute in oa:br_sky unless loaded -24 80 -56 run return 0
 execute in oa:br_sky unless loaded -24 80 -40 run return 0
-execute in oa:br_sky unless loaded -24 80 -24 run return 0
-execute in oa:br_sky unless loaded -24 80 -8 run return 0
+execute in oa:br_sky unless loaded -8 80 -216 run return 0
+execute in oa:br_sky unless loaded -8 80 -200 run return 0
 execute in oa:br_sky unless loaded -8 80 -184 run return 0
 execute in oa:br_sky unless loaded -8 80 -168 run return 0
 execute in oa:br_sky unless loaded -8 80 -152 run return 0
@@ -33,8 +23,8 @@ execute in oa:br_sky unless loaded -8 80 -88 run return 0
 execute in oa:br_sky unless loaded -8 80 -72 run return 0
 execute in oa:br_sky unless loaded -8 80 -56 run return 0
 execute in oa:br_sky unless loaded -8 80 -40 run return 0
-execute in oa:br_sky unless loaded -8 80 -24 run return 0
-execute in oa:br_sky unless loaded -8 80 -8 run return 0
+execute in oa:br_sky unless loaded 8 80 -216 run return 0
+execute in oa:br_sky unless loaded 8 80 -200 run return 0
 execute in oa:br_sky unless loaded 8 80 -184 run return 0
 execute in oa:br_sky unless loaded 8 80 -168 run return 0
 execute in oa:br_sky unless loaded 8 80 -152 run return 0
@@ -45,8 +35,8 @@ execute in oa:br_sky unless loaded 8 80 -88 run return 0
 execute in oa:br_sky unless loaded 8 80 -72 run return 0
 execute in oa:br_sky unless loaded 8 80 -56 run return 0
 execute in oa:br_sky unless loaded 8 80 -40 run return 0
-execute in oa:br_sky unless loaded 8 80 -24 run return 0
-execute in oa:br_sky unless loaded 8 80 -8 run return 0
+execute in oa:br_sky unless loaded 24 80 -216 run return 0
+execute in oa:br_sky unless loaded 24 80 -200 run return 0
 execute in oa:br_sky unless loaded 24 80 -184 run return 0
 execute in oa:br_sky unless loaded 24 80 -168 run return 0
 execute in oa:br_sky unless loaded 24 80 -152 run return 0
@@ -57,8 +47,8 @@ execute in oa:br_sky unless loaded 24 80 -88 run return 0
 execute in oa:br_sky unless loaded 24 80 -72 run return 0
 execute in oa:br_sky unless loaded 24 80 -56 run return 0
 execute in oa:br_sky unless loaded 24 80 -40 run return 0
-execute in oa:br_sky unless loaded 24 80 -24 run return 0
-execute in oa:br_sky unless loaded 24 80 -8 run return 0
+execute in oa:br_sky unless loaded 40 80 -216 run return 0
+execute in oa:br_sky unless loaded 40 80 -200 run return 0
 execute in oa:br_sky unless loaded 40 80 -184 run return 0
 execute in oa:br_sky unless loaded 40 80 -168 run return 0
 execute in oa:br_sky unless loaded 40 80 -152 run return 0
@@ -69,8 +59,8 @@ execute in oa:br_sky unless loaded 40 80 -88 run return 0
 execute in oa:br_sky unless loaded 40 80 -72 run return 0
 execute in oa:br_sky unless loaded 40 80 -56 run return 0
 execute in oa:br_sky unless loaded 40 80 -40 run return 0
-execute in oa:br_sky unless loaded 40 80 -24 run return 0
-execute in oa:br_sky unless loaded 40 80 -8 run return 0
+execute in oa:br_sky unless loaded 56 80 -216 run return 0
+execute in oa:br_sky unless loaded 56 80 -200 run return 0
 execute in oa:br_sky unless loaded 56 80 -184 run return 0
 execute in oa:br_sky unless loaded 56 80 -168 run return 0
 execute in oa:br_sky unless loaded 56 80 -152 run return 0
@@ -81,8 +71,8 @@ execute in oa:br_sky unless loaded 56 80 -88 run return 0
 execute in oa:br_sky unless loaded 56 80 -72 run return 0
 execute in oa:br_sky unless loaded 56 80 -56 run return 0
 execute in oa:br_sky unless loaded 56 80 -40 run return 0
-execute in oa:br_sky unless loaded 56 80 -24 run return 0
-execute in oa:br_sky unless loaded 56 80 -8 run return 0
+execute in oa:br_sky unless loaded 72 80 -216 run return 0
+execute in oa:br_sky unless loaded 72 80 -200 run return 0
 execute in oa:br_sky unless loaded 72 80 -184 run return 0
 execute in oa:br_sky unless loaded 72 80 -168 run return 0
 execute in oa:br_sky unless loaded 72 80 -152 run return 0
@@ -93,8 +83,8 @@ execute in oa:br_sky unless loaded 72 80 -88 run return 0
 execute in oa:br_sky unless loaded 72 80 -72 run return 0
 execute in oa:br_sky unless loaded 72 80 -56 run return 0
 execute in oa:br_sky unless loaded 72 80 -40 run return 0
-execute in oa:br_sky unless loaded 72 80 -24 run return 0
-execute in oa:br_sky unless loaded 72 80 -8 run return 0
+execute in oa:br_sky unless loaded 88 80 -216 run return 0
+execute in oa:br_sky unless loaded 88 80 -200 run return 0
 execute in oa:br_sky unless loaded 88 80 -184 run return 0
 execute in oa:br_sky unless loaded 88 80 -168 run return 0
 execute in oa:br_sky unless loaded 88 80 -152 run return 0
@@ -105,8 +95,8 @@ execute in oa:br_sky unless loaded 88 80 -88 run return 0
 execute in oa:br_sky unless loaded 88 80 -72 run return 0
 execute in oa:br_sky unless loaded 88 80 -56 run return 0
 execute in oa:br_sky unless loaded 88 80 -40 run return 0
-execute in oa:br_sky unless loaded 88 80 -24 run return 0
-execute in oa:br_sky unless loaded 88 80 -8 run return 0
+execute in oa:br_sky unless loaded 104 80 -216 run return 0
+execute in oa:br_sky unless loaded 104 80 -200 run return 0
 execute in oa:br_sky unless loaded 104 80 -184 run return 0
 execute in oa:br_sky unless loaded 104 80 -168 run return 0
 execute in oa:br_sky unless loaded 104 80 -152 run return 0
@@ -117,8 +107,8 @@ execute in oa:br_sky unless loaded 104 80 -88 run return 0
 execute in oa:br_sky unless loaded 104 80 -72 run return 0
 execute in oa:br_sky unless loaded 104 80 -56 run return 0
 execute in oa:br_sky unless loaded 104 80 -40 run return 0
-execute in oa:br_sky unless loaded 104 80 -24 run return 0
-execute in oa:br_sky unless loaded 104 80 -8 run return 0
+execute in oa:br_sky unless loaded 120 80 -216 run return 0
+execute in oa:br_sky unless loaded 120 80 -200 run return 0
 execute in oa:br_sky unless loaded 120 80 -184 run return 0
 execute in oa:br_sky unless loaded 120 80 -168 run return 0
 execute in oa:br_sky unless loaded 120 80 -152 run return 0
@@ -129,8 +119,8 @@ execute in oa:br_sky unless loaded 120 80 -88 run return 0
 execute in oa:br_sky unless loaded 120 80 -72 run return 0
 execute in oa:br_sky unless loaded 120 80 -56 run return 0
 execute in oa:br_sky unless loaded 120 80 -40 run return 0
-execute in oa:br_sky unless loaded 120 80 -24 run return 0
-execute in oa:br_sky unless loaded 120 80 -8 run return 0
+execute in oa:br_sky unless loaded 136 80 -216 run return 0
+execute in oa:br_sky unless loaded 136 80 -200 run return 0
 execute in oa:br_sky unless loaded 136 80 -184 run return 0
 execute in oa:br_sky unless loaded 136 80 -168 run return 0
 execute in oa:br_sky unless loaded 136 80 -152 run return 0
@@ -141,6 +131,16 @@ execute in oa:br_sky unless loaded 136 80 -88 run return 0
 execute in oa:br_sky unless loaded 136 80 -72 run return 0
 execute in oa:br_sky unless loaded 136 80 -56 run return 0
 execute in oa:br_sky unless loaded 136 80 -40 run return 0
-execute in oa:br_sky unless loaded 136 80 -24 run return 0
-execute in oa:br_sky unless loaded 136 80 -8 run return 0
+execute in oa:br_sky unless loaded 152 80 -216 run return 0
+execute in oa:br_sky unless loaded 152 80 -200 run return 0
+execute in oa:br_sky unless loaded 152 80 -184 run return 0
+execute in oa:br_sky unless loaded 152 80 -168 run return 0
+execute in oa:br_sky unless loaded 152 80 -152 run return 0
+execute in oa:br_sky unless loaded 152 80 -136 run return 0
+execute in oa:br_sky unless loaded 152 80 -120 run return 0
+execute in oa:br_sky unless loaded 152 80 -104 run return 0
+execute in oa:br_sky unless loaded 152 80 -88 run return 0
+execute in oa:br_sky unless loaded 152 80 -72 run return 0
+execute in oa:br_sky unless loaded 152 80 -56 run return 0
+execute in oa:br_sky unless loaded 152 80 -40 run return 0
 return 1

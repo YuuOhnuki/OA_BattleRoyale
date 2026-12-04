@@ -1,665 +1,555 @@
+# 生成: scripts/build_map_nether.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~40 ~-20 ~72 ~71 ~0 ~103 minecraft:air
-fill ~40 ~-20 ~72 ~71 ~-20 ~103 minecraft:bedrock
-fill ~40 ~-19 ~72 ~71 ~-19 ~103 minecraft:netherrack
-fill ~40 ~-18 ~72 ~71 ~-14 ~102 minecraft:netherrack
-fill ~40 ~-18 ~103 ~70 ~-13 ~103 minecraft:netherrack
-fill ~71 ~-18 ~103 ~71 ~-13 ~103 minecraft:lava
-setblock ~40 ~-13 ~72 minecraft:soul_soil
-fill ~69 ~-13 ~72 ~70 ~-13 ~72 minecraft:soul_soil
-fill ~59 ~-13 ~72 ~64 ~-13 ~72 minecraft:soul_soil
-fill ~51 ~-13 ~72 ~52 ~-13 ~72 minecraft:soul_sand
-setblock ~50 ~-13 ~72 minecraft:soul_soil
-setblock ~49 ~-13 ~72 minecraft:soul_sand
-setblock ~68 ~-13 ~72 minecraft:soul_sand
-setblock ~41 ~-13 ~72 minecraft:soul_sand
-setblock ~71 ~-13 ~72 minecraft:soul_sand
-fill ~54 ~-13 ~72 ~58 ~-13 ~72 minecraft:soul_sand
-fill ~42 ~-13 ~72 ~48 ~-13 ~72 minecraft:soul_soil
-fill ~53 ~-13 ~72 ~53 ~-13 ~73 minecraft:soul_soil
-fill ~65 ~-13 ~72 ~65 ~-13 ~73 minecraft:soul_sand
-fill ~66 ~-13 ~72 ~67 ~-13 ~73 minecraft:soul_soil
-fill ~70 ~-13 ~73 ~71 ~-13 ~73 minecraft:soul_soil
-setblock ~56 ~-13 ~73 minecraft:soul_sand
-fill ~44 ~-13 ~73 ~45 ~-13 ~73 minecraft:soul_sand
-setblock ~51 ~-13 ~73 minecraft:basalt
-setblock ~46 ~-13 ~73 minecraft:soul_soil
-setblock ~55 ~-13 ~73 minecraft:soul_soil
-fill ~57 ~-13 ~73 ~61 ~-13 ~73 minecraft:soul_soil
-setblock ~50 ~-13 ~73 minecraft:soul_sand
-fill ~48 ~-13 ~73 ~49 ~-13 ~73 minecraft:soul_soil
-setblock ~64 ~-13 ~73 minecraft:soul_soil
-fill ~62 ~-13 ~73 ~63 ~-13 ~73 minecraft:soul_sand
-fill ~68 ~-13 ~73 ~69 ~-13 ~73 minecraft:basalt
-setblock ~54 ~-13 ~73 minecraft:basalt
-fill ~40 ~-13 ~73 ~43 ~-13 ~73 minecraft:soul_soil
-setblock ~47 ~-13 ~73 minecraft:soul_sand
-fill ~52 ~-13 ~73 ~52 ~-13 ~74 minecraft:soul_sand
-setblock ~61 ~-13 ~74 minecraft:soul_soil
-fill ~43 ~-13 ~74 ~44 ~-13 ~74 minecraft:soul_soil
-fill ~40 ~-13 ~74 ~41 ~-13 ~74 minecraft:soul_soil
-setblock ~42 ~-13 ~74 minecraft:soul_sand
-fill ~53 ~-13 ~74 ~57 ~-13 ~74 minecraft:soul_soil
-setblock ~71 ~-13 ~74 minecraft:soul_soil
-setblock ~49 ~-13 ~74 minecraft:soul_sand
-fill ~46 ~-13 ~74 ~48 ~-13 ~74 minecraft:soul_soil
-setblock ~68 ~-13 ~74 minecraft:soul_sand
-setblock ~69 ~-13 ~74 minecraft:soul_soil
-fill ~58 ~-13 ~74 ~60 ~-13 ~74 minecraft:soul_sand
-fill ~63 ~-13 ~74 ~67 ~-13 ~74 minecraft:soul_soil
-fill ~50 ~-13 ~74 ~51 ~-13 ~74 minecraft:basalt
-setblock ~62 ~-13 ~74 minecraft:soul_sand
-setblock ~45 ~-13 ~74 minecraft:soul_sand
-setblock ~70 ~-13 ~74 minecraft:soul_sand
-fill ~60 ~-13 ~75 ~63 ~-13 ~75 minecraft:soul_soil
-setblock ~57 ~-13 ~75 minecraft:soul_soil
-setblock ~64 ~-13 ~75 minecraft:basalt
-setblock ~71 ~-13 ~75 minecraft:soul_sand
-setblock ~56 ~-13 ~75 minecraft:soul_sand
-setblock ~51 ~-13 ~75 minecraft:basalt
-setblock ~44 ~-13 ~75 minecraft:soul_soil
-setblock ~40 ~-13 ~75 minecraft:soul_soil
-fill ~41 ~-13 ~75 ~43 ~-13 ~75 minecraft:soul_sand
-fill ~54 ~-13 ~75 ~55 ~-13 ~75 minecraft:basalt
-setblock ~50 ~-13 ~75 minecraft:soul_sand
-setblock ~53 ~-13 ~75 minecraft:soul_sand
-fill ~67 ~-13 ~75 ~70 ~-13 ~75 minecraft:soul_soil
-setblock ~59 ~-13 ~75 minecraft:soul_sand
-fill ~45 ~-13 ~75 ~46 ~-13 ~75 minecraft:soul_sand
-setblock ~52 ~-13 ~75 minecraft:soul_soil
-fill ~47 ~-13 ~75 ~49 ~-13 ~75 minecraft:soul_soil
-setblock ~58 ~-13 ~75 minecraft:basalt
-setblock ~65 ~-13 ~75 minecraft:soul_soil
-setblock ~66 ~-13 ~75 minecraft:soul_sand
-fill ~58 ~-13 ~76 ~59 ~-13 ~76 minecraft:soul_sand
-fill ~63 ~-13 ~76 ~64 ~-13 ~76 minecraft:soul_soil
-fill ~49 ~-13 ~76 ~53 ~-13 ~76 minecraft:soul_soil
-fill ~41 ~-13 ~76 ~44 ~-13 ~76 minecraft:soul_soil
-setblock ~45 ~-13 ~76 minecraft:basalt
-fill ~66 ~-13 ~76 ~71 ~-13 ~76 minecraft:soul_soil
-fill ~56 ~-13 ~76 ~57 ~-13 ~76 minecraft:soul_soil
-setblock ~60 ~-13 ~76 minecraft:soul_soil
-setblock ~48 ~-13 ~76 minecraft:basalt
-fill ~61 ~-13 ~76 ~62 ~-13 ~76 minecraft:basalt
-fill ~46 ~-13 ~76 ~47 ~-13 ~76 minecraft:soul_soil
-setblock ~65 ~-13 ~76 minecraft:soul_sand
-fill ~54 ~-13 ~76 ~55 ~-13 ~76 minecraft:soul_sand
-fill ~40 ~-13 ~76 ~40 ~-13 ~77 minecraft:soul_sand
-fill ~41 ~-13 ~77 ~46 ~-13 ~77 minecraft:soul_soil
-setblock ~51 ~-13 ~77 minecraft:soul_sand
-setblock ~60 ~-13 ~77 minecraft:basalt
-fill ~52 ~-13 ~77 ~59 ~-13 ~77 minecraft:soul_soil
-fill ~48 ~-13 ~77 ~50 ~-13 ~77 minecraft:soul_soil
-setblock ~47 ~-13 ~77 minecraft:soul_sand
-fill ~61 ~-13 ~77 ~71 ~-13 ~77 minecraft:soul_soil
-fill ~40 ~-13 ~78 ~42 ~-13 ~78 minecraft:soul_soil
-fill ~50 ~-13 ~78 ~51 ~-13 ~78 minecraft:soul_sand
-fill ~56 ~-13 ~78 ~62 ~-13 ~78 minecraft:soul_soil
-fill ~67 ~-13 ~78 ~71 ~-13 ~78 minecraft:soul_soil
-fill ~65 ~-13 ~78 ~66 ~-13 ~78 minecraft:soul_sand
-fill ~44 ~-13 ~78 ~47 ~-13 ~78 minecraft:soul_soil
-setblock ~43 ~-13 ~78 minecraft:soul_sand
-setblock ~48 ~-13 ~78 minecraft:basalt
-setblock ~63 ~-13 ~78 minecraft:soul_sand
-setblock ~49 ~-13 ~78 minecraft:soul_soil
-fill ~53 ~-13 ~78 ~55 ~-13 ~79 minecraft:soul_sand
-setblock ~43 ~-13 ~79 minecraft:basalt
-fill ~40 ~-13 ~79 ~41 ~-13 ~79 minecraft:soul_soil
-setblock ~42 ~-13 ~79 minecraft:soul_sand
-fill ~60 ~-13 ~79 ~61 ~-13 ~79 minecraft:soul_soil
-fill ~69 ~-13 ~79 ~71 ~-13 ~79 minecraft:soul_soil
-fill ~62 ~-13 ~79 ~63 ~-13 ~79 minecraft:soul_sand
-setblock ~51 ~-13 ~79 minecraft:soul_sand
-setblock ~68 ~-13 ~79 minecraft:soul_sand
-fill ~66 ~-13 ~79 ~67 ~-13 ~79 minecraft:soul_soil
-fill ~56 ~-13 ~79 ~57 ~-13 ~79 minecraft:soul_soil
-setblock ~59 ~-13 ~79 minecraft:basalt
-fill ~44 ~-13 ~79 ~50 ~-13 ~79 minecraft:soul_soil
-fill ~52 ~-13 ~78 ~52 ~-13 ~80 minecraft:soul_soil
-fill ~64 ~-13 ~78 ~64 ~-13 ~80 minecraft:soul_soil
-fill ~65 ~-13 ~79 ~65 ~-13 ~80 minecraft:soul_sand
-setblock ~50 ~-13 ~80 minecraft:soul_soil
-fill ~47 ~-13 ~80 ~48 ~-13 ~80 minecraft:soul_soil
-fill ~70 ~-13 ~80 ~71 ~-13 ~80 minecraft:soul_soil
-setblock ~51 ~-13 ~80 minecraft:basalt
-setblock ~53 ~-13 ~80 minecraft:soul_sand
-setblock ~62 ~-13 ~80 minecraft:soul_soil
-setblock ~61 ~-13 ~80 minecraft:basalt
-setblock ~63 ~-13 ~80 minecraft:soul_sand
-fill ~54 ~-13 ~80 ~57 ~-13 ~80 minecraft:soul_soil
-fill ~45 ~-13 ~80 ~46 ~-13 ~80 minecraft:soul_sand
-fill ~59 ~-13 ~80 ~60 ~-13 ~80 minecraft:soul_soil
-setblock ~49 ~-13 ~80 minecraft:soul_sand
-fill ~66 ~-13 ~80 ~68 ~-13 ~80 minecraft:soul_soil
-setblock ~69 ~-13 ~80 minecraft:soul_sand
-fill ~58 ~-13 ~79 ~58 ~-13 ~81 minecraft:soul_sand
-fill ~40 ~-13 ~80 ~44 ~-13 ~81 minecraft:soul_soil
-fill ~70 ~-13 ~81 ~71 ~-13 ~81 minecraft:soul_sand
-fill ~46 ~-13 ~81 ~57 ~-13 ~81 minecraft:soul_soil
-fill ~59 ~-13 ~81 ~67 ~-13 ~81 minecraft:soul_soil
-setblock ~69 ~-13 ~81 minecraft:soul_soil
-setblock ~45 ~-13 ~81 minecraft:soul_sand
-fill ~69 ~-13 ~82 ~70 ~-13 ~82 minecraft:soul_soil
-setblock ~64 ~-13 ~82 minecraft:soul_sand
-setblock ~55 ~-13 ~82 minecraft:soul_sand
-fill ~57 ~-13 ~82 ~63 ~-13 ~82 minecraft:soul_soil
-fill ~50 ~-13 ~82 ~51 ~-13 ~82 minecraft:soul_sand
-setblock ~71 ~-13 ~82 minecraft:netherrack
-fill ~52 ~-13 ~82 ~54 ~-13 ~82 minecraft:soul_soil
-fill ~40 ~-13 ~82 ~49 ~-13 ~82 minecraft:soul_soil
-setblock ~56 ~-13 ~82 minecraft:basalt
-fill ~68 ~-13 ~81 ~68 ~-13 ~83 minecraft:soul_sand
-fill ~65 ~-13 ~82 ~67 ~-13 ~83 minecraft:soul_soil
-fill ~49 ~-13 ~83 ~55 ~-13 ~83 minecraft:soul_soil
-setblock ~41 ~-13 ~83 minecraft:soul_soil
-setblock ~44 ~-13 ~83 minecraft:soul_sand
-setblock ~60 ~-13 ~83 minecraft:soul_sand
-setblock ~42 ~-13 ~83 minecraft:soul_sand
-fill ~70 ~-13 ~83 ~71 ~-13 ~83 minecraft:netherrack
-setblock ~43 ~-13 ~83 minecraft:soul_soil
-setblock ~64 ~-13 ~83 minecraft:basalt
-setblock ~40 ~-13 ~83 minecraft:soul_sand
-setblock ~69 ~-13 ~83 minecraft:soul_soil
-fill ~61 ~-13 ~83 ~63 ~-13 ~83 minecraft:soul_soil
-setblock ~45 ~-13 ~83 minecraft:soul_soil
-fill ~46 ~-13 ~83 ~48 ~-13 ~83 minecraft:soul_sand
-setblock ~56 ~-13 ~83 minecraft:soul_sand
-setblock ~59 ~-13 ~83 minecraft:basalt
-fill ~57 ~-13 ~83 ~58 ~-13 ~83 minecraft:soul_soil
-fill ~66 ~-13 ~84 ~67 ~-13 ~84 minecraft:soul_sand
-setblock ~54 ~-13 ~84 minecraft:basalt
-fill ~57 ~-13 ~84 ~58 ~-13 ~84 minecraft:soul_sand
-fill ~59 ~-13 ~84 ~61 ~-13 ~84 minecraft:soul_soil
-fill ~48 ~-13 ~84 ~51 ~-13 ~84 minecraft:soul_soil
-fill ~55 ~-13 ~84 ~56 ~-13 ~84 minecraft:soul_soil
-fill ~52 ~-13 ~84 ~53 ~-13 ~84 minecraft:soul_sand
-fill ~68 ~-13 ~84 ~71 ~-13 ~84 minecraft:netherrack
-fill ~63 ~-13 ~84 ~65 ~-13 ~84 minecraft:soul_soil
-setblock ~40 ~-13 ~84 minecraft:basalt
-fill ~41 ~-13 ~84 ~47 ~-13 ~84 minecraft:soul_sand
-fill ~62 ~-13 ~84 ~62 ~-13 ~85 minecraft:soul_sand
-fill ~41 ~-13 ~85 ~46 ~-13 ~85 minecraft:soul_soil
-setblock ~61 ~-13 ~85 minecraft:soul_soil
-fill ~67 ~-13 ~85 ~71 ~-13 ~85 minecraft:netherrack
-setblock ~40 ~-13 ~85 minecraft:soul_sand
-fill ~63 ~-13 ~85 ~66 ~-13 ~85 minecraft:soul_soil
-fill ~48 ~-13 ~85 ~59 ~-13 ~85 minecraft:soul_soil
-setblock ~47 ~-13 ~85 minecraft:soul_sand
-setblock ~60 ~-13 ~85 minecraft:soul_sand
-fill ~62 ~-13 ~86 ~65 ~-13 ~86 minecraft:soul_sand
-setblock ~46 ~-13 ~86 minecraft:soul_sand
-setblock ~48 ~-13 ~86 minecraft:soul_sand
-setblock ~55 ~-13 ~86 minecraft:soul_sand
-setblock ~58 ~-13 ~86 minecraft:basalt
-fill ~59 ~-13 ~86 ~61 ~-13 ~86 minecraft:soul_soil
-setblock ~45 ~-13 ~86 minecraft:basalt
-fill ~53 ~-13 ~86 ~54 ~-13 ~86 minecraft:soul_soil
-setblock ~47 ~-13 ~86 minecraft:soul_soil
-setblock ~52 ~-13 ~86 minecraft:soul_sand
-fill ~56 ~-13 ~86 ~57 ~-13 ~86 minecraft:soul_soil
-fill ~49 ~-13 ~86 ~51 ~-13 ~86 minecraft:soul_soil
-fill ~40 ~-13 ~86 ~41 ~-13 ~86 minecraft:netherrack
-fill ~42 ~-13 ~86 ~44 ~-13 ~86 minecraft:soul_sand
-fill ~66 ~-13 ~86 ~71 ~-13 ~86 minecraft:netherrack
-setblock ~63 ~-13 ~87 minecraft:soul_soil
-fill ~42 ~-13 ~87 ~43 ~-13 ~87 minecraft:netherrack
-fill ~64 ~-13 ~87 ~71 ~-13 ~87 minecraft:netherrack
-fill ~61 ~-13 ~87 ~62 ~-13 ~87 minecraft:soul_sand
-setblock ~44 ~-13 ~87 minecraft:soul_soil
-setblock ~45 ~-13 ~87 minecraft:soul_sand
-fill ~46 ~-13 ~87 ~60 ~-13 ~87 minecraft:soul_soil
-fill ~40 ~-13 ~87 ~40 ~-13 ~88 minecraft:soul_soil
-fill ~41 ~-13 ~87 ~41 ~-13 ~88 minecraft:soul_sand
-fill ~63 ~-13 ~88 ~71 ~-13 ~88 minecraft:netherrack
-fill ~49 ~-13 ~88 ~62 ~-13 ~88 minecraft:soul_soil
-setblock ~48 ~-13 ~88 minecraft:soul_sand
-fill ~44 ~-13 ~88 ~45 ~-13 ~88 minecraft:netherrack
-fill ~46 ~-13 ~88 ~47 ~-13 ~88 minecraft:soul_soil
-fill ~42 ~-13 ~88 ~43 ~-13 ~88 minecraft:soul_soil
-setblock ~50 ~-13 ~89 minecraft:basalt
-setblock ~52 ~-13 ~89 minecraft:soul_soil
-setblock ~57 ~-13 ~89 minecraft:basalt
-setblock ~51 ~-13 ~89 minecraft:soul_sand
-fill ~62 ~-13 ~89 ~71 ~-13 ~89 minecraft:netherrack
-fill ~58 ~-13 ~89 ~59 ~-13 ~89 minecraft:soul_soil
-fill ~60 ~-13 ~89 ~61 ~-13 ~89 minecraft:soul_sand
-fill ~40 ~-13 ~89 ~47 ~-13 ~89 minecraft:netherrack
-setblock ~48 ~-13 ~89 minecraft:soul_soil
-fill ~49 ~-13 ~89 ~49 ~-13 ~90 minecraft:soul_sand
-fill ~54 ~-13 ~89 ~56 ~-13 ~90 minecraft:soul_soil
-fill ~53 ~-13 ~89 ~53 ~-13 ~90 minecraft:soul_sand
-setblock ~59 ~-13 ~90 minecraft:soul_soil
-fill ~60 ~-13 ~90 ~71 ~-13 ~90 minecraft:netherrack
-fill ~57 ~-13 ~90 ~58 ~-13 ~90 minecraft:soul_sand
-fill ~50 ~-13 ~90 ~52 ~-13 ~90 minecraft:soul_soil
-fill ~40 ~-13 ~90 ~48 ~-13 ~90 minecraft:netherrack
-fill ~52 ~-13 ~91 ~54 ~-13 ~91 minecraft:soul_sand
-fill ~59 ~-13 ~91 ~71 ~-13 ~91 minecraft:netherrack
-fill ~55 ~-13 ~91 ~58 ~-13 ~91 minecraft:soul_soil
-fill ~40 ~-13 ~91 ~50 ~-13 ~91 minecraft:netherrack
-setblock ~51 ~-13 ~91 minecraft:soul_soil
-fill ~57 ~-13 ~92 ~71 ~-13 ~92 minecraft:netherrack
-setblock ~56 ~-13 ~92 minecraft:soul_sand
-setblock ~54 ~-13 ~92 minecraft:soul_sand
-fill ~40 ~-13 ~92 ~53 ~-13 ~92 minecraft:netherrack
-setblock ~55 ~-13 ~92 minecraft:soul_soil
-setblock ~53 ~-13 ~93 minecraft:soul_soil
-setblock ~52 ~-13 ~93 minecraft:basalt
-fill ~40 ~-13 ~93 ~51 ~-13 ~93 minecraft:netherrack
-fill ~54 ~-13 ~93 ~71 ~-13 ~93 minecraft:netherrack
-fill ~40 ~-13 ~94 ~52 ~-13 ~94 minecraft:netherrack
-setblock ~55 ~-13 ~94 minecraft:soul_soil
-fill ~53 ~-13 ~94 ~54 ~-13 ~94 minecraft:soul_sand
-fill ~56 ~-13 ~94 ~71 ~-13 ~95 minecraft:netherrack
-setblock ~55 ~-13 ~95 minecraft:soul_sand
-setblock ~54 ~-13 ~95 minecraft:soul_soil
-fill ~57 ~-13 ~96 ~71 ~-13 ~96 minecraft:netherrack
-setblock ~56 ~-13 ~96 minecraft:soul_sand
-setblock ~54 ~-13 ~96 minecraft:soul_sand
-setblock ~55 ~-13 ~96 minecraft:soul_soil
-fill ~58 ~-13 ~97 ~71 ~-13 ~97 minecraft:netherrack
-fill ~54 ~-13 ~97 ~57 ~-13 ~97 minecraft:soul_soil
-fill ~55 ~-13 ~98 ~58 ~-13 ~98 minecraft:soul_sand
-setblock ~54 ~-13 ~98 minecraft:soul_soil
-fill ~59 ~-13 ~98 ~71 ~-13 ~99 minecraft:netherrack
-fill ~54 ~-13 ~99 ~58 ~-13 ~99 minecraft:soul_soil
-setblock ~58 ~-13 ~100 minecraft:soul_sand
-fill ~60 ~-13 ~100 ~71 ~-13 ~100 minecraft:netherrack
-setblock ~59 ~-13 ~100 minecraft:basalt
-fill ~56 ~-13 ~100 ~57 ~-13 ~101 minecraft:soul_soil
-fill ~55 ~-13 ~100 ~55 ~-13 ~101 minecraft:basalt
-fill ~54 ~-13 ~100 ~54 ~-13 ~101 minecraft:soul_sand
-fill ~58 ~-13 ~101 ~71 ~-13 ~101 minecraft:netherrack
-fill ~40 ~-13 ~95 ~53 ~-13 ~102 minecraft:netherrack
-fill ~54 ~-13 ~102 ~55 ~-13 ~102 minecraft:soul_soil
-fill ~56 ~-13 ~102 ~71 ~-13 ~102 minecraft:netherrack
-setblock ~59 ~-12 ~73 minecraft:redstone_ore
-fill ~59 ~-12 ~78 ~59 ~-11 ~78 minecraft:bone_block[axis=y]
-setblock ~70 ~-12 ~78 minecraft:nether_brick_fence
-fill ~45 ~-12 ~76 ~49 ~-12 ~80 minecraft:polished_blackstone
-fill ~70 ~-12 ~83 ~70 ~-12 ~84 minecraft:basalt
-setblock ~69 ~-12 ~84 minecraft:soul_sand
-setblock ~68 ~-12 ~84 minecraft:soul_soil
-fill ~71 ~-12 ~82 ~71 ~-12 ~85 minecraft:soul_soil
-fill ~69 ~-12 ~85 ~69 ~-11 ~85 minecraft:soul_soil
-fill ~67 ~-12 ~85 ~68 ~-12 ~85 minecraft:soul_sand
-setblock ~70 ~-12 ~85 minecraft:soul_sand
-setblock ~70 ~-10 ~85 minecraft:soul_sand
-fill ~66 ~-12 ~86 ~67 ~-12 ~86 minecraft:soul_sand
-setblock ~40 ~-12 ~86 minecraft:soul_soil
-setblock ~41 ~-12 ~86 minecraft:soul_sand
-setblock ~71 ~-12 ~86 minecraft:soul_sand
-setblock ~71 ~-10 ~86 minecraft:soul_sand
-setblock ~70 ~-12 ~86 minecraft:soul_soil
-setblock ~70 ~-10 ~86 minecraft:soul_soil
-fill ~50 ~-12 ~86 ~50 ~-11 ~86 minecraft:bone_block[axis=y]
-setblock ~69 ~-12 ~86 minecraft:soul_sand
-setblock ~69 ~-10 ~86 minecraft:soul_sand
-setblock ~68 ~-12 ~86 minecraft:soul_soil
-setblock ~68 ~-10 ~86 minecraft:soul_soil
-setblock ~42 ~-12 ~87 minecraft:soul_sand
-setblock ~43 ~-12 ~87 minecraft:soul_soil
-setblock ~68 ~-12 ~87 minecraft:soul_sand
-setblock ~68 ~-10 ~87 minecraft:soul_sand
-setblock ~69 ~-12 ~87 minecraft:soul_soil
-setblock ~69 ~-10 ~87 minecraft:soul_soil
-setblock ~67 ~-12 ~87 minecraft:soul_soil
-setblock ~67 ~-10 ~87 minecraft:soul_soil
-fill ~64 ~-12 ~87 ~65 ~-12 ~87 minecraft:soul_sand
-fill ~66 ~-12 ~87 ~66 ~-12 ~88 minecraft:basalt
-fill ~71 ~-12 ~87 ~71 ~-12 ~88 minecraft:soul_soil
-fill ~71 ~-10 ~87 ~71 ~-10 ~88 minecraft:soul_soil
-fill ~70 ~-12 ~87 ~70 ~-12 ~88 minecraft:soul_sand
-fill ~70 ~-10 ~87 ~70 ~-10 ~88 minecraft:soul_sand
-fill ~63 ~-12 ~88 ~64 ~-12 ~88 minecraft:soul_soil
-fill ~44 ~-12 ~88 ~45 ~-12 ~88 minecraft:soul_soil
-fill ~67 ~-12 ~88 ~69 ~-12 ~88 minecraft:soul_soil
-fill ~67 ~-10 ~88 ~69 ~-10 ~88 minecraft:soul_soil
-fill ~65 ~-12 ~88 ~65 ~-11 ~88 minecraft:soul_sand
-setblock ~44 ~-12 ~89 minecraft:soul_sand
-fill ~40 ~-12 ~89 ~43 ~-12 ~89 minecraft:soul_soil
-fill ~62 ~-12 ~89 ~65 ~-12 ~89 minecraft:soul_soil
-fill ~70 ~-12 ~89 ~71 ~-12 ~89 minecraft:soul_soil
-fill ~70 ~-9 ~89 ~71 ~-9 ~89 minecraft:soul_soil
-fill ~66 ~-12 ~89 ~69 ~-12 ~89 minecraft:soul_sand
-fill ~45 ~-12 ~89 ~47 ~-12 ~89 minecraft:soul_soil
-setblock ~40 ~-12 ~90 minecraft:soul_soil
-fill ~43 ~-12 ~90 ~44 ~-12 ~90 minecraft:soul_soil
-setblock ~61 ~-12 ~90 minecraft:soul_soil
-fill ~63 ~-12 ~90 ~71 ~-12 ~90 minecraft:soul_soil
-fill ~47 ~-12 ~90 ~48 ~-12 ~90 minecraft:soul_sand
-fill ~41 ~-12 ~90 ~42 ~-12 ~90 minecraft:soul_sand
-fill ~62 ~-12 ~90 ~62 ~-11 ~90 minecraft:soul_sand
-setblock ~46 ~-12 ~90 minecraft:soul_soil
-setblock ~60 ~-12 ~90 minecraft:soul_sand
-setblock ~45 ~-12 ~90 minecraft:soul_sand
-setblock ~69 ~-12 ~91 minecraft:basalt
-setblock ~69 ~-9 ~91 minecraft:basalt
-fill ~66 ~-12 ~91 ~67 ~-12 ~91 minecraft:basalt
-fill ~66 ~-9 ~91 ~67 ~-9 ~91 minecraft:basalt
-fill ~47 ~-12 ~91 ~50 ~-12 ~91 minecraft:soul_soil
-fill ~40 ~-12 ~91 ~44 ~-11 ~91 minecraft:soul_soil
-fill ~60 ~-12 ~91 ~64 ~-12 ~91 minecraft:soul_soil
-setblock ~59 ~-12 ~91 minecraft:soul_sand
-fill ~70 ~-12 ~91 ~71 ~-12 ~91 minecraft:soul_soil
-setblock ~68 ~-12 ~91 minecraft:soul_soil
-setblock ~68 ~-9 ~91 minecraft:soul_soil
-setblock ~65 ~-12 ~91 minecraft:soul_sand
-setblock ~65 ~-9 ~91 minecraft:soul_sand
-fill ~45 ~-12 ~91 ~46 ~-11 ~91 minecraft:soul_sand
-fill ~40 ~-12 ~92 ~40 ~-11 ~92 minecraft:soul_soil
-fill ~52 ~-12 ~92 ~53 ~-12 ~92 minecraft:soul_soil
-setblock ~56 ~-12 ~92 minecraft:coal_ore
-fill ~41 ~-12 ~92 ~41 ~-11 ~92 minecraft:soul_sand
-fill ~45 ~-12 ~92 ~46 ~-11 ~92 minecraft:soul_soil
-fill ~42 ~-12 ~92 ~42 ~-11 ~92 minecraft:soul_soil
-fill ~63 ~-12 ~92 ~65 ~-12 ~92 minecraft:soul_sand
-fill ~63 ~-9 ~92 ~65 ~-9 ~92 minecraft:soul_sand
-setblock ~62 ~-12 ~92 minecraft:soul_soil
-setblock ~62 ~-9 ~92 minecraft:soul_soil
-fill ~43 ~-12 ~92 ~44 ~-11 ~92 minecraft:soul_sand
-setblock ~69 ~-12 ~92 minecraft:soul_soil
-setblock ~69 ~-10 ~92 minecraft:soul_soil
-fill ~49 ~-12 ~92 ~50 ~-12 ~92 minecraft:basalt
-setblock ~61 ~-12 ~92 minecraft:basalt
-setblock ~61 ~-10 ~92 minecraft:basalt
-fill ~48 ~-12 ~92 ~48 ~-11 ~92 minecraft:soul_soil
-fill ~59 ~-12 ~92 ~60 ~-12 ~92 minecraft:soul_soil
-setblock ~71 ~-12 ~92 minecraft:soul_soil
-setblock ~51 ~-12 ~92 minecraft:soul_sand
-setblock ~68 ~-12 ~92 minecraft:soul_sand
-setblock ~68 ~-9 ~92 minecraft:soul_sand
-fill ~47 ~-12 ~92 ~47 ~-11 ~92 minecraft:soul_sand
-fill ~70 ~-12 ~92 ~70 ~-11 ~92 minecraft:soul_sand
-fill ~57 ~-12 ~92 ~57 ~-12 ~93 minecraft:soul_soil
-fill ~66 ~-12 ~92 ~67 ~-12 ~93 minecraft:soul_soil
-fill ~58 ~-12 ~92 ~58 ~-12 ~93 minecraft:soul_sand
-fill ~59 ~-12 ~93 ~64 ~-12 ~93 minecraft:soul_soil
-fill ~42 ~-12 ~93 ~42 ~-11 ~93 minecraft:soul_sand
-fill ~43 ~-12 ~93 ~43 ~-11 ~93 minecraft:soul_soil
-fill ~48 ~-12 ~93 ~48 ~-11 ~93 minecraft:soul_sand
-fill ~44 ~-12 ~93 ~44 ~-11 ~93 minecraft:basalt
-fill ~68 ~-12 ~93 ~69 ~-12 ~93 minecraft:soul_sand
-fill ~49 ~-12 ~93 ~51 ~-12 ~93 minecraft:soul_soil
-fill ~54 ~-12 ~93 ~55 ~-12 ~93 minecraft:soul_soil
-fill ~70 ~-12 ~93 ~71 ~-12 ~93 minecraft:soul_soil
-setblock ~65 ~-12 ~93 minecraft:soul_sand
-setblock ~65 ~-9 ~93 minecraft:soul_sand
-fill ~40 ~-12 ~93 ~41 ~-12 ~94 minecraft:soul_soil
-fill ~56 ~-12 ~93 ~56 ~-12 ~94 minecraft:soul_sand
-fill ~46 ~-12 ~93 ~47 ~-12 ~94 minecraft:soul_soil
-fill ~45 ~-12 ~93 ~45 ~-12 ~94 minecraft:soul_sand
-fill ~43 ~-12 ~94 ~44 ~-12 ~94 minecraft:soul_soil
-fill ~48 ~-12 ~94 ~49 ~-11 ~94 minecraft:soul_sand
-setblock ~52 ~-12 ~94 minecraft:soul_soil
-fill ~50 ~-12 ~94 ~50 ~-11 ~94 minecraft:soul_soil
-setblock ~51 ~-12 ~94 minecraft:soul_sand
-setblock ~42 ~-12 ~94 minecraft:basalt
-fill ~60 ~-12 ~94 ~69 ~-12 ~94 minecraft:soul_soil
-fill ~59 ~-12 ~94 ~59 ~-11 ~94 minecraft:soul_sand
-fill ~57 ~-12 ~94 ~58 ~-12 ~94 minecraft:soul_soil
-fill ~71 ~-12 ~94 ~71 ~-12 ~95 minecraft:soul_soil
-fill ~70 ~-12 ~94 ~70 ~-12 ~95 minecraft:soul_sand
-setblock ~40 ~-12 ~95 minecraft:soul_soil
-fill ~64 ~-12 ~95 ~65 ~-12 ~95 minecraft:basalt
-fill ~64 ~-10 ~95 ~65 ~-10 ~95 minecraft:basalt
-setblock ~68 ~-12 ~95 minecraft:soul_sand
-setblock ~69 ~-12 ~95 minecraft:soul_soil
-setblock ~67 ~-12 ~95 minecraft:soul_soil
-fill ~56 ~-12 ~95 ~59 ~-12 ~95 minecraft:soul_sand
-setblock ~41 ~-12 ~95 minecraft:basalt
-setblock ~53 ~-12 ~95 minecraft:soul_sand
-fill ~42 ~-12 ~95 ~52 ~-12 ~95 minecraft:soul_soil
-fill ~66 ~-12 ~95 ~66 ~-11 ~95 minecraft:soul_sand
-fill ~60 ~-12 ~95 ~63 ~-12 ~96 minecraft:soul_soil
-fill ~41 ~-12 ~96 ~46 ~-12 ~96 minecraft:soul_soil
-fill ~64 ~-12 ~96 ~64 ~-11 ~96 minecraft:soul_sand
-setblock ~40 ~-12 ~96 minecraft:soul_sand
-fill ~48 ~-12 ~96 ~51 ~-12 ~96 minecraft:soul_soil
-setblock ~59 ~-12 ~96 minecraft:soul_sand
-fill ~65 ~-12 ~96 ~68 ~-12 ~96 minecraft:soul_soil
-fill ~70 ~-12 ~96 ~71 ~-12 ~96 minecraft:soul_soil
-setblock ~69 ~-12 ~96 minecraft:soul_sand
-fill ~57 ~-12 ~96 ~58 ~-12 ~96 minecraft:soul_soil
-fill ~53 ~-12 ~96 ~53 ~-12 ~97 minecraft:soul_soil
-fill ~52 ~-12 ~96 ~52 ~-12 ~97 minecraft:soul_sand
-fill ~47 ~-12 ~96 ~47 ~-12 ~97 minecraft:soul_sand
-setblock ~58 ~-12 ~97 minecraft:soul_sand
-setblock ~44 ~-12 ~97 minecraft:soul_sand
-fill ~59 ~-12 ~97 ~66 ~-12 ~97 minecraft:soul_soil
-fill ~40 ~-12 ~97 ~43 ~-12 ~97 minecraft:soul_soil
-fill ~49 ~-12 ~97 ~49 ~-11 ~97 minecraft:soul_sand
-setblock ~67 ~-12 ~97 minecraft:soul_sand
-setblock ~68 ~-12 ~97 minecraft:soul_soil
-fill ~69 ~-12 ~97 ~70 ~-12 ~97 minecraft:soul_sand
-fill ~45 ~-12 ~97 ~46 ~-12 ~97 minecraft:soul_soil
-fill ~50 ~-12 ~97 ~51 ~-11 ~97 minecraft:soul_soil
-setblock ~48 ~-12 ~97 minecraft:soul_soil
-fill ~71 ~-12 ~97 ~71 ~-12 ~98 minecraft:blackstone
-fill ~50 ~-12 ~98 ~50 ~-11 ~98 minecraft:basalt
-setblock ~41 ~-12 ~98 minecraft:soul_soil
-setblock ~70 ~-12 ~98 minecraft:polished_blackstone
-setblock ~42 ~-12 ~98 minecraft:soul_sand
-setblock ~43 ~-12 ~98 minecraft:soul_soil
-fill ~59 ~-12 ~98 ~67 ~-12 ~98 minecraft:soul_soil
-setblock ~68 ~-12 ~98 minecraft:soul_sand
-setblock ~69 ~-12 ~98 minecraft:soul_soil
-fill ~51 ~-12 ~98 ~53 ~-12 ~98 minecraft:soul_soil
-fill ~44 ~-12 ~98 ~45 ~-12 ~98 minecraft:soul_sand
-fill ~46 ~-12 ~98 ~49 ~-12 ~98 minecraft:soul_soil
-fill ~46 ~-12 ~99 ~52 ~-12 ~99 minecraft:soul_soil
-fill ~65 ~-12 ~99 ~67 ~-12 ~99 minecraft:soul_soil
-fill ~68 ~-12 ~99 ~71 ~-12 ~99 minecraft:blackstone
-fill ~41 ~-12 ~99 ~44 ~-12 ~99 minecraft:soul_soil
-fill ~60 ~-12 ~99 ~63 ~-12 ~99 minecraft:soul_soil
-setblock ~64 ~-12 ~99 minecraft:basalt
-setblock ~59 ~-12 ~99 minecraft:soul_sand
-setblock ~53 ~-12 ~99 minecraft:soul_sand
-fill ~40 ~-12 ~98 ~40 ~-12 ~100 minecraft:soul_sand
-fill ~45 ~-12 ~99 ~45 ~-12 ~100 minecraft:basalt
-fill ~67 ~-12 ~100 ~68 ~-12 ~100 minecraft:blackstone
-fill ~70 ~-12 ~100 ~71 ~-12 ~100 minecraft:blackstone
-fill ~60 ~-12 ~100 ~62 ~-12 ~100 minecraft:soul_soil
-fill ~49 ~-12 ~100 ~53 ~-12 ~100 minecraft:soul_soil
-setblock ~66 ~-12 ~100 minecraft:soul_soil
-fill ~42 ~-12 ~100 ~44 ~-12 ~100 minecraft:soul_soil
-setblock ~41 ~-12 ~100 minecraft:basalt
-setblock ~48 ~-12 ~100 minecraft:basalt
-setblock ~64 ~-12 ~100 minecraft:soul_soil
-fill ~46 ~-12 ~100 ~47 ~-12 ~100 minecraft:soul_soil
-setblock ~65 ~-12 ~100 minecraft:soul_sand
-setblock ~63 ~-12 ~100 minecraft:basalt
-setblock ~69 ~-12 ~100 minecraft:polished_blackstone
-fill ~43 ~-12 ~101 ~44 ~-12 ~101 minecraft:soul_soil
-fill ~40 ~-12 ~101 ~41 ~-12 ~101 minecraft:soul_soil
-setblock ~42 ~-12 ~101 minecraft:soul_sand
-fill ~65 ~-12 ~101 ~69 ~-12 ~101 minecraft:blackstone
-fill ~52 ~-12 ~101 ~53 ~-12 ~101 minecraft:soul_soil
-setblock ~70 ~-12 ~101 minecraft:polished_blackstone
-fill ~47 ~-12 ~101 ~50 ~-12 ~101 minecraft:soul_soil
-fill ~51 ~-12 ~101 ~51 ~-11 ~101 minecraft:soul_sand
-fill ~60 ~-12 ~101 ~63 ~-12 ~101 minecraft:soul_soil
-setblock ~64 ~-12 ~101 minecraft:basalt
-setblock ~71 ~-12 ~101 minecraft:blackstone
-setblock ~58 ~-12 ~101 minecraft:soul_soil
-fill ~45 ~-12 ~101 ~46 ~-12 ~101 minecraft:soul_sand
-fill ~59 ~-12 ~101 ~59 ~-12 ~102 minecraft:soul_sand
-fill ~64 ~-12 ~102 ~71 ~-12 ~102 minecraft:blackstone
-setblock ~63 ~-12 ~102 minecraft:soul_soil
-setblock ~56 ~-12 ~102 minecraft:basalt
-setblock ~53 ~-12 ~102 minecraft:soul_soil
-fill ~49 ~-12 ~102 ~49 ~-11 ~102 minecraft:soul_soil
-setblock ~52 ~-12 ~102 minecraft:soul_sand
-setblock ~43 ~-12 ~102 minecraft:soul_sand
-fill ~50 ~-12 ~102 ~50 ~-11 ~102 minecraft:soul_sand
-setblock ~62 ~-12 ~102 minecraft:soul_sand
-setblock ~42 ~-12 ~102 minecraft:soul_soil
-fill ~57 ~-12 ~102 ~58 ~-12 ~102 minecraft:soul_soil
-fill ~47 ~-12 ~102 ~48 ~-12 ~102 minecraft:soul_sand
-fill ~44 ~-12 ~102 ~46 ~-12 ~102 minecraft:soul_soil
-fill ~51 ~-12 ~102 ~51 ~-11 ~102 minecraft:soul_soil
-fill ~60 ~-12 ~102 ~61 ~-12 ~103 minecraft:soul_soil
-fill ~40 ~-12 ~102 ~41 ~-12 ~103 minecraft:soul_sand
-setblock ~46 ~-12 ~103 minecraft:soul_sand
-fill ~62 ~-12 ~103 ~70 ~-12 ~103 minecraft:blackstone
-setblock ~57 ~-12 ~103 minecraft:soul_soil
-fill ~58 ~-12 ~103 ~59 ~-12 ~103 minecraft:basalt
-fill ~47 ~-12 ~103 ~53 ~-12 ~103 minecraft:soul_soil
-fill ~42 ~-12 ~103 ~45 ~-12 ~103 minecraft:soul_soil
-setblock ~56 ~-12 ~103 minecraft:soul_sand
-setblock ~54 ~-12 ~103 minecraft:soul_sand
-setblock ~55 ~-12 ~103 minecraft:soul_soil
-setblock ~46 ~-11 ~76 minecraft:polished_blackstone
-setblock ~46 ~-9 ~76 minecraft:polished_blackstone
-setblock ~45 ~-11 ~76 minecraft:polished_blackstone_bricks
-setblock ~45 ~-9 ~76 minecraft:polished_blackstone_bricks
-fill ~48 ~-11 ~76 ~49 ~-11 ~76 minecraft:polished_blackstone_bricks
-fill ~48 ~-9 ~76 ~49 ~-9 ~76 minecraft:polished_blackstone_bricks
-fill ~45 ~-11 ~77 ~45 ~-10 ~77 minecraft:cracked_polished_blackstone_bricks
-fill ~49 ~-11 ~77 ~49 ~-10 ~77 minecraft:polished_blackstone_bricks
-fill ~49 ~-11 ~78 ~49 ~-9 ~78 minecraft:cracked_polished_blackstone_bricks
-setblock ~70 ~-11 ~78 minecraft:nether_brick_fence[east=false,north=false,south=false,west=false]
-setblock ~47 ~-11 ~78 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~45 ~-11 ~78 ~45 ~-11 ~79 minecraft:polished_blackstone_bricks
-fill ~45 ~-9 ~78 ~45 ~-9 ~79 minecraft:polished_blackstone_bricks
-setblock ~49 ~-11 ~79 minecraft:polished_blackstone
-setblock ~49 ~-9 ~79 minecraft:polished_blackstone
-setblock ~49 ~-11 ~80 minecraft:polished_blackstone_bricks
-setblock ~49 ~-9 ~80 minecraft:polished_blackstone_bricks
-fill ~46 ~-11 ~80 ~47 ~-11 ~80 minecraft:polished_blackstone_bricks
-fill ~45 ~-11 ~80 ~45 ~-9 ~80 minecraft:cracked_polished_blackstone_bricks
-fill ~48 ~-11 ~80 ~48 ~-10 ~80 minecraft:cracked_polished_blackstone_bricks
-setblock ~71 ~-11 ~83 minecraft:soul_soil
-setblock ~70 ~-11 ~84 minecraft:basalt
-setblock ~71 ~-11 ~84 minecraft:netherrack
-fill ~70 ~-11 ~85 ~71 ~-11 ~85 minecraft:netherrack
-setblock ~68 ~-11 ~85 minecraft:soul_sand
-setblock ~67 ~-11 ~86 minecraft:soul_sand
-fill ~68 ~-11 ~86 ~71 ~-11 ~86 minecraft:netherrack
-fill ~67 ~-11 ~87 ~71 ~-11 ~87 minecraft:netherrack
-setblock ~66 ~-11 ~87 minecraft:basalt
-setblock ~64 ~-11 ~88 minecraft:soul_soil
-fill ~66 ~-11 ~88 ~71 ~-11 ~88 minecraft:netherrack
-fill ~64 ~-11 ~89 ~71 ~-11 ~89 minecraft:netherrack
-setblock ~63 ~-11 ~89 minecraft:soul_soil
-fill ~63 ~-11 ~90 ~71 ~-11 ~90 minecraft:netherrack
-fill ~60 ~-11 ~91 ~61 ~-11 ~91 minecraft:soul_soil
-setblock ~71 ~-11 ~91 minecraft:soul_soil
-fill ~62 ~-11 ~91 ~70 ~-11 ~91 minecraft:netherrack
-setblock ~47 ~-11 ~91 minecraft:soul_soil
-fill ~60 ~-11 ~92 ~69 ~-11 ~92 minecraft:netherrack
-setblock ~59 ~-11 ~92 minecraft:soul_soil
-setblock ~58 ~-11 ~93 minecraft:soul_sand
-fill ~40 ~-11 ~93 ~41 ~-11 ~93 minecraft:soul_soil
-fill ~59 ~-11 ~93 ~68 ~-11 ~93 minecraft:netherrack
-setblock ~69 ~-11 ~93 minecraft:soul_sand
-fill ~46 ~-11 ~93 ~47 ~-11 ~93 minecraft:soul_soil
-setblock ~45 ~-11 ~93 minecraft:soul_sand
-setblock ~49 ~-11 ~93 minecraft:soul_soil
-fill ~67 ~-11 ~94 ~68 ~-11 ~94 minecraft:soul_soil
-fill ~60 ~-11 ~94 ~66 ~-11 ~94 minecraft:netherrack
-fill ~61 ~-11 ~95 ~65 ~-11 ~95 minecraft:netherrack
-fill ~60 ~-11 ~95 ~60 ~-11 ~96 minecraft:soul_soil
-fill ~49 ~-11 ~95 ~51 ~-11 ~96 minecraft:soul_soil
-fill ~61 ~-11 ~96 ~63 ~-11 ~96 minecraft:netherrack
-setblock ~65 ~-11 ~96 minecraft:soul_soil
-setblock ~42 ~-11 ~97 minecraft:blackstone
-fill ~43 ~-11 ~97 ~44 ~-11 ~97 minecraft:soul_soil
-fill ~60 ~-11 ~97 ~61 ~-11 ~97 minecraft:soul_soil
-setblock ~63 ~-11 ~97 minecraft:soul_soil
-setblock ~62 ~-11 ~97 minecraft:netherrack
-fill ~60 ~-11 ~98 ~62 ~-11 ~98 minecraft:soul_soil
-setblock ~45 ~-11 ~98 minecraft:soul_soil
-setblock ~41 ~-11 ~98 minecraft:basalt
-setblock ~44 ~-11 ~98 minecraft:blackstone
-fill ~42 ~-11 ~98 ~43 ~-11 ~98 minecraft:soul_soil
-setblock ~49 ~-11 ~98 minecraft:soul_soil
-setblock ~51 ~-11 ~98 minecraft:soul_soil
-setblock ~44 ~-11 ~99 minecraft:soul_soil
-setblock ~44 ~-9 ~99 minecraft:soul_soil
-setblock ~45 ~-11 ~99 minecraft:basalt
-setblock ~45 ~-9 ~99 minecraft:basalt
-fill ~41 ~-11 ~99 ~43 ~-11 ~99 minecraft:blackstone
-fill ~49 ~-11 ~99 ~51 ~-11 ~100 minecraft:soul_soil
-fill ~43 ~-11 ~100 ~45 ~-11 ~100 minecraft:blackstone
-setblock ~71 ~-11 ~100 minecraft:nether_brick_fence[east=true,north=false,south=false,west=true]
-fill ~41 ~-11 ~100 ~42 ~-11 ~100 minecraft:basalt
-setblock ~70 ~-11 ~100 minecraft:nether_brick_fence[east=true,north=false,south=true,west=false]
-setblock ~43 ~-11 ~101 minecraft:basalt
-setblock ~43 ~-9 ~101 minecraft:basalt
-fill ~49 ~-11 ~101 ~50 ~-11 ~101 minecraft:soul_soil
-setblock ~41 ~-11 ~101 minecraft:blackstone
-setblock ~70 ~-11 ~101 minecraft:nether_brick_fence[east=false,north=true,south=false,west=true]
-fill ~45 ~-11 ~101 ~45 ~-9 ~101 minecraft:soul_soil
-setblock ~69 ~-11 ~101 minecraft:nether_brick_fence[east=true,north=false,south=true,west=false]
-setblock ~42 ~-11 ~101 minecraft:soul_soil
-setblock ~44 ~-11 ~101 minecraft:blackstone
-setblock ~44 ~-9 ~101 minecraft:blackstone
-setblock ~68 ~-11 ~102 minecraft:nether_brick_fence[east=true,north=false,south=false,west=true]
-setblock ~69 ~-11 ~102 minecraft:nether_brick_fence[east=false,north=true,south=false,west=true]
-setblock ~67 ~-11 ~102 minecraft:nether_brick_fence[east=true,north=false,south=true,west=false]
-fill ~49 ~-11 ~103 ~51 ~-11 ~103 minecraft:soul_soil
-setblock ~66 ~-11 ~103 minecraft:nether_brick_fence[east=true,north=false,south=true,west=false]
-setblock ~67 ~-11 ~103 minecraft:nether_brick_fence[east=false,north=true,south=false,west=true]
-setblock ~48 ~-10 ~76 minecraft:polished_blackstone_bricks
-fill ~45 ~-10 ~76 ~46 ~-10 ~76 minecraft:polished_blackstone_bricks
-setblock ~49 ~-10 ~76 minecraft:polished_blackstone
-setblock ~45 ~-10 ~78 minecraft:polished_blackstone
-setblock ~70 ~-10 ~78 minecraft:soul_lantern[hanging=false]
-setblock ~45 ~-10 ~79 minecraft:polished_blackstone_bricks
-fill ~49 ~-10 ~79 ~49 ~-10 ~80 minecraft:polished_blackstone_bricks
-setblock ~47 ~-10 ~80 minecraft:polished_blackstone
-fill ~46 ~-10 ~80 ~46 ~-9 ~80 minecraft:polished_blackstone_bricks
-fill ~71 ~-10 ~84 ~71 ~-10 ~85 minecraft:soul_soil
-setblock ~66 ~-10 ~88 minecraft:basalt
-fill ~66 ~-10 ~89 ~67 ~-10 ~89 minecraft:soul_sand
-fill ~64 ~-10 ~89 ~65 ~-10 ~89 minecraft:soul_soil
-fill ~68 ~-10 ~89 ~71 ~-10 ~89 minecraft:netherrack
-fill ~64 ~-10 ~90 ~70 ~-10 ~90 minecraft:netherrack
-setblock ~63 ~-10 ~90 minecraft:soul_soil
-setblock ~71 ~-10 ~90 minecraft:soul_soil
-fill ~63 ~-10 ~91 ~69 ~-10 ~91 minecraft:netherrack
-setblock ~62 ~-10 ~91 minecraft:soul_soil
-setblock ~70 ~-10 ~91 minecraft:soul_soil
-setblock ~60 ~-10 ~92 minecraft:soul_soil
-fill ~62 ~-10 ~92 ~68 ~-10 ~92 minecraft:netherrack
-setblock ~67 ~-10 ~93 minecraft:soul_soil
-setblock ~68 ~-10 ~93 minecraft:soul_sand
-fill ~61 ~-10 ~93 ~66 ~-10 ~93 minecraft:netherrack
-fill ~59 ~-10 ~93 ~60 ~-10 ~93 minecraft:soul_soil
-fill ~62 ~-10 ~94 ~65 ~-10 ~94 minecraft:netherrack
-setblock ~66 ~-10 ~94 minecraft:soul_soil
-fill ~60 ~-10 ~94 ~61 ~-10 ~94 minecraft:soul_soil
-setblock ~63 ~-10 ~95 minecraft:netherrack
-fill ~61 ~-10 ~95 ~62 ~-10 ~95 minecraft:soul_soil
-fill ~61 ~-10 ~96 ~63 ~-10 ~96 minecraft:soul_soil
-setblock ~62 ~-10 ~97 minecraft:soul_soil
-setblock ~41 ~-10 ~98 minecraft:blackstone
-setblock ~42 ~-10 ~98 minecraft:soul_soil
-setblock ~43 ~-10 ~98 minecraft:blackstone
-setblock ~42 ~-10 ~99 minecraft:blackstone
-setblock ~41 ~-10 ~99 minecraft:soul_soil
-fill ~51 ~-10 ~99 ~51 ~-8 ~99 minecraft:bone_block[axis=y]
-fill ~43 ~-10 ~99 ~44 ~-10 ~99 minecraft:basalt
-setblock ~45 ~-10 ~99 minecraft:blackstone
-fill ~44 ~-10 ~100 ~45 ~-10 ~100 minecraft:blackstone
-setblock ~43 ~-10 ~100 minecraft:soul_soil
-fill ~41 ~-10 ~100 ~41 ~-10 ~101 minecraft:blackstone
-fill ~42 ~-10 ~100 ~42 ~-10 ~101 minecraft:basalt
-fill ~43 ~-10 ~101 ~44 ~-10 ~101 minecraft:blackstone
-setblock ~47 ~-9 ~76 minecraft:cracked_polished_blackstone_bricks
-fill ~68 ~-9 ~89 ~69 ~-9 ~89 minecraft:soul_sand
-fill ~64 ~-9 ~90 ~70 ~-9 ~90 minecraft:soul_soil
-fill ~63 ~-9 ~91 ~64 ~-9 ~91 minecraft:soul_soil
-fill ~66 ~-9 ~92 ~67 ~-9 ~92 minecraft:soul_soil
-setblock ~66 ~-9 ~93 minecraft:soul_soil
-fill ~61 ~-9 ~93 ~64 ~-9 ~93 minecraft:soul_soil
-fill ~62 ~-9 ~94 ~65 ~-9 ~94 minecraft:soul_soil
-setblock ~63 ~-9 ~95 minecraft:soul_soil
-setblock ~43 ~-9 ~99 minecraft:blackstone
-setblock ~41 ~-9 ~99 minecraft:basalt
-setblock ~42 ~-9 ~99 minecraft:soul_soil
-fill ~42 ~-9 ~100 ~45 ~-9 ~100 minecraft:blackstone
-fill ~41 ~-9 ~100 ~41 ~-9 ~101 minecraft:soul_soil
-setblock ~42 ~-9 ~101 minecraft:blackstone
-fill ~66 ~-8 ~90 ~66 ~-7 ~90 minecraft:bone_block[axis=y]
+fill ~40 ~-24 ~80 ~79 ~-5 ~119 minecraft:air
+fill ~40 ~-4 ~80 ~79 ~15 ~119 minecraft:air
+fill ~40 ~16 ~80 ~79 ~35 ~119 minecraft:air
+fill ~40 ~36 ~80 ~79 ~40 ~119 minecraft:air
+fill ~40 ~-24 ~80 ~79 ~-24 ~119 minecraft:bedrock
+fill ~40 ~-23 ~80 ~79 ~-4 ~119 minecraft:netherrack
+fill ~40 ~-3 ~80 ~79 ~-3 ~119 minecraft:netherrack
+fill ~40 ~-2 ~80 ~79 ~-1 ~97 minecraft:netherrack
+fill ~40 ~-2 ~98 ~40 ~0 ~98 minecraft:soul_soil
+fill ~41 ~-2 ~98 ~79 ~-1 ~98 minecraft:netherrack
+fill ~42 ~-2 ~99 ~79 ~-1 ~99 minecraft:netherrack
+fill ~40 ~-2 ~99 ~41 ~0 ~99 minecraft:soul_soil
+fill ~43 ~-2 ~100 ~79 ~-1 ~100 minecraft:netherrack
+fill ~40 ~-2 ~100 ~42 ~-1 ~100 minecraft:soul_soil
+fill ~42 ~-2 ~101 ~79 ~-2 ~101 minecraft:netherrack
+fill ~40 ~-2 ~101 ~41 ~-2 ~101 minecraft:soul_soil
+setblock ~40 ~-2 ~102 minecraft:soul_soil
+fill ~41 ~-2 ~102 ~79 ~-2 ~102 minecraft:netherrack
+fill ~40 ~-2 ~103 ~79 ~-2 ~118 minecraft:netherrack
+setblock ~40 ~-2 ~119 minecraft:soul_soil
+fill ~41 ~-2 ~119 ~79 ~-2 ~119 minecraft:netherrack
+fill ~40 ~-1 ~101 ~43 ~-1 ~102 minecraft:soul_soil
+fill ~44 ~-1 ~101 ~79 ~-1 ~102 minecraft:netherrack
+fill ~45 ~-1 ~103 ~79 ~-1 ~103 minecraft:netherrack
+fill ~40 ~-1 ~103 ~44 ~-1 ~103 minecraft:soul_soil
+fill ~40 ~-1 ~104 ~45 ~0 ~104 minecraft:soul_soil
+fill ~46 ~-1 ~104 ~79 ~-1 ~104 minecraft:netherrack
+fill ~47 ~-1 ~105 ~79 ~-1 ~106 minecraft:netherrack
+fill ~40 ~-1 ~105 ~46 ~0 ~106 minecraft:soul_soil
+fill ~48 ~-1 ~107 ~79 ~-1 ~108 minecraft:netherrack
+fill ~40 ~-1 ~107 ~47 ~0 ~108 minecraft:soul_soil
+fill ~40 ~-1 ~109 ~48 ~0 ~110 minecraft:soul_soil
+fill ~49 ~-1 ~109 ~79 ~-1 ~110 minecraft:netherrack
+fill ~50 ~-1 ~111 ~79 ~-1 ~112 minecraft:netherrack
+fill ~40 ~-1 ~111 ~49 ~0 ~112 minecraft:soul_soil
+fill ~51 ~-1 ~113 ~79 ~-1 ~114 minecraft:netherrack
+fill ~40 ~-1 ~113 ~50 ~0 ~114 minecraft:soul_soil
+fill ~40 ~-1 ~115 ~51 ~0 ~117 minecraft:soul_soil
+fill ~52 ~-1 ~115 ~79 ~-1 ~117 minecraft:netherrack
+fill ~53 ~-1 ~118 ~79 ~0 ~119 minecraft:netherrack
+fill ~40 ~-1 ~118 ~52 ~0 ~119 minecraft:soul_soil
+setblock ~70 ~0 ~80 minecraft:blackstone
+setblock ~45 ~0 ~80 minecraft:blackstone
+fill ~50 ~0 ~80 ~52 ~0 ~80 minecraft:netherrack
+fill ~40 ~0 ~80 ~44 ~0 ~80 minecraft:netherrack
+fill ~54 ~0 ~80 ~58 ~0 ~80 minecraft:netherrack
+setblock ~49 ~0 ~80 minecraft:blackstone
+fill ~71 ~0 ~80 ~79 ~0 ~80 minecraft:netherrack
+fill ~64 ~0 ~80 ~69 ~0 ~80 minecraft:netherrack
+fill ~59 ~0 ~80 ~60 ~0 ~80 minecraft:blackstone
+setblock ~53 ~0 ~80 minecraft:blackstone
+fill ~61 ~0 ~80 ~62 ~0 ~80 minecraft:netherrack
+setblock ~63 ~0 ~80 minecraft:blackstone
+fill ~46 ~0 ~80 ~48 ~0 ~80 minecraft:netherrack
+fill ~40 ~0 ~81 ~42 ~0 ~81 minecraft:netherrack
+fill ~44 ~0 ~81 ~53 ~0 ~81 minecraft:netherrack
+setblock ~67 ~0 ~81 minecraft:netherrack
+fill ~73 ~0 ~81 ~79 ~0 ~81 minecraft:netherrack
+fill ~57 ~0 ~81 ~65 ~0 ~81 minecraft:netherrack
+setblock ~68 ~0 ~81 minecraft:blackstone
+setblock ~43 ~0 ~81 minecraft:blackstone
+fill ~69 ~0 ~81 ~70 ~0 ~81 minecraft:netherrack
+setblock ~66 ~0 ~81 minecraft:blackstone
+fill ~71 ~0 ~81 ~72 ~0 ~82 minecraft:blackstone
+fill ~55 ~0 ~81 ~55 ~0 ~82 minecraft:netherrack
+fill ~56 ~0 ~81 ~56 ~0 ~82 minecraft:blackstone
+fill ~54 ~0 ~81 ~54 ~0 ~82 minecraft:blackstone
+setblock ~50 ~0 ~82 minecraft:netherrack
+fill ~52 ~0 ~82 ~53 ~0 ~82 minecraft:netherrack
+fill ~48 ~0 ~82 ~49 ~0 ~82 minecraft:blackstone
+setblock ~75 ~0 ~82 minecraft:netherrack
+fill ~57 ~0 ~82 ~70 ~0 ~82 minecraft:netherrack
+fill ~41 ~0 ~82 ~42 ~0 ~82 minecraft:blackstone
+setblock ~51 ~0 ~82 minecraft:blackstone
+fill ~77 ~0 ~82 ~79 ~0 ~82 minecraft:netherrack
+setblock ~76 ~0 ~82 minecraft:blackstone
+setblock ~40 ~0 ~82 minecraft:netherrack
+fill ~43 ~0 ~82 ~47 ~0 ~82 minecraft:netherrack
+fill ~73 ~0 ~82 ~73 ~0 ~83 minecraft:netherrack
+fill ~74 ~0 ~82 ~74 ~0 ~83 minecraft:blackstone
+fill ~41 ~0 ~83 ~52 ~0 ~83 minecraft:netherrack
+fill ~63 ~0 ~83 ~71 ~0 ~83 minecraft:netherrack
+fill ~55 ~0 ~83 ~56 ~0 ~83 minecraft:netherrack
+fill ~75 ~0 ~83 ~79 ~0 ~83 minecraft:netherrack
+fill ~61 ~0 ~83 ~62 ~0 ~83 minecraft:blackstone
+setblock ~40 ~0 ~83 minecraft:blackstone
+fill ~53 ~0 ~83 ~54 ~0 ~83 minecraft:blackstone
+fill ~58 ~0 ~83 ~60 ~0 ~83 minecraft:netherrack
+setblock ~57 ~0 ~83 minecraft:blackstone
+fill ~72 ~0 ~83 ~72 ~0 ~84 minecraft:blackstone
+fill ~73 ~0 ~84 ~75 ~0 ~84 minecraft:netherrack
+fill ~40 ~0 ~84 ~59 ~0 ~84 minecraft:netherrack
+setblock ~63 ~0 ~84 minecraft:blackstone
+setblock ~62 ~0 ~84 minecraft:netherrack
+fill ~64 ~0 ~84 ~68 ~0 ~84 minecraft:netherrack
+fill ~70 ~0 ~84 ~71 ~0 ~84 minecraft:netherrack
+fill ~77 ~0 ~84 ~79 ~0 ~84 minecraft:netherrack
+fill ~60 ~0 ~84 ~61 ~0 ~84 minecraft:blackstone
+setblock ~69 ~0 ~84 minecraft:blackstone
+fill ~76 ~0 ~84 ~76 ~0 ~85 minecraft:blackstone
+setblock ~58 ~0 ~85 minecraft:blackstone
+setblock ~42 ~0 ~85 minecraft:blackstone
+fill ~47 ~0 ~85 ~57 ~0 ~85 minecraft:netherrack
+setblock ~79 ~0 ~85 minecraft:blackstone
+setblock ~40 ~0 ~85 minecraft:blackstone
+fill ~77 ~0 ~85 ~78 ~0 ~85 minecraft:netherrack
+fill ~43 ~0 ~85 ~45 ~0 ~85 minecraft:netherrack
+setblock ~41 ~0 ~85 minecraft:netherrack
+fill ~59 ~0 ~85 ~75 ~0 ~85 minecraft:netherrack
+fill ~40 ~0 ~86 ~43 ~0 ~86 minecraft:netherrack
+fill ~47 ~0 ~86 ~56 ~0 ~86 minecraft:netherrack
+setblock ~44 ~0 ~86 minecraft:blackstone
+setblock ~45 ~0 ~86 minecraft:netherrack
+fill ~58 ~0 ~86 ~78 ~0 ~86 minecraft:netherrack
+setblock ~57 ~0 ~86 minecraft:blackstone
+fill ~46 ~0 ~85 ~46 ~0 ~87 minecraft:blackstone
+fill ~79 ~0 ~86 ~79 ~0 ~87 minecraft:warped_nylium
+fill ~72 ~0 ~87 ~78 ~0 ~87 minecraft:netherrack
+fill ~60 ~0 ~87 ~70 ~0 ~87 minecraft:netherrack
+fill ~47 ~0 ~87 ~53 ~0 ~87 minecraft:netherrack
+fill ~57 ~0 ~87 ~58 ~0 ~87 minecraft:netherrack
+setblock ~59 ~0 ~87 minecraft:blackstone
+setblock ~71 ~0 ~87 minecraft:blackstone
+setblock ~55 ~0 ~87 minecraft:netherrack
+setblock ~56 ~0 ~87 minecraft:blackstone
+fill ~40 ~0 ~87 ~45 ~0 ~87 minecraft:netherrack
+fill ~54 ~0 ~87 ~54 ~0 ~88 minecraft:blackstone
+fill ~49 ~0 ~88 ~53 ~0 ~88 minecraft:netherrack
+fill ~41 ~0 ~88 ~47 ~0 ~88 minecraft:netherrack
+fill ~55 ~0 ~88 ~77 ~0 ~88 minecraft:netherrack
+setblock ~48 ~0 ~88 minecraft:blackstone
+setblock ~40 ~0 ~88 minecraft:blackstone
+fill ~78 ~0 ~88 ~79 ~0 ~89 minecraft:warped_nylium
+fill ~40 ~0 ~89 ~58 ~0 ~89 minecraft:netherrack
+setblock ~59 ~0 ~89 minecraft:blackstone
+fill ~60 ~0 ~89 ~77 ~0 ~89 minecraft:netherrack
+setblock ~46 ~0 ~90 minecraft:blackstone
+fill ~75 ~0 ~90 ~76 ~0 ~90 minecraft:netherrack
+fill ~47 ~0 ~90 ~73 ~0 ~90 minecraft:netherrack
+setblock ~74 ~0 ~90 minecraft:blackstone
+fill ~40 ~0 ~90 ~45 ~0 ~90 minecraft:netherrack
+fill ~77 ~0 ~90 ~79 ~0 ~91 minecraft:warped_nylium
+fill ~41 ~0 ~91 ~42 ~0 ~91 minecraft:netherrack
+setblock ~67 ~0 ~91 minecraft:blackstone
+fill ~44 ~0 ~91 ~61 ~0 ~91 minecraft:netherrack
+fill ~63 ~0 ~91 ~66 ~0 ~91 minecraft:netherrack
+setblock ~40 ~0 ~91 minecraft:blackstone
+setblock ~62 ~0 ~91 minecraft:blackstone
+fill ~68 ~0 ~91 ~76 ~0 ~91 minecraft:netherrack
+fill ~59 ~0 ~92 ~63 ~0 ~92 minecraft:netherrack
+setblock ~64 ~0 ~92 minecraft:blackstone
+fill ~57 ~0 ~92 ~58 ~0 ~92 minecraft:blackstone
+fill ~52 ~0 ~92 ~56 ~0 ~92 minecraft:netherrack
+fill ~44 ~0 ~92 ~50 ~0 ~92 minecraft:netherrack
+fill ~65 ~0 ~92 ~75 ~0 ~92 minecraft:netherrack
+setblock ~51 ~0 ~92 minecraft:blackstone
+fill ~76 ~0 ~92 ~79 ~0 ~92 minecraft:warped_nylium
+fill ~43 ~0 ~91 ~43 ~0 ~93 minecraft:blackstone
+fill ~40 ~0 ~92 ~42 ~0 ~93 minecraft:netherrack
+fill ~47 ~0 ~93 ~49 ~0 ~93 minecraft:netherrack
+fill ~66 ~0 ~93 ~70 ~0 ~93 minecraft:netherrack
+setblock ~46 ~0 ~93 minecraft:blackstone
+setblock ~60 ~0 ~93 minecraft:blackstone
+fill ~44 ~0 ~93 ~45 ~0 ~93 minecraft:netherrack
+fill ~54 ~0 ~93 ~59 ~0 ~93 minecraft:netherrack
+setblock ~65 ~0 ~93 minecraft:blackstone
+fill ~51 ~0 ~93 ~52 ~0 ~93 minecraft:netherrack
+setblock ~64 ~0 ~93 minecraft:netherrack
+setblock ~71 ~0 ~93 minecraft:blackstone
+setblock ~53 ~0 ~93 minecraft:blackstone
+fill ~61 ~0 ~93 ~62 ~0 ~93 minecraft:netherrack
+setblock ~63 ~0 ~93 minecraft:blackstone
+fill ~77 ~0 ~93 ~79 ~0 ~93 minecraft:warped_nylium
+fill ~72 ~0 ~93 ~76 ~0 ~93 minecraft:netherrack
+setblock ~50 ~0 ~93 minecraft:blackstone
+fill ~53 ~0 ~94 ~55 ~0 ~94 minecraft:netherrack
+fill ~60 ~0 ~94 ~73 ~0 ~94 minecraft:netherrack
+setblock ~58 ~0 ~94 minecraft:netherrack
+setblock ~74 ~0 ~94 minecraft:blackstone
+setblock ~52 ~0 ~94 minecraft:blackstone
+setblock ~59 ~0 ~94 minecraft:blackstone
+fill ~56 ~0 ~94 ~57 ~0 ~94 minecraft:blackstone
+fill ~40 ~0 ~94 ~51 ~0 ~95 minecraft:netherrack
+fill ~62 ~0 ~95 ~74 ~0 ~95 minecraft:netherrack
+setblock ~61 ~0 ~95 minecraft:blackstone
+fill ~54 ~0 ~95 ~60 ~0 ~95 minecraft:netherrack
+fill ~52 ~0 ~95 ~53 ~0 ~95 minecraft:blackstone
+fill ~75 ~0 ~94 ~79 ~0 ~96 minecraft:warped_nylium
+fill ~43 ~0 ~96 ~53 ~0 ~96 minecraft:netherrack
+setblock ~73 ~0 ~96 minecraft:blackstone
+fill ~55 ~0 ~96 ~65 ~0 ~96 minecraft:netherrack
+setblock ~42 ~0 ~96 minecraft:blackstone
+fill ~69 ~0 ~96 ~72 ~0 ~96 minecraft:netherrack
+setblock ~40 ~0 ~96 minecraft:blackstone
+fill ~66 ~0 ~96 ~68 ~0 ~96 minecraft:blackstone
+setblock ~54 ~0 ~96 minecraft:blackstone
+setblock ~41 ~0 ~96 minecraft:netherrack
+setblock ~74 ~0 ~96 minecraft:netherrack
+fill ~56 ~0 ~97 ~62 ~0 ~97 minecraft:netherrack
+setblock ~44 ~0 ~97 minecraft:blackstone
+fill ~46 ~0 ~97 ~47 ~0 ~97 minecraft:blackstone
+fill ~70 ~0 ~97 ~73 ~0 ~97 minecraft:netherrack
+fill ~48 ~0 ~97 ~54 ~0 ~97 minecraft:netherrack
+setblock ~45 ~0 ~97 minecraft:netherrack
+fill ~63 ~0 ~97 ~64 ~0 ~97 minecraft:blackstone
+setblock ~41 ~0 ~97 minecraft:blackstone
+setblock ~55 ~0 ~97 minecraft:blackstone
+fill ~65 ~0 ~97 ~68 ~0 ~97 minecraft:netherrack
+fill ~42 ~0 ~97 ~43 ~0 ~97 minecraft:netherrack
+fill ~74 ~0 ~97 ~79 ~0 ~97 minecraft:warped_nylium
+setblock ~69 ~0 ~97 minecraft:blackstone
+setblock ~40 ~0 ~97 minecraft:netherrack
+fill ~41 ~0 ~98 ~42 ~0 ~98 minecraft:netherrack
+fill ~44 ~0 ~98 ~49 ~0 ~98 minecraft:netherrack
+fill ~54 ~0 ~98 ~65 ~0 ~98 minecraft:netherrack
+fill ~75 ~0 ~98 ~79 ~0 ~98 minecraft:warped_nylium
+fill ~51 ~0 ~98 ~52 ~0 ~98 minecraft:netherrack
+fill ~67 ~0 ~98 ~74 ~0 ~98 minecraft:netherrack
+setblock ~53 ~0 ~98 minecraft:blackstone
+setblock ~43 ~0 ~98 minecraft:blackstone
+setblock ~50 ~0 ~98 minecraft:blackstone
+setblock ~66 ~0 ~98 minecraft:blackstone
+setblock ~55 ~0 ~99 minecraft:blackstone
+setblock ~72 ~0 ~99 minecraft:netherrack
+setblock ~71 ~0 ~99 minecraft:blackstone
+fill ~42 ~0 ~99 ~54 ~0 ~99 minecraft:netherrack
+fill ~56 ~0 ~99 ~70 ~0 ~99 minecraft:netherrack
+fill ~73 ~0 ~99 ~79 ~0 ~100 minecraft:warped_nylium
+fill ~68 ~0 ~100 ~72 ~0 ~100 minecraft:netherrack
+fill ~66 ~0 ~100 ~67 ~0 ~100 minecraft:blackstone
+setblock ~42 ~0 ~100 minecraft:soul_sand
+fill ~43 ~0 ~100 ~58 ~0 ~100 minecraft:netherrack
+setblock ~59 ~0 ~100 minecraft:blackstone
+setblock ~41 ~0 ~100 minecraft:soul_soil
+fill ~60 ~0 ~100 ~65 ~0 ~100 minecraft:netherrack
+fill ~73 ~0 ~101 ~75 ~0 ~101 minecraft:warped_nylium
+setblock ~76 ~0 ~101 minecraft:netherrack
+fill ~44 ~0 ~101 ~72 ~0 ~101 minecraft:netherrack
+fill ~77 ~0 ~101 ~79 ~0 ~101 minecraft:warped_nylium
+fill ~40 ~0 ~100 ~40 ~0 ~102 minecraft:soul_sand
+fill ~41 ~0 ~101 ~43 ~0 ~102 minecraft:soul_soil
+setblock ~70 ~0 ~102 minecraft:blackstone
+fill ~65 ~0 ~102 ~67 ~0 ~102 minecraft:netherrack
+fill ~60 ~0 ~102 ~63 ~0 ~102 minecraft:netherrack
+setblock ~69 ~0 ~102 minecraft:netherrack
+fill ~75 ~0 ~102 ~79 ~0 ~102 minecraft:warped_nylium
+setblock ~68 ~0 ~102 minecraft:blackstone
+fill ~71 ~0 ~102 ~72 ~0 ~102 minecraft:netherrack
+setblock ~73 ~0 ~102 minecraft:warped_nylium
+setblock ~59 ~0 ~102 minecraft:blackstone
+fill ~44 ~0 ~102 ~58 ~0 ~102 minecraft:netherrack
+setblock ~74 ~0 ~102 minecraft:netherrack
+fill ~64 ~0 ~102 ~64 ~0 ~103 minecraft:blackstone
+setblock ~63 ~0 ~103 minecraft:netherrack
+fill ~42 ~0 ~103 ~44 ~0 ~103 minecraft:soul_soil
+setblock ~79 ~0 ~103 minecraft:warped_nylium
+fill ~76 ~0 ~103 ~77 ~0 ~103 minecraft:warped_nylium
+fill ~45 ~0 ~103 ~61 ~0 ~103 minecraft:netherrack
+setblock ~41 ~0 ~103 minecraft:blackstone
+setblock ~40 ~0 ~103 minecraft:soul_soil
+fill ~74 ~0 ~103 ~75 ~0 ~103 minecraft:netherrack
+setblock ~62 ~0 ~103 minecraft:blackstone
+setblock ~78 ~0 ~103 minecraft:netherrack
+fill ~65 ~0 ~103 ~71 ~0 ~103 minecraft:netherrack
+fill ~72 ~0 ~103 ~73 ~0 ~104 minecraft:warped_nylium
+fill ~67 ~0 ~104 ~71 ~0 ~104 minecraft:netherrack
+fill ~75 ~0 ~104 ~79 ~0 ~104 minecraft:warped_nylium
+fill ~46 ~0 ~104 ~65 ~0 ~104 minecraft:netherrack
+setblock ~74 ~0 ~104 minecraft:netherrack
+setblock ~66 ~0 ~104 minecraft:blackstone
+fill ~47 ~0 ~105 ~62 ~0 ~105 minecraft:netherrack
+fill ~73 ~0 ~105 ~79 ~0 ~105 minecraft:warped_nylium
+setblock ~63 ~0 ~105 minecraft:blackstone
+fill ~64 ~0 ~105 ~72 ~0 ~105 minecraft:netherrack
+setblock ~60 ~0 ~106 minecraft:blackstone
+fill ~47 ~0 ~106 ~59 ~0 ~106 minecraft:netherrack
+fill ~61 ~0 ~106 ~71 ~0 ~106 minecraft:netherrack
+fill ~72 ~0 ~106 ~79 ~0 ~106 minecraft:warped_nylium
+fill ~66 ~0 ~107 ~70 ~0 ~107 minecraft:netherrack
+fill ~48 ~0 ~107 ~64 ~0 ~107 minecraft:netherrack
+setblock ~73 ~0 ~107 minecraft:netherrack
+fill ~71 ~0 ~107 ~72 ~0 ~107 minecraft:warped_nylium
+fill ~74 ~0 ~107 ~79 ~0 ~107 minecraft:warped_nylium
+setblock ~65 ~0 ~107 minecraft:blackstone
+fill ~75 ~0 ~108 ~76 ~0 ~108 minecraft:netherrack
+fill ~48 ~0 ~108 ~70 ~0 ~108 minecraft:netherrack
+fill ~71 ~0 ~108 ~74 ~0 ~108 minecraft:warped_nylium
+fill ~77 ~0 ~108 ~79 ~0 ~108 minecraft:warped_nylium
+setblock ~63 ~0 ~109 minecraft:blackstone
+setblock ~60 ~0 ~109 minecraft:blackstone
+fill ~64 ~0 ~109 ~70 ~0 ~109 minecraft:netherrack
+fill ~75 ~0 ~109 ~79 ~0 ~109 minecraft:warped_nylium
+fill ~71 ~0 ~109 ~73 ~0 ~109 minecraft:warped_nylium
+fill ~49 ~0 ~109 ~59 ~0 ~109 minecraft:netherrack
+fill ~61 ~0 ~109 ~62 ~0 ~109 minecraft:netherrack
+setblock ~74 ~0 ~109 minecraft:netherrack
+setblock ~73 ~0 ~110 minecraft:netherrack
+setblock ~70 ~0 ~110 minecraft:netherrack
+fill ~68 ~0 ~110 ~69 ~0 ~110 minecraft:blackstone
+fill ~71 ~0 ~110 ~72 ~0 ~110 minecraft:warped_nylium
+fill ~74 ~0 ~110 ~79 ~0 ~110 minecraft:warped_nylium
+fill ~49 ~0 ~110 ~67 ~0 ~110 minecraft:netherrack
+setblock ~60 ~0 ~111 minecraft:blackstone
+setblock ~68 ~0 ~111 minecraft:blackstone
+fill ~73 ~0 ~111 ~79 ~0 ~111 minecraft:warped_nylium
+setblock ~72 ~0 ~111 minecraft:netherrack
+fill ~61 ~0 ~111 ~67 ~0 ~111 minecraft:netherrack
+fill ~50 ~0 ~111 ~59 ~0 ~111 minecraft:netherrack
+fill ~69 ~0 ~111 ~70 ~0 ~111 minecraft:netherrack
+setblock ~71 ~0 ~111 minecraft:warped_nylium
+fill ~50 ~0 ~112 ~71 ~0 ~112 minecraft:netherrack
+setblock ~73 ~0 ~112 minecraft:netherrack
+setblock ~72 ~0 ~112 minecraft:warped_nylium
+fill ~74 ~0 ~112 ~79 ~0 ~112 minecraft:warped_nylium
+setblock ~74 ~0 ~113 minecraft:netherrack
+fill ~75 ~0 ~113 ~79 ~0 ~113 minecraft:warped_nylium
+fill ~51 ~0 ~113 ~68 ~0 ~113 minecraft:netherrack
+setblock ~70 ~0 ~113 minecraft:netherrack
+fill ~71 ~0 ~113 ~73 ~0 ~113 minecraft:warped_nylium
+setblock ~69 ~0 ~113 minecraft:blackstone
+fill ~51 ~0 ~114 ~70 ~0 ~114 minecraft:netherrack
+fill ~71 ~0 ~114 ~79 ~0 ~115 minecraft:warped_nylium
+fill ~52 ~0 ~115 ~70 ~0 ~116 minecraft:netherrack
+fill ~77 ~0 ~116 ~79 ~0 ~116 minecraft:netherrack
+fill ~71 ~0 ~116 ~76 ~0 ~116 minecraft:warped_nylium
+fill ~52 ~0 ~117 ~79 ~0 ~117 minecraft:netherrack
+setblock ~44 ~1 ~85 minecraft:coal_ore
+setblock ~78 ~1 ~90 minecraft:nether_sprouts
+setblock ~65 ~1 ~90 minecraft:chest[facing=north,type=single,waterlogged=false]
+fill ~76 ~1 ~96 ~76 ~6 ~96 minecraft:warped_stem
+setblock ~78 ~1 ~97 minecraft:warped_roots
+fill ~46 ~1 ~98 ~47 ~1 ~98 minecraft:netherrack
+setblock ~45 ~1 ~98 minecraft:blackstone
+fill ~79 ~1 ~97 ~79 ~1 ~99 minecraft:nether_sprouts
+setblock ~77 ~1 ~99 minecraft:nether_sprouts
+fill ~44 ~1 ~99 ~50 ~1 ~99 minecraft:netherrack
+fill ~48 ~1 ~100 ~52 ~1 ~100 minecraft:netherrack
+fill ~43 ~1 ~100 ~46 ~1 ~100 minecraft:netherrack
+setblock ~47 ~1 ~100 minecraft:blackstone
+setblock ~74 ~1 ~101 minecraft:nether_sprouts
+fill ~44 ~1 ~101 ~54 ~1 ~102 minecraft:netherrack
+fill ~42 ~1 ~101 ~43 ~1 ~102 minecraft:soul_soil
+setblock ~55 ~1 ~102 minecraft:blackstone
+fill ~41 ~1 ~102 ~41 ~1 ~103 minecraft:basalt
+fill ~45 ~1 ~103 ~50 ~1 ~103 minecraft:netherrack
+setblock ~43 ~1 ~103 minecraft:soul_sand
+setblock ~44 ~1 ~103 minecraft:bone_block
+setblock ~42 ~1 ~103 minecraft:netherrack
+setblock ~40 ~1 ~103 minecraft:blackstone
+fill ~52 ~1 ~103 ~55 ~1 ~103 minecraft:netherrack
+fill ~51 ~1 ~103 ~51 ~1 ~104 minecraft:blackstone
+fill ~42 ~1 ~104 ~44 ~1 ~104 minecraft:soul_soil
+setblock ~50 ~1 ~104 minecraft:netherrack
+setblock ~49 ~1 ~104 minecraft:blackstone
+setblock ~45 ~1 ~104 minecraft:bone_block
+setblock ~41 ~1 ~104 minecraft:blackstone
+setblock ~40 ~1 ~104 minecraft:soul_soil
+fill ~52 ~1 ~104 ~56 ~1 ~104 minecraft:netherrack
+setblock ~72 ~1 ~104 minecraft:nether_sprouts
+fill ~46 ~1 ~104 ~48 ~1 ~104 minecraft:netherrack
+fill ~47 ~1 ~105 ~57 ~1 ~105 minecraft:netherrack
+fill ~40 ~1 ~105 ~43 ~1 ~105 minecraft:soul_soil
+setblock ~44 ~1 ~105 minecraft:soul_sand
+fill ~45 ~1 ~105 ~46 ~1 ~105 minecraft:soul_soil
+setblock ~46 ~1 ~106 minecraft:soul_sand
+fill ~78 ~1 ~106 ~78 ~8 ~106 minecraft:warped_stem
+fill ~48 ~1 ~106 ~50 ~1 ~106 minecraft:netherrack
+fill ~40 ~1 ~106 ~45 ~1 ~106 minecraft:soul_soil
+setblock ~51 ~1 ~106 minecraft:blackstone
+setblock ~47 ~1 ~106 minecraft:blackstone
+fill ~52 ~1 ~106 ~57 ~1 ~106 minecraft:netherrack
+setblock ~42 ~1 ~107 minecraft:soul_sand
+fill ~43 ~1 ~107 ~47 ~1 ~107 minecraft:soul_soil
+fill ~40 ~1 ~107 ~41 ~1 ~107 minecraft:soul_soil
+setblock ~76 ~1 ~107 minecraft:warped_roots
+fill ~48 ~1 ~107 ~58 ~1 ~108 minecraft:netherrack
+fill ~40 ~1 ~108 ~47 ~1 ~108 minecraft:soul_soil
+setblock ~42 ~1 ~109 minecraft:bone_block
+fill ~43 ~1 ~109 ~48 ~1 ~109 minecraft:soul_soil
+fill ~49 ~1 ~109 ~54 ~1 ~109 minecraft:netherrack
+fill ~56 ~1 ~109 ~59 ~1 ~109 minecraft:netherrack
+fill ~55 ~1 ~109 ~55 ~1 ~110 minecraft:blackstone
+fill ~40 ~1 ~109 ~41 ~1 ~110 minecraft:soul_soil
+setblock ~56 ~1 ~110 minecraft:netherrack
+setblock ~42 ~1 ~110 minecraft:soul_sand
+fill ~51 ~1 ~110 ~54 ~1 ~110 minecraft:netherrack
+setblock ~45 ~1 ~110 minecraft:bone_block
+fill ~58 ~1 ~110 ~59 ~1 ~110 minecraft:netherrack
+setblock ~43 ~1 ~110 minecraft:soul_soil
+setblock ~49 ~1 ~110 minecraft:netherrack
+setblock ~44 ~1 ~110 minecraft:soul_sand
+fill ~46 ~1 ~110 ~48 ~1 ~110 minecraft:soul_soil
+setblock ~50 ~1 ~110 minecraft:blackstone
+setblock ~57 ~1 ~110 minecraft:blackstone
+fill ~50 ~1 ~111 ~55 ~1 ~111 minecraft:netherrack
+fill ~57 ~1 ~111 ~59 ~1 ~111 minecraft:netherrack
+setblock ~56 ~1 ~111 minecraft:blackstone
+setblock ~76 ~1 ~111 minecraft:nether_sprouts
+fill ~40 ~1 ~111 ~48 ~1 ~111 minecraft:soul_soil
+setblock ~49 ~1 ~111 minecraft:bone_block
+setblock ~47 ~1 ~112 minecraft:soul_soil
+setblock ~46 ~1 ~112 minecraft:soul_sand
+setblock ~45 ~1 ~112 minecraft:soul_soil
+setblock ~48 ~1 ~112 minecraft:soul_sand
+setblock ~49 ~1 ~112 minecraft:soul_soil
+setblock ~44 ~1 ~112 minecraft:bone_block
+fill ~55 ~1 ~112 ~60 ~1 ~112 minecraft:netherrack
+fill ~40 ~1 ~112 ~43 ~1 ~112 minecraft:soul_soil
+fill ~50 ~1 ~112 ~53 ~1 ~112 minecraft:netherrack
+setblock ~54 ~1 ~112 minecraft:blackstone
+setblock ~44 ~1 ~113 minecraft:soul_soil
+setblock ~40 ~1 ~113 minecraft:soul_sand
+fill ~46 ~1 ~113 ~50 ~1 ~113 minecraft:soul_soil
+fill ~51 ~1 ~113 ~60 ~1 ~113 minecraft:netherrack
+fill ~41 ~1 ~113 ~42 ~1 ~113 minecraft:soul_soil
+fill ~73 ~1 ~113 ~73 ~5 ~113 minecraft:warped_stem
+setblock ~45 ~1 ~113 minecraft:soul_sand
+fill ~43 ~1 ~113 ~43 ~1 ~114 minecraft:bone_block
+fill ~51 ~1 ~114 ~61 ~1 ~114 minecraft:netherrack
+fill ~44 ~1 ~114 ~46 ~1 ~114 minecraft:soul_soil
+setblock ~75 ~1 ~114 minecraft:nether_sprouts
+setblock ~74 ~1 ~114 minecraft:warped_roots
+fill ~49 ~1 ~114 ~50 ~1 ~114 minecraft:soul_soil
+fill ~40 ~1 ~114 ~42 ~1 ~114 minecraft:soul_soil
+setblock ~47 ~1 ~114 minecraft:soul_sand
+setblock ~48 ~1 ~114 minecraft:bone_block
+setblock ~73 ~1 ~115 minecraft:warped_roots
+setblock ~62 ~1 ~115 minecraft:netherrack
+fill ~41 ~1 ~115 ~42 ~1 ~115 minecraft:soul_sand
+setblock ~61 ~1 ~115 minecraft:blackstone
+setblock ~51 ~1 ~115 minecraft:soul_soil
+setblock ~50 ~1 ~115 minecraft:soul_sand
+setblock ~40 ~1 ~115 minecraft:soul_soil
+fill ~43 ~1 ~115 ~49 ~1 ~115 minecraft:soul_soil
+fill ~54 ~1 ~115 ~60 ~1 ~115 minecraft:netherrack
+setblock ~53 ~1 ~115 minecraft:blackstone
+setblock ~52 ~1 ~115 minecraft:netherrack
+fill ~44 ~1 ~116 ~45 ~1 ~116 minecraft:bone_block
+setblock ~49 ~1 ~116 minecraft:soul_sand
+fill ~46 ~1 ~116 ~47 ~1 ~116 minecraft:soul_soil
+fill ~52 ~1 ~116 ~63 ~1 ~116 minecraft:netherrack
+fill ~50 ~1 ~116 ~51 ~1 ~116 minecraft:soul_soil
+fill ~40 ~1 ~116 ~43 ~1 ~116 minecraft:soul_soil
+fill ~77 ~1 ~116 ~79 ~1 ~116 minecraft:warped_nylium
+setblock ~48 ~1 ~116 minecraft:bone_block
+setblock ~70 ~1 ~117 minecraft:blackstone
+setblock ~79 ~1 ~117 minecraft:netherrack
+fill ~56 ~1 ~117 ~69 ~1 ~117 minecraft:netherrack
+fill ~72 ~1 ~117 ~78 ~1 ~117 minecraft:warped_nylium
+setblock ~51 ~1 ~117 minecraft:soul_sand
+fill ~48 ~1 ~117 ~50 ~1 ~117 minecraft:soul_soil
+fill ~40 ~1 ~117 ~45 ~1 ~117 minecraft:soul_soil
+fill ~52 ~1 ~117 ~54 ~1 ~117 minecraft:netherrack
+setblock ~47 ~1 ~117 minecraft:soul_sand
+setblock ~71 ~1 ~117 minecraft:netherrack
+fill ~55 ~1 ~117 ~55 ~1 ~118 minecraft:blackstone
+fill ~46 ~1 ~117 ~46 ~1 ~118 minecraft:bone_block
+fill ~53 ~1 ~118 ~54 ~1 ~118 minecraft:netherrack
+fill ~47 ~1 ~118 ~48 ~1 ~118 minecraft:soul_soil
+setblock ~67 ~1 ~118 minecraft:blackstone
+fill ~42 ~1 ~118 ~45 ~1 ~118 minecraft:soul_soil
+fill ~40 ~1 ~118 ~41 ~1 ~118 minecraft:bone_block
+setblock ~49 ~1 ~118 minecraft:soul_sand
+setblock ~76 ~1 ~118 minecraft:netherrack
+fill ~68 ~1 ~118 ~70 ~1 ~118 minecraft:netherrack
+fill ~71 ~1 ~118 ~75 ~1 ~118 minecraft:warped_nylium
+fill ~77 ~1 ~118 ~79 ~1 ~118 minecraft:warped_nylium
+fill ~50 ~1 ~118 ~52 ~1 ~118 minecraft:soul_soil
+fill ~56 ~1 ~118 ~66 ~1 ~118 minecraft:netherrack
+setblock ~60 ~1 ~119 minecraft:blackstone
+setblock ~72 ~1 ~119 minecraft:netherrack
+setblock ~44 ~1 ~119 minecraft:bone_block
+fill ~78 ~1 ~119 ~79 ~1 ~119 minecraft:warped_nylium
+setblock ~48 ~1 ~119 minecraft:blackstone
+fill ~55 ~1 ~119 ~59 ~1 ~119 minecraft:netherrack
+setblock ~52 ~1 ~119 minecraft:soul_soil
+fill ~61 ~1 ~119 ~62 ~1 ~119 minecraft:netherrack
+fill ~63 ~1 ~119 ~64 ~1 ~119 minecraft:blackstone
+fill ~41 ~1 ~119 ~43 ~1 ~119 minecraft:soul_soil
+fill ~45 ~1 ~119 ~47 ~1 ~119 minecraft:soul_soil
+fill ~65 ~1 ~119 ~70 ~1 ~119 minecraft:netherrack
+fill ~76 ~1 ~119 ~77 ~1 ~119 minecraft:netherrack
+fill ~49 ~1 ~119 ~50 ~1 ~119 minecraft:soul_soil
+setblock ~54 ~1 ~119 minecraft:blackstone
+setblock ~71 ~1 ~119 minecraft:warped_nylium
+fill ~73 ~1 ~119 ~75 ~1 ~119 minecraft:warped_nylium
+setblock ~51 ~1 ~119 minecraft:soul_sand
+setblock ~53 ~1 ~119 minecraft:netherrack
+setblock ~77 ~2 ~116 minecraft:nether_sprouts
+setblock ~70 ~2 ~117 minecraft:coal_ore
+fill ~75 ~2 ~118 ~75 ~8 ~118 minecraft:warped_stem
+setblock ~74 ~2 ~119 minecraft:warped_roots
+fill ~75 ~3 ~94 ~76 ~3 ~94 minecraft:warped_wart_block
+fill ~71 ~3 ~111 ~71 ~4 ~111 minecraft:warped_wart_block
+fill ~75 ~4 ~94 ~77 ~6 ~94 minecraft:warped_wart_block
+fill ~78 ~4 ~96 ~78 ~5 ~96 minecraft:warped_wart_block
+fill ~74 ~4 ~98 ~74 ~5 ~98 minecraft:warped_wart_block
+setblock ~72 ~4 ~113 minecraft:shroomlight
+setblock ~77 ~5 ~96 minecraft:shroomlight
+fill ~77 ~5 ~104 ~77 ~7 ~104 minecraft:warped_wart_block
+fill ~77 ~5 ~108 ~78 ~7 ~108 minecraft:warped_wart_block
+fill ~72 ~5 ~111 ~74 ~5 ~111 minecraft:warped_wart_block
+fill ~71 ~5 ~112 ~75 ~5 ~112 minecraft:warped_wart_block
+fill ~71 ~5 ~113 ~72 ~5 ~113 minecraft:warped_wart_block
+fill ~74 ~5 ~113 ~75 ~5 ~113 minecraft:warped_wart_block
+fill ~71 ~5 ~114 ~75 ~5 ~114 minecraft:warped_wart_block
+fill ~72 ~5 ~115 ~74 ~5 ~115 minecraft:warped_wart_block
+fill ~77 ~5 ~118 ~77 ~7 ~118 minecraft:warped_wart_block
+fill ~73 ~5 ~119 ~73 ~7 ~119 minecraft:warped_wart_block
+fill ~74 ~6 ~95 ~78 ~6 ~95 minecraft:warped_wart_block
+fill ~77 ~6 ~96 ~78 ~6 ~96 minecraft:warped_wart_block
+fill ~74 ~6 ~96 ~75 ~6 ~96 minecraft:warped_wart_block
+fill ~74 ~6 ~97 ~78 ~6 ~97 minecraft:warped_wart_block
+fill ~75 ~6 ~98 ~77 ~6 ~98 minecraft:warped_wart_block
+fill ~79 ~6 ~104 ~79 ~7 ~104 minecraft:warped_wart_block
+fill ~72 ~6 ~112 ~74 ~6 ~114 minecraft:warped_wart_block
+fill ~73 ~6 ~117 ~73 ~7 ~117 minecraft:warped_wart_block
+fill ~75 ~7 ~95 ~77 ~7 ~97 minecraft:warped_wart_block
+setblock ~76 ~7 ~105 minecraft:warped_wart_block
+setblock ~77 ~7 ~106 minecraft:shroomlight
+setblock ~76 ~7 ~107 minecraft:warped_wart_block
+fill ~73 ~7 ~116 ~74 ~7 ~116 minecraft:warped_wart_block
+setblock ~77 ~7 ~116 minecraft:warped_wart_block
+setblock ~76 ~7 ~118 minecraft:shroomlight
+fill ~77 ~8 ~104 ~79 ~8 ~104 minecraft:warped_wart_block
+fill ~76 ~8 ~105 ~79 ~8 ~105 minecraft:warped_wart_block
+fill ~76 ~8 ~106 ~77 ~8 ~106 minecraft:warped_wart_block
+setblock ~79 ~8 ~106 minecraft:warped_wart_block
+fill ~76 ~8 ~107 ~79 ~8 ~107 minecraft:warped_wart_block
+fill ~77 ~8 ~108 ~79 ~8 ~108 minecraft:warped_wart_block
+fill ~74 ~8 ~116 ~76 ~8 ~116 minecraft:warped_wart_block
+fill ~73 ~8 ~117 ~77 ~8 ~117 minecraft:warped_wart_block
+fill ~76 ~8 ~118 ~77 ~8 ~118 minecraft:warped_wart_block
+fill ~73 ~8 ~118 ~74 ~8 ~118 minecraft:warped_wart_block
+fill ~73 ~8 ~119 ~77 ~8 ~119 minecraft:warped_wart_block
+fill ~77 ~9 ~105 ~79 ~9 ~107 minecraft:warped_wart_block
+fill ~74 ~9 ~117 ~76 ~9 ~119 minecraft:warped_wart_block
+setblock ~77 ~11 ~92 minecraft:warped_wart_block
+fill ~78 ~11 ~93 ~78 ~13 ~93 minecraft:warped_wart_block
+fill ~78 ~11 ~97 ~78 ~13 ~98 minecraft:warped_wart_block
+setblock ~79 ~12 ~90 minecraft:warped_wart_block
+fill ~77 ~12 ~92 ~78 ~13 ~92 minecraft:warped_wart_block
+fill ~77 ~12 ~94 ~77 ~13 ~94 minecraft:warped_wart_block
+fill ~79 ~13 ~90 ~79 ~13 ~91 minecraft:warped_wart_block
+setblock ~79 ~14 ~91 minecraft:warped_wart_block
+fill ~78 ~14 ~92 ~79 ~14 ~93 minecraft:warped_wart_block
+fill ~77 ~14 ~94 ~79 ~14 ~95 minecraft:warped_wart_block
+fill ~78 ~14 ~96 ~79 ~14 ~97 minecraft:warped_wart_block
+setblock ~79 ~14 ~98 minecraft:warped_wart_block
+fill ~79 ~15 ~92 ~79 ~15 ~93 minecraft:warped_wart_block
+fill ~78 ~15 ~94 ~79 ~15 ~95 minecraft:warped_wart_block
+fill ~79 ~15 ~96 ~79 ~15 ~97 minecraft:warped_wart_block
+fill ~79 ~16 ~94 ~79 ~16 ~95 minecraft:warped_wart_block

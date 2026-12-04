@@ -1,14 +1,14 @@
 scoreboard players add #delete_wait oa.map2 1
 scoreboard players set #ready oa.map2 1
-execute unless loaded ~-24 ~0 ~-120 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-24 ~0 ~-104 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-24 ~0 ~-89 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-8 ~0 ~-120 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-8 ~0 ~-104 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~-8 ~0 ~-89 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~7 ~0 ~-120 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~7 ~0 ~-104 run scoreboard players set #ready oa.map2 0
-execute unless loaded ~7 ~0 ~-89 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~-160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~-144 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-40 ~0 ~-128 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~-160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~-144 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-32 ~0 ~-128 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~-160 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~-144 run scoreboard players set #ready oa.map2 0
+execute unless loaded ~-16 ~0 ~-128 run scoreboard players set #ready oa.map2 0
 execute if score #ready oa.map2 matches 0 if score #delete_wait oa.map2 matches 300.. run return run function oa:map/internal/delete/failed
 execute if score #ready oa.map2 matches 0 run return run schedule function oa:map/internal/delete/wait 2t replace
 function oa:map/internal/delete/apply/14

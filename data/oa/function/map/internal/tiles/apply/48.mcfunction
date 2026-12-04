@@ -1,8 +1,8 @@
-execute if score #mode oa.map2 matches 2 run return run function oa:map/internal/tiles/water_apply/48
+# 生成: scripts/build_map_br.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:map/internal/tiles/place/48
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~104 ~-20 ~-24 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=20,dz=31]
-execute positioned ~104 ~-20 ~-24 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=20,dz=31]
+execute positioned ~120 ~-24 ~-40 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=72,dz=39]
+execute positioned ~120 ~-24 ~-40 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=72,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0

@@ -47,7 +47,8 @@ SRC = f"{ROOT}/data/oa/function/map/internal/tiles"
 SEED = int(sys.argv[sys.argv.index('--seed')+1]) if '--seed' in sys.argv else {'sky':20261123,'end':20261124}[KEY]
 rng = np.random.default_rng(SEED)
 DR = np.random.default_rng(SEED + 77)   # 飾りの色などの抽選
-N = 305; OFF = 152; Y0 = -40; NY = 81; TOP = 40
+import mapkit as _mk
+N = _mk.N; OFF = _mk.OFF; Y0 = -40; NY = 81; TOP = 40   # 1.9.305：400×400
 NSLOT = 8; NVAR = 3   # 1.9.232: エンドは外周の島の中身を固定（ユーザーの指示）
 
 # ======================================================================== 材料（テーマ）
@@ -418,19 +419,19 @@ def ore_rocks(cx, cz, r, n, seed):
 
 # ======================================================================== 配置の計画（島の位置・橋の付け根・転移装置を先に決め、そこを平らにする）
 CR = 46   # 中央の島の半径
-SLOT_R = 98 if KEY == 'sky' else 80   # 1.9.232: エンドは島どうしの間隔を狭める
-CORN = 126 if KEY == 'sky' else 104
+SLOT_R = 98 if KEY == 'sky' else 116   # 1.9.232: エンドは島どうしの間隔を狭める
+CORN = 126 if KEY == 'sky' else 150   # 1.9.305：400×400 で 80/104 → 116/150
 slots = []
 for k in range(NSLOT):
     a = math.radians(k * 45 + 10 * (rng.random() - 0.5))
     rad = SLOT_R + (rng.random() - 0.5) * 10
     cx, cz = round(math.cos(a) * rad), round(math.sin(a) * rad)
-    r = 19 + int(rng.random() * 4)
+    r = (19 if KEY == 'sky' else 22) + int(rng.random() * 4)
     slots.append((cx, cz, r, 18 + int(rng.random() * 6)))
 corners = []
 for k in range(4):
     a = math.radians(45 + 90 * k); cx, cz = (CORN if math.cos(a) > 0 else -CORN), (CORN if math.sin(a) > 0 else -CORN)
-    corners.append((cx, cz, 13))
+    corners.append((cx, cz, 13 if KEY == 'sky' else 16))
 PLAN = []   # (ax, az, bx, bz, kind)
 kinds = ['stone', 'wood', 'rope', 'broken']
 for k, (cx, cz, r, _) in enumerate(slots):
@@ -443,7 +444,8 @@ for k, (cx, cz, r) in enumerate(corners):
     near = sorted(slots, key=lambda s: math.hypot(s[0] - cx, s[1] - cz))[:2]
     for j, (sx, sz, sr, _) in enumerate(near):
         e1 = edge_point(cx, cz, r, sx, sz); e2 = edge_point(sx, sz, sr, cx, cz)
-        if math.hypot(e1[0] - e2[0], e1[1] - e2[1]) < 70: PLAN.append((e1[0], e1[1], e2[0], e2[1], 'rope' if j else 'wood'))
+        # 1.9.305：いちばん近い島へは必ず橋を架ける（角の島に取り残されない）
+        if j == 0 or math.hypot(e1[0] - e2[0], e1[1] - e2[1]) < 70: PLAN.append((e1[0], e1[1], e2[0], e2[1], 'rope' if j else 'wood'))
 ENDS = [(p[0], p[1]) for p in PLAN] + [(p[2], p[3]) for p in PLAN]
 # 転移装置：島の中心から、中央への向きを 55度回した方向の縁の近く
 TPP = []
@@ -595,7 +597,7 @@ for k, (cx, cz, r) in enumerate(corners):
     island(cx, cz, r, 14, amp=5, flats=flats_for(cx, cz, r, 8))
 # 浮遊する小さな岩（飾り。島と島の間）
 for k in range(26):
-    a = rng.random() * 2 * math.pi; d = 55 + rng.random() * 90
+    a = rng.random() * 2 * math.pi; d = 55 + rng.random() * (90 if KEY == 'sky' else 130)
     x, z = round(math.cos(a) * d), round(math.sin(a) * d)
     if any(math.hypot(x - cx, z - cz) < r * 1.3 + 6 for cx, cz, r in ISLANDS): continue
     y = int(rng.integers(-18, 12)); s = 1 + int(rng.random() * 3)
@@ -608,9 +610,9 @@ for k in range(26):
 if KEY == 'end':
     ir = np.random.default_rng(SEED + 9)
     for k in range(40):
-        a = ir.random() * 2 * math.pi; d = 70 + ir.random() * 80
+        a = ir.random() * 2 * math.pi; d = 70 + ir.random() * 115
         x, z = round(math.cos(a) * d), round(math.sin(a) * d)
-        if abs(x) > 148 or abs(z) > 148 or any(math.hypot(x - cx, z - cz) < r * 1.3 + 7 for cx, cz, r in ISLANDS): continue
+        if abs(x) > 190 or abs(z) > 190 or any(math.hypot(x - cx, z - cz) < r * 1.3 + 7 for cx, cz, r in ISLANDS): continue
         if any(math.hypot(x - (ax + bx) / 2, z - (az + bz) / 2) < 8 for ax, az, bx, bz, _ in PLAN): continue
         y = int(ir.integers(-16, 8)); s_ = 2 + int(ir.random() * 4)
         for dx in range(-s_, s_ + 1):

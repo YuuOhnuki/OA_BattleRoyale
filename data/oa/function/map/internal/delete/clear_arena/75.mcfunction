@@ -1,15 +1,18 @@
-# BR専用5次元の生成範囲Y=0..160。各fillは32768ブロック以下。
-fill ~8 0 ~72 ~39 31 ~103 minecraft:air
-fill ~8 32 ~72 ~39 63 ~103 minecraft:air
-fill ~8 64 ~72 ~39 95 ~103 minecraft:air
-fill ~8 96 ~72 ~39 127 ~103 minecraft:air
-fill ~8 128 ~72 ~39 159 ~103 minecraft:air
-fill ~8 160 ~72 ~39 160 ~103 minecraft:air
-execute positioned ~8 0 ~72 run kill @e[tag=br.chest,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=br.ore,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=br.matchloot,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=br.supply_wait,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=br.supply_crate,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=oa.gim,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=oa.mdeco,dx=31,dy=160,dz=31]
-execute positioned ~8 0 ~72 run kill @e[tag=oa.isle,dx=31,dy=160,dz=31]
+# 生成: scripts/mapkit.py（直接編集しない）。BR専用ディメンションの生成範囲 Y=0..160。各 fill は32768ブロック以下。
+fill ~0 0 ~80 ~39 19 ~119 minecraft:air
+fill ~0 20 ~80 ~39 39 ~119 minecraft:air
+fill ~0 40 ~80 ~39 59 ~119 minecraft:air
+fill ~0 60 ~80 ~39 79 ~119 minecraft:air
+fill ~0 80 ~80 ~39 99 ~119 minecraft:air
+fill ~0 100 ~80 ~39 119 ~119 minecraft:air
+fill ~0 120 ~80 ~39 139 ~119 minecraft:air
+fill ~0 140 ~80 ~39 159 ~119 minecraft:air
+fill ~0 160 ~80 ~39 160 ~119 minecraft:air
+execute positioned ~0 0 ~80 run kill @e[tag=br.chest,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=br.ore,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=br.matchloot,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=br.supply_wait,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=br.supply_crate,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=oa.gim,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=oa.mdeco,dx=39,dy=160,dz=39]
+execute positioned ~0 0 ~80 run kill @e[tag=oa.isle,dx=39,dy=160,dz=39]

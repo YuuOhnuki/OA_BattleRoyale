@@ -1,15 +1,18 @@
-# BR専用5次元の生成範囲Y=0..160。各fillは32768ブロック以下。
-fill ~-56 0 ~40 ~-25 31 ~71 minecraft:air
-fill ~-56 32 ~40 ~-25 63 ~71 minecraft:air
-fill ~-56 64 ~40 ~-25 95 ~71 minecraft:air
-fill ~-56 96 ~40 ~-25 127 ~71 minecraft:air
-fill ~-56 128 ~40 ~-25 159 ~71 minecraft:air
-fill ~-56 160 ~40 ~-25 160 ~71 minecraft:air
-execute positioned ~-56 0 ~40 run kill @e[tag=br.chest,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=br.ore,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=br.matchloot,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=br.supply_wait,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=br.supply_crate,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=oa.gim,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=oa.mdeco,dx=31,dy=160,dz=31]
-execute positioned ~-56 0 ~40 run kill @e[tag=oa.isle,dx=31,dy=160,dz=31]
+# 生成: scripts/mapkit.py（直接編集しない）。BR専用ディメンションの生成範囲 Y=0..160。各 fill は32768ブロック以下。
+fill ~-80 0 ~40 ~-41 19 ~79 minecraft:air
+fill ~-80 20 ~40 ~-41 39 ~79 minecraft:air
+fill ~-80 40 ~40 ~-41 59 ~79 minecraft:air
+fill ~-80 60 ~40 ~-41 79 ~79 minecraft:air
+fill ~-80 80 ~40 ~-41 99 ~79 minecraft:air
+fill ~-80 100 ~40 ~-41 119 ~79 minecraft:air
+fill ~-80 120 ~40 ~-41 139 ~79 minecraft:air
+fill ~-80 140 ~40 ~-41 159 ~79 minecraft:air
+fill ~-80 160 ~40 ~-41 160 ~79 minecraft:air
+execute positioned ~-80 0 ~40 run kill @e[tag=br.chest,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=br.ore,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=br.matchloot,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=br.supply_wait,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=br.supply_crate,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=oa.gim,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=oa.mdeco,dx=39,dy=160,dz=39]
+execute positioned ~-80 0 ~40 run kill @e[tag=oa.isle,dx=39,dy=160,dz=39]

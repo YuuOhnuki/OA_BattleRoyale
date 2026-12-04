@@ -1,15 +1,20 @@
-execute if score #mode oa.map2 matches 2 run return run function oa:map/internal/tiles/water_apply/90
+# 生成: scripts/build_map_br.py（直接編集しない）
 execute if score #mode oa.map2 matches 0 run function oa:map/internal/tiles/place/90
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~-152 ~-20 ~136 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=20,dz=16]
-execute positioned ~-152 ~-20 ~136 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=20,dz=16]
+execute positioned ~-200 ~-24 ~160 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=72,dz=40]
+execute positioned ~-200 ~-24 ~160 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=72,dz=40]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
-scoreboard players set #expectedo oa.map2 0
+scoreboard players set #expectedo oa.map2 5
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
+execute positioned ~-186 ~14 ~193 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~-188 ~7 ~185 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~-190 ~17 ~195 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~-177 ~17 ~195 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
+execute positioned ~-189 ~10 ~173 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
 execute unless score #localc oa.map2 matches 0 run return run function oa:map/internal/job/failed
-execute unless score #localo oa.map2 matches 0 run return run function oa:map/internal/job/failed
+execute unless score #localo oa.map2 matches 5 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2
 scoreboard players operation #ores oa.map2 += #localo oa.map2
 function oa:map/internal/tiles/release/90

@@ -42,7 +42,8 @@ def write_structure(path,data):
 
 DATA_VERSION = 3953   # 1.21 の番号（26.3 の 5023 を書くと、テンプレートが何も置かれなかった。テスト用サーバーで確認）。ゲームが新しい版へ直して読む
 rng = np.random.default_rng(SEED)
-N = 305; OFF = 152; Y0 = -40; NY = 81; TOP = 40
+import mapkit as _mk
+N = _mk.N; OFF = _mk.OFF; Y0 = -40; NY = 81; TOP = 40   # 1.9.305：400×400
 HEAD = "# 生成: scripts/build_map_sky.py（直接編集しない）"
 
 # ======================================================================== 格子
@@ -347,7 +348,7 @@ def fill_chests(rr, cx, cz, rmin, rmax, want):
 CR = 64
 SITES = []
 for k in range(10):
-    a = math.radians(k * 36 + 9); rad = 110 + (k % 2) * 12
+    a = math.radians(k * 36 + 9); rad = 150 + (k % 2) * 16   # 1.9.305：400×400 にあわせて 110/122 → 150/166（プラグインの MapDisasters.bridgePoints と同じ）
     SITES.append((round(math.cos(a) * rad), round(math.sin(a) * rad)))
 BRIDGE_END_IN = 24   # 1.9.283：島の中心から24（ドームの入口の内側・回廊の床の上。半径28.4まで床があるので必ずつながる）。以前の8は島の奥まで入り込んでいた
 def bridge_points(s):
@@ -581,11 +582,11 @@ for k in range(8):
 add_spawns(rr0, 0, 0, 40, CR - 6, 10)
 # 1.9.250：救済用の足場と上昇気流は廃止（ユーザーの指示。1.9.238 までは各32か所、y=54）。
 # 空の飾り
-for j, (bx_, by_, bz_) in enumerate(((-40, 32, 46), (44, 34, -40), (10, 38, 50), (-80, 28, -60), (84, 30, 66), (-140, 30, 20), (140, 28, -30), (30, 34, -140), (-30, 30, 140))):
+for j, (bx_, by_, bz_) in enumerate(((-40, 32, 46), (44, 34, -40), (10, 38, 50), (-100, 28, -80), (110, 30, 86), (-185, 30, 20), (185, 28, -30), (30, 34, -185), (-30, 30, 185))):
     cs = [('minecraft:red_wool', 'minecraft:white_wool'), ('minecraft:blue_wool', 'minecraft:yellow_wool'), ('minecraft:orange_wool', 'minecraft:white_wool'),
           ('minecraft:light_blue_wool', 'minecraft:white_wool')][j % 4]
     balloon(bx_, by_, bz_, cs[0], cs[1], yaw=j * 20.0)
-airship(-60, 24, 84, 30.0); airship(84, 22, -70, 210.0, ('minecraft:white_wool', 'minecraft:blue_wool')); airship(-120, 18, -110, 100.0)
+airship(-80, 24, 110, 30.0); airship(110, 22, -92, 210.0, ('minecraft:white_wool', 'minecraft:blue_wool')); airship(-150, 18, -140, 100.0)
 drop_overwritten()
 print('center: chests', len(base.chests), 'rich', len(base.riches), 'ores', len(base.ores), 'spawns', len(base.spawns), 'decos', len(base.decos))
 assert len(base.spawns) >= 12

@@ -3,277 +3,253 @@
     {
       "slot": 0,
       "variant": 0,
-      "kind": "pearl_ruins",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1269,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 0,
-      "variant": 1,
-      "kind": "city",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1220,
-      "ladder_columns": 1,
-      "geometry_repairs": 0,
-      "relocated_chests": [
-        {
-          "from": [
-            82,
-            5,
-            5
-          ],
-          "to": [
-            81,
-            1,
-            4
-          ]
-        }
-      ],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 0,
-      "variant": 2,
-      "kind": "rift",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1268,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 1,
-      "variant": 0,
-      "kind": "obsidian",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1791,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 1,
-      "variant": 1,
-      "kind": "dome",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1822,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 1,
-      "variant": 2,
-      "kind": "spire",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1925,
-      "ladder_columns": 1,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 2,
-      "variant": 0,
-      "kind": "ruins",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1688,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 2,
-      "variant": 1,
-      "kind": "hollow",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1761,
-      "ladder_columns": 1,
-      "geometry_repairs": 1,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 2,
-      "variant": 2,
-      "kind": "pearl_ruins",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1708,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 3,
-      "variant": 0,
-      "kind": "sanctuary",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1470,
-      "ladder_columns": 0,
-      "geometry_repairs": 2,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 3,
-      "variant": 1,
       "kind": "chorus",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1435,
+      "walkable_reached": 1603,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
       "unreachable_chests": []
     },
     {
-      "slot": 3,
-      "variant": 2,
-      "kind": "obsidian",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1443,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 4,
-      "variant": 0,
-      "kind": "pagoda",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1509,
-      "ladder_columns": 4,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 4,
+      "slot": 0,
       "variant": 1,
-      "kind": "tower",
+      "kind": "pearl_ruins",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1357,
-      "ladder_columns": 1,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 4,
-      "variant": 2,
-      "kind": "ruins",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1318,
+      "walkable_reached": 1662,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
       "unreachable_chests": []
     },
     {
-      "slot": 5,
-      "variant": 0,
-      "kind": "archive",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1750,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 5,
-      "variant": 1,
-      "kind": "crystal",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1916,
-      "ladder_columns": 1,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 5,
-      "variant": 2,
-      "kind": "sanctuary",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1739,
-      "ladder_columns": 0,
-      "geometry_repairs": 2,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 6,
-      "variant": 0,
-      "kind": "wilds",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1595,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 6,
-      "variant": 1,
-      "kind": "crystal_garden",
-      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1608,
-      "ladder_columns": 0,
-      "geometry_repairs": 0,
-      "relocated_chests": [],
-      "unreachable_chests": []
-    },
-    {
-      "slot": 6,
+      "slot": 0,
       "variant": 2,
       "kind": "pagoda",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1645,
+      "walkable_reached": 1838,
       "ladder_columns": 5,
       "geometry_repairs": 0,
       "relocated_chests": [],
       "unreachable_chests": []
     },
     {
-      "slot": 7,
+      "slot": 1,
       "variant": 0,
+      "kind": "hollow",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2047,
+      "ladder_columns": 1,
+      "geometry_repairs": 1,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 1,
+      "variant": 1,
+      "kind": "archive",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 1978,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 1,
+      "variant": 2,
+      "kind": "crystal",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2146,
+      "ladder_columns": 1,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 2,
+      "variant": 0,
+      "kind": "obsidian",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2191,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 2,
+      "variant": 1,
+      "kind": "rift",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2242,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 2,
+      "variant": 2,
+      "kind": "chorus",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2183,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 3,
+      "variant": 0,
+      "kind": "wilds",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 1977,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 3,
+      "variant": 1,
       "kind": "city",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1647,
+      "walkable_reached": 1946,
       "ladder_columns": 1,
       "geometry_repairs": 0,
       "relocated_chests": [
         {
           "from": [
-            55,
+            -79,
             5,
-            -54
+            89
           ],
           "to": [
-            54,
+            -80,
             1,
-            -55
+            88
           ]
         }
       ],
       "unreachable_chests": []
     },
     {
-      "slot": 7,
-      "variant": 1,
-      "kind": "rift",
+      "slot": 3,
+      "variant": 2,
+      "kind": "hollow",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1697,
+      "walkable_reached": 2034,
+      "ladder_columns": 1,
+      "geometry_repairs": 1,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 4,
+      "variant": 0,
+      "kind": "sanctuary",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 1742,
+      "ladder_columns": 0,
+      "geometry_repairs": 2,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 4,
+      "variant": 1,
+      "kind": "dome",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 1749,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 4,
+      "variant": 2,
+      "kind": "obsidian",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 1718,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 5,
+      "variant": 0,
+      "kind": "tower",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2251,
+      "ladder_columns": 1,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 5,
+      "variant": 1,
+      "kind": "crystal_garden",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2189,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 5,
+      "variant": 2,
+      "kind": "wilds",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2224,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 6,
+      "variant": 0,
+      "kind": "ruins",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2066,
+      "ladder_columns": 0,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 6,
+      "variant": 1,
+      "kind": "spire",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2190,
+      "ladder_columns": 1,
+      "geometry_repairs": 0,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 6,
+      "variant": 2,
+      "kind": "sanctuary",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2078,
+      "ladder_columns": 0,
+      "geometry_repairs": 2,
+      "relocated_chests": [],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 7,
+      "variant": 0,
+      "kind": "pearl_ruins",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2042,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],
@@ -281,11 +257,35 @@
     },
     {
       "slot": 7,
-      "variant": 2,
-      "kind": "archive",
+      "variant": 1,
+      "kind": "pagoda",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 1682,
-      "ladder_columns": 0,
+      "walkable_reached": 2198,
+      "ladder_columns": 3,
+      "geometry_repairs": 0,
+      "relocated_chests": [
+        {
+          "from": [
+            99,
+            9,
+            -75
+          ],
+          "to": [
+            100,
+            8,
+            -72
+          ]
+        }
+      ],
+      "unreachable_chests": []
+    },
+    {
+      "slot": 7,
+      "variant": 2,
+      "kind": "tower",
+      "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
+      "walkable_reached": 2070,
+      "ladder_columns": 1,
       "geometry_repairs": 0,
       "relocated_chests": [],
       "unreachable_chests": []
@@ -293,7 +293,7 @@
     {
       "kind": "center",
       "method": "3D BFS, full-cube approximation; spawn/ring entry roots; recheck after repairs",
-      "walkable_reached": 21191,
+      "walkable_reached": 28640,
       "ladder_columns": 0,
       "geometry_repairs": 0,
       "relocated_chests": [],

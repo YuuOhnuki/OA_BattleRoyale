@@ -1,10 +1,10 @@
 execute if score #mode oa.map2 matches 0 run function oa:maps/sky/tiles/place/7
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~72 ~-40 ~-152 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=80,dz=31]
-execute positioned ~72 ~-40 ~-152 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=80,dz=31]
-execute positioned ~72 ~-40 ~-152 run kill @e[type=minecraft:marker,tag=oa.gim,dx=31,dy=80,dz=31]
-execute positioned ~72 ~-40 ~-152 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=31,dy=80,dz=31]
-execute if score #mode oa.map2 matches 0 positioned ~72 ~-40 ~-152 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=31,dy=80,dz=31]
+execute positioned ~80 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=80,dz=39]
+execute positioned ~80 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=80,dz=39]
+execute positioned ~80 ~-40 ~-200 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
+execute positioned ~80 ~-40 ~-200 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
+execute if score #mode oa.map2 matches 0 positioned ~80 ~-40 ~-200 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=39,dy=80,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0

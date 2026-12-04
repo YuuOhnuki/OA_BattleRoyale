@@ -4,147 +4,147 @@
  "slots": [
   {
    "c": [
-    84,
-    7
-   ],
-   "r": 19,
-   "types": [
-    "pearl_ruins",
-    "city",
-    "rift"
-   ]
-  },
-  {
-   "c": [
-    58,
-    59
+    120,
+    10
    ],
    "r": 22,
    "types": [
-    "obsidian",
-    "dome",
-    "spire"
-   ]
-  },
-  {
-   "c": [
-    -3,
-    82
-   ],
-   "r": 22,
-   "types": [
-    "ruins",
-    "hollow",
-    "pearl_ruins"
-   ]
-  },
-  {
-   "c": [
-    -54,
-    64
-   ],
-   "r": 20,
-   "types": [
-    "sanctuary",
     "chorus",
-    "obsidian"
-   ]
-  },
-  {
-   "c": [
-    -76,
-    -4
-   ],
-   "r": 20,
-   "types": [
-    "pagoda",
-    "tower",
-    "ruins"
-   ]
-  },
-  {
-   "c": [
-    -54,
-    -54
-   ],
-   "r": 22,
-   "types": [
-    "archive",
-    "crystal",
-    "sanctuary"
-   ]
-  },
-  {
-   "c": [
-    2,
-    -77
-   ],
-   "r": 21,
-   "types": [
-    "wilds",
-    "crystal_garden",
+    "pearl_ruins",
     "pagoda"
    ]
   },
   {
    "c": [
-    57,
-    -52
+    83,
+    85
    ],
-   "r": 20,
+   "r": 25,
    "types": [
-    "city",
+    "hollow",
+    "archive",
+    "crystal"
+   ]
+  },
+  {
+   "c": [
+    -5,
+    118
+   ],
+   "r": 25,
+   "types": [
+    "obsidian",
     "rift",
-    "archive"
+    "chorus"
+   ]
+  },
+  {
+   "c": [
+    -77,
+    91
+   ],
+   "r": 23,
+   "types": [
+    "wilds",
+    "city",
+    "hollow"
+   ]
+  },
+  {
+   "c": [
+    -112,
+    -7
+   ],
+   "r": 23,
+   "types": [
+    "sanctuary",
+    "dome",
+    "obsidian"
+   ]
+  },
+  {
+   "c": [
+    -80,
+    -79
+   ],
+   "r": 25,
+   "types": [
+    "tower",
+    "crystal_garden",
+    "wilds"
+   ]
+  },
+  {
+   "c": [
+    3,
+    -113
+   ],
+   "r": 24,
+   "types": [
+    "ruins",
+    "spire",
+    "sanctuary"
+   ]
+  },
+  {
+   "c": [
+    83,
+    -76
+   ],
+   "r": 23,
+   "types": [
+    "pearl_ruins",
+    "pagoda",
+    "tower"
    ]
   }
  ],
  "corners": [
   [
-   104,
-   104,
-   13
+   150,
+   150,
+   16
   ],
   [
-   -104,
-   104,
-   13
+   -150,
+   150,
+   16
   ],
   [
-   -104,
-   -104,
-   13
+   -150,
+   -150,
+   16
   ],
   [
-   104,
-   -104,
-   13
+   150,
+   -150,
+   16
   ]
  ],
  "bridges": 20,
  "teleporters": [
   [
    [
-    77,
+    112,
     0,
     -4
    ],
    [
-    -69,
+    -103,
     0,
     8
    ]
   ],
   [
    [
-    10,
+    11,
     0,
-    73
+    108
    ],
    [
-    -11,
+    -12,
     0,
-    -69
+    -103
    ]
   ]
  ],

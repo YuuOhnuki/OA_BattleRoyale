@@ -1,10 +1,10 @@
-execute if score #had0 oa.map2 matches 0 run forceload remove ~-24 ~72
-execute if score #had1 oa.map2 matches 0 run forceload remove ~-24 ~88
-execute if score #had2 oa.map2 matches 0 run forceload remove ~-24 ~103
-execute if score #had3 oa.map2 matches 0 run forceload remove ~-8 ~72
-execute if score #had4 oa.map2 matches 0 run forceload remove ~-8 ~88
-execute if score #had5 oa.map2 matches 0 run forceload remove ~-8 ~103
-execute if score #had6 oa.map2 matches 0 run forceload remove ~7 ~72
-execute if score #had7 oa.map2 matches 0 run forceload remove ~7 ~88
-execute if score #had8 oa.map2 matches 0 run forceload remove ~7 ~103
+execute if score #had0 oa.map2 matches 0 run forceload remove ~-40 ~80
+execute if score #had1 oa.map2 matches 0 run forceload remove ~-40 ~96
+execute if score #had2 oa.map2 matches 0 run forceload remove ~-40 ~112
+execute if score #had3 oa.map2 matches 0 run forceload remove ~-32 ~80
+execute if score #had4 oa.map2 matches 0 run forceload remove ~-32 ~96
+execute if score #had5 oa.map2 matches 0 run forceload remove ~-32 ~112
+execute if score #had6 oa.map2 matches 0 run forceload remove ~-16 ~80
+execute if score #had7 oa.map2 matches 0 run forceload remove ~-16 ~96
+execute if score #had8 oa.map2 matches 0 run forceload remove ~-16 ~112
 data modify storage oa_map2:job holding set value 0b

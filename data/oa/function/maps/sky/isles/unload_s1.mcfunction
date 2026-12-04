@@ -1,2 +1,2 @@
 # 生成: scripts/build_map_sky.py（直接編集しない）
-execute in oa:br_sky run forceload remove -4 -4 176 176
+execute in oa:br_sky run forceload remove 27 27 207 207

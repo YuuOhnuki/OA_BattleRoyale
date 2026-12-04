@@ -1,4 +1,4 @@
 scoreboard players set #stage oa.map2 1
-fill ~-24 ~-40 ~-120 ~7 ~-14 ~-89 minecraft:air
-fill ~-24 ~-13 ~-120 ~7 ~13 ~-89 minecraft:air
-fill ~-24 ~14 ~-120 ~7 ~40 ~-89 minecraft:air
+fill ~-40 ~-40 ~-160 ~-1 ~-14 ~-121 minecraft:air
+fill ~-40 ~-13 ~-160 ~-1 ~13 ~-121 minecraft:air
+fill ~-40 ~14 ~-160 ~-1 ~40 ~-121 minecraft:air

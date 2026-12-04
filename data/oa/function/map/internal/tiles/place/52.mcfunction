@@ -1,597 +1,413 @@
+# 生成: scripts/build_map_br.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~-88 ~-20 ~8 ~-57 ~0 ~39 minecraft:air
-fill ~-88 ~-20 ~8 ~-57 ~-20 ~39 minecraft:bedrock
-fill ~-88 ~-19 ~8 ~-57 ~-19 ~9 minecraft:stone
-fill ~-88 ~-19 ~27 ~-57 ~-19 ~29 minecraft:stone
-fill ~-88 ~-19 ~10 ~-83 ~-19 ~18 minecraft:stone
-fill ~-88 ~-19 ~30 ~-83 ~-19 ~38 minecraft:stone
-fill ~-82 ~-19 ~10 ~-74 ~-19 ~18 minecraft:stone_bricks
-fill ~-73 ~-19 ~10 ~-65 ~-19 ~18 minecraft:stone
-fill ~-64 ~-19 ~10 ~-57 ~-19 ~18 minecraft:cobblestone
-fill ~-88 ~-19 ~19 ~-62 ~-19 ~26 minecraft:stone
-fill ~-61 ~-19 ~19 ~-59 ~-19 ~26 minecraft:cobblestone
-fill ~-58 ~-19 ~19 ~-57 ~-19 ~26 minecraft:stone
-fill ~-82 ~-19 ~30 ~-74 ~-19 ~38 minecraft:cobblestone
-fill ~-73 ~-19 ~30 ~-57 ~-19 ~38 minecraft:stone
-fill ~-88 ~-19 ~39 ~-80 ~-19 ~39 minecraft:stone
-fill ~-79 ~-19 ~39 ~-77 ~-19 ~39 minecraft:cobblestone
-fill ~-76 ~-19 ~39 ~-57 ~-19 ~39 minecraft:stone
-fill ~-88 ~-18 ~8 ~-57 ~-18 ~9 minecraft:stone
-fill ~-88 ~-18 ~27 ~-57 ~-18 ~29 minecraft:stone
-fill ~-88 ~-18 ~10 ~-83 ~-18 ~18 minecraft:stone
-fill ~-88 ~-18 ~30 ~-83 ~-18 ~38 minecraft:stone
-fill ~-82 ~-18 ~10 ~-74 ~-18 ~18 minecraft:stone_bricks
-fill ~-73 ~-18 ~10 ~-65 ~-18 ~18 minecraft:stone
-fill ~-64 ~-18 ~10 ~-57 ~-18 ~18 minecraft:cobblestone
-fill ~-88 ~-18 ~19 ~-62 ~-18 ~26 minecraft:stone
-fill ~-61 ~-18 ~19 ~-59 ~-18 ~26 minecraft:cobblestone
-fill ~-58 ~-18 ~19 ~-57 ~-18 ~26 minecraft:stone
-fill ~-82 ~-18 ~30 ~-74 ~-18 ~38 minecraft:cobblestone
-fill ~-73 ~-18 ~30 ~-57 ~-18 ~38 minecraft:stone
-fill ~-88 ~-18 ~39 ~-80 ~-18 ~39 minecraft:stone
-fill ~-79 ~-18 ~39 ~-77 ~-18 ~39 minecraft:cobblestone
-fill ~-76 ~-18 ~39 ~-57 ~-18 ~39 minecraft:stone
-fill ~-88 ~-17 ~8 ~-57 ~-17 ~9 minecraft:stone
-fill ~-88 ~-17 ~27 ~-57 ~-17 ~29 minecraft:stone
-fill ~-88 ~-17 ~10 ~-83 ~-17 ~18 minecraft:stone
-fill ~-88 ~-17 ~30 ~-83 ~-17 ~38 minecraft:stone
-fill ~-82 ~-17 ~10 ~-74 ~-17 ~18 minecraft:stone_bricks
-fill ~-73 ~-17 ~10 ~-65 ~-17 ~18 minecraft:stone
-fill ~-64 ~-17 ~10 ~-57 ~-17 ~18 minecraft:cobblestone
-fill ~-88 ~-17 ~19 ~-62 ~-17 ~26 minecraft:stone
-fill ~-61 ~-17 ~19 ~-59 ~-17 ~26 minecraft:cobblestone
-fill ~-58 ~-17 ~19 ~-57 ~-17 ~26 minecraft:stone
-fill ~-82 ~-17 ~30 ~-74 ~-17 ~38 minecraft:cobblestone
-fill ~-73 ~-17 ~30 ~-57 ~-17 ~38 minecraft:stone
-fill ~-88 ~-17 ~39 ~-80 ~-17 ~39 minecraft:stone
-fill ~-79 ~-17 ~39 ~-77 ~-17 ~39 minecraft:cobblestone
-fill ~-76 ~-17 ~39 ~-57 ~-17 ~39 minecraft:stone
-fill ~-88 ~-16 ~8 ~-57 ~-16 ~9 minecraft:stone
-fill ~-88 ~-16 ~27 ~-57 ~-16 ~29 minecraft:stone
-fill ~-88 ~-16 ~10 ~-83 ~-16 ~18 minecraft:stone
-fill ~-88 ~-16 ~30 ~-83 ~-16 ~38 minecraft:stone
-fill ~-82 ~-16 ~10 ~-74 ~-16 ~18 minecraft:stone_bricks
-fill ~-73 ~-16 ~10 ~-65 ~-16 ~18 minecraft:stone
-fill ~-64 ~-16 ~10 ~-57 ~-16 ~18 minecraft:cobblestone
-fill ~-88 ~-16 ~19 ~-62 ~-16 ~26 minecraft:stone
-fill ~-61 ~-16 ~19 ~-59 ~-16 ~26 minecraft:cobblestone
-fill ~-58 ~-16 ~19 ~-57 ~-16 ~26 minecraft:stone
-fill ~-82 ~-16 ~30 ~-74 ~-16 ~38 minecraft:cobblestone
-fill ~-73 ~-16 ~30 ~-57 ~-16 ~38 minecraft:stone
-fill ~-88 ~-16 ~39 ~-80 ~-16 ~39 minecraft:stone
-fill ~-79 ~-16 ~39 ~-77 ~-16 ~39 minecraft:cobblestone
-fill ~-76 ~-16 ~39 ~-57 ~-16 ~39 minecraft:stone
-fill ~-88 ~-15 ~8 ~-57 ~-15 ~9 minecraft:stone
-fill ~-88 ~-15 ~27 ~-57 ~-15 ~29 minecraft:stone
-fill ~-88 ~-15 ~10 ~-83 ~-15 ~18 minecraft:stone
-fill ~-82 ~-15 ~10 ~-74 ~-15 ~18 minecraft:stone_bricks
-fill ~-73 ~-15 ~10 ~-65 ~-15 ~18 minecraft:stone
-fill ~-64 ~-15 ~10 ~-57 ~-15 ~18 minecraft:cobblestone
-fill ~-88 ~-15 ~19 ~-62 ~-15 ~26 minecraft:stone
-fill ~-61 ~-15 ~19 ~-59 ~-15 ~26 minecraft:cobblestone
-fill ~-58 ~-15 ~19 ~-57 ~-15 ~26 minecraft:stone
-fill ~-88 ~-15 ~30 ~-85 ~-15 ~30 minecraft:dirt
-fill ~-84 ~-15 ~30 ~-83 ~-15 ~30 minecraft:stone
-fill ~-82 ~-15 ~30 ~-74 ~-15 ~38 minecraft:cobblestone
-fill ~-73 ~-15 ~30 ~-57 ~-15 ~36 minecraft:stone
-fill ~-88 ~-15 ~31 ~-83 ~-15 ~38 minecraft:dirt
-fill ~-73 ~-15 ~37 ~-73 ~-15 ~37 minecraft:dirt
-fill ~-72 ~-15 ~37 ~-57 ~-15 ~37 minecraft:stone
-fill ~-73 ~-15 ~38 ~-72 ~-15 ~38 minecraft:dirt
-fill ~-71 ~-15 ~38 ~-57 ~-15 ~38 minecraft:stone
-fill ~-88 ~-15 ~39 ~-80 ~-15 ~39 minecraft:dirt
-fill ~-79 ~-15 ~39 ~-77 ~-15 ~39 minecraft:cobblestone
-fill ~-76 ~-15 ~39 ~-71 ~-15 ~39 minecraft:dirt
-fill ~-70 ~-15 ~39 ~-57 ~-15 ~39 minecraft:stone
-fill ~-88 ~-14 ~8 ~-57 ~-14 ~9 minecraft:dirt
-fill ~-88 ~-14 ~27 ~-57 ~-14 ~29 minecraft:dirt
-fill ~-88 ~-14 ~10 ~-83 ~-14 ~18 minecraft:dirt
-fill ~-88 ~-14 ~30 ~-83 ~-14 ~38 minecraft:dirt
-fill ~-82 ~-14 ~10 ~-74 ~-14 ~18 minecraft:stone_bricks
-fill ~-73 ~-14 ~10 ~-65 ~-14 ~18 minecraft:dirt
-fill ~-64 ~-14 ~10 ~-57 ~-14 ~18 minecraft:cobblestone
-fill ~-88 ~-14 ~19 ~-62 ~-14 ~26 minecraft:dirt
-fill ~-61 ~-14 ~19 ~-59 ~-14 ~26 minecraft:cobblestone
-fill ~-58 ~-14 ~19 ~-57 ~-14 ~26 minecraft:dirt
-fill ~-82 ~-14 ~30 ~-74 ~-14 ~38 minecraft:cobblestone
-fill ~-73 ~-14 ~30 ~-57 ~-14 ~38 minecraft:dirt
-fill ~-88 ~-14 ~39 ~-80 ~-14 ~39 minecraft:dirt
-fill ~-79 ~-14 ~39 ~-77 ~-14 ~39 minecraft:cobblestone
-fill ~-76 ~-14 ~39 ~-57 ~-14 ~39 minecraft:dirt
-fill ~-88 ~-13 ~8 ~-57 ~-13 ~9 minecraft:dirt
-fill ~-88 ~-13 ~27 ~-57 ~-13 ~29 minecraft:dirt
-fill ~-88 ~-13 ~10 ~-83 ~-13 ~18 minecraft:dirt
-fill ~-82 ~-13 ~10 ~-74 ~-13 ~18 minecraft:stone_bricks
-fill ~-73 ~-13 ~10 ~-65 ~-13 ~18 minecraft:dirt
-fill ~-64 ~-13 ~10 ~-57 ~-13 ~18 minecraft:cobblestone
-fill ~-88 ~-13 ~19 ~-62 ~-13 ~26 minecraft:dirt
-fill ~-61 ~-13 ~19 ~-59 ~-13 ~26 minecraft:cobblestone
-fill ~-58 ~-13 ~19 ~-57 ~-13 ~26 minecraft:dirt
-fill ~-88 ~-13 ~30 ~-88 ~-13 ~30 minecraft:gravel
-fill ~-88 ~-13 ~35 ~-88 ~-13 ~35 minecraft:gravel
-fill ~-88 ~-13 ~38 ~-88 ~-13 ~38 minecraft:gravel
-fill ~-87 ~-13 ~30 ~-85 ~-13 ~30 minecraft:grass_block
-fill ~-84 ~-13 ~30 ~-83 ~-13 ~30 minecraft:dirt
-fill ~-82 ~-13 ~30 ~-74 ~-13 ~38 minecraft:cobblestone
-fill ~-73 ~-13 ~30 ~-57 ~-13 ~36 minecraft:dirt
-fill ~-88 ~-13 ~31 ~-88 ~-13 ~31 minecraft:dirt_path
-fill ~-88 ~-13 ~36 ~-88 ~-13 ~36 minecraft:dirt_path
-fill ~-87 ~-13 ~31 ~-83 ~-13 ~31 minecraft:grass_block
-fill ~-88 ~-13 ~32 ~-87 ~-13 ~34 minecraft:dirt_path
-fill ~-88 ~-13 ~37 ~-87 ~-13 ~37 minecraft:dirt_path
-fill ~-86 ~-13 ~32 ~-83 ~-13 ~38 minecraft:grass_block
-fill ~-87 ~-13 ~35 ~-87 ~-13 ~35 minecraft:dirt_path
-fill ~-87 ~-13 ~38 ~-87 ~-13 ~38 minecraft:dirt_path
-fill ~-87 ~-13 ~36 ~-87 ~-13 ~36 minecraft:gravel
-fill ~-73 ~-13 ~37 ~-73 ~-13 ~37 minecraft:grass_block
-fill ~-72 ~-13 ~37 ~-57 ~-13 ~37 minecraft:dirt
-fill ~-73 ~-13 ~38 ~-72 ~-13 ~38 minecraft:grass_block
-fill ~-71 ~-13 ~38 ~-57 ~-13 ~38 minecraft:dirt
-fill ~-88 ~-13 ~39 ~-86 ~-13 ~39 minecraft:dirt_path
-fill ~-85 ~-13 ~39 ~-80 ~-13 ~39 minecraft:grass_block
-fill ~-79 ~-13 ~39 ~-77 ~-13 ~39 minecraft:cobblestone
-fill ~-76 ~-13 ~39 ~-72 ~-13 ~39 minecraft:grass_block
-fill ~-71 ~-13 ~39 ~-71 ~-13 ~39 minecraft:dirt_path
-fill ~-70 ~-13 ~39 ~-57 ~-13 ~39 minecraft:dirt
-fill ~-88 ~-12 ~8 ~-88 ~-12 ~9 minecraft:grass_block
-fill ~-87 ~-12 ~8 ~-86 ~-12 ~8 minecraft:gravel
-fill ~-87 ~-12 ~13 ~-86 ~-12 ~13 minecraft:gravel
-fill ~-85 ~-12 ~8 ~-85 ~-12 ~8 minecraft:dirt_path
-fill ~-84 ~-12 ~8 ~-70 ~-12 ~9 minecraft:grass_block
-fill ~-69 ~-12 ~8 ~-69 ~-12 ~8 minecraft:dirt_path
-fill ~-69 ~-12 ~18 ~-69 ~-12 ~18 minecraft:dirt_path
-fill ~-69 ~-12 ~20 ~-69 ~-12 ~20 minecraft:dirt_path
-fill ~-69 ~-12 ~23 ~-69 ~-12 ~23 minecraft:dirt_path
-fill ~-69 ~-12 ~35 ~-69 ~-12 ~35 minecraft:dirt_path
-fill ~-68 ~-12 ~8 ~-68 ~-12 ~8 minecraft:gravel
-fill ~-68 ~-12 ~18 ~-68 ~-12 ~18 minecraft:gravel
-fill ~-68 ~-12 ~25 ~-68 ~-12 ~25 minecraft:gravel
-fill ~-67 ~-12 ~8 ~-67 ~-12 ~8 minecraft:dirt_path
-fill ~-67 ~-12 ~23 ~-67 ~-12 ~23 minecraft:dirt_path
-fill ~-66 ~-12 ~8 ~-57 ~-12 ~9 minecraft:grass_block
-fill ~-87 ~-12 ~9 ~-87 ~-12 ~12 minecraft:gravel
-fill ~-87 ~-12 ~18 ~-87 ~-12 ~18 minecraft:gravel
-fill ~-87 ~-12 ~20 ~-87 ~-12 ~20 minecraft:gravel
-fill ~-86 ~-12 ~9 ~-86 ~-12 ~12 minecraft:dirt_path
-fill ~-86 ~-12 ~14 ~-86 ~-12 ~14 minecraft:dirt_path
-fill ~-86 ~-12 ~16 ~-86 ~-12 ~16 minecraft:dirt_path
-fill ~-86 ~-12 ~18 ~-86 ~-12 ~18 minecraft:dirt_path
-fill ~-85 ~-12 ~9 ~-85 ~-12 ~11 minecraft:gravel
-fill ~-69 ~-12 ~9 ~-68 ~-12 ~9 minecraft:dirt_path
-fill ~-67 ~-12 ~9 ~-67 ~-12 ~9 minecraft:gravel
-fill ~-67 ~-12 ~26 ~-67 ~-12 ~26 minecraft:gravel
-fill ~-88 ~-12 ~10 ~-88 ~-12 ~13 minecraft:dirt_path
-fill ~-88 ~-12 ~18 ~-88 ~-12 ~18 minecraft:dirt_path
-fill ~-88 ~-12 ~20 ~-88 ~-12 ~20 minecraft:dirt_path
-fill ~-88 ~-12 ~24 ~-88 ~-12 ~24 minecraft:dirt_path
-fill ~-88 ~-12 ~29 ~-88 ~-12 ~29 minecraft:dirt_path
-fill ~-84 ~-12 ~10 ~-83 ~-12 ~11 minecraft:grass_block
-fill ~-84 ~-12 ~30 ~-83 ~-12 ~30 minecraft:grass_block
-fill ~-82 ~-12 ~10 ~-74 ~-12 ~18 minecraft:stone_bricks
-fill ~-73 ~-12 ~10 ~-71 ~-12 ~16 minecraft:grass_block
-fill ~-70 ~-12 ~10 ~-70 ~-12 ~10 minecraft:gravel
-fill ~-70 ~-12 ~18 ~-70 ~-12 ~18 minecraft:gravel
-fill ~-70 ~-12 ~26 ~-70 ~-12 ~27 minecraft:gravel
-fill ~-70 ~-12 ~30 ~-70 ~-12 ~30 minecraft:gravel
-fill ~-69 ~-12 ~10 ~-67 ~-12 ~10 minecraft:dirt_path
-fill ~-66 ~-12 ~10 ~-65 ~-12 ~11 minecraft:grass_block
-fill ~-64 ~-12 ~10 ~-57 ~-12 ~10 minecraft:cobblestone
-fill ~-70 ~-12 ~11 ~-70 ~-12 ~11 minecraft:dirt_path
-fill ~-70 ~-12 ~14 ~-70 ~-12 ~14 minecraft:dirt_path
-fill ~-69 ~-12 ~11 ~-69 ~-12 ~11 minecraft:gravel
-fill ~-69 ~-12 ~14 ~-69 ~-12 ~14 minecraft:gravel
-fill ~-69 ~-12 ~36 ~-69 ~-12 ~36 minecraft:gravel
-fill ~-68 ~-12 ~11 ~-67 ~-12 ~11 minecraft:dirt_path
-fill ~-64 ~-12 ~11 ~-57 ~-12 ~17 minecraft:oak_planks
-fill ~-85 ~-12 ~12 ~-83 ~-12 ~18 minecraft:grass_block
-fill ~-70 ~-12 ~12 ~-68 ~-12 ~13 minecraft:dirt_path
-fill ~-70 ~-12 ~16 ~-68 ~-12 ~16 minecraft:dirt_path
-fill ~-70 ~-12 ~19 ~-68 ~-12 ~19 minecraft:dirt_path
-fill ~-70 ~-12 ~39 ~-68 ~-12 ~39 minecraft:dirt_path
-fill ~-67 ~-12 ~12 ~-65 ~-12 ~18 minecraft:grass_block
-fill ~-88 ~-12 ~14 ~-87 ~-12 ~15 minecraft:bricks
-fill ~-68 ~-12 ~14 ~-68 ~-12 ~14 minecraft:dirt_path
-fill ~-68 ~-12 ~26 ~-68 ~-12 ~26 minecraft:dirt_path
-fill ~-86 ~-12 ~15 ~-86 ~-12 ~15 minecraft:gravel
-fill ~-86 ~-12 ~17 ~-86 ~-12 ~17 minecraft:gravel
-fill ~-86 ~-12 ~19 ~-86 ~-12 ~19 minecraft:gravel
-fill ~-70 ~-12 ~15 ~-68 ~-12 ~15 minecraft:gravel
-fill ~-88 ~-12 ~16 ~-88 ~-12 ~16 minecraft:bricks
-fill ~-87 ~-12 ~16 ~-87 ~-12 ~16 minecraft:sea_lantern
-fill ~-87 ~-12 ~24 ~-87 ~-12 ~24 minecraft:sea_lantern
-fill ~-88 ~-12 ~17 ~-88 ~-12 ~17 minecraft:gravel
-fill ~-88 ~-12 ~27 ~-88 ~-12 ~28 minecraft:gravel
-fill ~-87 ~-12 ~17 ~-87 ~-12 ~17 minecraft:dirt_path
-fill ~-73 ~-12 ~17 ~-72 ~-12 ~18 minecraft:grass_block
-fill ~-73 ~-12 ~34 ~-72 ~-12 ~36 minecraft:grass_block
-fill ~-71 ~-12 ~17 ~-70 ~-12 ~17 minecraft:dirt_path
-fill ~-71 ~-12 ~28 ~-70 ~-12 ~29 minecraft:dirt_path
-fill ~-71 ~-12 ~36 ~-70 ~-12 ~36 minecraft:dirt_path
-fill ~-69 ~-12 ~17 ~-68 ~-12 ~17 minecraft:gravel
-fill ~-71 ~-12 ~18 ~-71 ~-12 ~18 minecraft:dirt_path
-fill ~-71 ~-12 ~20 ~-71 ~-12 ~20 minecraft:dirt_path
-fill ~-64 ~-12 ~18 ~-62 ~-12 ~18 minecraft:cobblestone
-fill ~-61 ~-12 ~18 ~-59 ~-12 ~22 minecraft:dirt_path
-fill ~-61 ~-12 ~26 ~-59 ~-12 ~26 minecraft:dirt_path
-fill ~-58 ~-12 ~18 ~-57 ~-12 ~18 minecraft:cobblestone
-fill ~-88 ~-12 ~19 ~-87 ~-12 ~19 minecraft:dirt_path
-fill ~-88 ~-12 ~21 ~-87 ~-12 ~21 minecraft:dirt_path
-fill ~-88 ~-12 ~25 ~-87 ~-12 ~25 minecraft:dirt_path
-fill ~-85 ~-12 ~19 ~-72 ~-12 ~19 minecraft:grass_block
-fill ~-71 ~-12 ~19 ~-71 ~-12 ~19 minecraft:gravel
-fill ~-71 ~-12 ~21 ~-71 ~-12 ~21 minecraft:gravel
-fill ~-71 ~-12 ~32 ~-71 ~-12 ~34 minecraft:gravel
-fill ~-71 ~-12 ~38 ~-71 ~-12 ~38 minecraft:gravel
-fill ~-67 ~-12 ~19 ~-62 ~-12 ~19 minecraft:grass_block
-fill ~-58 ~-12 ~19 ~-57 ~-12 ~22 minecraft:grass_block
-fill ~-58 ~-12 ~26 ~-57 ~-12 ~26 minecraft:grass_block
-fill ~-86 ~-12 ~20 ~-72 ~-12 ~21 minecraft:grass_block
-fill ~-70 ~-12 ~20 ~-70 ~-12 ~20 minecraft:sea_lantern
-fill ~-68 ~-12 ~20 ~-62 ~-12 ~22 minecraft:grass_block
-fill ~-70 ~-12 ~21 ~-69 ~-12 ~21 minecraft:dirt_path
-fill ~-70 ~-12 ~32 ~-69 ~-12 ~34 minecraft:dirt_path
-fill ~-70 ~-12 ~38 ~-69 ~-12 ~38 minecraft:dirt_path
-fill ~-88 ~-12 ~22 ~-88 ~-12 ~22 minecraft:sea_lantern
-fill ~-87 ~-12 ~22 ~-84 ~-12 ~22 minecraft:dirt_path
-fill ~-83 ~-12 ~22 ~-72 ~-12 ~22 minecraft:grass_block
-fill ~-71 ~-12 ~22 ~-69 ~-12 ~22 minecraft:dirt_path
-fill ~-88 ~-12 ~23 ~-87 ~-12 ~23 minecraft:gravel
-fill ~-88 ~-12 ~26 ~-87 ~-12 ~26 minecraft:gravel
-fill ~-86 ~-12 ~23 ~-81 ~-12 ~23 minecraft:dirt_path
-fill ~-80 ~-12 ~23 ~-72 ~-12 ~23 minecraft:grass_block
-fill ~-71 ~-12 ~23 ~-70 ~-12 ~23 minecraft:gravel
-fill ~-71 ~-12 ~35 ~-70 ~-12 ~35 minecraft:gravel
-fill ~-68 ~-12 ~23 ~-68 ~-12 ~23 minecraft:grass_block
-fill ~-66 ~-12 ~23 ~-66 ~-12 ~23 minecraft:gravel
-fill ~-65 ~-12 ~23 ~-61 ~-12 ~23 minecraft:dirt_path
-fill ~-60 ~-12 ~23 ~-60 ~-12 ~24 minecraft:gravel
-fill ~-59 ~-12 ~23 ~-59 ~-12 ~23 minecraft:sea_lantern
-fill ~-58 ~-12 ~23 ~-57 ~-12 ~23 minecraft:dirt_path
-fill ~-58 ~-12 ~25 ~-57 ~-12 ~25 minecraft:dirt_path
-fill ~-86 ~-12 ~24 ~-77 ~-12 ~24 minecraft:dirt_path
-fill ~-76 ~-12 ~24 ~-74 ~-12 ~24 minecraft:grass_block
-fill ~-73 ~-12 ~24 ~-61 ~-12 ~24 minecraft:dirt_path
-fill ~-59 ~-12 ~24 ~-58 ~-12 ~24 minecraft:dirt_path
-fill ~-57 ~-12 ~24 ~-57 ~-12 ~24 minecraft:gravel
-fill ~-86 ~-12 ~25 ~-86 ~-12 ~25 minecraft:grass_block
-fill ~-85 ~-12 ~25 ~-74 ~-12 ~25 minecraft:dirt_path
-fill ~-73 ~-12 ~25 ~-73 ~-12 ~25 minecraft:sea_lantern
-fill ~-72 ~-12 ~25 ~-69 ~-12 ~25 minecraft:dirt_path
-fill ~-67 ~-12 ~25 ~-63 ~-12 ~25 minecraft:dirt_path
-fill ~-62 ~-12 ~25 ~-62 ~-12 ~25 minecraft:gravel
-fill ~-61 ~-12 ~25 ~-60 ~-12 ~25 minecraft:dirt_path
-fill ~-59 ~-12 ~25 ~-59 ~-12 ~25 minecraft:gravel
-fill ~-86 ~-12 ~26 ~-83 ~-12 ~26 minecraft:grass_block
-fill ~-82 ~-12 ~26 ~-82 ~-12 ~26 minecraft:gravel
-fill ~-81 ~-12 ~26 ~-79 ~-12 ~26 minecraft:dirt_path
-fill ~-78 ~-12 ~26 ~-78 ~-12 ~26 minecraft:gravel
-fill ~-77 ~-12 ~26 ~-74 ~-12 ~26 minecraft:dirt_path
-fill ~-73 ~-12 ~26 ~-73 ~-12 ~26 minecraft:gravel
-fill ~-72 ~-12 ~26 ~-71 ~-12 ~26 minecraft:dirt_path
-fill ~-72 ~-12 ~30 ~-71 ~-12 ~30 minecraft:dirt_path
-fill ~-69 ~-12 ~26 ~-69 ~-12 ~26 minecraft:sea_lantern
-fill ~-66 ~-12 ~26 ~-66 ~-12 ~26 minecraft:dirt_path
-fill ~-65 ~-12 ~26 ~-65 ~-12 ~26 minecraft:gravel
-fill ~-64 ~-12 ~26 ~-62 ~-12 ~26 minecraft:grass_block
-fill ~-87 ~-12 ~27 ~-80 ~-12 ~27 minecraft:grass_block
-fill ~-79 ~-12 ~27 ~-79 ~-12 ~27 minecraft:sea_lantern
-fill ~-78 ~-12 ~27 ~-71 ~-12 ~27 minecraft:dirt_path
-fill ~-69 ~-12 ~27 ~-57 ~-12 ~31 minecraft:grass_block
-fill ~-87 ~-12 ~28 ~-73 ~-12 ~29 minecraft:grass_block
-fill ~-72 ~-12 ~28 ~-72 ~-12 ~29 minecraft:gravel
-fill ~-82 ~-12 ~30 ~-74 ~-12 ~30 minecraft:cobblestone
-fill ~-73 ~-12 ~30 ~-73 ~-12 ~33 minecraft:grass_block
-fill ~-82 ~-12 ~31 ~-74 ~-12 ~37 minecraft:oak_planks
-fill ~-72 ~-12 ~31 ~-70 ~-12 ~31 minecraft:dirt_path
-fill ~-72 ~-12 ~32 ~-72 ~-12 ~33 minecraft:dirt_path
-fill ~-68 ~-12 ~32 ~-57 ~-12 ~38 minecraft:grass_block
-fill ~-86 ~-12 ~35 ~-86 ~-12 ~35 minecraft:dandelion
-fill ~-72 ~-12 ~37 ~-72 ~-12 ~37 minecraft:grass_block
-fill ~-71 ~-12 ~37 ~-71 ~-12 ~37 minecraft:sea_lantern
-fill ~-70 ~-12 ~37 ~-69 ~-12 ~37 minecraft:gravel
-fill ~-82 ~-12 ~38 ~-80 ~-12 ~38 minecraft:cobblestone
-fill ~-79 ~-12 ~38 ~-77 ~-12 ~39 minecraft:dirt_path
-fill ~-76 ~-12 ~38 ~-74 ~-12 ~38 minecraft:cobblestone
-fill ~-67 ~-12 ~39 ~-57 ~-12 ~39 minecraft:grass_block
-fill ~-57 ~-11 ~8 ~-57 ~-11 ~8 minecraft:andesite
-fill ~-82 ~-11 ~10 ~-74 ~-11 ~18 minecraft:stone_bricks
-fill ~-64 ~-11 ~11 ~-64 ~-11 ~11 minecraft:oak_log[axis=y]
-fill ~-64 ~-11 ~17 ~-64 ~-11 ~17 minecraft:oak_log[axis=y]
-fill ~-63 ~-11 ~11 ~-57 ~-11 ~11 minecraft:oak_planks
-fill ~-64 ~-11 ~12 ~-64 ~-11 ~16 minecraft:oak_planks
-fill ~-63 ~-11 ~12 ~-63 ~-11 ~12 minecraft:bookshelf
-fill ~-58 ~-11 ~12 ~-57 ~-11 ~12 minecraft:bookshelf
-fill ~-62 ~-11 ~13 ~-62 ~-11 ~13 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~-83 ~-11 ~14 ~-83 ~-11 ~14 minecraft:poppy
-fill ~-61 ~-11 ~14 ~-59 ~-11 ~15 minecraft:red_carpet
-fill ~-88 ~-11 ~15 ~-88 ~-11 ~15 minecraft:stone_pressure_plate[powered=false]
-fill ~-58 ~-11 ~15 ~-58 ~-11 ~15 minecraft:oak_slab[type=top,waterlogged=false]
-fill ~-57 ~-11 ~15 ~-57 ~-11 ~15 minecraft:oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
-fill ~-63 ~-11 ~17 ~-61 ~-11 ~17 minecraft:oak_planks
-fill ~-59 ~-11 ~17 ~-57 ~-11 ~17 minecraft:oak_planks
-fill ~-58 ~-11 ~19 ~-58 ~-11 ~19 minecraft:dandelion
-fill ~-82 ~-11 ~31 ~-82 ~-11 ~31 minecraft:oak_log[axis=y]
-fill ~-82 ~-11 ~37 ~-82 ~-11 ~37 minecraft:oak_log[axis=y]
-fill ~-81 ~-11 ~31 ~-75 ~-11 ~31 minecraft:oak_planks
-fill ~-74 ~-11 ~31 ~-74 ~-11 ~31 minecraft:oak_log[axis=y]
-fill ~-74 ~-11 ~37 ~-74 ~-11 ~37 minecraft:oak_log[axis=y]
-fill ~-82 ~-11 ~32 ~-82 ~-11 ~36 minecraft:oak_planks
-fill ~-81 ~-11 ~32 ~-81 ~-11 ~32 minecraft:barrel[facing=up,open=false]
-fill ~-76 ~-11 ~32 ~-75 ~-11 ~32 minecraft:barrel[facing=up,open=false]
-fill ~-74 ~-11 ~32 ~-74 ~-11 ~36 minecraft:oak_planks
-fill ~-80 ~-11 ~33 ~-80 ~-11 ~33 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~-79 ~-11 ~34 ~-77 ~-11 ~35 minecraft:cyan_carpet
-fill ~-75 ~-11 ~35 ~-75 ~-11 ~35 minecraft:cartography_table
-fill ~-81 ~-11 ~37 ~-79 ~-11 ~37 minecraft:oak_planks
-fill ~-77 ~-11 ~37 ~-75 ~-11 ~37 minecraft:oak_planks
-fill ~-82 ~-10 ~10 ~-74 ~-10 ~18 minecraft:stone_bricks
-fill ~-64 ~-10 ~11 ~-64 ~-10 ~11 minecraft:oak_log[axis=y]
-fill ~-64 ~-10 ~17 ~-64 ~-10 ~17 minecraft:oak_log[axis=y]
-fill ~-63 ~-10 ~11 ~-61 ~-10 ~11 minecraft:oak_planks
-fill ~-63 ~-10 ~17 ~-61 ~-10 ~17 minecraft:oak_planks
-fill ~-60 ~-10 ~11 ~-60 ~-10 ~11 minecraft:glass_pane
-fill ~-59 ~-10 ~11 ~-57 ~-10 ~11 minecraft:oak_planks
-fill ~-59 ~-10 ~17 ~-57 ~-10 ~17 minecraft:oak_planks
-fill ~-64 ~-10 ~12 ~-64 ~-10 ~13 minecraft:oak_planks
-fill ~-64 ~-10 ~15 ~-64 ~-10 ~16 minecraft:oak_planks
-fill ~-64 ~-10 ~14 ~-64 ~-10 ~14 minecraft:glass_pane
-fill ~-82 ~-10 ~31 ~-82 ~-10 ~31 minecraft:oak_log[axis=y]
-fill ~-82 ~-10 ~37 ~-82 ~-10 ~37 minecraft:oak_log[axis=y]
-fill ~-81 ~-10 ~31 ~-79 ~-10 ~31 minecraft:oak_planks
-fill ~-81 ~-10 ~37 ~-79 ~-10 ~37 minecraft:oak_planks
-fill ~-78 ~-10 ~31 ~-78 ~-10 ~31 minecraft:glass_pane
-fill ~-77 ~-10 ~31 ~-75 ~-10 ~31 minecraft:oak_planks
-fill ~-77 ~-10 ~37 ~-75 ~-10 ~37 minecraft:oak_planks
-fill ~-74 ~-10 ~31 ~-74 ~-10 ~31 minecraft:oak_log[axis=y]
-fill ~-74 ~-10 ~37 ~-74 ~-10 ~37 minecraft:oak_log[axis=y]
-fill ~-82 ~-10 ~32 ~-82 ~-10 ~33 minecraft:oak_planks
-fill ~-82 ~-10 ~35 ~-82 ~-10 ~36 minecraft:oak_planks
-fill ~-74 ~-10 ~32 ~-74 ~-10 ~33 minecraft:oak_planks
-fill ~-74 ~-10 ~35 ~-74 ~-10 ~36 minecraft:oak_planks
-fill ~-82 ~-10 ~34 ~-82 ~-10 ~34 minecraft:glass_pane
-fill ~-74 ~-10 ~34 ~-74 ~-10 ~34 minecraft:glass_pane
-fill ~-82 ~-9 ~10 ~-81 ~-9 ~10 minecraft:stone_bricks
-fill ~-82 ~-9 ~18 ~-81 ~-9 ~18 minecraft:stone_bricks
-fill ~-80 ~-9 ~10 ~-80 ~-9 ~10 minecraft:gray_stained_glass
-fill ~-80 ~-9 ~18 ~-80 ~-9 ~18 minecraft:gray_stained_glass
-fill ~-79 ~-9 ~10 ~-79 ~-9 ~10 minecraft:stone_bricks
-fill ~-79 ~-9 ~18 ~-79 ~-9 ~18 minecraft:stone_bricks
-fill ~-78 ~-9 ~10 ~-78 ~-9 ~10 minecraft:gray_stained_glass
-fill ~-78 ~-9 ~18 ~-78 ~-9 ~18 minecraft:gray_stained_glass
-fill ~-77 ~-9 ~10 ~-77 ~-9 ~10 minecraft:stone_bricks
-fill ~-77 ~-9 ~18 ~-77 ~-9 ~18 minecraft:stone_bricks
-fill ~-76 ~-9 ~10 ~-76 ~-9 ~10 minecraft:gray_stained_glass
-fill ~-76 ~-9 ~18 ~-76 ~-9 ~18 minecraft:gray_stained_glass
-fill ~-75 ~-9 ~10 ~-74 ~-9 ~10 minecraft:stone_bricks
-fill ~-75 ~-9 ~18 ~-74 ~-9 ~18 minecraft:stone_bricks
-fill ~-82 ~-9 ~11 ~-74 ~-9 ~11 minecraft:stone_bricks
-fill ~-82 ~-9 ~13 ~-74 ~-9 ~13 minecraft:stone_bricks
-fill ~-82 ~-9 ~15 ~-74 ~-9 ~15 minecraft:stone_bricks
-fill ~-82 ~-9 ~17 ~-74 ~-9 ~17 minecraft:stone_bricks
-fill ~-64 ~-9 ~11 ~-64 ~-9 ~11 minecraft:oak_log[axis=y]
-fill ~-64 ~-9 ~17 ~-64 ~-9 ~17 minecraft:oak_log[axis=y]
-fill ~-63 ~-9 ~11 ~-57 ~-9 ~11 minecraft:oak_planks
-fill ~-82 ~-9 ~12 ~-82 ~-9 ~12 minecraft:gray_stained_glass
-fill ~-82 ~-9 ~14 ~-82 ~-9 ~14 minecraft:gray_stained_glass
-fill ~-82 ~-9 ~16 ~-82 ~-9 ~16 minecraft:gray_stained_glass
-fill ~-81 ~-9 ~12 ~-75 ~-9 ~12 minecraft:stone_bricks
-fill ~-81 ~-9 ~14 ~-75 ~-9 ~14 minecraft:stone_bricks
-fill ~-81 ~-9 ~16 ~-75 ~-9 ~16 minecraft:stone_bricks
-fill ~-74 ~-9 ~12 ~-74 ~-9 ~12 minecraft:gray_stained_glass
-fill ~-74 ~-9 ~14 ~-74 ~-9 ~14 minecraft:gray_stained_glass
-fill ~-74 ~-9 ~16 ~-74 ~-9 ~16 minecraft:gray_stained_glass
-fill ~-64 ~-9 ~12 ~-64 ~-9 ~16 minecraft:oak_planks
-fill ~-63 ~-9 ~17 ~-61 ~-9 ~17 minecraft:oak_planks
-fill ~-59 ~-9 ~17 ~-57 ~-9 ~17 minecraft:oak_planks
-fill ~-82 ~-9 ~31 ~-82 ~-9 ~31 minecraft:oak_log[axis=y]
-fill ~-82 ~-9 ~37 ~-82 ~-9 ~37 minecraft:oak_log[axis=y]
-fill ~-81 ~-9 ~31 ~-75 ~-9 ~31 minecraft:oak_planks
-fill ~-74 ~-9 ~31 ~-74 ~-9 ~31 minecraft:oak_log[axis=y]
-fill ~-74 ~-9 ~37 ~-74 ~-9 ~37 minecraft:oak_log[axis=y]
-fill ~-82 ~-9 ~32 ~-82 ~-9 ~36 minecraft:oak_planks
-fill ~-74 ~-9 ~32 ~-74 ~-9 ~36 minecraft:oak_planks
-fill ~-81 ~-9 ~37 ~-79 ~-9 ~37 minecraft:oak_planks
-fill ~-77 ~-9 ~37 ~-75 ~-9 ~37 minecraft:oak_planks
-fill ~-82 ~-8 ~10 ~-74 ~-8 ~18 minecraft:stone_bricks
-fill ~-64 ~-8 ~11 ~-64 ~-8 ~11 minecraft:oak_log[axis=y]
-fill ~-64 ~-8 ~17 ~-64 ~-8 ~17 minecraft:oak_log[axis=y]
-fill ~-63 ~-8 ~11 ~-57 ~-8 ~11 minecraft:oak_planks
-fill ~-63 ~-8 ~17 ~-57 ~-8 ~17 minecraft:oak_planks
-fill ~-64 ~-8 ~12 ~-64 ~-8 ~16 minecraft:oak_planks
-fill ~-60 ~-8 ~14 ~-60 ~-8 ~14 minecraft:sea_lantern
-fill ~-82 ~-8 ~31 ~-82 ~-8 ~31 minecraft:oak_log[axis=y]
-fill ~-82 ~-8 ~37 ~-82 ~-8 ~37 minecraft:oak_log[axis=y]
-fill ~-81 ~-8 ~31 ~-75 ~-8 ~31 minecraft:oak_planks
-fill ~-81 ~-8 ~37 ~-75 ~-8 ~37 minecraft:oak_planks
-fill ~-74 ~-8 ~31 ~-74 ~-8 ~31 minecraft:oak_log[axis=y]
-fill ~-74 ~-8 ~37 ~-74 ~-8 ~37 minecraft:oak_log[axis=y]
-fill ~-82 ~-8 ~32 ~-82 ~-8 ~36 minecraft:oak_planks
-fill ~-74 ~-8 ~32 ~-74 ~-8 ~36 minecraft:oak_planks
-fill ~-78 ~-8 ~34 ~-78 ~-8 ~34 minecraft:sea_lantern
-fill ~-82 ~-7 ~10 ~-74 ~-7 ~18 minecraft:stone_bricks
-fill ~-65 ~-7 ~10 ~-57 ~-7 ~18 minecraft:spruce_planks
-fill ~-83 ~-7 ~30 ~-73 ~-7 ~38 minecraft:bricks
-fill ~-82 ~-6 ~10 ~-81 ~-6 ~10 minecraft:stone_bricks
-fill ~-82 ~-6 ~18 ~-81 ~-6 ~18 minecraft:stone_bricks
-fill ~-80 ~-6 ~10 ~-80 ~-6 ~10 minecraft:gray_stained_glass
-fill ~-80 ~-6 ~18 ~-80 ~-6 ~18 minecraft:gray_stained_glass
-fill ~-79 ~-6 ~10 ~-79 ~-6 ~10 minecraft:stone_bricks
-fill ~-79 ~-6 ~18 ~-79 ~-6 ~18 minecraft:stone_bricks
-fill ~-78 ~-6 ~10 ~-78 ~-6 ~10 minecraft:gray_stained_glass
-fill ~-78 ~-6 ~18 ~-78 ~-6 ~18 minecraft:gray_stained_glass
-fill ~-77 ~-6 ~10 ~-77 ~-6 ~10 minecraft:stone_bricks
-fill ~-77 ~-6 ~18 ~-77 ~-6 ~18 minecraft:stone_bricks
-fill ~-76 ~-6 ~10 ~-76 ~-6 ~10 minecraft:gray_stained_glass
-fill ~-76 ~-6 ~18 ~-76 ~-6 ~18 minecraft:gray_stained_glass
-fill ~-75 ~-6 ~10 ~-74 ~-6 ~10 minecraft:stone_bricks
-fill ~-75 ~-6 ~18 ~-74 ~-6 ~18 minecraft:stone_bricks
-fill ~-64 ~-6 ~10 ~-57 ~-6 ~18 minecraft:spruce_planks
-fill ~-82 ~-6 ~11 ~-74 ~-6 ~11 minecraft:stone_bricks
-fill ~-82 ~-6 ~13 ~-74 ~-6 ~13 minecraft:stone_bricks
-fill ~-82 ~-6 ~15 ~-74 ~-6 ~15 minecraft:stone_bricks
-fill ~-82 ~-6 ~17 ~-74 ~-6 ~17 minecraft:stone_bricks
-fill ~-82 ~-6 ~12 ~-82 ~-6 ~12 minecraft:gray_stained_glass
-fill ~-82 ~-6 ~14 ~-82 ~-6 ~14 minecraft:gray_stained_glass
-fill ~-82 ~-6 ~16 ~-82 ~-6 ~16 minecraft:gray_stained_glass
-fill ~-81 ~-6 ~12 ~-75 ~-6 ~12 minecraft:stone_bricks
-fill ~-81 ~-6 ~14 ~-75 ~-6 ~14 minecraft:stone_bricks
-fill ~-81 ~-6 ~16 ~-75 ~-6 ~16 minecraft:stone_bricks
-fill ~-74 ~-6 ~12 ~-74 ~-6 ~12 minecraft:gray_stained_glass
-fill ~-74 ~-6 ~14 ~-74 ~-6 ~14 minecraft:gray_stained_glass
-fill ~-74 ~-6 ~16 ~-74 ~-6 ~16 minecraft:gray_stained_glass
-fill ~-82 ~-6 ~30 ~-74 ~-6 ~38 minecraft:bricks
-fill ~-82 ~-5 ~10 ~-74 ~-5 ~18 minecraft:stone_bricks
-fill ~-63 ~-5 ~10 ~-57 ~-5 ~18 minecraft:spruce_planks
-fill ~-81 ~-5 ~30 ~-75 ~-5 ~38 minecraft:bricks
-fill ~-82 ~-4 ~10 ~-74 ~-4 ~18 minecraft:stone_bricks
-fill ~-82 ~-3 ~10 ~-81 ~-3 ~10 minecraft:stone_bricks
-fill ~-82 ~-3 ~18 ~-81 ~-3 ~18 minecraft:stone_bricks
-fill ~-80 ~-3 ~10 ~-80 ~-3 ~10 minecraft:gray_stained_glass
-fill ~-80 ~-3 ~18 ~-80 ~-3 ~18 minecraft:gray_stained_glass
-fill ~-79 ~-3 ~10 ~-79 ~-3 ~10 minecraft:stone_bricks
-fill ~-79 ~-3 ~18 ~-79 ~-3 ~18 minecraft:stone_bricks
-fill ~-78 ~-3 ~10 ~-78 ~-3 ~10 minecraft:gray_stained_glass
-fill ~-78 ~-3 ~18 ~-78 ~-3 ~18 minecraft:gray_stained_glass
-fill ~-77 ~-3 ~10 ~-77 ~-3 ~10 minecraft:stone_bricks
-fill ~-77 ~-3 ~18 ~-77 ~-3 ~18 minecraft:stone_bricks
-fill ~-76 ~-3 ~10 ~-76 ~-3 ~10 minecraft:gray_stained_glass
-fill ~-76 ~-3 ~18 ~-76 ~-3 ~18 minecraft:gray_stained_glass
-fill ~-75 ~-3 ~10 ~-74 ~-3 ~10 minecraft:stone_bricks
-fill ~-75 ~-3 ~18 ~-74 ~-3 ~18 minecraft:stone_bricks
-fill ~-82 ~-3 ~11 ~-74 ~-3 ~11 minecraft:stone_bricks
-fill ~-82 ~-3 ~13 ~-74 ~-3 ~13 minecraft:stone_bricks
-fill ~-82 ~-3 ~15 ~-74 ~-3 ~15 minecraft:stone_bricks
-fill ~-82 ~-3 ~17 ~-74 ~-3 ~17 minecraft:stone_bricks
-fill ~-82 ~-3 ~12 ~-82 ~-3 ~12 minecraft:gray_stained_glass
-fill ~-82 ~-3 ~14 ~-82 ~-3 ~14 minecraft:gray_stained_glass
-fill ~-82 ~-3 ~16 ~-82 ~-3 ~16 minecraft:gray_stained_glass
-fill ~-81 ~-3 ~12 ~-75 ~-3 ~12 minecraft:stone_bricks
-fill ~-81 ~-3 ~14 ~-75 ~-3 ~14 minecraft:stone_bricks
-fill ~-81 ~-3 ~16 ~-75 ~-3 ~16 minecraft:stone_bricks
-fill ~-74 ~-3 ~12 ~-74 ~-3 ~12 minecraft:gray_stained_glass
-fill ~-74 ~-3 ~14 ~-74 ~-3 ~14 minecraft:gray_stained_glass
-fill ~-74 ~-3 ~16 ~-74 ~-3 ~16 minecraft:gray_stained_glass
-fill ~-82 ~-2 ~10 ~-74 ~-2 ~18 minecraft:stone_bricks
-fill ~-82 ~-1 ~10 ~-74 ~-1 ~18 minecraft:stone_bricks
-fill ~-82 ~0 ~10 ~-74 ~0 ~18 minecraft:waxed_oxidized_copper
-# 1.9.97 map update patches
-fill ~-85 ~-12 ~32 ~-85 ~-12 ~32 minecraft:short_grass
-fill ~-84 ~-12 ~33 ~-84 ~-12 ~33 minecraft:short_grass
-fill ~-65 ~-11 ~19 ~-65 ~-11 ~19 minecraft:allium
-fill ~-65 ~-11 ~21 ~-65 ~-11 ~22 minecraft:allium
-fill ~-60 ~-11 ~34 ~-60 ~-11 ~34 minecraft:allium
-fill ~-59 ~-11 ~32 ~-59 ~-11 ~33 minecraft:allium
-fill ~-58 ~-11 ~34 ~-58 ~-11 ~34 minecraft:allium
-fill ~-66 ~-11 ~10 ~-66 ~-11 ~10 minecraft:cornflower
-fill ~-64 ~-11 ~9 ~-64 ~-11 ~9 minecraft:cornflower
-fill ~-79 ~-11 ~22 ~-79 ~-11 ~22 minecraft:fern
-fill ~-76 ~-11 ~23 ~-76 ~-11 ~23 minecraft:fern
-fill ~-74 ~-11 ~22 ~-74 ~-11 ~22 minecraft:fern
-fill ~-72 ~-11 ~8 ~-72 ~-11 ~8 minecraft:orange_tulip
-fill ~-72 ~-11 ~11 ~-72 ~-11 ~11 minecraft:orange_tulip
-fill ~-72 ~-11 ~13 ~-72 ~-11 ~13 minecraft:orange_tulip
-fill ~-70 ~-11 ~8 ~-70 ~-11 ~9 minecraft:orange_tulip
-fill ~-68 ~-11 ~20 ~-67 ~-11 ~20 minecraft:orange_tulip
-fill ~-67 ~-11 ~16 ~-67 ~-11 ~16 minecraft:orange_tulip
-fill ~-67 ~-11 ~19 ~-67 ~-11 ~19 minecraft:orange_tulip
-fill ~-67 ~-11 ~14 ~-66 ~-11 ~14 minecraft:orange_tulip
-fill ~-66 ~-11 ~12 ~-66 ~-11 ~12 minecraft:orange_tulip
-fill ~-59 ~-11 ~27 ~-59 ~-11 ~27 minecraft:orange_tulip
-fill ~-58 ~-11 ~30 ~-58 ~-11 ~30 minecraft:orange_tulip
-fill ~-68 ~-11 ~21 ~-68 ~-11 ~21 minecraft:oxeye_daisy
-fill ~-66 ~-11 ~8 ~-66 ~-11 ~8 minecraft:oxeye_daisy
-fill ~-62 ~-11 ~32 ~-62 ~-11 ~32 minecraft:oxeye_daisy
-fill ~-59 ~-11 ~30 ~-59 ~-11 ~30 minecraft:oxeye_daisy
-fill ~-58 ~-11 ~31 ~-58 ~-11 ~31 minecraft:oxeye_daisy
-fill ~-71 ~-11 ~14 ~-71 ~-11 ~14 minecraft:red_tulip
-fill ~-64 ~-11 ~19 ~-64 ~-11 ~19 minecraft:red_tulip
-fill ~-62 ~-11 ~9 ~-62 ~-11 ~9 minecraft:red_tulip
-fill ~-88 ~-11 ~9 ~-88 ~-11 ~9 minecraft:short_grass
-fill ~-86 ~-11 ~28 ~-86 ~-11 ~28 minecraft:short_grass
-fill ~-80 ~-11 ~27 ~-80 ~-11 ~27 minecraft:short_grass
-fill ~-78 ~-11 ~23 ~-78 ~-11 ~23 minecraft:short_grass
-fill ~-75 ~-11 ~8 ~-75 ~-11 ~8 minecraft:short_grass
-fill ~-75 ~-11 ~20 ~-75 ~-11 ~20 minecraft:short_grass
-fill ~-74 ~-11 ~21 ~-74 ~-11 ~21 minecraft:short_grass
-fill ~-71 ~-11 ~11 ~-71 ~-11 ~11 minecraft:short_grass
-fill ~-68 ~-11 ~32 ~-68 ~-11 ~32 minecraft:short_grass
-fill ~-67 ~-11 ~13 ~-67 ~-11 ~13 minecraft:short_grass
-fill ~-67 ~-11 ~15 ~-67 ~-11 ~15 minecraft:short_grass
-fill ~-67 ~-11 ~28 ~-67 ~-11 ~28 minecraft:short_grass
-fill ~-67 ~-11 ~38 ~-67 ~-11 ~38 minecraft:short_grass
-fill ~-66 ~-11 ~9 ~-66 ~-11 ~9 minecraft:short_grass
-fill ~-65 ~-11 ~20 ~-65 ~-11 ~20 minecraft:short_grass
-fill ~-63 ~-11 ~19 ~-63 ~-11 ~19 minecraft:short_grass
-fill ~-62 ~-11 ~27 ~-62 ~-11 ~27 minecraft:short_grass
-fill ~-61 ~-11 ~33 ~-61 ~-11 ~33 minecraft:short_grass
-fill ~-60 ~-11 ~29 ~-60 ~-11 ~29 minecraft:short_grass
-fill ~-58 ~-11 ~32 ~-58 ~-11 ~32 minecraft:short_grass
-fill ~-57 ~-11 ~19 ~-57 ~-11 ~19 minecraft:short_grass
-fill ~-57 ~-11 ~31 ~-57 ~-11 ~31 minecraft:short_grass
-fill ~-87 ~-11 ~28 ~-87 ~-11 ~28 minecraft:tall_grass[half=lower]
-fill ~-75 ~-11 ~23 ~-75 ~-11 ~23 minecraft:tall_grass[half=lower]
-fill ~-72 ~-11 ~9 ~-72 ~-11 ~9 minecraft:tall_grass[half=lower]
-fill ~-64 ~-11 ~20 ~-64 ~-11 ~20 minecraft:tall_grass[half=lower]
-fill ~-64 ~-11 ~26 ~-64 ~-11 ~26 minecraft:tall_grass[half=lower]
-fill ~-60 ~-11 ~31 ~-60 ~-11 ~31 minecraft:tall_grass[half=lower]
-fill ~-66 ~-11 ~18 ~-66 ~-11 ~18 minecraft:white_tulip
-fill ~-58 ~-11 ~21 ~-58 ~-11 ~22 minecraft:white_tulip
-fill ~-87 ~-10 ~28 ~-87 ~-10 ~28 minecraft:tall_grass[half=upper]
-fill ~-75 ~-10 ~23 ~-75 ~-10 ~23 minecraft:tall_grass[half=upper]
-fill ~-72 ~-10 ~9 ~-72 ~-10 ~9 minecraft:tall_grass[half=upper]
-fill ~-64 ~-10 ~20 ~-64 ~-10 ~20 minecraft:tall_grass[half=upper]
-fill ~-64 ~-10 ~26 ~-64 ~-10 ~26 minecraft:tall_grass[half=upper]
-fill ~-60 ~-10 ~31 ~-60 ~-10 ~31 minecraft:tall_grass[half=upper]
-# 1.9.117 relief map update patches
-fill ~-65 ~-13 ~28 ~-62 ~-13 ~28 minecraft:grass_block
-fill ~-65 ~-13 ~30 ~-59 ~-13 ~30 minecraft:grass_block
-fill ~-65 ~-13 ~29 ~-58 ~-13 ~29 minecraft:grass_block
-fill ~-64 ~-13 ~31 ~-59 ~-13 ~33 minecraft:grass_block
-fill ~-63 ~-13 ~34 ~-59 ~-13 ~36 minecraft:grass_block
-fill ~-62 ~-13 ~37 ~-59 ~-13 ~38 minecraft:grass_block
-fill ~-62 ~-13 ~39 ~-58 ~-13 ~39 minecraft:grass_block
-fill ~-58 ~-13 ~28 ~-57 ~-13 ~28 minecraft:grass_block
-fill ~-65 ~-12 ~28 ~-62 ~-12 ~28 minecraft:air
-fill ~-65 ~-12 ~29 ~-61 ~-12 ~29 minecraft:air
-fill ~-65 ~-12 ~30 ~-60 ~-12 ~30 minecraft:air
-fill ~-64 ~-12 ~32 ~-63 ~-12 ~32 minecraft:air
-fill ~-64 ~-12 ~33 ~-62 ~-12 ~33 minecraft:air
-fill ~-64 ~-12 ~31 ~-61 ~-12 ~31 minecraft:air
-fill ~-63 ~-12 ~34 ~-61 ~-12 ~34 minecraft:air
-fill ~-63 ~-12 ~35 ~-59 ~-12 ~36 minecraft:air
-fill ~-62 ~-12 ~37 ~-59 ~-12 ~38 minecraft:air
-fill ~-62 ~-12 ~39 ~-58 ~-12 ~39 minecraft:air
-fill ~-61 ~-12 ~32 ~-60 ~-12 ~32 minecraft:air
-fill ~-60 ~-12 ~33 ~-60 ~-12 ~33 minecraft:air
-fill ~-59 ~-12 ~31 ~-59 ~-12 ~31 minecraft:air
-fill ~-59 ~-12 ~34 ~-59 ~-12 ~34 minecraft:air
-fill ~-59 ~-12 ~29 ~-58 ~-12 ~29 minecraft:air
-fill ~-58 ~-12 ~28 ~-57 ~-12 ~28 minecraft:air
-fill ~-60 ~-12 ~34 ~-60 ~-12 ~34 minecraft:allium
-fill ~-59 ~-12 ~32 ~-59 ~-12 ~33 minecraft:allium
-fill ~-62 ~-12 ~32 ~-62 ~-12 ~32 minecraft:oxeye_daisy
-fill ~-59 ~-12 ~30 ~-59 ~-12 ~30 minecraft:oxeye_daisy
-fill ~-61 ~-12 ~33 ~-61 ~-12 ~33 minecraft:short_grass
-fill ~-60 ~-12 ~29 ~-60 ~-12 ~29 minecraft:short_grass
-fill ~-60 ~-12 ~31 ~-60 ~-12 ~31 minecraft:short_grass
-fill ~-62 ~-11 ~32 ~-62 ~-11 ~32 minecraft:air
-fill ~-61 ~-11 ~33 ~-61 ~-11 ~33 minecraft:air
-fill ~-60 ~-11 ~29 ~-60 ~-11 ~29 minecraft:air
-fill ~-60 ~-11 ~31 ~-60 ~-11 ~31 minecraft:air
-fill ~-60 ~-11 ~34 ~-60 ~-11 ~34 minecraft:air
-fill ~-59 ~-11 ~30 ~-59 ~-11 ~30 minecraft:air
-fill ~-59 ~-11 ~32 ~-59 ~-11 ~33 minecraft:air
-fill ~-85 ~-11 ~28 ~-84 ~-11 ~28 minecraft:grass_block
-fill ~-84 ~-11 ~19 ~-84 ~-11 ~19 minecraft:grass_block
-fill ~-83 ~-11 ~20 ~-83 ~-11 ~20 minecraft:grass_block
-fill ~-80 ~-11 ~21 ~-73 ~-11 ~21 minecraft:grass_block
-fill ~-76 ~-11 ~22 ~-74 ~-11 ~22 minecraft:grass_block
-fill ~-67 ~-11 ~28 ~-67 ~-11 ~28 minecraft:grass_block
-fill ~-67 ~-11 ~37 ~-67 ~-11 ~37 minecraft:grass_block
-fill ~-74 ~-10 ~22 ~-74 ~-10 ~22 minecraft:fern
-fill ~-74 ~-10 ~21 ~-74 ~-10 ~21 minecraft:short_grass
-fill ~-67 ~-10 ~28 ~-67 ~-10 ~28 minecraft:short_grass
-fillbiome ~-88 ~-20 ~8 ~-73 ~8 ~23 minecraft:plains
-fillbiome ~-72 ~-20 ~8 ~-57 ~8 ~23 minecraft:plains
-fillbiome ~-88 ~-20 ~24 ~-73 ~8 ~39 minecraft:plains
-fillbiome ~-72 ~-20 ~24 ~-57 ~8 ~39 minecraft:plains
+fill ~-120 ~-24 ~0 ~-81 ~-5 ~39 minecraft:air
+fill ~-120 ~-4 ~0 ~-81 ~15 ~39 minecraft:air
+fill ~-120 ~16 ~0 ~-81 ~35 ~39 minecraft:air
+fill ~-120 ~36 ~0 ~-81 ~48 ~39 minecraft:air
+fill ~-120 ~-24 ~0 ~-81 ~-12 ~39 minecraft:deepslate
+fill ~-120 ~-11 ~0 ~-81 ~-10 ~39 minecraft:stone
+fill ~-120 ~-9 ~0 ~-81 ~-5 ~37 minecraft:stone
+fill ~-90 ~-9 ~38 ~-81 ~-4 ~38 minecraft:stone_bricks
+fill ~-120 ~-9 ~38 ~-91 ~-3 ~39 minecraft:stone
+setblock ~-85 ~-9 ~39 minecraft:mossy_stone_bricks
+setblock ~-84 ~-9 ~39 minecraft:stone_bricks
+fill ~-90 ~-9 ~39 ~-86 ~-9 ~39 minecraft:stone_bricks
+fill ~-83 ~-9 ~39 ~-82 ~-9 ~39 minecraft:mossy_stone_bricks
+setblock ~-81 ~-9 ~39 minecraft:stone_bricks
+fill ~-90 ~-8 ~39 ~-90 ~2 ~39 minecraft:stone_bricks
+fill ~-88 ~-8 ~39 ~-88 ~2 ~39 minecraft:ladder[facing=south]
+setblock ~-86 ~-5 ~39 minecraft:stone_bricks
+fill ~-86 ~-3 ~39 ~-86 ~2 ~39 minecraft:stone_bricks
+fill ~-120 ~-4 ~0 ~-119 ~-4 ~1 minecraft:stone
+fill ~-118 ~-4 ~0 ~-81 ~-4 ~1 minecraft:dirt
+fill ~-120 ~-4 ~2 ~-118 ~-4 ~3 minecraft:stone
+fill ~-117 ~-4 ~2 ~-81 ~-4 ~3 minecraft:dirt
+fill ~-110 ~-4 ~4 ~-81 ~-4 ~4 minecraft:dirt
+fill ~-120 ~-4 ~4 ~-111 ~-4 ~4 minecraft:stone
+fill ~-120 ~-4 ~5 ~-106 ~-4 ~5 minecraft:stone
+setblock ~-81 ~-4 ~5 minecraft:stone
+fill ~-105 ~-4 ~5 ~-82 ~-4 ~5 minecraft:dirt
+fill ~-120 ~-4 ~6 ~-102 ~-4 ~6 minecraft:stone
+fill ~-82 ~-4 ~6 ~-81 ~-4 ~6 minecraft:stone
+fill ~-101 ~-4 ~6 ~-83 ~-4 ~6 minecraft:dirt
+fill ~-86 ~-4 ~7 ~-81 ~-4 ~7 minecraft:stone
+fill ~-120 ~-4 ~7 ~-96 ~-4 ~7 minecraft:stone
+fill ~-95 ~-4 ~7 ~-87 ~-4 ~7 minecraft:dirt
+fill ~-120 ~-4 ~8 ~-81 ~-4 ~37 minecraft:stone
+fill ~-86 ~-4 ~39 ~-81 ~-4 ~39 minecraft:stone_bricks
+fill ~-120 ~-3 ~0 ~-81 ~-3 ~13 minecraft:dirt
+fill ~-85 ~-3 ~14 ~-81 ~-3 ~14 minecraft:stone
+fill ~-120 ~-3 ~14 ~-86 ~-3 ~14 minecraft:dirt
+fill ~-120 ~-3 ~15 ~-97 ~-3 ~15 minecraft:dirt
+fill ~-96 ~-3 ~15 ~-81 ~-3 ~15 minecraft:stone
+fill ~-120 ~-3 ~16 ~-119 ~-3 ~16 minecraft:stone
+fill ~-107 ~-3 ~16 ~-81 ~-3 ~16 minecraft:stone
+fill ~-118 ~-3 ~16 ~-108 ~-3 ~16 minecraft:dirt
+fill ~-120 ~-3 ~17 ~-81 ~-3 ~37 minecraft:stone
+fill ~-90 ~-3 ~38 ~-86 ~2 ~38 minecraft:stone_bricks
+fill ~-85 ~-3 ~38 ~-81 ~-2 ~39 minecraft:stone
+fill ~-120 ~-2 ~0 ~-81 ~-2 ~21 minecraft:dirt
+fill ~-120 ~-2 ~22 ~-90 ~-2 ~22 minecraft:dirt
+fill ~-89 ~-2 ~22 ~-81 ~-2 ~22 minecraft:stone
+fill ~-120 ~-2 ~23 ~-93 ~-2 ~23 minecraft:dirt
+fill ~-92 ~-2 ~23 ~-81 ~-2 ~23 minecraft:stone
+fill ~-95 ~-2 ~24 ~-81 ~-2 ~24 minecraft:stone
+fill ~-120 ~-2 ~24 ~-96 ~-2 ~24 minecraft:dirt
+fill ~-97 ~-2 ~25 ~-81 ~-2 ~25 minecraft:stone
+fill ~-120 ~-2 ~25 ~-98 ~-2 ~25 minecraft:dirt
+fill ~-120 ~-2 ~26 ~-100 ~-2 ~26 minecraft:dirt
+fill ~-99 ~-2 ~26 ~-81 ~-2 ~26 minecraft:stone
+fill ~-120 ~-2 ~27 ~-101 ~-2 ~27 minecraft:dirt
+fill ~-100 ~-2 ~27 ~-81 ~-2 ~27 minecraft:stone
+fill ~-120 ~-2 ~28 ~-102 ~-2 ~29 minecraft:dirt
+fill ~-101 ~-2 ~28 ~-81 ~-2 ~29 minecraft:stone
+fill ~-102 ~-2 ~30 ~-81 ~-2 ~30 minecraft:stone
+fill ~-120 ~-2 ~30 ~-103 ~-2 ~30 minecraft:dirt
+fill ~-103 ~-2 ~31 ~-81 ~-2 ~32 minecraft:stone
+fill ~-120 ~-2 ~31 ~-104 ~-2 ~32 minecraft:dirt
+fill ~-120 ~-2 ~33 ~-105 ~-2 ~34 minecraft:dirt
+fill ~-104 ~-2 ~33 ~-81 ~-2 ~34 minecraft:stone
+fill ~-105 ~-2 ~35 ~-81 ~-2 ~35 minecraft:stone
+fill ~-120 ~-2 ~35 ~-106 ~-2 ~35 minecraft:dirt
+fill ~-120 ~-2 ~36 ~-107 ~-2 ~37 minecraft:dirt
+fill ~-106 ~-2 ~36 ~-81 ~-2 ~37 minecraft:stone
+fill ~-120 ~-2 ~38 ~-108 ~-2 ~39 minecraft:dirt
+fill ~-107 ~-2 ~38 ~-91 ~-2 ~39 minecraft:stone
+fill ~-87 ~-1 ~0 ~-84 ~-1 ~0 minecraft:dirt_path
+setblock ~-81 ~-1 ~0 minecraft:coarse_dirt
+setblock ~-83 ~-1 ~0 minecraft:coarse_dirt
+setblock ~-82 ~-1 ~0 minecraft:dirt_path
+fill ~-91 ~-1 ~0 ~-89 ~-1 ~0 minecraft:dirt_path
+fill ~-118 ~-1 ~0 ~-92 ~-1 ~0 minecraft:grass_block
+setblock ~-88 ~-1 ~0 minecraft:coarse_dirt
+fill ~-120 ~-1 ~0 ~-119 ~-1 ~1 minecraft:dirt
+fill ~-118 ~-1 ~1 ~-89 ~-1 ~1 minecraft:grass_block
+fill ~-88 ~-1 ~1 ~-87 ~-1 ~1 minecraft:stone
+setblock ~-89 ~-1 ~2 minecraft:mossy_cobblestone
+setblock ~-87 ~-1 ~2 minecraft:cobblestone
+setblock ~-88 ~-1 ~2 minecraft:stone
+fill ~-86 ~-1 ~1 ~-81 ~-1 ~3 minecraft:grass_block
+fill ~-117 ~-1 ~2 ~-90 ~-1 ~3 minecraft:grass_block
+fill ~-120 ~-1 ~2 ~-118 ~-1 ~3 minecraft:dirt
+setblock ~-89 ~-1 ~3 minecraft:cobblestone
+setblock ~-87 ~-1 ~3 minecraft:stone
+setblock ~-88 ~-1 ~3 minecraft:andesite
+fill ~-120 ~-1 ~4 ~-111 ~-1 ~4 minecraft:dirt
+fill ~-110 ~-1 ~4 ~-81 ~-1 ~4 minecraft:grass_block
+fill ~-105 ~-1 ~5 ~-82 ~-1 ~5 minecraft:grass_block
+setblock ~-81 ~-1 ~5 minecraft:dirt
+fill ~-120 ~-1 ~5 ~-106 ~-1 ~5 minecraft:dirt
+fill ~-120 ~-1 ~6 ~-102 ~-1 ~6 minecraft:dirt
+fill ~-82 ~-1 ~6 ~-81 ~-1 ~6 minecraft:dirt
+fill ~-101 ~-1 ~6 ~-83 ~-1 ~6 minecraft:grass_block
+fill ~-120 ~-1 ~7 ~-96 ~-1 ~7 minecraft:dirt
+fill ~-95 ~-1 ~7 ~-87 ~-1 ~7 minecraft:grass_block
+fill ~-86 ~-1 ~7 ~-81 ~-1 ~7 minecraft:dirt
+fill ~-120 ~-1 ~8 ~-81 ~-1 ~37 minecraft:dirt
+fill ~-85 ~-1 ~38 ~-81 ~1 ~39 minecraft:dirt
+fill ~-120 ~-1 ~38 ~-91 ~0 ~39 minecraft:dirt
+setblock ~-93 ~0 ~0 minecraft:allium
+setblock ~-112 ~0 ~0 minecraft:short_grass
+setblock ~-105 ~0 ~0 minecraft:short_grass
+fill ~-120 ~0 ~0 ~-119 ~0 ~1 minecraft:grass_block
+setblock ~-116 ~0 ~1 minecraft:short_grass
+setblock ~-103 ~0 ~1 minecraft:short_grass
+setblock ~-113 ~0 ~1 minecraft:short_grass
+setblock ~-100 ~0 ~1 minecraft:short_grass
+setblock ~-88 ~0 ~2 minecraft:mossy_cobblestone
+setblock ~-109 ~0 ~2 minecraft:short_grass
+setblock ~-97 ~0 ~2 minecraft:azure_bluet
+setblock ~-95 ~0 ~2 minecraft:short_grass
+setblock ~-105 ~0 ~2 minecraft:dandelion
+fill ~-117 ~0 ~1 ~-117 ~0 ~3 minecraft:oak_log[axis=z]
+fill ~-120 ~0 ~2 ~-118 ~0 ~3 minecraft:grass_block
+setblock ~-102 ~0 ~3 minecraft:short_grass
+setblock ~-93 ~0 ~3 minecraft:short_grass
+setblock ~-100 ~0 ~3 minecraft:short_grass
+fill ~-83 ~0 ~3 ~-82 ~0 ~3 minecraft:oak_leaves[persistent=true]
+setblock ~-106 ~0 ~4 minecraft:short_grass
+setblock ~-88 ~0 ~4 minecraft:short_grass
+fill ~-120 ~0 ~4 ~-111 ~0 ~4 minecraft:grass_block
+setblock ~-81 ~0 ~5 minecraft:grass_block
+setblock ~-104 ~0 ~5 minecraft:short_grass
+fill ~-120 ~0 ~5 ~-106 ~0 ~5 minecraft:grass_block
+setblock ~-89 ~0 ~6 minecraft:short_grass
+fill ~-120 ~0 ~6 ~-102 ~0 ~6 minecraft:grass_block
+fill ~-82 ~0 ~6 ~-81 ~0 ~6 minecraft:grass_block
+setblock ~-98 ~0 ~6 minecraft:azure_bluet
+setblock ~-93 ~0 ~7 minecraft:short_grass
+fill ~-120 ~0 ~7 ~-96 ~0 ~7 minecraft:grass_block
+fill ~-86 ~0 ~7 ~-81 ~0 ~7 minecraft:grass_block
+fill ~-120 ~0 ~8 ~-81 ~0 ~13 minecraft:grass_block
+fill ~-120 ~0 ~14 ~-86 ~0 ~14 minecraft:grass_block
+fill ~-85 ~0 ~14 ~-81 ~0 ~14 minecraft:dirt
+fill ~-96 ~0 ~15 ~-81 ~0 ~15 minecraft:dirt
+fill ~-120 ~0 ~15 ~-97 ~0 ~15 minecraft:grass_block
+fill ~-120 ~0 ~16 ~-119 ~0 ~16 minecraft:dirt
+fill ~-107 ~0 ~16 ~-81 ~0 ~16 minecraft:dirt
+fill ~-118 ~0 ~16 ~-108 ~0 ~16 minecraft:grass_block
+fill ~-120 ~0 ~17 ~-81 ~0 ~37 minecraft:dirt
+setblock ~-120 ~1 ~3 minecraft:short_grass
+setblock ~-118 ~1 ~3 minecraft:azure_bluet
+setblock ~-112 ~1 ~4 minecraft:poppy
+setblock ~-117 ~1 ~4 minecraft:oak_log[axis=z]
+setblock ~-113 ~1 ~5 minecraft:short_grass
+setblock ~-107 ~1 ~5 minecraft:short_grass
+setblock ~-117 ~1 ~5 minecraft:allium
+setblock ~-112 ~1 ~6 minecraft:allium
+setblock ~-104 ~1 ~6 minecraft:short_grass
+setblock ~-119 ~1 ~7 minecraft:short_grass
+setblock ~-93 ~1 ~8 minecraft:allium
+setblock ~-85 ~1 ~8 minecraft:short_grass
+setblock ~-117 ~1 ~9 minecraft:short_grass
+setblock ~-115 ~1 ~9 minecraft:short_grass
+setblock ~-88 ~1 ~10 minecraft:short_grass
+setblock ~-85 ~1 ~10 minecraft:short_grass
+setblock ~-93 ~1 ~10 minecraft:short_grass
+setblock ~-95 ~1 ~10 minecraft:short_grass
+setblock ~-106 ~1 ~10 minecraft:poppy
+setblock ~-103 ~1 ~10 minecraft:cornflower
+setblock ~-92 ~1 ~11 minecraft:short_grass
+fill ~-85 ~1 ~11 ~-84 ~1 ~11 minecraft:short_grass
+setblock ~-109 ~1 ~12 minecraft:short_grass
+fill ~-102 ~1 ~12 ~-101 ~1 ~12 minecraft:short_grass
+setblock ~-98 ~1 ~13 minecraft:short_grass
+setblock ~-87 ~1 ~13 minecraft:short_grass
+setblock ~-99 ~1 ~13 minecraft:oxeye_daisy
+setblock ~-107 ~1 ~13 minecraft:cornflower
+fill ~-112 ~1 ~13 ~-112 ~1 ~14 minecraft:oak_leaves[persistent=true]
+setblock ~-119 ~1 ~14 minecraft:short_grass
+fill ~-85 ~1 ~14 ~-81 ~1 ~14 minecraft:grass_block
+setblock ~-108 ~1 ~14 minecraft:poppy
+fill ~-113 ~1 ~14 ~-113 ~1 ~15 minecraft:short_grass
+setblock ~-116 ~1 ~15 minecraft:short_grass
+setblock ~-117 ~1 ~15 minecraft:oxeye_daisy
+setblock ~-110 ~1 ~15 minecraft:short_grass
+setblock ~-98 ~1 ~15 minecraft:short_grass
+setblock ~-111 ~1 ~15 minecraft:allium
+fill ~-96 ~1 ~15 ~-81 ~1 ~15 minecraft:grass_block
+fill ~-107 ~1 ~16 ~-81 ~1 ~16 minecraft:grass_block
+setblock ~-109 ~1 ~16 minecraft:allium
+setblock ~-112 ~1 ~16 minecraft:short_grass
+fill ~-120 ~1 ~16 ~-119 ~1 ~16 minecraft:grass_block
+fill ~-120 ~1 ~17 ~-81 ~1 ~21 minecraft:grass_block
+fill ~-120 ~1 ~22 ~-90 ~1 ~22 minecraft:grass_block
+fill ~-89 ~1 ~22 ~-81 ~1 ~22 minecraft:dirt
+fill ~-120 ~1 ~23 ~-93 ~1 ~23 minecraft:grass_block
+fill ~-92 ~1 ~23 ~-81 ~1 ~23 minecraft:dirt
+fill ~-95 ~1 ~24 ~-81 ~1 ~24 minecraft:dirt
+fill ~-120 ~1 ~24 ~-96 ~1 ~24 minecraft:grass_block
+fill ~-120 ~1 ~25 ~-98 ~1 ~25 minecraft:grass_block
+fill ~-97 ~1 ~25 ~-81 ~1 ~25 minecraft:dirt
+fill ~-99 ~1 ~26 ~-81 ~1 ~26 minecraft:dirt
+fill ~-120 ~1 ~26 ~-100 ~1 ~26 minecraft:grass_block
+fill ~-120 ~1 ~27 ~-101 ~1 ~27 minecraft:grass_block
+fill ~-100 ~1 ~27 ~-81 ~1 ~27 minecraft:dirt
+fill ~-120 ~1 ~28 ~-102 ~1 ~29 minecraft:grass_block
+fill ~-101 ~1 ~28 ~-81 ~1 ~29 minecraft:dirt
+fill ~-102 ~1 ~30 ~-81 ~1 ~30 minecraft:dirt
+fill ~-120 ~1 ~30 ~-103 ~1 ~30 minecraft:grass_block
+fill ~-120 ~1 ~31 ~-104 ~1 ~32 minecraft:grass_block
+fill ~-103 ~1 ~31 ~-81 ~1 ~32 minecraft:dirt
+fill ~-104 ~1 ~33 ~-81 ~1 ~34 minecraft:dirt
+fill ~-120 ~1 ~33 ~-105 ~1 ~34 minecraft:grass_block
+fill ~-120 ~1 ~35 ~-106 ~1 ~35 minecraft:grass_block
+fill ~-105 ~1 ~35 ~-81 ~1 ~35 minecraft:dirt
+fill ~-120 ~1 ~36 ~-107 ~1 ~37 minecraft:grass_block
+fill ~-106 ~1 ~36 ~-81 ~1 ~37 minecraft:dirt
+fill ~-107 ~1 ~38 ~-91 ~1 ~39 minecraft:dirt
+fill ~-120 ~1 ~38 ~-108 ~1 ~39 minecraft:grass_block
+setblock ~-81 ~2 ~15 minecraft:azure_bluet
+setblock ~-107 ~2 ~16 minecraft:azure_bluet
+fill ~-95 ~2 ~16 ~-93 ~2 ~16 minecraft:short_grass
+setblock ~-86 ~2 ~16 minecraft:short_grass
+setblock ~-88 ~2 ~17 minecraft:short_grass
+fill ~-113 ~2 ~17 ~-112 ~2 ~17 minecraft:short_grass
+setblock ~-83 ~2 ~17 minecraft:short_grass
+setblock ~-96 ~2 ~17 minecraft:allium
+setblock ~-117 ~2 ~17 minecraft:cornflower
+setblock ~-118 ~2 ~18 minecraft:short_grass
+fill ~-111 ~2 ~18 ~-111 ~6 ~18 minecraft:oak_log
+setblock ~-98 ~2 ~18 minecraft:short_grass
+setblock ~-102 ~2 ~18 minecraft:azure_bluet
+fill ~-110 ~2 ~18 ~-110 ~2 ~19 minecraft:short_grass
+setblock ~-100 ~2 ~19 minecraft:poppy
+setblock ~-117 ~2 ~19 minecraft:short_grass
+setblock ~-85 ~2 ~19 minecraft:short_grass
+setblock ~-102 ~2 ~19 minecraft:short_grass
+setblock ~-111 ~2 ~19 minecraft:dandelion
+setblock ~-81 ~2 ~20 minecraft:short_grass
+setblock ~-83 ~2 ~20 minecraft:short_grass
+fill ~-98 ~2 ~20 ~-98 ~2 ~21 minecraft:short_grass
+setblock ~-85 ~2 ~21 minecraft:short_grass
+setblock ~-100 ~2 ~21 minecraft:short_grass
+setblock ~-120 ~2 ~21 minecraft:dandelion
+setblock ~-116 ~2 ~22 minecraft:short_grass
+setblock ~-103 ~2 ~22 minecraft:azure_bluet
+fill ~-89 ~2 ~22 ~-81 ~2 ~22 minecraft:grass_block
+setblock ~-107 ~2 ~22 minecraft:short_grass
+setblock ~-108 ~2 ~22 minecraft:cornflower
+setblock ~-93 ~2 ~23 minecraft:poppy
+setblock ~-99 ~2 ~23 minecraft:short_grass
+fill ~-92 ~2 ~23 ~-81 ~2 ~23 minecraft:grass_block
+setblock ~-100 ~2 ~23 minecraft:cornflower
+fill ~-108 ~2 ~23 ~-107 ~2 ~23 minecraft:short_grass
+setblock ~-101 ~2 ~23 minecraft:poppy
+fill ~-119 ~2 ~23 ~-119 ~2 ~24 minecraft:short_grass
+setblock ~-110 ~2 ~24 minecraft:short_grass
+fill ~-95 ~2 ~24 ~-81 ~2 ~24 minecraft:grass_block
+fill ~-100 ~2 ~24 ~-99 ~2 ~24 minecraft:short_grass
+fill ~-97 ~2 ~25 ~-81 ~2 ~25 minecraft:grass_block
+setblock ~-111 ~2 ~25 minecraft:poppy
+fill ~-99 ~2 ~26 ~-81 ~2 ~26 minecraft:grass_block
+setblock ~-118 ~2 ~26 minecraft:allium
+setblock ~-113 ~2 ~27 minecraft:short_grass
+fill ~-100 ~2 ~27 ~-81 ~2 ~27 minecraft:grass_block
+setblock ~-102 ~2 ~28 minecraft:short_grass
+setblock ~-120 ~2 ~28 minecraft:short_grass
+setblock ~-111 ~2 ~28 minecraft:short_grass
+fill ~-101 ~2 ~28 ~-81 ~2 ~29 minecraft:grass_block
+setblock ~-110 ~2 ~29 minecraft:short_grass
+setblock ~-103 ~2 ~29 minecraft:short_grass
+fill ~-102 ~2 ~30 ~-81 ~2 ~30 minecraft:grass_block
+setblock ~-112 ~2 ~30 minecraft:short_grass
+setblock ~-109 ~2 ~31 minecraft:short_grass
+fill ~-103 ~2 ~31 ~-81 ~2 ~31 minecraft:grass_block
+setblock ~-81 ~2 ~32 minecraft:dirt_path
+fill ~-103 ~2 ~32 ~-82 ~2 ~32 minecraft:grass_block
+fill ~-115 ~2 ~32 ~-114 ~2 ~32 minecraft:short_grass
+setblock ~-113 ~2 ~32 minecraft:allium
+fill ~-82 ~2 ~33 ~-81 ~2 ~33 minecraft:dirt_path
+setblock ~-117 ~2 ~33 minecraft:azure_bluet
+fill ~-104 ~2 ~33 ~-83 ~2 ~34 minecraft:grass_block
+setblock ~-116 ~2 ~34 minecraft:poppy
+setblock ~-82 ~2 ~34 minecraft:dirt_path
+setblock ~-81 ~2 ~34 minecraft:coarse_dirt
+setblock ~-114 ~2 ~35 minecraft:short_grass
+fill ~-105 ~2 ~35 ~-84 ~2 ~35 minecraft:grass_block
+fill ~-82 ~2 ~35 ~-82 ~2 ~36 minecraft:coarse_dirt
+fill ~-81 ~2 ~35 ~-81 ~2 ~36 minecraft:dirt_path
+fill ~-83 ~2 ~35 ~-83 ~2 ~36 minecraft:dirt_path
+fill ~-113 ~2 ~36 ~-112 ~2 ~36 minecraft:short_grass
+fill ~-106 ~2 ~36 ~-84 ~2 ~36 minecraft:grass_block
+setblock ~-119 ~2 ~36 minecraft:cornflower
+setblock ~-115 ~2 ~36 minecraft:short_grass
+fill ~-106 ~2 ~37 ~-85 ~2 ~37 minecraft:grass_block
+fill ~-84 ~2 ~37 ~-81 ~2 ~37 minecraft:dirt_path
+setblock ~-82 ~2 ~38 minecraft:coarse_dirt
+fill ~-85 ~2 ~38 ~-83 ~2 ~38 minecraft:dirt_path
+setblock ~-81 ~2 ~38 minecraft:dirt_path
+fill ~-107 ~2 ~38 ~-91 ~2 ~39 minecraft:grass_block
+setblock ~-81 ~2 ~39 minecraft:coarse_dirt
+setblock ~-109 ~2 ~39 minecraft:short_grass
+setblock ~-117 ~2 ~39 minecraft:dandelion
+fill ~-85 ~2 ~39 ~-82 ~2 ~39 minecraft:dirt_path
+setblock ~-119 ~2 ~39 minecraft:cornflower
+setblock ~-83 ~3 ~23 minecraft:poppy
+setblock ~-88 ~3 ~24 minecraft:short_grass
+setblock ~-82 ~3 ~24 minecraft:short_grass
+setblock ~-86 ~3 ~24 minecraft:oxeye_daisy
+setblock ~-87 ~3 ~25 minecraft:short_grass
+setblock ~-95 ~3 ~25 minecraft:short_grass
+fill ~-90 ~3 ~26 ~-90 ~9 ~26 minecraft:birch_log
+setblock ~-92 ~3 ~26 minecraft:short_grass
+setblock ~-82 ~3 ~26 minecraft:short_grass
+setblock ~-92 ~3 ~27 minecraft:poppy
+setblock ~-94 ~3 ~27 minecraft:short_grass
+setblock ~-87 ~3 ~28 minecraft:short_grass
+fill ~-85 ~3 ~29 ~-85 ~7 ~29 minecraft:oak_log
+setblock ~-84 ~3 ~30 minecraft:azure_bluet
+setblock ~-82 ~3 ~30 minecraft:short_grass
+setblock ~-85 ~3 ~31 minecraft:oxeye_daisy
+fill ~-100 ~3 ~31 ~-100 ~7 ~31 minecraft:oak_log
+setblock ~-103 ~3 ~31 minecraft:short_grass
+setblock ~-83 ~3 ~31 minecraft:poppy
+setblock ~-85 ~3 ~32 minecraft:short_grass
+setblock ~-99 ~3 ~32 minecraft:short_grass
+setblock ~-90 ~3 ~32 minecraft:short_grass
+setblock ~-86 ~3 ~33 minecraft:short_grass
+fill ~-102 ~3 ~33 ~-102 ~3 ~34 minecraft:short_grass
+setblock ~-101 ~3 ~34 minecraft:allium
+setblock ~-103 ~3 ~34 minecraft:oxeye_daisy
+setblock ~-89 ~3 ~35 minecraft:short_grass
+setblock ~-102 ~3 ~36 minecraft:short_grass
+setblock ~-99 ~3 ~36 minecraft:short_grass
+setblock ~-87 ~3 ~36 minecraft:allium
+setblock ~-96 ~3 ~37 minecraft:short_grass
+setblock ~-105 ~3 ~37 minecraft:dandelion
+setblock ~-90 ~3 ~38 minecraft:stone_brick_wall[east=low,west=none,south=low,north=none,up=true]
+setblock ~-89 ~3 ~38 minecraft:stone_brick_wall[east=none,west=low,south=none,north=none,up=true]
+setblock ~-86 ~3 ~38 minecraft:stone_brick_wall[east=none,west=low,south=low,north=none,up=true]
+setblock ~-87 ~3 ~38 minecraft:stone_brick_wall[east=low,west=none,south=none,north=none,up=true]
+setblock ~-94 ~3 ~38 minecraft:short_grass
+setblock ~-100 ~3 ~38 minecraft:short_grass
+setblock ~-86 ~3 ~39 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false]
+setblock ~-102 ~3 ~39 minecraft:short_grass
+setblock ~-90 ~3 ~39 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false]
+setblock ~-93 ~3 ~39 minecraft:short_grass
+setblock ~-97 ~3 ~39 minecraft:poppy
+setblock ~-105 ~3 ~39 minecraft:oxeye_daisy
+fill ~-112 ~4 ~16 ~-110 ~5 ~16 minecraft:oak_leaves[persistent=true]
+fill ~-113 ~4 ~17 ~-110 ~4 ~17 minecraft:oak_leaves[persistent=true]
+fill ~-113 ~4 ~18 ~-112 ~5 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-110 ~4 ~18 ~-109 ~5 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-113 ~4 ~19 ~-109 ~5 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~4 ~20 ~-110 ~4 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-113 ~5 ~17 ~-109 ~5 ~17 minecraft:oak_leaves[persistent=true]
+fill ~-111 ~5 ~20 ~-110 ~5 ~20 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~5 ~27 ~-84 ~5 ~27 minecraft:oak_leaves[persistent=true]
+fill ~-87 ~5 ~28 ~-83 ~6 ~28 minecraft:oak_leaves[persistent=true]
+fill ~-87 ~5 ~29 ~-86 ~5 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-84 ~5 ~29 ~-83 ~6 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~5 ~29 ~-99 ~6 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~5 ~30 ~-83 ~6 ~30 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~5 ~30 ~-98 ~5 ~30 minecraft:oak_leaves[persistent=true]
+fill ~-99 ~5 ~31 ~-98 ~6 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~5 ~31 ~-84 ~6 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-102 ~5 ~31 ~-101 ~6 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~5 ~32 ~-98 ~5 ~32 minecraft:oak_leaves[persistent=true]
+setblock ~-101 ~5 ~33 minecraft:oak_leaves[persistent=true]
+setblock ~-99 ~5 ~33 minecraft:oak_leaves[persistent=true]
+fill ~-92 ~5 ~38 ~-90 ~6 ~38 minecraft:oak_leaves[persistent=true]
+fill ~-92 ~5 ~39 ~-89 ~5 ~39 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~6 ~17 ~-110 ~6 ~17 minecraft:oak_leaves[persistent=true]
+setblock ~-112 ~6 ~18 minecraft:oak_leaves[persistent=true]
+setblock ~-110 ~6 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~6 ~19 ~-110 ~6 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~6 ~27 ~-85 ~6 ~27 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~6 ~29 ~-86 ~7 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-102 ~6 ~30 ~-99 ~6 ~30 minecraft:oak_leaves[persistent=true]
+fill ~-102 ~6 ~32 ~-98 ~6 ~32 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~6 ~33 ~-99 ~6 ~33 minecraft:oak_leaves[persistent=true]
+fill ~-93 ~6 ~39 ~-89 ~6 ~39 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~7 ~17 ~-111 ~7 ~17 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~7 ~18 ~-110 ~7 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-112 ~7 ~19 ~-111 ~7 ~19 minecraft:oak_leaves[persistent=true]
+fill ~-91 ~7 ~24 ~-89 ~8 ~24 minecraft:birch_leaves[persistent=true]
+fill ~-92 ~7 ~25 ~-88 ~8 ~25 minecraft:birch_leaves[persistent=true]
+fill ~-89 ~7 ~26 ~-88 ~8 ~26 minecraft:birch_leaves[persistent=true]
+setblock ~-91 ~7 ~26 minecraft:birch_leaves[persistent=true]
+setblock ~-91 ~9 ~26 minecraft:birch_leaves[persistent=true]
+fill ~-92 ~7 ~27 ~-88 ~8 ~27 minecraft:birch_leaves[persistent=true]
+fill ~-86 ~7 ~28 ~-84 ~8 ~28 minecraft:oak_leaves[persistent=true]
+fill ~-91 ~7 ~28 ~-89 ~7 ~28 minecraft:birch_leaves[persistent=true]
+setblock ~-84 ~7 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-86 ~7 ~30 ~-84 ~8 ~30 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~7 ~30 ~-99 ~7 ~30 minecraft:oak_leaves[persistent=true]
+setblock ~-101 ~7 ~31 minecraft:oak_leaves[persistent=true]
+setblock ~-99 ~7 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~7 ~32 ~-99 ~7 ~32 minecraft:oak_leaves[persistent=true]
+fill ~-92 ~7 ~39 ~-90 ~8 ~39 minecraft:oak_leaves[persistent=true]
+setblock ~-111 ~8 ~18 minecraft:oak_leaves[persistent=true]
+fill ~-92 ~8 ~26 ~-91 ~8 ~26 minecraft:birch_leaves[persistent=true]
+fill ~-91 ~8 ~28 ~-90 ~8 ~28 minecraft:birch_leaves[persistent=true]
+fill ~-85 ~8 ~29 ~-84 ~8 ~29 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~8 ~30 ~-99 ~8 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-101 ~8 ~32 ~-100 ~8 ~32 minecraft:oak_leaves[persistent=true]
+fill ~-91 ~9 ~25 ~-89 ~9 ~25 minecraft:birch_leaves[persistent=true]
+setblock ~-89 ~9 ~26 minecraft:birch_leaves[persistent=true]
+fill ~-91 ~9 ~27 ~-89 ~9 ~27 minecraft:birch_leaves[persistent=true]
+setblock ~-85 ~9 ~29 minecraft:oak_leaves[persistent=true]
+setblock ~-100 ~9 ~31 minecraft:oak_leaves[persistent=true]
+fill ~-91 ~10 ~25 ~-89 ~10 ~27 minecraft:birch_leaves[persistent=true]
+setblock ~-90 ~11 ~26 minecraft:birch_leaves[persistent=true]

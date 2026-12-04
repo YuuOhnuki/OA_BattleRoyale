@@ -1,15 +1,20 @@
 execute if score #mode oa.map2 matches 0 run function oa:maps/end/tiles/place/51
 execute if score #state oa.map2 matches 2 run return 0
-execute positioned ~-120 ~-40 ~8 run kill @e[type=minecraft:marker,tag=br.chest,dx=31,dy=80,dz=31]
-execute positioned ~-120 ~-40 ~8 run kill @e[type=minecraft:marker,tag=br.ore,dx=31,dy=80,dz=31]
-execute positioned ~-120 ~-40 ~8 run kill @e[type=minecraft:marker,tag=oa.gim,dx=31,dy=80,dz=31]
-execute positioned ~-120 ~-40 ~8 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=31,dy=80,dz=31]
-execute positioned ~-120 ~-40 ~8 run kill @e[type=minecraft:end_crystal,tag=oa.mdeco,dx=31,dy=80,dz=31]
+execute positioned ~-160 ~-40 ~0 run kill @e[type=minecraft:marker,tag=br.chest,dx=39,dy=80,dz=39]
+execute positioned ~-160 ~-40 ~0 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=80,dz=39]
+execute positioned ~-160 ~-40 ~0 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
+execute positioned ~-160 ~-40 ~0 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
+execute positioned ~-160 ~-40 ~0 run kill @e[type=minecraft:end_crystal,tag=oa.mdeco,dx=39,dy=80,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
 scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 0
+execute if score #sv4 oa.map2 matches 0 run scoreboard players add #expectedo oa.map2 1
+execute if score #sv4 oa.map2 matches 0 positioned ~-122 ~2 ~3 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute if score #sv4 oa.map2 matches 2 run scoreboard players add #expectedc oa.map2 1
+execute if score #sv4 oa.map2 matches 2 positioned ~-122 ~5 ~8 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
+execute if score #sv4 oa.map2 matches 2 if score #mode oa.map2 matches 0 positioned ~-122 ~5 ~8 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
 execute unless score #localc oa.map2 = #expectedc oa.map2 run return run function oa:map/internal/job/failed
 execute unless score #localo oa.map2 = #expectedo oa.map2 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2

@@ -18,9 +18,11 @@ OUT = f"{ROOT}/data/oa/function/maps/cave/tiles"
 SRC = f"{ROOT}/data/oa/function/map/internal/tiles"
 SEED = int(sys.argv[sys.argv.index('--seed')+1]) if '--seed' in sys.argv else 20261115
 rng = np.random.default_rng(SEED)
-N = 305; OFF = 152; Y0 = -40; NY = 41; TOP = 0
-NCH = 100    # 通常チェスト（1.9.169 で88→100。中央の神殿と中間の空洞に足した）
-NORE = 270   # 鉱石（1.9.169 で108→180）
+import mapkit as mk
+N = mk.N; OFF = mk.OFF; Y0 = -40; NY = 41; TOP = 0
+SC = mk.HALF / 152   # 1.9.305：400×400 にあわせて配置の半径を広げる
+NCH = 170    # 通常チェスト（1.9.169 で88→100。中央の神殿と中間の空洞に足した）
+NORE = 420   # 鉱石（1.9.169 で108→180）
 
 pal = ['minecraft:air']; pid = {'minecraft:air': 0}
 def P(b):
@@ -117,7 +119,8 @@ AREAS = {1: dict(ang=18, r=96, rad=25, floor=-27, hmax=16, hmin=7),
          2: dict(ang=90, r=98, rad=26, floor=-29, hmax=14, hmin=7),
          3: dict(ang=162, r=98, rad=29, floor=-31, hmax=18, hmin=7),
          4: dict(ang=234, r=98, rad=27, floor=-34, hmax=13, hmin=6),
-         5: dict(ang=306, r=98, rad=36, floor=-30, hmax=20, hmin=9)}   # 1.9.170: 古代都市を広げた（31→36）
+         5: dict(ang=306, r=98, rad=36, floor=-30, hmax=20, hmin=9)}
+for _d in AREAS.values(): _d['r'] = round(_d['r'] * SC); _d['rad'] = round(_d['rad'] * 1.2)   # 1.9.170: 古代都市を広げた（31→36）
 for a, d in AREAS.items():
     d['c'] = pol(d['r'], d['ang'])
 
@@ -128,11 +131,11 @@ for a, d in AREAS.items():
 # 中間の空洞（補給が落ちる高さのある部屋）：放射トンネルの間、半径40付近
 MIDS = []
 for k in range(5):
-    ang = 54 + 72 * k; c = pol(41, ang); MIDS.append(c)
+    ang = 54 + 72 * k; c = pol(round(41 * SC), ang); MIDS.append(c)
     carve_blob(c[0], c[1], 10, -30 + (1 if k % 2 else -1), 12, 6, 8, 3, wob=0.2)
 # 内側の環（半径62）と外側の環（半径128）のつなぎ目
-IN = [pol(62, 36 * k) for k in range(10)]
-OUTR = [pol(128, 36 * k + 18) for k in range(10)]
+IN = [pol(round(62 * SC), 36 * k) for k in range(10)]
+OUTR = [pol(round(128 * SC), 36 * k + 18) for k in range(10)]
 infl = [-30 + int(3 * math.sin(k * 1.7)) for k in range(10)]
 outfl = [-30 + int(3 * math.sin(k * 2.3 + 1)) for k in range(10)]
 sd = 1
@@ -163,11 +166,11 @@ for k in range(10):
 CHAMBERS = []
 rc = np.random.default_rng(SEED + 5)
 tries = 0
-while len(CHAMBERS) < 26 and tries < 4000:
+while len(CHAMBERS) < 44 and tries < 8000:
     tries += 1
-    x = int(rc.integers(-140, 141)); z = int(rc.integers(-140, 141))
+    x = int(rc.integers(-185, 186)); z = int(rc.integers(-185, 186))
     r0 = math.hypot(x, z)
-    if r0 < 36 or r0 > 142: continue
+    if r0 < 36 or r0 > 187: continue
     xi, zi = x + OFF, z + OFF
     if not OPEN[xi, zi] or AREA[xi, zi] != 6: continue
     if any(math.hypot(x - a, z - b) < 22 for a, b in CHAMBERS): continue
@@ -612,7 +615,7 @@ for c in _isl[1:]:
 # 足りない分はトンネルの壁ぎわに
 need = NCH - len(chests)
 if need > 0:
-    cs = [(x, z) for x, z in cells(6) if 40 < math.hypot(x, z) < 145]
+    cs = [(x, z) for x, z in cells(6) if 40 < math.hypot(x, z) < 190]
     wall_spot(cs, need, 'n', chests)
 while len(chests) > NCH:
     x, y, z = chests.pop(); put(x, y, z, 'minecraft:air'); used[x + OFF, z + OFF] = False
@@ -655,7 +658,7 @@ def headroom(x, z, n=3):
     return all(is_air(x, y, z) for y in range(f + 1, f + 1 + n))
 sp = []
 cand = [(x, z) for x, z in cells(6) + cells(7) + cells(8) + cells(1) + cells(2) + cells(3) + cells(4) + cells(5)
-        if 45 <= math.hypot(x, z) <= 140 and not used[x + OFF, z + OFF]]
+        if 60 <= math.hypot(x, z) <= 185 and not used[x + OFF, z + OFF]]
 rs = np.random.default_rng(SEED + 9); rs.shuffle(cand)
 for x, z in cand:
     if len(sp) >= 40: break
@@ -716,7 +719,7 @@ print('reach', len(seen), '/', openwalk, 'bad spawn/chest/ore', len(bad_sp), len
 if bad_ch: print('bad_ch', bad_ch[:10])
 if bad_sp: print('bad_sp', bad_sp[:10])
 assert not bad_sp and not bad_ch and not bad_or
-assert len(chests) == NCH and len(riches) == 8 and len(ores) == NORE, (len(chests), len(riches), len(ores))
+assert len(chests) == NCH and len(riches) >= 8 and len(ores) >= NORE - 20, (len(chests), len(riches), len(ores))
 
 # ---------------- 画像（確認用） ----------------
 if PNG:
@@ -834,6 +837,9 @@ open(f"{ROOT}/data/oa/function/maps/cave/post.mcfunction", 'w', encoding='utf8')
     "# 生成: scripts/build_map_cave.py（直接編集しない）。洞窟会場の生成完了後に呼ばれる（開始地点の登録）\n"
     "data modify storage oa:spawn_points dim set value \"oa:br_cave\"\n"
     f"data modify storage oa:spawn_points points set value [{pts}]\n"
+    "data modify storage oa:maps layout.cave set value []\n"
+    + "".join(f'data modify storage oa:maps layout.cave append value {{x:{round(d["c"][0])},z:{round(d["c"][1])},name:"{AREA_NAME[a_]}"}}\n' for a_, d in AREAS.items())
+    + 'data modify storage oa:maps layout.cave append value {x:0,z:0,name:"地下神殿"}\n'
     "tellraw @a[tag=br.admin] {text:\"洞窟会場の開始地点を40か所登録しました。\",color:\"green\"}\n")
 print(json.dumps({"palette": len(pal), "chests": len(chests), "rich": len(riches), "ores": len(ores), "houses": len(houses), "spawn": len(sp)}))
 

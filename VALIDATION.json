@@ -1,9 +1,9 @@
 {
-  "version": "1.9.304",
-  "plugin": "0.80.0",
-  "resourcepack": "1.9.49",
-  "checks": "check_release.py OK; plugin build; test server: br/end disasters break and restore with hardness (17/17), bridge collapse spreads every 0.5s (3 bridges, 1521 blocks), meteor shower rocks visible, sky meteor shower hits under glass dome",
+  "version": "1.9.305",
+  "plugin": "0.119.0",
+  "resourcepack": "1.9.53",
+  "checks": "check_release.py OK; generator self-checks (all chests/spawns reachable on foot, floor and headroom) for br/nether/cave; plugin build + unit tests; test server: startup without load errors, all 5 maps generated (registered chests/ores match generator output, spawn points registered)",
   "runtime": "Not run (smoke test only on request)",
-  "unverified": "Visual flair and break feel in game",
-  "notes": "Hardness-based breaking, void erosion clears all incl. obsidian (spikes kept), progressive bridge collapse, meteor shower visuals, sky roof check ignores glass, geyser 20s."
+  "unverified": "In-game look and walkability of new maps, match map rendering, lobby map panel preview, beginner hints display; /reload ran out of memory on the 1.5GB test server (startup fine; production has 4GB)",
+  "notes": "All maps 400x400 (half 200); br and nether rebuilt with mapkit/buildkit; cave/sky/end scaled; border 400, zone 283 and phases 200/125/72/40/10, supply ranges scaled, cleanup 9 quads"
 }

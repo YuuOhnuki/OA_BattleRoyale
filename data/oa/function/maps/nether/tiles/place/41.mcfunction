@@ -1,481 +1,513 @@
+# 生成: scripts/build_map_nether.py（直接編集しない）
 scoreboard players set #stage oa.map2 1
-fill ~-120 ~-20 ~-24 ~-89 ~0 ~7 minecraft:air
-fill ~-120 ~-20 ~-24 ~-89 ~-20 ~7 minecraft:bedrock
-fill ~-120 ~-19 ~-24 ~-89 ~-14 ~7 minecraft:netherrack
-setblock ~-109 ~-13 ~-24 minecraft:warped_nylium
-fill ~-113 ~-13 ~-24 ~-111 ~-13 ~-24 minecraft:warped_nylium
-setblock ~-110 ~-13 ~-24 minecraft:netherrack
-fill ~-120 ~-13 ~-24 ~-114 ~-13 ~-22 minecraft:netherrack
-fill ~-113 ~-13 ~-23 ~-109 ~-13 ~-22 minecraft:warped_nylium
-fill ~-114 ~-13 ~-21 ~-109 ~-13 ~-20 minecraft:warped_nylium
-fill ~-108 ~-13 ~-24 ~-89 ~-13 ~-19 minecraft:netherrack
-setblock ~-114 ~-13 ~-19 minecraft:warped_wart_block
-setblock ~-109 ~-13 ~-19 minecraft:warped_wart_block
-fill ~-113 ~-13 ~-19 ~-112 ~-13 ~-19 minecraft:warped_nylium
-fill ~-111 ~-13 ~-19 ~-111 ~-13 ~-17 minecraft:netherrack
-fill ~-110 ~-13 ~-19 ~-110 ~-13 ~-17 minecraft:warped_nylium
-fill ~-109 ~-13 ~-18 ~-89 ~-13 ~-17 minecraft:netherrack
-fill ~-114 ~-13 ~-18 ~-112 ~-13 ~-17 minecraft:warped_nylium
-setblock ~-114 ~-13 ~-16 minecraft:warped_nylium
-fill ~-110 ~-13 ~-16 ~-109 ~-13 ~-16 minecraft:warped_nylium
-fill ~-113 ~-13 ~-16 ~-111 ~-13 ~-16 minecraft:netherrack
-fill ~-120 ~-13 ~-21 ~-115 ~-13 ~-14 minecraft:netherrack
-fill ~-114 ~-13 ~-15 ~-109 ~-13 ~-14 minecraft:warped_nylium
-fill ~-113 ~-13 ~-13 ~-109 ~-13 ~-13 minecraft:warped_nylium
-fill ~-120 ~-13 ~-13 ~-114 ~-13 ~-13 minecraft:netherrack
-fill ~-114 ~-13 ~-12 ~-109 ~-13 ~-12 minecraft:warped_nylium
-setblock ~-114 ~-13 ~-11 minecraft:warped_wart_block
-fill ~-112 ~-13 ~-11 ~-109 ~-13 ~-11 minecraft:warped_nylium
-setblock ~-113 ~-13 ~-11 minecraft:netherrack
-fill ~-114 ~-13 ~-10 ~-113 ~-13 ~-10 minecraft:warped_nylium
-setblock ~-111 ~-13 ~-10 minecraft:warped_nylium
-setblock ~-109 ~-13 ~-10 minecraft:warped_nylium
-setblock ~-112 ~-13 ~-10 minecraft:netherrack
-setblock ~-110 ~-13 ~-10 minecraft:netherrack
-fill ~-114 ~-13 ~-9 ~-109 ~-13 ~-8 minecraft:warped_nylium
-fill ~-114 ~-13 ~-7 ~-113 ~-13 ~-7 minecraft:warped_nylium
-setblock ~-112 ~-13 ~-7 minecraft:warped_wart_block
-fill ~-111 ~-13 ~-7 ~-109 ~-13 ~-7 minecraft:warped_nylium
-fill ~-108 ~-13 ~-16 ~-89 ~-13 ~-6 minecraft:netherrack
-fill ~-114 ~-13 ~-6 ~-109 ~-13 ~-6 minecraft:warped_nylium
-fill ~-114 ~-13 ~-5 ~-110 ~-13 ~-5 minecraft:warped_nylium
-fill ~-109 ~-13 ~-5 ~-89 ~-13 ~-4 minecraft:netherrack
-fill ~-114 ~-13 ~-4 ~-113 ~-13 ~-4 minecraft:warped_nylium
-fill ~-111 ~-13 ~-4 ~-110 ~-13 ~-4 minecraft:warped_nylium
-setblock ~-112 ~-13 ~-4 minecraft:netherrack
-setblock ~-114 ~-13 ~-3 minecraft:warped_nylium
-fill ~-110 ~-13 ~-3 ~-89 ~-13 ~-3 minecraft:netherrack
-fill ~-112 ~-13 ~-3 ~-111 ~-13 ~-3 minecraft:warped_nylium
-setblock ~-113 ~-13 ~-3 minecraft:netherrack
-fill ~-111 ~-13 ~-2 ~-89 ~-13 ~-2 minecraft:netherrack
-fill ~-114 ~-13 ~-2 ~-112 ~-13 ~-2 minecraft:warped_nylium
-fill ~-114 ~-13 ~-1 ~-113 ~-13 ~-1 minecraft:warped_nylium
-fill ~-112 ~-13 ~-1 ~-89 ~-13 ~-1 minecraft:netherrack
-fill ~-120 ~-13 ~-12 ~-115 ~-13 ~0 minecraft:netherrack
-setblock ~-114 ~-13 ~0 minecraft:crimson_nylium
-fill ~-113 ~-13 ~0 ~-89 ~-13 ~0 minecraft:netherrack
-fill ~-120 ~-13 ~1 ~-89 ~-13 ~7 minecraft:netherrack
-setblock ~-116 ~-12 ~-24 minecraft:netherrack
-fill ~-108 ~-12 ~-24 ~-105 ~-12 ~-24 minecraft:warped_nylium
-fill ~-100 ~-12 ~-24 ~-96 ~-12 ~-24 minecraft:polished_blackstone
-fill ~-120 ~-12 ~-24 ~-118 ~-12 ~-24 minecraft:blackstone
-setblock ~-103 ~-12 ~-24 minecraft:warped_nylium
-setblock ~-104 ~-12 ~-24 minecraft:netherrack
-fill ~-115 ~-12 ~-24 ~-114 ~-12 ~-24 minecraft:warped_nylium
-fill ~-115 ~-12 ~-23 ~-114 ~-12 ~-23 minecraft:netherrack
-fill ~-120 ~-12 ~-23 ~-119 ~-12 ~-23 minecraft:blackstone
-setblock ~-118 ~-12 ~-23 minecraft:polished_blackstone
-fill ~-106 ~-12 ~-23 ~-105 ~-12 ~-23 minecraft:netherrack
-fill ~-108 ~-12 ~-23 ~-107 ~-12 ~-23 minecraft:warped_nylium
-fill ~-104 ~-12 ~-23 ~-103 ~-12 ~-23 minecraft:warped_nylium
-setblock ~-116 ~-12 ~-23 minecraft:warped_wart_block
-fill ~-117 ~-12 ~-24 ~-117 ~-12 ~-22 minecraft:warped_nylium
-fill ~-116 ~-12 ~-22 ~-115 ~-12 ~-22 minecraft:netherrack
-setblock ~-114 ~-12 ~-22 minecraft:warped_nylium
-setblock ~-120 ~-12 ~-22 minecraft:blackstone
-setblock ~-119 ~-12 ~-22 minecraft:polished_blackstone
-setblock ~-118 ~-12 ~-22 minecraft:blackstone
-fill ~-108 ~-12 ~-22 ~-103 ~-12 ~-22 minecraft:warped_nylium
-fill ~-108 ~-12 ~-21 ~-106 ~-12 ~-21 minecraft:warped_nylium
-setblock ~-115 ~-12 ~-21 minecraft:netherrack
-setblock ~-103 ~-12 ~-21 minecraft:netherrack
-setblock ~-105 ~-12 ~-21 minecraft:netherrack
-fill ~-118 ~-12 ~-21 ~-116 ~-12 ~-21 minecraft:warped_nylium
-fill ~-104 ~-12 ~-21 ~-104 ~-12 ~-20 minecraft:warped_wart_block
-fill ~-117 ~-12 ~-20 ~-115 ~-12 ~-20 minecraft:warped_nylium
-setblock ~-118 ~-12 ~-20 minecraft:warped_wart_block
-setblock ~-103 ~-12 ~-20 minecraft:warped_nylium
-fill ~-108 ~-12 ~-20 ~-105 ~-12 ~-20 minecraft:warped_nylium
-fill ~-120 ~-12 ~-21 ~-119 ~-12 ~-19 minecraft:blackstone
-setblock ~-109 ~-12 ~-19 minecraft:warped_roots
-setblock ~-114 ~-12 ~-19 minecraft:warped_roots
-fill ~-118 ~-12 ~-19 ~-115 ~-12 ~-18 minecraft:warped_nylium
-fill ~-108 ~-12 ~-19 ~-103 ~-12 ~-18 minecraft:warped_nylium
-setblock ~-120 ~-12 ~-18 minecraft:blackstone
-setblock ~-119 ~-12 ~-18 minecraft:polished_blackstone
-setblock ~-117 ~-12 ~-17 minecraft:netherrack
-setblock ~-103 ~-12 ~-17 minecraft:warped_nylium
-setblock ~-104 ~-12 ~-17 minecraft:netherrack
-setblock ~-116 ~-12 ~-17 minecraft:warped_nylium
-setblock ~-115 ~-12 ~-17 minecraft:netherrack
-setblock ~-118 ~-12 ~-17 minecraft:warped_nylium
-fill ~-108 ~-12 ~-17 ~-105 ~-12 ~-17 minecraft:warped_nylium
-fill ~-120 ~-12 ~-17 ~-119 ~-12 ~-16 minecraft:blackstone
-fill ~-108 ~-12 ~-16 ~-103 ~-12 ~-16 minecraft:warped_nylium
-fill ~-118 ~-12 ~-16 ~-115 ~-12 ~-16 minecraft:warped_nylium
-fill ~-106 ~-12 ~-15 ~-105 ~-12 ~-15 minecraft:netherrack
-setblock ~-120 ~-12 ~-15 minecraft:blackstone
-fill ~-108 ~-12 ~-15 ~-107 ~-12 ~-15 minecraft:warped_nylium
-fill ~-104 ~-12 ~-15 ~-103 ~-12 ~-15 minecraft:warped_nylium
-fill ~-119 ~-12 ~-15 ~-115 ~-12 ~-14 minecraft:warped_nylium
-setblock ~-103 ~-12 ~-14 minecraft:warped_nylium
-setblock ~-104 ~-12 ~-14 minecraft:warped_wart_block
-fill ~-113 ~-12 ~-14 ~-113 ~-9 ~-14 minecraft:warped_stem
-setblock ~-120 ~-12 ~-14 minecraft:polished_blackstone
-fill ~-108 ~-12 ~-14 ~-107 ~-12 ~-14 minecraft:netherrack
-fill ~-106 ~-12 ~-14 ~-105 ~-12 ~-14 minecraft:warped_nylium
-setblock ~-115 ~-12 ~-13 minecraft:warped_wart_block
-fill ~-105 ~-12 ~-13 ~-103 ~-12 ~-13 minecraft:warped_nylium
-fill ~-108 ~-12 ~-13 ~-107 ~-12 ~-13 minecraft:warped_nylium
-fill ~-106 ~-12 ~-13 ~-106 ~-11 ~-13 minecraft:netherrack
-fill ~-119 ~-12 ~-13 ~-116 ~-12 ~-13 minecraft:warped_nylium
-setblock ~-117 ~-12 ~-12 minecraft:netherrack
-setblock ~-108 ~-12 ~-12 minecraft:warped_wart_block
-fill ~-107 ~-12 ~-12 ~-103 ~-12 ~-12 minecraft:warped_nylium
-fill ~-119 ~-12 ~-12 ~-118 ~-12 ~-12 minecraft:warped_nylium
-fill ~-108 ~-12 ~-11 ~-106 ~-12 ~-11 minecraft:warped_nylium
-fill ~-119 ~-12 ~-11 ~-117 ~-12 ~-11 minecraft:netherrack
-fill ~-105 ~-12 ~-11 ~-104 ~-12 ~-11 minecraft:warped_wart_block
-fill ~-120 ~-12 ~-13 ~-120 ~-12 ~-10 minecraft:blackstone
-fill ~-116 ~-12 ~-12 ~-115 ~-12 ~-10 minecraft:warped_nylium
-fill ~-103 ~-12 ~-11 ~-103 ~-12 ~-10 minecraft:warped_nylium
-setblock ~-117 ~-12 ~-10 minecraft:netherrack
-setblock ~-104 ~-12 ~-10 minecraft:netherrack
-setblock ~-105 ~-12 ~-10 minecraft:warped_nylium
-fill ~-108 ~-12 ~-10 ~-107 ~-12 ~-10 minecraft:warped_nylium
-fill ~-106 ~-12 ~-10 ~-106 ~-11 ~-10 minecraft:netherrack
-fill ~-119 ~-12 ~-10 ~-118 ~-12 ~-10 minecraft:warped_nylium
-setblock ~-118 ~-12 ~-9 minecraft:netherrack
-setblock ~-108 ~-12 ~-9 minecraft:warped_nylium
-setblock ~-119 ~-12 ~-9 minecraft:warped_nylium
-setblock ~-106 ~-12 ~-9 minecraft:warped_nylium
-fill ~-117 ~-12 ~-9 ~-116 ~-12 ~-9 minecraft:warped_nylium
-setblock ~-115 ~-12 ~-9 minecraft:netherrack
-fill ~-104 ~-12 ~-9 ~-103 ~-12 ~-9 minecraft:warped_nylium
-setblock ~-107 ~-12 ~-9 minecraft:warped_wart_block
-setblock ~-105 ~-12 ~-9 minecraft:warped_wart_block
-setblock ~-120 ~-12 ~-9 minecraft:polished_blackstone
-setblock ~-120 ~-12 ~-8 minecraft:blackstone
-fill ~-119 ~-12 ~-8 ~-115 ~-12 ~-8 minecraft:warped_nylium
-fill ~-108 ~-12 ~-8 ~-107 ~-12 ~-8 minecraft:netherrack
-fill ~-106 ~-12 ~-8 ~-103 ~-12 ~-8 minecraft:warped_nylium
-fill ~-116 ~-12 ~-7 ~-115 ~-12 ~-7 minecraft:warped_nylium
-setblock ~-117 ~-12 ~-7 minecraft:netherrack
-fill ~-108 ~-12 ~-7 ~-106 ~-12 ~-7 minecraft:warped_nylium
-fill ~-109 ~-12 ~-7 ~-109 ~-5 ~-7 minecraft:warped_stem
-fill ~-104 ~-12 ~-7 ~-103 ~-12 ~-7 minecraft:warped_nylium
-fill ~-119 ~-12 ~-7 ~-118 ~-12 ~-7 minecraft:warped_nylium
-setblock ~-105 ~-12 ~-7 minecraft:netherrack
-setblock ~-120 ~-12 ~-7 minecraft:polished_blackstone
-setblock ~-120 ~-12 ~-6 minecraft:blackstone
-fill ~-108 ~-12 ~-6 ~-103 ~-12 ~-6 minecraft:warped_nylium
-fill ~-119 ~-12 ~-6 ~-115 ~-12 ~-5 minecraft:warped_nylium
-setblock ~-106 ~-12 ~-5 minecraft:warped_nylium
-fill ~-109 ~-12 ~-5 ~-108 ~-12 ~-5 minecraft:warped_nylium
-fill ~-104 ~-12 ~-5 ~-103 ~-12 ~-5 minecraft:warped_nylium
-fill ~-107 ~-12 ~-5 ~-107 ~-11 ~-5 minecraft:warped_wart_block
-setblock ~-105 ~-12 ~-5 minecraft:netherrack
-setblock ~-120 ~-12 ~-5 minecraft:polished_blackstone
-setblock ~-118 ~-12 ~-4 minecraft:netherrack
-fill ~-117 ~-12 ~-4 ~-115 ~-12 ~-4 minecraft:warped_nylium
-fill ~-109 ~-12 ~-4 ~-103 ~-12 ~-4 minecraft:warped_nylium
-setblock ~-119 ~-12 ~-4 minecraft:warped_nylium
-fill ~-89 ~-12 ~-24 ~-89 ~-12 ~-3 minecraft:nether_bricks
-fill ~-93 ~-12 ~-24 ~-93 ~-12 ~-3 minecraft:cracked_nether_bricks
-fill ~-94 ~-12 ~-24 ~-94 ~-12 ~-3 minecraft:nether_bricks
-fill ~-90 ~-12 ~-24 ~-90 ~-12 ~-3 minecraft:polished_blackstone_bricks
-fill ~-102 ~-12 ~-24 ~-102 ~-12 ~-3 minecraft:nether_bricks
-fill ~-102 ~-10 ~-24 ~-102 ~-10 ~-3 minecraft:nether_bricks
-fill ~-101 ~-12 ~-24 ~-101 ~-12 ~-3 minecraft:red_nether_bricks
-fill ~-95 ~-12 ~-24 ~-95 ~-12 ~-3 minecraft:polished_blackstone_bricks
-fill ~-91 ~-12 ~-24 ~-91 ~-12 ~-3 minecraft:red_nether_bricks
-fill ~-92 ~-12 ~-24 ~-92 ~-12 ~-3 minecraft:nether_bricks
-fill ~-97 ~-12 ~-23 ~-97 ~-12 ~-3 minecraft:nether_bricks
-fill ~-100 ~-12 ~-23 ~-100 ~-12 ~-3 minecraft:polished_blackstone_bricks
-fill ~-96 ~-12 ~-23 ~-96 ~-12 ~-3 minecraft:red_nether_bricks
-fill ~-99 ~-12 ~-23 ~-99 ~-12 ~-3 minecraft:nether_bricks
-fill ~-98 ~-12 ~-23 ~-98 ~-12 ~-3 minecraft:cracked_nether_bricks
-fill ~-119 ~-12 ~-3 ~-117 ~-12 ~-3 minecraft:warped_nylium
-setblock ~-115 ~-12 ~-3 minecraft:netherrack
-setblock ~-110 ~-12 ~-3 minecraft:warped_wart_block
-setblock ~-116 ~-12 ~-3 minecraft:warped_wart_block
-fill ~-106 ~-12 ~-3 ~-103 ~-12 ~-3 minecraft:warped_nylium
-fill ~-120 ~-12 ~-4 ~-120 ~-12 ~-2 minecraft:blackstone
-fill ~-109 ~-12 ~-3 ~-108 ~-12 ~-2 minecraft:warped_nylium
-fill ~-107 ~-12 ~-3 ~-107 ~-11 ~-2 minecraft:netherrack
-setblock ~-111 ~-12 ~-2 minecraft:warped_nylium
-fill ~-119 ~-12 ~-2 ~-115 ~-12 ~-2 minecraft:warped_nylium
-fill ~-106 ~-12 ~-2 ~-105 ~-12 ~-2 minecraft:warped_nylium
-setblock ~-103 ~-12 ~-2 minecraft:warped_nylium
-setblock ~-104 ~-12 ~-2 minecraft:warped_wart_block
-setblock ~-110 ~-12 ~-2 minecraft:netherrack
-setblock ~-115 ~-12 ~-1 minecraft:netherrack
-setblock ~-112 ~-12 ~-1 minecraft:warped_nylium
-fill ~-107 ~-12 ~-1 ~-106 ~-11 ~-1 minecraft:crimson_nylium
-fill ~-104 ~-12 ~-1 ~-103 ~-12 ~-1 minecraft:crimson_nylium
-fill ~-119 ~-12 ~-1 ~-116 ~-12 ~-1 minecraft:warped_nylium
-fill ~-111 ~-12 ~-1 ~-109 ~-12 ~-1 minecraft:crimson_nylium
-setblock ~-105 ~-12 ~-1 minecraft:netherrack
-fill ~-108 ~-12 ~-1 ~-108 ~-11 ~-1 minecraft:netherrack
-setblock ~-120 ~-12 ~-1 minecraft:polished_blackstone
-fill ~-113 ~-12 ~0 ~-103 ~-12 ~0 minecraft:crimson_nylium
-setblock ~-119 ~-12 ~0 minecraft:warped_nylium
-setblock ~-115 ~-12 ~0 minecraft:crimson_nylium
-setblock ~-118 ~-12 ~0 minecraft:crimson_nylium
-fill ~-117 ~-12 ~0 ~-116 ~-12 ~1 minecraft:nether_wart_block
-setblock ~-118 ~-12 ~1 minecraft:netherrack
-fill ~-110 ~-12 ~1 ~-109 ~-12 ~1 minecraft:nether_wart_block
-fill ~-115 ~-12 ~1 ~-111 ~-12 ~1 minecraft:crimson_nylium
-fill ~-105 ~-12 ~1 ~-103 ~-12 ~1 minecraft:netherrack
-fill ~-108 ~-12 ~1 ~-106 ~-12 ~1 minecraft:crimson_nylium
-setblock ~-119 ~-12 ~1 minecraft:crimson_nylium
-fill ~-102 ~-12 ~-2 ~-89 ~-12 ~2 minecraft:polished_blackstone
-fill ~-120 ~-12 ~0 ~-120 ~-12 ~2 minecraft:blackstone
-setblock ~-116 ~-12 ~2 minecraft:netherrack
-fill ~-115 ~-12 ~2 ~-110 ~-12 ~2 minecraft:crimson_nylium
-setblock ~-109 ~-12 ~2 minecraft:nether_wart_block
-setblock ~-119 ~-12 ~2 minecraft:netherrack
-fill ~-118 ~-12 ~2 ~-117 ~-12 ~2 minecraft:crimson_nylium
-fill ~-108 ~-12 ~2 ~-103 ~-12 ~3 minecraft:crimson_nylium
-setblock ~-109 ~-12 ~3 minecraft:netherrack
-setblock ~-112 ~-12 ~3 minecraft:netherrack
-setblock ~-118 ~-12 ~3 minecraft:nether_wart_block
-fill ~-117 ~-12 ~3 ~-113 ~-12 ~3 minecraft:crimson_nylium
-setblock ~-120 ~-12 ~3 minecraft:polished_blackstone
-fill ~-111 ~-12 ~3 ~-110 ~-12 ~3 minecraft:crimson_nylium
-fill ~-116 ~-12 ~4 ~-108 ~-12 ~4 minecraft:crimson_nylium
-fill ~-106 ~-12 ~4 ~-103 ~-12 ~4 minecraft:crimson_nylium
-fill ~-107 ~-12 ~4 ~-107 ~-11 ~4 minecraft:netherrack
-setblock ~-117 ~-12 ~4 minecraft:nether_wart_block
-fill ~-119 ~-12 ~3 ~-119 ~-12 ~5 minecraft:crimson_nylium
-fill ~-118 ~-12 ~4 ~-118 ~-12 ~5 minecraft:netherrack
-fill ~-114 ~-12 ~5 ~-103 ~-12 ~5 minecraft:crimson_nylium
-fill ~-117 ~-12 ~5 ~-116 ~-12 ~5 minecraft:crimson_nylium
-fill ~-115 ~-12 ~5 ~-115 ~-11 ~5 minecraft:netherrack
-fill ~-120 ~-12 ~4 ~-120 ~-12 ~6 minecraft:blackstone
-fill ~-111 ~-12 ~6 ~-108 ~-12 ~6 minecraft:crimson_nylium
-fill ~-119 ~-12 ~6 ~-115 ~-12 ~6 minecraft:crimson_nylium
-setblock ~-112 ~-12 ~6 minecraft:nether_wart_block
-setblock ~-114 ~-12 ~6 minecraft:nether_wart_block
-setblock ~-113 ~-12 ~6 minecraft:crimson_nylium
-fill ~-106 ~-12 ~6 ~-105 ~-12 ~6 minecraft:crimson_nylium
-fill ~-107 ~-12 ~6 ~-107 ~-11 ~6 minecraft:netherrack
-fill ~-104 ~-12 ~6 ~-103 ~-12 ~6 minecraft:netherrack
-fill ~-97 ~-12 ~3 ~-97 ~-12 ~7 minecraft:nether_bricks
-fill ~-92 ~-12 ~3 ~-92 ~-12 ~7 minecraft:nether_bricks
-fill ~-93 ~-12 ~3 ~-93 ~-12 ~7 minecraft:cracked_nether_bricks
-fill ~-94 ~-12 ~3 ~-94 ~-12 ~7 minecraft:nether_bricks
-fill ~-101 ~-12 ~3 ~-101 ~-12 ~7 minecraft:red_nether_bricks
-fill ~-100 ~-12 ~3 ~-100 ~-12 ~7 minecraft:polished_blackstone_bricks
-fill ~-89 ~-12 ~3 ~-89 ~-12 ~7 minecraft:nether_bricks
-fill ~-96 ~-12 ~3 ~-96 ~-12 ~7 minecraft:red_nether_bricks
-fill ~-91 ~-12 ~3 ~-91 ~-12 ~7 minecraft:red_nether_bricks
-fill ~-99 ~-12 ~3 ~-99 ~-12 ~7 minecraft:nether_bricks
-fill ~-90 ~-12 ~3 ~-90 ~-12 ~7 minecraft:polished_blackstone_bricks
-fill ~-102 ~-12 ~3 ~-102 ~-12 ~7 minecraft:nether_bricks
-fill ~-102 ~-10 ~3 ~-102 ~-10 ~7 minecraft:nether_bricks
-fill ~-95 ~-12 ~3 ~-95 ~-12 ~7 minecraft:polished_blackstone_bricks
-fill ~-98 ~-12 ~3 ~-98 ~-12 ~7 minecraft:cracked_nether_bricks
-fill ~-107 ~-12 ~7 ~-103 ~-12 ~7 minecraft:crimson_nylium
-fill ~-115 ~-12 ~7 ~-114 ~-12 ~7 minecraft:crimson_nylium
-fill ~-108 ~-12 ~7 ~-108 ~-11 ~7 minecraft:netherrack
-fill ~-112 ~-12 ~7 ~-109 ~-12 ~7 minecraft:crimson_nylium
-setblock ~-116 ~-12 ~7 minecraft:netherrack
-setblock ~-120 ~-12 ~7 minecraft:polished_blackstone
-fill ~-119 ~-12 ~7 ~-117 ~-12 ~7 minecraft:crimson_nylium
-setblock ~-113 ~-12 ~7 minecraft:nether_wart_block
-setblock ~-120 ~-11 ~-24 minecraft:nether_brick_fence[east=false,north=true,south=true,west=false]
-setblock ~-106 ~-11 ~-24 minecraft:warped_nylium
-fill ~-95 ~-11 ~-24 ~-95 ~-11 ~-23 minecraft:red_nether_bricks
-fill ~-101 ~-11 ~-24 ~-101 ~-11 ~-23 minecraft:nether_bricks
-fill ~-101 ~-9 ~-24 ~-101 ~-9 ~-23 minecraft:nether_bricks
-setblock ~-97 ~-11 ~-23 minecraft:cracked_nether_bricks
-setblock ~-99 ~-11 ~-23 minecraft:polished_blackstone_bricks
-setblock ~-120 ~-11 ~-23 minecraft:nether_brick_fence[east=false,north=true,south=true,west=true]
-setblock ~-96 ~-11 ~-23 minecraft:nether_bricks
-setblock ~-96 ~-9 ~-23 minecraft:nether_bricks
-setblock ~-106 ~-11 ~-23 minecraft:netherrack
-setblock ~-100 ~-11 ~-23 minecraft:red_nether_bricks
-setblock ~-120 ~-11 ~-22 minecraft:nether_brick_fence[east=false,north=true,south=false,west=true]
-setblock ~-90 ~-11 ~-21 minecraft:red_nether_bricks
-setblock ~-89 ~-11 ~-21 minecraft:polished_blackstone_bricks
-setblock ~-91 ~-11 ~-21 minecraft:nether_bricks
-setblock ~-92 ~-11 ~-21 minecraft:cracked_nether_bricks
-setblock ~-95 ~-11 ~-21 minecraft:red_nether_bricks
-setblock ~-95 ~-11 ~-20 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-11 ~-19 minecraft:nether_bricks
-setblock ~-90 ~-11 ~-18 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~-106 ~-11 ~-22 ~-106 ~-11 ~-16 minecraft:warped_nylium
-fill ~-93 ~-11 ~-21 ~-93 ~-11 ~-15 minecraft:nether_bricks
-setblock ~-89 ~-11 ~-15 minecraft:polished_blackstone_bricks
-setblock ~-91 ~-11 ~-15 minecraft:nether_bricks
-setblock ~-92 ~-11 ~-15 minecraft:cracked_nether_bricks
-setblock ~-106 ~-11 ~-15 minecraft:netherrack
-setblock ~-106 ~-11 ~-14 minecraft:warped_nylium
-fill ~-90 ~-11 ~-12 ~-90 ~-9 ~-12 minecraft:polished_blackstone
-setblock ~-108 ~-11 ~-12 minecraft:warped_roots
-fill ~-96 ~-11 ~-12 ~-96 ~-9 ~-12 minecraft:polished_blackstone
-setblock ~-94 ~-11 ~-12 minecraft:polished_blackstone_bricks
-fill ~-106 ~-11 ~-12 ~-106 ~-11 ~-11 minecraft:warped_nylium
-setblock ~-94 ~-11 ~-11 minecraft:nether_bricks
-setblock ~-105 ~-11 ~-11 minecraft:warped_roots
-setblock ~-96 ~-11 ~-10 minecraft:nether_bricks
-setblock ~-94 ~-11 ~-10 minecraft:cracked_nether_bricks
-setblock ~-96 ~-11 ~-9 minecraft:red_nether_bricks
-setblock ~-105 ~-11 ~-9 minecraft:warped_roots
-setblock ~-94 ~-11 ~-9 minecraft:nether_bricks
-setblock ~-94 ~-11 ~-8 minecraft:red_nether_bricks
-setblock ~-96 ~-11 ~-8 minecraft:polished_blackstone_bricks
-setblock ~-90 ~-11 ~-7 minecraft:red_nether_bricks
-setblock ~-89 ~-11 ~-7 minecraft:polished_blackstone_bricks
-setblock ~-91 ~-11 ~-7 minecraft:nether_bricks
-setblock ~-91 ~-9 ~-7 minecraft:nether_bricks
-setblock ~-96 ~-11 ~-7 minecraft:nether_bricks
-fill ~-90 ~-11 ~-6 ~-90 ~-9 ~-6 minecraft:polished_blackstone
-fill ~-96 ~-11 ~-6 ~-96 ~-9 ~-6 minecraft:polished_blackstone
-setblock ~-95 ~-11 ~-6 minecraft:red_nether_bricks
-fill ~-106 ~-11 ~-9 ~-106 ~-11 ~-5 minecraft:warped_nylium
-setblock ~-95 ~-11 ~-5 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-11 ~-4 minecraft:nether_bricks
-fill ~-108 ~-11 ~-4 ~-106 ~-11 ~-4 minecraft:warped_nylium
-fill ~-102 ~-11 ~-24 ~-102 ~-11 ~-3 minecraft:cracked_nether_bricks
-setblock ~-95 ~-11 ~-3 minecraft:cracked_nether_bricks
-setblock ~-110 ~-11 ~-3 minecraft:warped_roots
-setblock ~-116 ~-11 ~-3 minecraft:warped_roots
-fill ~-108 ~-11 ~-3 ~-108 ~-11 ~-2 minecraft:warped_nylium
-fill ~-106 ~-11 ~-3 ~-106 ~-11 ~-2 minecraft:warped_nylium
-fill ~-117 ~-11 ~0 ~-116 ~-11 ~1 minecraft:crimson_roots
-setblock ~-109 ~-11 ~2 minecraft:crimson_roots
-fill ~-108 ~-11 ~0 ~-106 ~-11 ~3 minecraft:crimson_nylium
-fill ~-115 ~-11 ~2 ~-115 ~-11 ~4 minecraft:crimson_nylium
-setblock ~-108 ~-11 ~4 minecraft:crimson_nylium
-setblock ~-106 ~-11 ~4 minecraft:crimson_nylium
-fill ~-108 ~-11 ~5 ~-106 ~-11 ~5 minecraft:crimson_nylium
-setblock ~-108 ~-11 ~6 minecraft:crimson_nylium
-fill ~-113 ~-11 ~6 ~-113 ~-8 ~6 minecraft:crimson_stem
-fill ~-90 ~-11 ~6 ~-90 ~-9 ~6 minecraft:polished_blackstone
-fill ~-96 ~-11 ~6 ~-96 ~-9 ~6 minecraft:polished_blackstone
-setblock ~-106 ~-11 ~6 minecraft:crimson_nylium
-setblock ~-93 ~-11 ~6 minecraft:nether_bricks
-fill ~-102 ~-11 ~3 ~-102 ~-11 ~7 minecraft:cracked_nether_bricks
-fill ~-115 ~-11 ~6 ~-115 ~-11 ~7 minecraft:crimson_nylium
-setblock ~-93 ~-11 ~7 minecraft:cracked_nether_bricks
-fill ~-107 ~-11 ~7 ~-106 ~-11 ~7 minecraft:crimson_nylium
-setblock ~-91 ~-11 ~7 minecraft:nether_bricks
-setblock ~-91 ~-9 ~7 minecraft:nether_bricks
-fill ~-101 ~-10 ~-24 ~-101 ~-10 ~-23 minecraft:cracked_nether_bricks
-fill ~-95 ~-10 ~-24 ~-95 ~-10 ~-23 minecraft:nether_bricks
-fill ~-95 ~-8 ~-24 ~-95 ~-8 ~-23 minecraft:nether_bricks
-setblock ~-97 ~-10 ~-23 minecraft:nether_bricks
-setblock ~-97 ~-7 ~-23 minecraft:nether_bricks
-setblock ~-99 ~-10 ~-23 minecraft:red_nether_bricks
-setblock ~-96 ~-10 ~-23 minecraft:cracked_nether_bricks
-setblock ~-100 ~-10 ~-23 minecraft:nether_bricks
-setblock ~-100 ~-8 ~-23 minecraft:nether_bricks
-setblock ~-91 ~-10 ~-21 minecraft:cracked_nether_bricks
-setblock ~-95 ~-10 ~-21 minecraft:nether_bricks
-setblock ~-89 ~-10 ~-21 minecraft:red_nether_bricks
-setblock ~-90 ~-10 ~-21 minecraft:nether_bricks
-setblock ~-92 ~-10 ~-21 minecraft:nether_bricks
-setblock ~-95 ~-10 ~-20 minecraft:red_nether_bricks
-setblock ~-95 ~-10 ~-19 minecraft:polished_blackstone_bricks
-fill ~-93 ~-10 ~-21 ~-93 ~-10 ~-15 minecraft:polished_blackstone_bricks
-setblock ~-91 ~-10 ~-15 minecraft:cracked_nether_bricks
-setblock ~-89 ~-10 ~-15 minecraft:red_nether_bricks
-setblock ~-92 ~-10 ~-15 minecraft:nether_bricks
-setblock ~-94 ~-10 ~-12 minecraft:red_nether_bricks
-setblock ~-94 ~-10 ~-11 minecraft:polished_blackstone_bricks
-setblock ~-94 ~-10 ~-10 minecraft:nether_bricks
-setblock ~-96 ~-10 ~-10 minecraft:cracked_nether_bricks
-setblock ~-96 ~-10 ~-9 minecraft:nether_bricks
-setblock ~-94 ~-10 ~-9 minecraft:cracked_nether_bricks
-setblock ~-94 ~-10 ~-8 minecraft:nether_bricks
-setblock ~-96 ~-10 ~-8 minecraft:red_nether_bricks
-setblock ~-91 ~-10 ~-7 minecraft:cracked_nether_bricks
-setblock ~-89 ~-10 ~-7 minecraft:red_nether_bricks
-setblock ~-90 ~-10 ~-7 minecraft:nether_bricks
-setblock ~-96 ~-10 ~-7 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-10 ~-6 minecraft:nether_bricks
-setblock ~-95 ~-10 ~-5 minecraft:red_nether_bricks
-setblock ~-95 ~-10 ~-4 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-10 ~-3 minecraft:nether_bricks
-setblock ~-93 ~-10 ~6 minecraft:polished_blackstone_bricks
-setblock ~-93 ~-10 ~7 minecraft:nether_bricks
-setblock ~-91 ~-10 ~7 minecraft:cracked_nether_bricks
-fill ~-95 ~-9 ~-24 ~-95 ~-9 ~-23 minecraft:cracked_nether_bricks
-setblock ~-100 ~-9 ~-23 minecraft:cracked_nether_bricks
-setblock ~-97 ~-9 ~-23 minecraft:polished_blackstone_bricks
-setblock ~-98 ~-9 ~-23 minecraft:red_nether_bricks
-setblock ~-99 ~-9 ~-23 minecraft:nether_bricks
-setblock ~-99 ~-7 ~-23 minecraft:nether_bricks
-setblock ~-92 ~-9 ~-21 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-9 ~-21 minecraft:cracked_nether_bricks
-setblock ~-90 ~-9 ~-21 minecraft:cracked_nether_bricks
-setblock ~-95 ~-9 ~-20 minecraft:nether_bricks
-setblock ~-93 ~-9 ~-20 minecraft:red_nether_bricks
-setblock ~-95 ~-9 ~-19 minecraft:red_nether_bricks
-setblock ~-93 ~-9 ~-18 minecraft:red_nether_bricks
-fill ~-114 ~-9 ~-16 ~-112 ~-8 ~-16 minecraft:warped_wart_block
-setblock ~-93 ~-9 ~-16 minecraft:red_nether_bricks
-setblock ~-92 ~-9 ~-15 minecraft:polished_blackstone_bricks
-fill ~-115 ~-9 ~-15 ~-111 ~-9 ~-15 minecraft:warped_wart_block
-setblock ~-90 ~-9 ~-15 minecraft:cracked_nether_bricks
-fill ~-115 ~-9 ~-14 ~-114 ~-9 ~-14 minecraft:warped_wart_block
-setblock ~-111 ~-9 ~-14 minecraft:warped_wart_block
-setblock ~-112 ~-9 ~-14 minecraft:shroomlight
-fill ~-115 ~-9 ~-13 ~-111 ~-9 ~-13 minecraft:warped_wart_block
-fill ~-114 ~-9 ~-12 ~-112 ~-8 ~-12 minecraft:warped_wart_block
-setblock ~-89 ~-9 ~-7 minecraft:nether_bricks
-setblock ~-90 ~-9 ~-7 minecraft:cracked_nether_bricks
-setblock ~-95 ~-9 ~-6 minecraft:cracked_nether_bricks
-setblock ~-95 ~-9 ~-5 minecraft:nether_bricks
-setblock ~-95 ~-9 ~-4 minecraft:red_nether_bricks
-fill ~-102 ~-9 ~-24 ~-102 ~-9 ~-3 minecraft:polished_blackstone_bricks
-setblock ~-95 ~-9 ~-3 minecraft:polished_blackstone_bricks
-setblock ~-93 ~-9 ~6 minecraft:red_nether_bricks
-fill ~-102 ~-9 ~3 ~-102 ~-9 ~7 minecraft:polished_blackstone_bricks
-setblock ~-93 ~-9 ~7 minecraft:polished_blackstone_bricks
-fill ~-101 ~-8 ~-24 ~-101 ~-8 ~-23 minecraft:polished_blackstone_bricks
-setblock ~-98 ~-8 ~-23 minecraft:nether_bricks
-setblock ~-97 ~-8 ~-23 minecraft:red_nether_bricks
-setblock ~-99 ~-8 ~-23 minecraft:cracked_nether_bricks
-setblock ~-96 ~-8 ~-23 minecraft:polished_blackstone_bricks
-fill ~-115 ~-8 ~-15 ~-111 ~-8 ~-13 minecraft:warped_wart_block
-setblock ~-96 ~-8 ~-12 minecraft:chiseled_polished_blackstone
-setblock ~-90 ~-8 ~-12 minecraft:chiseled_polished_blackstone
-setblock ~-96 ~-8 ~-6 minecraft:chiseled_polished_blackstone
-setblock ~-90 ~-8 ~-6 minecraft:chiseled_polished_blackstone
-fill ~-102 ~-8 ~-24 ~-102 ~-8 ~-3 minecraft:red_nether_bricks
-fill ~-102 ~-8 ~-2 ~-102 ~-8 ~2 minecraft:chiseled_polished_blackstone
-fill ~-114 ~-8 ~4 ~-112 ~-7 ~4 minecraft:nether_wart_block
-setblock ~-115 ~-8 ~5 minecraft:nether_wart_block
-setblock ~-114 ~-8 ~5 minecraft:shroomlight
-fill ~-113 ~-8 ~5 ~-111 ~-8 ~5 minecraft:nether_wart_block
-fill ~-115 ~-8 ~6 ~-114 ~-8 ~6 minecraft:nether_wart_block
-setblock ~-90 ~-8 ~6 minecraft:chiseled_polished_blackstone
-setblock ~-96 ~-8 ~6 minecraft:chiseled_polished_blackstone
-fill ~-112 ~-8 ~6 ~-111 ~-8 ~6 minecraft:nether_wart_block
-fill ~-102 ~-8 ~3 ~-102 ~-8 ~7 minecraft:red_nether_bricks
-fill ~-115 ~-8 ~7 ~-111 ~-8 ~7 minecraft:nether_wart_block
-setblock ~-102 ~-7 ~-24 minecraft:nether_bricks
-fill ~-101 ~-7 ~-24 ~-101 ~-7 ~-23 minecraft:red_nether_bricks
-fill ~-95 ~-7 ~-24 ~-95 ~-7 ~-23 minecraft:polished_blackstone_bricks
-setblock ~-96 ~-7 ~-23 minecraft:red_nether_bricks
-setblock ~-100 ~-7 ~-23 minecraft:polished_blackstone_bricks
-setblock ~-98 ~-7 ~-23 minecraft:cracked_nether_bricks
-setblock ~-102 ~-7 ~-22 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-20 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-18 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-16 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-14 minecraft:nether_bricks
-fill ~-114 ~-7 ~-15 ~-112 ~-7 ~-13 minecraft:warped_wart_block
-setblock ~-102 ~-7 ~-12 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-10 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-8 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-6 minecraft:nether_bricks
-setblock ~-102 ~-7 ~-4 minecraft:nether_bricks
-setblock ~-102 ~-7 ~4 minecraft:nether_bricks
-setblock ~-102 ~-7 ~6 minecraft:nether_bricks
-fill ~-115 ~-7 ~5 ~-111 ~-7 ~7 minecraft:nether_wart_block
-fill ~-114 ~-6 ~5 ~-112 ~-6 ~7 minecraft:nether_wart_block
-fill ~-110 ~-5 ~-9 ~-108 ~-4 ~-9 minecraft:warped_wart_block
-fill ~-111 ~-5 ~-8 ~-109 ~-5 ~-8 minecraft:warped_wart_block
-setblock ~-107 ~-5 ~-8 minecraft:warped_wart_block
-setblock ~-108 ~-5 ~-8 minecraft:shroomlight
-setblock ~-110 ~-5 ~-7 minecraft:shroomlight
-setblock ~-111 ~-5 ~-7 minecraft:warped_wart_block
-fill ~-108 ~-5 ~-7 ~-107 ~-5 ~-7 minecraft:warped_wart_block
-fill ~-111 ~-5 ~-6 ~-107 ~-5 ~-6 minecraft:warped_wart_block
-fill ~-110 ~-5 ~-5 ~-108 ~-4 ~-5 minecraft:warped_wart_block
-fill ~-111 ~-4 ~-8 ~-107 ~-4 ~-6 minecraft:warped_wart_block
-fill ~-110 ~-3 ~-8 ~-108 ~-3 ~-6 minecraft:warped_wart_block
+fill ~-160 ~-24 ~-40 ~-121 ~-5 ~-1 minecraft:air
+fill ~-160 ~-4 ~-40 ~-121 ~15 ~-1 minecraft:air
+fill ~-160 ~16 ~-40 ~-121 ~35 ~-1 minecraft:air
+fill ~-160 ~36 ~-40 ~-121 ~40 ~-1 minecraft:air
+fill ~-160 ~-24 ~-40 ~-121 ~-24 ~-1 minecraft:bedrock
+fill ~-160 ~-23 ~-40 ~-121 ~-7 ~-1 minecraft:netherrack
+fill ~-160 ~-6 ~-40 ~-121 ~-5 ~-3 minecraft:netherrack
+fill ~-131 ~-6 ~-2 ~-121 ~-6 ~-2 minecraft:netherrack
+fill ~-160 ~-6 ~-2 ~-133 ~-6 ~-2 minecraft:netherrack
+fill ~-132 ~-6 ~-2 ~-132 ~-6 ~-1 minecraft:basalt
+fill ~-124 ~-6 ~-1 ~-121 ~-6 ~-1 minecraft:netherrack
+setblock ~-127 ~-6 ~-1 minecraft:blackstone
+setblock ~-133 ~-6 ~-1 minecraft:blackstone
+setblock ~-130 ~-6 ~-1 minecraft:basalt
+setblock ~-128 ~-6 ~-1 minecraft:basalt
+fill ~-136 ~-6 ~-1 ~-134 ~-6 ~-1 minecraft:basalt
+setblock ~-129 ~-6 ~-1 minecraft:blackstone
+setblock ~-125 ~-6 ~-1 minecraft:blackstone
+setblock ~-126 ~-6 ~-1 minecraft:basalt
+setblock ~-131 ~-6 ~-1 minecraft:blackstone
+fill ~-160 ~-6 ~-1 ~-137 ~-6 ~-1 minecraft:netherrack
+setblock ~-134 ~-5 ~-2 minecraft:basalt
+setblock ~-133 ~-5 ~-2 minecraft:blackstone
+fill ~-124 ~-5 ~-2 ~-123 ~-5 ~-2 minecraft:basalt
+fill ~-127 ~-5 ~-2 ~-126 ~-5 ~-2 minecraft:basalt
+fill ~-160 ~-5 ~-2 ~-139 ~-5 ~-2 minecraft:netherrack
+setblock ~-128 ~-5 ~-2 minecraft:blackstone
+fill ~-131 ~-5 ~-2 ~-130 ~-5 ~-2 minecraft:blackstone
+fill ~-138 ~-5 ~-2 ~-137 ~-5 ~-2 minecraft:basalt
+setblock ~-129 ~-5 ~-2 minecraft:basalt
+setblock ~-125 ~-5 ~-2 minecraft:blackstone
+fill ~-136 ~-5 ~-2 ~-135 ~-5 ~-2 minecraft:blackstone
+fill ~-122 ~-5 ~-2 ~-121 ~-5 ~-1 minecraft:netherrack
+fill ~-122 ~0 ~-2 ~-121 ~0 ~-1 minecraft:netherrack
+fill ~-160 ~-5 ~-1 ~-142 ~-5 ~-1 minecraft:netherrack
+setblock ~-137 ~-5 ~-1 minecraft:basalt
+setblock ~-141 ~-5 ~-1 minecraft:blackstone
+setblock ~-123 ~-5 ~-1 minecraft:basalt
+setblock ~-138 ~-5 ~-1 minecraft:blackstone
+fill ~-140 ~-5 ~-1 ~-139 ~-5 ~-1 minecraft:basalt
+setblock ~-124 ~-5 ~-1 minecraft:blackstone
+fill ~-160 ~-4 ~-40 ~-121 ~-4 ~-4 minecraft:netherrack
+setblock ~-134 ~-4 ~-3 minecraft:basalt
+setblock ~-133 ~-4 ~-3 minecraft:blackstone
+setblock ~-127 ~-4 ~-3 minecraft:basalt
+fill ~-160 ~-4 ~-3 ~-140 ~-4 ~-3 minecraft:netherrack
+setblock ~-128 ~-4 ~-3 minecraft:blackstone
+setblock ~-135 ~-4 ~-3 minecraft:netherrack
+setblock ~-125 ~-4 ~-3 minecraft:basalt
+setblock ~-126 ~-4 ~-3 minecraft:blackstone
+fill ~-139 ~-4 ~-3 ~-138 ~-4 ~-3 minecraft:blackstone
+setblock ~-123 ~-4 ~-3 minecraft:basalt
+fill ~-132 ~-4 ~-3 ~-129 ~-4 ~-3 minecraft:basalt
+setblock ~-124 ~-4 ~-3 minecraft:blackstone
+fill ~-137 ~-4 ~-3 ~-136 ~-4 ~-3 minecraft:basalt
+setblock ~-142 ~-4 ~-2 minecraft:basalt
+setblock ~-141 ~-4 ~-2 minecraft:blackstone
+fill ~-140 ~-4 ~-2 ~-139 ~-4 ~-2 minecraft:basalt
+fill ~-160 ~-4 ~-2 ~-143 ~-4 ~-2 minecraft:netherrack
+fill ~-122 ~-4 ~-3 ~-121 ~-4 ~-1 minecraft:netherrack
+setblock ~-143 ~-4 ~-1 minecraft:basalt
+setblock ~-142 ~-4 ~-1 minecraft:blackstone
+setblock ~-145 ~-4 ~-1 minecraft:basalt
+fill ~-160 ~-4 ~-1 ~-146 ~-4 ~-1 minecraft:netherrack
+setblock ~-144 ~-4 ~-1 minecraft:blackstone
+fill ~-160 ~-3 ~-40 ~-121 ~-3 ~-6 minecraft:netherrack
+fill ~-128 ~-3 ~-5 ~-126 ~-3 ~-5 minecraft:basalt
+setblock ~-124 ~-3 ~-5 minecraft:basalt
+fill ~-160 ~-3 ~-5 ~-133 ~-3 ~-5 minecraft:netherrack
+fill ~-132 ~-3 ~-5 ~-130 ~-3 ~-5 minecraft:basalt
+setblock ~-125 ~-3 ~-5 minecraft:blackstone
+setblock ~-129 ~-3 ~-5 minecraft:blackstone
+fill ~-123 ~-3 ~-5 ~-123 ~-3 ~-4 minecraft:blackstone
+setblock ~-137 ~-3 ~-4 minecraft:netherrack
+fill ~-133 ~-3 ~-4 ~-132 ~-3 ~-4 minecraft:blackstone
+fill ~-125 ~-3 ~-4 ~-124 ~-3 ~-4 minecraft:basalt
+fill ~-160 ~-3 ~-4 ~-141 ~-3 ~-4 minecraft:netherrack
+fill ~-127 ~-3 ~-4 ~-126 ~-3 ~-4 minecraft:blackstone
+fill ~-131 ~-3 ~-4 ~-128 ~-3 ~-4 minecraft:basalt
+fill ~-139 ~-3 ~-4 ~-138 ~-3 ~-4 minecraft:basalt
+fill ~-136 ~-3 ~-4 ~-134 ~-3 ~-4 minecraft:basalt
+fill ~-140 ~-3 ~-4 ~-140 ~-3 ~-3 minecraft:blackstone
+fill ~-142 ~-3 ~-3 ~-141 ~-3 ~-3 minecraft:basalt
+fill ~-160 ~-3 ~-3 ~-144 ~-3 ~-3 minecraft:netherrack
+setblock ~-135 ~-3 ~-3 minecraft:blackstone
+setblock ~-143 ~-3 ~-3 minecraft:blackstone
+setblock ~-143 ~-3 ~-2 minecraft:basalt
+fill ~-145 ~-3 ~-2 ~-144 ~-3 ~-2 minecraft:blackstone
+fill ~-147 ~-3 ~-2 ~-146 ~-3 ~-2 minecraft:basalt
+fill ~-160 ~-3 ~-2 ~-148 ~-3 ~-2 minecraft:netherrack
+fill ~-122 ~-3 ~-5 ~-121 ~-3 ~-1 minecraft:netherrack
+setblock ~-146 ~-3 ~-1 minecraft:basalt
+setblock ~-151 ~-3 ~-1 minecraft:blackstone
+setblock ~-159 ~-3 ~-1 minecraft:blackstone
+fill ~-150 ~-3 ~-1 ~-149 ~-3 ~-1 minecraft:basalt
+setblock ~-152 ~-3 ~-1 minecraft:basalt
+fill ~-158 ~-3 ~-1 ~-153 ~-3 ~-1 minecraft:netherrack
+fill ~-148 ~-3 ~-1 ~-147 ~-3 ~-1 minecraft:blackstone
+setblock ~-160 ~-3 ~-1 minecraft:basalt
+fill ~-160 ~-2 ~-40 ~-121 ~-2 ~-7 minecraft:netherrack
+setblock ~-134 ~-2 ~-6 minecraft:basalt
+setblock ~-133 ~-2 ~-6 minecraft:blackstone
+fill ~-160 ~-2 ~-6 ~-135 ~-2 ~-6 minecraft:netherrack
+fill ~-127 ~-2 ~-6 ~-126 ~-2 ~-6 minecraft:basalt
+setblock ~-128 ~-2 ~-6 minecraft:blackstone
+fill ~-131 ~-2 ~-6 ~-130 ~-2 ~-6 minecraft:blackstone
+setblock ~-132 ~-2 ~-6 minecraft:basalt
+setblock ~-129 ~-2 ~-6 minecraft:basalt
+fill ~-125 ~-2 ~-6 ~-124 ~-2 ~-6 minecraft:blackstone
+setblock ~-123 ~-2 ~-6 minecraft:basalt
+fill ~-136 ~-2 ~-5 ~-135 ~-2 ~-5 minecraft:basalt
+setblock ~-142 ~-2 ~-5 minecraft:blackstone
+setblock ~-133 ~-2 ~-5 minecraft:basalt
+fill ~-139 ~-2 ~-5 ~-138 ~-2 ~-5 minecraft:netherrack
+setblock ~-137 ~-2 ~-5 minecraft:blackstone
+fill ~-141 ~-2 ~-5 ~-140 ~-2 ~-5 minecraft:basalt
+fill ~-160 ~-2 ~-5 ~-143 ~-2 ~-5 minecraft:netherrack
+setblock ~-134 ~-2 ~-5 minecraft:blackstone
+setblock ~-137 ~-2 ~-4 minecraft:basalt
+setblock ~-145 ~-2 ~-4 minecraft:blackstone
+fill ~-160 ~-2 ~-4 ~-146 ~-2 ~-4 minecraft:netherrack
+setblock ~-144 ~-2 ~-4 minecraft:basalt
+fill ~-143 ~-2 ~-4 ~-141 ~-2 ~-4 minecraft:blackstone
+fill ~-160 ~-2 ~-3 ~-150 ~-1 ~-3 minecraft:netherrack
+fill ~-145 ~-2 ~-3 ~-144 ~-2 ~-3 minecraft:basalt
+fill ~-149 ~-2 ~-3 ~-146 ~-2 ~-3 minecraft:blackstone
+fill ~-159 ~-2 ~-2 ~-157 ~-2 ~-2 minecraft:blackstone
+setblock ~-153 ~-2 ~-2 minecraft:basalt
+setblock ~-156 ~-2 ~-2 minecraft:basalt
+fill ~-155 ~-2 ~-2 ~-154 ~-2 ~-2 minecraft:blackstone
+setblock ~-160 ~-2 ~-2 minecraft:basalt
+setblock ~-148 ~-2 ~-2 minecraft:basalt
+fill ~-152 ~-2 ~-2 ~-149 ~-2 ~-2 minecraft:blackstone
+fill ~-122 ~-2 ~-6 ~-121 ~-2 ~-1 minecraft:netherrack
+fill ~-155 ~-2 ~-1 ~-153 ~-2 ~-1 minecraft:blackstone
+fill ~-158 ~-2 ~-1 ~-156 ~-2 ~-1 minecraft:basalt
+fill ~-141 ~-1 ~-40 ~-140 ~-1 ~-40 minecraft:netherrack
+setblock ~-142 ~-1 ~-40 minecraft:blackstone
+setblock ~-139 ~-1 ~-40 minecraft:blackstone
+fill ~-138 ~-1 ~-40 ~-121 ~-1 ~-40 minecraft:netherrack
+fill ~-160 ~-1 ~-40 ~-143 ~-1 ~-40 minecraft:netherrack
+fill ~-160 ~-1 ~-39 ~-145 ~-1 ~-39 minecraft:netherrack
+setblock ~-141 ~-1 ~-39 minecraft:blackstone
+fill ~-140 ~-1 ~-39 ~-121 ~-1 ~-39 minecraft:netherrack
+fill ~-143 ~-1 ~-39 ~-142 ~-1 ~-39 minecraft:netherrack
+setblock ~-144 ~-1 ~-39 minecraft:blackstone
+fill ~-133 ~-1 ~-38 ~-121 ~-1 ~-38 minecraft:netherrack
+fill ~-160 ~-1 ~-38 ~-135 ~-1 ~-38 minecraft:netherrack
+setblock ~-134 ~-1 ~-38 minecraft:blackstone
+fill ~-135 ~-1 ~-37 ~-133 ~-1 ~-37 minecraft:netherrack
+setblock ~-136 ~-1 ~-37 minecraft:blackstone
+fill ~-131 ~-1 ~-37 ~-121 ~-1 ~-37 minecraft:netherrack
+fill ~-142 ~-1 ~-37 ~-137 ~-1 ~-37 minecraft:netherrack
+fill ~-160 ~-1 ~-37 ~-144 ~-1 ~-37 minecraft:netherrack
+setblock ~-143 ~-1 ~-37 minecraft:blackstone
+fill ~-132 ~-1 ~-37 ~-132 ~-1 ~-36 minecraft:blackstone
+setblock ~-127 ~-1 ~-36 minecraft:blackstone
+fill ~-160 ~-1 ~-36 ~-138 ~-1 ~-36 minecraft:netherrack
+setblock ~-128 ~-1 ~-36 minecraft:netherrack
+setblock ~-129 ~-1 ~-36 minecraft:blackstone
+setblock ~-137 ~-1 ~-36 minecraft:blackstone
+fill ~-126 ~-1 ~-36 ~-121 ~0 ~-36 minecraft:netherrack
+fill ~-136 ~-1 ~-36 ~-133 ~-1 ~-36 minecraft:netherrack
+fill ~-131 ~-1 ~-36 ~-130 ~-1 ~-36 minecraft:netherrack
+fill ~-160 ~-1 ~-35 ~-139 ~-1 ~-35 minecraft:netherrack
+fill ~-137 ~-1 ~-35 ~-121 ~-1 ~-35 minecraft:netherrack
+setblock ~-138 ~-1 ~-35 minecraft:blackstone
+fill ~-160 ~-1 ~-34 ~-121 ~-1 ~-30 minecraft:netherrack
+fill ~-160 ~-1 ~-29 ~-158 ~-1 ~-29 minecraft:netherrack
+fill ~-156 ~-1 ~-29 ~-152 ~-1 ~-29 minecraft:netherrack
+setblock ~-151 ~-1 ~-29 minecraft:blackstone
+fill ~-150 ~-1 ~-29 ~-121 ~-1 ~-29 minecraft:netherrack
+setblock ~-157 ~-1 ~-29 minecraft:blackstone
+fill ~-160 ~-1 ~-28 ~-121 ~-1 ~-28 minecraft:netherrack
+setblock ~-158 ~-1 ~-27 minecraft:blackstone
+fill ~-157 ~-1 ~-27 ~-121 ~-1 ~-27 minecraft:netherrack
+fill ~-160 ~-1 ~-27 ~-159 ~-1 ~-27 minecraft:netherrack
+setblock ~-159 ~-1 ~-26 minecraft:blackstone
+fill ~-156 ~-1 ~-26 ~-121 ~-1 ~-26 minecraft:netherrack
+setblock ~-158 ~-1 ~-26 minecraft:netherrack
+setblock ~-157 ~-1 ~-26 minecraft:blackstone
+setblock ~-160 ~-1 ~-26 minecraft:netherrack
+fill ~-160 ~-1 ~-25 ~-121 ~-1 ~-25 minecraft:netherrack
+setblock ~-150 ~-1 ~-24 minecraft:blackstone
+fill ~-149 ~-1 ~-24 ~-121 ~-1 ~-24 minecraft:netherrack
+fill ~-160 ~-1 ~-24 ~-151 ~-1 ~-24 minecraft:netherrack
+setblock ~-159 ~-1 ~-23 minecraft:blackstone
+setblock ~-152 ~-1 ~-23 minecraft:blackstone
+fill ~-158 ~-1 ~-23 ~-153 ~-1 ~-23 minecraft:netherrack
+fill ~-151 ~-1 ~-23 ~-121 ~-1 ~-23 minecraft:netherrack
+setblock ~-160 ~-1 ~-23 minecraft:netherrack
+fill ~-160 ~-1 ~-22 ~-121 ~-1 ~-22 minecraft:netherrack
+fill ~-157 ~-1 ~-21 ~-152 ~-1 ~-21 minecraft:netherrack
+setblock ~-158 ~-1 ~-21 minecraft:blackstone
+setblock ~-151 ~-1 ~-21 minecraft:blackstone
+fill ~-150 ~-1 ~-21 ~-121 ~-1 ~-21 minecraft:netherrack
+fill ~-160 ~-1 ~-21 ~-159 ~-1 ~-21 minecraft:netherrack
+fill ~-160 ~-1 ~-20 ~-158 ~-1 ~-20 minecraft:netherrack
+fill ~-156 ~-1 ~-20 ~-121 ~-1 ~-20 minecraft:netherrack
+setblock ~-157 ~-1 ~-20 minecraft:blackstone
+setblock ~-155 ~-1 ~-19 minecraft:blackstone
+fill ~-160 ~-1 ~-19 ~-156 ~-1 ~-19 minecraft:netherrack
+setblock ~-154 ~-1 ~-19 minecraft:netherrack
+fill ~-152 ~-1 ~-19 ~-121 ~-1 ~-19 minecraft:netherrack
+setblock ~-153 ~-1 ~-19 minecraft:blackstone
+fill ~-158 ~-1 ~-18 ~-151 ~-1 ~-18 minecraft:netherrack
+setblock ~-159 ~-1 ~-18 minecraft:blackstone
+fill ~-149 ~-1 ~-18 ~-147 ~-1 ~-18 minecraft:netherrack
+setblock ~-150 ~-1 ~-18 minecraft:blackstone
+setblock ~-160 ~-1 ~-18 minecraft:netherrack
+fill ~-146 ~-1 ~-18 ~-145 ~-1 ~-18 minecraft:blackstone
+fill ~-144 ~-1 ~-18 ~-121 ~-1 ~-17 minecraft:netherrack
+setblock ~-158 ~-1 ~-17 minecraft:blackstone
+fill ~-152 ~-1 ~-17 ~-146 ~-1 ~-17 minecraft:netherrack
+setblock ~-145 ~-1 ~-17 minecraft:blackstone
+fill ~-157 ~-1 ~-17 ~-154 ~-1 ~-17 minecraft:netherrack
+setblock ~-153 ~-1 ~-17 minecraft:blackstone
+fill ~-160 ~-1 ~-17 ~-159 ~-1 ~-17 minecraft:netherrack
+fill ~-160 ~-1 ~-16 ~-121 ~-1 ~-16 minecraft:netherrack
+setblock ~-155 ~-1 ~-15 minecraft:blackstone
+fill ~-158 ~-1 ~-15 ~-156 ~-1 ~-15 minecraft:netherrack
+fill ~-149 ~-1 ~-15 ~-121 ~-1 ~-15 minecraft:netherrack
+setblock ~-159 ~-1 ~-15 minecraft:blackstone
+fill ~-154 ~-1 ~-15 ~-151 ~-1 ~-15 minecraft:netherrack
+setblock ~-150 ~-1 ~-15 minecraft:blackstone
+setblock ~-160 ~-1 ~-15 minecraft:netherrack
+fill ~-160 ~-1 ~-14 ~-153 ~-1 ~-14 minecraft:netherrack
+fill ~-151 ~-1 ~-14 ~-121 ~-1 ~-14 minecraft:netherrack
+setblock ~-152 ~-1 ~-14 minecraft:blackstone
+fill ~-160 ~-1 ~-13 ~-158 ~-1 ~-13 minecraft:netherrack
+fill ~-156 ~-1 ~-13 ~-154 ~-1 ~-13 minecraft:netherrack
+fill ~-152 ~-1 ~-13 ~-121 ~-1 ~-13 minecraft:netherrack
+setblock ~-157 ~-1 ~-13 minecraft:blackstone
+setblock ~-153 ~-1 ~-13 minecraft:blackstone
+fill ~-160 ~-1 ~-12 ~-157 ~-1 ~-12 minecraft:netherrack
+setblock ~-156 ~-1 ~-12 minecraft:blackstone
+setblock ~-154 ~-1 ~-12 minecraft:blackstone
+setblock ~-151 ~-1 ~-12 minecraft:blackstone
+fill ~-153 ~-1 ~-12 ~-152 ~-1 ~-12 minecraft:netherrack
+setblock ~-155 ~-1 ~-12 minecraft:netherrack
+fill ~-150 ~-1 ~-12 ~-121 ~-1 ~-12 minecraft:netherrack
+fill ~-160 ~-1 ~-11 ~-121 ~-1 ~-11 minecraft:netherrack
+fill ~-159 ~-1 ~-10 ~-121 ~-1 ~-10 minecraft:netherrack
+setblock ~-160 ~-1 ~-10 minecraft:blackstone
+fill ~-154 ~-1 ~-9 ~-121 ~-1 ~-9 minecraft:netherrack
+fill ~-155 ~-1 ~-9 ~-155 ~-1 ~-8 minecraft:blackstone
+fill ~-160 ~-1 ~-9 ~-156 ~-1 ~-8 minecraft:netherrack
+setblock ~-124 ~-1 ~-8 minecraft:basalt
+setblock ~-131 ~-1 ~-8 minecraft:blackstone
+setblock ~-130 ~-1 ~-8 minecraft:basalt
+fill ~-146 ~-1 ~-8 ~-132 ~-1 ~-8 minecraft:netherrack
+setblock ~-128 ~-1 ~-8 minecraft:basalt
+fill ~-149 ~-1 ~-8 ~-148 ~-1 ~-8 minecraft:netherrack
+setblock ~-129 ~-1 ~-8 minecraft:blackstone
+fill ~-127 ~-1 ~-8 ~-125 ~-1 ~-8 minecraft:blackstone
+setblock ~-147 ~-1 ~-8 minecraft:blackstone
+fill ~-123 ~-1 ~-8 ~-121 ~0 ~-8 minecraft:netherrack
+fill ~-154 ~-1 ~-8 ~-151 ~-1 ~-8 minecraft:netherrack
+setblock ~-150 ~-1 ~-8 minecraft:blackstone
+setblock ~-134 ~-1 ~-7 minecraft:basalt
+fill ~-160 ~-1 ~-7 ~-152 ~-1 ~-7 minecraft:netherrack
+setblock ~-133 ~-1 ~-7 minecraft:blackstone
+fill ~-150 ~-1 ~-7 ~-136 ~-1 ~-7 minecraft:netherrack
+setblock ~-151 ~-1 ~-7 minecraft:blackstone
+fill ~-129 ~-1 ~-7 ~-127 ~-1 ~-7 minecraft:blackstone
+fill ~-126 ~-1 ~-7 ~-124 ~-1 ~-7 minecraft:basalt
+setblock ~-123 ~-1 ~-7 minecraft:blackstone
+fill ~-132 ~-1 ~-7 ~-130 ~-1 ~-7 minecraft:basalt
+fill ~-135 ~-1 ~-7 ~-135 ~-1 ~-6 minecraft:blackstone
+fill ~-160 ~-1 ~-6 ~-153 ~-1 ~-6 minecraft:netherrack
+fill ~-152 ~-1 ~-6 ~-148 ~0 ~-6 minecraft:nether_bricks
+fill ~-147 ~-1 ~-6 ~-140 ~-1 ~-6 minecraft:netherrack
+fill ~-138 ~-1 ~-6 ~-137 ~-1 ~-6 minecraft:blackstone
+setblock ~-136 ~-1 ~-6 minecraft:basalt
+setblock ~-139 ~-1 ~-6 minecraft:basalt
+fill ~-160 ~-1 ~-5 ~-147 ~-1 ~-5 minecraft:netherrack
+fill ~-139 ~-1 ~-5 ~-138 ~-1 ~-5 minecraft:basalt
+setblock ~-146 ~-1 ~-5 minecraft:blackstone
+fill ~-145 ~-1 ~-5 ~-143 ~-1 ~-5 minecraft:netherrack
+setblock ~-155 ~-1 ~-4 minecraft:blackstone
+fill ~-158 ~-1 ~-4 ~-156 ~-1 ~-4 minecraft:netherrack
+setblock ~-159 ~-1 ~-4 minecraft:blackstone
+fill ~-154 ~-1 ~-4 ~-146 ~-1 ~-4 minecraft:netherrack
+setblock ~-160 ~-1 ~-4 minecraft:netherrack
+fill ~-122 ~-1 ~-7 ~-121 ~-1 ~-1 minecraft:netherrack
+setblock ~-154 ~0 ~-40 minecraft:blackstone
+setblock ~-156 ~0 ~-40 minecraft:blackstone
+fill ~-153 ~0 ~-40 ~-147 ~0 ~-40 minecraft:netherrack
+setblock ~-155 ~0 ~-40 minecraft:netherrack
+setblock ~-159 ~0 ~-40 minecraft:blackstone
+fill ~-123 ~0 ~-40 ~-121 ~0 ~-40 minecraft:netherrack
+fill ~-158 ~0 ~-40 ~-157 ~0 ~-40 minecraft:netherrack
+setblock ~-160 ~0 ~-40 minecraft:netherrack
+fill ~-149 ~0 ~-39 ~-147 ~0 ~-39 minecraft:netherrack
+setblock ~-150 ~0 ~-39 minecraft:blackstone
+fill ~-160 ~0 ~-39 ~-151 ~0 ~-39 minecraft:netherrack
+fill ~-124 ~0 ~-39 ~-121 ~0 ~-38 minecraft:netherrack
+fill ~-137 ~0 ~-38 ~-137 ~4 ~-38 minecraft:basalt[axis=y]
+fill ~-160 ~0 ~-38 ~-146 ~0 ~-37 minecraft:netherrack
+setblock ~-121 ~0 ~-37 minecraft:blackstone
+fill ~-125 ~0 ~-37 ~-122 ~0 ~-37 minecraft:netherrack
+setblock ~-158 ~0 ~-36 minecraft:blackstone
+fill ~-157 ~0 ~-36 ~-145 ~0 ~-36 minecraft:netherrack
+fill ~-160 ~0 ~-36 ~-159 ~0 ~-36 minecraft:netherrack
+fill ~-160 ~0 ~-35 ~-157 ~0 ~-35 minecraft:netherrack
+setblock ~-156 ~0 ~-35 minecraft:blackstone
+fill ~-155 ~0 ~-35 ~-150 ~0 ~-35 minecraft:netherrack
+fill ~-128 ~0 ~-35 ~-121 ~0 ~-35 minecraft:netherrack
+fill ~-148 ~0 ~-35 ~-143 ~0 ~-35 minecraft:netherrack
+fill ~-149 ~0 ~-35 ~-149 ~0 ~-34 minecraft:blackstone
+setblock ~-121 ~0 ~-34 minecraft:netherrack
+fill ~-160 ~0 ~-34 ~-150 ~0 ~-34 minecraft:netherrack
+fill ~-124 ~0 ~-34 ~-123 ~0 ~-34 minecraft:netherrack
+setblock ~-136 ~0 ~-34 minecraft:netherrack
+setblock ~-125 ~0 ~-34 minecraft:blackstone
+fill ~-132 ~0 ~-34 ~-126 ~0 ~-34 minecraft:netherrack
+setblock ~-122 ~0 ~-34 minecraft:blackstone
+setblock ~-137 ~0 ~-34 minecraft:blackstone
+fill ~-148 ~0 ~-34 ~-138 ~0 ~-34 minecraft:netherrack
+fill ~-153 ~0 ~-33 ~-121 ~0 ~-33 minecraft:netherrack
+fill ~-160 ~0 ~-33 ~-155 ~0 ~-33 minecraft:netherrack
+setblock ~-154 ~0 ~-33 minecraft:blackstone
+fill ~-133 ~0 ~-32 ~-132 ~0 ~-32 minecraft:blackstone
+setblock ~-156 ~0 ~-32 minecraft:blackstone
+fill ~-131 ~0 ~-32 ~-121 ~0 ~-32 minecraft:netherrack
+fill ~-143 ~0 ~-32 ~-134 ~0 ~-32 minecraft:netherrack
+setblock ~-152 ~0 ~-32 minecraft:blackstone
+fill ~-155 ~0 ~-32 ~-153 ~0 ~-32 minecraft:netherrack
+fill ~-158 ~0 ~-32 ~-157 ~0 ~-32 minecraft:netherrack
+fill ~-151 ~0 ~-32 ~-145 ~0 ~-32 minecraft:netherrack
+fill ~-144 ~0 ~-32 ~-144 ~0 ~-31 minecraft:blackstone
+setblock ~-127 ~0 ~-31 minecraft:blackstone
+setblock ~-143 ~0 ~-31 minecraft:netherrack
+fill ~-142 ~0 ~-31 ~-141 ~0 ~-31 minecraft:blackstone
+setblock ~-132 ~0 ~-31 minecraft:blackstone
+fill ~-140 ~0 ~-31 ~-133 ~0 ~-31 minecraft:netherrack
+fill ~-153 ~0 ~-31 ~-145 ~0 ~-31 minecraft:netherrack
+fill ~-131 ~0 ~-31 ~-128 ~0 ~-31 minecraft:netherrack
+setblock ~-121 ~0 ~-31 minecraft:blackstone
+fill ~-126 ~0 ~-31 ~-122 ~0 ~-31 minecraft:netherrack
+fill ~-150 ~0 ~-30 ~-149 ~0 ~-30 minecraft:blackstone
+fill ~-148 ~0 ~-30 ~-136 ~0 ~-30 minecraft:netherrack
+fill ~-135 ~0 ~-30 ~-133 ~0 ~-30 minecraft:blackstone
+setblock ~-129 ~0 ~-30 minecraft:blackstone
+fill ~-128 ~0 ~-30 ~-121 ~0 ~-30 minecraft:netherrack
+setblock ~-151 ~0 ~-30 minecraft:netherrack
+fill ~-132 ~0 ~-30 ~-130 ~0 ~-30 minecraft:netherrack
+fill ~-150 ~0 ~-29 ~-144 ~0 ~-29 minecraft:netherrack
+fill ~-140 ~0 ~-29 ~-137 ~0 ~-29 minecraft:netherrack
+fill ~-135 ~0 ~-29 ~-121 ~0 ~-29 minecraft:netherrack
+setblock ~-142 ~0 ~-29 minecraft:netherrack
+setblock ~-141 ~0 ~-29 minecraft:blackstone
+setblock ~-143 ~0 ~-29 minecraft:blackstone
+setblock ~-150 ~0 ~-28 minecraft:netherrack
+setblock ~-135 ~0 ~-28 minecraft:netherrack
+fill ~-133 ~0 ~-28 ~-122 ~0 ~-28 minecraft:netherrack
+setblock ~-145 ~0 ~-28 minecraft:blackstone
+setblock ~-121 ~0 ~-28 minecraft:blackstone
+setblock ~-149 ~0 ~-28 minecraft:blackstone
+fill ~-144 ~0 ~-28 ~-137 ~0 ~-28 minecraft:netherrack
+fill ~-148 ~0 ~-28 ~-146 ~0 ~-28 minecraft:netherrack
+setblock ~-134 ~0 ~-28 minecraft:blackstone
+fill ~-136 ~0 ~-29 ~-136 ~0 ~-27 minecraft:blackstone
+fill ~-135 ~0 ~-27 ~-134 ~0 ~-27 minecraft:netherrack
+fill ~-132 ~0 ~-27 ~-121 ~0 ~-27 minecraft:netherrack
+setblock ~-133 ~0 ~-27 minecraft:blackstone
+fill ~-150 ~0 ~-27 ~-137 ~0 ~-27 minecraft:netherrack
+fill ~-143 ~0 ~-26 ~-130 ~0 ~-26 minecraft:netherrack
+setblock ~-129 ~0 ~-26 minecraft:blackstone
+fill ~-149 ~0 ~-26 ~-145 ~0 ~-26 minecraft:netherrack
+fill ~-128 ~0 ~-26 ~-121 ~0 ~-26 minecraft:netherrack
+setblock ~-144 ~0 ~-26 minecraft:blackstone
+setblock ~-138 ~0 ~-25 minecraft:blackstone
+setblock ~-140 ~0 ~-25 minecraft:blackstone
+fill ~-146 ~0 ~-25 ~-141 ~0 ~-25 minecraft:netherrack
+fill ~-149 ~0 ~-25 ~-148 ~0 ~-25 minecraft:netherrack
+fill ~-137 ~0 ~-25 ~-121 ~0 ~-25 minecraft:netherrack
+setblock ~-139 ~0 ~-25 minecraft:netherrack
+setblock ~-147 ~0 ~-25 minecraft:blackstone
+fill ~-135 ~0 ~-24 ~-133 ~0 ~-24 minecraft:netherrack
+setblock ~-136 ~0 ~-24 minecraft:blackstone
+fill ~-131 ~0 ~-24 ~-121 ~0 ~-24 minecraft:netherrack
+setblock ~-132 ~0 ~-24 minecraft:blackstone
+fill ~-149 ~0 ~-24 ~-137 ~0 ~-24 minecraft:netherrack
+fill ~-134 ~0 ~-23 ~-133 ~0 ~-23 minecraft:netherrack
+fill ~-146 ~0 ~-23 ~-138 ~0 ~-23 minecraft:netherrack
+fill ~-149 ~0 ~-23 ~-148 ~0 ~-23 minecraft:netherrack
+fill ~-132 ~0 ~-23 ~-131 ~0 ~-23 minecraft:blackstone
+setblock ~-121 ~0 ~-23 minecraft:blackstone
+setblock ~-136 ~0 ~-23 minecraft:netherrack
+fill ~-130 ~0 ~-23 ~-122 ~0 ~-23 minecraft:netherrack
+setblock ~-147 ~0 ~-23 minecraft:blackstone
+setblock ~-137 ~0 ~-23 minecraft:blackstone
+setblock ~-135 ~0 ~-23 minecraft:blackstone
+fill ~-128 ~0 ~-22 ~-126 ~0 ~-22 minecraft:netherrack
+setblock ~-129 ~0 ~-22 minecraft:blackstone
+fill ~-150 ~0 ~-22 ~-130 ~0 ~-22 minecraft:netherrack
+fill ~-124 ~0 ~-22 ~-121 ~0 ~-21 minecraft:netherrack
+fill ~-125 ~0 ~-22 ~-125 ~0 ~-21 minecraft:blackstone
+setblock ~-130 ~0 ~-21 minecraft:blackstone
+fill ~-139 ~0 ~-21 ~-131 ~0 ~-21 minecraft:netherrack
+fill ~-128 ~0 ~-21 ~-127 ~0 ~-21 minecraft:blackstone
+setblock ~-129 ~0 ~-21 minecraft:netherrack
+setblock ~-126 ~0 ~-21 minecraft:netherrack
+fill ~-140 ~0 ~-21 ~-140 ~0 ~-20 minecraft:blackstone
+fill ~-150 ~0 ~-21 ~-141 ~0 ~-20 minecraft:netherrack
+setblock ~-125 ~0 ~-20 minecraft:netherrack
+fill ~-127 ~0 ~-20 ~-126 ~0 ~-20 minecraft:blackstone
+fill ~-138 ~0 ~-20 ~-137 ~0 ~-20 minecraft:blackstone
+setblock ~-139 ~0 ~-20 minecraft:netherrack
+fill ~-123 ~0 ~-20 ~-121 ~0 ~-20 minecraft:netherrack
+setblock ~-124 ~0 ~-20 minecraft:blackstone
+fill ~-136 ~0 ~-20 ~-128 ~0 ~-20 minecraft:netherrack
+fill ~-146 ~0 ~-19 ~-144 ~0 ~-19 minecraft:blackstone
+fill ~-143 ~0 ~-19 ~-139 ~0 ~-19 minecraft:netherrack
+fill ~-137 ~0 ~-19 ~-121 ~0 ~-19 minecraft:netherrack
+setblock ~-138 ~0 ~-19 minecraft:blackstone
+fill ~-150 ~0 ~-19 ~-147 ~0 ~-19 minecraft:netherrack
+fill ~-124 ~0 ~-18 ~-121 ~0 ~-18 minecraft:netherrack
+fill ~-128 ~0 ~-18 ~-126 ~0 ~-18 minecraft:netherrack
+setblock ~-146 ~0 ~-18 minecraft:netherrack
+fill ~-144 ~0 ~-18 ~-140 ~0 ~-18 minecraft:netherrack
+fill ~-149 ~0 ~-18 ~-148 ~0 ~-18 minecraft:netherrack
+setblock ~-139 ~0 ~-18 minecraft:blackstone
+setblock ~-145 ~0 ~-18 minecraft:blackstone
+setblock ~-129 ~0 ~-18 minecraft:blackstone
+setblock ~-147 ~0 ~-18 minecraft:blackstone
+fill ~-138 ~0 ~-18 ~-130 ~0 ~-18 minecraft:netherrack
+fill ~-133 ~0 ~-17 ~-132 ~0 ~-17 minecraft:blackstone
+fill ~-131 ~0 ~-17 ~-129 ~0 ~-17 minecraft:netherrack
+setblock ~-134 ~0 ~-17 minecraft:netherrack
+setblock ~-126 ~0 ~-17 minecraft:netherrack
+fill ~-149 ~0 ~-17 ~-147 ~0 ~-17 minecraft:netherrack
+fill ~-145 ~0 ~-17 ~-136 ~0 ~-17 minecraft:netherrack
+fill ~-128 ~0 ~-17 ~-127 ~0 ~-17 minecraft:blackstone
+setblock ~-146 ~0 ~-17 minecraft:blackstone
+setblock ~-135 ~0 ~-17 minecraft:blackstone
+fill ~-121 ~0 ~-17 ~-121 ~0 ~-16 minecraft:netherrack
+fill ~-124 ~0 ~-17 ~-123 ~0 ~-16 minecraft:netherrack
+fill ~-122 ~0 ~-17 ~-122 ~0 ~-16 minecraft:blackstone
+fill ~-149 ~0 ~-16 ~-129 ~0 ~-16 minecraft:netherrack
+setblock ~-128 ~0 ~-16 minecraft:blackstone
+fill ~-127 ~0 ~-16 ~-126 ~0 ~-16 minecraft:netherrack
+fill ~-125 ~0 ~-18 ~-125 ~0 ~-15 minecraft:blackstone
+fill ~-124 ~0 ~-15 ~-121 ~0 ~-15 minecraft:netherrack
+setblock ~-139 ~0 ~-15 minecraft:blackstone
+fill ~-138 ~0 ~-15 ~-135 ~0 ~-15 minecraft:netherrack
+setblock ~-134 ~0 ~-15 minecraft:blackstone
+fill ~-133 ~0 ~-15 ~-126 ~0 ~-15 minecraft:netherrack
+fill ~-148 ~0 ~-15 ~-144 ~0 ~-15 minecraft:netherrack
+setblock ~-143 ~0 ~-15 minecraft:blackstone
+fill ~-142 ~0 ~-15 ~-140 ~0 ~-15 minecraft:netherrack
+setblock ~-133 ~0 ~-14 minecraft:blackstone
+setblock ~-145 ~0 ~-14 minecraft:blackstone
+fill ~-148 ~0 ~-14 ~-146 ~0 ~-14 minecraft:netherrack
+fill ~-123 ~0 ~-14 ~-121 ~0 ~-14 minecraft:netherrack
+fill ~-132 ~0 ~-14 ~-125 ~0 ~-14 minecraft:netherrack
+setblock ~-124 ~0 ~-14 minecraft:blackstone
+fill ~-144 ~0 ~-14 ~-134 ~0 ~-14 minecraft:netherrack
+fill ~-133 ~0 ~-13 ~-121 ~0 ~-13 minecraft:netherrack
+fill ~-147 ~0 ~-13 ~-135 ~0 ~-13 minecraft:netherrack
+setblock ~-134 ~0 ~-13 minecraft:blackstone
+setblock ~-130 ~0 ~-12 minecraft:blackstone
+fill ~-124 ~0 ~-12 ~-121 ~0 ~-12 minecraft:netherrack
+fill ~-147 ~0 ~-12 ~-134 ~0 ~-12 minecraft:netherrack
+setblock ~-133 ~0 ~-12 minecraft:blackstone
+fill ~-129 ~0 ~-12 ~-126 ~0 ~-12 minecraft:netherrack
+setblock ~-125 ~0 ~-12 minecraft:blackstone
+fill ~-132 ~0 ~-12 ~-131 ~0 ~-12 minecraft:netherrack
+fill ~-131 ~0 ~-11 ~-121 ~0 ~-11 minecraft:netherrack
+fill ~-146 ~0 ~-11 ~-145 ~0 ~-11 minecraft:netherrack
+setblock ~-132 ~0 ~-11 minecraft:blackstone
+fill ~-143 ~0 ~-11 ~-133 ~0 ~-11 minecraft:netherrack
+setblock ~-144 ~0 ~-11 minecraft:blackstone
+fill ~-124 ~0 ~-10 ~-121 ~0 ~-10 minecraft:netherrack
+fill ~-144 ~0 ~-10 ~-142 ~0 ~-10 minecraft:netherrack
+setblock ~-145 ~0 ~-10 minecraft:blackstone
+setblock ~-141 ~0 ~-10 minecraft:blackstone
+fill ~-133 ~0 ~-10 ~-126 ~0 ~-10 minecraft:netherrack
+setblock ~-125 ~0 ~-10 minecraft:blackstone
+fill ~-140 ~0 ~-10 ~-135 ~0 ~-10 minecraft:netherrack
+setblock ~-134 ~0 ~-10 minecraft:blackstone
+fill ~-135 ~0 ~-9 ~-128 ~0 ~-9 minecraft:netherrack
+setblock ~-127 ~0 ~-9 minecraft:blackstone
+setblock ~-136 ~0 ~-9 minecraft:blackstone
+fill ~-142 ~0 ~-9 ~-137 ~0 ~-9 minecraft:netherrack
+fill ~-144 ~0 ~-9 ~-143 ~0 ~-9 minecraft:blackstone
+fill ~-126 ~0 ~-9 ~-121 ~0 ~-9 minecraft:netherrack
+fill ~-136 ~0 ~-8 ~-132 ~0 ~-8 minecraft:netherrack
+fill ~-143 ~0 ~-8 ~-138 ~0 ~-8 minecraft:netherrack
+fill ~-137 ~0 ~-8 ~-137 ~0 ~-7 minecraft:blackstone
+setblock ~-136 ~0 ~-7 minecraft:netherrack
+fill ~-142 ~0 ~-7 ~-138 ~0 ~-7 minecraft:netherrack
+fill ~-122 ~0 ~-7 ~-121 ~0 ~-6 minecraft:netherrack
+fill ~-141 ~0 ~-6 ~-140 ~0 ~-6 minecraft:netherrack
+fill ~-122 ~0 ~-5 ~-122 ~0 ~-4 minecraft:blackstone
+fill ~-121 ~0 ~-5 ~-121 ~0 ~-4 minecraft:netherrack
+setblock ~-121 ~0 ~-3 minecraft:blackstone
+setblock ~-122 ~0 ~-3 minecraft:netherrack
+setblock ~-152 ~1 ~-37 minecraft:coal_ore
+setblock ~-145 ~1 ~-24 minecraft:redstone_ore
+setblock ~-121 ~1 ~-21 minecraft:coal_ore
+setblock ~-145 ~1 ~-19 minecraft:netherrack
+setblock ~-145 ~1 ~-18 minecraft:basalt
+setblock ~-144 ~1 ~-18 minecraft:blackstone
+setblock ~-145 ~1 ~-17 minecraft:netherrack
+fill ~-152 ~1 ~-10 ~-148 ~1 ~-1 minecraft:nether_bricks
+setblock ~-148 ~2 ~-10 minecraft:nether_brick_fence[east=false,west=false,south=true,north=false]
+setblock ~-152 ~2 ~-10 minecraft:nether_brick_fence[east=false,west=false,south=true,north=false]
+fill ~-148 ~2 ~-9 ~-148 ~2 ~-1 minecraft:nether_brick_fence[east=false,west=false,south=true,north=true]
+fill ~-152 ~2 ~-9 ~-152 ~2 ~-1 minecraft:nether_brick_fence[east=false,west=false,south=true,north=true]
