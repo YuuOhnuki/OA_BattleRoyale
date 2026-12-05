@@ -51,27 +51,62 @@ fill ~-123 ~-27 ~16 ~-123 ~-24 ~19 minecraft:dripstone_block strict
 fill ~-123 ~-22 ~16 ~-123 ~-22 ~19 minecraft:dripstone_block strict
 fill ~-123 ~-20 ~16 ~-123 ~-20 ~19 minecraft:dripstone_block strict
 fill ~-123 ~-17 ~16 ~-123 ~-1 ~19 minecraft:dripstone_block strict
-fill ~-124 ~-36 ~20 ~-123 ~-30 ~31 minecraft:dripstone_block strict
+fill ~-124 ~-36 ~20 ~-123 ~-36 ~31 minecraft:dripstone_block strict
+fill ~-124 ~-32 ~20 ~-123 ~-30 ~31 minecraft:dripstone_block strict
+fill ~-124 ~-25 ~20 ~-123 ~-24 ~31 minecraft:dripstone_block strict
 fill ~-124 ~-22 ~20 ~-123 ~-22 ~31 minecraft:dripstone_block strict
 fill ~-124 ~-16 ~20 ~-123 ~-1 ~31 minecraft:dripstone_block strict
 fill ~-162 ~-36 ~20 ~-125 ~-36 ~31 minecraft:deepslate strict
-fill ~-125 ~-36 ~32 ~-123 ~-30 ~34 minecraft:dripstone_block strict
+fill ~-162 ~-36 ~32 ~-126 ~-36 ~32 minecraft:deepslate strict
+fill ~-162 ~-30 ~32 ~-126 ~-30 ~32 minecraft:deepslate strict
+fill ~-162 ~-36 ~33 ~-129 ~-36 ~33 minecraft:deepslate strict
+fill ~-162 ~-34 ~33 ~-129 ~-34 ~33 minecraft:deepslate strict
+fill ~-125 ~-36 ~32 ~-123 ~-36 ~34 minecraft:dripstone_block strict
+fill ~-125 ~-32 ~32 ~-123 ~-30 ~34 minecraft:dripstone_block strict
 fill ~-125 ~-27 ~32 ~-123 ~-22 ~34 minecraft:dripstone_block strict
 fill ~-125 ~-17 ~32 ~-123 ~-1 ~34 minecraft:dripstone_block strict
-fill ~-162 ~-36 ~32 ~-126 ~-31 ~34 minecraft:deepslate strict
-fill ~-162 ~-36 ~35 ~-127 ~-31 ~36 minecraft:deepslate strict
+fill ~-162 ~-36 ~34 ~-131 ~-36 ~34 minecraft:deepslate strict
+fill ~-162 ~-34 ~34 ~-131 ~-34 ~34 minecraft:deepslate strict
+fill ~-162 ~-36 ~35 ~-133 ~-34 ~35 minecraft:deepslate strict
+fill ~-125 ~-36 ~35 ~-124 ~-35 ~35 minecraft:dripstone_block strict
+fill ~-162 ~-36 ~36 ~-134 ~-34 ~36 minecraft:deepslate strict
 fill ~-123 ~-36 ~35 ~-123 ~-27 ~37 minecraft:deepslate strict
-fill ~-126 ~-36 ~35 ~-124 ~-30 ~37 minecraft:dripstone_block strict
-fill ~-126 ~-27 ~35 ~-124 ~-21 ~37 minecraft:dripstone_block strict
-fill ~-126 ~-18 ~35 ~-124 ~-18 ~37 minecraft:dripstone_block strict
-fill ~-126 ~-16 ~35 ~-124 ~-1 ~37 minecraft:dripstone_block strict
-fill ~-159 ~-36 ~37 ~-127 ~-31 ~37 minecraft:deepslate strict
+fill ~-126 ~-36 ~36 ~-124 ~-34 ~37 minecraft:dripstone_block strict
+fill ~-126 ~-17 ~36 ~-124 ~-17 ~37 minecraft:dripstone_block strict
+fill ~-128 ~-36 ~37 ~-127 ~-36 ~37 minecraft:deepslate strict
+fill ~-128 ~-34 ~37 ~-127 ~-34 ~37 minecraft:deepslate strict
+fill ~-159 ~-36 ~37 ~-135 ~-34 ~37 minecraft:deepslate strict
 fill ~-162 ~-35 ~7 ~-123 ~-31 ~14 minecraft:deepslate strict
 fill ~-160 ~-35 ~15 ~-123 ~-31 ~15 minecraft:deepslate strict
 fill ~-160 ~-35 ~16 ~-124 ~-31 ~19 minecraft:deepslate strict
+fill ~-124 ~-35 ~20 ~-123 ~-35 ~28 minecraft:dripstone_block strict
+fill ~-124 ~-33 ~20 ~-123 ~-33 ~28 minecraft:dripstone_block strict
 fill ~-162 ~-35 ~15 ~-161 ~-28 ~29 minecraft:cobbled_deepslate strict
 fill ~-160 ~-35 ~20 ~-125 ~-30 ~29 minecraft:deepslate strict
-fill ~-162 ~-35 ~30 ~-125 ~-30 ~31 minecraft:deepslate strict
+setblock ~-124 ~-35 ~29 minecraft:dripstone_block strict
+setblock ~-124 ~-33 ~29 minecraft:dripstone_block strict
+fill ~-162 ~-35 ~30 ~-126 ~-33 ~30 minecraft:deepslate strict
+fill ~-162 ~-35 ~31 ~-127 ~-33 ~31 minecraft:deepslate strict
+fill ~-162 ~-35 ~32 ~-128 ~-34 ~32 minecraft:deepslate strict
+fill ~-162 ~-35 ~33 ~-130 ~-35 ~33 minecraft:deepslate strict
+fill ~-123 ~-35 ~33 ~-123 ~-35 ~34 minecraft:dripstone_block strict
+fill ~-123 ~-33 ~33 ~-123 ~-33 ~34 minecraft:dripstone_block strict
+fill ~-162 ~-35 ~34 ~-132 ~-35 ~34 minecraft:deepslate strict
+setblock ~-127 ~-35 ~37 minecraft:deepslate strict
+fill ~-124 ~-34 ~20 ~-123 ~-34 ~27 minecraft:dripstone_block strict
+fill ~-124 ~-19 ~20 ~-123 ~-19 ~27 minecraft:dripstone_block strict
+setblock ~-124 ~-34 ~28 minecraft:dripstone_block strict
+setblock ~-123 ~-34 ~34 minecraft:dripstone_block strict
+setblock ~-124 ~-34 ~35 minecraft:dripstone_block strict
+fill ~-162 ~-33 ~32 ~-128 ~-33 ~34 minecraft:deepslate strict
+fill ~-162 ~-33 ~35 ~-127 ~-31 ~36 minecraft:deepslate strict
+fill ~-126 ~-33 ~35 ~-124 ~-30 ~37 minecraft:dripstone_block strict
+fill ~-126 ~-27 ~35 ~-124 ~-21 ~37 minecraft:dripstone_block strict
+fill ~-126 ~-18 ~35 ~-124 ~-18 ~37 minecraft:dripstone_block strict
+fill ~-126 ~-16 ~35 ~-124 ~-1 ~37 minecraft:dripstone_block strict
+fill ~-159 ~-33 ~37 ~-127 ~-31 ~37 minecraft:deepslate strict
+fill ~-162 ~-32 ~30 ~-125 ~-30 ~31 minecraft:deepslate strict
+fill ~-162 ~-32 ~32 ~-126 ~-31 ~34 minecraft:deepslate strict
 fill ~-143 ~-30 ~-2 ~-128 ~-30 ~-2 minecraft:dripstone_block strict
 fill ~-162 ~-30 ~-2 ~-144 ~-30 ~-2 minecraft:deepslate strict
 fill ~-144 ~-30 ~-1 ~-128 ~-30 ~-1 minecraft:dripstone_block strict
@@ -111,7 +146,6 @@ fill ~-160 ~-30 ~16 ~-156 ~-30 ~16 minecraft:deepslate strict
 fill ~-155 ~-30 ~16 ~-150 ~-30 ~16 minecraft:dripstone_block strict
 fill ~-155 ~-9 ~16 ~-150 ~-9 ~16 minecraft:dripstone_block strict
 fill ~-160 ~-30 ~17 ~-124 ~-30 ~19 minecraft:deepslate strict
-fill ~-162 ~-30 ~32 ~-126 ~-30 ~32 minecraft:deepslate strict
 fill ~-155 ~-30 ~33 ~-152 ~-30 ~33 minecraft:dripstone_block strict
 fill ~-155 ~-9 ~33 ~-152 ~-9 ~33 minecraft:dripstone_block strict
 fill ~-151 ~-30 ~33 ~-126 ~-30 ~33 minecraft:deepslate strict
@@ -463,14 +497,14 @@ fill ~-153 ~-29 ~36 ~-153 ~-29 ~37 minecraft:tuff strict
 setblock ~-148 ~-29 ~37 minecraft:tuff strict
 setblock ~-144 ~-29 ~37 minecraft:stone strict
 fill ~-135 ~-29 ~37 ~-124 ~-29 ~37 minecraft:dripstone_block strict
-fill ~-162 ~-29 ~37 ~-160 ~-29 ~37 minecraft:dark_oak_planks strict
-fill ~-143 ~-29 ~37 ~-143 ~-27 ~37 minecraft:tuff strict
+setblock ~-143 ~-29 ~37 minecraft:tuff strict
 setblock ~-149 ~-29 ~37 minecraft:dripstone_block strict
 fill ~-156 ~-29 ~37 ~-154 ~-29 ~37 minecraft:dripstone_block strict
 fill ~-142 ~-29 ~37 ~-141 ~-29 ~37 minecraft:dripstone_block strict
 setblock ~-145 ~-29 ~37 minecraft:dripstone_block strict
 fill ~-139 ~-29 ~37 ~-137 ~-29 ~37 minecraft:dripstone_block strict
 fill ~-159 ~-29 ~37 ~-158 ~-29 ~37 minecraft:dripstone_block strict
+fill ~-162 ~-29 ~37 ~-160 ~-29 ~37 minecraft:dark_oak_planks strict
 setblock ~-147 ~-29 ~37 minecraft:dripstone_block strict
 setblock ~-140 ~-29 ~37 minecraft:tuff strict
 setblock ~-136 ~-29 ~37 minecraft:stone strict
@@ -785,7 +819,7 @@ setblock ~-148 ~-28 ~26 minecraft:stone strict
 fill ~-160 ~-28 ~26 ~-158 ~-28 ~26 minecraft:stone strict
 fill ~-157 ~-28 ~26 ~-156 ~-28 ~26 minecraft:tuff strict
 fill ~-146 ~-28 ~26 ~-129 ~-28 ~26 minecraft:dripstone_block strict
-fill ~-124 ~-28 ~26 ~-123 ~-28 ~26 minecraft:dripstone_block strict
+fill ~-124 ~-28 ~26 ~-123 ~-27 ~26 minecraft:dripstone_block strict
 setblock ~-154 ~-28 ~26 minecraft:stone strict
 fill ~-128 ~-28 ~26 ~-125 ~-28 ~26 minecraft:tuff strict
 setblock ~-155 ~-28 ~26 minecraft:dripstone_block strict
@@ -953,25 +987,17 @@ setblock ~-142 ~-28 ~36 minecraft:tuff strict
 setblock ~-138 ~-28 ~36 minecraft:tuff strict
 fill ~-132 ~-28 ~36 ~-130 ~-28 ~36 minecraft:dripstone_block strict
 fill ~-129 ~-28 ~36 ~-128 ~-28 ~36 minecraft:tuff strict
-setblock ~-143 ~-28 ~36 minecraft:stone strict
-fill ~-144 ~-28 ~36 ~-144 ~-28 ~37 minecraft:dripstone_block strict
 setblock ~-130 ~-28 ~37 minecraft:dripstone_block strict
 setblock ~-127 ~-28 ~37 minecraft:tuff strict
 fill ~-134 ~-28 ~37 ~-133 ~-28 ~37 minecraft:dripstone_block strict
 fill ~-160 ~-28 ~37 ~-160 ~-25 ~37 minecraft:polished_deepslate strict
-fill ~-162 ~-28 ~37 ~-161 ~-28 ~37 minecraft:deepslate_bricks strict
 fill ~-132 ~-28 ~37 ~-131 ~-28 ~37 minecraft:tuff strict
 setblock ~-129 ~-28 ~37 minecraft:tuff strict
 fill ~-126 ~-28 ~37 ~-124 ~-28 ~37 minecraft:dripstone_block strict
 fill ~-126 ~-19 ~37 ~-124 ~-19 ~37 minecraft:dripstone_block strict
-setblock ~-142 ~-28 ~37 minecraft:dripstone_block strict
+fill ~-162 ~-28 ~37 ~-161 ~-28 ~37 minecraft:deepslate_bricks strict
 setblock ~-128 ~-28 ~37 minecraft:stone strict
 fill ~-158 ~-27 ~-2 ~-154 ~-27 ~-2 minecraft:cobblestone strict
-setblock ~-162 ~-27 ~0 minecraft:tuff strict
-setblock ~-161 ~-27 ~0 minecraft:stone strict
-fill ~-162 ~-27 ~1 ~-161 ~-27 ~1 minecraft:dripstone_block strict
-setblock ~-162 ~-27 ~2 minecraft:dripstone_block strict
-setblock ~-161 ~-27 ~2 minecraft:tuff strict
 fill ~-128 ~-27 ~5 ~-127 ~-26 ~6 minecraft:dripstone_block strict
 fill ~-160 ~-27 ~6 ~-160 ~-22 ~6 minecraft:dripstone_block strict
 fill ~-159 ~-27 ~7 ~-159 ~-26 ~7 minecraft:dripstone_block strict
@@ -979,8 +1005,12 @@ fill ~-125 ~-27 ~10 ~-124 ~-26 ~11 minecraft:dripstone_block strict
 fill ~-133 ~-27 ~13 ~-132 ~-27 ~13 minecraft:dripstone_block strict
 fill ~-162 ~-27 ~13 ~-159 ~-27 ~14 minecraft:cobbled_deepslate strict
 setblock ~-133 ~-27 ~14 minecraft:dripstone_block strict
+fill ~-147 ~-27 ~15 ~-145 ~-27 ~15 minecraft:dripstone_block strict
 fill ~-137 ~-27 ~15 ~-136 ~-24 ~15 minecraft:dripstone_block strict
 fill ~-137 ~-27 ~16 ~-137 ~-24 ~16 minecraft:dripstone_block strict
+fill ~-147 ~-27 ~16 ~-145 ~-27 ~16 minecraft:tuff strict
+setblock ~-145 ~-27 ~17 minecraft:stone strict
+setblock ~-146 ~-27 ~17 minecraft:dripstone_block strict
 fill ~-142 ~-27 ~19 ~-141 ~-23 ~19 minecraft:dripstone_block strict
 fill ~-139 ~-27 ~20 ~-137 ~-27 ~20 minecraft:dripstone_block strict
 setblock ~-140 ~-27 ~20 minecraft:tuff strict
@@ -999,12 +1029,12 @@ setblock ~-138 ~-27 ~21 minecraft:tuff strict
 fill ~-140 ~-27 ~21 ~-139 ~-27 ~21 minecraft:stone strict
 setblock ~-139 ~-27 ~22 minecraft:stone strict
 fill ~-132 ~-27 ~22 ~-131 ~-27 ~22 minecraft:dripstone_block strict
-fill ~-129 ~-27 ~22 ~-129 ~-25 ~22 minecraft:dripstone_block strict
 setblock ~-133 ~-27 ~22 minecraft:tuff strict
 setblock ~-143 ~-27 ~22 minecraft:dripstone_block strict
 setblock ~-142 ~-27 ~22 minecraft:tuff strict
 setblock ~-141 ~-27 ~22 minecraft:stone strict
 setblock ~-140 ~-27 ~22 minecraft:dripstone_block strict
+fill ~-129 ~-27 ~22 ~-129 ~-25 ~22 minecraft:dripstone_block strict
 fill ~-138 ~-27 ~22 ~-134 ~-27 ~22 minecraft:dripstone_block strict
 setblock ~-130 ~-27 ~23 minecraft:dripstone_block strict
 setblock ~-138 ~-27 ~23 minecraft:dripstone_block strict
@@ -1018,6 +1048,7 @@ fill ~-149 ~-27 ~23 ~-148 ~-23 ~23 minecraft:dripstone_block strict
 setblock ~-136 ~-27 ~23 minecraft:dripstone_block strict
 setblock ~-131 ~-27 ~23 minecraft:stone strict
 fill ~-133 ~-27 ~23 ~-132 ~-27 ~23 minecraft:tuff strict
+fill ~-124 ~-27 ~20 ~-123 ~-27 ~24 minecraft:dripstone_block strict
 fill ~-142 ~-27 ~23 ~-142 ~-27 ~24 minecraft:stone strict
 fill ~-144 ~-27 ~23 ~-143 ~-27 ~24 minecraft:dripstone_block strict
 fill ~-140 ~-27 ~24 ~-139 ~-27 ~24 minecraft:dripstone_block strict
@@ -1029,28 +1060,30 @@ setblock ~-132 ~-27 ~24 minecraft:stone strict
 setblock ~-134 ~-27 ~24 minecraft:tuff strict
 setblock ~-138 ~-27 ~24 minecraft:stone strict
 fill ~-136 ~-27 ~24 ~-135 ~-27 ~24 minecraft:dripstone_block strict
-setblock ~-130 ~-27 ~24 minecraft:tuff strict
 fill ~-148 ~-27 ~24 ~-148 ~-25 ~24 minecraft:dripstone_block strict
+setblock ~-130 ~-27 ~24 minecraft:tuff strict
 fill ~-144 ~-27 ~25 ~-141 ~-27 ~25 minecraft:dripstone_block strict
 setblock ~-138 ~-27 ~25 minecraft:dripstone_block strict
+setblock ~-124 ~-27 ~25 minecraft:redstone_ore strict
 setblock ~-135 ~-27 ~25 minecraft:stone strict
 setblock ~-137 ~-27 ~25 minecraft:stone strict
 setblock ~-136 ~-27 ~25 minecraft:tuff strict
 fill ~-134 ~-27 ~25 ~-130 ~-27 ~25 minecraft:dripstone_block strict
-setblock ~-127 ~-27 ~25 minecraft:chest[facing=west,type=single,waterlogged=false] strict
-setblock ~-126 ~-27 ~25 minecraft:barrel[facing=up,open=false] strict
+setblock ~-123 ~-27 ~25 minecraft:dripstone_block strict
 fill ~-140 ~-27 ~25 ~-139 ~-27 ~25 minecraft:tuff strict
-fill ~-133 ~-27 ~26 ~-130 ~-27 ~26 minecraft:dripstone_block strict
 setblock ~-136 ~-27 ~26 minecraft:stone strict
 fill ~-142 ~-27 ~26 ~-141 ~-27 ~26 minecraft:tuff strict
 setblock ~-144 ~-27 ~26 minecraft:stone strict
 setblock ~-143 ~-27 ~26 minecraft:dripstone_block strict
 fill ~-135 ~-27 ~26 ~-134 ~-27 ~26 minecraft:tuff strict
+fill ~-133 ~-27 ~26 ~-130 ~-27 ~26 minecraft:dripstone_block strict
 fill ~-140 ~-27 ~26 ~-137 ~-27 ~26 minecraft:dripstone_block strict
 fill ~-133 ~-27 ~27 ~-131 ~-27 ~27 minecraft:tuff strict
 fill ~-143 ~-27 ~27 ~-142 ~-27 ~27 minecraft:tuff strict
+setblock ~-124 ~-27 ~27 minecraft:redstone_ore strict
 fill ~-136 ~-27 ~27 ~-134 ~-27 ~27 minecraft:dripstone_block strict
 setblock ~-137 ~-27 ~27 minecraft:tuff strict
+setblock ~-123 ~-27 ~27 minecraft:dripstone_block strict
 setblock ~-138 ~-27 ~27 minecraft:stone strict
 setblock ~-141 ~-27 ~27 minecraft:stone strict
 fill ~-140 ~-27 ~27 ~-139 ~-27 ~27 minecraft:tuff strict
@@ -1071,29 +1104,18 @@ fill ~-140 ~-27 ~29 ~-138 ~-27 ~29 minecraft:dripstone_block strict
 fill ~-136 ~-27 ~29 ~-134 ~-27 ~29 minecraft:dripstone_block strict
 setblock ~-137 ~-27 ~29 minecraft:tuff strict
 setblock ~-146 ~-27 ~29 minecraft:dripstone_block strict
-fill ~-124 ~-27 ~20 ~-123 ~-27 ~30 minecraft:dripstone_block strict
-fill ~-124 ~-25 ~20 ~-123 ~-25 ~30 minecraft:dripstone_block strict
-fill ~-124 ~-21 ~20 ~-123 ~-21 ~30 minecraft:dripstone_block strict
 fill ~-128 ~-27 ~29 ~-128 ~-27 ~30 minecraft:dripstone_block strict
+fill ~-124 ~-27 ~28 ~-123 ~-26 ~31 minecraft:dripstone_block strict
+fill ~-124 ~-18 ~28 ~-123 ~-18 ~31 minecraft:dripstone_block strict
 fill ~-162 ~-27 ~30 ~-159 ~-27 ~31 minecraft:cobbled_deepslate strict
 fill ~-155 ~-27 ~30 ~-154 ~-25 ~31 minecraft:dripstone_block strict
-setblock ~-123 ~-27 ~31 minecraft:dripstone_block strict
-setblock ~-123 ~-25 ~31 minecraft:dripstone_block strict
-setblock ~-124 ~-27 ~31 minecraft:coal_ore strict
-setblock ~-124 ~-25 ~31 minecraft:coal_ore strict
 fill ~-133 ~-27 ~31 ~-132 ~-26 ~32 minecraft:dripstone_block strict
 fill ~-139 ~-27 ~31 ~-139 ~-27 ~32 minecraft:dripstone_block strict
-fill ~-130 ~-27 ~35 ~-129 ~-16 ~35 minecraft:dripstone_block strict
-fill ~-130 ~-14 ~35 ~-129 ~-13 ~35 minecraft:dripstone_block strict
-fill ~-131 ~-27 ~36 ~-129 ~-17 ~36 minecraft:dripstone_block strict
-fill ~-131 ~-15 ~36 ~-129 ~-15 ~36 minecraft:dripstone_block strict
 fill ~-161 ~-27 ~37 ~-161 ~-25 ~37 minecraft:deepslate_bricks strict
 fill ~-162 ~-27 ~37 ~-162 ~-25 ~37 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-131 ~-27 ~37 ~-130 ~-15 ~37 minecraft:dripstone_block strict
 fill ~-127 ~-26 ~-2 ~-123 ~-1 ~-1 minecraft:stone strict
 fill ~-126 ~-26 ~0 ~-123 ~-1 ~0 minecraft:stone strict
 fill ~-124 ~-26 ~1 ~-123 ~-1 ~1 minecraft:stone strict
-setblock ~-162 ~-26 ~1 minecraft:dripstone_block strict
 fill ~-123 ~-26 ~2 ~-123 ~-1 ~2 minecraft:stone strict
 fill ~-156 ~-26 ~4 ~-155 ~-25 ~4 minecraft:dripstone_block strict
 fill ~-156 ~-26 ~5 ~-156 ~-25 ~5 minecraft:dripstone_block strict
@@ -1102,29 +1124,30 @@ fill ~-133 ~-26 ~13 ~-133 ~-25 ~13 minecraft:dripstone_block strict
 fill ~-151 ~-26 ~14 ~-150 ~-25 ~14 minecraft:dripstone_block strict
 fill ~-161 ~-26 ~15 ~-161 ~-23 ~15 minecraft:polished_deepslate strict
 fill ~-161 ~-21 ~15 ~-161 ~-18 ~15 minecraft:polished_deepslate strict
-fill ~-151 ~-26 ~15 ~-151 ~-25 ~15 minecraft:dripstone_block strict
 fill ~-162 ~-26 ~15 ~-162 ~-23 ~15 minecraft:deepslate_bricks strict
 fill ~-162 ~-21 ~15 ~-162 ~-18 ~15 minecraft:deepslate_bricks strict
-fill ~-141 ~-26 ~20 ~-141 ~-25 ~20 minecraft:dripstone_block strict
+fill ~-151 ~-26 ~15 ~-151 ~-25 ~15 minecraft:dripstone_block strict
 setblock ~-162 ~-26 ~20 minecraft:cauldron strict
+fill ~-141 ~-26 ~20 ~-141 ~-25 ~20 minecraft:dripstone_block strict
 fill ~-161 ~-26 ~16 ~-161 ~-26 ~21 minecraft:deepslate_bricks strict
 fill ~-135 ~-26 ~21 ~-135 ~-26 ~22 minecraft:dripstone_block strict
 fill ~-142 ~-26 ~24 ~-141 ~-25 ~24 minecraft:dripstone_block strict
+fill ~-124 ~-26 ~20 ~-123 ~-26 ~25 minecraft:dripstone_block strict
 fill ~-142 ~-26 ~25 ~-142 ~-25 ~25 minecraft:dripstone_block strict
 setblock ~-162 ~-26 ~25 minecraft:hopper strict
+fill ~-137 ~-26 ~26 ~-137 ~-9 ~26 minecraft:dripstone_block strict
 fill ~-132 ~-26 ~26 ~-132 ~-24 ~26 minecraft:dripstone_block strict
+fill ~-124 ~-26 ~26 ~-124 ~-26 ~27 minecraft:redstone_ore strict
+fill ~-123 ~-26 ~26 ~-123 ~-26 ~27 minecraft:dripstone_block strict
 setblock ~-162 ~-26 ~27 minecraft:blast_furnace[facing=west] strict
+fill ~-138 ~-26 ~27 ~-136 ~-9 ~27 minecraft:dripstone_block strict
 fill ~-161 ~-26 ~23 ~-161 ~-26 ~28 minecraft:deepslate_bricks strict
-fill ~-124 ~-26 ~20 ~-123 ~-26 ~29 minecraft:dripstone_block strict
-fill ~-124 ~-24 ~20 ~-123 ~-24 ~29 minecraft:dripstone_block strict
-fill ~-124 ~-20 ~20 ~-123 ~-20 ~29 minecraft:dripstone_block strict
+fill ~-137 ~-26 ~28 ~-137 ~-9 ~28 minecraft:dripstone_block strict
 fill ~-161 ~-26 ~29 ~-161 ~-23 ~29 minecraft:polished_deepslate strict
 fill ~-161 ~-21 ~29 ~-161 ~-18 ~29 minecraft:polished_deepslate strict
-fill ~-128 ~-26 ~29 ~-128 ~-25 ~29 minecraft:dripstone_block strict
 fill ~-162 ~-26 ~29 ~-162 ~-23 ~29 minecraft:deepslate_bricks strict
 fill ~-162 ~-21 ~29 ~-162 ~-18 ~29 minecraft:deepslate_bricks strict
-fill ~-124 ~-26 ~30 ~-124 ~-26 ~31 minecraft:coal_ore strict
-fill ~-123 ~-26 ~30 ~-123 ~-26 ~31 minecraft:dripstone_block strict
+fill ~-128 ~-26 ~29 ~-128 ~-25 ~29 minecraft:dripstone_block strict
 fill ~-139 ~-26 ~31 ~-139 ~-25 ~31 minecraft:dripstone_block strict
 fill ~-123 ~-26 ~35 ~-123 ~-1 ~37 minecraft:stone strict
 fill ~-135 ~-25 ~2 ~-134 ~-24 ~2 minecraft:dripstone_block strict
@@ -1148,8 +1171,8 @@ fill ~-161 ~-20 ~17 ~-161 ~-18 ~18 minecraft:yellow_stained_glass_pane[east=fals
 fill ~-161 ~-25 ~19 ~-161 ~-23 ~19 minecraft:deepslate_bricks strict
 fill ~-161 ~-20 ~19 ~-161 ~-18 ~19 minecraft:deepslate_bricks strict
 fill ~-161 ~-25 ~20 ~-161 ~-23 ~20 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~-161 ~-25 ~21 ~-161 ~-24 ~21 minecraft:deepslate_bricks strict
 fill ~-135 ~-25 ~21 ~-135 ~-24 ~21 minecraft:dripstone_block strict
+fill ~-161 ~-25 ~21 ~-161 ~-24 ~21 minecraft:deepslate_bricks strict
 fill ~-161 ~-25 ~23 ~-161 ~-24 ~23 minecraft:deepslate_bricks strict
 fill ~-161 ~-25 ~24 ~-161 ~-23 ~24 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-161 ~-25 ~25 ~-161 ~-23 ~25 minecraft:deepslate_bricks strict
@@ -1169,10 +1192,6 @@ fill ~-151 ~-24 ~14 ~-151 ~-23 ~14 minecraft:dripstone_block strict
 setblock ~-161 ~-24 ~22 minecraft:chiseled_deepslate strict
 fill ~-142 ~-24 ~24 ~-142 ~-23 ~24 minecraft:dripstone_block strict
 fill ~-155 ~-24 ~30 ~-154 ~-23 ~30 minecraft:dripstone_block strict
-setblock ~-124 ~-24 ~30 minecraft:coal_ore strict
-setblock ~-123 ~-24 ~30 minecraft:dripstone_block strict
-fill ~-124 ~-24 ~31 ~-123 ~-24 ~31 minecraft:dripstone_block strict
-fill ~-124 ~-20 ~31 ~-123 ~-20 ~31 minecraft:dripstone_block strict
 fill ~-155 ~-24 ~31 ~-155 ~-23 ~31 minecraft:dripstone_block strict
 fill ~-162 ~-24 ~37 ~-160 ~-24 ~37 minecraft:chiseled_deepslate strict
 fill ~-135 ~-23 ~2 ~-135 ~-22 ~2 minecraft:dripstone_block strict
@@ -1198,9 +1217,9 @@ fill ~-142 ~-22 ~19 ~-142 ~-21 ~19 minecraft:dripstone_block strict
 fill ~-124 ~-22 ~19 ~-124 ~-21 ~19 minecraft:stone strict
 fill ~-130 ~-22 ~21 ~-130 ~-21 ~21 minecraft:dripstone_block strict
 fill ~-149 ~-22 ~23 ~-149 ~-21 ~23 minecraft:dripstone_block strict
+fill ~-162 ~-22 ~16 ~-162 ~-22 ~28 minecraft:dark_oak_planks strict
 fill ~-161 ~-22 ~16 ~-161 ~-22 ~28 minecraft:chiseled_deepslate strict
 fill ~-161 ~-16 ~16 ~-161 ~-16 ~28 minecraft:chiseled_deepslate strict
-fill ~-162 ~-22 ~16 ~-162 ~-22 ~28 minecraft:dark_oak_planks strict
 fill ~-162 ~-22 ~29 ~-161 ~-22 ~29 minecraft:chiseled_deepslate strict
 fill ~-162 ~-16 ~29 ~-161 ~-16 ~29 minecraft:chiseled_deepslate strict
 fill ~-155 ~-22 ~30 ~-155 ~-21 ~30 minecraft:dripstone_block strict
@@ -1218,6 +1237,7 @@ setblock ~-123 ~-21 ~19 minecraft:dripstone_block strict
 setblock ~-162 ~-21 ~21 minecraft:barrel[facing=up] strict
 fill ~-161 ~-21 ~16 ~-161 ~-21 ~28 minecraft:deepslate_bricks strict
 setblock ~-125 ~-21 ~29 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+fill ~-124 ~-21 ~20 ~-123 ~-21 ~30 minecraft:dripstone_block strict
 fill ~-125 ~-21 ~31 ~-123 ~-21 ~34 minecraft:dripstone_block strict
 fill ~-157 ~-20 ~-2 ~-155 ~-20 ~-2 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~-131 ~-20 ~-2 ~-128 ~-20 ~-2 minecraft:dripstone_block strict
@@ -1230,8 +1250,10 @@ fill ~-124 ~-20 ~18 ~-124 ~-19 ~19 minecraft:stone strict
 fill ~-161 ~-20 ~20 ~-161 ~-18 ~21 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-161 ~-20 ~22 ~-161 ~-18 ~22 minecraft:deepslate_bricks strict
 fill ~-161 ~-20 ~23 ~-161 ~-18 ~24 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~-124 ~-20 ~20 ~-123 ~-20 ~29 minecraft:dripstone_block strict
 setblock ~-125 ~-20 ~29 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-125 ~-20 ~30 ~-123 ~-20 ~30 minecraft:dripstone_block strict
+fill ~-124 ~-20 ~31 ~-123 ~-20 ~31 minecraft:dripstone_block strict
 setblock ~-125 ~-20 ~31 minecraft:stone strict
 fill ~-125 ~-20 ~32 ~-123 ~-20 ~33 minecraft:dripstone_block strict
 fill ~-126 ~-20 ~34 ~-123 ~-20 ~34 minecraft:dripstone_block strict
@@ -1249,7 +1271,6 @@ setblock ~-123 ~-19 ~14 minecraft:dripstone_block strict
 setblock ~-123 ~-19 ~16 minecraft:dripstone_block strict
 fill ~-124 ~-19 ~17 ~-123 ~-19 ~17 minecraft:dripstone_block strict
 fill ~-123 ~-19 ~18 ~-123 ~-19 ~19 minecraft:dripstone_block strict
-fill ~-124 ~-19 ~20 ~-123 ~-19 ~27 minecraft:dripstone_block strict
 fill ~-125 ~-19 ~28 ~-123 ~-19 ~29 minecraft:dripstone_block strict
 fill ~-124 ~-19 ~30 ~-123 ~-19 ~31 minecraft:dripstone_block strict
 fill ~-125 ~-19 ~30 ~-125 ~-19 ~31 minecraft:stone strict
@@ -1277,7 +1298,6 @@ fill ~-123 ~-18 ~17 ~-123 ~-18 ~19 minecraft:dripstone_block strict
 fill ~-124 ~-18 ~17 ~-124 ~-18 ~19 minecraft:stone strict
 fill ~-124 ~-18 ~20 ~-123 ~-18 ~22 minecraft:dripstone_block strict
 fill ~-125 ~-18 ~23 ~-123 ~-18 ~27 minecraft:dripstone_block strict
-fill ~-124 ~-18 ~28 ~-123 ~-18 ~31 minecraft:dripstone_block strict
 fill ~-125 ~-18 ~28 ~-125 ~-18 ~31 minecraft:stone strict
 fill ~-126 ~-18 ~32 ~-123 ~-18 ~32 minecraft:dripstone_block strict
 fill ~-126 ~-18 ~33 ~-126 ~-18 ~34 minecraft:stone strict
@@ -1304,7 +1324,6 @@ fill ~-125 ~-17 ~23 ~-125 ~-17 ~31 minecraft:stone strict
 setblock ~-126 ~-17 ~31 minecraft:dripstone_block strict
 fill ~-126 ~-17 ~32 ~-126 ~-16 ~34 minecraft:stone strict
 fill ~-127 ~-17 ~35 ~-124 ~-17 ~35 minecraft:dripstone_block strict
-fill ~-126 ~-17 ~36 ~-124 ~-17 ~37 minecraft:dripstone_block strict
 setblock ~-128 ~-17 ~37 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-132 ~-16 ~-2 ~-131 ~-15 ~0 minecraft:stone strict
 setblock ~-132 ~-16 ~1 minecraft:dripstone_block strict
@@ -1329,16 +1348,15 @@ fill ~-125 ~-16 ~20 ~-125 ~-16 ~30 minecraft:stone strict
 fill ~-126 ~-16 ~29 ~-126 ~-16 ~30 minecraft:dripstone_block strict
 fill ~-126 ~-16 ~31 ~-125 ~-16 ~31 minecraft:stone strict
 fill ~-127 ~-16 ~33 ~-127 ~-16 ~34 minecraft:dripstone_block strict
-fill ~-131 ~-16 ~36 ~-128 ~-16 ~36 minecraft:dripstone_block strict
 fill ~-127 ~-16 ~35 ~-127 ~-16 ~37 minecraft:stone strict
-setblock ~-128 ~-16 ~37 minecraft:dripstone_block strict
+fill ~-128 ~-16 ~36 ~-128 ~-16 ~37 minecraft:dripstone_block strict
 setblock ~-134 ~-15 ~-2 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-133 ~-15 ~-2 ~-133 ~-15 ~-1 minecraft:dripstone_block strict
 setblock ~-133 ~-15 ~0 minecraft:glowstone strict
 fill ~-132 ~-15 ~1 ~-130 ~-14 ~1 minecraft:stone strict
 setblock ~-132 ~-15 ~2 minecraft:dripstone_block strict
-setblock ~-131 ~-15 ~3 minecraft:dripstone_block strict
 setblock ~-132 ~-15 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-131 ~-15 ~3 minecraft:dripstone_block strict
 setblock ~-130 ~-15 ~4 minecraft:dripstone_block strict
 setblock ~-129 ~-15 ~5 minecraft:dripstone_block strict
 fill ~-128 ~-15 ~5 ~-125 ~-15 ~5 minecraft:stone strict
@@ -1363,7 +1381,7 @@ fill ~-127 ~-15 ~31 ~-127 ~-15 ~32 minecraft:dripstone_block strict
 setblock ~-126 ~-15 ~32 minecraft:stone strict
 fill ~-127 ~-15 ~33 ~-126 ~-15 ~34 minecraft:stone strict
 setblock ~-127 ~-15 ~35 minecraft:stone strict
-fill ~-130 ~-15 ~35 ~-128 ~-15 ~35 minecraft:dripstone_block strict
+setblock ~-128 ~-15 ~35 minecraft:dripstone_block strict
 fill ~-128 ~-15 ~36 ~-127 ~-15 ~37 minecraft:stone strict
 fill ~-133 ~-14 ~-2 ~-131 ~-14 ~0 minecraft:stone strict
 fill ~-134 ~-14 ~-2 ~-134 ~-14 ~0 minecraft:dripstone_block strict
@@ -1378,9 +1396,9 @@ fill ~-129 ~-14 ~5 ~-125 ~-14 ~5 minecraft:stone strict
 fill ~-128 ~-14 ~6 ~-124 ~-14 ~6 minecraft:stone strict
 setblock ~-128 ~-14 ~7 minecraft:dripstone_block strict
 fill ~-127 ~-14 ~7 ~-123 ~-14 ~7 minecraft:stone strict
+fill ~-125 ~-14 ~8 ~-123 ~-14 ~8 minecraft:stone strict
 setblock ~-132 ~-14 ~8 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-127 ~-14 ~8 ~-126 ~-14 ~8 minecraft:dripstone_block strict
-fill ~-125 ~-14 ~8 ~-123 ~-14 ~8 minecraft:stone strict
 setblock ~-127 ~-14 ~9 minecraft:dripstone_block strict
 fill ~-125 ~-14 ~9 ~-125 ~-14 ~13 minecraft:dripstone_block strict
 fill ~-124 ~-14 ~9 ~-123 ~-14 ~13 minecraft:stone strict
@@ -1395,7 +1413,7 @@ fill ~-127 ~-14 ~31 ~-125 ~-14 ~31 minecraft:stone strict
 fill ~-127 ~-14 ~32 ~-126 ~-14 ~34 minecraft:stone strict
 fill ~-128 ~-14 ~33 ~-128 ~-14 ~34 minecraft:dripstone_block strict
 fill ~-128 ~-14 ~35 ~-127 ~-14 ~37 minecraft:stone strict
-fill ~-131 ~-14 ~36 ~-129 ~-14 ~37 minecraft:dripstone_block strict
+fill ~-129 ~-14 ~36 ~-129 ~-14 ~37 minecraft:dripstone_block strict
 fill ~-135 ~-13 ~-2 ~-135 ~-13 ~-1 minecraft:dripstone_block strict
 fill ~-134 ~-13 ~-2 ~-131 ~-13 ~0 minecraft:stone strict
 fill ~-133 ~-13 ~1 ~-130 ~-13 ~1 minecraft:stone strict
@@ -1430,12 +1448,12 @@ setblock ~-129 ~-13 ~26 minecraft:pointed_dripstone[vertical_direction=down,thic
 fill ~-127 ~-13 ~27 ~-125 ~-13 ~31 minecraft:stone strict
 fill ~-128 ~-13 ~29 ~-128 ~-13 ~32 minecraft:dripstone_block strict
 fill ~-127 ~-13 ~32 ~-126 ~-13 ~32 minecraft:stone strict
-fill ~-129 ~-13 ~33 ~-129 ~-13 ~34 minecraft:dripstone_block strict
 fill ~-128 ~-13 ~33 ~-126 ~-13 ~34 minecraft:stone strict
 setblock ~-132 ~-13 ~34 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+fill ~-129 ~-13 ~33 ~-129 ~-13 ~35 minecraft:dripstone_block strict
 fill ~-128 ~-13 ~35 ~-127 ~-13 ~35 minecraft:stone strict
+fill ~-130 ~-13 ~36 ~-130 ~-13 ~37 minecraft:dripstone_block strict
 fill ~-129 ~-13 ~36 ~-127 ~-13 ~37 minecraft:stone strict
-fill ~-131 ~-13 ~36 ~-130 ~-13 ~37 minecraft:dripstone_block strict
 fill ~-135 ~-12 ~-2 ~-131 ~-12 ~-1 minecraft:stone strict
 fill ~-136 ~-12 ~-2 ~-136 ~-12 ~-1 minecraft:dripstone_block strict
 fill ~-136 ~-12 ~0 ~-135 ~-12 ~0 minecraft:dripstone_block strict
@@ -1448,21 +1466,22 @@ setblock ~-134 ~-12 ~3 minecraft:dripstone_block strict
 setblock ~-152 ~-12 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-133 ~-12 ~4 minecraft:dripstone_block strict
 fill ~-132 ~-12 ~4 ~-126 ~-12 ~4 minecraft:stone strict
-setblock ~-151 ~-12 ~5 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-131 ~-12 ~5 ~-125 ~-12 ~5 minecraft:stone strict
+setblock ~-151 ~-12 ~5 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-132 ~-12 ~6 ~-131 ~-12 ~6 minecraft:dripstone_block strict
 fill ~-130 ~-12 ~6 ~-124 ~-12 ~6 minecraft:stone strict
 setblock ~-133 ~-12 ~6 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-136 ~-12 ~7 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-131 ~-12 ~7 ~-130 ~-12 ~7 minecraft:dripstone_block strict
 fill ~-129 ~-12 ~7 ~-123 ~-12 ~8 minecraft:stone strict
-setblock ~-130 ~-12 ~8 minecraft:dripstone_block strict
 setblock ~-132 ~-12 ~8 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-130 ~-12 ~8 minecraft:dripstone_block strict
 setblock ~-151 ~-12 ~9 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-128 ~-12 ~9 ~-123 ~-12 ~10 minecraft:stone strict
 fill ~-129 ~-12 ~10 ~-129 ~-12 ~11 minecraft:dripstone_block strict
 setblock ~-152 ~-12 ~11 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-128 ~-12 ~11 minecraft:stone strict
+setblock ~-140 ~-12 ~12 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-126 ~-12 ~11 ~-123 ~-12 ~15 minecraft:stone strict
 fill ~-127 ~-12 ~11 ~-127 ~-12 ~16 minecraft:dripstone_block strict
 setblock ~-133 ~-12 ~16 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
@@ -1485,11 +1504,11 @@ fill ~-131 ~-12 ~36 ~-131 ~-12 ~37 minecraft:dripstone_block strict
 fill ~-130 ~-12 ~36 ~-127 ~-12 ~37 minecraft:stone strict
 fill ~-136 ~-11 ~-2 ~-131 ~-11 ~0 minecraft:stone strict
 fill ~-138 ~-11 ~-2 ~-137 ~-11 ~0 minecraft:dripstone_block strict
-setblock ~-148 ~-11 ~1 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-135 ~-11 ~1 ~-130 ~-11 ~1 minecraft:stone strict
+setblock ~-148 ~-11 ~1 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-137 ~-11 ~1 ~-136 ~-11 ~2 minecraft:dripstone_block strict
-setblock ~-144 ~-11 ~2 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-135 ~-11 ~2 ~-129 ~-11 ~2 minecraft:stone strict
+setblock ~-144 ~-11 ~2 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-153 ~-11 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-152 ~-11 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-134 ~-11 ~3 ~-127 ~-11 ~3 minecraft:stone strict
@@ -1499,10 +1518,10 @@ fill ~-133 ~-11 ~5 ~-125 ~-11 ~5 minecraft:stone strict
 setblock ~-151 ~-11 ~5 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-132 ~-11 ~6 ~-124 ~-11 ~6 minecraft:stone strict
 fill ~-134 ~-11 ~6 ~-133 ~-11 ~6 minecraft:dripstone_block strict
-setblock ~-133 ~-11 ~7 minecraft:glowstone strict
+setblock ~-136 ~-11 ~7 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-131 ~-11 ~7 ~-123 ~-11 ~7 minecraft:stone strict
 setblock ~-132 ~-11 ~7 minecraft:dripstone_block strict
-setblock ~-136 ~-11 ~7 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-133 ~-11 ~7 minecraft:glowstone strict
 fill ~-133 ~-11 ~8 ~-131 ~-11 ~8 minecraft:dripstone_block strict
 fill ~-130 ~-11 ~8 ~-123 ~-11 ~9 minecraft:stone strict
 fill ~-132 ~-11 ~9 ~-131 ~-11 ~9 minecraft:dripstone_block strict
@@ -1512,10 +1531,11 @@ fill ~-132 ~-11 ~10 ~-130 ~-11 ~11 minecraft:dripstone_block strict
 fill ~-129 ~-11 ~10 ~-123 ~-11 ~11 minecraft:stone strict
 setblock ~-152 ~-11 ~11 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-132 ~-11 ~12 ~-128 ~-11 ~12 minecraft:dripstone_block strict
+setblock ~-140 ~-11 ~12 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-127 ~-11 ~12 ~-123 ~-11 ~15 minecraft:stone strict
 fill ~-129 ~-11 ~13 ~-128 ~-11 ~16 minecraft:dripstone_block strict
-setblock ~-133 ~-11 ~16 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-127 ~-11 ~16 ~-124 ~-11 ~16 minecraft:stone strict
+setblock ~-133 ~-11 ~16 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-157 ~-11 ~17 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-128 ~-11 ~17 ~-124 ~-11 ~19 minecraft:stone strict
 setblock ~-154 ~-11 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
@@ -1533,8 +1553,8 @@ setblock ~-131 ~-11 ~33 minecraft:dripstone_block strict
 fill ~-130 ~-11 ~33 ~-126 ~-11 ~34 minecraft:stone strict
 fill ~-132 ~-11 ~34 ~-131 ~-11 ~34 minecraft:dripstone_block strict
 setblock ~-132 ~-11 ~35 minecraft:dripstone_block strict
-fill ~-133 ~-11 ~36 ~-132 ~-11 ~36 minecraft:dripstone_block strict
 setblock ~-145 ~-11 ~36 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
+fill ~-133 ~-11 ~36 ~-132 ~-11 ~36 minecraft:dripstone_block strict
 setblock ~-142 ~-11 ~36 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-131 ~-11 ~35 ~-127 ~-11 ~37 minecraft:stone strict
 fill ~-137 ~-11 ~37 ~-132 ~-11 ~37 minecraft:dripstone_block strict
@@ -1564,11 +1584,12 @@ fill ~-137 ~-10 ~9 ~-133 ~-10 ~9 minecraft:dripstone_block strict
 setblock ~-150 ~-10 ~9 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-151 ~-10 ~9 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-157 ~-10 ~10 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
-setblock ~-156 ~-10 ~10 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-153 ~-10 ~10 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+setblock ~-156 ~-10 ~10 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-152 ~-10 ~11 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-132 ~-10 ~9 ~-123 ~-10 ~12 minecraft:stone strict
 fill ~-136 ~-10 ~10 ~-133 ~-10 ~12 minecraft:dripstone_block strict
+setblock ~-140 ~-10 ~12 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-136 ~-10 ~13 ~-135 ~-10 ~13 minecraft:dripstone_block strict
 setblock ~-156 ~-10 ~14 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-129 ~-10 ~13 ~-123 ~-10 ~15 minecraft:stone strict
@@ -1577,38 +1598,38 @@ setblock ~-157 ~-10 ~17 minecraft:pointed_dripstone[vertical_direction=down,thic
 fill ~-129 ~-10 ~16 ~-124 ~-10 ~19 minecraft:stone strict
 fill ~-131 ~-10 ~13 ~-130 ~-10 ~21 minecraft:dripstone_block strict
 setblock ~-130 ~-10 ~22 minecraft:dripstone_block strict
-fill ~-155 ~-10 ~22 ~-154 ~-10 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-152 ~-10 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
-setblock ~-154 ~-10 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
+fill ~-155 ~-10 ~22 ~-154 ~-10 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-146 ~-10 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
+setblock ~-154 ~-10 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-139 ~-10 ~25 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-129 ~-10 ~20 ~-125 ~-10 ~26 minecraft:stone strict
 setblock ~-130 ~-10 ~26 minecraft:dripstone_block strict
-setblock ~-154 ~-10 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-143 ~-10 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-139 ~-10 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+setblock ~-154 ~-10 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-131 ~-10 ~28 minecraft:dripstone_block strict
 fill ~-132 ~-10 ~29 ~-131 ~-10 ~29 minecraft:dripstone_block strict
 fill ~-130 ~-10 ~27 ~-125 ~-10 ~30 minecraft:stone strict
 setblock ~-146 ~-10 ~30 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-133 ~-10 ~30 ~-131 ~-10 ~30 minecraft:dripstone_block strict
-fill ~-131 ~-10 ~31 ~-125 ~-10 ~31 minecraft:stone strict
 setblock ~-144 ~-10 ~31 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
+fill ~-131 ~-10 ~31 ~-125 ~-10 ~31 minecraft:stone strict
 fill ~-134 ~-10 ~32 ~-132 ~-10 ~33 minecraft:dripstone_block strict
 fill ~-131 ~-10 ~32 ~-126 ~-10 ~33 minecraft:stone strict
 setblock ~-141 ~-10 ~33 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-135 ~-10 ~34 ~-133 ~-10 ~34 minecraft:dripstone_block strict
 fill ~-132 ~-10 ~34 ~-126 ~-10 ~34 minecraft:stone strict
-setblock ~-133 ~-10 ~35 minecraft:glowstone strict
 fill ~-132 ~-10 ~35 ~-127 ~-10 ~35 minecraft:stone strict
 fill ~-135 ~-10 ~35 ~-134 ~-10 ~35 minecraft:dripstone_block strict
+setblock ~-133 ~-10 ~35 minecraft:glowstone strict
 setblock ~-145 ~-10 ~36 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
-fill ~-136 ~-10 ~36 ~-134 ~-10 ~36 minecraft:dripstone_block strict
 setblock ~-142 ~-10 ~36 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+fill ~-136 ~-10 ~36 ~-134 ~-10 ~36 minecraft:dripstone_block strict
 fill ~-133 ~-10 ~36 ~-127 ~-10 ~36 minecraft:stone strict
 fill ~-143 ~-10 ~37 ~-138 ~-10 ~37 minecraft:dripstone_block strict
-fill ~-137 ~-10 ~37 ~-127 ~-10 ~37 minecraft:stone strict
 setblock ~-152 ~-10 ~37 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+fill ~-137 ~-10 ~37 ~-127 ~-10 ~37 minecraft:stone strict
 fill ~-143 ~-9 ~-2 ~-131 ~-8 ~-2 minecraft:stone strict
 fill ~-144 ~-9 ~-1 ~-143 ~-9 ~-1 minecraft:dripstone_block strict
 fill ~-142 ~-9 ~-1 ~-131 ~-9 ~0 minecraft:stone strict
@@ -1618,9 +1639,9 @@ fill ~-141 ~-9 ~1 ~-130 ~-9 ~1 minecraft:stone strict
 fill ~-146 ~-9 ~1 ~-142 ~-9 ~1 minecraft:dripstone_block strict
 fill ~-141 ~-9 ~2 ~-129 ~-9 ~2 minecraft:stone strict
 fill ~-148 ~-9 ~2 ~-142 ~-9 ~2 minecraft:dripstone_block strict
-setblock ~-159 ~-9 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-154 ~-9 ~3 ~-141 ~-9 ~3 minecraft:dripstone_block strict
 fill ~-140 ~-9 ~3 ~-127 ~-9 ~3 minecraft:stone strict
+setblock ~-159 ~-9 ~3 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-156 ~-9 ~4 ~-140 ~-9 ~4 minecraft:dripstone_block strict
 fill ~-139 ~-9 ~4 ~-126 ~-9 ~4 minecraft:stone strict
 fill ~-139 ~-9 ~5 ~-125 ~-9 ~5 minecraft:stone strict
@@ -1630,8 +1651,8 @@ fill ~-138 ~-9 ~6 ~-124 ~-9 ~6 minecraft:stone strict
 fill ~-153 ~-9 ~7 ~-148 ~-9 ~7 minecraft:dripstone_block strict
 fill ~-146 ~-9 ~7 ~-141 ~-9 ~7 minecraft:dripstone_block strict
 fill ~-139 ~-9 ~7 ~-138 ~-9 ~7 minecraft:dripstone_block strict
-fill ~-158 ~-9 ~7 ~-155 ~-9 ~7 minecraft:dripstone_block strict
 setblock ~-154 ~-9 ~7 minecraft:glowstone strict
+fill ~-158 ~-9 ~7 ~-155 ~-9 ~7 minecraft:dripstone_block strict
 setblock ~-147 ~-9 ~7 minecraft:glowstone strict
 setblock ~-140 ~-9 ~7 minecraft:glowstone strict
 fill ~-137 ~-9 ~7 ~-123 ~-9 ~9 minecraft:stone strict
@@ -1642,62 +1663,61 @@ fill ~-136 ~-9 ~13 ~-135 ~-9 ~13 minecraft:stone strict
 fill ~-134 ~-9 ~13 ~-132 ~-9 ~13 minecraft:dripstone_block strict
 fill ~-157 ~-9 ~13 ~-137 ~-9 ~13 minecraft:dripstone_block strict
 fill ~-157 ~-9 ~14 ~-155 ~-9 ~14 minecraft:dripstone_block strict
-setblock ~-133 ~-9 ~14 minecraft:glowstone strict
 fill ~-153 ~-9 ~14 ~-148 ~-9 ~14 minecraft:dripstone_block strict
 fill ~-136 ~-9 ~14 ~-134 ~-9 ~14 minecraft:dripstone_block strict
 fill ~-146 ~-9 ~14 ~-145 ~-9 ~14 minecraft:dripstone_block strict
 setblock ~-154 ~-9 ~14 minecraft:glowstone strict
 setblock ~-147 ~-9 ~14 minecraft:glowstone strict
 setblock ~-132 ~-9 ~14 minecraft:dripstone_block strict
+setblock ~-133 ~-9 ~14 minecraft:glowstone strict
 fill ~-131 ~-9 ~13 ~-123 ~-9 ~15 minecraft:stone strict
 fill ~-137 ~-9 ~15 ~-132 ~-9 ~17 minecraft:dripstone_block strict
 setblock ~-157 ~-9 ~17 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-131 ~-9 ~16 ~-124 ~-9 ~19 minecraft:stone strict
 fill ~-138 ~-9 ~18 ~-132 ~-9 ~19 minecraft:dripstone_block strict
 setblock ~-144 ~-9 ~19 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
-setblock ~-132 ~-9 ~20 minecraft:dripstone_block strict
 setblock ~-157 ~-9 ~20 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+setblock ~-132 ~-9 ~20 minecraft:dripstone_block strict
 fill ~-131 ~-9 ~20 ~-125 ~-9 ~21 minecraft:stone strict
 setblock ~-139 ~-9 ~21 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
-setblock ~-152 ~-9 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
-setblock ~-131 ~-9 ~22 minecraft:dripstone_block strict
 fill ~-155 ~-9 ~22 ~-154 ~-9 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-131 ~-9 ~22 minecraft:dripstone_block strict
+setblock ~-152 ~-9 ~22 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-130 ~-9 ~22 ~-125 ~-9 ~22 minecraft:stone strict
-setblock ~-146 ~-9 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-154 ~-9 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-146 ~-9 ~24 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-132 ~-9 ~23 ~-130 ~-9 ~25 minecraft:dripstone_block strict
 fill ~-129 ~-9 ~23 ~-125 ~-9 ~25 minecraft:stone strict
 setblock ~-139 ~-9 ~25 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 fill ~-132 ~-9 ~26 ~-131 ~-9 ~27 minecraft:dripstone_block strict
 fill ~-130 ~-9 ~26 ~-125 ~-9 ~27 minecraft:stone strict
-setblock ~-137 ~-9 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-143 ~-9 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-139 ~-9 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum,waterlogged=false] strict
 setblock ~-154 ~-9 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-141 ~-9 ~28 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-131 ~-9 ~28 ~-125 ~-9 ~28 minecraft:stone strict
 setblock ~-132 ~-9 ~28 minecraft:dripstone_block strict
-setblock ~-141 ~-9 ~28 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-133 ~-9 ~29 minecraft:dripstone_block strict
 setblock ~-143 ~-9 ~29 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-132 ~-9 ~29 ~-125 ~-9 ~29 minecraft:stone strict
-setblock ~-146 ~-9 ~30 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-150 ~-9 ~30 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
+setblock ~-146 ~-9 ~30 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-133 ~-9 ~30 ~-125 ~-9 ~31 minecraft:stone strict
 fill ~-138 ~-9 ~30 ~-134 ~-9 ~31 minecraft:dripstone_block strict
 setblock ~-144 ~-9 ~31 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-139 ~-9 ~32 ~-135 ~-9 ~33 minecraft:dripstone_block strict
 fill ~-134 ~-9 ~32 ~-126 ~-9 ~33 minecraft:stone strict
-setblock ~-162 ~-9 ~33 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 setblock ~-141 ~-9 ~33 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-162 ~-9 ~33 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip,waterlogged=false] strict
 fill ~-140 ~-9 ~34 ~-136 ~-9 ~34 minecraft:dripstone_block strict
 fill ~-135 ~-9 ~34 ~-126 ~-9 ~34 minecraft:stone strict
 fill ~-160 ~-9 ~35 ~-155 ~-9 ~35 minecraft:dripstone_block strict
 setblock ~-141 ~-9 ~35 minecraft:dripstone_block strict
 fill ~-135 ~-9 ~35 ~-127 ~-9 ~35 minecraft:stone strict
 fill ~-153 ~-9 ~35 ~-148 ~-9 ~35 minecraft:dripstone_block strict
-fill ~-139 ~-9 ~35 ~-136 ~-9 ~35 minecraft:dripstone_block strict
 setblock ~-154 ~-9 ~35 minecraft:glowstone strict
 setblock ~-147 ~-9 ~35 minecraft:glowstone strict
+fill ~-139 ~-9 ~35 ~-136 ~-9 ~35 minecraft:dripstone_block strict
 setblock ~-140 ~-9 ~35 minecraft:glowstone strict
 fill ~-136 ~-9 ~36 ~-127 ~-9 ~36 minecraft:stone strict
 fill ~-162 ~-9 ~36 ~-137 ~-9 ~36 minecraft:dripstone_block strict
@@ -1723,9 +1743,9 @@ fill ~-156 ~-8 ~4 ~-126 ~-8 ~4 minecraft:stone strict
 fill ~-157 ~-8 ~5 ~-125 ~-8 ~5 minecraft:stone strict
 fill ~-158 ~-8 ~6 ~-124 ~-8 ~6 minecraft:stone strict
 fill ~-162 ~-8 ~6 ~-159 ~-8 ~6 minecraft:dripstone_block strict
-fill ~-160 ~-8 ~7 ~-159 ~-8 ~7 minecraft:dripstone_block strict
-setblock ~-162 ~-8 ~7 minecraft:dripstone_block strict
 setblock ~-161 ~-8 ~7 minecraft:glowstone strict
+setblock ~-162 ~-8 ~7 minecraft:dripstone_block strict
+fill ~-160 ~-8 ~7 ~-159 ~-8 ~7 minecraft:dripstone_block strict
 fill ~-158 ~-8 ~7 ~-123 ~-8 ~12 minecraft:stone strict
 fill ~-162 ~-8 ~8 ~-159 ~-8 ~12 minecraft:dripstone_block strict
 fill ~-157 ~-8 ~13 ~-123 ~-8 ~13 minecraft:stone strict
@@ -1735,9 +1755,9 @@ fill ~-139 ~-8 ~14 ~-137 ~-8 ~14 minecraft:dripstone_block strict
 setblock ~-162 ~-8 ~14 minecraft:dripstone_block strict
 fill ~-157 ~-8 ~14 ~-145 ~-8 ~14 minecraft:stone strict
 setblock ~-161 ~-8 ~14 minecraft:glowstone strict
+setblock ~-140 ~-8 ~14 minecraft:glowstone strict
 fill ~-160 ~-8 ~14 ~-158 ~-8 ~14 minecraft:dripstone_block strict
 fill ~-136 ~-8 ~14 ~-123 ~-8 ~14 minecraft:stone strict
-setblock ~-140 ~-8 ~14 minecraft:glowstone strict
 fill ~-147 ~-8 ~15 ~-138 ~-8 ~15 minecraft:dripstone_block strict
 fill ~-156 ~-8 ~15 ~-148 ~-8 ~15 minecraft:stone strict
 fill ~-162 ~-8 ~15 ~-157 ~-8 ~15 minecraft:dripstone_block strict
@@ -1753,7 +1773,6 @@ fill ~-132 ~-8 ~20 ~-125 ~-8 ~20 minecraft:stone strict
 fill ~-162 ~-8 ~20 ~-142 ~-8 ~20 minecraft:dripstone_block strict
 fill ~-139 ~-8 ~20 ~-133 ~-8 ~20 minecraft:dripstone_block strict
 fill ~-160 ~-8 ~21 ~-155 ~-8 ~21 minecraft:dripstone_block strict
-setblock ~-133 ~-8 ~21 minecraft:glowstone strict
 fill ~-153 ~-8 ~21 ~-148 ~-8 ~21 minecraft:dripstone_block strict
 fill ~-146 ~-8 ~21 ~-143 ~-8 ~21 minecraft:dripstone_block strict
 setblock ~-162 ~-8 ~21 minecraft:dripstone_block strict
@@ -1762,25 +1781,26 @@ setblock ~-161 ~-8 ~21 minecraft:glowstone strict
 setblock ~-154 ~-8 ~21 minecraft:glowstone strict
 setblock ~-147 ~-8 ~21 minecraft:glowstone strict
 setblock ~-132 ~-8 ~21 minecraft:dripstone_block strict
+setblock ~-133 ~-8 ~21 minecraft:glowstone strict
 fill ~-131 ~-8 ~21 ~-125 ~-8 ~22 minecraft:stone strict
 fill ~-162 ~-8 ~22 ~-144 ~-8 ~22 minecraft:dripstone_block strict
 fill ~-139 ~-8 ~22 ~-132 ~-8 ~22 minecraft:dripstone_block strict
 setblock ~-139 ~-8 ~25 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 fill ~-162 ~-8 ~23 ~-145 ~-8 ~26 minecraft:dripstone_block strict
 fill ~-138 ~-8 ~23 ~-133 ~-8 ~27 minecraft:dripstone_block strict
+fill ~-162 ~-8 ~27 ~-144 ~-8 ~27 minecraft:dripstone_block strict
 setblock ~-143 ~-8 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-139 ~-8 ~27 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
-fill ~-162 ~-8 ~27 ~-144 ~-8 ~27 minecraft:dripstone_block strict
 fill ~-132 ~-8 ~23 ~-125 ~-8 ~28 minecraft:stone strict
 fill ~-160 ~-8 ~28 ~-155 ~-8 ~28 minecraft:dripstone_block strict
-setblock ~-133 ~-8 ~28 minecraft:glowstone strict
 fill ~-153 ~-8 ~28 ~-148 ~-8 ~28 minecraft:dripstone_block strict
 fill ~-146 ~-8 ~28 ~-143 ~-8 ~28 minecraft:dripstone_block strict
 setblock ~-162 ~-8 ~28 minecraft:dripstone_block strict
+setblock ~-141 ~-8 ~28 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
 setblock ~-161 ~-8 ~28 minecraft:glowstone strict
 setblock ~-154 ~-8 ~28 minecraft:glowstone strict
 setblock ~-147 ~-8 ~28 minecraft:glowstone strict
-setblock ~-141 ~-8 ~28 minecraft:pointed_dripstone[vertical_direction=down,thickness=base,waterlogged=false] strict
+setblock ~-133 ~-8 ~28 minecraft:glowstone strict
 fill ~-138 ~-8 ~28 ~-134 ~-8 ~29 minecraft:dripstone_block strict
 fill ~-162 ~-8 ~29 ~-141 ~-8 ~29 minecraft:dripstone_block strict
 fill ~-133 ~-8 ~29 ~-125 ~-8 ~29 minecraft:stone strict

@@ -149,34 +149,26 @@ fill ~-85 ~-18 ~-163 ~-83 ~-4 ~-163 minecraft:stone strict
 fill ~-90 ~-18 ~-163 ~-88 ~-18 ~-163 minecraft:stone_bricks strict
 setblock ~-86 ~-18 ~-163 minecraft:stone_bricks strict
 fill ~-112 ~-17 ~-172 ~-112 ~-17 ~-170 minecraft:stone_bricks strict
-fill ~-106 ~-17 ~-170 ~-104 ~-17 ~-170 minecraft:stone_bricks strict
-fill ~-100 ~-17 ~-170 ~-100 ~-4 ~-170 minecraft:stone strict
-fill ~-101 ~-17 ~-169 ~-99 ~-4 ~-169 minecraft:stone strict
-fill ~-100 ~-17 ~-168 ~-99 ~-4 ~-168 minecraft:stone strict
-setblock ~-108 ~-17 ~-166 minecraft:andesite strict
-setblock ~-110 ~-17 ~-166 minecraft:cobblestone strict
-fill ~-109 ~-17 ~-166 ~-109 ~-17 ~-165 minecraft:stone strict
-fill ~-111 ~-17 ~-165 ~-110 ~-17 ~-165 minecraft:cobblestone strict
-setblock ~-108 ~-17 ~-165 minecraft:cobblestone strict
-setblock ~-108 ~-17 ~-164 minecraft:stone strict
-fill ~-110 ~-17 ~-164 ~-110 ~-16 ~-164 minecraft:andesite strict
-setblock ~-109 ~-17 ~-164 minecraft:cobblestone strict
-setblock ~-122 ~-17 ~-164 minecraft:stone strict
-setblock ~-122 ~-17 ~-163 minecraft:coal_ore strict
+setblock ~-120 ~-17 ~-166 minecraft:cobblestone strict
+fill ~-122 ~-17 ~-166 ~-121 ~-17 ~-166 minecraft:stone strict
+setblock ~-122 ~-17 ~-165 minecraft:stone strict
+fill ~-121 ~-17 ~-165 ~-121 ~-16 ~-165 minecraft:cobblestone strict
+setblock ~-120 ~-17 ~-165 minecraft:andesite strict
+fill ~-121 ~-17 ~-164 ~-120 ~-17 ~-164 minecraft:stone strict
+fill ~-102 ~-17 ~-164 ~-98 ~-17 ~-164 minecraft:stone_bricks strict
+setblock ~-122 ~-17 ~-164 minecraft:cobblestone strict
 fill ~-112 ~-16 ~-172 ~-112 ~-16 ~-170 minecraft:stone_brick_slab strict
-fill ~-106 ~-16 ~-170 ~-104 ~-16 ~-170 minecraft:stone_brick_slab strict
-setblock ~-110 ~-16 ~-166 minecraft:stone strict
-fill ~-110 ~-16 ~-165 ~-108 ~-16 ~-165 minecraft:stone strict
-setblock ~-122 ~-16 ~-163 minecraft:stone strict
+setblock ~-120 ~-16 ~-165 minecraft:stone strict
+fill ~-102 ~-16 ~-164 ~-98 ~-16 ~-164 minecraft:stone_brick_slab strict
 fill ~-122 ~-3 ~-202 ~-83 ~-3 ~-169 minecraft:stone strict
 fill ~-122 ~-3 ~-168 ~-120 ~-3 ~-168 minecraft:stone strict
-setblock ~-119 ~-3 ~-168 minecraft:glowstone strict
-fill ~-118 ~-3 ~-168 ~-113 ~-3 ~-168 minecraft:stone strict
-setblock ~-112 ~-3 ~-168 minecraft:glowstone strict
-fill ~-97 ~-3 ~-168 ~-83 ~-3 ~-168 minecraft:stone strict
 setblock ~-105 ~-3 ~-168 minecraft:glowstone strict
+fill ~-118 ~-3 ~-168 ~-113 ~-3 ~-168 minecraft:stone strict
+fill ~-97 ~-3 ~-168 ~-83 ~-3 ~-168 minecraft:stone strict
+setblock ~-98 ~-3 ~-168 minecraft:glowstone strict
 fill ~-111 ~-3 ~-168 ~-106 ~-3 ~-168 minecraft:stone strict
 fill ~-104 ~-3 ~-168 ~-99 ~-3 ~-168 minecraft:stone strict
-setblock ~-98 ~-3 ~-168 minecraft:glowstone strict
+setblock ~-119 ~-3 ~-168 minecraft:glowstone strict
+setblock ~-112 ~-3 ~-168 minecraft:glowstone strict
 fill ~-122 ~-3 ~-167 ~-83 ~-3 ~-163 minecraft:stone strict
 fill ~-122 ~0 ~-202 ~-83 ~0 ~-163 minecraft:barrier strict

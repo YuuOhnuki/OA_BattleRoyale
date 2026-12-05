@@ -384,12 +384,12 @@ setblock ~-121 ~-31 ~138 minecraft:sculk strict
 fill ~-118 ~-31 ~138 ~-117 ~-31 ~138 minecraft:deepslate strict
 fill ~-116 ~-31 ~138 ~-114 ~-31 ~138 minecraft:sculk strict
 fill ~-99 ~-31 ~138 ~-99 ~-31 ~139 minecraft:sculk strict
-setblock ~-94 ~-31 ~139 minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 setblock ~-116 ~-31 ~139 minecraft:deepslate strict
 fill ~-97 ~-31 ~139 ~-96 ~-31 ~139 minecraft:cobbled_deepslate strict
 setblock ~-98 ~-31 ~139 minecraft:deepslate strict
 setblock ~-109 ~-31 ~139 minecraft:cobbled_deepslate strict
 setblock ~-102 ~-31 ~139 minecraft:sculk strict
+setblock ~-94 ~-31 ~139 minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 fill ~-112 ~-31 ~139 ~-111 ~-31 ~139 minecraft:deepslate strict
 fill ~-101 ~-31 ~139 ~-100 ~-31 ~139 minecraft:deepslate strict
 setblock ~-110 ~-31 ~139 minecraft:sculk strict
@@ -576,9 +576,9 @@ fill ~-84 ~-31 ~149 ~-83 ~-31 ~149 minecraft:cobbled_deepslate strict
 setblock ~-96 ~-31 ~149 minecraft:cobbled_deepslate strict
 fill ~-95 ~-31 ~149 ~-94 ~-31 ~149 minecraft:sculk strict
 setblock ~-101 ~-31 ~149 minecraft:deepslate strict
-setblock ~-103 ~-31 ~149 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 setblock ~-85 ~-31 ~149 minecraft:deepslate strict
 fill ~-100 ~-31 ~149 ~-99 ~-31 ~149 minecraft:sculk strict
+setblock ~-103 ~-31 ~149 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 fill ~-92 ~-31 ~149 ~-87 ~-31 ~149 minecraft:deepslate strict
 fill ~-101 ~-31 ~150 ~-98 ~-31 ~150 minecraft:deepslate strict
 setblock ~-97 ~-31 ~150 minecraft:sculk strict
@@ -589,22 +589,22 @@ fill ~-93 ~-31 ~150 ~-85 ~-31 ~150 minecraft:deepslate strict
 setblock ~-84 ~-31 ~150 minecraft:sculk strict
 setblock ~-96 ~-31 ~150 minecraft:deepslate strict
 setblock ~-101 ~-31 ~151 minecraft:cobbled_deepslate strict
-setblock ~-116 ~-31 ~151 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 setblock ~-95 ~-31 ~151 minecraft:sculk strict
 fill ~-100 ~-31 ~151 ~-99 ~-31 ~151 minecraft:deepslate strict
 fill ~-113 ~-31 ~151 ~-113 ~-28 ~151 minecraft:polished_deepslate strict
+setblock ~-116 ~-31 ~151 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 fill ~-97 ~-31 ~151 ~-96 ~-31 ~151 minecraft:deepslate strict
 fill ~-106 ~-31 ~151 ~-106 ~-28 ~151 minecraft:polished_deepslate strict
-fill ~-112 ~-31 ~151 ~-107 ~-31 ~151 minecraft:deepslate_bricks strict
 setblock ~-98 ~-31 ~151 minecraft:cobbled_deepslate strict
 fill ~-94 ~-31 ~151 ~-83 ~-31 ~151 minecraft:deepslate strict
-setblock ~-108 ~-31 ~152 minecraft:anvil[facing=south] strict
+fill ~-112 ~-31 ~151 ~-107 ~-31 ~151 minecraft:deepslate_bricks strict
+setblock ~-110 ~-31 ~152 minecraft:grindstone[face=floor,facing=south] strict
 fill ~-101 ~-31 ~152 ~-99 ~-31 ~152 minecraft:deepslate strict
-fill ~-113 ~-31 ~152 ~-113 ~-30 ~152 minecraft:deepslate_bricks strict
 setblock ~-83 ~-31 ~152 minecraft:cobbled_deepslate strict
 fill ~-95 ~-31 ~152 ~-84 ~-31 ~152 minecraft:deepslate strict
 setblock ~-96 ~-31 ~152 minecraft:cobbled_deepslate strict
-setblock ~-110 ~-31 ~152 minecraft:grindstone[face=floor,facing=south] strict
+fill ~-113 ~-31 ~152 ~-113 ~-30 ~152 minecraft:deepslate_bricks strict
+setblock ~-108 ~-31 ~152 minecraft:anvil[facing=south] strict
 fill ~-98 ~-31 ~152 ~-98 ~-31 ~153 minecraft:sculk strict
 fill ~-97 ~-31 ~152 ~-97 ~-31 ~153 minecraft:deepslate strict
 fill ~-96 ~-31 ~153 ~-95 ~-31 ~153 minecraft:sculk strict
@@ -614,10 +614,10 @@ fill ~-106 ~-31 ~152 ~-106 ~-31 ~154 minecraft:deepslate_bricks strict
 setblock ~-83 ~-31 ~154 minecraft:sculk strict
 setblock ~-100 ~-31 ~154 minecraft:cobbled_deepslate strict
 fill ~-94 ~-31 ~154 ~-84 ~-31 ~154 minecraft:deepslate strict
+setblock ~-99 ~-31 ~154 minecraft:sculk strict
 setblock ~-95 ~-31 ~154 minecraft:cobbled_deepslate strict
 fill ~-97 ~-31 ~154 ~-96 ~-31 ~154 minecraft:deepslate strict
 setblock ~-98 ~-31 ~154 minecraft:cobbled_deepslate strict
-setblock ~-99 ~-31 ~154 minecraft:sculk strict
 fill ~-101 ~-31 ~155 ~-100 ~-31 ~155 minecraft:sculk strict
 fill ~-99 ~-31 ~155 ~-83 ~-31 ~155 minecraft:deepslate strict
 fill ~-99 ~-31 ~156 ~-98 ~-31 ~156 minecraft:sculk strict
@@ -628,26 +628,26 @@ setblock ~-100 ~-31 ~156 minecraft:deepslate strict
 fill ~-113 ~-31 ~154 ~-113 ~-31 ~157 minecraft:deepslate_bricks strict
 fill ~-83 ~-31 ~156 ~-83 ~-31 ~157 minecraft:sculk strict
 fill ~-94 ~-31 ~156 ~-84 ~-31 ~157 minecraft:deepslate strict
-fill ~-106 ~-31 ~156 ~-106 ~-31 ~157 minecraft:deepslate_bricks strict
 fill ~-97 ~-31 ~156 ~-97 ~-31 ~157 minecraft:deepslate strict
-setblock ~-96 ~-31 ~157 minecraft:sculk strict
+fill ~-106 ~-31 ~156 ~-106 ~-31 ~157 minecraft:deepslate_bricks strict
+setblock ~-112 ~-31 ~157 minecraft:chest[facing=east,type=single,waterlogged=false] strict
 setblock ~-99 ~-31 ~157 minecraft:deepslate strict
+setblock ~-96 ~-31 ~157 minecraft:sculk strict
 setblock ~-98 ~-31 ~157 minecraft:sculk strict
-setblock ~-122 ~-31 ~157 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 setblock ~-95 ~-31 ~157 minecraft:cobbled_deepslate strict
 fill ~-101 ~-31 ~157 ~-100 ~-31 ~157 minecraft:sculk strict
-setblock ~-112 ~-31 ~157 minecraft:chest[facing=east,type=single,waterlogged=false] strict
+setblock ~-122 ~-31 ~157 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 fill ~-99 ~-30 ~118 ~-98 ~-30 ~118 minecraft:cobbled_deepslate strict
 fill ~-102 ~-30 ~118 ~-101 ~-30 ~118 minecraft:deepslate strict
 setblock ~-100 ~-30 ~118 minecraft:sculk strict
 fill ~-120 ~-30 ~118 ~-119 ~-30 ~118 minecraft:cobbled_deepslate strict
 fill ~-118 ~-30 ~118 ~-118 ~-30 ~119 minecraft:sculk strict
+fill ~-97 ~-30 ~119 ~-93 ~-30 ~119 minecraft:cracked_deepslate_bricks strict
 setblock ~-102 ~-30 ~119 minecraft:deepslate strict
 setblock ~-119 ~-30 ~119 minecraft:cobbled_deepslate strict
 setblock ~-120 ~-30 ~119 minecraft:deepslate strict
 fill ~-100 ~-30 ~119 ~-98 ~-30 ~119 minecraft:deepslate strict
 setblock ~-101 ~-30 ~119 minecraft:sculk strict
-fill ~-97 ~-30 ~119 ~-93 ~-30 ~119 minecraft:cracked_deepslate_bricks strict
 fill ~-101 ~-30 ~120 ~-98 ~-30 ~120 minecraft:deepslate strict
 setblock ~-102 ~-30 ~120 minecraft:sculk strict
 setblock ~-120 ~-30 ~120 minecraft:sculk strict
@@ -664,8 +664,8 @@ fill ~-85 ~-30 ~123 ~-83 ~-30 ~123 minecraft:deepslate_bricks strict
 fill ~-100 ~-30 ~123 ~-98 ~-30 ~123 minecraft:sculk strict
 fill ~-86 ~-30 ~123 ~-86 ~-27 ~123 minecraft:polished_deepslate strict
 fill ~-101 ~-30 ~123 ~-101 ~-30 ~124 minecraft:cobbled_deepslate strict
-setblock ~-83 ~-30 ~124 minecraft:cauldron strict
 setblock ~-102 ~-30 ~124 minecraft:deepslate strict
+setblock ~-83 ~-30 ~124 minecraft:cauldron strict
 setblock ~-99 ~-30 ~124 minecraft:deepslate strict
 setblock ~-100 ~-30 ~124 minecraft:sculk strict
 setblock ~-99 ~-30 ~125 minecraft:sculk strict
@@ -679,8 +679,8 @@ setblock ~-102 ~-30 ~127 minecraft:sculk strict
 fill ~-101 ~-30 ~127 ~-100 ~-30 ~127 minecraft:deepslate strict
 fill ~-120 ~-30 ~127 ~-120 ~-30 ~128 minecraft:sculk strict
 setblock ~-101 ~-30 ~128 minecraft:cobbled_deepslate strict
-fill ~-97 ~-30 ~129 ~-92 ~-30 ~129 minecraft:cracked_deepslate_bricks strict
 fill ~-122 ~-30 ~129 ~-121 ~-30 ~129 minecraft:cracked_deepslate_bricks strict
+fill ~-97 ~-30 ~129 ~-92 ~-30 ~129 minecraft:cracked_deepslate_bricks strict
 fill ~-100 ~-30 ~128 ~-100 ~-30 ~130 minecraft:sculk strict
 fill ~-102 ~-30 ~129 ~-101 ~-30 ~130 minecraft:cobbled_deepslate strict
 fill ~-120 ~-30 ~129 ~-120 ~-30 ~131 minecraft:deepslate strict
@@ -723,38 +723,32 @@ setblock ~-119 ~-30 ~137 minecraft:deepslate strict
 setblock ~-96 ~-30 ~138 minecraft:deepslate strict
 fill ~-106 ~-30 ~141 ~-104 ~-30 ~141 minecraft:cracked_deepslate_bricks strict
 fill ~-84 ~-30 ~143 ~-83 ~-30 ~143 minecraft:cracked_deepslate_bricks strict
-setblock ~-107 ~-30 ~145 minecraft:chest[facing=north,type=single,waterlogged=false] strict
-setblock ~-107 ~-30 ~146 minecraft:barrel[facing=up,open=false] strict
-fill ~-83 ~-30 ~147 ~-83 ~-29 ~147 minecraft:deepslate strict
-setblock ~-83 ~-10 ~147 minecraft:deepslate strict
 fill ~-96 ~-30 ~147 ~-93 ~-30 ~147 minecraft:cracked_deepslate_bricks strict
-fill ~-83 ~-30 ~148 ~-83 ~-29 ~148 minecraft:cobbled_deepslate strict
 fill ~-89 ~-30 ~149 ~-87 ~-30 ~149 minecraft:deepslate strict
 fill ~-91 ~-30 ~149 ~-90 ~-30 ~149 minecraft:sculk strict
-setblock ~-83 ~-30 ~149 minecraft:deepslate strict
 setblock ~-92 ~-30 ~150 minecraft:deepslate strict
-setblock ~-101 ~-30 ~150 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 setblock ~-86 ~-30 ~150 minecraft:cobbled_deepslate strict
+setblock ~-101 ~-30 ~150 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 fill ~-91 ~-30 ~150 ~-90 ~-30 ~150 minecraft:cobbled_deepslate strict
 fill ~-89 ~-30 ~150 ~-87 ~-30 ~150 minecraft:sculk strict
-setblock ~-86 ~-30 ~151 minecraft:sculk strict
+fill ~-112 ~-30 ~151 ~-112 ~-28 ~151 minecraft:deepslate_bricks strict
 fill ~-90 ~-30 ~151 ~-89 ~-30 ~151 minecraft:sculk strict
+setblock ~-86 ~-30 ~151 minecraft:sculk strict
 setblock ~-88 ~-30 ~151 minecraft:cobbled_deepslate strict
 fill ~-111 ~-30 ~151 ~-110 ~-28 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 setblock ~-91 ~-30 ~151 minecraft:cobbled_deepslate strict
 fill ~-107 ~-30 ~151 ~-107 ~-28 ~151 minecraft:deepslate_bricks strict
-fill ~-109 ~-30 ~151 ~-109 ~-28 ~151 minecraft:deepslate_bricks strict
-fill ~-112 ~-30 ~151 ~-112 ~-28 ~151 minecraft:deepslate_bricks strict
 setblock ~-87 ~-30 ~151 minecraft:deepslate strict
 fill ~-108 ~-30 ~151 ~-108 ~-28 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~-109 ~-30 ~151 ~-109 ~-28 ~151 minecraft:deepslate_bricks strict
 fill ~-93 ~-30 ~151 ~-92 ~-30 ~152 minecraft:deepslate strict
 fill ~-85 ~-30 ~151 ~-85 ~-30 ~152 minecraft:deepslate strict
 fill ~-88 ~-30 ~152 ~-87 ~-30 ~152 minecraft:deepslate strict
 setblock ~-89 ~-30 ~152 minecraft:sculk strict
 setblock ~-86 ~-30 ~152 minecraft:cobbled_deepslate strict
-fill ~-106 ~-30 ~152 ~-106 ~-28 ~152 minecraft:deepslate_bricks strict
 setblock ~-90 ~-30 ~152 minecraft:cobbled_deepslate strict
 setblock ~-91 ~-30 ~152 minecraft:sculk strict
+fill ~-106 ~-30 ~152 ~-106 ~-28 ~152 minecraft:deepslate_bricks strict
 fill ~-106 ~-30 ~153 ~-106 ~-28 ~153 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 setblock ~-91 ~-30 ~153 minecraft:cobbled_deepslate strict
 fill ~-89 ~-30 ~153 ~-84 ~-30 ~153 minecraft:sculk strict
@@ -764,19 +758,19 @@ setblock ~-93 ~-30 ~154 minecraft:sculk strict
 fill ~-86 ~-30 ~154 ~-85 ~-30 ~154 minecraft:sculk strict
 fill ~-89 ~-30 ~154 ~-88 ~-30 ~154 minecraft:deepslate strict
 setblock ~-87 ~-30 ~154 minecraft:cobbled_deepslate strict
-fill ~-106 ~-30 ~154 ~-106 ~-29 ~154 minecraft:deepslate_bricks strict
 setblock ~-84 ~-30 ~154 minecraft:deepslate strict
-fill ~-113 ~-30 ~154 ~-113 ~-30 ~155 minecraft:deepslate_bricks strict
+fill ~-106 ~-30 ~154 ~-106 ~-29 ~154 minecraft:deepslate_bricks strict
 fill ~-91 ~-30 ~154 ~-90 ~-30 ~155 minecraft:sculk strict
+fill ~-113 ~-30 ~154 ~-113 ~-30 ~155 minecraft:deepslate_bricks strict
 fill ~-89 ~-30 ~155 ~-84 ~-30 ~155 minecraft:deepslate strict
 setblock ~-94 ~-30 ~155 minecraft:sculk strict
 fill ~-92 ~-30 ~153 ~-92 ~-30 ~156 minecraft:deepslate strict
 fill ~-93 ~-30 ~155 ~-93 ~-30 ~156 minecraft:cobbled_deepslate strict
 fill ~-85 ~-30 ~156 ~-84 ~-30 ~156 minecraft:deepslate strict
 setblock ~-86 ~-30 ~156 minecraft:cobbled_deepslate strict
-fill ~-106 ~-30 ~156 ~-106 ~-29 ~156 minecraft:deepslate_bricks strict
 fill ~-90 ~-30 ~156 ~-87 ~-30 ~156 minecraft:deepslate strict
 setblock ~-91 ~-30 ~156 minecraft:sculk strict
+fill ~-106 ~-30 ~156 ~-106 ~-29 ~156 minecraft:deepslate_bricks strict
 fill ~-94 ~-30 ~156 ~-94 ~-30 ~157 minecraft:deepslate strict
 fill ~-113 ~-30 ~156 ~-113 ~-28 ~157 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 setblock ~-93 ~-30 ~157 minecraft:sculk strict
@@ -793,26 +787,26 @@ fill ~-104 ~-29 ~118 ~-104 ~-28 ~120 minecraft:deepslate_tiles strict
 fill ~-117 ~-29 ~118 ~-117 ~-29 ~123 minecraft:deepslate_bricks strict
 fill ~-85 ~-29 ~123 ~-85 ~-27 ~123 minecraft:deepslate_bricks strict
 fill ~-84 ~-29 ~123 ~-83 ~-27 ~123 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-86 ~-29 ~124 ~-86 ~-27 ~124 minecraft:deepslate_bricks strict
 setblock ~-104 ~-29 ~124 minecraft:barrel[facing=up] strict
+fill ~-86 ~-29 ~124 ~-86 ~-27 ~124 minecraft:deepslate_bricks strict
 fill ~-86 ~-29 ~125 ~-86 ~-27 ~126 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-86 ~-29 ~127 ~-86 ~-28 ~127 minecraft:deepslate_bricks strict
-setblock ~-116 ~-29 ~128 minecraft:grindstone[face=floor,facing=east] strict
 setblock ~-104 ~-29 ~128 minecraft:grindstone[face=floor,facing=west] strict
-fill ~-97 ~-29 ~129 ~-92 ~-29 ~129 minecraft:deepslate_brick_slab strict
+setblock ~-116 ~-29 ~128 minecraft:grindstone[face=floor,facing=east] strict
 fill ~-122 ~-29 ~129 ~-121 ~-29 ~129 minecraft:deepslate_brick_slab strict
+fill ~-97 ~-29 ~129 ~-92 ~-29 ~129 minecraft:deepslate_brick_slab strict
 fill ~-86 ~-29 ~129 ~-86 ~-28 ~130 minecraft:deepslate_bricks strict
 fill ~-103 ~-29 ~118 ~-103 ~-29 ~131 minecraft:deepslate_bricks strict
 fill ~-86 ~-29 ~131 ~-86 ~-27 ~131 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-86 ~-29 ~132 ~-86 ~-27 ~132 minecraft:deepslate_bricks strict
 fill ~-117 ~-29 ~125 ~-117 ~-29 ~133 minecraft:deepslate_bricks strict
+setblock ~-111 ~-29 ~133 minecraft:barrel[facing=up] strict
+setblock ~-114 ~-29 ~133 minecraft:grindstone[face=floor,facing=north] strict
+setblock ~-113 ~-29 ~133 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
 fill ~-103 ~-29 ~133 ~-103 ~-28 ~133 minecraft:deepslate_bricks strict
 fill ~-103 ~-23 ~133 ~-103 ~-21 ~133 minecraft:deepslate_bricks strict
 fill ~-85 ~-29 ~133 ~-85 ~-27 ~133 minecraft:deepslate_bricks strict
-setblock ~-113 ~-29 ~133 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
 fill ~-84 ~-29 ~133 ~-83 ~-27 ~133 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~-111 ~-29 ~133 minecraft:barrel[facing=up] strict
-setblock ~-114 ~-29 ~133 minecraft:grindstone[face=floor,facing=north] strict
 fill ~-117 ~-29 ~134 ~-117 ~-26 ~134 minecraft:polished_deepslate strict
 fill ~-117 ~-24 ~134 ~-117 ~-21 ~134 minecraft:polished_deepslate strict
 fill ~-103 ~-29 ~134 ~-103 ~-26 ~134 minecraft:polished_deepslate strict
@@ -822,9 +816,6 @@ fill ~-116 ~-24 ~134 ~-104 ~-24 ~134 minecraft:deepslate_bricks strict
 fill ~-106 ~-29 ~141 ~-104 ~-29 ~141 minecraft:deepslate_brick_slab strict
 fill ~-84 ~-29 ~143 ~-83 ~-29 ~143 minecraft:deepslate_brick_slab strict
 fill ~-96 ~-29 ~147 ~-93 ~-29 ~147 minecraft:deepslate_brick_slab strict
-setblock ~-83 ~-29 ~149 minecraft:tuff strict
-setblock ~-90 ~-29 ~153 minecraft:barrel[facing=up,open=false] strict
-setblock ~-91 ~-29 ~153 minecraft:chest[facing=west,type=single,waterlogged=false] strict
 fill ~-113 ~-29 ~152 ~-113 ~-28 ~155 minecraft:deepslate_bricks strict
 setblock ~-87 ~-29 ~155 minecraft:deepslate strict
 setblock ~-106 ~-29 ~155 minecraft:chiseled_deepslate strict
@@ -868,20 +859,20 @@ fill ~-117 ~-23 ~131 ~-117 ~-21 ~132 minecraft:cyan_stained_glass_pane[east=fals
 fill ~-117 ~-28 ~133 ~-117 ~-26 ~133 minecraft:deepslate_bricks strict
 fill ~-117 ~-23 ~133 ~-117 ~-21 ~133 minecraft:deepslate_bricks strict
 setblock ~-113 ~-28 ~133 minecraft:spruce_pressure_plate strict
-fill ~-107 ~-28 ~134 ~-104 ~-26 ~134 minecraft:deepslate_bricks strict
-fill ~-107 ~-23 ~134 ~-104 ~-21 ~134 minecraft:deepslate_bricks strict
 fill ~-115 ~-28 ~134 ~-114 ~-26 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~-115 ~-23 ~134 ~-114 ~-21 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-113 ~-28 ~134 ~-113 ~-26 ~134 minecraft:deepslate_bricks strict
-fill ~-113 ~-23 ~134 ~-113 ~-21 ~134 minecraft:deepslate_bricks strict
-fill ~-110 ~-28 ~134 ~-110 ~-26 ~134 minecraft:deepslate_bricks strict
-fill ~-110 ~-23 ~134 ~-110 ~-21 ~134 minecraft:deepslate_bricks strict
-fill ~-112 ~-28 ~134 ~-111 ~-26 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-112 ~-23 ~134 ~-111 ~-21 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-109 ~-28 ~134 ~-108 ~-26 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~-109 ~-23 ~134 ~-108 ~-21 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~-116 ~-28 ~134 ~-116 ~-26 ~134 minecraft:deepslate_bricks strict
 fill ~-116 ~-23 ~134 ~-116 ~-21 ~134 minecraft:deepslate_bricks strict
+fill ~-112 ~-28 ~134 ~-111 ~-26 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~-112 ~-23 ~134 ~-111 ~-21 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~-107 ~-28 ~134 ~-104 ~-26 ~134 minecraft:deepslate_bricks strict
+fill ~-107 ~-23 ~134 ~-104 ~-21 ~134 minecraft:deepslate_bricks strict
+fill ~-113 ~-28 ~134 ~-113 ~-26 ~134 minecraft:deepslate_bricks strict
+fill ~-113 ~-23 ~134 ~-113 ~-21 ~134 minecraft:deepslate_bricks strict
+fill ~-109 ~-28 ~134 ~-108 ~-26 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~-109 ~-23 ~134 ~-108 ~-21 ~134 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~-110 ~-28 ~134 ~-110 ~-26 ~134 minecraft:deepslate_bricks strict
+fill ~-110 ~-23 ~134 ~-110 ~-21 ~134 minecraft:deepslate_bricks strict
 setblock ~-109 ~-28 ~153 minecraft:soul_lantern[hanging=true] strict
 fill ~-106 ~-28 ~154 ~-106 ~-28 ~156 minecraft:deepslate_bricks strict
 setblock ~-87 ~-28 ~156 minecraft:coal_ore strict
@@ -907,16 +898,16 @@ setblock ~-110 ~-26 ~132 minecraft:soul_lantern[hanging=true] strict
 setblock ~-110 ~-21 ~132 minecraft:soul_lantern[hanging=true] strict
 fill ~-86 ~-26 ~133 ~-83 ~-26 ~133 minecraft:chiseled_deepslate strict
 fill ~-113 ~-26 ~151 ~-106 ~-26 ~151 minecraft:chiseled_deepslate strict
-fill ~-106 ~-26 ~152 ~-106 ~-26 ~157 minecraft:chiseled_deepslate strict
 fill ~-113 ~-26 ~152 ~-113 ~-26 ~157 minecraft:chiseled_deepslate strict
+fill ~-106 ~-26 ~152 ~-106 ~-26 ~157 minecraft:chiseled_deepslate strict
 fill ~-116 ~-25 ~118 ~-105 ~-25 ~120 minecraft:deepslate_tiles strict
 setblock ~-104 ~-25 ~120 minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight] strict
 setblock ~-87 ~-25 ~122 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_right] strict
 fill ~-86 ~-25 ~122 ~-83 ~-25 ~122 minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~-117 ~-25 ~118 ~-117 ~-25 ~133 minecraft:chiseled_deepslate strict
-fill ~-117 ~-19 ~118 ~-117 ~-19 ~133 minecraft:chiseled_deepslate strict
 fill ~-103 ~-25 ~118 ~-103 ~-25 ~133 minecraft:chiseled_deepslate strict
 fill ~-103 ~-19 ~118 ~-103 ~-19 ~133 minecraft:chiseled_deepslate strict
+fill ~-117 ~-25 ~118 ~-117 ~-25 ~133 minecraft:chiseled_deepslate strict
+fill ~-117 ~-19 ~118 ~-117 ~-19 ~133 minecraft:chiseled_deepslate strict
 fill ~-116 ~-25 ~121 ~-104 ~-25 ~133 minecraft:deepslate_tiles strict
 fill ~-87 ~-25 ~123 ~-87 ~-25 ~133 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=straight] strict
 fill ~-86 ~-25 ~134 ~-83 ~-25 ~134 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight] strict
@@ -925,22 +916,22 @@ fill ~-117 ~-19 ~134 ~-103 ~-19 ~134 minecraft:chiseled_deepslate strict
 setblock ~-87 ~-25 ~134 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_left] strict
 setblock ~-116 ~-24 ~121 minecraft:grindstone[face=floor,facing=east] strict
 setblock ~-116 ~-24 ~122 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~-86 ~-24 ~123 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_right] strict
 fill ~-85 ~-24 ~123 ~-83 ~-24 ~123 minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~-86 ~-24 ~123 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_right] strict
 setblock ~-104 ~-24 ~124 minecraft:grindstone[face=floor,facing=west] strict
 fill ~-116 ~-24 ~127 ~-116 ~-24 ~128 minecraft:grindstone[face=floor,facing=east] strict
 setblock ~-104 ~-24 ~129 minecraft:anvil[facing=west] strict
 setblock ~-104 ~-24 ~130 minecraft:grindstone[face=floor,facing=west] strict
-fill ~-85 ~-24 ~124 ~-83 ~-24 ~132 minecraft:deepslate_bricks strict
 fill ~-86 ~-24 ~124 ~-86 ~-24 ~132 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~-85 ~-24 ~124 ~-83 ~-24 ~132 minecraft:deepslate_bricks strict
 setblock ~-104 ~-24 ~132 minecraft:barrel[facing=up] strict
 fill ~-117 ~-24 ~118 ~-117 ~-24 ~133 minecraft:deepslate_bricks strict
 fill ~-103 ~-24 ~118 ~-103 ~-24 ~133 minecraft:deepslate_bricks strict
+fill ~-85 ~-24 ~133 ~-83 ~-24 ~133 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~-114 ~-24 ~133 minecraft:chest[facing=north,type=single,waterlogged=false] strict
 setblock ~-86 ~-24 ~133 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_left] strict
 setblock ~-112 ~-24 ~133 minecraft:chest[facing=north,type=single,waterlogged=false] strict
 setblock ~-107 ~-24 ~133 minecraft:anvil[facing=north] strict
-fill ~-85 ~-24 ~133 ~-83 ~-24 ~133 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~-114 ~-24 ~133 minecraft:chest[facing=north,type=single,waterlogged=false] strict
 setblock ~-116 ~-23 ~122 minecraft:spruce_pressure_plate strict
 fill ~-117 ~-23 ~122 ~-117 ~-21 ~123 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-117 ~-23 ~124 ~-117 ~-21 ~124 minecraft:deepslate_bricks strict
@@ -948,15 +939,15 @@ setblock ~-85 ~-23 ~124 minecraft:deepslate_brick_stairs[facing=east,half=bottom
 fill ~-84 ~-23 ~124 ~-83 ~-23 ~124 minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight] strict
 fill ~-117 ~-23 ~125 ~-117 ~-21 ~126 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-103 ~-23 ~130 ~-103 ~-21 ~130 minecraft:deepslate_bricks strict
-fill ~-85 ~-23 ~125 ~-85 ~-23 ~131 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=straight] strict
 fill ~-84 ~-23 ~125 ~-83 ~-23 ~131 minecraft:deepslate_bricks strict
+fill ~-85 ~-23 ~125 ~-85 ~-23 ~131 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=straight] strict
 fill ~-103 ~-23 ~131 ~-103 ~-21 ~132 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~-84 ~-23 ~132 ~-83 ~-23 ~132 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight] strict
 setblock ~-85 ~-23 ~132 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_left] strict
 setblock ~-84 ~-22 ~125 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_right] strict
 setblock ~-83 ~-22 ~125 minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~-83 ~-22 ~126 ~-83 ~-22 ~130 minecraft:deepslate_bricks strict
 fill ~-84 ~-22 ~126 ~-84 ~-22 ~130 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~-83 ~-22 ~126 ~-83 ~-22 ~130 minecraft:deepslate_bricks strict
 setblock ~-83 ~-22 ~131 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight] strict
 setblock ~-84 ~-22 ~131 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_left] strict
 setblock ~-83 ~-21 ~126 minecraft:deepslate_brick_stairs[facing=east,half=bottom,shape=outer_right] strict
@@ -1002,6 +993,7 @@ fill ~-87 ~-10 ~146 ~-83 ~-10 ~146 minecraft:deepslate strict
 fill ~-122 ~-10 ~146 ~-112 ~-10 ~146 minecraft:deepslate strict
 fill ~-88 ~-10 ~147 ~-85 ~-10 ~147 minecraft:deepslate strict
 fill ~-111 ~-10 ~147 ~-109 ~-10 ~147 minecraft:deepslate strict
+setblock ~-83 ~-10 ~147 minecraft:deepslate strict
 fill ~-118 ~-10 ~147 ~-113 ~-10 ~147 minecraft:deepslate strict
 setblock ~-119 ~-10 ~147 minecraft:verdant_froglight strict
 setblock ~-112 ~-10 ~147 minecraft:verdant_froglight strict

@@ -124,6 +124,38 @@ for i in range(26):
         FL[m] = f0; CE[m] = f0 + 4 + np.round(5 * np.sqrt(np.clip(1 - (dd[m] / rr) ** 4, 0, 1))).astype(int); OPEN[m] = True
         tunnel([(x, z), (cx_, cz_)], f0, f0, 5, 5)
         ROOMS.append((cx_, cz_, f0)); break
+rmz = np.random.default_rng(SEED + 309)   # 洞窟の網は専用の乱数（建物などの抽選の並びを変えない）
+# 1.9.309：入り組んだ洞窟の網。ランダムな2点を、曲がりくねった細いトンネル（幅4〜7）で結ぶ。行き止まりの枝も出す
+def open_point(rng_, area0=True):
+    for _ in range(400):
+        x, z = int(rng_.integers(-178, 179)), int(rng_.integers(-178, 179))
+        if OPEN[x + OFF, z + OFF] and (not area0 or AREA[x + OFF, z + OFF] == 0) and not TERR[x + OFF, z + OFF]: return x, z
+    return None
+def wiggle(a, b, n, amp):
+    pts = [a]
+    for k in range(1, n):
+        t = k / n; vx, vz = b[0] - a[0], b[1] - a[1]; L = math.hypot(vx, vz) or 1
+        off = amp * (rmz.random() * 2 - 1)
+        pts.append((a[0] + vx * t - vz / L * off, a[1] + vz * t + vx / L * off))
+    pts.append(b); return [(max(-182, min(182, x)), max(-182, min(182, z))) for x, z in pts]
+NMAZE = 0
+for i in range(46):
+    a = open_point(rmz, area0=(i % 3 != 0))
+    if a is None: continue
+    ang = rmz.random() * 2 * math.pi; L = 45 + rmz.random() * 90
+    b0 = (a[0] + L * math.cos(ang), a[1] + L * math.sin(ang))
+    if max(abs(b0[0]), abs(b0[1])) > 176: continue
+    fa = int(FL[a[0] + OFF, a[1] + OFF]); bx, bz = int(b0[0]), int(b0[1])
+    fb = int(FL[bx + OFF, bz + OFF]) if OPEN[bx + OFF, bz + OFF] else fa + int(rmz.integers(-3, 4))
+    w = int(rmz.integers(4, 8)); tunnel(wiggle(a, (bx, bz), int(L // 12) + 2, 10 + L * 0.12), fa, fb, w, max(5, w))
+    NMAZE += 1
+    if rmz.random() < 0.7:   # 枝（行き止まりの小部屋に続くこともある）
+        t_ = rmz.random(); mx, mz = a[0] + (bx - a[0]) * t_, a[1] + (bz - a[1]) * t_
+        ang2 = ang + (1 if rmz.random() < 0.5 else -1) * (0.8 + rmz.random() * 0.9); L2 = 14 + rmz.random() * 26
+        c2 = (mx + L2 * math.cos(ang2), mz + L2 * math.sin(ang2))
+        if max(abs(c2[0]), abs(c2[1])) < 176:
+            f2 = int(round(fa + (fb - fa) * t_)); tunnel(wiggle((mx, mz), c2, 3, 6), f2, f2, 4, 5); NMAZE += 1
+print('maze tunnels', NMAZE)
 # 都市の段の縁より内側を、床の段差 ±1 にならす（段の崖は残す）
 for it in range(6):
     F = FL.copy()
@@ -194,6 +226,66 @@ for (x, z) in zip(*np.nonzero(ISLE)):
     FL[x, z] = WL + 1; cv.g[x, z, Y0 + 1 - Y0:WL + 2 - Y0] = STONE; cv.g[x, z, WL + 1 - Y0] = cv.P('minecraft:moss_block')
     cv.g[x, z, WL + 2 - Y0:int(CE[x, z]) - Y0] = AIR
 WATERM &= ~ISLE
+
+rwm = np.random.default_rng(SEED + 310)
+# 1.9.309：立体の洞窟（ワーム）。トンネルの床の2点を結び、途中で上か下へ最大10ブロックうねって、ほかのトンネルの上・下を通る。
+# 掘るのは自然の岩だけ（岩盤・水・建物の材料は掘らない）。空洞の床（床とその下3マス）は残す。湖のまわりは掘らない。
+ROCKS = {cv.P(b) for b in ('minecraft:stone', 'minecraft:deepslate', 'minecraft:calcite', 'minecraft:moss_block', 'minecraft:dripstone_block', 'minecraft:tuff',
+                          'minecraft:andesite', 'minecraft:gravel', 'minecraft:smooth_basalt', 'minecraft:coarse_dirt', 'minecraft:clay', 'minecraft:rooted_dirt', 'minecraft:cobbled_deepslate')}
+ROCKA = np.zeros(len(cv.pal) + 64, bool)
+for v in ROCKS: ROCKA[v] = True
+NOLAKE = ndi.binary_dilation(WATERM | LAKE, iterations=4)
+GLOW = [cv.P('minecraft:glowstone'), cv.P('minecraft:shroomlight'), cv.P('minecraft:ochre_froglight')]
+SPH = {}
+def sphere(r):
+    if r not in SPH:
+        R = int(math.ceil(r)); SPH[r] = [(dx, dy, dz) for dx in range(-R, R + 1) for dy in range(-R, R + 1) for dz in range(-R, R + 1) if dx * dx + dy * dy * 1.3 + dz * dz <= r * r]
+    return SPH[r]
+WORM = np.zeros((N, N), bool)
+def worm(a, b, ya, yb, r, bump):
+    L = math.hypot(b[0] - a[0], b[1] - a[1]); n = int(L)
+    if n < 20: return 0
+    bump = max(-0.38 * L / math.pi, min(0.38 * L / math.pi, bump))
+    hx, hz = a; carved = 0; ph = rwm.random() * 6.3
+    for k in range(n + 1):
+        t = k / n
+        # 目的地へ向かいながら左右にうねる
+        tx, tz = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t
+        side = 7 * math.sin(t * math.pi * 2.2 + ph) * math.sin(t * math.pi)
+        vx, vz = (b[0] - a[0]) / L, (b[1] - a[1]) / L
+        cx, cz = tx - vz * side, tz + vx * side
+        cy = ya + (yb - ya) * t + bump * math.sin(math.pi * t) + r - 1
+        ix, iy, iz = int(round(cx)), int(round(cy)), int(round(cz))
+        for dx, dy, dz in sphere(r):
+            x, y, z = ix + dx, iy + dy, iz + dz
+            if not (-PLAY_HALF + 7 < x < PLAY_HALF - 7 and -PLAY_HALF + 7 < z < PLAY_HALF - 7) or not (Y0 + 2 <= y <= -4): continue
+            xo, zo = x + OFF, z + OFF
+            if NOLAKE[xo, zo]: continue
+            if OPEN[xo, zo] and FL[xo, zo] - 3 <= y <= FL[xo, zo]: continue
+            v = cv.g[xo, zo, y - Y0]
+            if not ROCKA[v]: continue
+            cv.g[xo, zo, y - Y0] = AIR; carved += 1; WORM[xo, zo] = True
+        if k % 9 == 4:   # 明かり：天井に光るブロックを埋める
+            yc = iy + int(math.ceil(r)) + 1
+            if Y0 + 2 <= yc <= -4 and ROCKA[cv.g[ix + OFF, iz + OFF, yc - Y0]] and cv.g[ix + OFF, iz + OFF, yc - 1 - Y0] == AIR:
+                cv.g[ix + OFF, iz + OFF, yc - Y0] = GLOW[k % 3]
+    return carved
+NW = 0; CARV = 0
+for i in range(70):
+    a = open_point(rwm, area0=(i % 4 != 0))
+    if a is None: continue
+    ang = rwm.random() * 2 * math.pi; L = 40 + rwm.random() * 80
+    b = (int(a[0] + L * math.cos(ang)), int(a[1] + L * math.sin(ang)))
+    if max(abs(b[0]), abs(b[1])) > 176: continue
+    if not OPEN[b[0] + OFF, b[1] + OFF]:   # 終点は空洞の中に寄せる（両端がつながる）
+        q = open_point(rwm)
+        if q is None or math.hypot(q[0] - a[0], q[1] - a[1]) < 30: continue
+        b = q
+    ya = int(FL[a[0] + OFF, a[1] + OFF]) + 1; yb = int(FL[b[0] + OFF, b[1] + OFF]) + 1
+    bump = (1 if rwm.random() < 0.45 else -1) * (5 + rwm.random() * 6)
+    c = worm(a, b, ya, yb, 1.9 + rwm.random() * 1.0, bump)
+    if c: NW += 1; CARV += c
+print('worms', NW, 'carved', CARV)
 
 class CaveG:
     def __init__(self): self.cv = cv; self.H = FL
@@ -783,7 +875,7 @@ while len(cv.chests) + len(cv.riches) < 165 and t < 40000:
     t += 1; ground_chest(int(rng.integers(-186, 187)), int(rng.integers(-186, 187)))
 mb.pick_riches(kit, kit.roles, 12)   # 1.9.307：9→12。チェストが多い地点の近くから優先
 # 鉱石：空洞の壁の面（床から1〜3段上で、横が空気の岩）。1.9.307 から鉱脈（かたまり）で、鉱石が多い地点に偏らせる
-mb.ore_veins(kit, G, 220, lambda x, z: True, kit.roles, kinds=(1, 3), seed_fn=cave_seed)
+mb.ore_veins(kit, G, 520, lambda x, z: True, kit.roles, kinds=(1, 3), seed_fn=cave_seed)   # 1.9.309：220→520（洞窟の網で見える岩が増えた分も）
 
 # ====================================================================== 開始地点
 cands = []
