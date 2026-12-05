@@ -154,9 +154,9 @@ setblock ~-71 ~4 ~-121 minecraft:basalt[axis=y]
 setblock ~-72 ~4 ~-121 minecraft:magma_block
 setblock ~-73 ~4 ~-121 minecraft:blackstone
 setblock ~-69 ~4 ~-121 minecraft:basalt[axis=y]
-fill ~-52 ~4 ~-121 ~-49 ~4 ~-121 minecraft:bone_block[axis=x]
 fill ~-75 ~4 ~-121 ~-74 ~4 ~-121 minecraft:basalt[axis=y]
 setblock ~-70 ~4 ~-121 minecraft:magma_block
+fill ~-52 ~4 ~-121 ~-49 ~4 ~-121 minecraft:bone_block[axis=x]
 fill ~-57 ~4 ~-121 ~-57 ~4 ~-120 minecraft:blackstone
 fill ~-75 ~4 ~-120 ~-70 ~4 ~-120 minecraft:basalt[axis=y]
 fill ~-56 ~4 ~-120 ~-56 ~5 ~-120 minecraft:gilded_blackstone
@@ -194,8 +194,8 @@ setblock ~-70 ~4 ~-113 minecraft:basalt[axis=y]
 fill ~-77 ~4 ~-113 ~-72 ~4 ~-113 minecraft:basalt[axis=y]
 fill ~-47 ~4 ~-113 ~-46 ~4 ~-113 minecraft:blackstone
 setblock ~-71 ~4 ~-113 minecraft:magma_block
-fill ~-82 ~4 ~-114 ~-78 ~4 ~-112 minecraft:netherrack
 fill ~-65 ~4 ~-114 ~-65 ~4 ~-112 minecraft:cracked_nether_bricks
+fill ~-82 ~4 ~-114 ~-78 ~4 ~-112 minecraft:netherrack
 fill ~-77 ~4 ~-112 ~-71 ~4 ~-112 minecraft:basalt[axis=y]
 setblock ~-71 ~4 ~-111 minecraft:magma_block
 fill ~-78 ~4 ~-111 ~-72 ~4 ~-111 minecraft:basalt[axis=y]
@@ -209,9 +209,9 @@ setblock ~-73 ~4 ~-108 minecraft:magma_block
 fill ~-82 ~4 ~-108 ~-80 ~4 ~-107 minecraft:netherrack
 fill ~-79 ~4 ~-107 ~-75 ~4 ~-107 minecraft:basalt[axis=y]
 fill ~-73 ~4 ~-107 ~-72 ~4 ~-107 minecraft:basalt[axis=y]
-fill ~-70 ~4 ~-106 ~-67 ~4 ~-106 minecraft:bone_block[axis=x]
 setblock ~-73 ~4 ~-106 minecraft:basalt[axis=y]
 fill ~-55 ~4 ~-106 ~-53 ~4 ~-106 minecraft:blackstone
+fill ~-70 ~4 ~-106 ~-67 ~4 ~-106 minecraft:bone_block[axis=x]
 fill ~-48 ~4 ~-106 ~-46 ~4 ~-106 minecraft:blackstone
 fill ~-82 ~4 ~-106 ~-81 ~4 ~-106 minecraft:netherrack
 fill ~-80 ~4 ~-106 ~-75 ~4 ~-106 minecraft:basalt[axis=y]
@@ -239,15 +239,19 @@ fill ~-75 ~4 ~-102 ~-74 ~4 ~-102 minecraft:magma_block
 fill ~-82 ~4 ~-102 ~-76 ~4 ~-101 minecraft:basalt[axis=y]
 setblock ~-74 ~4 ~-101 minecraft:basalt[axis=y]
 fill ~-75 ~4 ~-101 ~-75 ~4 ~-100 minecraft:blackstone
-fill ~-82 ~4 ~-100 ~-78 ~4 ~-99 minecraft:basalt[axis=y]
+fill ~-82 ~4 ~-100 ~-78 ~4 ~-100 minecraft:basalt[axis=y]
 fill ~-77 ~4 ~-100 ~-77 ~4 ~-99 minecraft:blackstone
 fill ~-76 ~4 ~-100 ~-76 ~4 ~-99 minecraft:basalt[axis=y]
 fill ~-66 ~4 ~-99 ~-44 ~4 ~-99 minecraft:netherrack
+fill ~-82 ~4 ~-99 ~-80 ~4 ~-99 minecraft:basalt[axis=y]
+setblock ~-78 ~4 ~-99 minecraft:basalt[axis=y]
+setblock ~-79 ~4 ~-99 minecraft:coal_ore
 fill ~-74 ~4 ~-99 ~-74 ~4 ~-98 minecraft:basalt[axis=y]
 setblock ~-76 ~4 ~-98 minecraft:blackstone
-fill ~-82 ~4 ~-98 ~-80 ~4 ~-98 minecraft:basalt[axis=y]
+setblock ~-78 ~4 ~-98 minecraft:blackstone
+fill ~-82 ~4 ~-98 ~-81 ~5 ~-98 minecraft:basalt[axis=y]
 setblock ~-77 ~4 ~-98 minecraft:magma_block
-fill ~-79 ~4 ~-98 ~-78 ~4 ~-98 minecraft:blackstone
+fill ~-80 ~4 ~-98 ~-79 ~4 ~-98 minecraft:coal_ore
 fill ~-73 ~4 ~-98 ~-44 ~4 ~-98 minecraft:netherrack
 fill ~-75 ~4 ~-99 ~-75 ~4 ~-97 minecraft:magma_block
 fill ~-79 ~4 ~-97 ~-78 ~4 ~-97 minecraft:basalt[axis=y]
@@ -273,9 +277,7 @@ fill ~-82 ~4 ~-94 ~-82 ~4 ~-93 minecraft:basalt[axis=y]
 setblock ~-77 ~4 ~-93 minecraft:blackstone
 setblock ~-81 ~4 ~-93 minecraft:blackstone
 fill ~-80 ~4 ~-93 ~-78 ~4 ~-93 minecraft:basalt[axis=y]
-setblock ~-75 ~4 ~-92 minecraft:coal_ore
-fill ~-74 ~4 ~-92 ~-43 ~4 ~-92 minecraft:blackstone
-fill ~-82 ~4 ~-92 ~-76 ~4 ~-92 minecraft:blackstone
+fill ~-82 ~4 ~-92 ~-43 ~4 ~-92 minecraft:blackstone
 fill ~-82 ~4 ~-91 ~-43 ~4 ~-91 minecraft:polished_blackstone_bricks
 fill ~-82 ~4 ~-90 ~-43 ~4 ~-89 minecraft:polished_blackstone
 setblock ~-43 ~4 ~-88 minecraft:polished_blackstone
@@ -294,13 +296,11 @@ fill ~-52 ~4 ~-88 ~-50 ~4 ~-88 minecraft:gilded_blackstone
 fill ~-79 ~4 ~-88 ~-77 ~4 ~-88 minecraft:polished_blackstone
 fill ~-82 ~4 ~-87 ~-43 ~4 ~-86 minecraft:polished_blackstone
 fill ~-82 ~4 ~-85 ~-43 ~4 ~-85 minecraft:polished_blackstone_bricks
-setblock ~-43 ~4 ~-84 minecraft:blackstone
-setblock ~-44 ~4 ~-84 minecraft:redstone_ore
 fill ~-51 ~4 ~-84 ~-51 ~4 ~-83 minecraft:polished_blackstone_bricks
 fill ~-45 ~4 ~-84 ~-45 ~4 ~-83 minecraft:polished_blackstone_bricks
-fill ~-82 ~4 ~-84 ~-52 ~4 ~-83 minecraft:blackstone
 fill ~-50 ~4 ~-84 ~-46 ~4 ~-83 minecraft:polished_blackstone
-fill ~-44 ~4 ~-83 ~-43 ~4 ~-83 minecraft:blackstone
+fill ~-82 ~4 ~-84 ~-52 ~4 ~-83 minecraft:blackstone
+fill ~-44 ~4 ~-84 ~-43 ~4 ~-83 minecraft:blackstone
 setblock ~-74 ~5 ~-122 minecraft:magma_block
 fill ~-77 ~5 ~-122 ~-75 ~5 ~-122 minecraft:basalt[axis=y]
 fill ~-77 ~5 ~-121 ~-74 ~5 ~-121 minecraft:basalt[axis=y]
@@ -376,26 +376,26 @@ setblock ~-77 ~5 ~-103 minecraft:basalt[axis=y]
 fill ~-82 ~5 ~-103 ~-79 ~5 ~-103 minecraft:basalt[axis=y]
 setblock ~-77 ~5 ~-102 minecraft:magma_block
 fill ~-82 ~5 ~-102 ~-78 ~5 ~-102 minecraft:basalt[axis=y]
-setblock ~-78 ~5 ~-101 minecraft:basalt[axis=y]
 fill ~-82 ~5 ~-101 ~-81 ~5 ~-101 minecraft:basalt[axis=y]
-fill ~-80 ~5 ~-101 ~-79 ~5 ~-101 minecraft:blackstone
-fill ~-82 ~5 ~-100 ~-79 ~5 ~-100 minecraft:basalt[axis=y]
-setblock ~-82 ~5 ~-99 minecraft:basalt[axis=y]
-setblock ~-54 ~5 ~-99 minecraft:blackstone
+setblock ~-80 ~5 ~-101 minecraft:blackstone
+setblock ~-78 ~5 ~-101 minecraft:basalt[axis=y]
+setblock ~-79 ~5 ~-101 minecraft:coal_ore
+fill ~-81 ~5 ~-100 ~-79 ~5 ~-100 minecraft:coal_ore
+fill ~-82 ~5 ~-100 ~-82 ~5 ~-99 minecraft:basalt[axis=y]
 setblock ~-55 ~5 ~-99 minecraft:barrel[facing=up,open=false]
+setblock ~-54 ~5 ~-99 minecraft:blackstone
 fill ~-81 ~5 ~-99 ~-80 ~5 ~-99 minecraft:magma_block
 fill ~-78 ~5 ~-100 ~-78 ~5 ~-98 minecraft:cracked_nether_bricks
 fill ~-63 ~5 ~-98 ~-61 ~5 ~-98 minecraft:blackstone
-fill ~-82 ~5 ~-98 ~-81 ~5 ~-98 minecraft:basalt[axis=y]
-fill ~-71 ~5 ~-97 ~-67 ~5 ~-97 minecraft:cracked_nether_bricks
 setblock ~-62 ~5 ~-97 minecraft:magma_block
 setblock ~-61 ~5 ~-97 minecraft:blackstone
 setblock ~-63 ~5 ~-97 minecraft:blackstone
+fill ~-71 ~5 ~-97 ~-67 ~5 ~-97 minecraft:cracked_nether_bricks
 fill ~-44 ~5 ~-98 ~-44 ~5 ~-96 minecraft:cracked_nether_bricks
-setblock ~-54 ~5 ~-96 minecraft:spruce_planks
 setblock ~-55 ~5 ~-96 minecraft:barrel[facing=up,open=false]
-fill ~-63 ~5 ~-96 ~-61 ~5 ~-96 minecraft:blackstone
 setblock ~-56 ~5 ~-96 minecraft:spruce_planks
+fill ~-63 ~5 ~-96 ~-61 ~5 ~-96 minecraft:blackstone
+setblock ~-54 ~5 ~-96 minecraft:spruce_planks
 fill ~-78 ~5 ~-95 ~-76 ~5 ~-95 minecraft:blackstone
 fill ~-49 ~5 ~-95 ~-47 ~5 ~-94 minecraft:iron_block
 setblock ~-76 ~5 ~-94 minecraft:blackstone

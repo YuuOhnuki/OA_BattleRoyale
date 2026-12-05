@@ -30,8 +30,8 @@ fill ~-124 ~-5 ~10 ~-123 ~-5 ~10 minecraft:stone
 fill ~-130 ~-5 ~10 ~-128 ~1 ~10 minecraft:andesite
 fill ~-127 ~-5 ~10 ~-126 ~1 ~11 minecraft:stone
 fill ~-125 ~-5 ~10 ~-125 ~1 ~11 minecraft:andesite
-setblock ~-124 ~-5 ~11 minecraft:redstone_ore
 fill ~-130 ~-5 ~11 ~-129 ~1 ~11 minecraft:stone
+setblock ~-124 ~-5 ~11 minecraft:stone
 fill ~-128 ~-5 ~11 ~-128 ~1 ~11 minecraft:andesite
 setblock ~-128 ~-5 ~12 minecraft:stone
 setblock ~-126 ~-5 ~12 minecraft:stone
@@ -113,84 +113,84 @@ fill ~-162 ~3 ~-1 ~-158 ~3 ~-1 minecraft:polished_deepslate
 fill ~-162 ~3 ~0 ~-157 ~3 ~3 minecraft:polished_deepslate
 fill ~-158 ~3 ~4 ~-157 ~3 ~4 minecraft:polished_deepslate
 setblock ~-162 ~4 ~-2 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-161 ~4 ~-1 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-160 ~4 ~-1 ~-159 ~4 ~-1 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-158 ~4 ~-1 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~-161 ~4 ~-1 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-157 ~4 ~0 minecraft:deepslate_tiles
 fill ~-156 ~4 ~0 ~-154 ~4 ~0 minecraft:polished_deepslate
 fill ~-156 ~4 ~1 ~-150 ~4 ~1 minecraft:polished_deepslate
 fill ~-156 ~4 ~2 ~-146 ~4 ~2 minecraft:polished_deepslate
 fill ~-157 ~4 ~1 ~-157 ~4 ~3 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
+setblock ~-162 ~4 ~3 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-156 ~4 ~3 ~-142 ~4 ~3 minecraft:polished_deepslate
 setblock ~-159 ~4 ~3 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 fill ~-161 ~4 ~3 ~-160 ~4 ~3 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-162 ~4 ~3 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~-157 ~4 ~4 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-158 ~4 ~4 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-156 ~4 ~4 ~-140 ~4 ~4 minecraft:polished_deepslate
+setblock ~-157 ~4 ~4 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-154 ~4 ~5 ~-140 ~4 ~5 minecraft:polished_deepslate
 fill ~-150 ~4 ~6 ~-140 ~4 ~6 minecraft:polished_deepslate
 fill ~-146 ~4 ~7 ~-140 ~4 ~7 minecraft:polished_deepslate
 fill ~-142 ~4 ~8 ~-140 ~4 ~8 minecraft:polished_deepslate
-setblock ~-156 ~5 ~0 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-154 ~5 ~0 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-155 ~5 ~0 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-156 ~5 ~0 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-157 ~5 ~0 minecraft:lantern[hanging=false]
-setblock ~-153 ~5 ~1 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-152 ~5 ~1 ~-151 ~5 ~1 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-150 ~5 ~1 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-153 ~5 ~1 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-125 ~5 ~2 ~-124 ~5 ~2 minecraft:grass_block
-fill ~-148 ~5 ~2 ~-147 ~5 ~2 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-149 ~5 ~2 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-129 ~5 ~2 minecraft:moss_block
+fill ~-148 ~5 ~2 ~-147 ~5 ~2 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-128 ~5 ~2 minecraft:grass_block
+setblock ~-149 ~5 ~2 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-146 ~5 ~2 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 fill ~-127 ~5 ~2 ~-126 ~5 ~2 minecraft:moss_block
 fill ~-144 ~5 ~3 ~-143 ~5 ~3 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-145 ~5 ~3 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-130 ~5 ~3 ~-126 ~5 ~3 minecraft:grass_block
 fill ~-125 ~5 ~3 ~-124 ~5 ~3 minecraft:moss_block
+setblock ~-145 ~5 ~3 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-123 ~5 ~3 minecraft:grass_block
 setblock ~-142 ~5 ~3 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-141 ~5 ~4 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-128 ~5 ~4 ~-124 ~5 ~4 minecraft:grass_block
 setblock ~-129 ~5 ~4 minecraft:moss_block
 setblock ~-155 ~5 ~4 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-156 ~5 ~4 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~-139 ~5 ~4 ~-138 ~5 ~4 minecraft:polished_deepslate
 setblock ~-123 ~5 ~4 minecraft:moss_block
-setblock ~-140 ~5 ~4 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-141 ~5 ~4 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-139 ~5 ~4 ~-138 ~5 ~4 minecraft:polished_deepslate
 setblock ~-130 ~5 ~4 minecraft:grass_block
+setblock ~-140 ~5 ~4 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-131 ~5 ~5 ~-129 ~5 ~5 minecraft:grass_block
 fill ~-127 ~5 ~5 ~-125 ~5 ~5 minecraft:grass_block
-setblock ~-151 ~5 ~5 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-124 ~5 ~5 minecraft:moss_block
 setblock ~-123 ~5 ~5 minecraft:grass_block
-fill ~-153 ~5 ~5 ~-152 ~5 ~5 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-151 ~5 ~5 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-128 ~5 ~5 minecraft:moss_block
 fill ~-139 ~5 ~5 ~-134 ~5 ~5 minecraft:polished_deepslate
+fill ~-153 ~5 ~5 ~-152 ~5 ~5 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-154 ~5 ~5 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~-124 ~5 ~5 minecraft:moss_block
-setblock ~-147 ~5 ~6 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-fill ~-139 ~5 ~6 ~-133 ~5 ~6 minecraft:polished_deepslate
-fill ~-131 ~5 ~6 ~-130 ~5 ~6 minecraft:moss_block
-fill ~-149 ~5 ~6 ~-148 ~5 ~6 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-fill ~-129 ~5 ~6 ~-123 ~5 ~6 minecraft:grass_block
 setblock ~-150 ~5 ~6 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-139 ~5 ~6 ~-133 ~5 ~6 minecraft:polished_deepslate
+setblock ~-147 ~5 ~6 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+fill ~-131 ~5 ~6 ~-130 ~5 ~6 minecraft:moss_block
+fill ~-129 ~5 ~6 ~-123 ~5 ~6 minecraft:grass_block
+fill ~-149 ~5 ~6 ~-148 ~5 ~6 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-140 ~5 ~5 ~-140 ~5 ~7 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 fill ~-128 ~5 ~7 ~-126 ~5 ~7 minecraft:grass_block
+setblock ~-129 ~5 ~7 minecraft:moss_block
 setblock ~-143 ~5 ~7 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-146 ~5 ~7 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~-129 ~5 ~7 minecraft:moss_block
-fill ~-145 ~5 ~7 ~-144 ~5 ~7 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-124 ~5 ~7 ~-123 ~5 ~7 minecraft:grass_block
+fill ~-145 ~5 ~7 ~-144 ~5 ~7 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-125 ~5 ~7 minecraft:moss_block
 setblock ~-131 ~5 ~7 minecraft:moss_block
 setblock ~-130 ~5 ~7 minecraft:grass_block
 fill ~-139 ~5 ~7 ~-132 ~5 ~8 minecraft:polished_deepslate
 setblock ~-131 ~5 ~8 minecraft:grass_block
+setblock ~-130 ~5 ~8 minecraft:moss_block
 setblock ~-142 ~5 ~8 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-141 ~5 ~8 ~-140 ~5 ~8 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-130 ~5 ~8 minecraft:moss_block
 setblock ~-128 ~5 ~8 minecraft:moss_block
 setblock ~-129 ~5 ~8 minecraft:grass_block
 fill ~-127 ~5 ~8 ~-123 ~5 ~8 minecraft:grass_block
@@ -220,9 +220,11 @@ setblock ~-124 ~5 ~15 minecraft:moss_block
 setblock ~-126 ~5 ~15 minecraft:moss_block
 setblock ~-138 ~6 ~4 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-139 ~6 ~4 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-136 ~6 ~5 ~-135 ~6 ~5 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-124 ~6 ~5 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~-134 ~6 ~5 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-137 ~6 ~5 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~-136 ~6 ~5 ~-135 ~6 ~5 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-123 ~6 ~5 minecraft:barrel[facing=up,open=false]
 setblock ~-133 ~6 ~6 minecraft:deepslate_tiles
 setblock ~-125 ~6 ~8 minecraft:andesite
 setblock ~-139 ~6 ~8 minecraft:deepslate_tiles

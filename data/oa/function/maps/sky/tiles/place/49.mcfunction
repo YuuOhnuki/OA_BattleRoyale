@@ -186,10 +186,10 @@ setblock ~169 ~6 ~-13 minecraft:grass_block
 setblock ~181 ~6 ~-12 minecraft:andesite
 fill ~184 ~6 ~-12 ~185 ~6 ~-12 minecraft:stone
 fill ~186 ~6 ~-12 ~187 ~6 ~-12 minecraft:grass_block
-setblock ~159 ~6 ~-12 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~158 ~6 ~-12 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~167 ~6 ~-12 minecraft:stone
+setblock ~159 ~6 ~-12 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~173 ~6 ~-12 minecraft:andesite
+setblock ~158 ~6 ~-12 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~175 ~6 ~-12 minecraft:grass_block
 fill ~179 ~6 ~-12 ~180 ~6 ~-12 minecraft:stone
 fill ~182 ~6 ~-12 ~183 ~6 ~-12 minecraft:grass_block
@@ -215,14 +215,13 @@ fill ~180 ~6 ~-11 ~180 ~6 ~-10 minecraft:grass_block
 fill ~164 ~6 ~-11 ~165 ~6 ~-10 minecraft:andesite
 setblock ~183 ~6 ~-10 minecraft:grass_block
 fill ~166 ~6 ~-10 ~169 ~6 ~-10 minecraft:stone
-setblock ~184 ~6 ~-10 minecraft:stone
 setblock ~186 ~6 ~-10 minecraft:andesite
 fill ~181 ~6 ~-10 ~182 ~6 ~-10 minecraft:stone
 setblock ~173 ~6 ~-10 minecraft:grass_block
-setblock ~185 ~6 ~-10 minecraft:redstone_ore
 fill ~170 ~6 ~-10 ~171 ~6 ~-10 minecraft:grass_block
 fill ~175 ~6 ~-10 ~177 ~6 ~-10 minecraft:stone
 setblock ~174 ~6 ~-10 minecraft:andesite
+fill ~184 ~6 ~-10 ~185 ~6 ~-10 minecraft:stone
 fill ~160 ~6 ~-10 ~162 ~6 ~-10 minecraft:polished_basalt
 fill ~187 ~6 ~-10 ~188 ~6 ~-10 minecraft:stone
 fill ~163 ~6 ~-10 ~163 ~6 ~-9 minecraft:stone
@@ -349,36 +348,40 @@ setblock ~187 ~6 ~-3 minecraft:grass_block
 setblock ~162 ~7 ~-10 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~161 ~7 ~-10 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~160 ~7 ~-10 minecraft:lantern[hanging=false]
-setblock ~172 ~7 ~-9 minecraft:barrel[facing=up,open=false]
-setblock ~171 ~7 ~-9 minecraft:spruce_planks
+setblock ~167 ~7 ~-9 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~173 ~7 ~-9 minecraft:spruce_planks
+setblock ~172 ~7 ~-9 minecraft:barrel[facing=up,open=false]
+setblock ~178 ~7 ~-9 minecraft:barrel[facing=up,open=false]
+setblock ~171 ~7 ~-9 minecraft:spruce_planks
+setblock ~167 ~7 ~-8 minecraft:barrel[facing=up,open=false]
+setblock ~178 ~7 ~-8 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~158 ~7 ~-8 minecraft:lantern[hanging=false]
-setblock ~176 ~7 ~-7 minecraft:short_grass
 setblock ~187 ~7 ~-7 minecraft:coal_ore
-setblock ~188 ~7 ~-6 minecraft:cobblestone
+setblock ~176 ~7 ~-7 minecraft:short_grass
 fill ~186 ~7 ~-6 ~187 ~7 ~-6 minecraft:mossy_cobblestone
 fill ~165 ~7 ~-6 ~166 ~7 ~-6 minecraft:cobblestone
+setblock ~188 ~7 ~-6 minecraft:cobblestone
+setblock ~188 ~7 ~-5 minecraft:coal_ore
 setblock ~168 ~7 ~-5 minecraft:andesite
+setblock ~167 ~7 ~-5 minecraft:cobblestone
 setblock ~187 ~7 ~-5 minecraft:andesite
 setblock ~162 ~7 ~-5 minecraft:polished_basalt
 setblock ~186 ~7 ~-5 minecraft:mossy_cobblestone
 fill ~164 ~7 ~-5 ~166 ~7 ~-5 minecraft:stone
-setblock ~188 ~7 ~-5 minecraft:coal_ore
-setblock ~167 ~7 ~-5 minecraft:cobblestone
-fill ~164 ~7 ~-4 ~165 ~7 ~-4 minecraft:mossy_cobblestone
-setblock ~166 ~7 ~-4 minecraft:cobblestone
-setblock ~168 ~7 ~-4 minecraft:stone
 setblock ~167 ~7 ~-4 minecraft:andesite
-fill ~165 ~7 ~-3 ~166 ~7 ~-3 minecraft:mossy_cobblestone
-setblock ~167 ~7 ~-3 minecraft:cobblestone
-setblock ~164 ~7 ~-3 minecraft:stone
+setblock ~166 ~7 ~-4 minecraft:cobblestone
+fill ~164 ~7 ~-4 ~165 ~7 ~-4 minecraft:mossy_cobblestone
+setblock ~168 ~7 ~-4 minecraft:stone
 setblock ~168 ~7 ~-3 minecraft:mossy_cobblestone
+setblock ~164 ~7 ~-3 minecraft:stone
+setblock ~167 ~7 ~-3 minecraft:cobblestone
+fill ~165 ~7 ~-3 ~166 ~7 ~-3 minecraft:mossy_cobblestone
 fill ~171 ~8 ~-9 ~172 ~8 ~-9 minecraft:barrel[facing=up,open=false]
 setblock ~165 ~8 ~-5 minecraft:andesite
-fill ~166 ~8 ~-5 ~167 ~8 ~-5 minecraft:cobblestone
 setblock ~162 ~8 ~-5 minecraft:lantern[hanging=false]
+fill ~166 ~8 ~-5 ~167 ~8 ~-5 minecraft:cobblestone
 setblock ~167 ~8 ~-4 minecraft:cobblestone
 setblock ~165 ~8 ~-4 minecraft:cobblestone
 setblock ~166 ~8 ~-4 minecraft:andesite
-setblock ~166 ~8 ~-3 minecraft:cobblestone
 setblock ~165 ~8 ~-3 minecraft:andesite
+setblock ~166 ~8 ~-3 minecraft:cobblestone

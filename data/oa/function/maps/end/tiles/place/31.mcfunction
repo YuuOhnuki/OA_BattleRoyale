@@ -331,12 +331,12 @@ fill ~-128 ~-3 ~-50 ~-127 ~-2 ~-50 minecraft:end_stone
 fill ~-126 ~-3 ~-49 ~-125 ~-3 ~-49 minecraft:obsidian
 fill ~-124 ~-3 ~-49 ~-123 ~-3 ~-48 minecraft:end_stone
 fill ~-124 ~-3 ~-47 ~-123 ~-3 ~-47 minecraft:polished_blackstone_bricks
-fill ~-125 ~-3 ~-46 ~-125 ~-2 ~-46 minecraft:polished_basalt
 setblock ~-124 ~-3 ~-46 minecraft:polished_blackstone_bricks
-fill ~-126 ~-3 ~-45 ~-126 ~-3 ~-44 minecraft:polished_basalt
+fill ~-125 ~-3 ~-46 ~-125 ~-2 ~-46 minecraft:polished_basalt
 fill ~-125 ~-3 ~-45 ~-123 ~-3 ~-44 minecraft:polished_blackstone_bricks
-fill ~-126 ~-3 ~-43 ~-123 ~-3 ~-43 minecraft:polished_blackstone_bricks
+fill ~-126 ~-3 ~-45 ~-126 ~-3 ~-44 minecraft:polished_basalt
 setblock ~-127 ~-3 ~-43 minecraft:polished_basalt
+fill ~-126 ~-3 ~-43 ~-123 ~-3 ~-43 minecraft:polished_blackstone_bricks
 fill ~-162 ~-2 ~-80 ~-131 ~-2 ~-69 minecraft:end_stone
 fill ~-134 ~-2 ~-68 ~-131 ~-2 ~-68 minecraft:end_stone
 fill ~-136 ~-2 ~-68 ~-135 ~-2 ~-68 minecraft:end_stone_bricks
@@ -395,9 +395,9 @@ setblock ~-127 ~-2 ~-51 minecraft:obsidian
 fill ~-130 ~-2 ~-51 ~-128 ~-2 ~-51 minecraft:end_stone
 setblock ~-126 ~-2 ~-45 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-126 ~-2 ~-44 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~-127 ~-2 ~-43 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~-141 ~-2 ~-43 ~-140 ~-2 ~-43 minecraft:obsidian
 fill ~-139 ~-2 ~-43 ~-137 ~-2 ~-43 minecraft:end_stone
-setblock ~-127 ~-2 ~-43 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~-162 ~-2 ~-43 ~-142 ~-2 ~-43 minecraft:end_stone
 fill ~-162 ~-1 ~-80 ~-131 ~-1 ~-72 minecraft:end_stone
 fill ~-140 ~-1 ~-71 ~-136 ~-1 ~-71 minecraft:end_stone
@@ -496,18 +496,20 @@ fill ~-130 ~8 ~-80 ~-123 ~8 ~-68 minecraft:purpur_block
 fill ~-132 ~0 ~-72 ~-131 ~0 ~-68 minecraft:end_stone_bricks
 fill ~-147 ~0 ~-68 ~-146 ~0 ~-68 minecraft:end_stone_bricks
 fill ~-162 ~0 ~-68 ~-148 ~0 ~-68 minecraft:end_stone
+setblock ~-144 ~0 ~-67 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-133 ~0 ~-70 ~-133 ~0 ~-66 minecraft:end_stone
 fill ~-162 ~0 ~-67 ~-152 ~0 ~-66 minecraft:end_stone
 fill ~-132 ~0 ~-67 ~-123 ~0 ~-66 minecraft:end_stone_bricks
 fill ~-151 ~0 ~-67 ~-151 ~0 ~-66 minecraft:end_stone_bricks
 fill ~-150 ~0 ~-67 ~-146 ~0 ~-66 minecraft:end_stone
+setblock ~-144 ~0 ~-66 minecraft:barrel[facing=up,open=false]
 fill ~-133 ~0 ~-65 ~-127 ~0 ~-65 minecraft:end_stone
 fill ~-140 ~0 ~-67 ~-140 ~0 ~-64 minecraft:purpur_block
 fill ~-162 ~0 ~-65 ~-146 ~0 ~-64 minecraft:end_stone
 setblock ~-150 ~0 ~-63 minecraft:end_stone_bricks
-fill ~-131 ~0 ~-63 ~-130 ~0 ~-63 minecraft:barrel[facing=up,open=false]
 fill ~-162 ~0 ~-63 ~-151 ~0 ~-63 minecraft:end_stone
 fill ~-149 ~0 ~-63 ~-146 ~0 ~-63 minecraft:end_stone
+fill ~-131 ~0 ~-63 ~-130 ~0 ~-63 minecraft:barrel[facing=up,open=false]
 fill ~-150 ~0 ~-62 ~-149 ~0 ~-62 minecraft:end_stone
 setblock ~-151 ~0 ~-62 minecraft:obsidian
 fill ~-147 ~0 ~-62 ~-146 ~0 ~-62 minecraft:end_stone
@@ -544,11 +546,10 @@ fill ~-129 ~1 ~-80 ~-123 ~1 ~-80 minecraft:white_concrete
 fill ~-129 ~5 ~-80 ~-123 ~5 ~-80 minecraft:white_concrete
 fill ~-130 ~1 ~-80 ~-130 ~3 ~-80 minecraft:purpur_pillar
 fill ~-130 ~5 ~-80 ~-130 ~7 ~-80 minecraft:purpur_pillar
-fill ~-128 ~1 ~-79 ~-127 ~1 ~-79 minecraft:barrel[facing=up]
-fill ~-130 ~1 ~-79 ~-130 ~2 ~-79 minecraft:white_concrete
 setblock ~-125 ~1 ~-79 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+fill ~-130 ~1 ~-79 ~-130 ~2 ~-79 minecraft:white_concrete
+fill ~-128 ~1 ~-79 ~-127 ~1 ~-79 minecraft:barrel[facing=up]
 fill ~-162 ~1 ~-81 ~-134 ~1 ~-78 minecraft:end_stone
-setblock ~-130 ~1 ~-78 minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~-162 ~1 ~-77 ~-135 ~1 ~-77 minecraft:end_stone
 setblock ~-156 ~1 ~-76 minecraft:end_stone_bricks
 fill ~-155 ~1 ~-76 ~-151 ~1 ~-76 minecraft:end_stone
@@ -651,22 +652,22 @@ setblock ~-143 ~2 ~-81 minecraft:end_stone_bricks
 setblock ~-149 ~2 ~-81 minecraft:end_stone_bricks
 fill ~-162 ~2 ~-81 ~-157 ~2 ~-81 minecraft:end_stone
 fill ~-149 ~2 ~-80 ~-142 ~2 ~-80 minecraft:end_stone
-fill ~-125 ~2 ~-80 ~-124 ~3 ~-80 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-125 ~6 ~-80 ~-124 ~7 ~-80 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-140 ~2 ~-80 minecraft:end_stone
 fill ~-162 ~2 ~-80 ~-151 ~2 ~-80 minecraft:end_stone
 fill ~-129 ~2 ~-80 ~-126 ~3 ~-80 minecraft:white_concrete
 fill ~-129 ~6 ~-80 ~-126 ~7 ~-80 minecraft:white_concrete
 setblock ~-141 ~2 ~-80 minecraft:end_stone_bricks
+fill ~-125 ~2 ~-80 ~-124 ~3 ~-80 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-125 ~6 ~-80 ~-124 ~7 ~-80 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-150 ~2 ~-80 minecraft:end_stone_bricks
 fill ~-123 ~2 ~-80 ~-123 ~3 ~-80 minecraft:white_concrete
 fill ~-123 ~6 ~-80 ~-123 ~7 ~-80 minecraft:white_concrete
 setblock ~-139 ~2 ~-80 minecraft:end_stone_bricks
 fill ~-138 ~2 ~-80 ~-135 ~2 ~-80 minecraft:end_stone
 fill ~-162 ~2 ~-79 ~-144 ~2 ~-79 minecraft:end_stone
+setblock ~-125 ~2 ~-79 minecraft:spruce_pressure_plate
 fill ~-142 ~2 ~-79 ~-135 ~2 ~-79 minecraft:end_stone
 setblock ~-143 ~2 ~-79 minecraft:end_stone_bricks
-setblock ~-125 ~2 ~-79 minecraft:spruce_pressure_plate
 setblock ~-157 ~2 ~-78 minecraft:end_stone_bricks
 fill ~-136 ~2 ~-78 ~-135 ~2 ~-78 minecraft:end_stone
 fill ~-156 ~2 ~-78 ~-140 ~2 ~-78 minecraft:end_stone
@@ -674,7 +675,6 @@ setblock ~-138 ~2 ~-78 minecraft:end_stone
 setblock ~-162 ~2 ~-78 minecraft:end_stone_bricks
 setblock ~-137 ~2 ~-78 minecraft:end_stone_bricks
 setblock ~-139 ~2 ~-78 minecraft:end_stone_bricks
-setblock ~-130 ~2 ~-78 minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~-161 ~2 ~-78 ~-158 ~2 ~-78 minecraft:end_stone
 fill ~-162 ~2 ~-77 ~-144 ~2 ~-77 minecraft:end_stone
 setblock ~-130 ~2 ~-77 minecraft:white_concrete
@@ -682,11 +682,11 @@ fill ~-143 ~2 ~-77 ~-142 ~2 ~-77 minecraft:obsidian
 fill ~-140 ~2 ~-77 ~-138 ~2 ~-77 minecraft:end_stone
 fill ~-141 ~2 ~-77 ~-141 ~2 ~-76 minecraft:end_stone_bricks
 fill ~-162 ~2 ~-76 ~-160 ~2 ~-76 minecraft:end_stone
-fill ~-130 ~2 ~-76 ~-130 ~3 ~-76 minecraft:magenta_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-140 ~2 ~-76 minecraft:end_stone
 fill ~-158 ~2 ~-76 ~-157 ~2 ~-76 minecraft:end_stone
 setblock ~-143 ~2 ~-76 minecraft:obsidian
 setblock ~-142 ~2 ~-76 minecraft:end_stone
+fill ~-130 ~2 ~-76 ~-130 ~3 ~-76 minecraft:magenta_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-159 ~2 ~-76 minecraft:end_stone_bricks
 fill ~-143 ~2 ~-75 ~-140 ~3 ~-75 minecraft:end_stone_bricks
 fill ~-144 ~2 ~-76 ~-144 ~2 ~-74 minecraft:end_stone
@@ -699,10 +699,10 @@ fill ~-129 ~2 ~-73 ~-129 ~2 ~-72 minecraft:purpur_block
 setblock ~-129 ~2 ~-71 minecraft:purpur_stairs[facing=north,half=bottom,shape=straight]
 fill ~-130 ~2 ~-75 ~-130 ~3 ~-69 minecraft:white_concrete
 fill ~-130 ~6 ~-75 ~-130 ~7 ~-69 minecraft:white_concrete
-fill ~-123 ~2 ~-68 ~-123 ~3 ~-68 minecraft:white_concrete
-fill ~-123 ~6 ~-68 ~-123 ~7 ~-68 minecraft:white_concrete
 fill ~-125 ~2 ~-68 ~-124 ~3 ~-68 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-125 ~6 ~-68 ~-124 ~7 ~-68 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-123 ~2 ~-68 ~-123 ~3 ~-68 minecraft:white_concrete
+fill ~-123 ~6 ~-68 ~-123 ~7 ~-68 minecraft:white_concrete
 fill ~-129 ~2 ~-68 ~-126 ~3 ~-68 minecraft:white_concrete
 fill ~-129 ~6 ~-68 ~-126 ~7 ~-68 minecraft:white_concrete
 setblock ~-162 ~2 ~-66 minecraft:end_stone
@@ -727,24 +727,24 @@ setblock ~-125 ~7 ~-78 minecraft:end_rod
 fill ~-130 ~3 ~-79 ~-130 ~3 ~-77 minecraft:white_concrete
 setblock ~-141 ~3 ~-76 minecraft:end_stone
 fill ~-143 ~3 ~-76 ~-142 ~3 ~-76 minecraft:obsidian
-setblock ~-141 ~3 ~-74 minecraft:end_stone
 setblock ~-125 ~3 ~-74 minecraft:end_rod
 setblock ~-125 ~7 ~-74 minecraft:end_rod
+setblock ~-141 ~3 ~-74 minecraft:end_stone
 fill ~-142 ~3 ~-73 ~-141 ~3 ~-73 minecraft:end_stone_bricks
 setblock ~-129 ~3 ~-73 minecraft:purpur_block
 setblock ~-129 ~3 ~-72 minecraft:purpur_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-125 ~3 ~-70 minecraft:end_rod
 setblock ~-125 ~7 ~-70 minecraft:end_rod
 fill ~-162 ~3 ~-62 ~-162 ~7 ~-61 minecraft:obsidian
-fill ~-151 ~4 ~-82 ~-150 ~5 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-151 ~8 ~-82 ~-150 ~9 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-151 ~12 ~-82 ~-150 ~13 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-149 ~4 ~-82 ~-146 ~5 ~-82 minecraft:end_stone_bricks
 fill ~-149 ~8 ~-82 ~-146 ~9 ~-82 minecraft:end_stone_bricks
 fill ~-149 ~12 ~-82 ~-146 ~13 ~-82 minecraft:end_stone_bricks
 fill ~-152 ~4 ~-82 ~-152 ~5 ~-82 minecraft:end_stone_bricks
 fill ~-152 ~8 ~-82 ~-152 ~9 ~-82 minecraft:end_stone_bricks
 fill ~-152 ~12 ~-82 ~-152 ~13 ~-82 minecraft:end_stone_bricks
+fill ~-151 ~4 ~-82 ~-150 ~5 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-151 ~8 ~-82 ~-150 ~9 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-151 ~12 ~-82 ~-150 ~13 ~-82 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-161 ~4 ~-81 ~-161 ~4 ~-78 minecraft:purpur_slab
 fill ~-130 ~4 ~-80 ~-123 ~4 ~-74 minecraft:purpur_block
 setblock ~-129 ~4 ~-73 minecraft:purpur_stairs[facing=north,half=bottom,shape=straight]

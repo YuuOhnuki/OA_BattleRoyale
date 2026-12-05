@@ -283,8 +283,8 @@ fill ~150 ~-2 ~-125 ~153 ~-2 ~-125 minecraft:stone
 setblock ~152 ~-2 ~-124 minecraft:stone
 fill ~151 ~-2 ~-124 ~151 ~6 ~-123 minecraft:andesite
 fill ~131 ~-2 ~-123 ~150 ~6 ~-123 minecraft:stone
-fill ~118 ~-1 ~-146 ~118 ~6 ~-146 minecraft:andesite
 setblock ~119 ~-1 ~-146 minecraft:stone
+setblock ~118 ~-1 ~-146 minecraft:redstone_ore
 fill ~118 ~-1 ~-145 ~122 ~-1 ~-145 minecraft:stone
 fill ~125 ~-1 ~-144 ~125 ~6 ~-144 minecraft:andesite
 setblock ~127 ~-1 ~-144 minecraft:stone
@@ -315,12 +315,13 @@ fill ~154 ~-1 ~-126 ~154 ~6 ~-126 minecraft:andesite
 fill ~150 ~-1 ~-125 ~154 ~-1 ~-125 minecraft:stone
 fill ~152 ~-1 ~-124 ~154 ~-1 ~-124 minecraft:stone
 fill ~152 ~-1 ~-123 ~153 ~6 ~-123 minecraft:stone
-fill ~118 ~0 ~-148 ~118 ~1 ~-148 minecraft:stone
-fill ~118 ~0 ~-147 ~119 ~0 ~-147 minecraft:stone
+fill ~118 ~0 ~-148 ~118 ~0 ~-147 minecraft:redstone_ore
+setblock ~119 ~0 ~-147 minecraft:stone
 fill ~121 ~0 ~-146 ~121 ~6 ~-146 minecraft:andesite
 setblock ~124 ~0 ~-146 minecraft:stone
 setblock ~122 ~0 ~-146 minecraft:stone
 fill ~119 ~0 ~-146 ~120 ~6 ~-146 minecraft:stone
+fill ~118 ~0 ~-146 ~118 ~6 ~-146 minecraft:andesite
 fill ~118 ~0 ~-145 ~125 ~0 ~-145 minecraft:stone
 fill ~126 ~0 ~-144 ~127 ~0 ~-144 minecraft:stone
 fill ~121 ~0 ~-143 ~129 ~6 ~-143 minecraft:stone
@@ -329,7 +330,7 @@ setblock ~131 ~0 ~-142 minecraft:stone
 fill ~123 ~0 ~-141 ~133 ~6 ~-141 minecraft:stone
 fill ~134 ~0 ~-140 ~134 ~0 ~-139 minecraft:andesite
 fill ~135 ~0 ~-139 ~136 ~0 ~-139 minecraft:stone
-fill ~131 ~0 ~-138 ~139 ~0 ~-138 minecraft:stone
+fill ~131 ~0 ~-138 ~139 ~1 ~-138 minecraft:stone
 fill ~139 ~0 ~-137 ~143 ~0 ~-137 minecraft:stone
 fill ~139 ~0 ~-136 ~145 ~0 ~-136 minecraft:stone
 fill ~146 ~0 ~-135 ~146 ~6 ~-135 minecraft:andesite
@@ -346,6 +347,7 @@ fill ~155 ~0 ~-126 ~156 ~1 ~-126 minecraft:stone
 fill ~150 ~0 ~-125 ~156 ~1 ~-125 minecraft:stone
 fill ~152 ~0 ~-124 ~155 ~0 ~-124 minecraft:stone
 setblock ~154 ~0 ~-123 minecraft:andesite
+setblock ~118 ~1 ~-148 minecraft:stone
 fill ~118 ~1 ~-147 ~121 ~1 ~-147 minecraft:stone
 fill ~118 ~3 ~-147 ~121 ~6 ~-147 minecraft:stone
 fill ~122 ~1 ~-146 ~124 ~1 ~-146 minecraft:stone
@@ -357,7 +359,8 @@ fill ~135 ~1 ~-141 ~135 ~6 ~-141 minecraft:stone
 fill ~135 ~1 ~-140 ~136 ~1 ~-140 minecraft:stone
 fill ~134 ~1 ~-141 ~134 ~6 ~-139 minecraft:andesite
 fill ~135 ~1 ~-139 ~139 ~1 ~-139 minecraft:stone
-fill ~131 ~1 ~-138 ~143 ~1 ~-138 minecraft:stone
+fill ~140 ~1 ~-138 ~142 ~1 ~-138 minecraft:coal_ore
+setblock ~143 ~1 ~-138 minecraft:stone
 fill ~139 ~1 ~-137 ~145 ~1 ~-137 minecraft:stone
 fill ~139 ~1 ~-136 ~147 ~6 ~-136 minecraft:stone
 fill ~147 ~1 ~-135 ~148 ~6 ~-135 minecraft:stone
@@ -381,8 +384,9 @@ fill ~126 ~2 ~-144 ~130 ~6 ~-144 minecraft:stone
 fill ~131 ~2 ~-143 ~132 ~6 ~-143 minecraft:stone
 fill ~131 ~2 ~-142 ~134 ~6 ~-142 minecraft:stone
 fill ~136 ~2 ~-141 ~136 ~6 ~-141 minecraft:andesite
-fill ~135 ~2 ~-140 ~139 ~2 ~-140 minecraft:stone
-fill ~135 ~2 ~-139 ~143 ~6 ~-139 minecraft:stone
+fill ~135 ~2 ~-140 ~139 ~2 ~-139 minecraft:stone
+fill ~141 ~2 ~-139 ~143 ~2 ~-139 minecraft:stone
+setblock ~140 ~2 ~-139 minecraft:coal_ore
 fill ~131 ~2 ~-138 ~144 ~2 ~-138 minecraft:stone
 fill ~139 ~2 ~-137 ~146 ~6 ~-137 minecraft:stone
 setblock ~148 ~2 ~-136 minecraft:andesite
@@ -404,6 +408,7 @@ fill ~124 ~3 ~-147 ~124 ~6 ~-147 minecraft:stone
 fill ~137 ~3 ~-141 ~137 ~6 ~-141 minecraft:stone
 fill ~135 ~3 ~-140 ~141 ~6 ~-140 minecraft:stone
 fill ~144 ~3 ~-139 ~144 ~6 ~-139 minecraft:andesite
+fill ~135 ~3 ~-139 ~143 ~6 ~-139 minecraft:stone
 fill ~131 ~3 ~-138 ~146 ~6 ~-138 minecraft:stone
 fill ~147 ~3 ~-137 ~148 ~6 ~-137 minecraft:andesite
 fill ~150 ~3 ~-136 ~150 ~6 ~-136 minecraft:stone
@@ -428,17 +433,21 @@ fill ~118 ~7 ~-139 ~144 ~9 ~-139 minecraft:calcite
 fill ~132 ~7 ~-138 ~146 ~9 ~-138 minecraft:calcite
 fill ~132 ~7 ~-137 ~148 ~9 ~-137 minecraft:calcite
 fill ~132 ~7 ~-136 ~150 ~9 ~-136 minecraft:calcite
-fill ~132 ~7 ~-135 ~152 ~9 ~-135 minecraft:calcite
-fill ~132 ~7 ~-134 ~153 ~9 ~-134 minecraft:calcite
-fill ~132 ~7 ~-133 ~154 ~9 ~-133 minecraft:calcite
+fill ~132 ~7 ~-135 ~152 ~8 ~-135 minecraft:calcite
+fill ~132 ~7 ~-134 ~153 ~8 ~-134 minecraft:calcite
+fill ~132 ~7 ~-133 ~154 ~8 ~-133 minecraft:calcite
 fill ~132 ~7 ~-132 ~155 ~9 ~-132 minecraft:calcite
-fill ~118 ~7 ~-138 ~122 ~9 ~-130 minecraft:calcite
 fill ~123 ~7 ~-138 ~131 ~9 ~-130 minecraft:quartz_bricks
+fill ~118 ~7 ~-138 ~122 ~9 ~-130 minecraft:calcite
 fill ~132 ~7 ~-131 ~156 ~9 ~-130 minecraft:calcite
 fill ~118 ~7 ~-129 ~157 ~9 ~-125 minecraft:calcite
-fill ~118 ~7 ~-124 ~135 ~9 ~-123 minecraft:calcite
 fill ~136 ~7 ~-124 ~144 ~9 ~-123 minecraft:quartz_bricks
+fill ~118 ~7 ~-124 ~135 ~9 ~-123 minecraft:calcite
 fill ~145 ~7 ~-124 ~157 ~9 ~-123 minecraft:calcite
+fill ~132 ~9 ~-135 ~152 ~9 ~-134 minecraft:calcite
+setblock ~153 ~9 ~-134 minecraft:redstone_ore
+setblock ~154 ~9 ~-133 minecraft:redstone_ore
+fill ~132 ~9 ~-133 ~153 ~9 ~-133 minecraft:calcite
 setblock ~118 ~10 ~-150 minecraft:smooth_quartz
 setblock ~121 ~10 ~-149 minecraft:grass_block
 fill ~119 ~10 ~-149 ~120 ~10 ~-149 minecraft:calcite
@@ -551,12 +560,13 @@ setblock ~121 ~10 ~-137 minecraft:grass_block
 setblock ~147 ~10 ~-137 minecraft:calcite
 setblock ~148 ~10 ~-137 minecraft:smooth_quartz
 setblock ~143 ~10 ~-137 minecraft:grass_block
-setblock ~122 ~10 ~-137 minecraft:coal_ore
+setblock ~122 ~10 ~-137 minecraft:calcite
 setblock ~142 ~10 ~-137 minecraft:calcite
 setblock ~120 ~10 ~-137 minecraft:calcite
 fill ~145 ~10 ~-137 ~146 ~10 ~-137 minecraft:grass_block
 setblock ~141 ~10 ~-137 minecraft:smooth_quartz
 fill ~132 ~10 ~-138 ~132 ~10 ~-136 minecraft:grass_block
+setblock ~122 ~10 ~-136 minecraft:quartz_bricks
 setblock ~137 ~10 ~-136 minecraft:calcite
 fill ~142 ~10 ~-136 ~144 ~10 ~-136 minecraft:grass_block
 fill ~146 ~10 ~-136 ~147 ~10 ~-136 minecraft:grass_block
@@ -568,7 +578,6 @@ setblock ~150 ~10 ~-136 minecraft:smooth_quartz
 setblock ~133 ~10 ~-136 minecraft:smooth_quartz
 fill ~148 ~10 ~-136 ~149 ~10 ~-136 minecraft:calcite
 fill ~139 ~10 ~-136 ~141 ~10 ~-136 minecraft:calcite
-setblock ~122 ~10 ~-136 minecraft:quartz_bricks
 fill ~118 ~10 ~-136 ~118 ~10 ~-135 minecraft:grass_block
 setblock ~139 ~10 ~-135 minecraft:calcite
 setblock ~119 ~10 ~-135 minecraft:calcite
@@ -593,27 +602,27 @@ fill ~123 ~10 ~-138 ~131 ~10 ~-134 minecraft:smooth_quartz
 fill ~122 ~10 ~-135 ~122 ~10 ~-134 minecraft:grass_block
 setblock ~149 ~10 ~-134 minecraft:grass_block
 setblock ~153 ~10 ~-134 minecraft:grass_block
-setblock ~132 ~10 ~-134 minecraft:quartz_bricks
 setblock ~118 ~10 ~-134 minecraft:calcite
 setblock ~119 ~10 ~-134 minecraft:grass_block
 fill ~146 ~10 ~-134 ~148 ~10 ~-134 minecraft:calcite
+setblock ~152 ~10 ~-134 minecraft:redstone_ore
 fill ~139 ~10 ~-134 ~140 ~10 ~-134 minecraft:calcite
 setblock ~141 ~10 ~-134 minecraft:grass_block
 fill ~134 ~10 ~-134 ~135 ~10 ~-134 minecraft:grass_block
 fill ~136 ~10 ~-134 ~137 ~10 ~-134 minecraft:calcite
 setblock ~138 ~10 ~-134 minecraft:grass_block
-setblock ~152 ~10 ~-134 minecraft:calcite
 setblock ~150 ~10 ~-134 minecraft:smooth_quartz
 setblock ~151 ~10 ~-134 minecraft:grass_block
+setblock ~132 ~10 ~-134 minecraft:quartz_bricks
 fill ~120 ~10 ~-134 ~121 ~10 ~-134 minecraft:calcite
 fill ~142 ~10 ~-134 ~144 ~10 ~-133 minecraft:smooth_quartz
 fill ~145 ~10 ~-134 ~145 ~10 ~-133 minecraft:grass_block
 fill ~133 ~10 ~-134 ~133 ~10 ~-133 minecraft:calcite
+fill ~153 ~10 ~-133 ~154 ~10 ~-133 minecraft:redstone_ore
 fill ~137 ~10 ~-133 ~138 ~10 ~-133 minecraft:grass_block
 setblock ~136 ~10 ~-133 minecraft:calcite
 setblock ~150 ~10 ~-133 minecraft:calcite
 setblock ~141 ~10 ~-133 minecraft:calcite
-fill ~153 ~10 ~-133 ~154 ~10 ~-133 minecraft:calcite
 setblock ~135 ~10 ~-133 minecraft:grass_block
 fill ~151 ~10 ~-133 ~152 ~10 ~-133 minecraft:grass_block
 setblock ~146 ~10 ~-133 minecraft:calcite
@@ -789,12 +798,11 @@ setblock ~153 ~10 ~-124 minecraft:grass_block
 fill ~136 ~10 ~-124 ~144 ~10 ~-124 minecraft:smooth_quartz
 fill ~132 ~10 ~-124 ~133 ~10 ~-124 minecraft:smooth_quartz
 setblock ~126 ~10 ~-124 minecraft:smooth_quartz
-setblock ~120 ~10 ~-124 minecraft:calcite
 setblock ~130 ~10 ~-124 minecraft:smooth_quartz
+fill ~119 ~10 ~-124 ~120 ~10 ~-124 minecraft:calcite
 setblock ~155 ~10 ~-124 minecraft:calcite
 fill ~156 ~10 ~-124 ~157 ~10 ~-124 minecraft:grass_block
 fill ~146 ~10 ~-124 ~149 ~10 ~-124 minecraft:smooth_quartz
-setblock ~119 ~10 ~-124 minecraft:redstone_ore
 setblock ~154 ~10 ~-124 minecraft:smooth_quartz
 setblock ~129 ~10 ~-124 minecraft:grass_block
 fill ~151 ~10 ~-124 ~152 ~10 ~-124 minecraft:smooth_quartz
@@ -823,122 +831,118 @@ setblock ~148 ~10 ~-123 minecraft:grass_block
 fill ~153 ~10 ~-123 ~155 ~10 ~-123 minecraft:calcite
 setblock ~119 ~11 ~-146 minecraft:redstone_ore
 setblock ~118 ~11 ~-146 minecraft:stone
-setblock ~120 ~11 ~-145 minecraft:mossy_cobblestone
 fill ~118 ~11 ~-145 ~119 ~11 ~-145 minecraft:cobblestone
-setblock ~121 ~11 ~-144 minecraft:cobblestone
+setblock ~120 ~11 ~-145 minecraft:mossy_cobblestone
 fill ~119 ~11 ~-144 ~120 ~11 ~-144 minecraft:mossy_cobblestone
+setblock ~121 ~11 ~-144 minecraft:cobblestone
 fill ~118 ~11 ~-144 ~118 ~11 ~-143 minecraft:andesite
-setblock ~120 ~11 ~-143 minecraft:mossy_cobblestone
 setblock ~119 ~11 ~-143 minecraft:cobblestone
+setblock ~120 ~11 ~-143 minecraft:mossy_cobblestone
 fill ~118 ~11 ~-142 ~119 ~11 ~-142 minecraft:mossy_cobblestone
 setblock ~125 ~11 ~-142 minecraft:short_grass
+fill ~124 ~11 ~-138 ~130 ~11 ~-138 minecraft:quartz_bricks
+setblock ~139 ~11 ~-138 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~123 ~11 ~-138 ~123 ~14 ~-138 minecraft:quartz_pillar
 fill ~131 ~11 ~-138 ~131 ~14 ~-138 minecraft:quartz_pillar
-setblock ~137 ~11 ~-138 minecraft:chest[facing=north,type=single,waterlogged=false]
-fill ~124 ~11 ~-138 ~130 ~11 ~-138 minecraft:quartz_bricks
-setblock ~137 ~11 ~-137 minecraft:barrel[facing=up,open=false]
 fill ~123 ~11 ~-137 ~123 ~12 ~-137 minecraft:quartz_bricks
+setblock ~139 ~11 ~-137 minecraft:barrel[facing=up,open=false]
 setblock ~130 ~11 ~-136 minecraft:barrel[facing=up]
-setblock ~123 ~11 ~-136 minecraft:birch_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~131 ~11 ~-137 ~131 ~11 ~-135 minecraft:quartz_bricks
 fill ~142 ~11 ~-135 ~147 ~11 ~-135 minecraft:stone_bricks
 setblock ~118 ~11 ~-134 minecraft:spruce_planks
-setblock ~131 ~11 ~-134 minecraft:birch_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 fill ~126 ~11 ~-135 ~128 ~11 ~-133 minecraft:red_carpet
 setblock ~138 ~11 ~-133 minecraft:andesite
 fill ~139 ~11 ~-133 ~139 ~11 ~-132 minecraft:stone
 fill ~137 ~11 ~-133 ~137 ~11 ~-132 minecraft:stone
+setblock ~143 ~11 ~-132 minecraft:cobblestone
 setblock ~130 ~11 ~-132 minecraft:flower_pot
 setblock ~144 ~11 ~-132 minecraft:redstone_ore
 setblock ~145 ~11 ~-132 minecraft:cobblestone
 fill ~138 ~11 ~-132 ~138 ~12 ~-132 minecraft:cobblestone
-setblock ~143 ~11 ~-132 minecraft:cobblestone
 setblock ~140 ~11 ~-132 minecraft:mossy_cobblestone
 fill ~123 ~11 ~-135 ~123 ~11 ~-131 minecraft:quartz_bricks
 fill ~131 ~11 ~-133 ~131 ~11 ~-131 minecraft:quartz_bricks
-setblock ~148 ~11 ~-131 minecraft:chest[facing=north,type=single,waterlogged=false]
-setblock ~149 ~11 ~-131 minecraft:cornflower
-setblock ~125 ~11 ~-131 minecraft:composter
 setblock ~139 ~11 ~-131 minecraft:cobblestone
-setblock ~143 ~11 ~-131 minecraft:andesite
-setblock ~144 ~11 ~-131 minecraft:cobblestone
+setblock ~148 ~11 ~-131 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~125 ~11 ~-131 minecraft:composter
 setblock ~138 ~11 ~-131 minecraft:mossy_cobblestone
+setblock ~143 ~11 ~-131 minecraft:andesite
+setblock ~149 ~11 ~-131 minecraft:cornflower
+setblock ~144 ~11 ~-131 minecraft:cobblestone
+setblock ~128 ~11 ~-131 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~129 ~11 ~-131 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~137 ~11 ~-131 minecraft:andesite
-setblock ~128 ~11 ~-131 minecraft:chest[facing=north,type=single,waterlogged=false]
-setblock ~148 ~11 ~-130 minecraft:barrel[facing=up,open=false]
 fill ~131 ~11 ~-130 ~131 ~14 ~-130 minecraft:quartz_pillar
-setblock ~144 ~11 ~-130 minecraft:redstone_ore
+setblock ~143 ~11 ~-130 minecraft:mossy_cobblestone
+setblock ~148 ~11 ~-130 minecraft:barrel[facing=up,open=false]
 fill ~124 ~11 ~-130 ~130 ~11 ~-130 minecraft:quartz_bricks
+setblock ~144 ~11 ~-130 minecraft:redstone_ore
 fill ~123 ~11 ~-130 ~123 ~14 ~-130 minecraft:quartz_pillar
 setblock ~118 ~11 ~-130 minecraft:stone
-setblock ~143 ~11 ~-130 minecraft:mossy_cobblestone
 setblock ~118 ~11 ~-129 minecraft:andesite
 setblock ~153 ~11 ~-129 minecraft:stone
+setblock ~118 ~11 ~-128 minecraft:cobblestone
 setblock ~154 ~11 ~-128 minecraft:mossy_cobblestone
 fill ~152 ~11 ~-128 ~153 ~11 ~-128 minecraft:stone
-setblock ~118 ~11 ~-128 minecraft:cobblestone
-setblock ~154 ~11 ~-127 minecraft:cobblestone
 setblock ~153 ~11 ~-127 minecraft:stone
-setblock ~124 ~11 ~-126 minecraft:cobblestone
+setblock ~154 ~11 ~-127 minecraft:cobblestone
 setblock ~125 ~11 ~-126 minecraft:mossy_cobblestone
+setblock ~124 ~11 ~-126 minecraft:cobblestone
 fill ~126 ~11 ~-126 ~126 ~12 ~-126 minecraft:andesite
 setblock ~126 ~11 ~-125 minecraft:mossy_cobblestone
-setblock ~125 ~11 ~-125 minecraft:stone
 setblock ~124 ~11 ~-125 minecraft:mossy_cobblestone
+setblock ~125 ~11 ~-125 minecraft:stone
+fill ~136 ~11 ~-124 ~136 ~14 ~-124 minecraft:quartz_pillar
 fill ~124 ~11 ~-124 ~126 ~11 ~-124 minecraft:cobblestone
 fill ~144 ~11 ~-124 ~144 ~14 ~-124 minecraft:quartz_pillar
 fill ~137 ~11 ~-124 ~143 ~11 ~-124 minecraft:quartz_bricks
-fill ~136 ~11 ~-124 ~136 ~14 ~-124 minecraft:quartz_pillar
 setblock ~151 ~11 ~-123 minecraft:mossy_cobblestone
-fill ~152 ~11 ~-123 ~153 ~11 ~-123 minecraft:cobblestone
-fill ~144 ~11 ~-123 ~144 ~14 ~-123 minecraft:quartz_bricks
 setblock ~140 ~11 ~-123 minecraft:crafting_table
+fill ~144 ~11 ~-123 ~144 ~14 ~-123 minecraft:quartz_bricks
 fill ~136 ~11 ~-123 ~136 ~14 ~-123 minecraft:quartz_bricks
+fill ~152 ~11 ~-123 ~153 ~11 ~-123 minecraft:cobblestone
 setblock ~120 ~12 ~-145 minecraft:cobblestone
 setblock ~119 ~12 ~-145 minecraft:andesite
 setblock ~118 ~12 ~-145 minecraft:mossy_cobblestone
-setblock ~119 ~12 ~-144 minecraft:mossy_cobblestone
 fill ~120 ~12 ~-144 ~121 ~12 ~-144 minecraft:cobblestone
 setblock ~118 ~12 ~-144 minecraft:andesite
-setblock ~118 ~12 ~-143 minecraft:redstone_ore
+setblock ~119 ~12 ~-144 minecraft:mossy_cobblestone
 fill ~119 ~12 ~-143 ~120 ~12 ~-143 minecraft:cobblestone
+setblock ~118 ~12 ~-143 minecraft:redstone_ore
 fill ~124 ~12 ~-138 ~124 ~14 ~-138 minecraft:quartz_bricks
-fill ~125 ~12 ~-138 ~126 ~14 ~-138 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~127 ~12 ~-138 ~127 ~14 ~-138 minecraft:quartz_bricks
-fill ~128 ~12 ~-138 ~129 ~14 ~-138 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~130 ~12 ~-138 ~130 ~14 ~-138 minecraft:quartz_bricks
+fill ~125 ~12 ~-138 ~126 ~14 ~-138 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~128 ~12 ~-138 ~129 ~14 ~-138 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~131 ~12 ~-137 ~131 ~14 ~-137 minecraft:quartz_bricks
-setblock ~123 ~12 ~-136 minecraft:birch_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~131 ~12 ~-136 ~131 ~14 ~-136 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~131 ~12 ~-135 ~131 ~13 ~-135 minecraft:quartz_bricks
 fill ~142 ~12 ~-135 ~147 ~12 ~-135 minecraft:stone_brick_slab
+fill ~131 ~12 ~-135 ~131 ~13 ~-135 minecraft:quartz_bricks
 fill ~123 ~12 ~-135 ~123 ~12 ~-134 minecraft:quartz_bricks
-setblock ~131 ~12 ~-134 minecraft:birch_door[facing=east,half=upper,hinge=left,open=false,powered=false]
-fill ~131 ~12 ~-133 ~131 ~13 ~-133 minecraft:quartz_bricks
 setblock ~137 ~12 ~-133 minecraft:mossy_cobblestone
+fill ~131 ~12 ~-133 ~131 ~13 ~-133 minecraft:quartz_bricks
 fill ~123 ~12 ~-133 ~123 ~14 ~-132 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~131 ~12 ~-132 ~131 ~14 ~-132 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~129 ~12 ~-131 minecraft:spruce_pressure_plate
-fill ~123 ~12 ~-131 ~123 ~14 ~-131 minecraft:quartz_bricks
 setblock ~138 ~12 ~-131 minecraft:andesite
 fill ~131 ~12 ~-131 ~131 ~14 ~-131 minecraft:quartz_bricks
+fill ~123 ~12 ~-131 ~123 ~14 ~-131 minecraft:quartz_bricks
 setblock ~144 ~12 ~-131 minecraft:stone
 fill ~124 ~12 ~-130 ~124 ~14 ~-130 minecraft:quartz_bricks
-fill ~125 ~12 ~-130 ~126 ~14 ~-130 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~127 ~12 ~-130 ~127 ~14 ~-130 minecraft:quartz_bricks
-fill ~128 ~12 ~-130 ~129 ~14 ~-130 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~130 ~12 ~-130 ~130 ~14 ~-130 minecraft:quartz_bricks
+fill ~125 ~12 ~-130 ~126 ~14 ~-130 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~128 ~12 ~-130 ~129 ~14 ~-130 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~118 ~12 ~-129 minecraft:cobblestone
-setblock ~126 ~12 ~-125 minecraft:cobblestone
 setblock ~125 ~12 ~-125 minecraft:andesite
+setblock ~126 ~12 ~-125 minecraft:cobblestone
 fill ~138 ~12 ~-124 ~139 ~14 ~-124 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~125 ~12 ~-124 minecraft:mossy_cobblestone
 setblock ~124 ~12 ~-124 minecraft:stone
+fill ~141 ~12 ~-124 ~142 ~14 ~-124 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~137 ~12 ~-124 ~137 ~14 ~-124 minecraft:quartz_bricks
 fill ~140 ~12 ~-124 ~140 ~14 ~-124 minecraft:quartz_bricks
-setblock ~125 ~12 ~-124 minecraft:mossy_cobblestone
 fill ~143 ~12 ~-124 ~143 ~14 ~-124 minecraft:quartz_bricks
-fill ~141 ~12 ~-124 ~142 ~14 ~-124 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~123 ~13 ~-137 ~123 ~14 ~-134 minecraft:quartz_bricks
 setblock ~131 ~13 ~-134 minecraft:chiseled_quartz_block
 setblock ~127 ~14 ~-136 minecraft:sea_lantern
@@ -946,71 +950,71 @@ fill ~131 ~14 ~-135 ~131 ~14 ~-133 minecraft:quartz_bricks
 setblock ~127 ~14 ~-132 minecraft:sea_lantern
 fill ~123 ~15 ~-138 ~131 ~15 ~-138 minecraft:chiseled_quartz_block
 fill ~124 ~15 ~-137 ~130 ~15 ~-131 minecraft:smooth_quartz
-fill ~123 ~15 ~-137 ~123 ~15 ~-131 minecraft:chiseled_quartz_block
 fill ~131 ~15 ~-137 ~131 ~15 ~-131 minecraft:chiseled_quartz_block
+fill ~123 ~15 ~-137 ~123 ~15 ~-131 minecraft:chiseled_quartz_block
 fill ~123 ~15 ~-130 ~131 ~15 ~-130 minecraft:chiseled_quartz_block
 fill ~136 ~15 ~-124 ~144 ~15 ~-124 minecraft:chiseled_quartz_block
 setblock ~136 ~15 ~-123 minecraft:chiseled_quartz_block
 setblock ~144 ~15 ~-123 minecraft:chiseled_quartz_block
 fill ~137 ~15 ~-123 ~143 ~15 ~-123 minecraft:smooth_quartz
+setblock ~132 ~16 ~-139 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~122 ~16 ~-139 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~123 ~16 ~-139 ~131 ~16 ~-139 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
-setblock ~132 ~16 ~-139 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
-fill ~132 ~16 ~-138 ~132 ~16 ~-130 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
-fill ~123 ~16 ~-138 ~131 ~16 ~-130 minecraft:smooth_quartz
 fill ~122 ~16 ~-138 ~122 ~16 ~-130 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
-setblock ~122 ~16 ~-129 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
+fill ~123 ~16 ~-138 ~131 ~16 ~-130 minecraft:smooth_quartz
+fill ~132 ~16 ~-138 ~132 ~16 ~-130 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~123 ~16 ~-129 ~131 ~16 ~-129 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~122 ~16 ~-129 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~132 ~16 ~-129 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right]
+setblock ~145 ~16 ~-125 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~136 ~16 ~-125 ~144 ~16 ~-125 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~135 ~16 ~-125 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
-setblock ~145 ~16 ~-125 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~136 ~16 ~-124 ~144 ~16 ~-123 minecraft:smooth_quartz
-fill ~145 ~16 ~-124 ~145 ~16 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~135 ~16 ~-124 ~135 ~16 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~145 ~16 ~-124 ~145 ~16 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~124 ~17 ~-138 ~130 ~17 ~-138 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
-setblock ~123 ~17 ~-138 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
 setblock ~131 ~17 ~-138 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
-fill ~124 ~17 ~-137 ~130 ~17 ~-131 minecraft:quartz_block
+setblock ~123 ~17 ~-138 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~131 ~17 ~-137 ~131 ~17 ~-131 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~123 ~17 ~-137 ~123 ~17 ~-131 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~124 ~17 ~-137 ~130 ~17 ~-131 minecraft:quartz_block
 fill ~124 ~17 ~-130 ~130 ~17 ~-130 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
 setblock ~131 ~17 ~-130 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right]
 setblock ~123 ~17 ~-130 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
-setblock ~144 ~17 ~-124 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~137 ~17 ~-124 ~143 ~17 ~-124 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~144 ~17 ~-124 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~136 ~17 ~-124 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
-fill ~137 ~17 ~-123 ~143 ~17 ~-123 minecraft:quartz_block
 setblock ~136 ~17 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 setblock ~144 ~17 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
-setblock ~130 ~18 ~-137 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
+fill ~137 ~17 ~-123 ~143 ~17 ~-123 minecraft:quartz_block
 fill ~125 ~18 ~-137 ~129 ~18 ~-137 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~124 ~18 ~-137 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
-fill ~124 ~18 ~-136 ~124 ~18 ~-132 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+setblock ~130 ~18 ~-137 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~125 ~18 ~-136 ~129 ~18 ~-132 minecraft:quartz_block
 fill ~130 ~18 ~-136 ~130 ~18 ~-132 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+fill ~124 ~18 ~-136 ~124 ~18 ~-132 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~125 ~18 ~-131 ~129 ~18 ~-131 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
 setblock ~124 ~18 ~-131 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~130 ~18 ~-131 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right]
-fill ~125 ~18 ~-131 ~129 ~18 ~-131 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
-setblock ~143 ~18 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~137 ~18 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~138 ~18 ~-123 ~142 ~18 ~-123 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
-setblock ~129 ~19 ~-136 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
+setblock ~143 ~18 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~126 ~19 ~-136 ~128 ~19 ~-136 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~125 ~19 ~-136 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
+setblock ~129 ~19 ~-136 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
+fill ~126 ~19 ~-135 ~128 ~19 ~-133 minecraft:quartz_block
 fill ~129 ~19 ~-135 ~129 ~19 ~-133 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~125 ~19 ~-135 ~125 ~19 ~-133 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
-fill ~126 ~19 ~-135 ~128 ~19 ~-133 minecraft:quartz_block
-setblock ~125 ~19 ~-132 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~129 ~19 ~-132 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right]
 fill ~126 ~19 ~-132 ~128 ~19 ~-132 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~125 ~19 ~-132 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
+setblock ~128 ~20 ~-135 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~127 ~20 ~-135 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~126 ~20 ~-135 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right]
-setblock ~128 ~20 ~-135 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left]
-setblock ~126 ~20 ~-134 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 setblock ~127 ~20 ~-134 minecraft:quartz_block
+setblock ~126 ~20 ~-134 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 setblock ~128 ~20 ~-134 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
-setblock ~127 ~20 ~-133 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
 setblock ~126 ~20 ~-133 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left]
+setblock ~127 ~20 ~-133 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
 setblock ~128 ~20 ~-133 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right]
 setblock ~127 ~21 ~-134 minecraft:quartz_slab

@@ -161,11 +161,15 @@ setblock ~153 ~2 ~-115 minecraft:end_stone_bricks
 fill ~119 ~2 ~-115 ~124 ~2 ~-115 minecraft:end_stone
 setblock ~125 ~2 ~-115 minecraft:end_stone_bricks
 setblock ~144 ~2 ~-115 minecraft:end_stone_bricks
-setblock ~128 ~2 ~-114 minecraft:end_stone_bricks
-fill ~129 ~2 ~-114 ~157 ~2 ~-114 minecraft:end_stone
+fill ~129 ~2 ~-114 ~148 ~2 ~-114 minecraft:end_stone
+setblock ~149 ~2 ~-114 minecraft:coal_ore
+fill ~150 ~2 ~-114 ~157 ~2 ~-114 minecraft:end_stone
 fill ~118 ~2 ~-114 ~127 ~2 ~-114 minecraft:end_stone
+setblock ~128 ~2 ~-114 minecraft:end_stone_bricks
+fill ~132 ~2 ~-113 ~145 ~2 ~-113 minecraft:end_stone
+fill ~151 ~2 ~-113 ~157 ~2 ~-113 minecraft:end_stone
+fill ~146 ~2 ~-113 ~150 ~2 ~-113 minecraft:coal_ore
 setblock ~131 ~2 ~-113 minecraft:end_stone_bricks
-fill ~132 ~2 ~-113 ~157 ~2 ~-113 minecraft:end_stone
 fill ~118 ~2 ~-113 ~130 ~2 ~-113 minecraft:end_stone
 fill ~137 ~2 ~-112 ~144 ~2 ~-112 minecraft:end_stone
 setblock ~136 ~2 ~-112 minecraft:end_stone_bricks
@@ -336,23 +340,25 @@ fill ~141 ~2 ~-92 ~157 ~2 ~-92 minecraft:end_stone
 setblock ~140 ~2 ~-92 minecraft:end_stone_bricks
 fill ~145 ~2 ~-91 ~146 ~2 ~-91 minecraft:end_stone_bricks
 fill ~148 ~2 ~-91 ~149 ~2 ~-91 minecraft:end_stone_bricks
-fill ~124 ~2 ~-91 ~125 ~5 ~-91 minecraft:amethyst_block
 setblock ~147 ~2 ~-91 minecraft:end_stone
+fill ~124 ~2 ~-91 ~125 ~5 ~-91 minecraft:amethyst_block
 fill ~150 ~2 ~-91 ~157 ~2 ~-91 minecraft:end_stone
 fill ~142 ~2 ~-91 ~144 ~2 ~-91 minecraft:end_stone
+setblock ~120 ~2 ~-90 minecraft:barrel[facing=up,open=false]
 fill ~124 ~2 ~-90 ~124 ~4 ~-90 minecraft:amethyst_block
 fill ~133 ~2 ~-90 ~134 ~2 ~-90 minecraft:amethyst_block
+setblock ~119 ~2 ~-90 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~144 ~2 ~-90 ~157 ~2 ~-90 minecraft:end_stone
 setblock ~148 ~2 ~-89 minecraft:end_stone_bricks
 fill ~156 ~2 ~-89 ~157 ~2 ~-89 minecraft:end_stone
 setblock ~151 ~2 ~-89 minecraft:end_stone_bricks
-setblock ~133 ~2 ~-89 minecraft:amethyst_block
 setblock ~147 ~2 ~-89 minecraft:end_stone
 setblock ~145 ~2 ~-89 minecraft:end_stone
 setblock ~146 ~2 ~-89 minecraft:end_stone_bricks
 fill ~149 ~2 ~-89 ~150 ~2 ~-89 minecraft:end_stone
 setblock ~155 ~2 ~-89 minecraft:end_stone_bricks
 fill ~152 ~2 ~-89 ~154 ~2 ~-89 minecraft:end_stone
+setblock ~133 ~2 ~-89 minecraft:amethyst_block
 fill ~146 ~2 ~-88 ~157 ~2 ~-88 minecraft:end_stone
 fill ~147 ~2 ~-87 ~149 ~2 ~-87 minecraft:end_stone
 setblock ~157 ~2 ~-87 minecraft:end_stone
@@ -365,53 +371,51 @@ fill ~127 ~2 ~-84 ~130 ~2 ~-84 minecraft:purpur_block
 fill ~152 ~2 ~-84 ~157 ~2 ~-84 minecraft:end_stone
 setblock ~156 ~2 ~-83 minecraft:end_stone_bricks
 setblock ~157 ~2 ~-83 minecraft:end_stone
-fill ~148 ~3 ~-122 ~149 ~3 ~-122 minecraft:amethyst_block
 fill ~143 ~3 ~-122 ~143 ~4 ~-122 minecraft:amethyst_block
+fill ~148 ~3 ~-122 ~149 ~3 ~-122 minecraft:amethyst_block
 fill ~120 ~3 ~-121 ~120 ~5 ~-121 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~148 ~3 ~-121 minecraft:amethyst_block
 fill ~140 ~3 ~-118 ~141 ~5 ~-118 minecraft:obsidian
 fill ~141 ~3 ~-117 ~141 ~6 ~-117 minecraft:obsidian
-fill ~136 ~3 ~-115 ~137 ~3 ~-115 minecraft:amethyst_block
+setblock ~151 ~3 ~-117 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~152 ~3 ~-117 minecraft:barrel[facing=up,open=false]
 setblock ~150 ~3 ~-115 minecraft:chorus_flower[age=5]
+fill ~136 ~3 ~-115 ~137 ~3 ~-115 minecraft:amethyst_block
 fill ~131 ~3 ~-115 ~132 ~3 ~-115 minecraft:amethyst_block
 setblock ~136 ~3 ~-114 minecraft:amethyst_block
 setblock ~131 ~3 ~-114 minecraft:amethyst_block
 fill ~143 ~3 ~-113 ~144 ~4 ~-113 minecraft:amethyst_block
 setblock ~143 ~3 ~-112 minecraft:amethyst_block
 fill ~125 ~3 ~-112 ~126 ~6 ~-112 minecraft:amethyst_block
-fill ~148 ~3 ~-111 ~149 ~3 ~-111 minecraft:amethyst_block
 fill ~125 ~3 ~-111 ~125 ~5 ~-111 minecraft:amethyst_block
+fill ~148 ~3 ~-111 ~149 ~3 ~-111 minecraft:amethyst_block
 setblock ~148 ~3 ~-110 minecraft:amethyst_block
 fill ~157 ~3 ~-109 ~157 ~3 ~-108 minecraft:amethyst_block
-setblock ~136 ~3 ~-108 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~124 ~3 ~-107 ~125 ~5 ~-107 minecraft:amethyst_block
-setblock ~136 ~3 ~-107 minecraft:barrel[facing=up,open=false]
 fill ~124 ~3 ~-106 ~124 ~4 ~-106 minecraft:amethyst_block
 fill ~146 ~3 ~-104 ~147 ~6 ~-104 minecraft:amethyst_block
 fill ~146 ~3 ~-103 ~146 ~5 ~-103 minecraft:amethyst_block
 fill ~132 ~3 ~-103 ~133 ~5 ~-103 minecraft:amethyst_block
-fill ~119 ~3 ~-102 ~120 ~3 ~-102 minecraft:amethyst_block
-setblock ~124 ~3 ~-102 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~125 ~3 ~-102 minecraft:barrel[facing=up,open=false]
-fill ~138 ~3 ~-102 ~139 ~3 ~-102 minecraft:amethyst_block
-fill ~153 ~3 ~-102 ~154 ~3 ~-102 minecraft:amethyst_block
 fill ~132 ~3 ~-102 ~132 ~4 ~-102 minecraft:amethyst_block
-setblock ~153 ~3 ~-101 minecraft:amethyst_block
+fill ~153 ~3 ~-102 ~154 ~3 ~-102 minecraft:amethyst_block
+fill ~138 ~3 ~-102 ~139 ~3 ~-102 minecraft:amethyst_block
+fill ~119 ~3 ~-102 ~120 ~3 ~-102 minecraft:amethyst_block
 setblock ~138 ~3 ~-101 minecraft:amethyst_block
 setblock ~119 ~3 ~-101 minecraft:amethyst_block
-setblock ~148 ~3 ~-100 minecraft:spruce_planks
+setblock ~153 ~3 ~-101 minecraft:amethyst_block
 setblock ~147 ~3 ~-100 minecraft:barrel[facing=up,open=false]
 setblock ~146 ~3 ~-100 minecraft:spruce_planks
+setblock ~148 ~3 ~-100 minecraft:spruce_planks
 fill ~127 ~3 ~-98 ~128 ~3 ~-98 minecraft:amethyst_block
-setblock ~127 ~3 ~-97 minecraft:amethyst_block
 fill ~134 ~3 ~-97 ~135 ~3 ~-97 minecraft:amethyst_block
 fill ~121 ~3 ~-97 ~122 ~3 ~-97 minecraft:amethyst_block
-setblock ~121 ~3 ~-96 minecraft:amethyst_block
+setblock ~127 ~3 ~-97 minecraft:amethyst_block
 setblock ~134 ~3 ~-96 minecraft:amethyst_block
+setblock ~121 ~3 ~-96 minecraft:amethyst_block
 fill ~141 ~3 ~-95 ~142 ~6 ~-95 minecraft:amethyst_block
 fill ~151 ~3 ~-95 ~152 ~3 ~-95 minecraft:amethyst_block
-setblock ~151 ~3 ~-94 minecraft:amethyst_block
 fill ~141 ~3 ~-94 ~141 ~5 ~-94 minecraft:amethyst_block
+setblock ~151 ~3 ~-94 minecraft:amethyst_block
 fill ~132 ~3 ~-91 ~133 ~5 ~-91 minecraft:amethyst_block
 fill ~132 ~3 ~-90 ~132 ~4 ~-90 minecraft:amethyst_block
 fill ~145 ~3 ~-90 ~146 ~3 ~-90 minecraft:amethyst_block
@@ -434,9 +438,9 @@ fill ~152 ~4 ~-102 ~153 ~5 ~-102 minecraft:amethyst_block
 setblock ~152 ~4 ~-101 minecraft:amethyst_block
 fill ~146 ~4 ~-100 ~147 ~4 ~-100 minecraft:barrel[facing=up,open=false]
 fill ~127 ~4 ~-99 ~128 ~5 ~-99 minecraft:amethyst_block
-setblock ~127 ~4 ~-98 minecraft:amethyst_block
 fill ~134 ~4 ~-98 ~135 ~6 ~-98 minecraft:amethyst_block
 fill ~120 ~4 ~-98 ~121 ~4 ~-98 minecraft:amethyst_block
+setblock ~127 ~4 ~-98 minecraft:amethyst_block
 setblock ~134 ~4 ~-97 minecraft:amethyst_block
 fill ~150 ~4 ~-95 ~151 ~4 ~-95 minecraft:amethyst_block
 fill ~145 ~4 ~-91 ~146 ~4 ~-91 minecraft:amethyst_block
@@ -463,9 +467,9 @@ fill ~125 ~6 ~-90 ~126 ~6 ~-90 minecraft:amethyst_block
 setblock ~147 ~7 ~-121 minecraft:purple_stained_glass
 setblock ~132 ~7 ~-116 minecraft:purple_stained_glass
 setblock ~135 ~7 ~-115 minecraft:amethyst_block
-setblock ~149 ~7 ~-112 minecraft:amethyst_block
 fill ~126 ~7 ~-112 ~127 ~7 ~-112 minecraft:amethyst_block
 setblock ~144 ~7 ~-112 minecraft:amethyst_cluster[facing=up,waterlogged=false]
+setblock ~149 ~7 ~-112 minecraft:amethyst_block
 setblock ~156 ~7 ~-109 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~124 ~7 ~-106 ~124 ~8 ~-106 minecraft:purple_stained_glass
 fill ~147 ~7 ~-103 ~148 ~7 ~-103 minecraft:amethyst_block

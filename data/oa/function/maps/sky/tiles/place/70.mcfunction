@@ -34,22 +34,20 @@ fill ~-172 ~2 ~84 ~-168 ~2 ~84 minecraft:stripped_spruce_wood
 fill ~-167 ~2 ~84 ~-166 ~2 ~84 minecraft:stripped_oak_log
 setblock ~-165 ~2 ~84 minecraft:oak_planks
 setblock ~-165 ~2 ~85 minecraft:oak_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-163 ~2 ~86 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-164 ~2 ~86 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-165 ~2 ~86 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~-163 ~2 ~86 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-172 ~2 ~85 ~-168 ~2 ~87 minecraft:spruce_planks
 fill ~-172 ~2 ~88 ~-168 ~2 ~88 minecraft:stripped_spruce_wood
 fill ~-172 ~2 ~89 ~-168 ~2 ~91 minecraft:spruce_planks
 fill ~-172 ~2 ~92 ~-168 ~2 ~92 minecraft:stripped_spruce_wood
 fill ~-171 ~2 ~93 ~-169 ~2 ~93 minecraft:spruce_planks
 fill ~-168 ~3 ~78 ~-168 ~3 ~79 minecraft:dark_oak_planks
-setblock ~-166 ~3 ~80 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-167 ~3 ~80 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-165 ~3 ~80 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~-170 ~3 ~84 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~-166 ~3 ~84 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~-166 ~3 ~80 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-167 ~3 ~84 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-171 ~3 ~84 minecraft:barrel[facing=up,open=false]
+setblock ~-166 ~3 ~84 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-170 ~3 ~87 ~-170 ~10 ~87 minecraft:stripped_spruce_log[axis=y]
 fill ~-169 ~3 ~89 ~-169 ~11 ~89 minecraft:iron_chain[axis=y]
 fill ~-171 ~3 ~89 ~-171 ~11 ~89 minecraft:iron_chain[axis=y]

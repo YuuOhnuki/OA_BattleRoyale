@@ -106,9 +106,7 @@ fill ~145 ~-5 ~-16 ~145 ~-1 ~-16 minecraft:iron_chain[axis=y]
 fill ~136 ~-5 ~-11 ~136 ~-1 ~-11 minecraft:iron_chain[axis=y]
 fill ~132 ~-5 ~-11 ~132 ~-1 ~-11 minecraft:iron_chain[axis=y]
 fill ~134 ~-5 ~-3 ~136 ~-3 ~-3 minecraft:stone
-setblock ~136 ~-4 ~-32 minecraft:redstone_ore
-setblock ~137 ~-4 ~-32 minecraft:stone
-fill ~133 ~-4 ~-32 ~135 ~-4 ~-32 minecraft:stone
+fill ~133 ~-4 ~-32 ~137 ~-2 ~-32 minecraft:stone
 fill ~131 ~-4 ~-30 ~139 ~-2 ~-30 minecraft:stone
 fill ~131 ~-4 ~-29 ~140 ~-2 ~-29 minecraft:stone
 fill ~130 ~-4 ~-28 ~140 ~-2 ~-27 minecraft:stone
@@ -117,7 +115,6 @@ fill ~128 ~-4 ~-24 ~142 ~-2 ~-22 minecraft:stone
 fill ~129 ~-4 ~-21 ~141 ~-2 ~-21 minecraft:stone
 fill ~135 ~-4 ~-6 ~135 ~0 ~-6 minecraft:iron_chain[axis=y]
 fill ~131 ~-4 ~-6 ~131 ~0 ~-6 minecraft:iron_chain[axis=y]
-fill ~133 ~-3 ~-32 ~137 ~-2 ~-32 minecraft:stone
 fill ~149 ~-3 ~-18 ~149 ~1 ~-18 minecraft:iron_chain[axis=y]
 fill ~149 ~-3 ~-14 ~149 ~1 ~-14 minecraft:iron_chain[axis=y]
 fill ~153 ~-2 ~-16 ~153 ~2 ~-16 minecraft:iron_chain[axis=y]
@@ -251,16 +248,16 @@ setblock ~135 ~0 ~-34 minecraft:iron_bars[east=false,west=false,south=true,north
 setblock ~140 ~0 ~-34 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~135 ~0 ~-33 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~135 ~0 ~-32 minecraft:polished_basalt
+setblock ~138 ~0 ~-27 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~134 ~0 ~-27 minecraft:redstone_ore
+setblock ~137 ~0 ~-27 minecraft:barrel[facing=up,open=false]
 setblock ~135 ~0 ~-27 minecraft:stone
 setblock ~134 ~0 ~-26 minecraft:cobblestone
 setblock ~135 ~0 ~-26 minecraft:mossy_cobblestone
 fill ~133 ~0 ~-26 ~133 ~0 ~-25 minecraft:stone
 setblock ~134 ~0 ~-25 minecraft:redstone_ore
-setblock ~135 ~0 ~-23 minecraft:barrel[facing=up,open=false]
 setblock ~141 ~0 ~-23 minecraft:polished_basalt
 fill ~143 ~0 ~-22 ~144 ~0 ~-22 minecraft:polished_basalt
-setblock ~135 ~0 ~-22 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~143 ~0 ~-21 ~144 ~0 ~-20 minecraft:polished_blackstone_bricks
 setblock ~145 ~0 ~-20 minecraft:polished_basalt
 fill ~142 ~0 ~-21 ~142 ~0 ~-19 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom,shape=straight]
@@ -282,17 +279,17 @@ fill ~132 ~0 ~-10 ~135 ~0 ~-10 minecraft:oak_planks
 fill ~131 ~0 ~-10 ~131 ~0 ~-7 minecraft:stripped_oak_log
 fill ~135 ~0 ~-9 ~135 ~0 ~-7 minecraft:stripped_oak_log
 fill ~132 ~0 ~-9 ~134 ~0 ~-7 minecraft:oak_planks
-fill ~140 ~1 ~-42 ~142 ~1 ~-42 minecraft:polished_blackstone_bricks
 setblock ~138 ~1 ~-42 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+fill ~140 ~1 ~-42 ~142 ~1 ~-42 minecraft:polished_blackstone_bricks
 setblock ~139 ~1 ~-42 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
 setblock ~143 ~1 ~-42 minecraft:polished_basalt
 setblock ~138 ~1 ~-41 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~142 ~1 ~-41 ~142 ~1 ~-40 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~138 ~1 ~-40 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~137 ~1 ~-39 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~142 ~1 ~-39 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~137 ~1 ~-38 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~137 ~1 ~-39 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~141 ~1 ~-38 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~137 ~1 ~-38 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~141 ~1 ~-37 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~136 ~1 ~-37 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~136 ~1 ~-36 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
@@ -301,8 +298,8 @@ setblock ~139 ~1 ~-33 minecraft:lantern[hanging=false]
 setblock ~135 ~1 ~-32 minecraft:lantern[hanging=false]
 setblock ~134 ~1 ~-26 minecraft:stone
 setblock ~141 ~1 ~-23 minecraft:lantern[hanging=false]
-setblock ~143 ~1 ~-22 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~144 ~1 ~-22 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~143 ~1 ~-22 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~145 ~1 ~-20 ~147 ~1 ~-20 minecraft:polished_basalt
 setblock ~136 ~1 ~-19 minecraft:lantern[hanging=false]
 fill ~146 ~1 ~-19 ~147 ~1 ~-18 minecraft:polished_blackstone_bricks
@@ -310,17 +307,17 @@ setblock ~148 ~1 ~-18 minecraft:polished_basalt
 fill ~145 ~1 ~-19 ~145 ~1 ~-17 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~146 ~1 ~-17 ~148 ~1 ~-17 minecraft:polished_blackstone_bricks
 setblock ~145 ~1 ~-16 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~144 ~1 ~-16 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~146 ~1 ~-16 ~146 ~2 ~-16 minecraft:polished_basalt
+setblock ~144 ~1 ~-16 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~147 ~1 ~-16 ~148 ~1 ~-15 minecraft:polished_blackstone_bricks
+fill ~147 ~1 ~-14 ~148 ~1 ~-14 minecraft:polished_basalt
 setblock ~132 ~1 ~-14 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~136 ~1 ~-14 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-fill ~147 ~1 ~-14 ~148 ~1 ~-14 minecraft:polished_basalt
 fill ~132 ~1 ~-13 ~132 ~1 ~-12 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~136 ~1 ~-13 ~136 ~1 ~-11 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~132 ~1 ~-11 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~136 ~1 ~-10 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~131 ~1 ~-10 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~136 ~1 ~-10 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~135 ~1 ~-9 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~131 ~1 ~-9 ~131 ~1 ~-7 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~135 ~1 ~-8 ~135 ~1 ~-7 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -333,9 +330,9 @@ fill ~129 ~1 ~-3 ~131 ~1 ~-3 minecraft:grass_block
 fill ~135 ~1 ~-3 ~136 ~1 ~-3 minecraft:grass_block
 setblock ~143 ~2 ~-42 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~140 ~2 ~-36 minecraft:lantern[hanging=false]
-setblock ~146 ~2 ~-20 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~147 ~2 ~-20 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~145 ~2 ~-20 minecraft:lantern[hanging=false]
+setblock ~146 ~2 ~-20 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~148 ~2 ~-18 ~150 ~2 ~-18 minecraft:polished_basalt
 setblock ~143 ~2 ~-18 minecraft:lantern[hanging=false]
 fill ~149 ~2 ~-17 ~150 ~2 ~-16 minecraft:polished_blackstone_bricks
@@ -347,12 +344,12 @@ setblock ~148 ~2 ~-14 minecraft:iron_bars[east=true,west=true,south=false,north=
 setblock ~147 ~2 ~-14 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~150 ~2 ~-14 ~151 ~2 ~-13 minecraft:polished_blackstone_bricks
 fill ~150 ~2 ~-12 ~151 ~2 ~-12 minecraft:polished_basalt
-setblock ~135 ~2 ~-6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~131 ~2 ~-6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~135 ~2 ~-5 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~135 ~2 ~-6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~131 ~2 ~-5 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~131 ~2 ~-4 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~135 ~2 ~-5 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~135 ~2 ~-4 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~131 ~2 ~-4 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~148 ~3 ~-18 minecraft:lantern[hanging=false]
 setblock ~150 ~3 ~-18 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~149 ~3 ~-18 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
@@ -362,9 +359,9 @@ fill ~152 ~3 ~-15 ~153 ~3 ~-14 minecraft:polished_blackstone_bricks
 setblock ~154 ~3 ~-14 minecraft:polished_basalt
 fill ~151 ~3 ~-15 ~151 ~3 ~-13 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~152 ~3 ~-13 ~154 ~3 ~-13 minecraft:polished_blackstone_bricks
-fill ~152 ~3 ~-12 ~152 ~4 ~-12 minecraft:polished_basalt
 setblock ~150 ~3 ~-12 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~151 ~3 ~-12 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~152 ~3 ~-12 ~152 ~4 ~-12 minecraft:polished_basalt
 fill ~153 ~3 ~-12 ~154 ~3 ~-11 minecraft:polished_blackstone_bricks
 fill ~153 ~3 ~-10 ~154 ~3 ~-10 minecraft:polished_basalt
 setblock ~152 ~4 ~-16 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
@@ -377,12 +374,12 @@ fill ~157 ~4 ~-12 ~157 ~5 ~-12 minecraft:polished_basalt
 fill ~154 ~4 ~-13 ~154 ~4 ~-11 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~155 ~4 ~-11 ~157 ~4 ~-11 minecraft:polished_blackstone_bricks
 fill ~155 ~4 ~-10 ~155 ~5 ~-10 minecraft:polished_basalt
-setblock ~154 ~4 ~-10 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~153 ~4 ~-10 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~154 ~4 ~-10 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~156 ~4 ~-10 ~157 ~4 ~-9 minecraft:polished_blackstone_bricks
 fill ~156 ~4 ~-8 ~157 ~4 ~-8 minecraft:polished_basalt
-setblock ~154 ~5 ~-14 minecraft:lantern[hanging=false]
 setblock ~155 ~5 ~-14 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~154 ~5 ~-14 minecraft:lantern[hanging=false]
 setblock ~156 ~5 ~-14 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~152 ~5 ~-12 minecraft:lantern[hanging=false]
 fill ~157 ~5 ~-11 ~157 ~5 ~-9 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom,shape=straight]

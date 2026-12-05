@@ -23,14 +23,11 @@ fill ~158 ~4 ~-202 ~183 ~4 ~-201 minecraft:netherrack
 fill ~158 ~4 ~-200 ~184 ~4 ~-197 minecraft:netherrack
 fill ~158 ~4 ~-196 ~185 ~4 ~-195 minecraft:netherrack
 fill ~158 ~4 ~-194 ~186 ~4 ~-192 minecraft:netherrack
-fill ~158 ~4 ~-191 ~187 ~4 ~-190 minecraft:netherrack
 setblock ~189 ~4 ~-190 minecraft:blackstone
+fill ~158 ~4 ~-191 ~187 ~4 ~-189 minecraft:netherrack
 fill ~190 ~4 ~-190 ~190 ~4 ~-189 minecraft:netherrack
-fill ~158 ~4 ~-189 ~177 ~4 ~-189 minecraft:netherrack
 fill ~191 ~4 ~-189 ~192 ~4 ~-189 minecraft:blackstone
-fill ~179 ~4 ~-189 ~187 ~4 ~-189 minecraft:netherrack
 fill ~188 ~4 ~-189 ~189 ~4 ~-189 minecraft:basalt
-setblock ~178 ~4 ~-189 minecraft:coal_ore
 fill ~158 ~4 ~-188 ~190 ~4 ~-188 minecraft:netherrack
 setblock ~192 ~4 ~-188 minecraft:netherrack
 setblock ~191 ~4 ~-188 minecraft:basalt
@@ -41,12 +38,15 @@ setblock ~190 ~4 ~-187 minecraft:basalt
 fill ~158 ~4 ~-186 ~188 ~4 ~-186 minecraft:netherrack
 fill ~189 ~4 ~-186 ~191 ~4 ~-186 minecraft:basalt
 fill ~158 ~4 ~-185 ~189 ~4 ~-184 minecraft:netherrack
-fill ~158 ~4 ~-183 ~190 ~4 ~-180 minecraft:netherrack
+fill ~182 ~4 ~-183 ~190 ~4 ~-183 minecraft:netherrack
+setblock ~181 ~4 ~-183 minecraft:coal_ore
+fill ~158 ~4 ~-183 ~180 ~4 ~-183 minecraft:netherrack
+fill ~184 ~4 ~-182 ~190 ~4 ~-182 minecraft:netherrack
+fill ~182 ~4 ~-182 ~183 ~4 ~-182 minecraft:coal_ore
+fill ~158 ~4 ~-182 ~181 ~4 ~-182 minecraft:netherrack
+fill ~158 ~4 ~-181 ~190 ~4 ~-180 minecraft:netherrack
 fill ~158 ~4 ~-179 ~191 ~4 ~-177 minecraft:netherrack
-fill ~158 ~4 ~-176 ~192 ~4 ~-176 minecraft:netherrack
-fill ~177 ~4 ~-175 ~192 ~4 ~-175 minecraft:netherrack
-fill ~158 ~4 ~-175 ~175 ~4 ~-175 minecraft:netherrack
-setblock ~176 ~4 ~-175 minecraft:redstone_ore
+fill ~158 ~4 ~-176 ~192 ~4 ~-175 minecraft:netherrack
 fill ~158 ~4 ~-174 ~193 ~4 ~-174 minecraft:netherrack
 fill ~158 ~4 ~-173 ~194 ~4 ~-172 minecraft:netherrack
 fill ~158 ~4 ~-171 ~195 ~4 ~-171 minecraft:netherrack
@@ -107,30 +107,35 @@ fill ~162 ~5 ~-185 ~163 ~5 ~-185 minecraft:polished_blackstone_bricks
 fill ~161 ~5 ~-185 ~161 ~6 ~-185 minecraft:iron_block
 fill ~164 ~5 ~-185 ~164 ~6 ~-185 minecraft:iron_block
 fill ~166 ~5 ~-183 ~166 ~5 ~-182 minecraft:basalt
-fill ~178 ~5 ~-182 ~181 ~5 ~-182 minecraft:netherrack
+fill ~178 ~5 ~-182 ~180 ~5 ~-182 minecraft:netherrack
 setblock ~167 ~5 ~-182 minecraft:netherrack
+setblock ~181 ~5 ~-182 minecraft:coal_ore
 fill ~165 ~5 ~-182 ~165 ~5 ~-181 minecraft:blackstone
 fill ~172 ~5 ~-182 ~174 ~5 ~-181 minecraft:stripped_crimson_stem[axis=x]
+fill ~177 ~5 ~-181 ~179 ~5 ~-181 minecraft:netherrack
 setblock ~184 ~5 ~-181 minecraft:netherrack
 fill ~167 ~5 ~-181 ~168 ~5 ~-181 minecraft:gilded_blackstone
 setblock ~183 ~5 ~-181 minecraft:basalt
+setblock ~182 ~5 ~-181 minecraft:netherrack
+fill ~180 ~5 ~-181 ~181 ~5 ~-181 minecraft:coal_ore
 fill ~166 ~5 ~-181 ~166 ~6 ~-181 minecraft:netherrack
-fill ~177 ~5 ~-181 ~182 ~5 ~-181 minecraft:netherrack
-fill ~177 ~5 ~-180 ~183 ~5 ~-180 minecraft:netherrack
-setblock ~184 ~5 ~-180 minecraft:basalt
+fill ~177 ~5 ~-180 ~180 ~5 ~-180 minecraft:netherrack
+fill ~182 ~5 ~-180 ~183 ~5 ~-180 minecraft:netherrack
 setblock ~166 ~5 ~-180 minecraft:gilded_blackstone
+setblock ~184 ~5 ~-180 minecraft:basalt
 setblock ~165 ~5 ~-180 minecraft:basalt
+setblock ~181 ~5 ~-180 minecraft:coal_ore
 setblock ~167 ~5 ~-180 minecraft:basalt
-fill ~158 ~5 ~-179 ~160 ~5 ~-179 minecraft:bone_block[axis=x]
 fill ~177 ~5 ~-179 ~181 ~5 ~-179 minecraft:netherrack
 fill ~182 ~5 ~-179 ~183 ~5 ~-179 minecraft:basalt
+fill ~158 ~5 ~-179 ~160 ~5 ~-179 minecraft:bone_block[axis=x]
 fill ~170 ~5 ~-178 ~172 ~5 ~-178 minecraft:blackstone
 fill ~177 ~5 ~-178 ~182 ~5 ~-178 minecraft:netherrack
 setblock ~171 ~5 ~-177 minecraft:basalt
 fill ~172 ~5 ~-177 ~173 ~5 ~-177 minecraft:netherrack
 setblock ~170 ~5 ~-177 minecraft:blackstone
-setblock ~172 ~5 ~-176 minecraft:basalt
 fill ~187 ~5 ~-176 ~187 ~6 ~-176 minecraft:iron_block
+setblock ~172 ~5 ~-176 minecraft:basalt
 setblock ~171 ~5 ~-176 minecraft:blackstone
 setblock ~170 ~5 ~-176 minecraft:netherrack
 fill ~159 ~5 ~-176 ~161 ~5 ~-175 minecraft:waxed_cut_copper
@@ -138,9 +143,9 @@ fill ~184 ~5 ~-175 ~184 ~5 ~-174 minecraft:basalt[axis=y]
 fill ~187 ~5 ~-175 ~187 ~5 ~-174 minecraft:polished_blackstone_bricks
 setblock ~176 ~5 ~-174 minecraft:barrel[facing=up,open=false]
 setblock ~175 ~5 ~-174 minecraft:spruce_planks
-setblock ~175 ~5 ~-173 minecraft:barrel[facing=up,open=false]
-fill ~187 ~5 ~-173 ~187 ~6 ~-173 minecraft:iron_block
 setblock ~176 ~5 ~-173 minecraft:spruce_planks
+fill ~187 ~5 ~-173 ~187 ~6 ~-173 minecraft:iron_block
+setblock ~175 ~5 ~-173 minecraft:barrel[facing=up,open=false]
 fill ~177 ~5 ~-177 ~183 ~5 ~-171 minecraft:netherrack
 fill ~187 ~5 ~-172 ~187 ~5 ~-171 minecraft:polished_blackstone_bricks
 fill ~168 ~5 ~-171 ~168 ~6 ~-171 minecraft:iron_block
@@ -148,8 +153,8 @@ fill ~162 ~5 ~-170 ~164 ~5 ~-169 minecraft:stripped_crimson_stem[axis=x]
 fill ~168 ~5 ~-170 ~168 ~5 ~-169 minecraft:polished_blackstone_bricks
 fill ~177 ~5 ~-170 ~184 ~5 ~-168 minecraft:netherrack
 setblock ~172 ~5 ~-168 minecraft:blackstone
-fill ~174 ~5 ~-168 ~175 ~5 ~-168 minecraft:basalt
 fill ~168 ~5 ~-168 ~168 ~6 ~-168 minecraft:iron_block
+fill ~174 ~5 ~-168 ~175 ~5 ~-168 minecraft:basalt
 setblock ~173 ~5 ~-168 minecraft:netherrack
 fill ~171 ~5 ~-167 ~174 ~5 ~-167 minecraft:blackstone
 setblock ~175 ~5 ~-167 minecraft:netherrack
@@ -160,8 +165,8 @@ setblock ~172 ~5 ~-166 minecraft:netherrack
 setblock ~173 ~5 ~-166 minecraft:basalt
 fill ~177 ~5 ~-165 ~186 ~5 ~-165 minecraft:netherrack
 setblock ~162 ~5 ~-164 minecraft:spruce_planks
-setblock ~161 ~5 ~-164 minecraft:barrel[facing=up,open=false]
 setblock ~160 ~5 ~-164 minecraft:spruce_planks
+setblock ~161 ~5 ~-164 minecraft:barrel[facing=up,open=false]
 fill ~177 ~5 ~-164 ~187 ~5 ~-163 minecraft:netherrack
 setblock ~160 ~5 ~-163 minecraft:barrel[facing=up,open=false]
 setblock ~161 ~5 ~-163 minecraft:spruce_planks
@@ -204,10 +209,10 @@ setblock ~171 ~6 ~-177 minecraft:netherrack
 setblock ~172 ~6 ~-177 minecraft:basalt
 setblock ~171 ~6 ~-176 minecraft:basalt
 fill ~159 ~6 ~-176 ~160 ~6 ~-175 minecraft:waxed_cut_copper
-fill ~187 ~6 ~-175 ~187 ~6 ~-174 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~183 ~6 ~-175 ~184 ~6 ~-174 minecraft:basalt[axis=y]
-setblock ~177 ~6 ~-174 minecraft:spruce_planks
+fill ~187 ~6 ~-175 ~187 ~6 ~-174 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~175 ~6 ~-174 ~176 ~6 ~-174 minecraft:barrel[facing=up,open=false]
+setblock ~177 ~6 ~-174 minecraft:spruce_planks
 setblock ~187 ~6 ~-172 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~187 ~6 ~-171 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~162 ~6 ~-170 ~163 ~6 ~-169 minecraft:stripped_crimson_stem[axis=x]
@@ -219,8 +224,8 @@ setblock ~174 ~6 ~-167 minecraft:blackstone
 fill ~173 ~6 ~-166 ~174 ~6 ~-166 minecraft:netherrack
 setblock ~168 ~6 ~-166 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~185 ~6 ~-164 minecraft:blackstone
-fill ~160 ~6 ~-164 ~161 ~6 ~-164 minecraft:barrel[facing=up,open=false]
 setblock ~187 ~6 ~-164 minecraft:basalt
+fill ~160 ~6 ~-164 ~161 ~6 ~-164 minecraft:barrel[facing=up,open=false]
 fill ~186 ~6 ~-164 ~186 ~7 ~-164 minecraft:netherrack
 setblock ~189 ~6 ~-164 minecraft:blackstone
 fill ~188 ~6 ~-164 ~188 ~6 ~-163 minecraft:gilded_blackstone

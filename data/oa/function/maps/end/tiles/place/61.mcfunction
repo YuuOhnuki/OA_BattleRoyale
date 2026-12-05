@@ -501,8 +501,8 @@ fill ~-162 ~-1 ~38 ~-139 ~-1 ~38 minecraft:end_stone
 fill ~-123 ~-1 ~38 ~-123 ~-1 ~40 minecraft:end_stone
 fill ~-136 ~-1 ~39 ~-135 ~1 ~40 minecraft:obsidian
 fill ~-162 ~-1 ~40 ~-141 ~-1 ~40 minecraft:end_stone
-fill ~-129 ~-1 ~42 ~-128 ~-1 ~42 minecraft:end_stone
 setblock ~-130 ~-1 ~42 minecraft:coal_ore
+fill ~-129 ~-1 ~42 ~-128 ~-1 ~42 minecraft:end_stone
 fill ~-130 ~-1 ~43 ~-129 ~-1 ~43 minecraft:end_stone
 setblock ~-128 ~-1 ~43 minecraft:end_stone_bricks
 fill ~-162 ~-1 ~41 ~-143 ~-1 ~44 minecraft:end_stone
@@ -591,18 +591,18 @@ setblock ~-147 ~-1 ~74 minecraft:end_stone_bricks
 fill ~-149 ~-1 ~74 ~-149 ~-1 ~75 minecraft:end_stone_bricks
 fill ~-162 ~-1 ~74 ~-150 ~-1 ~75 minecraft:end_stone
 fill ~-148 ~-1 ~75 ~-144 ~-1 ~75 minecraft:end_stone
-setblock ~-123 ~-1 ~76 minecraft:end_stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 fill ~-146 ~-1 ~76 ~-144 ~-1 ~76 minecraft:end_stone
 fill ~-162 ~-1 ~76 ~-152 ~-1 ~76 minecraft:end_stone
 setblock ~-147 ~-1 ~76 minecraft:end_stone_bricks
+setblock ~-123 ~-1 ~76 minecraft:end_stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-151 ~-1 ~76 minecraft:end_stone_bricks
 fill ~-150 ~-1 ~76 ~-148 ~-1 ~76 minecraft:end_stone
 fill ~-162 ~-1 ~77 ~-149 ~-1 ~77 minecraft:end_stone
 setblock ~-144 ~-1 ~77 minecraft:end_stone_bricks
-fill ~-134 ~-1 ~77 ~-134 ~0 ~77 minecraft:amethyst_block
 setblock ~-123 ~-1 ~77 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
-setblock ~-148 ~-1 ~77 minecraft:end_stone_bricks
 setblock ~-128 ~-1 ~77 minecraft:chorus_flower[age=5]
+setblock ~-148 ~-1 ~77 minecraft:end_stone_bricks
+fill ~-134 ~-1 ~77 ~-134 ~0 ~77 minecraft:amethyst_block
 fill ~-147 ~-1 ~77 ~-145 ~-1 ~77 minecraft:end_stone
 fill ~-162 ~0 ~38 ~-160 ~0 ~38 minecraft:end_stone
 fill ~-159 ~0 ~38 ~-145 ~0 ~39 minecraft:purpur_block
@@ -648,11 +648,11 @@ setblock ~-156 ~0 ~53 minecraft:obsidian
 setblock ~-152 ~0 ~54 minecraft:end_stone
 fill ~-162 ~0 ~54 ~-159 ~0 ~54 minecraft:end_stone
 setblock ~-153 ~0 ~54 minecraft:obsidian
+setblock ~-123 ~0 ~54 minecraft:redstone_ore
 fill ~-158 ~0 ~54 ~-157 ~0 ~54 minecraft:obsidian
 setblock ~-156 ~0 ~54 minecraft:end_stone
 setblock ~-155 ~0 ~54 minecraft:obsidian
 setblock ~-154 ~0 ~54 minecraft:end_stone
-setblock ~-123 ~0 ~54 minecraft:redstone_ore
 fill ~-162 ~0 ~55 ~-160 ~0 ~55 minecraft:end_stone
 setblock ~-158 ~0 ~55 minecraft:end_stone
 setblock ~-159 ~0 ~55 minecraft:obsidian

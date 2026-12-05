@@ -238,8 +238,8 @@ fill ~72 ~0 ~10 ~74 ~0 ~12 minecraft:oak_planks
 fill ~71 ~0 ~10 ~71 ~0 ~13 minecraft:stripped_oak_log
 fill ~72 ~0 ~13 ~74 ~0 ~13 minecraft:oak_stairs[facing=north,half=bottom,shape=straight]
 setblock ~76 ~0 ~13 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~76 ~0 ~14 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~72 ~0 ~14 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~76 ~0 ~14 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~72 ~0 ~15 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~77 ~0 ~16 minecraft:stripped_oak_log
 fill ~75 ~0 ~20 ~75 ~2 ~20 minecraft:polished_andesite
@@ -254,8 +254,8 @@ fill ~74 ~0 ~29 ~74 ~0 ~30 minecraft:waxed_copper_block
 setblock ~73 ~0 ~31 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~73 ~0 ~32 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~77 ~0 ~32 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~77 ~0 ~33 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~72 ~0 ~33 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~77 ~0 ~33 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~76 ~0 ~34 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~72 ~0 ~34 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~76 ~0 ~35 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -278,10 +278,10 @@ fill ~69 ~1 ~4 ~71 ~1 ~4 minecraft:oak_stairs[facing=north,half=bottom,shape=str
 setblock ~72 ~1 ~4 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~68 ~1 ~4 ~68 ~1 ~5 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~72 ~1 ~5 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~73 ~1 ~6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~68 ~1 ~6 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~69 ~1 ~7 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~73 ~1 ~6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~73 ~1 ~7 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~69 ~1 ~7 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~69 ~1 ~8 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~75 ~1 ~9 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~71 ~1 ~10 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
@@ -297,8 +297,8 @@ setblock ~77 ~1 ~21 minecraft:spruce_pressure_plate
 fill ~75 ~1 ~21 ~75 ~2 ~22 minecraft:stone_bricks
 fill ~75 ~1 ~23 ~75 ~2 ~24 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~75 ~1 ~25 ~75 ~2 ~25 minecraft:stone_bricks
-fill ~76 ~1 ~26 ~76 ~2 ~26 minecraft:stone_bricks
 fill ~77 ~1 ~26 ~77 ~2 ~26 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~76 ~1 ~26 ~76 ~2 ~26 minecraft:stone_bricks
 fill ~74 ~1 ~29 ~74 ~1 ~30 minecraft:lantern[hanging=false]
 setblock ~71 ~1 ~36 minecraft:lantern[hanging=false]
 setblock ~75 ~1 ~37 minecraft:lantern[hanging=false]
@@ -308,24 +308,24 @@ fill ~70 ~2 ~-2 ~70 ~2 ~-1 minecraft:oak_fence[east=false,west=false,south=true,
 setblock ~40 ~2 ~-1 minecraft:andesite
 fill ~66 ~2 ~-1 ~66 ~2 ~0 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~41 ~2 ~0 minecraft:andesite
-setblock ~70 ~2 ~0 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~40 ~2 ~0 minecraft:stone
+setblock ~70 ~2 ~0 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~38 ~2 ~0 ~39 ~2 ~0 minecraft:grass_block
-setblock ~66 ~2 ~1 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~39 ~2 ~1 minecraft:grass_block
-setblock ~71 ~2 ~1 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~66 ~2 ~1 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~40 ~2 ~1 minecraft:andesite
+setblock ~71 ~2 ~1 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~41 ~2 ~1 minecraft:stone
 setblock ~38 ~2 ~1 minecraft:andesite
+setblock ~71 ~2 ~2 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~40 ~2 ~2 minecraft:stone
 fill ~38 ~2 ~2 ~39 ~2 ~2 minecraft:grass_block
 setblock ~41 ~2 ~2 minecraft:grass_block
 setblock ~67 ~2 ~2 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~71 ~2 ~2 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~42 ~2 ~2 ~42 ~2 ~3 minecraft:andesite
 setblock ~40 ~2 ~3 minecraft:grass_block
-setblock ~38 ~2 ~3 minecraft:grass_block
 setblock ~67 ~2 ~3 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~38 ~2 ~3 minecraft:grass_block
 setblock ~39 ~2 ~3 minecraft:andesite
 setblock ~43 ~2 ~4 minecraft:stone
 fill ~38 ~2 ~4 ~40 ~2 ~4 minecraft:stone
@@ -385,15 +385,15 @@ fill ~38 ~2 ~19 ~39 ~2 ~20 minecraft:stone
 setblock ~39 ~2 ~21 minecraft:grass_block
 fill ~38 ~2 ~21 ~38 ~2 ~22 minecraft:stone
 setblock ~72 ~3 ~3 minecraft:lantern[hanging=false]
-setblock ~38 ~3 ~3 minecraft:barrel[facing=up,open=false]
-setblock ~38 ~3 ~4 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~39 ~3 ~7 minecraft:stone
 setblock ~39 ~3 ~8 minecraft:andesite
 setblock ~38 ~3 ~8 minecraft:stone
 setblock ~40 ~3 ~8 minecraft:stone
 setblock ~40 ~3 ~9 minecraft:andesite
-setblock ~39 ~3 ~9 minecraft:stone
 setblock ~38 ~3 ~9 minecraft:mossy_cobblestone
+setblock ~39 ~3 ~9 minecraft:stone
+setblock ~40 ~3 ~13 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~41 ~3 ~13 minecraft:barrel[facing=up,open=false]
 fill ~75 ~3 ~20 ~77 ~3 ~20 minecraft:chiseled_stone_bricks
 fill ~76 ~3 ~21 ~77 ~3 ~25 minecraft:spruce_planks
 fill ~75 ~3 ~21 ~75 ~3 ~25 minecraft:chiseled_stone_bricks
@@ -402,8 +402,8 @@ setblock ~39 ~4 ~8 minecraft:cobblestone
 setblock ~74 ~4 ~19 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~75 ~4 ~19 ~77 ~4 ~19 minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~74 ~4 ~20 ~74 ~4 ~26 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~75 ~4 ~27 ~77 ~4 ~27 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight]
 setblock ~74 ~4 ~27 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_left]
+fill ~75 ~4 ~27 ~77 ~4 ~27 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight]
 setblock ~75 ~5 ~20 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~76 ~5 ~20 ~77 ~5 ~20 minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~75 ~5 ~21 ~75 ~5 ~25 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
@@ -414,8 +414,8 @@ setblock ~76 ~6 ~21 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=o
 setblock ~77 ~6 ~21 minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~77 ~6 ~22 ~77 ~6 ~24 minecraft:stone_bricks
 fill ~76 ~6 ~22 ~76 ~6 ~24 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-setblock ~76 ~6 ~25 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~77 ~6 ~25 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~76 ~6 ~25 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~77 ~7 ~22 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_right]
 setblock ~77 ~7 ~23 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~77 ~7 ~24 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=outer_left]

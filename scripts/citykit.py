@@ -180,9 +180,9 @@ class Kit:
 
     def door(self, f: Frame, lx, ly, lz, facing_local='south', mat='oak', double=False, hinge='left'):
         """扉（下と上）。facing_local は外へ出る向き（ローカル）。前後のマスを通れるべき所として記録する。"""
-        dmat = M(mat + '_door') if not mat.endswith('_door') else M(mat)
-        f.put(lx, ly, lz, f"{dmat}[facing={facing_local},half=lower,hinge={hinge},open=false,powered=false]")
-        f.put(lx, ly + 1, lz, f"{dmat}[facing={facing_local},half=upper,hinge={hinge},open=false,powered=false]")
+        # 1.9.307: 扉は置かない（ユーザーの指示）。入口は2マスの開口にする。mat・hinge は互換のため受け取るだけ。
+        f.put(lx, ly, lz, 'minecraft:air')
+        f.put(lx, ly + 1, lz, 'minecraft:air')
         x, y, z = f.at(lx, ly, lz)
         fw = f.dir(facing_local); dx, dz = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}[fw]
         self.doors.append((x, y, z, fw))
@@ -292,11 +292,10 @@ class Kit:
             s = st(b)
             ok = (s.get('east') == 'true' and s.get('west') == 'true') if ax == 'x' else (s.get('north') == 'true' and s.get('south') == 'true')
             if not ok: win_bad.append((x, y, z, '片側だけ'))
-        # 扉：下と上がそろっている
+        # 入口：2マスとも通れる（1.9.307 から扉なし）
         door_bad = []
         for (x, y, z, fw) in self.doors:
-            lo, hi = cv.get(x, y, z), cv.get(x, y + 1, z)
-            if 'door' not in lo or 'half=lower' not in lo or 'door' not in hi or 'half=upper' not in hi: door_bad.append((x, y, z))
+            if not passable(cv.get(x, y, z)) or not passable(cv.get(x, y + 1, z)): door_bad.append((x, y, z))
         # 通れるべき所（扉の前後・階段の上・通路・チェストの前）
         clear_bad = [c for c in self.need_clear if not passable(cv.get(*c)) and 'door' not in cv.get(*c)]
         floor_bad = [c for c in self.need_floor if not cv.solid(*c)]

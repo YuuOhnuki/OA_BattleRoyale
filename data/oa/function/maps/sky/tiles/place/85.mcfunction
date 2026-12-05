@@ -137,14 +137,14 @@ fill ~25 ~-1 ~145 ~30 ~-1 ~145 minecraft:stone_bricks
 fill ~24 ~-1 ~146 ~29 ~-1 ~146 minecraft:stone_bricks
 fill ~23 ~-1 ~147 ~28 ~-1 ~147 minecraft:stone_bricks
 fill ~21 ~-1 ~148 ~27 ~-1 ~148 minecraft:stone_bricks
-fill ~36 ~0 ~133 ~37 ~1 ~133 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~35 ~0 ~133 ~35 ~1 ~133 minecraft:light_blue_terracotta
+fill ~36 ~0 ~133 ~37 ~1 ~133 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~34 ~0 ~134 ~34 ~1 ~135 minecraft:light_blue_terracotta
 fill ~34 ~0 ~136 ~34 ~1 ~137 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~34 ~0 ~138 ~34 ~1 ~138 minecraft:light_blue_terracotta
 setblock ~36 ~0 ~138 minecraft:spruce_pressure_plate
-fill ~36 ~0 ~139 ~37 ~1 ~139 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~34 ~0 ~138 ~34 ~1 ~138 minecraft:light_blue_terracotta
 fill ~35 ~0 ~139 ~35 ~1 ~139 minecraft:light_blue_terracotta
+fill ~36 ~0 ~139 ~37 ~1 ~139 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~28 ~0 ~140 minecraft:lantern[hanging=false]
 setblock ~33 ~0 ~140 minecraft:lantern[hanging=false]
 setblock ~27 ~0 ~141 minecraft:lantern[hanging=false]
@@ -152,10 +152,10 @@ setblock ~31 ~0 ~142 minecraft:lantern[hanging=false]
 setblock ~26 ~0 ~142 minecraft:lantern[hanging=false]
 setblock ~26 ~0 ~143 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~30 ~0 ~143 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
-setblock ~26 ~0 ~144 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~30 ~0 ~144 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~25 ~0 ~145 minecraft:chiseled_stone_bricks
+setblock ~26 ~0 ~144 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~30 ~0 ~145 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~25 ~0 ~145 minecraft:chiseled_stone_bricks
 setblock ~29 ~0 ~146 minecraft:chiseled_stone_bricks
 setblock ~24 ~0 ~146 minecraft:chiseled_stone_bricks
 setblock ~28 ~0 ~147 minecraft:chiseled_stone_bricks
@@ -178,14 +178,14 @@ setblock ~21 ~1 ~148 minecraft:lantern[hanging=false]
 setblock ~27 ~1 ~148 minecraft:lantern[hanging=false]
 setblock ~25 ~1 ~149 minecraft:chiseled_stone_bricks
 setblock ~20 ~1 ~149 minecraft:chiseled_stone_bricks
-setblock ~19 ~1 ~150 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~24 ~1 ~150 minecraft:chiseled_stone_bricks
-setblock ~23 ~1 ~151 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+setblock ~19 ~1 ~150 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~19 ~1 ~151 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~19 ~1 ~152 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~23 ~1 ~151 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~23 ~1 ~152 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~23 ~1 ~153 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~19 ~1 ~152 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~18 ~1 ~153 minecraft:chiseled_stone_bricks
+setblock ~23 ~1 ~153 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~17 ~1 ~154 minecraft:chiseled_stone_bricks
 setblock ~22 ~1 ~154 minecraft:chiseled_stone_bricks
 fill ~18 ~1 ~154 ~20 ~1 ~154 minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight]
@@ -211,8 +211,8 @@ setblock ~18 ~2 ~157 minecraft:chiseled_stone_bricks
 setblock ~33 ~3 ~132 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~34 ~3 ~132 ~37 ~3 ~132 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 fill ~33 ~3 ~133 ~33 ~3 ~139 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
-setblock ~33 ~3 ~140 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~34 ~3 ~140 ~37 ~3 ~140 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
+setblock ~33 ~3 ~140 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~21 ~3 ~155 minecraft:lantern[hanging=false]
 setblock ~16 ~3 ~155 minecraft:lantern[hanging=false]
 setblock ~14 ~3 ~156 minecraft:lantern[hanging=false]
@@ -225,16 +225,16 @@ fill ~35 ~4 ~134 ~37 ~4 ~138 minecraft:deepslate_tiles
 fill ~34 ~4 ~134 ~34 ~4 ~138 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
 fill ~35 ~4 ~139 ~37 ~4 ~139 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
 setblock ~34 ~4 ~139 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
-setblock ~35 ~5 ~134 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~36 ~5 ~134 ~37 ~5 ~134 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
+setblock ~35 ~5 ~134 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~36 ~5 ~135 ~37 ~5 ~137 minecraft:deepslate_tiles
 fill ~35 ~5 ~135 ~35 ~5 ~137 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
-setblock ~35 ~5 ~138 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~36 ~5 ~138 ~37 ~5 ~138 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
-setblock ~37 ~6 ~135 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
+setblock ~35 ~5 ~138 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~36 ~6 ~135 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_right]
+setblock ~37 ~6 ~135 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 setblock ~37 ~6 ~136 minecraft:deepslate_tiles
 setblock ~36 ~6 ~136 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
-setblock ~36 ~6 ~137 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~37 ~6 ~137 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
+setblock ~36 ~6 ~137 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~37 ~7 ~136 minecraft:deepslate_tile_slab

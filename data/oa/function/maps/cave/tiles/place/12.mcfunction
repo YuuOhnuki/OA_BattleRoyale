@@ -183,20 +183,20 @@ fill ~-109 ~-30 ~-125 ~-101 ~-30 ~-123 minecraft:stone
 fill ~-121 ~-30 ~-124 ~-114 ~-30 ~-123 minecraft:stone_bricks
 fill ~-90 ~-30 ~-124 ~-83 ~-30 ~-123 minecraft:spruce_planks
 fill ~-95 ~-30 ~-123 ~-91 ~-30 ~-123 minecraft:stone_bricks
-setblock ~-122 ~-30 ~-123 minecraft:birch_planks
 fill ~-99 ~-30 ~-123 ~-97 ~-30 ~-123 minecraft:stone_bricks
 setblock ~-100 ~-30 ~-123 minecraft:polished_andesite
 setblock ~-96 ~-30 ~-123 minecraft:polished_andesite
+setblock ~-122 ~-30 ~-123 minecraft:birch_planks
+setblock ~-92 ~-29 ~-134 minecraft:stone
 fill ~-98 ~-29 ~-134 ~-98 ~-18 ~-134 minecraft:ladder[facing=south,waterlogged=false]
 setblock ~-91 ~-29 ~-134 minecraft:cobblestone
-setblock ~-92 ~-29 ~-134 minecraft:stone
 fill ~-94 ~-29 ~-133 ~-93 ~-29 ~-133 minecraft:cobblestone
 setblock ~-92 ~-29 ~-133 minecraft:andesite
 fill ~-91 ~-29 ~-133 ~-90 ~-29 ~-132 minecraft:cobblestone
 fill ~-93 ~-29 ~-132 ~-92 ~-29 ~-132 minecraft:stone
 fill ~-84 ~-29 ~-134 ~-84 ~-29 ~-131 minecraft:stone_bricks
-fill ~-94 ~-29 ~-131 ~-93 ~-29 ~-131 minecraft:cobblestone
 fill ~-100 ~-29 ~-131 ~-97 ~-29 ~-131 minecraft:stone_bricks
+fill ~-94 ~-29 ~-131 ~-93 ~-29 ~-131 minecraft:cobblestone
 fill ~-92 ~-29 ~-131 ~-91 ~-29 ~-131 minecraft:stone
 setblock ~-104 ~-29 ~-130 minecraft:stone_bricks
 fill ~-107 ~-29 ~-130 ~-106 ~-29 ~-130 minecraft:stone_bricks
@@ -210,13 +210,13 @@ fill ~-106 ~-29 ~-129 ~-105 ~-29 ~-129 minecraft:stone_bricks
 setblock ~-104 ~-29 ~-129 minecraft:polished_andesite
 fill ~-107 ~-29 ~-128 ~-102 ~-29 ~-128 minecraft:stone_bricks
 fill ~-105 ~-29 ~-127 ~-104 ~-29 ~-127 minecraft:polished_andesite
+setblock ~-94 ~-29 ~-127 minecraft:barrel[facing=up,open=false]
 fill ~-108 ~-29 ~-127 ~-106 ~-29 ~-127 minecraft:stone_bricks
 fill ~-103 ~-29 ~-127 ~-102 ~-29 ~-127 minecraft:stone_bricks
-setblock ~-97 ~-29 ~-127 minecraft:barrel[facing=up,open=false]
 setblock ~-108 ~-29 ~-126 minecraft:stone_bricks
-setblock ~-97 ~-29 ~-126 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-107 ~-29 ~-126 minecraft:polished_andesite
 fill ~-106 ~-29 ~-126 ~-103 ~-29 ~-126 minecraft:stone_bricks
+setblock ~-94 ~-29 ~-126 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-102 ~-29 ~-126 minecraft:polished_andesite
 fill ~-107 ~-29 ~-125 ~-106 ~-29 ~-125 minecraft:stone_bricks
 setblock ~-104 ~-29 ~-125 minecraft:stone_bricks
@@ -228,25 +228,24 @@ fill ~-109 ~-29 ~-125 ~-109 ~-29 ~-124 minecraft:stone_bricks
 fill ~-90 ~-29 ~-124 ~-90 ~-27 ~-124 minecraft:polished_andesite
 fill ~-90 ~-25 ~-124 ~-90 ~-23 ~-124 minecraft:polished_andesite
 fill ~-90 ~-21 ~-124 ~-90 ~-19 ~-124 minecraft:polished_andesite
-setblock ~-85 ~-29 ~-124 minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~-107 ~-29 ~-124 ~-104 ~-29 ~-124 minecraft:stone_bricks
 fill ~-89 ~-29 ~-124 ~-86 ~-29 ~-124 minecraft:stone_bricks
 fill ~-84 ~-29 ~-124 ~-83 ~-27 ~-124 minecraft:stone_bricks
 fill ~-103 ~-29 ~-124 ~-102 ~-29 ~-123 minecraft:polished_andesite
 fill ~-101 ~-29 ~-124 ~-101 ~-29 ~-123 minecraft:stone_bricks
 setblock ~-83 ~-29 ~-123 minecraft:chest[facing=south,type=single,waterlogged=false]
+fill ~-118 ~-29 ~-123 ~-116 ~-29 ~-123 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 setblock ~-115 ~-29 ~-123 minecraft:stone_bricks
 setblock ~-104 ~-29 ~-123 minecraft:stone_bricks
+setblock ~-88 ~-29 ~-123 minecraft:lectern[facing=south]
 fill ~-108 ~-29 ~-123 ~-106 ~-29 ~-123 minecraft:stone_bricks
-fill ~-118 ~-29 ~-123 ~-116 ~-29 ~-123 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 fill ~-90 ~-29 ~-123 ~-90 ~-27 ~-123 minecraft:stone_bricks
 fill ~-90 ~-25 ~-123 ~-90 ~-23 ~-123 minecraft:stone_bricks
 fill ~-90 ~-21 ~-123 ~-90 ~-19 ~-123 minecraft:stone_bricks
-setblock ~-88 ~-29 ~-123 minecraft:lectern[facing=south]
 setblock ~-109 ~-29 ~-123 minecraft:polished_andesite
-fill ~-122 ~-29 ~-123 ~-122 ~-22 ~-123 minecraft:stripped_spruce_log
 setblock ~-105 ~-29 ~-123 minecraft:polished_andesite
 setblock ~-119 ~-29 ~-123 minecraft:stone_bricks
+fill ~-122 ~-29 ~-123 ~-122 ~-22 ~-123 minecraft:stripped_spruce_log
 setblock ~-92 ~-28 ~-133 minecraft:cobblestone
 setblock ~-93 ~-28 ~-133 minecraft:andesite
 fill ~-91 ~-28 ~-133 ~-91 ~-28 ~-132 minecraft:andesite
@@ -254,8 +253,8 @@ setblock ~-93 ~-28 ~-132 minecraft:cobblestone
 setblock ~-92 ~-28 ~-132 minecraft:stone
 fill ~-84 ~-28 ~-134 ~-84 ~-28 ~-131 minecraft:stone_brick_slab
 fill ~-100 ~-28 ~-131 ~-97 ~-28 ~-131 minecraft:stone_brick_slab
-setblock ~-91 ~-28 ~-131 minecraft:stone
 fill ~-93 ~-28 ~-131 ~-92 ~-28 ~-131 minecraft:cobblestone
+setblock ~-91 ~-28 ~-131 minecraft:stone
 setblock ~-107 ~-28 ~-130 minecraft:stone_brick_slab
 fill ~-107 ~-28 ~-129 ~-107 ~-28 ~-128 minecraft:stone_bricks
 setblock ~-101 ~-28 ~-128 minecraft:stone
@@ -268,16 +267,15 @@ fill ~-119 ~-28 ~-134 ~-115 ~-28 ~-125 minecraft:stone_bricks
 fill ~-86 ~-28 ~-124 ~-86 ~-27 ~-124 minecraft:stone_bricks
 fill ~-86 ~-24 ~-124 ~-86 ~-23 ~-124 minecraft:stone_bricks
 fill ~-86 ~-20 ~-124 ~-86 ~-19 ~-124 minecraft:stone_bricks
+fill ~-118 ~-28 ~-124 ~-116 ~-28 ~-124 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 fill ~-89 ~-28 ~-124 ~-89 ~-27 ~-124 minecraft:stone_bricks
 fill ~-89 ~-24 ~-124 ~-89 ~-23 ~-124 minecraft:stone_bricks
 fill ~-89 ~-20 ~-124 ~-89 ~-19 ~-124 minecraft:stone_bricks
 setblock ~-115 ~-28 ~-124 minecraft:stone_bricks
-fill ~-118 ~-28 ~-124 ~-116 ~-28 ~-124 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~-85 ~-28 ~-124 minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-setblock ~-119 ~-28 ~-124 minecraft:stone_bricks
 fill ~-88 ~-28 ~-124 ~-87 ~-27 ~-124 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-88 ~-24 ~-124 ~-87 ~-23 ~-124 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-88 ~-20 ~-124 ~-87 ~-19 ~-124 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-119 ~-28 ~-124 minecraft:stone_bricks
 setblock ~-119 ~-28 ~-123 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-115 ~-28 ~-123 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-107 ~-27 ~-129 ~-107 ~-27 ~-128 minecraft:stone_brick_slab
@@ -349,8 +347,8 @@ setblock ~-115 ~-21 ~-131 minecraft:stone_bricks
 setblock ~-119 ~-21 ~-130 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-115 ~-21 ~-130 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-122 ~-21 ~-124 ~-121 ~-21 ~-124 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight]
-setblock ~-122 ~-21 ~-123 minecraft:mud_bricks
 setblock ~-85 ~-21 ~-123 minecraft:lectern[facing=south]
+setblock ~-122 ~-21 ~-123 minecraft:mud_bricks
 fill ~-119 ~-20 ~-134 ~-115 ~-20 ~-133 minecraft:stone_bricks
 fill ~-118 ~-20 ~-132 ~-116 ~-20 ~-132 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 setblock ~-119 ~-20 ~-132 minecraft:stone_bricks
@@ -369,8 +367,7 @@ fill ~-118 ~-18 ~-162 ~-117 ~-18 ~-162 minecraft:polished_andesite
 setblock ~-111 ~-18 ~-162 minecraft:stone_bricks
 fill ~-94 ~-18 ~-162 ~-92 ~-18 ~-162 minecraft:stone_bricks
 setblock ~-100 ~-18 ~-162 minecraft:stone_bricks
-fill ~-84 ~-18 ~-162 ~-83 ~-16 ~-162 minecraft:stone
-fill ~-84 ~-14 ~-162 ~-83 ~-4 ~-162 minecraft:stone
+fill ~-84 ~-18 ~-162 ~-83 ~-4 ~-162 minecraft:stone
 fill ~-91 ~-18 ~-162 ~-89 ~-18 ~-162 minecraft:polished_andesite
 fill ~-86 ~-18 ~-162 ~-85 ~-18 ~-162 minecraft:stone_bricks
 fill ~-116 ~-18 ~-162 ~-115 ~-18 ~-162 minecraft:stone_bricks
@@ -420,8 +417,8 @@ setblock ~-84 ~-18 ~-160 minecraft:stone_bricks
 fill ~-122 ~-18 ~-160 ~-115 ~-18 ~-160 minecraft:stone_bricks
 fill ~-89 ~-18 ~-159 ~-86 ~-18 ~-159 minecraft:polished_andesite
 setblock ~-90 ~-18 ~-159 minecraft:stone_bricks
-setblock ~-122 ~-18 ~-159 minecraft:polished_andesite
 setblock ~-91 ~-18 ~-159 minecraft:polished_andesite
+setblock ~-122 ~-18 ~-159 minecraft:polished_andesite
 fill ~-106 ~-18 ~-159 ~-103 ~-18 ~-159 minecraft:stone_bricks
 setblock ~-85 ~-18 ~-159 minecraft:stone_bricks
 fill ~-84 ~-18 ~-159 ~-83 ~-18 ~-159 minecraft:polished_andesite
@@ -462,8 +459,8 @@ fill ~-90 ~-18 ~-155 ~-88 ~-18 ~-155 minecraft:stone_bricks
 fill ~-86 ~-18 ~-155 ~-85 ~-18 ~-155 minecraft:stone_bricks
 fill ~-104 ~-18 ~-155 ~-103 ~-18 ~-155 minecraft:stone_bricks
 setblock ~-121 ~-18 ~-155 minecraft:polished_andesite
-setblock ~-120 ~-18 ~-155 minecraft:stone_bricks
 setblock ~-91 ~-18 ~-155 minecraft:polished_andesite
+setblock ~-120 ~-18 ~-155 minecraft:stone_bricks
 setblock ~-122 ~-18 ~-155 minecraft:stone_bricks
 fill ~-106 ~-18 ~-155 ~-105 ~-18 ~-155 minecraft:polished_andesite
 setblock ~-87 ~-18 ~-155 minecraft:polished_andesite
@@ -490,11 +487,11 @@ setblock ~-117 ~-18 ~-152 minecraft:polished_andesite
 fill ~-122 ~-18 ~-152 ~-118 ~-18 ~-152 minecraft:stone_bricks
 fill ~-106 ~-18 ~-152 ~-104 ~-18 ~-152 minecraft:stone_bricks
 fill ~-86 ~-18 ~-152 ~-85 ~-18 ~-152 minecraft:stone_bricks
+setblock ~-88 ~-18 ~-152 minecraft:stone_bricks
 setblock ~-103 ~-18 ~-152 minecraft:polished_andesite
 fill ~-91 ~-18 ~-152 ~-90 ~-18 ~-152 minecraft:stone_bricks
 fill ~-84 ~-18 ~-152 ~-83 ~-18 ~-152 minecraft:polished_andesite
 setblock ~-87 ~-18 ~-152 minecraft:polished_andesite
-setblock ~-88 ~-18 ~-152 minecraft:stone_bricks
 setblock ~-89 ~-18 ~-152 minecraft:polished_andesite
 fill ~-113 ~-18 ~-151 ~-111 ~-18 ~-151 minecraft:stone_bricks
 setblock ~-110 ~-18 ~-151 minecraft:polished_andesite
@@ -720,27 +717,25 @@ fill ~-102 ~-17 ~-160 ~-102 ~-15 ~-160 minecraft:polished_deepslate
 fill ~-102 ~-13 ~-160 ~-102 ~-11 ~-160 minecraft:polished_deepslate
 fill ~-92 ~-17 ~-160 ~-92 ~-15 ~-160 minecraft:polished_deepslate
 fill ~-92 ~-13 ~-160 ~-92 ~-11 ~-160 minecraft:polished_deepslate
-setblock ~-97 ~-17 ~-160 minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false,powered=false]
-fill ~-96 ~-17 ~-160 ~-93 ~-17 ~-160 minecraft:deepslate_bricks
 fill ~-101 ~-17 ~-160 ~-98 ~-17 ~-160 minecraft:deepslate_bricks
-fill ~-107 ~-17 ~-159 ~-107 ~-15 ~-159 minecraft:stripped_dark_oak_log
-fill ~-107 ~-13 ~-159 ~-107 ~-11 ~-159 minecraft:stripped_dark_oak_log
-setblock ~-112 ~-17 ~-159 minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
-setblock ~-100 ~-17 ~-159 minecraft:barrel[facing=up]
-setblock ~-100 ~-13 ~-159 minecraft:barrel[facing=up]
+fill ~-96 ~-17 ~-160 ~-93 ~-17 ~-160 minecraft:deepslate_bricks
+setblock ~-94 ~-17 ~-159 minecraft:crafting_table
 setblock ~-99 ~-17 ~-159 minecraft:furnace[facing=south]
 fill ~-115 ~-17 ~-159 ~-113 ~-15 ~-159 minecraft:polished_granite
-setblock ~-94 ~-17 ~-159 minecraft:crafting_table
 fill ~-116 ~-17 ~-159 ~-116 ~-15 ~-159 minecraft:stripped_dark_oak_log
 fill ~-116 ~-13 ~-159 ~-116 ~-11 ~-159 minecraft:stripped_dark_oak_log
 fill ~-111 ~-17 ~-159 ~-108 ~-17 ~-159 minecraft:polished_granite
+fill ~-107 ~-17 ~-159 ~-107 ~-15 ~-159 minecraft:stripped_dark_oak_log
+fill ~-107 ~-13 ~-159 ~-107 ~-11 ~-159 minecraft:stripped_dark_oak_log
+setblock ~-100 ~-17 ~-159 minecraft:barrel[facing=up]
+setblock ~-100 ~-13 ~-159 minecraft:barrel[facing=up]
 setblock ~-114 ~-17 ~-158 minecraft:flower_pot
 setblock ~-101 ~-17 ~-158 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-101 ~-13 ~-158 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-109 ~-17 ~-158 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-fill ~-85 ~-17 ~-157 ~-83 ~-17 ~-157 minecraft:stone_bricks
 setblock ~-115 ~-17 ~-157 minecraft:barrel[facing=up]
 setblock ~-115 ~-13 ~-157 minecraft:barrel[facing=up]
+fill ~-85 ~-17 ~-157 ~-83 ~-17 ~-157 minecraft:stone_bricks
 fill ~-122 ~-17 ~-157 ~-122 ~-4 ~-157 minecraft:stone
 fill ~-122 ~-17 ~-156 ~-121 ~-4 ~-156 minecraft:stone
 fill ~-99 ~-17 ~-157 ~-95 ~-17 ~-155 minecraft:red_carpet
@@ -748,60 +743,55 @@ fill ~-99 ~-13 ~-157 ~-95 ~-13 ~-155 minecraft:red_carpet
 fill ~-113 ~-17 ~-156 ~-110 ~-17 ~-155 minecraft:red_carpet
 fill ~-113 ~-13 ~-156 ~-110 ~-13 ~-155 minecraft:red_carpet
 fill ~-122 ~-17 ~-155 ~-122 ~-4 ~-155 minecraft:stone
-setblock ~-115 ~-17 ~-154 minecraft:furnace[facing=east]
 setblock ~-101 ~-17 ~-154 minecraft:composter
+setblock ~-115 ~-17 ~-154 minecraft:furnace[facing=east]
 fill ~-102 ~-17 ~-159 ~-102 ~-17 ~-153 minecraft:deepslate_bricks
 fill ~-102 ~-13 ~-159 ~-102 ~-13 ~-153 minecraft:deepslate_bricks
 fill ~-92 ~-17 ~-159 ~-92 ~-17 ~-153 minecraft:deepslate_bricks
 fill ~-92 ~-13 ~-159 ~-92 ~-13 ~-153 minecraft:deepslate_bricks
-fill ~-116 ~-17 ~-158 ~-116 ~-17 ~-153 minecraft:polished_granite
-fill ~-116 ~-13 ~-158 ~-116 ~-13 ~-153 minecraft:polished_granite
 fill ~-107 ~-17 ~-158 ~-107 ~-17 ~-153 minecraft:polished_granite
 fill ~-107 ~-13 ~-158 ~-107 ~-13 ~-153 minecraft:polished_granite
+fill ~-116 ~-17 ~-158 ~-116 ~-17 ~-153 minecraft:polished_granite
+fill ~-116 ~-13 ~-158 ~-116 ~-13 ~-153 minecraft:polished_granite
 fill ~-112 ~-17 ~-153 ~-110 ~-17 ~-153 minecraft:spruce_planks
 setblock ~-94 ~-17 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
-fill ~-97 ~-17 ~-153 ~-95 ~-17 ~-153 minecraft:dark_oak_planks
 setblock ~-109 ~-17 ~-153 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+fill ~-97 ~-17 ~-153 ~-95 ~-17 ~-153 minecraft:dark_oak_planks
 fill ~-102 ~-17 ~-152 ~-102 ~-15 ~-152 minecraft:polished_deepslate
 fill ~-102 ~-13 ~-152 ~-102 ~-11 ~-152 minecraft:polished_deepslate
-fill ~-101 ~-17 ~-152 ~-101 ~-16 ~-152 minecraft:deepslate_bricks
-fill ~-101 ~-12 ~-152 ~-101 ~-11 ~-152 minecraft:deepslate_bricks
 fill ~-92 ~-17 ~-152 ~-92 ~-15 ~-152 minecraft:polished_deepslate
 fill ~-92 ~-13 ~-152 ~-92 ~-11 ~-152 minecraft:polished_deepslate
-fill ~-107 ~-17 ~-152 ~-107 ~-15 ~-152 minecraft:stripped_dark_oak_log
-fill ~-107 ~-13 ~-152 ~-107 ~-11 ~-152 minecraft:stripped_dark_oak_log
-setblock ~-114 ~-17 ~-152 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~-113 ~-17 ~-152 ~-108 ~-16 ~-152 minecraft:polished_granite
-setblock ~-100 ~-17 ~-152 minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~-99 ~-17 ~-152 ~-93 ~-16 ~-152 minecraft:deepslate_bricks
-fill ~-99 ~-12 ~-152 ~-93 ~-11 ~-152 minecraft:deepslate_bricks
-fill ~-115 ~-17 ~-152 ~-115 ~-16 ~-152 minecraft:polished_granite
+fill ~-101 ~-17 ~-152 ~-101 ~-16 ~-152 minecraft:deepslate_bricks
+fill ~-101 ~-12 ~-152 ~-101 ~-11 ~-152 minecraft:deepslate_bricks
 fill ~-116 ~-17 ~-152 ~-116 ~-15 ~-152 minecraft:stripped_dark_oak_log
 fill ~-116 ~-13 ~-152 ~-116 ~-11 ~-152 minecraft:stripped_dark_oak_log
+fill ~-115 ~-17 ~-152 ~-115 ~-16 ~-152 minecraft:polished_granite
+fill ~-107 ~-17 ~-152 ~-107 ~-15 ~-152 minecraft:stripped_dark_oak_log
+fill ~-107 ~-13 ~-152 ~-107 ~-11 ~-152 minecraft:stripped_dark_oak_log
+fill ~-99 ~-17 ~-152 ~-93 ~-16 ~-152 minecraft:deepslate_bricks
+fill ~-99 ~-12 ~-152 ~-93 ~-11 ~-152 minecraft:deepslate_bricks
 setblock ~-122 ~-17 ~-148 minecraft:redstone_ore
 fill ~-84 ~-17 ~-147 ~-83 ~-17 ~-147 minecraft:polished_granite
 fill ~-85 ~-17 ~-147 ~-85 ~-15 ~-147 minecraft:stripped_dark_oak_log
 fill ~-92 ~-17 ~-146 ~-92 ~-15 ~-146 minecraft:polished_andesite
 fill ~-92 ~-13 ~-146 ~-92 ~-11 ~-146 minecraft:polished_andesite
 setblock ~-83 ~-17 ~-146 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~-101 ~-17 ~-146 ~-98 ~-17 ~-146 minecraft:stone_bricks
-setblock ~-97 ~-17 ~-146 minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~-85 ~-17 ~-146 ~-85 ~-16 ~-146 minecraft:polished_granite
+fill ~-101 ~-17 ~-146 ~-98 ~-17 ~-146 minecraft:stone_bricks
 fill ~-96 ~-17 ~-146 ~-93 ~-17 ~-146 minecraft:stone_bricks
 fill ~-102 ~-17 ~-146 ~-102 ~-15 ~-146 minecraft:polished_andesite
 fill ~-102 ~-13 ~-146 ~-102 ~-11 ~-146 minecraft:polished_andesite
+fill ~-115 ~-17 ~-145 ~-113 ~-15 ~-145 minecraft:mud_bricks
+setblock ~-95 ~-17 ~-145 minecraft:crafting_table
 fill ~-116 ~-17 ~-145 ~-116 ~-15 ~-145 minecraft:stripped_spruce_log
 fill ~-116 ~-13 ~-145 ~-116 ~-11 ~-145 minecraft:stripped_spruce_log
 fill ~-111 ~-17 ~-145 ~-108 ~-17 ~-145 minecraft:mud_bricks
-setblock ~-112 ~-17 ~-145 minecraft:birch_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+setblock ~-94 ~-17 ~-145 minecraft:composter
 fill ~-107 ~-17 ~-145 ~-107 ~-15 ~-145 minecraft:stripped_spruce_log
 fill ~-107 ~-13 ~-145 ~-107 ~-11 ~-145 minecraft:stripped_spruce_log
-setblock ~-95 ~-17 ~-145 minecraft:crafting_table
-setblock ~-94 ~-17 ~-145 minecraft:composter
-setblock ~-85 ~-17 ~-145 minecraft:spruce_door[facing=west,half=lower,hinge=left,open=false,powered=false]
-fill ~-115 ~-17 ~-145 ~-113 ~-15 ~-145 minecraft:mud_bricks
-setblock ~-110 ~-17 ~-144 minecraft:barrel[facing=up]
 setblock ~-101 ~-17 ~-144 minecraft:crafting_table
+setblock ~-110 ~-17 ~-144 minecraft:barrel[facing=up]
 setblock ~-84 ~-17 ~-143 minecraft:composter
 setblock ~-108 ~-17 ~-143 minecraft:spruce_fence[east=true,west=false,south=true,north=false,waterlogged=false]
 setblock ~-108 ~-17 ~-142 minecraft:crafting_table
@@ -817,73 +807,69 @@ fill ~-102 ~-17 ~-145 ~-102 ~-17 ~-139 minecraft:stone_bricks
 fill ~-102 ~-13 ~-145 ~-102 ~-13 ~-139 minecraft:stone_bricks
 fill ~-92 ~-17 ~-145 ~-92 ~-17 ~-139 minecraft:stone_bricks
 fill ~-92 ~-13 ~-145 ~-92 ~-13 ~-139 minecraft:stone_bricks
-fill ~-116 ~-17 ~-144 ~-116 ~-17 ~-139 minecraft:mud_bricks
-fill ~-116 ~-13 ~-144 ~-116 ~-13 ~-139 minecraft:mud_bricks
 fill ~-107 ~-17 ~-144 ~-107 ~-17 ~-139 minecraft:mud_bricks
 fill ~-107 ~-13 ~-144 ~-107 ~-13 ~-139 minecraft:mud_bricks
+fill ~-116 ~-17 ~-144 ~-116 ~-17 ~-139 minecraft:mud_bricks
+fill ~-116 ~-13 ~-144 ~-116 ~-13 ~-139 minecraft:mud_bricks
 fill ~-97 ~-17 ~-139 ~-95 ~-17 ~-139 minecraft:spruce_planks
 setblock ~-94 ~-17 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
-fill ~-112 ~-17 ~-139 ~-110 ~-17 ~-139 minecraft:birch_planks
+fill ~-84 ~-17 ~-139 ~-83 ~-17 ~-139 minecraft:polished_granite
 setblock ~-109 ~-17 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
 fill ~-85 ~-17 ~-139 ~-85 ~-15 ~-139 minecraft:stripped_dark_oak_log
-fill ~-84 ~-17 ~-139 ~-83 ~-17 ~-139 minecraft:polished_granite
-fill ~-116 ~-17 ~-138 ~-116 ~-15 ~-138 minecraft:stripped_spruce_log
-fill ~-116 ~-13 ~-138 ~-116 ~-11 ~-138 minecraft:stripped_spruce_log
+fill ~-112 ~-17 ~-139 ~-110 ~-17 ~-139 minecraft:birch_planks
 fill ~-92 ~-17 ~-138 ~-92 ~-15 ~-138 minecraft:polished_andesite
 fill ~-92 ~-13 ~-138 ~-92 ~-11 ~-138 minecraft:polished_andesite
-setblock ~-114 ~-17 ~-138 minecraft:birch_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~-115 ~-17 ~-138 ~-115 ~-16 ~-138 minecraft:mud_bricks
+fill ~-113 ~-17 ~-138 ~-108 ~-16 ~-138 minecraft:mud_bricks
 fill ~-99 ~-17 ~-138 ~-93 ~-16 ~-138 minecraft:stone_bricks
 fill ~-99 ~-12 ~-138 ~-93 ~-11 ~-138 minecraft:stone_bricks
-fill ~-107 ~-17 ~-138 ~-107 ~-15 ~-138 minecraft:stripped_spruce_log
-fill ~-107 ~-13 ~-138 ~-107 ~-11 ~-138 minecraft:stripped_spruce_log
 fill ~-101 ~-17 ~-138 ~-101 ~-16 ~-138 minecraft:stone_bricks
 fill ~-101 ~-12 ~-138 ~-101 ~-11 ~-138 minecraft:stone_bricks
-fill ~-113 ~-17 ~-138 ~-108 ~-16 ~-138 minecraft:mud_bricks
-setblock ~-100 ~-17 ~-138 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~-115 ~-17 ~-138 ~-115 ~-16 ~-138 minecraft:mud_bricks
+fill ~-116 ~-17 ~-138 ~-116 ~-15 ~-138 minecraft:stripped_spruce_log
+fill ~-116 ~-13 ~-138 ~-116 ~-11 ~-138 minecraft:stripped_spruce_log
+fill ~-107 ~-17 ~-138 ~-107 ~-15 ~-138 minecraft:stripped_spruce_log
+fill ~-107 ~-13 ~-138 ~-107 ~-11 ~-138 minecraft:stripped_spruce_log
 fill ~-102 ~-17 ~-138 ~-102 ~-15 ~-138 minecraft:polished_andesite
 fill ~-102 ~-13 ~-138 ~-102 ~-11 ~-138 minecraft:polished_andesite
-fill ~-95 ~-17 ~-135 ~-85 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-120 ~-17 ~-135 minecraft:stone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~-96 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-114 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-113 ~-17 ~-135 ~-101 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-100 ~-17 ~-135 minecraft:stone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~-83 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-84 ~-17 ~-135 minecraft:stone_bricks
 fill ~-122 ~-17 ~-135 ~-121 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-83 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+fill ~-95 ~-17 ~-135 ~-85 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-96 ~-17 ~-135 minecraft:stone_brick_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-120 ~-17 ~-135 minecraft:stone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-84 ~-17 ~-135 minecraft:stone_bricks
 setblock ~-119 ~-17 ~-134 minecraft:stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-115 ~-17 ~-134 minecraft:stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-101 ~-16 ~-160 ~-101 ~-15 ~-160 minecraft:deepslate_bricks
 fill ~-101 ~-12 ~-160 ~-101 ~-11 ~-160 minecraft:deepslate_bricks
-setblock ~-97 ~-16 ~-160 minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~-100 ~-16 ~-160 ~-100 ~-15 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-100 ~-12 ~-160 ~-100 ~-11 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-99 ~-16 ~-160 ~-98 ~-15 ~-160 minecraft:deepslate_bricks
 fill ~-96 ~-16 ~-160 ~-96 ~-15 ~-160 minecraft:deepslate_bricks
 fill ~-96 ~-12 ~-160 ~-96 ~-11 ~-160 minecraft:deepslate_bricks
+fill ~-100 ~-16 ~-160 ~-100 ~-15 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-100 ~-12 ~-160 ~-100 ~-11 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-93 ~-16 ~-160 ~-93 ~-15 ~-160 minecraft:deepslate_bricks
 fill ~-93 ~-12 ~-160 ~-93 ~-11 ~-160 minecraft:deepslate_bricks
 fill ~-95 ~-16 ~-160 ~-94 ~-15 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-95 ~-12 ~-160 ~-94 ~-11 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-112 ~-16 ~-159 minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~-110 ~-16 ~-159 ~-109 ~-15 ~-159 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-110 ~-12 ~-159 ~-109 ~-11 ~-159 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-111 ~-16 ~-159 ~-111 ~-15 ~-159 minecraft:polished_granite
 fill ~-111 ~-12 ~-159 ~-111 ~-11 ~-159 minecraft:polished_granite
 fill ~-102 ~-16 ~-159 ~-102 ~-15 ~-159 minecraft:deepslate_bricks
 fill ~-102 ~-12 ~-159 ~-102 ~-11 ~-159 minecraft:deepslate_bricks
-fill ~-92 ~-16 ~-159 ~-92 ~-15 ~-159 minecraft:deepslate_bricks
-fill ~-92 ~-12 ~-159 ~-92 ~-11 ~-159 minecraft:deepslate_bricks
 fill ~-108 ~-16 ~-159 ~-108 ~-15 ~-159 minecraft:polished_granite
 fill ~-108 ~-12 ~-159 ~-108 ~-11 ~-159 minecraft:polished_granite
-fill ~-116 ~-16 ~-158 ~-116 ~-15 ~-158 minecraft:polished_granite
-fill ~-116 ~-12 ~-158 ~-116 ~-11 ~-158 minecraft:polished_granite
-setblock ~-109 ~-16 ~-158 minecraft:spruce_pressure_plate
+fill ~-110 ~-16 ~-159 ~-109 ~-15 ~-159 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-110 ~-12 ~-159 ~-109 ~-11 ~-159 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-92 ~-16 ~-159 ~-92 ~-15 ~-159 minecraft:deepslate_bricks
+fill ~-92 ~-12 ~-159 ~-92 ~-11 ~-159 minecraft:deepslate_bricks
 fill ~-107 ~-16 ~-158 ~-107 ~-15 ~-158 minecraft:polished_granite
 fill ~-107 ~-12 ~-158 ~-107 ~-11 ~-158 minecraft:polished_granite
 setblock ~-101 ~-16 ~-158 minecraft:spruce_pressure_plate
 setblock ~-101 ~-12 ~-158 minecraft:spruce_pressure_plate
+setblock ~-109 ~-16 ~-158 minecraft:spruce_pressure_plate
+fill ~-116 ~-16 ~-158 ~-116 ~-15 ~-158 minecraft:polished_granite
+fill ~-116 ~-12 ~-158 ~-116 ~-11 ~-158 minecraft:polished_granite
 fill ~-102 ~-16 ~-158 ~-102 ~-15 ~-157 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-102 ~-12 ~-158 ~-102 ~-11 ~-157 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-92 ~-16 ~-158 ~-92 ~-15 ~-157 minecraft:yellow_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -893,95 +879,86 @@ fill ~-116 ~-12 ~-157 ~-116 ~-11 ~-157 minecraft:orange_stained_glass_pane[east=
 fill ~-107 ~-16 ~-157 ~-107 ~-15 ~-157 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-107 ~-12 ~-157 ~-107 ~-11 ~-157 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-85 ~-16 ~-157 ~-83 ~-16 ~-157 minecraft:stone_brick_slab
-fill ~-116 ~-16 ~-156 ~-116 ~-15 ~-153 minecraft:polished_granite
-fill ~-116 ~-12 ~-156 ~-116 ~-11 ~-153 minecraft:polished_granite
 fill ~-107 ~-16 ~-156 ~-107 ~-15 ~-153 minecraft:polished_granite
 fill ~-107 ~-12 ~-156 ~-107 ~-11 ~-153 minecraft:polished_granite
+fill ~-116 ~-16 ~-156 ~-116 ~-15 ~-153 minecraft:polished_granite
+fill ~-116 ~-12 ~-156 ~-116 ~-11 ~-153 minecraft:polished_granite
 fill ~-102 ~-16 ~-156 ~-102 ~-15 ~-153 minecraft:deepslate_bricks
 fill ~-102 ~-12 ~-156 ~-102 ~-11 ~-153 minecraft:deepslate_bricks
 fill ~-92 ~-16 ~-156 ~-92 ~-15 ~-153 minecraft:deepslate_bricks
 fill ~-92 ~-12 ~-156 ~-92 ~-11 ~-153 minecraft:deepslate_bricks
+setblock ~-95 ~-16 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-110 ~-16 ~-153 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 fill ~-97 ~-16 ~-153 ~-96 ~-16 ~-153 minecraft:dark_oak_planks
 fill ~-112 ~-16 ~-153 ~-111 ~-16 ~-153 minecraft:spruce_planks
-setblock ~-95 ~-16 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-114 ~-16 ~-152 minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-setblock ~-100 ~-16 ~-152 minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~-84 ~-16 ~-147 ~-84 ~-15 ~-147 minecraft:polished_granite
 fill ~-83 ~-16 ~-147 ~-83 ~-15 ~-147 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-84 ~-16 ~-147 ~-84 ~-15 ~-147 minecraft:polished_granite
 fill ~-96 ~-16 ~-146 ~-96 ~-15 ~-146 minecraft:stone_bricks
 fill ~-96 ~-12 ~-146 ~-96 ~-11 ~-146 minecraft:stone_bricks
-fill ~-93 ~-16 ~-146 ~-93 ~-15 ~-146 minecraft:stone_bricks
-fill ~-93 ~-12 ~-146 ~-93 ~-11 ~-146 minecraft:stone_bricks
-setblock ~-97 ~-16 ~-146 minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~-101 ~-16 ~-146 ~-101 ~-15 ~-146 minecraft:stone_bricks
-fill ~-101 ~-12 ~-146 ~-101 ~-11 ~-146 minecraft:stone_bricks
 fill ~-100 ~-16 ~-146 ~-100 ~-15 ~-146 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-100 ~-12 ~-146 ~-100 ~-11 ~-146 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-93 ~-16 ~-146 ~-93 ~-15 ~-146 minecraft:stone_bricks
+fill ~-93 ~-12 ~-146 ~-93 ~-11 ~-146 minecraft:stone_bricks
 fill ~-95 ~-16 ~-146 ~-94 ~-15 ~-146 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-95 ~-12 ~-146 ~-94 ~-11 ~-146 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-101 ~-16 ~-146 ~-101 ~-15 ~-146 minecraft:stone_bricks
+fill ~-101 ~-12 ~-146 ~-101 ~-11 ~-146 minecraft:stone_bricks
 fill ~-99 ~-16 ~-146 ~-98 ~-15 ~-146 minecraft:stone_bricks
-setblock ~-85 ~-16 ~-145 minecraft:spruce_door[facing=west,half=upper,hinge=left,open=false,powered=false]
-fill ~-102 ~-16 ~-145 ~-102 ~-15 ~-145 minecraft:stone_bricks
-fill ~-102 ~-12 ~-145 ~-102 ~-11 ~-145 minecraft:stone_bricks
-fill ~-108 ~-16 ~-145 ~-108 ~-15 ~-145 minecraft:mud_bricks
-fill ~-108 ~-12 ~-145 ~-108 ~-11 ~-145 minecraft:mud_bricks
-fill ~-92 ~-16 ~-145 ~-92 ~-15 ~-145 minecraft:stone_bricks
-fill ~-92 ~-12 ~-145 ~-92 ~-11 ~-145 minecraft:stone_bricks
-fill ~-110 ~-16 ~-145 ~-109 ~-15 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-110 ~-12 ~-145 ~-109 ~-11 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-112 ~-16 ~-145 minecraft:birch_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~-111 ~-16 ~-145 ~-111 ~-15 ~-145 minecraft:mud_bricks
 fill ~-111 ~-12 ~-145 ~-111 ~-11 ~-145 minecraft:mud_bricks
-fill ~-116 ~-16 ~-144 ~-116 ~-15 ~-144 minecraft:mud_bricks
-fill ~-116 ~-12 ~-144 ~-116 ~-11 ~-144 minecraft:mud_bricks
+fill ~-102 ~-16 ~-145 ~-102 ~-15 ~-145 minecraft:stone_bricks
+fill ~-102 ~-12 ~-145 ~-102 ~-11 ~-145 minecraft:stone_bricks
+fill ~-92 ~-16 ~-145 ~-92 ~-15 ~-145 minecraft:stone_bricks
+fill ~-92 ~-12 ~-145 ~-92 ~-11 ~-145 minecraft:stone_bricks
+fill ~-108 ~-16 ~-145 ~-108 ~-15 ~-145 minecraft:mud_bricks
+fill ~-108 ~-12 ~-145 ~-108 ~-11 ~-145 minecraft:mud_bricks
+fill ~-110 ~-16 ~-145 ~-109 ~-15 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-110 ~-12 ~-145 ~-109 ~-11 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-107 ~-16 ~-144 ~-107 ~-15 ~-144 minecraft:mud_bricks
 fill ~-107 ~-12 ~-144 ~-107 ~-11 ~-144 minecraft:mud_bricks
-fill ~-85 ~-16 ~-144 ~-85 ~-16 ~-143 minecraft:polished_granite
-fill ~-102 ~-16 ~-144 ~-102 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-102 ~-12 ~-144 ~-102 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-116 ~-16 ~-144 ~-116 ~-15 ~-144 minecraft:mud_bricks
+fill ~-116 ~-12 ~-144 ~-116 ~-11 ~-144 minecraft:mud_bricks
 fill ~-92 ~-16 ~-144 ~-92 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-92 ~-12 ~-144 ~-92 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-107 ~-16 ~-143 ~-107 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-107 ~-12 ~-143 ~-107 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-108 ~-16 ~-143 minecraft:spruce_pressure_plate
+fill ~-102 ~-16 ~-144 ~-102 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-102 ~-12 ~-144 ~-102 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-85 ~-16 ~-144 ~-85 ~-16 ~-143 minecraft:polished_granite
 fill ~-116 ~-16 ~-143 ~-116 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-116 ~-12 ~-143 ~-116 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~-108 ~-16 ~-143 minecraft:spruce_pressure_plate
+fill ~-107 ~-16 ~-143 ~-107 ~-15 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-107 ~-12 ~-143 ~-107 ~-11 ~-143 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-85 ~-16 ~-142 ~-85 ~-15 ~-141 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-85 ~-16 ~-140 ~-85 ~-15 ~-140 minecraft:polished_granite
+fill ~-107 ~-16 ~-142 ~-107 ~-15 ~-139 minecraft:mud_bricks
+fill ~-107 ~-12 ~-142 ~-107 ~-11 ~-139 minecraft:mud_bricks
 fill ~-102 ~-16 ~-142 ~-102 ~-15 ~-139 minecraft:stone_bricks
 fill ~-102 ~-12 ~-142 ~-102 ~-11 ~-139 minecraft:stone_bricks
 fill ~-92 ~-16 ~-142 ~-92 ~-15 ~-139 minecraft:stone_bricks
 fill ~-92 ~-12 ~-142 ~-92 ~-11 ~-139 minecraft:stone_bricks
 fill ~-116 ~-16 ~-142 ~-116 ~-15 ~-139 minecraft:mud_bricks
 fill ~-116 ~-12 ~-142 ~-116 ~-11 ~-139 minecraft:mud_bricks
-fill ~-107 ~-16 ~-142 ~-107 ~-15 ~-139 minecraft:mud_bricks
-fill ~-107 ~-12 ~-142 ~-107 ~-11 ~-139 minecraft:mud_bricks
-fill ~-112 ~-16 ~-139 ~-111 ~-16 ~-139 minecraft:birch_planks
 fill ~-97 ~-16 ~-139 ~-96 ~-16 ~-139 minecraft:spruce_planks
-setblock ~-110 ~-16 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
-fill ~-83 ~-16 ~-139 ~-83 ~-15 ~-139 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-95 ~-16 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 fill ~-84 ~-16 ~-139 ~-84 ~-15 ~-139 minecraft:polished_granite
-setblock ~-100 ~-16 ~-138 minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-setblock ~-114 ~-16 ~-138 minecraft:birch_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+fill ~-112 ~-16 ~-139 ~-111 ~-16 ~-139 minecraft:birch_planks
+fill ~-83 ~-16 ~-139 ~-83 ~-15 ~-139 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-110 ~-16 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-95 ~-16 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-84 ~-16 ~-135 minecraft:stone_brick_slab
-setblock ~-83 ~-15 ~-162 minecraft:redstone_ore
-setblock ~-84 ~-15 ~-162 minecraft:stone
 setblock ~-97 ~-15 ~-160 minecraft:chiseled_deepslate
 setblock ~-112 ~-15 ~-159 minecraft:stripped_dark_oak_log
+setblock ~-109 ~-15 ~-156 minecraft:lantern[hanging=true]
+setblock ~-109 ~-11 ~-156 minecraft:lantern[hanging=true]
 setblock ~-98 ~-15 ~-156 minecraft:lantern[hanging=true]
 setblock ~-98 ~-11 ~-156 minecraft:lantern[hanging=true]
 setblock ~-113 ~-15 ~-156 minecraft:lantern[hanging=true]
 setblock ~-113 ~-11 ~-156 minecraft:lantern[hanging=true]
 setblock ~-94 ~-15 ~-156 minecraft:lantern[hanging=true]
 setblock ~-94 ~-11 ~-156 minecraft:lantern[hanging=true]
-setblock ~-109 ~-15 ~-156 minecraft:lantern[hanging=true]
-setblock ~-109 ~-11 ~-156 minecraft:lantern[hanging=true]
+setblock ~-96 ~-15 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-97 ~-15 ~-153 minecraft:dark_oak_planks
 setblock ~-112 ~-15 ~-153 minecraft:spruce_planks
 setblock ~-111 ~-15 ~-153 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-97 ~-15 ~-153 minecraft:dark_oak_planks
-setblock ~-96 ~-15 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~-115 ~-15 ~-152 ~-108 ~-15 ~-152 minecraft:polished_granite
 fill ~-115 ~-13 ~-152 ~-108 ~-11 ~-152 minecraft:polished_granite
 fill ~-101 ~-15 ~-152 ~-93 ~-15 ~-152 minecraft:deepslate_bricks
@@ -989,22 +966,22 @@ fill ~-101 ~-13 ~-152 ~-93 ~-13 ~-152 minecraft:deepslate_bricks
 setblock ~-97 ~-15 ~-146 minecraft:chiseled_stone_bricks
 setblock ~-112 ~-15 ~-145 minecraft:stripped_spruce_log
 fill ~-85 ~-15 ~-146 ~-85 ~-15 ~-143 minecraft:polished_granite
+setblock ~-109 ~-15 ~-142 minecraft:lantern[hanging=true]
+setblock ~-109 ~-11 ~-142 minecraft:lantern[hanging=true]
 setblock ~-98 ~-15 ~-142 minecraft:lantern[hanging=true]
 setblock ~-98 ~-11 ~-142 minecraft:lantern[hanging=true]
 setblock ~-113 ~-15 ~-142 minecraft:lantern[hanging=true]
 setblock ~-113 ~-11 ~-142 minecraft:lantern[hanging=true]
 setblock ~-94 ~-15 ~-142 minecraft:lantern[hanging=true]
 setblock ~-94 ~-11 ~-142 minecraft:lantern[hanging=true]
-setblock ~-109 ~-15 ~-142 minecraft:lantern[hanging=true]
-setblock ~-109 ~-11 ~-142 minecraft:lantern[hanging=true]
+setblock ~-96 ~-15 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-97 ~-15 ~-139 minecraft:spruce_planks
 setblock ~-111 ~-15 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-112 ~-15 ~-139 minecraft:birch_planks
-setblock ~-97 ~-15 ~-139 minecraft:spruce_planks
-setblock ~-96 ~-15 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
-fill ~-101 ~-15 ~-138 ~-93 ~-15 ~-138 minecraft:stone_bricks
-fill ~-101 ~-13 ~-138 ~-93 ~-13 ~-138 minecraft:stone_bricks
 fill ~-115 ~-15 ~-138 ~-108 ~-15 ~-138 minecraft:mud_bricks
 fill ~-115 ~-13 ~-138 ~-108 ~-11 ~-138 minecraft:mud_bricks
+fill ~-101 ~-15 ~-138 ~-93 ~-15 ~-138 minecraft:stone_bricks
+fill ~-101 ~-13 ~-138 ~-93 ~-13 ~-138 minecraft:stone_bricks
 fill ~-102 ~-14 ~-160 ~-92 ~-14 ~-160 minecraft:chiseled_deepslate
 fill ~-102 ~-9 ~-160 ~-92 ~-9 ~-160 minecraft:chiseled_deepslate
 fill ~-116 ~-14 ~-159 ~-107 ~-14 ~-159 minecraft:stripped_dark_oak_log
@@ -1015,16 +992,16 @@ fill ~-102 ~-14 ~-159 ~-102 ~-14 ~-153 minecraft:chiseled_deepslate
 fill ~-102 ~-9 ~-159 ~-102 ~-9 ~-153 minecraft:chiseled_deepslate
 fill ~-92 ~-14 ~-159 ~-92 ~-14 ~-153 minecraft:chiseled_deepslate
 fill ~-92 ~-9 ~-159 ~-92 ~-9 ~-153 minecraft:chiseled_deepslate
-fill ~-107 ~-14 ~-158 ~-107 ~-14 ~-153 minecraft:stripped_dark_oak_log
-fill ~-107 ~-9 ~-158 ~-107 ~-9 ~-153 minecraft:stripped_dark_oak_log
 fill ~-116 ~-14 ~-158 ~-116 ~-14 ~-153 minecraft:stripped_dark_oak_log
 fill ~-116 ~-9 ~-158 ~-116 ~-9 ~-153 minecraft:stripped_dark_oak_log
-fill ~-101 ~-14 ~-153 ~-98 ~-14 ~-153 minecraft:dark_oak_planks
+fill ~-107 ~-14 ~-158 ~-107 ~-14 ~-153 minecraft:stripped_dark_oak_log
+fill ~-107 ~-9 ~-158 ~-107 ~-9 ~-153 minecraft:stripped_dark_oak_log
 fill ~-115 ~-14 ~-153 ~-113 ~-14 ~-153 minecraft:spruce_planks
+setblock ~-97 ~-14 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-108 ~-14 ~-153 minecraft:spruce_planks
+fill ~-101 ~-14 ~-153 ~-98 ~-14 ~-153 minecraft:dark_oak_planks
 setblock ~-112 ~-14 ~-153 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-93 ~-14 ~-153 minecraft:dark_oak_planks
-setblock ~-97 ~-14 ~-153 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~-116 ~-14 ~-152 ~-107 ~-14 ~-152 minecraft:stripped_dark_oak_log
 fill ~-116 ~-9 ~-152 ~-107 ~-9 ~-152 minecraft:stripped_dark_oak_log
 fill ~-102 ~-14 ~-152 ~-92 ~-14 ~-152 minecraft:chiseled_deepslate
@@ -1044,12 +1021,12 @@ fill ~-116 ~-14 ~-144 ~-116 ~-14 ~-139 minecraft:stripped_spruce_log
 fill ~-116 ~-9 ~-144 ~-116 ~-9 ~-139 minecraft:stripped_spruce_log
 fill ~-107 ~-14 ~-144 ~-107 ~-14 ~-139 minecraft:stripped_spruce_log
 fill ~-107 ~-9 ~-144 ~-107 ~-9 ~-139 minecraft:stripped_spruce_log
-fill ~-115 ~-14 ~-139 ~-113 ~-14 ~-139 minecraft:birch_planks
-setblock ~-112 ~-14 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-93 ~-14 ~-139 minecraft:spruce_planks
-setblock ~-108 ~-14 ~-139 minecraft:birch_planks
-fill ~-101 ~-14 ~-139 ~-98 ~-14 ~-139 minecraft:spruce_planks
 setblock ~-97 ~-14 ~-139 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+fill ~-101 ~-14 ~-139 ~-98 ~-14 ~-139 minecraft:spruce_planks
+fill ~-115 ~-14 ~-139 ~-113 ~-14 ~-139 minecraft:birch_planks
+setblock ~-108 ~-14 ~-139 minecraft:birch_planks
+setblock ~-112 ~-14 ~-139 minecraft:birch_stairs[facing=west,half=bottom,shape=straight]
 fill ~-116 ~-14 ~-138 ~-107 ~-14 ~-138 minecraft:stripped_spruce_log
 fill ~-116 ~-9 ~-138 ~-107 ~-9 ~-138 minecraft:stripped_spruce_log
 fill ~-102 ~-14 ~-138 ~-92 ~-14 ~-138 minecraft:chiseled_stone_bricks
@@ -1058,22 +1035,22 @@ fill ~-101 ~-13 ~-160 ~-93 ~-13 ~-160 minecraft:deepslate_bricks
 fill ~-115 ~-13 ~-159 ~-108 ~-13 ~-159 minecraft:polished_granite
 setblock ~-93 ~-13 ~-158 minecraft:crafting_table
 setblock ~-114 ~-13 ~-158 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~-115 ~-13 ~-156 minecraft:furnace[facing=east]
 setblock ~-108 ~-13 ~-156 minecraft:barrel[facing=up]
+setblock ~-115 ~-13 ~-156 minecraft:furnace[facing=east]
 fill ~-101 ~-13 ~-156 ~-101 ~-13 ~-155 minecraft:composter
 setblock ~-93 ~-13 ~-155 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~-114 ~-13 ~-153 minecraft:crafting_table
 fill ~-85 ~-13 ~-147 ~-83 ~-13 ~-147 minecraft:stripped_dark_oak_log
 fill ~-101 ~-13 ~-146 ~-93 ~-13 ~-146 minecraft:stone_bricks
-setblock ~-97 ~-13 ~-145 minecraft:furnace[facing=south]
 fill ~-115 ~-13 ~-145 ~-108 ~-13 ~-145 minecraft:mud_bricks
-setblock ~-109 ~-13 ~-144 minecraft:crafting_table
+setblock ~-97 ~-13 ~-145 minecraft:furnace[facing=south]
+setblock ~-112 ~-13 ~-144 minecraft:barrel[facing=up]
 setblock ~-115 ~-13 ~-144 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-101 ~-13 ~-144 minecraft:flower_pot
-setblock ~-112 ~-13 ~-144 minecraft:barrel[facing=up]
+setblock ~-109 ~-13 ~-144 minecraft:crafting_table
 setblock ~-108 ~-13 ~-143 minecraft:flower_pot
-setblock ~-93 ~-13 ~-141 minecraft:crafting_table
 fill ~-101 ~-13 ~-141 ~-101 ~-12 ~-141 minecraft:bookshelf
+setblock ~-93 ~-13 ~-141 minecraft:crafting_table
 fill ~-85 ~-13 ~-146 ~-85 ~-13 ~-140 minecraft:stripped_dark_oak_log
 setblock ~-101 ~-13 ~-140 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-85 ~-13 ~-139 ~-83 ~-13 ~-139 minecraft:stripped_dark_oak_log
@@ -1081,13 +1058,13 @@ setblock ~-99 ~-13 ~-139 minecraft:spruce_fence[east=false,west=false,south=true
 setblock ~-114 ~-13 ~-139 minecraft:furnace[facing=north]
 fill ~-99 ~-12 ~-160 ~-99 ~-11 ~-160 minecraft:deepslate_bricks
 fill ~-98 ~-12 ~-160 ~-97 ~-11 ~-160 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-115 ~-12 ~-159 ~-114 ~-11 ~-159 minecraft:polished_granite
 fill ~-113 ~-12 ~-159 ~-112 ~-11 ~-159 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-115 ~-12 ~-159 ~-114 ~-11 ~-159 minecraft:polished_granite
 fill ~-100 ~-12 ~-152 ~-100 ~-11 ~-152 minecraft:yellow_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-98 ~-12 ~-146 ~-97 ~-11 ~-146 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-99 ~-12 ~-146 ~-99 ~-11 ~-146 minecraft:stone_bricks
-fill ~-113 ~-12 ~-145 ~-112 ~-11 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-115 ~-12 ~-145 ~-114 ~-11 ~-145 minecraft:mud_bricks
+fill ~-113 ~-12 ~-145 ~-112 ~-11 ~-145 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-99 ~-12 ~-139 minecraft:spruce_pressure_plate
 fill ~-100 ~-12 ~-138 ~-100 ~-11 ~-138 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-102 ~-10 ~-160 ~-92 ~-10 ~-152 minecraft:polished_deepslate
@@ -1097,87 +1074,87 @@ fill ~-116 ~-10 ~-145 ~-107 ~-10 ~-138 minecraft:packed_mud
 fill ~-122 ~-3 ~-162 ~-83 ~-3 ~-162 minecraft:stone
 setblock ~-83 ~-3 ~-161 minecraft:stone
 fill ~-122 ~-3 ~-161 ~-120 ~-3 ~-161 minecraft:stone
-setblock ~-98 ~-3 ~-161 minecraft:glowstone
 fill ~-118 ~-3 ~-161 ~-113 ~-3 ~-161 minecraft:stone
-setblock ~-91 ~-3 ~-161 minecraft:glowstone
+setblock ~-105 ~-3 ~-161 minecraft:glowstone
 fill ~-111 ~-3 ~-161 ~-106 ~-3 ~-161 minecraft:stone
 fill ~-104 ~-3 ~-161 ~-99 ~-3 ~-161 minecraft:stone
 fill ~-97 ~-3 ~-161 ~-92 ~-3 ~-161 minecraft:stone
-setblock ~-84 ~-3 ~-161 minecraft:glowstone
 setblock ~-119 ~-3 ~-161 minecraft:glowstone
-setblock ~-112 ~-3 ~-161 minecraft:glowstone
-setblock ~-105 ~-3 ~-161 minecraft:glowstone
+setblock ~-98 ~-3 ~-161 minecraft:glowstone
 fill ~-90 ~-3 ~-161 ~-85 ~-3 ~-161 minecraft:stone
+setblock ~-91 ~-3 ~-161 minecraft:glowstone
+setblock ~-84 ~-3 ~-161 minecraft:glowstone
+setblock ~-112 ~-3 ~-161 minecraft:glowstone
 fill ~-122 ~-3 ~-160 ~-83 ~-3 ~-155 minecraft:stone
 setblock ~-83 ~-3 ~-154 minecraft:stone
 fill ~-122 ~-3 ~-154 ~-120 ~-3 ~-154 minecraft:stone
-setblock ~-98 ~-3 ~-154 minecraft:glowstone
 fill ~-118 ~-3 ~-154 ~-113 ~-3 ~-154 minecraft:stone
-setblock ~-91 ~-3 ~-154 minecraft:glowstone
+setblock ~-105 ~-3 ~-154 minecraft:glowstone
 fill ~-111 ~-3 ~-154 ~-106 ~-3 ~-154 minecraft:stone
 fill ~-104 ~-3 ~-154 ~-99 ~-3 ~-154 minecraft:stone
 fill ~-97 ~-3 ~-154 ~-92 ~-3 ~-154 minecraft:stone
-setblock ~-84 ~-3 ~-154 minecraft:glowstone
 setblock ~-119 ~-3 ~-154 minecraft:glowstone
-setblock ~-112 ~-3 ~-154 minecraft:glowstone
-setblock ~-105 ~-3 ~-154 minecraft:glowstone
+setblock ~-98 ~-3 ~-154 minecraft:glowstone
 fill ~-90 ~-3 ~-154 ~-85 ~-3 ~-154 minecraft:stone
+setblock ~-91 ~-3 ~-154 minecraft:glowstone
+setblock ~-84 ~-3 ~-154 minecraft:glowstone
+setblock ~-112 ~-3 ~-154 minecraft:glowstone
 fill ~-122 ~-3 ~-153 ~-83 ~-3 ~-148 minecraft:stone
 setblock ~-83 ~-3 ~-147 minecraft:stone
 fill ~-122 ~-3 ~-147 ~-120 ~-3 ~-147 minecraft:stone
-setblock ~-98 ~-3 ~-147 minecraft:glowstone
 fill ~-118 ~-3 ~-147 ~-113 ~-3 ~-147 minecraft:stone
-setblock ~-91 ~-3 ~-147 minecraft:glowstone
+setblock ~-105 ~-3 ~-147 minecraft:glowstone
 fill ~-111 ~-3 ~-147 ~-106 ~-3 ~-147 minecraft:stone
 fill ~-104 ~-3 ~-147 ~-99 ~-3 ~-147 minecraft:stone
 fill ~-97 ~-3 ~-147 ~-92 ~-3 ~-147 minecraft:stone
-setblock ~-84 ~-3 ~-147 minecraft:glowstone
 setblock ~-119 ~-3 ~-147 minecraft:glowstone
-setblock ~-112 ~-3 ~-147 minecraft:glowstone
-setblock ~-105 ~-3 ~-147 minecraft:glowstone
+setblock ~-98 ~-3 ~-147 minecraft:glowstone
 fill ~-90 ~-3 ~-147 ~-85 ~-3 ~-147 minecraft:stone
+setblock ~-91 ~-3 ~-147 minecraft:glowstone
+setblock ~-84 ~-3 ~-147 minecraft:glowstone
+setblock ~-112 ~-3 ~-147 minecraft:glowstone
 fill ~-122 ~-3 ~-146 ~-83 ~-3 ~-141 minecraft:stone
 setblock ~-83 ~-3 ~-140 minecraft:stone
 fill ~-122 ~-3 ~-140 ~-120 ~-3 ~-140 minecraft:stone
-setblock ~-98 ~-3 ~-140 minecraft:glowstone
 fill ~-118 ~-3 ~-140 ~-113 ~-3 ~-140 minecraft:stone
-setblock ~-91 ~-3 ~-140 minecraft:glowstone
+setblock ~-105 ~-3 ~-140 minecraft:glowstone
 fill ~-111 ~-3 ~-140 ~-106 ~-3 ~-140 minecraft:stone
 fill ~-104 ~-3 ~-140 ~-99 ~-3 ~-140 minecraft:stone
 fill ~-97 ~-3 ~-140 ~-92 ~-3 ~-140 minecraft:stone
-setblock ~-84 ~-3 ~-140 minecraft:glowstone
 setblock ~-119 ~-3 ~-140 minecraft:glowstone
-setblock ~-112 ~-3 ~-140 minecraft:glowstone
-setblock ~-105 ~-3 ~-140 minecraft:glowstone
+setblock ~-98 ~-3 ~-140 minecraft:glowstone
 fill ~-90 ~-3 ~-140 ~-85 ~-3 ~-140 minecraft:stone
+setblock ~-91 ~-3 ~-140 minecraft:glowstone
+setblock ~-84 ~-3 ~-140 minecraft:glowstone
+setblock ~-112 ~-3 ~-140 minecraft:glowstone
 fill ~-122 ~-3 ~-139 ~-83 ~-3 ~-134 minecraft:stone
 setblock ~-83 ~-3 ~-133 minecraft:stone
 fill ~-122 ~-3 ~-133 ~-120 ~-3 ~-133 minecraft:stone
-setblock ~-98 ~-3 ~-133 minecraft:glowstone
 fill ~-118 ~-3 ~-133 ~-113 ~-3 ~-133 minecraft:stone
-setblock ~-91 ~-3 ~-133 minecraft:glowstone
+setblock ~-105 ~-3 ~-133 minecraft:glowstone
 fill ~-111 ~-3 ~-133 ~-106 ~-3 ~-133 minecraft:stone
 fill ~-104 ~-3 ~-133 ~-99 ~-3 ~-133 minecraft:stone
 fill ~-97 ~-3 ~-133 ~-92 ~-3 ~-133 minecraft:stone
-setblock ~-84 ~-3 ~-133 minecraft:glowstone
 setblock ~-119 ~-3 ~-133 minecraft:glowstone
-setblock ~-112 ~-3 ~-133 minecraft:glowstone
-setblock ~-105 ~-3 ~-133 minecraft:glowstone
+setblock ~-98 ~-3 ~-133 minecraft:glowstone
 fill ~-90 ~-3 ~-133 ~-85 ~-3 ~-133 minecraft:stone
+setblock ~-91 ~-3 ~-133 minecraft:glowstone
+setblock ~-84 ~-3 ~-133 minecraft:glowstone
+setblock ~-112 ~-3 ~-133 minecraft:glowstone
 fill ~-122 ~-3 ~-132 ~-83 ~-3 ~-127 minecraft:stone
 setblock ~-83 ~-3 ~-126 minecraft:stone
 fill ~-122 ~-3 ~-126 ~-120 ~-3 ~-126 minecraft:stone
-setblock ~-98 ~-3 ~-126 minecraft:glowstone
 fill ~-118 ~-3 ~-126 ~-113 ~-3 ~-126 minecraft:stone
-setblock ~-91 ~-3 ~-126 minecraft:glowstone
+setblock ~-105 ~-3 ~-126 minecraft:glowstone
 fill ~-111 ~-3 ~-126 ~-106 ~-3 ~-126 minecraft:stone
 fill ~-104 ~-3 ~-126 ~-99 ~-3 ~-126 minecraft:stone
 fill ~-97 ~-3 ~-126 ~-92 ~-3 ~-126 minecraft:stone
-setblock ~-84 ~-3 ~-126 minecraft:glowstone
 setblock ~-119 ~-3 ~-126 minecraft:glowstone
-setblock ~-112 ~-3 ~-126 minecraft:glowstone
-setblock ~-105 ~-3 ~-126 minecraft:glowstone
+setblock ~-98 ~-3 ~-126 minecraft:glowstone
 fill ~-90 ~-3 ~-126 ~-85 ~-3 ~-126 minecraft:stone
+setblock ~-91 ~-3 ~-126 minecraft:glowstone
+setblock ~-84 ~-3 ~-126 minecraft:glowstone
+setblock ~-112 ~-3 ~-126 minecraft:glowstone
 fill ~-122 ~-3 ~-125 ~-83 ~-3 ~-123 minecraft:stone
 fill ~-122 ~-2 ~-162 ~-83 ~-1 ~-123 minecraft:stone
 fill ~-122 ~0 ~-162 ~-83 ~0 ~-123 minecraft:barrier

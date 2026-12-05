@@ -410,10 +410,11 @@ for t in range(1200):
         kit.put(x, y + 1, z, 'minecraft:chorus_flower[age=5]') if rng.random() < 0.3 else None
 
 # ====================================================================== チェスト・鉱石・開始地点
+CHEST_SEP = [18]   # 1.9.307：野外のチェストどうしの間隔（『チェストが多い』地点のまわりでは半分）
 def ground_chest(x, z):
     y = G.h(x, z)
     if kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any() or RIFT[x + OFF, z + OFF] or RIM[x + OFF, z + OFF]: return False
-    if any(abs(x - c[0]) + abs(z - c[2]) < 18 for c in cv.chests + cv.riches): return False
+    if any(abs(x - c[0]) + abs(z - c[2]) < CHEST_SEP[0] for c in cv.chests + cv.riches): return False
     if cv.get(x, y + 1, z) != 'minecraft:air' or not cv.solid(x, y, z): return False
     face = ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))]
     if not kit.chest(x, y + 1, z, face): return False
@@ -421,13 +422,16 @@ def ground_chest(x, z):
     bx_, bz_ = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}[face]
     if cv.get(x + bx_, y + 1, z + bz_) == 'minecraft:air': kit.put(x + bx_, y + 1, z + bz_, 'minecraft:barrel[facing=up,open=false]')
     return True
+# 1.9.307：大きな地点の役割（鉱石が多い・チェストが多い）。チェストが多い地点のまわりに先に置く
+kit.roles = mb.landmark_roles(kit)
+mb.bias_chests(kit, kit.roles, ground_chest, CHEST_SEP)
 t = 0
 while len(cv.chests) + len(cv.riches) < 165 and t < 30000:
     t += 1; ground_chest(int(rng.integers(-186, 187)), int(rng.integers(-186, 187)))
-while len(cv.riches) < 9 and cv.chests:
-    cv.riches.append(cv.chests.pop(int(rng.integers(0, len(cv.chests)))))
-mb.ores_on_faces(kit, G, max(0, 190 - len(cv.ores)), lambda x, z: not RIFT[x + OFF, z + OFF], kinds=(1, 3))
+mb.pick_riches(kit, kit.roles, 12)   # 1.9.307：9→12。チェストが多い地点の近くから優先
+mb.ore_veins(kit, G, 160, lambda x, z: not RIFT[x + OFF, z + OFF], kit.roles, kinds=(1, 3))   # 1.9.307：鉱脈（かたまり）で、鉱石が多い地点に偏らせる
 cands = mb.spawn_candidates(kit, G, lambda x, z: not RIFT[x + OFF, z + OFF] and not RIM[x + OFF, z + OFF], step=5)
+cands = [c for c in cands if mb.near_chest(cv, c, 40)]   # 1.9.307：近くにチェストがある候補から選ぶ（選んだあとで落とすと20か所に届かない）
 sp = kit.pick_spawns(cands, n=20, min_sep=34, center_avoid=45)
 cv.spawns = [p for p in sp if mb.near_chest(cv, p, 40)]
 print('spawn candidates', len(cands), 'chosen', len(cv.spawns))

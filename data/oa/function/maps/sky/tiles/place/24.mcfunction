@@ -62,12 +62,16 @@ fill ~-5 ~8 ~-119 ~-3 ~8 ~-112 minecraft:spruce_planks
 setblock ~-5 ~9 ~-122 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~-21 ~9 ~-120 ~-4 ~9 ~-120 minecraft:dark_oak_planks
 fill ~-14 ~9 ~-119 ~-14 ~17 ~-119 minecraft:iron_chain[axis=y]
-setblock ~-18 ~9 ~-119 minecraft:barrel[facing=up,open=false]
-setblock ~-18 ~9 ~-118 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~-7 ~9 ~-117 minecraft:barrel[facing=up,open=false]
-setblock ~-8 ~9 ~-117 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~-3 ~9 ~-118 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~-19 ~9 ~-117 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~-3 ~9 ~-117 minecraft:barrel[facing=up,open=false]
 fill ~-12 ~9 ~-116 ~-12 ~16 ~-116 minecraft:stripped_spruce_log[axis=y]
+setblock ~-19 ~9 ~-116 minecraft:barrel[facing=up,open=false]
+setblock ~-7 ~9 ~-115 minecraft:barrel[facing=up,open=false]
+setblock ~-8 ~9 ~-115 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~-16 ~9 ~-114 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-14 ~9 ~-113 ~-14 ~17 ~-113 minecraft:iron_chain[axis=y]
+setblock ~-16 ~9 ~-113 minecraft:barrel[facing=up,open=false]
 setblock ~-4 ~10 ~-121 minecraft:lantern[hanging=false]
 fill ~-11 ~11 ~-118 ~-11 ~13 ~-114 minecraft:white_wool
 fill ~-11 ~14 ~-117 ~-11 ~14 ~-115 minecraft:white_wool

@@ -182,16 +182,16 @@ fill ~-173 ~0 ~39 ~-173 ~0 ~41 minecraft:stone_brick_wall[east=none,west=none,so
 setblock ~-177 ~0 ~41 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-173 ~0 ~42 minecraft:chiseled_stone_bricks
 setblock ~-175 ~0 ~45 minecraft:stone
-setblock ~-176 ~0 ~46 minecraft:mossy_cobblestone
 setblock ~-174 ~0 ~46 minecraft:mossy_cobblestone
+setblock ~-176 ~0 ~46 minecraft:mossy_cobblestone
 fill ~-175 ~0 ~46 ~-175 ~0 ~47 minecraft:cobblestone
-setblock ~-175 ~0 ~50 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~-176 ~0 ~50 minecraft:barrel[facing=up,open=false]
 fill ~-172 ~0 ~50 ~-169 ~0 ~50 minecraft:oak_log[axis=x]
+setblock ~-179 ~0 ~52 minecraft:barrel[facing=up,open=false]
+setblock ~-178 ~0 ~52 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-170 ~0 ~67 ~-170 ~1 ~67 minecraft:oak_planks
 fill ~-171 ~0 ~68 ~-169 ~1 ~77 minecraft:oak_planks
-setblock ~-177 ~1 ~38 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-173 ~1 ~38 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~-177 ~1 ~38 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-173 ~1 ~42 minecraft:lantern[hanging=false]
 setblock ~-175 ~1 ~46 minecraft:andesite
 setblock ~-169 ~1 ~50 minecraft:moss_carpet

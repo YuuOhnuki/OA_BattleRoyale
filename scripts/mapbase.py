@@ -345,6 +345,169 @@ def ores_on_faces(kit, G, n, area, kinds=(1, 3), host=('stone', 'andesite', 'tuf
     return placed
 
 
+# ====================================================================== 1.9.307：ランドマーク・地点ごとの偏り・鉱脈
+ORE_HOST = ('stone', 'andesite', 'tuff', 'deepslate', 'cobblestone', 'basalt', 'blackstone', 'netherrack', 'end_stone', 'calcite', 'granite', 'diorite', 'dripstone')
+ORE_BAD = ('brick', 'stairs', 'slab', 'wall', 'polished', 'smooth', 'chiseled', 'cut_', 'tile', 'pillar')
+AIRS = ('minecraft:air', 'minecraft:cave_air')
+
+
+def landmarks(kit, extra=3, sep=80):
+    """地図に名前を出す地点：大きな地点すべて＋中くらいの地点から最大 extra 個（すでに選んだ地点から sep 以上離れた所を遠い順）。"""
+    out = [(x, z, n) for (x, z, n, s) in kit.pois if s == 'large']
+    med = [(x, z, n) for (x, z, n, s) in kit.pois if s == 'medium']
+    for _ in range(extra):
+        best = None
+        for m in med:
+            d = min((math.hypot(m[0] - a, m[1] - b) for a, b, _n in out), default=1e9)
+            if d >= sep and (best is None or d > best[0]): best = (d, m)
+        if not best: break
+        out.append(best[1]); med.remove(best[1])
+    return out
+
+
+def _host_ok(b):
+    return any(h in b for h in ORE_HOST) and not any(k in b for k in ORE_BAD) and 'ore' not in b
+
+
+def _exposed(cv, x, y, z):
+    return any(cv.get(x + a, y + b, z + c) in AIRS for a, b, c in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)))
+
+
+def _default_seed(kit, x, z, pick=None):
+    cv = kit.cv
+    y = cv.top_y(x, z)
+    if y is None: return None
+    cand = [yy for yy in range(y, y - 12, -1) if _host_ok(cv.get(x, yy, z)) and not kit.locked(x, yy, z) and _exposed(cv, x, yy, z)]
+    if not cand: return None
+    return cand[int(pick.integers(0, len(cand)))] if pick is not None else cand[0]
+
+
+def landmark_roles(kit, n_ore=2, n_chest=2, r=40, seed_fn=None):
+    """大きな地点に役割を付ける：鉱脈を置ける岩（seed_fn と同じ条件）の多い所から n_ore 個を『鉱石が多い』、
+    残りの中心に近い順に n_chest 個を『チェストが多い』。戻り値 [(x, z, 名前, 'ore'|'chest'|'')]。"""
+    L = [(x, z, n) for (x, z, n, s) in kit.pois if s == 'large']
+    fn = seed_fn or (lambda x, z: _default_seed(kit, x, z))
+    def rock(x0, z0):
+        c = 0
+        for x in range(x0 - r, x0 + r + 1, 3):
+            for z in range(z0 - r, z0 + r + 1, 3):
+                if (x - x0) ** 2 + (z - z0) ** 2 > r * r or abs(x) > PLAY_HALF - 6 or abs(z) > PLAY_HALF - 6: continue
+                y = fn(x, z)
+                if y is None: continue
+                # 1.9.307：まわり（3×3×3）にも鉱石にできる岩が3個以上ある所だけ（ばらばらの石は鉱脈にならない）
+                if sum(1 for a in (-1, 0, 1) for b in (-1, 0, 1) for e in (-1, 0, 1)
+                       if _host_ok(kit.cv.get(x + a, y + b, z + e)) and not kit.locked(x + a, y + b, z + e) and _exposed(kit.cv, x + a, y + b, z + e)) >= 3: c += 1
+        return c
+    RS = {p: rock(p[0], p[1]) for p in L}
+    def built(x0, z0):   # 同点なら建物の少ない所（岩を置く余地がある）
+        a = kit.claimed[max(0, x0 - r + OFF):x0 + r + OFF, max(0, z0 - r + OFF):z0 + r + OFF]
+        return float(a.mean()) if a.size else 1.0
+    sc = sorted(L, key=lambda p: (-RS[p], built(p[0], p[1])))
+    ore = sc[:n_ore]
+    rest = sorted([p for p in L if p not in ore], key=lambda p: math.hypot(p[0], p[1]))
+    chest = rest[:n_chest]
+    return [(x, z, n, 'ore' if (x, z, n) in ore else 'chest' if (x, z, n) in chest else '') for (x, z, n) in L]
+
+
+def bias_chests(kit, roles, ground_chest, sep_box, n_each=14, r=38, tries=5000):
+    """『チェストが多い』地点のまわりに先に野外のチェストを置く（間隔を半分にして）。全体の数は各マップの上限のまま＝ほかの場所が減る。"""
+    rng = kit.rng; base = sep_box[0]; sep_box[0] = max(6, base // 2); added = 0
+    for (x0, z0, _n, role) in roles:
+        if role != 'chest': continue
+        got = 0; t = 0
+        while got < n_each and t < tries:
+            t += 1
+            a = rng.random() * 2 * math.pi; d = 6 + rng.random() * (r - 6)
+            x, z = int(x0 + math.cos(a) * d), int(z0 + math.sin(a) * d)
+            if abs(x) > PLAY_HALF - 14 or abs(z) > PLAY_HALF - 14: continue
+            if ground_chest(x, z): got += 1
+        added += got
+    sep_box[0] = base
+    return added
+
+
+def pick_riches(kit, roles, want=12, r=45, per_hot=3):
+    """特別チェストを want 個にそろえる。足りない分は『チェストが多い』地点ごとに近くに per_hot 個まで先に格上げし、残りは会場全体から（特別どうし30以上離す）。"""
+    cv, rng = kit.cv, kit.rng
+    hot = [(x, z) for (x, z, _n, role) in roles if role == 'chest']
+    def spaced(c, d): return all(math.hypot(c[0] - q[0], c[2] - q[2]) >= d for q in cv.riches)
+    for a, b in hot:
+        while len(cv.riches) < want and sum(1 for q in cv.riches if math.hypot(q[0] - a, q[2] - b) <= r) < per_hot:
+            pool = [i for i, c in enumerate(cv.chests) if math.hypot(c[0] - a, c[2] - b) <= r and spaced(c, 10)]
+            if not pool: break
+            cv.riches.append(cv.chests.pop(pool[int(rng.integers(0, len(pool)))]))
+    while len(cv.riches) < want and cv.chests:
+        pool = [i for i, c in enumerate(cv.chests) if spaced(c, 30)] or list(range(len(cv.chests)))
+        cv.riches.append(cv.chests.pop(pool[int(rng.integers(0, len(pool)))]))
+
+
+def grow_vein(kit, x, y, z, kind, size):
+    """(x,y,z) から、外から見える岩のブロックを size 個まで同じ種類の鉱石にする（かたまりで見つけやすく）。置いた数を返す。"""
+    cv = kit.cv; todo = [(x, y, z)]; seen = {(x, y, z)}; n = 0
+    while todo and n < size:
+        i = int(kit.rng.integers(0, len(todo))); cx, cy, cz = todo.pop(i)
+        b = cv.get(cx, cy, cz)
+        if not _host_ok(b) or kit.locked(cx, cy, cz) or not _exposed(cv, cx, cy, cz): continue
+        k = kind + 1 if ('deepslate' in b and kind in (1, 3)) else kind
+        cv.ore(cx, cy, cz, k); n += 1
+        for a, bb, c in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1), (1, 1, 0), (-1, 1, 0), (0, 1, 1), (0, 1, -1), (1, -1, 0), (-1, -1, 0), (0, -1, 1), (0, -1, -1)):
+            q = (cx + a, cy + bb, cz + c)
+            if q not in seen: seen.add(q); todo.append(q)
+    return n
+
+
+def ore_veins(kit, G, n, area, roles, kinds=(1, 3), near_share=0.6, r=40, vein=(4, 7), min_sep=8, tries=20000, seed_fn=None, outcrops=True):
+    """1.9.307：鉱石を鉱脈（4〜7個のかたまり）で置く。n の約6割を『鉱石が多い』地点（半径 r）に等分し、残りは会場全体。
+    seed_fn(x, z) → 鉱脈の起点の y（なければ None）。省略時は地表から下12段の、外から見える岩。"""
+    cv, rng = kit.cv, kit.rng
+    hot = [(x, z) for (x, z, _n, role) in roles if role == 'ore']
+    seed_fn = seed_fn or (lambda x, z: _default_seed(kit, x, z, rng))
+    veins = []; vi = [0]
+    def one(x, z, budget):
+        if abs(x) > PLAY_HALF - 6 or abs(z) > PLAY_HALF - 6 or not area(x, z): return 0
+        if any(abs(x - p) + abs(z - q) < min_sep for p, q in veins): return 0
+        y = seed_fn(x, z)
+        if y is None: return 0
+        got = grow_vein(kit, x, y, z, kinds[vi[0] % len(kinds)], min(budget, int(rng.integers(vein[0], vein[1] + 1))))
+        if got >= 2 or (got and budget <= 1):
+            veins.append((x, z)); vi[0] += 1; return got
+        if got:   # 1個だけの鉱脈は戻す（かたまりにならない）
+            o = cv.ores.pop(); cv.put(o[0], o[1], o[2], _restore(cv, o))
+        return 0
+    placed = 0
+    quota = int(n * near_share / len(hot)) if hot else 0
+    for a, b in hot:
+        got = 0; t = 0
+        while got < quota and t < tries:
+            t += 1; ang = rng.random() * 2 * math.pi; d = math.sqrt(rng.random()) * r
+            got += one(int(a + math.cos(ang) * d), int(b + math.sin(ang) * d), quota - got)
+        # 岩が少ない地点（駅など）は、鉱石の付いた岩を置いて足りない分を補う
+        t = 0
+        while got < quota and outcrops and t < 400:
+            t += 1; ang = rng.random() * 2 * math.pi; d = 8 + math.sqrt(rng.random()) * (r - 8)
+            x, z = int(a + math.cos(ang) * d), int(b + math.sin(ang) * d)
+            if abs(x) > PLAY_HALF - 8 or abs(z) > PLAY_HALF - 8 or not area(x, z): continue
+            if any(abs(x - p) + abs(z - q) < min_sep for p, q in veins): continue
+            k0 = len(cv.ores)
+            if boulder(kit, G, x, z, r=2.6, kind='ore_rock', ore=(kinds[vi[0] % len(kinds)], min(6, quota - got))):
+                veins.append((x, z)); vi[0] += 1; got += len(cv.ores) - k0
+        placed += got
+        print('ore vein near', (a, b), 'quota', quota, 'got', got)
+    t = 0
+    while placed < n and t < tries * 3:
+        t += 1
+        placed += one(int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5)), int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5)), n - placed)
+    return placed
+
+
+def _restore(cv, o):
+    """1個だけになった鉱石をまわりの岩に戻す。"""
+    for a, b, c in ((0, -1, 0), (1, 0, 0), (-1, 0, 0), (0, 0, 1), (0, 0, -1), (0, 1, 0)):
+        bb = cv.get(o[0] + a, o[1] + b, o[2] + c)
+        if _host_ok(bb): return bb
+    return 'minecraft:stone'
+
+
 # ====================================================================== 開始地点
 def spawn_candidates(kit, G, area, step=6, void_ok=False):
     out = []
@@ -370,7 +533,7 @@ def export(ROOT, key, dim, label, cv, kit, places, HEAD, Y0, TOP, SEED, tiles_di
     """検査 → 失敗なら終了コード1（区画の関数は書かない）→ 区画・開始地点・補給の場所名・記録を書く。"""
     kit.connect()
     rep, det = kit.check(**(check_kw or {}))
-    out_rep = dict(rep); out_rep['places'] = len(places)
+    out_rep = dict(rep); out_rep['places'] = len(places); out_rep['landmarks'] = len(landmarks(kit))
     out_rep['gen_seconds'] = round(time.time() - t0, 1) if t0 else None
     os.makedirs(f"{ROOT}/work/renewal", exist_ok=True)
     json.dump({'report': out_rep, 'details': det}, open(f"{ROOT}/work/renewal/check_{key}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
@@ -381,11 +544,13 @@ def export(ROOT, key, dim, label, cv, kit, places, HEAD, Y0, TOP, SEED, tiles_di
     if framework: mk.write_framework(ROOT)
     lines = mk.write_tiles(ROOT, tiles_dir, ns, cv, head=HEAD, extra=extra)
     MD = f"{ROOT}/data/oa/function/maps/{key}"; os.makedirs(MD, exist_ok=True)
-    mk.write_post(f"{MD}/post.mcfunction", dim, label, cv.spawns, places, HEAD)
-    mk.write_supply_region(f"{MD}/supply_region.mcfunction", [p for p in places if p[2] not in supply_skip], HEAD)
+    # 1.9.307：試合中の地図の地点名と空中補給の場所名は、ランドマーク（大きな地点＋中くらいの地点を最大3つ）だけ
+    lms = landmarks(kit)
+    mk.write_post(f"{MD}/post.mcfunction", dim, label, cv.spawns, lms, HEAD)
+    mk.write_supply_region(f"{MD}/supply_region.mcfunction", lms, HEAD)
     np.savez_compressed(f"{ROOT}/source/map_{key}_target.npz", grid=cv.g, palette=np.array(cv.pal), y0=Y0)
     man = {'size': [N, N], 'gen_half': HALF, 'play_half': PLAY_HALF, 'border': mk.BORDER, 'y_range': [Y0, TOP], 'seed': SEED, 'chests': cv.chests, 'rich': cv.riches,
-           'ores': cv.ores, 'spawn_points': cv.spawns, 'places': places, 'pois': kit.pois, 'validation': out_rep, 'bridges': kit.bridges}
+           'ores': cv.ores, 'spawn_points': cv.spawns, 'places': places, 'landmarks': lms, 'roles': getattr(kit, 'roles', []), 'pois': kit.pois, 'validation': out_rep, 'bridges': kit.bridges}
     name = 'MAP_MANIFEST.json' if key == 'br' else f'MAP_{key.upper()}_MANIFEST.json'
     json.dump(man, open(f"{ROOT}/{name}", 'w', encoding='utf-8'), ensure_ascii=False, default=str)
     out_rep['lines'] = lines

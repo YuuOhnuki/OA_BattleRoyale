@@ -73,18 +73,28 @@ for key in KEYS:
     im = img.convert('RGBA'); dr = ImageDraw.Draw(im)
     dr.rectangle([0, 0, 511, 511], outline=(20, 20, 24, 255), width=3)
     man = json.load(open(f"{ROOT}/{'MAP_MANIFEST.json' if key == 'br' else f'MAP_{key.upper()}_MANIFEST.json'}", encoding='utf-8'))
-    pois = [p for p in man.get('pois', []) if p[3] in ('large', 'medium')]
-    pois.sort(key=lambda p: 0 if p[3] == 'large' else 1)
+    # 1.9.307：名前はランドマーク（試合中の地図と同じ地点）だけ。役割で色分け（金＝チェストが多い、水色＝鉱石が多い）
+    roles = {r[2]: r[3] for r in man.get('roles', [])}
+    lms = man.get('landmarks') or [(x, z, n) for (x, z, n, sz) in man.get('pois', []) if sz == 'large']
+    COLORS = {'chest': (255, 214, 90, 255), 'ore': (120, 220, 255, 255), '': (240, 240, 240, 255)}
     boxes = []
-    for (x, z, name, size) in pois:
+    for (x, z, name) in lms:
+        role = roles.get(name, '')
         cx = (x + 200.5) * 512 / 401; cz = (z + 200.5) * 512 / 401
         w = dr.textlength(name, font=font) + 10; hgt = 20
         bx = [cx - w / 2, cz - hgt / 2, cx + w / 2, cz + hgt / 2]
-        bx = [max(2, min(510 - w, bx[0])), max(2, min(490, bx[1]))]; bx = [bx[0], bx[1], bx[0] + w, bx[1] + hgt]
+        bx = [max(2, min(510 - w, bx[0])), max(2, min(466, bx[1]))]; bx = [bx[0], bx[1], bx[0] + w, bx[1] + hgt]
         if any(not (bx[2] < b[0] or b[2] < bx[0] or bx[3] < b[1] or b[3] < bx[1]) for b in boxes): continue
         boxes.append(bx)
-        dr.rounded_rectangle(bx, 5, fill=(24, 22, 30, 200) if size == 'large' else (40, 40, 48, 170))
-        dr.text(((bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2), name, font=font, fill=(250, 236, 190, 255) if size == 'large' else (232, 232, 232, 255), anchor='mm')
+        dr.rounded_rectangle(bx, 5, fill=(24, 22, 30, 210))
+        dr.text(((bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2), name, font=font, fill=COLORS.get(role, COLORS['']), anchor='mm')
+    # 凡例
+    leg = [('チェストが多い', COLORS['chest']), ('鉱石が多い', COLORS['ore'])]
+    lx = 8
+    dr.rounded_rectangle([4, 486, 4 + sum(dr.textlength(t, font=font) + 26 for t, _ in leg) + 4, 508], 5, fill=(24, 22, 30, 210))
+    for t, c in leg:
+        dr.rectangle([lx + 2, 491, lx + 14, 503], fill=c); dr.text((lx + 18, 497), t, font=font, fill=(240, 240, 240, 255), anchor='lm')
+        lx += dr.textlength(t, font=font) + 26
     path = f"{RP}/assets/oa/textures/item/{OUT[key]}"
     im.convert('RGB').save(path)
     print(key, '->', path, len(boxes), 'labels')

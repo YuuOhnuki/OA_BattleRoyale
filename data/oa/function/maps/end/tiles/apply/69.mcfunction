@@ -14,8 +14,8 @@ execute positioned ~191 ~3 ~41 if block ~ ~ ~ minecraft:redstone_ore align xyz p
 execute positioned ~190 ~3 ~39 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
 execute positioned ~164 ~2 ~74 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
 execute positioned ~166 ~2 ~71 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~181 ~3 ~53 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
-execute if score #mode oa.map2 matches 0 positioned ~181 ~3 ~53 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
+execute positioned ~186 ~3 ~56 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
+execute if score #mode oa.map2 matches 0 positioned ~186 ~3 ~56 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
 execute positioned ~158 ~-36 ~38 run kill @e[type=minecraft:marker,tag=oa.gim,dx=44,dy=80,dz=39]
 execute positioned ~158 ~-36 ~38 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=44,dy=80,dz=39]
 execute positioned ~158 ~-36 ~38 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=44,dy=80,dz=39]

@@ -649,20 +649,20 @@ setblock ~-87 ~-1 ~-28 minecraft:end_stone
 fill ~-85 ~-1 ~-28 ~-83 ~-1 ~-27 minecraft:end_stone
 setblock ~-83 ~-1 ~-26 minecraft:end_stone
 setblock ~-122 ~-1 ~-26 minecraft:end_stone_bricks
-setblock ~-86 ~-1 ~-25 minecraft:end_stone
-setblock ~-85 ~-1 ~-25 minecraft:obsidian
-setblock ~-118 ~-1 ~-25 minecraft:barrel[facing=up,open=false]
-fill ~-109 ~-1 ~-25 ~-108 ~-1 ~-25 minecraft:obsidian
 setblock ~-119 ~-1 ~-25 minecraft:spruce_planks
+setblock ~-118 ~-1 ~-25 minecraft:barrel[facing=up,open=false]
+setblock ~-86 ~-1 ~-25 minecraft:end_stone
 setblock ~-117 ~-1 ~-25 minecraft:spruce_planks
+setblock ~-85 ~-1 ~-25 minecraft:obsidian
+fill ~-109 ~-1 ~-25 ~-108 ~-1 ~-25 minecraft:obsidian
 fill ~-107 ~-1 ~-25 ~-107 ~-1 ~-24 minecraft:end_stone_bricks
 fill ~-106 ~-1 ~-24 ~-106 ~0 ~-24 minecraft:end_stone
 fill ~-85 ~-1 ~-24 ~-84 ~-1 ~-24 minecraft:obsidian
-setblock ~-119 ~-1 ~-24 minecraft:barrel[facing=up,open=false]
 setblock ~-108 ~-1 ~-24 minecraft:end_stone
-setblock ~-109 ~-1 ~-24 minecraft:obsidian
-fill ~-88 ~-1 ~-24 ~-86 ~-1 ~-24 minecraft:end_stone
 setblock ~-118 ~-1 ~-24 minecraft:spruce_planks
+setblock ~-109 ~-1 ~-24 minecraft:obsidian
+setblock ~-119 ~-1 ~-24 minecraft:barrel[facing=up,open=false]
+fill ~-88 ~-1 ~-24 ~-86 ~-1 ~-24 minecraft:end_stone
 setblock ~-110 ~-1 ~-24 minecraft:end_stone
 fill ~-110 ~-1 ~-23 ~-109 ~-1 ~-23 minecraft:end_stone
 fill ~-86 ~-1 ~-23 ~-84 ~-1 ~-23 minecraft:end_stone
@@ -681,21 +681,21 @@ setblock ~-86 ~-1 ~-21 minecraft:end_stone
 setblock ~-107 ~-1 ~-21 minecraft:obsidian
 setblock ~-87 ~-1 ~-21 minecraft:end_stone_bricks
 setblock ~-101 ~-1 ~-19 minecraft:spruce_planks
-setblock ~-103 ~-1 ~-19 minecraft:spruce_planks
 setblock ~-102 ~-1 ~-19 minecraft:barrel[facing=up,open=false]
-setblock ~-117 ~-1 ~-19 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~-116 ~-1 ~-19 minecraft:barrel[facing=up,open=false]
+setblock ~-103 ~-1 ~-19 minecraft:spruce_planks
 setblock ~-84 ~-1 ~-15 minecraft:chorus_flower[age=5]
 fill ~-110 ~-1 ~-14 ~-110 ~1 ~-14 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-91 ~-1 ~-13 ~-87 ~-1 ~-13 minecraft:purpur_block
 fill ~-121 ~-1 ~-11 ~-121 ~1 ~-11 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-86 ~-1 ~-10 ~-86 ~1 ~-10 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-98 ~-1 ~-6 ~-98 ~1 ~-6 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-119 ~-1 ~-4 minecraft:barrel[facing=up,open=false]
+setblock ~-118 ~-1 ~-4 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-83 ~0 ~-39 ~-83 ~0 ~-38 minecraft:obsidian
 setblock ~-84 ~0 ~-38 minecraft:end_stone
 fill ~-85 ~0 ~-31 ~-84 ~4 ~-30 minecraft:obsidian
-fill ~-119 ~0 ~-25 ~-118 ~0 ~-25 minecraft:barrel[facing=up,open=false]
 setblock ~-108 ~0 ~-25 minecraft:end_stone_bricks
+fill ~-119 ~0 ~-25 ~-118 ~0 ~-25 minecraft:barrel[facing=up,open=false]
 fill ~-109 ~0 ~-24 ~-108 ~0 ~-24 minecraft:end_stone
 fill ~-87 ~0 ~-24 ~-86 ~0 ~-24 minecraft:end_stone
 setblock ~-85 ~0 ~-24 minecraft:obsidian

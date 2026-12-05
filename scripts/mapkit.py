@@ -297,16 +297,45 @@ def write_post(path, dim, label, spawns, places, head):
     Path(path).write_text('\n'.join(L) + '\n', encoding='utf-8')
 
 
-def write_supply_region(path, places, head):
-    L = [f"{head}。空中補給の場所名（中心からの相対座標 #rx,#rz は br/supply/region で計算済み）。いちばん近い地点の名前",
-         'scoreboard players set #rbest br.tmp 2147483647']
-    for (x, z, name) in places:
-        L += ['scoreboard players operation #rdx br.tmp = #rx br.tmp', f"scoreboard players remove #rdx br.tmp {int(x)}" if x >= 0 else f"scoreboard players add #rdx br.tmp {-int(x)}",
-              'scoreboard players operation #rdx br.tmp *= #rdx br.tmp', 'scoreboard players operation #rdz br.tmp = #rz br.tmp',
-              f"scoreboard players remove #rdz br.tmp {int(z)}" if z >= 0 else f"scoreboard players add #rdz br.tmp {-int(z)}",
-              'scoreboard players operation #rdz br.tmp *= #rdz br.tmp', 'scoreboard players operation #rdx br.tmp += #rdz br.tmp',
-              f'execute if score #rdx br.tmp < #rbest br.tmp run data modify storage oa:supply region set value "{name}のあたり"',
-              'execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp']
+def write_supply_region(path, places, head, near=55):
+    """空中補給の場所名。1.9.307 から地図に名前が出る地点（ランドマーク）だけを使う。
+    いちばん近い地点から near ブロック以内なら「<名前>のあたり」、それより遠ければ「<名前>の北東」のように方角を付ける（北＝z の負の向き）。"""
+    T = 'br.tmp'
+    L = [f"{head}。空中補給の場所名（中心からの相対座標 #rx,#rz は br/supply/region で計算済み）。地図に名前が出る地点のうち、いちばん近い所と方角",
+         f'scoreboard players set #rbest {T} 2147483647', f'scoreboard players set #rbi {T} 0']
+    for i, (x, z, name) in enumerate(places):
+        L += [f'scoreboard players operation #rsx {T} = #rx {T}', f"scoreboard players remove #rsx {T} {int(x)}" if x >= 0 else f"scoreboard players add #rsx {T} {-int(x)}",
+              f'scoreboard players operation #rsz {T} = #rz {T}', f"scoreboard players remove #rsz {T} {int(z)}" if z >= 0 else f"scoreboard players add #rsz {T} {-int(z)}",
+              f'scoreboard players operation #rdx {T} = #rsx {T}', f'scoreboard players operation #rdx {T} *= #rsx {T}',
+              f'scoreboard players operation #rdz {T} = #rsz {T}', f'scoreboard players operation #rdz {T} *= #rsz {T}',
+              f'scoreboard players operation #rdx {T} += #rdz {T}',
+              f'execute if score #rdx {T} < #rbest {T} run scoreboard players operation #rbx {T} = #rsx {T}',
+              f'execute if score #rdx {T} < #rbest {T} run scoreboard players operation #rbz {T} = #rsz {T}',
+              f'execute if score #rdx {T} < #rbest {T} run scoreboard players set #rbi {T} {i}',
+              f'execute if score #rdx {T} < #rbest {T} run scoreboard players operation #rbest {T} = #rdx {T}']
+    # 方角：0＝近い、1北 2北東 3東 4南東 5南 6南西 7西 8北西（22.5°の境目は 5:2 の比で近似）
+    L += [f'scoreboard players set #rdir {T} 0', f'scoreboard players set #rk2 {T} 2', f'scoreboard players set #rk5 {T} 5',
+          f'scoreboard players operation #rax {T} = #rbx {T}', f'execute if score #rax {T} matches ..-1 run scoreboard players operation #rax {T} *= #rk_1 {T}',
+          f'scoreboard players operation #raz {T} = #rbz {T}', f'execute if score #raz {T} matches ..-1 run scoreboard players operation #raz {T} *= #rk_1 {T}',
+          f'scoreboard players operation #ra2 {T} = #rax {T}', f'scoreboard players operation #ra2 {T} *= #rk2 {T}',
+          f'scoreboard players operation #ra5 {T} = #rax {T}', f'scoreboard players operation #ra5 {T} *= #rk5 {T}',
+          f'scoreboard players operation #rz2 {T} = #raz {T}', f'scoreboard players operation #rz2 {T} *= #rk2 {T}',
+          f'scoreboard players operation #rz5 {T} = #raz {T}', f'scoreboard players operation #rz5 {T} *= #rk5 {T}',
+          # 東西が主（|z|*5 < |x|*2）／南北が主（|x|*5 < |z|*2）／斜め
+          f'execute if score #rz5 {T} < #ra2 {T} if score #rbx {T} matches 1.. run scoreboard players set #rdir {T} 3',
+          f'execute if score #rz5 {T} < #ra2 {T} if score #rbx {T} matches ..0 run scoreboard players set #rdir {T} 7',
+          f'execute if score #ra5 {T} < #rz2 {T} if score #rbz {T} matches ..0 run scoreboard players set #rdir {T} 1',
+          f'execute if score #ra5 {T} < #rz2 {T} if score #rbz {T} matches 1.. run scoreboard players set #rdir {T} 5',
+          f'execute if score #rdir {T} matches 0 if score #rbx {T} matches 1.. if score #rbz {T} matches ..0 run scoreboard players set #rdir {T} 2',
+          f'execute if score #rdir {T} matches 0 if score #rbx {T} matches 1.. if score #rbz {T} matches 1.. run scoreboard players set #rdir {T} 4',
+          f'execute if score #rdir {T} matches 0 if score #rbx {T} matches ..0 if score #rbz {T} matches 1.. run scoreboard players set #rdir {T} 6',
+          f'execute if score #rdir {T} matches 0 if score #rbx {T} matches ..0 if score #rbz {T} matches ..0 run scoreboard players set #rdir {T} 8',
+          f'execute if score #rbest {T} matches ..{near * near} run scoreboard players set #rdir {T} 0']
+    L.insert(3, f'scoreboard players set #rk_1 {T} -1')
+    DIRS = ['のあたり', 'の北', 'の北東', 'の東', 'の南東', 'の南', 'の南西', 'の西', 'の北西']
+    for i, (x, z, name) in enumerate(places):
+        for d, suf in enumerate(DIRS):
+            L.append(f'execute if score #rbi {T} matches {i} if score #rdir {T} matches {d} run data modify storage oa:supply region set value "{name}{suf}"')
     Path(path).write_text('\n'.join(L) + '\n', encoding='utf-8')
 
 

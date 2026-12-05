@@ -10,10 +10,7 @@ fill ~-2 ~-16 ~118 ~37 ~3 ~157 minecraft:netherrack
 fill ~-2 ~4 ~118 ~37 ~4 ~157 minecraft:netherrack
 fill ~30 ~5 ~121 ~37 ~5 ~121 minecraft:netherrack
 fill ~-2 ~5 ~121 ~10 ~5 ~121 minecraft:netherrack
-fill ~19 ~5 ~122 ~37 ~5 ~122 minecraft:netherrack
-setblock ~18 ~5 ~122 minecraft:coal_ore
-fill ~-2 ~5 ~122 ~17 ~5 ~122 minecraft:netherrack
-fill ~-2 ~5 ~123 ~37 ~5 ~126 minecraft:netherrack
+fill ~-2 ~5 ~122 ~37 ~5 ~126 minecraft:netherrack
 fill ~25 ~5 ~127 ~27 ~5 ~127 minecraft:soul_soil
 fill ~21 ~5 ~127 ~23 ~5 ~127 minecraft:soul_soil
 fill ~11 ~5 ~127 ~15 ~5 ~127 minecraft:soul_soil
@@ -285,17 +282,17 @@ setblock ~18 ~5 ~157 minecraft:soul_sand
 fill ~3 ~5 ~157 ~4 ~5 ~157 minecraft:soul_soil
 setblock ~37 ~6 ~120 minecraft:blackstone
 fill ~36 ~6 ~121 ~37 ~6 ~121 minecraft:basalt
-setblock ~8 ~6 ~121 minecraft:spruce_planks
 setblock ~7 ~6 ~121 minecraft:barrel[facing=up,open=false]
 setblock ~6 ~6 ~121 minecraft:spruce_planks
-setblock ~37 ~6 ~122 minecraft:netherrack
+setblock ~8 ~6 ~121 minecraft:spruce_planks
 setblock ~6 ~6 ~122 minecraft:barrel[facing=up,open=false]
 setblock ~14 ~6 ~122 minecraft:blackstone
+setblock ~37 ~6 ~122 minecraft:netherrack
+fill ~-2 ~6 ~123 ~-2 ~7 ~123 minecraft:iron_block
+fill ~1 ~6 ~123 ~1 ~7 ~123 minecraft:iron_block
 setblock ~15 ~6 ~123 minecraft:netherrack
 fill ~-1 ~6 ~123 ~0 ~6 ~123 minecraft:polished_blackstone_bricks
-fill ~-2 ~6 ~123 ~-2 ~7 ~123 minecraft:iron_block
 fill ~13 ~6 ~123 ~14 ~6 ~123 minecraft:basalt
-fill ~1 ~6 ~123 ~1 ~7 ~123 minecraft:iron_block
 setblock ~14 ~6 ~124 minecraft:basalt
 fill ~15 ~6 ~124 ~16 ~6 ~124 minecraft:blackstone
 setblock ~28 ~6 ~124 minecraft:netherrack
@@ -635,11 +632,11 @@ fill ~16 ~6 ~151 ~17 ~6 ~151 minecraft:blackstone
 fill ~4 ~6 ~151 ~5 ~6 ~151 minecraft:soul_sand
 setblock ~18 ~6 ~151 minecraft:soul_soil
 fill ~0 ~6 ~151 ~3 ~6 ~151 minecraft:soul_soil
+setblock ~17 ~6 ~152 minecraft:redstone_ore
 setblock ~36 ~6 ~152 minecraft:soul_sand
 setblock ~37 ~6 ~152 minecraft:soul_soil
 fill ~-1 ~6 ~152 ~1 ~6 ~152 minecraft:soul_sand
 fill ~34 ~6 ~152 ~35 ~6 ~152 minecraft:soul_soil
-setblock ~17 ~6 ~152 minecraft:redstone_ore
 setblock ~2 ~6 ~152 minecraft:soul_soil
 fill ~-2 ~6 ~150 ~-2 ~6 ~153 minecraft:soul_soil
 fill ~34 ~6 ~153 ~37 ~6 ~153 minecraft:soul_soil
@@ -661,9 +658,9 @@ fill ~34 ~6 ~157 ~35 ~6 ~157 minecraft:soul_soil
 fill ~37 ~7 ~120 ~37 ~7 ~121 minecraft:blackstone
 fill ~6 ~7 ~121 ~7 ~7 ~121 minecraft:barrel[facing=up,open=false]
 setblock ~37 ~7 ~122 minecraft:basalt
+fill ~-1 ~7 ~123 ~0 ~7 ~123 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~15 ~7 ~123 minecraft:gilded_blackstone
 setblock ~13 ~7 ~123 minecraft:basalt
-fill ~-1 ~7 ~123 ~0 ~7 ~123 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~14 ~7 ~122 ~14 ~7 ~124 minecraft:netherrack
 setblock ~13 ~7 ~124 minecraft:gilded_blackstone
 fill ~15 ~7 ~124 ~15 ~7 ~125 minecraft:blackstone
@@ -688,16 +685,14 @@ setblock ~5 ~7 ~129 minecraft:magma_block
 setblock ~16 ~7 ~132 minecraft:blackstone
 setblock ~14 ~7 ~132 minecraft:basalt
 setblock ~15 ~7 ~132 minecraft:netherrack
-setblock ~0 ~7 ~133 minecraft:barrel[facing=up,open=false]
 fill ~14 ~7 ~133 ~16 ~8 ~133 minecraft:basalt
 setblock ~17 ~7 ~133 minecraft:netherrack
-setblock ~0 ~7 ~134 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~17 ~7 ~134 minecraft:blackstone
 fill ~15 ~7 ~134 ~16 ~7 ~134 minecraft:netherrack
 fill ~13 ~7 ~134 ~13 ~7 ~135 minecraft:netherrack
+fill ~27 ~7 ~135 ~27 ~8 ~135 minecraft:iron_block
 fill ~24 ~7 ~135 ~24 ~8 ~135 minecraft:iron_block
 fill ~25 ~7 ~135 ~26 ~7 ~135 minecraft:polished_blackstone_bricks
-fill ~27 ~7 ~135 ~27 ~8 ~135 minecraft:iron_block
 fill ~15 ~7 ~135 ~16 ~7 ~135 minecraft:basalt
 fill ~14 ~7 ~134 ~14 ~7 ~136 minecraft:blackstone
 setblock ~15 ~7 ~136 minecraft:netherrack
@@ -709,17 +704,17 @@ fill ~20 ~7 ~141 ~21 ~10 ~142 minecraft:basalt[axis=y]
 fill ~5 ~7 ~143 ~5 ~7 ~144 minecraft:blackstone
 setblock ~4 ~7 ~144 minecraft:netherrack
 fill ~6 ~7 ~144 ~6 ~8 ~144 minecraft:basalt
-setblock ~13 ~7 ~145 minecraft:barrel[facing=up,open=false]
 fill ~4 ~7 ~145 ~4 ~8 ~145 minecraft:blackstone
-setblock ~3 ~7 ~145 minecraft:netherrack
-setblock ~7 ~7 ~145 minecraft:blackstone
-fill ~5 ~7 ~145 ~6 ~7 ~145 minecraft:basalt
 setblock ~14 ~7 ~145 minecraft:spruce_planks
+setblock ~3 ~7 ~145 minecraft:netherrack
 setblock ~12 ~7 ~145 minecraft:spruce_planks
+setblock ~7 ~7 ~145 minecraft:blackstone
+setblock ~13 ~7 ~145 minecraft:barrel[facing=up,open=false]
+fill ~5 ~7 ~145 ~6 ~7 ~145 minecraft:basalt
 setblock ~23 ~7 ~146 minecraft:blackstone
+setblock ~12 ~7 ~146 minecraft:barrel[facing=up,open=false]
 setblock ~5 ~7 ~146 minecraft:netherrack
 setblock ~6 ~7 ~146 minecraft:blackstone
-setblock ~12 ~7 ~146 minecraft:barrel[facing=up,open=false]
 fill ~4 ~7 ~146 ~4 ~8 ~146 minecraft:basalt
 fill ~22 ~7 ~146 ~22 ~8 ~146 minecraft:basalt
 fill ~22 ~7 ~147 ~23 ~7 ~147 minecraft:basalt
@@ -728,16 +723,16 @@ setblock ~21 ~7 ~147 minecraft:soul_soil
 setblock ~25 ~7 ~147 minecraft:basalt
 fill ~23 ~7 ~148 ~24 ~8 ~148 minecraft:basalt
 setblock ~20 ~7 ~148 minecraft:basalt
-setblock ~32 ~7 ~148 minecraft:blackstone
 setblock ~31 ~7 ~148 minecraft:barrel[facing=up,open=false]
+setblock ~32 ~7 ~148 minecraft:blackstone
 setblock ~25 ~7 ~148 minecraft:soul_soil
 fill ~21 ~7 ~148 ~21 ~8 ~148 minecraft:blackstone
 fill ~22 ~7 ~148 ~22 ~7 ~149 minecraft:soul_soil
 setblock ~25 ~7 ~149 minecraft:blackstone
 setblock ~23 ~7 ~149 minecraft:blackstone
-setblock ~16 ~7 ~149 minecraft:redstone_ore
 setblock ~24 ~7 ~149 minecraft:basalt
 setblock ~17 ~7 ~149 minecraft:soul_soil
+setblock ~16 ~7 ~149 minecraft:redstone_ore
 fill ~21 ~7 ~149 ~21 ~7 ~150 minecraft:basalt
 setblock ~25 ~7 ~150 minecraft:basalt
 setblock ~24 ~7 ~150 minecraft:soul_soil
@@ -753,9 +748,9 @@ fill ~25 ~8 ~135 ~26 ~8 ~135 minecraft:polished_blackstone_brick_wall[east=low,w
 setblock ~15 ~8 ~135 minecraft:blackstone
 fill ~25 ~8 ~140 ~26 ~8 ~140 minecraft:basalt[axis=y]
 fill ~4 ~8 ~144 ~5 ~8 ~144 minecraft:blackstone
+fill ~12 ~8 ~145 ~13 ~8 ~145 minecraft:barrel[facing=up,open=false]
 setblock ~5 ~8 ~145 minecraft:basalt
 setblock ~6 ~8 ~145 minecraft:netherrack
-fill ~12 ~8 ~145 ~13 ~8 ~145 minecraft:barrel[facing=up,open=false]
 fill ~5 ~8 ~146 ~6 ~8 ~146 minecraft:netherrack
 fill ~21 ~8 ~147 ~23 ~8 ~147 minecraft:blackstone
 setblock ~24 ~8 ~147 minecraft:basalt

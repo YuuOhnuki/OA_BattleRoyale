@@ -1,9 +1,20 @@
 {
-  "version": "1.9.306",
-  "plugin": "0.120.0",
-  "resourcepack": "1.9.54",
-  "checks": "check_release.py OK (incl. new check_blocks.py against 26.3 block registry); generator self-checks OK for all 5 maps (no overlaps, all chests/spawns reachable on foot, bridges, chest adjacency, POI counts); plugin build + unit tests; test server (-Xmx4G): startup and /reload without load errors",
-  "runtime": "Partial: 1st smoke run found invalid block polished_andesite_wall in br tiles (fixed); 2nd run stopped by dev-PC memory pressure at start of br generation",
-  "unverified": "Map generation on test server for all 5 maps, chest registration counts on server, match smoke test, MSPT/TPS and memory, in-game look/walkability, lobby panel look in client, sky bridge collapse with sky_bridges",
-  "notes": "Full renewal of all 5 maps: 405x405 generation, 400 border, no central castle; distributed POIs; nether density >=4x of 1.9.305"
+  "version": "1.9.307",
+  "plugin": "0.121.0",
+  "resourcepack": "1.9.55",
+  "checks": [
+    "check_release.py OK（check_blocks を含む）",
+    "5マップの生成時の検査（致命的0、入口の通れない所0、開始地点20×5、チェスト165・特別12×5）",
+    "プラグインのビルドとユニットテスト（隊列の形の重なり）",
+    "生成された関数に扉のブロックなし"
+  ],
+  "runtime": "テスト用サーバー：起動の確認のみ（下の notes）",
+  "unverified": [
+    "会場の生成をサーバーで最後まで（チェストの登録数）",
+    "試合の自動テスト",
+    "ブタの3種類の隊列の動き（ゲーム内）",
+    "空中補給の場所名の表示（ゲーム内）",
+    "地図パネルのクライアントでの見た目"
+  ],
+  "notes": "1.9.307：扉なしの入口・地点名をランドマーク9か所に・補給の場所名に方角・地点ごとの偏り（チェスト／鉱石）・特別チェスト12・鉱石を鉱脈に・ブタの大行進に突撃隊と渦巻き隊"
 }

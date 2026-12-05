@@ -10,14 +10,14 @@ fill ~-162 ~-2 ~-202 ~-123 ~-1 ~-163 minecraft:stone
 fill ~-162 ~-18 ~-202 ~-123 ~-4 ~-170 minecraft:stone
 fill ~-126 ~-18 ~-169 ~-123 ~-4 ~-169 minecraft:stone
 setblock ~-134 ~-18 ~-169 minecraft:polished_andesite
-fill ~-162 ~-18 ~-169 ~-135 ~-4 ~-169 minecraft:stone
+fill ~-162 ~-18 ~-169 ~-135 ~-18 ~-169 minecraft:stone
+fill ~-162 ~-14 ~-169 ~-135 ~-4 ~-169 minecraft:stone
 setblock ~-128 ~-18 ~-169 minecraft:polished_andesite
 setblock ~-127 ~-18 ~-169 minecraft:stone_bricks
 fill ~-133 ~-18 ~-169 ~-129 ~-18 ~-169 minecraft:stone_bricks
 fill ~-131 ~-18 ~-168 ~-130 ~-18 ~-168 minecraft:polished_andesite
 fill ~-128 ~-18 ~-168 ~-125 ~-18 ~-168 minecraft:polished_andesite
-fill ~-162 ~-18 ~-168 ~-142 ~-16 ~-168 minecraft:stone
-fill ~-162 ~-14 ~-168 ~-142 ~-4 ~-168 minecraft:stone
+fill ~-162 ~-18 ~-168 ~-142 ~-4 ~-168 minecraft:stone
 setblock ~-123 ~-18 ~-168 minecraft:polished_andesite
 fill ~-141 ~-18 ~-168 ~-140 ~-18 ~-168 minecraft:stone_bricks
 setblock ~-139 ~-18 ~-168 minecraft:polished_andesite
@@ -26,8 +26,7 @@ fill ~-134 ~-18 ~-168 ~-132 ~-18 ~-168 minecraft:stone_bricks
 setblock ~-124 ~-18 ~-168 minecraft:stone_bricks
 setblock ~-135 ~-18 ~-168 minecraft:polished_andesite
 fill ~-129 ~-18 ~-168 ~-129 ~-18 ~-167 minecraft:stone_bricks
-fill ~-162 ~-18 ~-167 ~-144 ~-16 ~-167 minecraft:stone
-fill ~-162 ~-14 ~-167 ~-144 ~-4 ~-167 minecraft:stone
+fill ~-162 ~-18 ~-167 ~-144 ~-4 ~-167 minecraft:stone
 setblock ~-130 ~-18 ~-167 minecraft:polished_andesite
 setblock ~-128 ~-18 ~-167 minecraft:polished_andesite
 fill ~-132 ~-18 ~-167 ~-131 ~-18 ~-167 minecraft:stone_bricks
@@ -87,33 +86,38 @@ setblock ~-127 ~-18 ~-163 minecraft:polished_andesite
 fill ~-126 ~-18 ~-163 ~-123 ~-18 ~-163 minecraft:stone_bricks
 fill ~-136 ~-18 ~-163 ~-135 ~-18 ~-163 minecraft:polished_andesite
 fill ~-142 ~-18 ~-163 ~-140 ~-18 ~-163 minecraft:stone_bricks
+fill ~-137 ~-17 ~-169 ~-135 ~-17 ~-169 minecraft:stone
+setblock ~-138 ~-17 ~-169 minecraft:redstone_ore
+fill ~-162 ~-17 ~-169 ~-139 ~-17 ~-169 minecraft:stone
 fill ~-134 ~-17 ~-166 ~-134 ~-4 ~-166 minecraft:stone
 setblock ~-123 ~-17 ~-165 minecraft:stone
 setblock ~-125 ~-17 ~-165 minecraft:stone
 fill ~-135 ~-17 ~-165 ~-133 ~-4 ~-165 minecraft:stone
 setblock ~-124 ~-17 ~-165 minecraft:andesite
-setblock ~-124 ~-17 ~-164 minecraft:cobblestone
 fill ~-126 ~-17 ~-164 ~-125 ~-17 ~-164 minecraft:stone
 fill ~-141 ~-17 ~-164 ~-139 ~-17 ~-164 minecraft:stone_bricks
 setblock ~-123 ~-17 ~-164 minecraft:andesite
 fill ~-134 ~-17 ~-164 ~-133 ~-4 ~-164 minecraft:stone
+setblock ~-124 ~-17 ~-164 minecraft:cobblestone
 setblock ~-123 ~-17 ~-163 minecraft:stone
-setblock ~-125 ~-17 ~-163 minecraft:cobblestone
 setblock ~-124 ~-17 ~-163 minecraft:andesite
 setblock ~-126 ~-17 ~-163 minecraft:andesite
+setblock ~-125 ~-17 ~-163 minecraft:cobblestone
+fill ~-162 ~-16 ~-169 ~-141 ~-15 ~-169 minecraft:stone
+fill ~-140 ~-16 ~-169 ~-139 ~-16 ~-169 minecraft:redstone_ore
+fill ~-138 ~-16 ~-169 ~-135 ~-16 ~-169 minecraft:stone
 setblock ~-123 ~-16 ~-164 minecraft:stone
 fill ~-141 ~-16 ~-164 ~-139 ~-16 ~-164 minecraft:stone_brick_slab
 fill ~-124 ~-16 ~-165 ~-124 ~-16 ~-163 minecraft:cobblestone
 fill ~-125 ~-16 ~-164 ~-125 ~-16 ~-163 minecraft:andesite
 setblock ~-123 ~-16 ~-163 minecraft:coal_ore
-setblock ~-143 ~-15 ~-168 minecraft:redstone_ore
-setblock ~-142 ~-15 ~-168 minecraft:stone
-fill ~-162 ~-15 ~-168 ~-144 ~-15 ~-167 minecraft:stone
+setblock ~-140 ~-15 ~-169 minecraft:redstone_ore
+fill ~-139 ~-15 ~-169 ~-135 ~-15 ~-169 minecraft:stone
 fill ~-162 ~-3 ~-202 ~-123 ~-3 ~-169 minecraft:stone
-setblock ~-126 ~-3 ~-168 minecraft:glowstone
-fill ~-132 ~-3 ~-168 ~-127 ~-3 ~-168 minecraft:stone
 setblock ~-140 ~-3 ~-168 minecraft:glowstone
 setblock ~-133 ~-3 ~-168 minecraft:glowstone
+setblock ~-126 ~-3 ~-168 minecraft:glowstone
+fill ~-132 ~-3 ~-168 ~-127 ~-3 ~-168 minecraft:stone
 fill ~-125 ~-3 ~-168 ~-123 ~-3 ~-168 minecraft:stone
 fill ~-162 ~-3 ~-168 ~-141 ~-3 ~-168 minecraft:stone
 fill ~-139 ~-3 ~-168 ~-134 ~-3 ~-168 minecraft:stone

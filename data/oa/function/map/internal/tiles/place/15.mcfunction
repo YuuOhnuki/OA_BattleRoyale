@@ -128,19 +128,17 @@ setblock ~15 ~-1 ~-160 minecraft:stone
 setblock ~5 ~-1 ~-160 minecraft:stone
 setblock ~3 ~-1 ~-160 minecraft:stone
 setblock ~15 ~-1 ~-159 minecraft:andesite
+fill ~-2 ~-1 ~-159 ~0 ~-1 ~-159 minecraft:redstone_ore
 fill ~19 ~-1 ~-159 ~37 ~-1 ~-159 minecraft:stone
-fill ~-2 ~-1 ~-159 ~-1 ~-1 ~-159 minecraft:stone
 setblock ~1 ~-1 ~-159 minecraft:stone
 setblock ~18 ~-1 ~-159 minecraft:andesite
-setblock ~0 ~-1 ~-159 minecraft:andesite
 fill ~16 ~-1 ~-159 ~17 ~-1 ~-159 minecraft:stone
 setblock ~17 ~-1 ~-158 minecraft:andesite
 fill ~18 ~-1 ~-158 ~37 ~-1 ~-158 minecraft:stone
+fill ~-2 ~-1 ~-158 ~-1 ~-1 ~-158 minecraft:redstone_ore
 fill ~15 ~-1 ~-158 ~16 ~-1 ~-158 minecraft:stone
 fill ~0 ~-1 ~-158 ~1 ~-1 ~-158 minecraft:stone
-setblock ~-2 ~-1 ~-158 minecraft:stone
-setblock ~-1 ~-1 ~-158 minecraft:andesite
-setblock ~-2 ~-1 ~-157 minecraft:andesite
+setblock ~-2 ~-1 ~-157 minecraft:redstone_ore
 fill ~-1 ~-1 ~-157 ~0 ~-1 ~-157 minecraft:stone
 setblock ~1 ~-1 ~-157 minecraft:andesite
 fill ~17 ~-1 ~-157 ~37 ~-1 ~-157 minecraft:stone
@@ -148,33 +146,31 @@ setblock ~16 ~-1 ~-157 minecraft:andesite
 setblock ~0 ~-1 ~-156 minecraft:andesite
 setblock ~1 ~-1 ~-156 minecraft:stone
 fill ~-2 ~-1 ~-156 ~-1 ~-1 ~-156 minecraft:stone
-setblock ~0 ~-1 ~-155 minecraft:stone
 setblock ~19 ~-1 ~-155 minecraft:stone
 setblock ~20 ~-1 ~-155 minecraft:andesite
+fill ~0 ~-1 ~-155 ~1 ~-1 ~-155 minecraft:stone
 setblock ~-2 ~-1 ~-155 minecraft:stone
-setblock ~1 ~-1 ~-155 minecraft:redstone_ore
 fill ~21 ~-1 ~-155 ~37 ~-1 ~-155 minecraft:stone
 setblock ~-1 ~-1 ~-155 minecraft:andesite
 setblock ~-2 ~-1 ~-154 minecraft:andesite
 fill ~-1 ~-1 ~-154 ~0 ~-1 ~-154 minecraft:stone
 fill ~20 ~-1 ~-154 ~21 ~-1 ~-154 minecraft:stone
 setblock ~1 ~-1 ~-154 minecraft:andesite
-setblock ~22 ~-1 ~-154 minecraft:coal_ore
+setblock ~22 ~-1 ~-154 minecraft:andesite
 fill ~23 ~-1 ~-154 ~37 ~-1 ~-154 minecraft:stone
 setblock ~19 ~-1 ~-154 minecraft:andesite
 setblock ~9 ~-1 ~-153 minecraft:andesite
 fill ~4 ~-1 ~-153 ~5 ~-1 ~-153 minecraft:stone
 fill ~1 ~-1 ~-153 ~2 ~-1 ~-153 minecraft:stone
 setblock ~15 ~-1 ~-153 minecraft:andesite
-setblock ~11 ~-1 ~-153 minecraft:redstone_ore
 fill ~19 ~-1 ~-153 ~20 ~-1 ~-153 minecraft:stone
 setblock ~21 ~-1 ~-153 minecraft:andesite
+fill ~22 ~-1 ~-153 ~37 ~-1 ~-153 minecraft:stone
 fill ~7 ~-1 ~-153 ~8 ~-1 ~-153 minecraft:stone
 setblock ~12 ~-1 ~-153 minecraft:andesite
-fill ~22 ~-1 ~-153 ~37 ~-1 ~-153 minecraft:stone
 setblock ~3 ~-1 ~-153 minecraft:andesite
 fill ~-2 ~-1 ~-153 ~-1 ~-1 ~-153 minecraft:stone
-setblock ~10 ~-1 ~-153 minecraft:stone
+fill ~10 ~-1 ~-153 ~11 ~-1 ~-153 minecraft:stone
 setblock ~18 ~-1 ~-153 minecraft:andesite
 setblock ~0 ~-1 ~-153 minecraft:andesite
 fill ~13 ~-1 ~-153 ~14 ~-1 ~-153 minecraft:stone
@@ -318,7 +314,7 @@ fill ~-1 ~0 ~-148 ~0 ~0 ~-148 minecraft:stone
 setblock ~25 ~0 ~-148 minecraft:andesite
 fill ~11 ~0 ~-148 ~12 ~0 ~-148 minecraft:stone
 fill ~23 ~0 ~-148 ~24 ~0 ~-148 minecraft:stone
-setblock ~19 ~0 ~-148 minecraft:redstone_ore
+setblock ~19 ~0 ~-148 minecraft:andesite
 fill ~4 ~0 ~-147 ~5 ~0 ~-147 minecraft:stone
 setblock ~15 ~0 ~-147 minecraft:andesite
 setblock ~12 ~0 ~-147 minecraft:andesite
@@ -353,8 +349,8 @@ fill ~-2 ~0 ~-133 ~7 ~0 ~-132 minecraft:dirt
 fill ~8 ~0 ~-133 ~37 ~0 ~-132 minecraft:stone
 fill ~7 ~0 ~-131 ~37 ~0 ~-123 minecraft:stone
 fill ~-2 ~0 ~-131 ~6 ~0 ~-123 minecraft:dirt
-setblock ~27 ~1 ~-162 minecraft:andesite
 setblock ~24 ~1 ~-162 minecraft:andesite
+setblock ~27 ~1 ~-162 minecraft:redstone_ore
 fill ~28 ~1 ~-162 ~35 ~1 ~-162 minecraft:stone
 setblock ~23 ~1 ~-162 minecraft:stone
 fill ~25 ~1 ~-162 ~26 ~1 ~-162 minecraft:stone
@@ -446,19 +442,20 @@ fill ~16 ~1 ~-144 ~17 ~1 ~-144 minecraft:stone
 setblock ~6 ~1 ~-144 minecraft:andesite
 setblock ~17 ~1 ~-143 minecraft:andesite
 setblock ~8 ~1 ~-143 minecraft:andesite
-setblock ~-1 ~1 ~-143 minecraft:andesite
-fill ~0 ~1 ~-143 ~1 ~1 ~-143 minecraft:stone
+fill ~3 ~1 ~-143 ~4 ~1 ~-143 minecraft:stone
 setblock ~11 ~1 ~-143 minecraft:andesite
-setblock ~14 ~1 ~-143 minecraft:andesite
 fill ~15 ~1 ~-143 ~16 ~1 ~-143 minecraft:stone
+setblock ~14 ~1 ~-143 minecraft:andesite
 setblock ~-2 ~1 ~-143 minecraft:stone
 setblock ~5 ~1 ~-143 minecraft:andesite
 fill ~18 ~1 ~-143 ~35 ~1 ~-143 minecraft:stone
+setblock ~1 ~1 ~-143 minecraft:stone
 setblock ~2 ~1 ~-143 minecraft:andesite
 fill ~12 ~1 ~-143 ~13 ~1 ~-143 minecraft:stone
 fill ~6 ~1 ~-143 ~7 ~1 ~-143 minecraft:stone
+setblock ~0 ~1 ~-143 minecraft:redstone_ore
 fill ~9 ~1 ~-143 ~10 ~1 ~-143 minecraft:stone
-fill ~3 ~1 ~-143 ~4 ~1 ~-143 minecraft:stone
+setblock ~-1 ~1 ~-143 minecraft:andesite
 fill ~36 ~1 ~-162 ~37 ~3 ~-140 minecraft:dirt
 fill ~-2 ~1 ~-142 ~35 ~1 ~-140 minecraft:stone
 fill ~-2 ~1 ~-139 ~37 ~1 ~-132 minecraft:dirt
@@ -471,9 +468,9 @@ fill ~-2 ~1 ~-129 ~26 ~1 ~-129 minecraft:dirt
 fill ~27 ~1 ~-129 ~37 ~1 ~-129 minecraft:stone
 fill ~26 ~1 ~-128 ~37 ~1 ~-123 minecraft:stone
 fill ~-2 ~1 ~-128 ~25 ~1 ~-123 minecraft:dirt
-fill ~28 ~2 ~-162 ~29 ~2 ~-162 minecraft:stone
 setblock ~30 ~2 ~-162 minecraft:andesite
 fill ~31 ~2 ~-162 ~35 ~2 ~-162 minecraft:stone
+fill ~28 ~2 ~-162 ~29 ~2 ~-162 minecraft:redstone_ore
 setblock ~29 ~2 ~-161 minecraft:andesite
 setblock ~28 ~2 ~-161 minecraft:stone
 fill ~30 ~2 ~-161 ~35 ~2 ~-161 minecraft:stone
@@ -556,37 +553,37 @@ setblock ~10 ~2 ~-142 minecraft:andesite
 setblock ~-2 ~2 ~-142 minecraft:andesite
 fill ~8 ~2 ~-142 ~9 ~2 ~-142 minecraft:stone
 fill ~17 ~2 ~-142 ~35 ~2 ~-142 minecraft:stone
-fill ~-1 ~2 ~-142 ~0 ~2 ~-142 minecraft:stone
 setblock ~1 ~2 ~-142 minecraft:andesite
+setblock ~-1 ~2 ~-142 minecraft:stone
 fill ~11 ~2 ~-142 ~12 ~2 ~-142 minecraft:stone
 fill ~14 ~2 ~-142 ~15 ~2 ~-142 minecraft:stone
 setblock ~4 ~2 ~-142 minecraft:andesite
 setblock ~16 ~2 ~-142 minecraft:andesite
 fill ~2 ~2 ~-142 ~3 ~2 ~-142 minecraft:stone
 setblock ~7 ~2 ~-142 minecraft:andesite
+setblock ~0 ~2 ~-142 minecraft:redstone_ore
 fill ~5 ~2 ~-142 ~6 ~2 ~-142 minecraft:stone
 setblock ~13 ~2 ~-142 minecraft:andesite
 setblock ~9 ~2 ~-141 minecraft:andesite
 fill ~4 ~2 ~-141 ~5 ~2 ~-141 minecraft:stone
-fill ~1 ~2 ~-141 ~2 ~2 ~-141 minecraft:stone
 fill ~7 ~2 ~-141 ~8 ~2 ~-141 minecraft:stone
 setblock ~12 ~2 ~-141 minecraft:andesite
 setblock ~3 ~2 ~-141 minecraft:andesite
 fill ~-2 ~2 ~-141 ~-1 ~2 ~-141 minecraft:stone
 fill ~10 ~2 ~-141 ~11 ~2 ~-141 minecraft:stone
-setblock ~0 ~2 ~-141 minecraft:andesite
 fill ~13 ~2 ~-141 ~35 ~2 ~-141 minecraft:stone
+setblock ~2 ~2 ~-141 minecraft:stone
 setblock ~6 ~2 ~-141 minecraft:andesite
+fill ~0 ~2 ~-141 ~1 ~2 ~-140 minecraft:redstone_ore
 setblock ~8 ~2 ~-140 minecraft:andesite
+fill ~9 ~2 ~-140 ~10 ~2 ~-140 minecraft:stone
 setblock ~-1 ~2 ~-140 minecraft:andesite
-fill ~0 ~2 ~-140 ~1 ~2 ~-140 minecraft:stone
 setblock ~11 ~2 ~-140 minecraft:andesite
 setblock ~-2 ~2 ~-140 minecraft:stone
 setblock ~5 ~2 ~-140 minecraft:andesite
 setblock ~2 ~2 ~-140 minecraft:andesite
 fill ~12 ~2 ~-140 ~35 ~2 ~-140 minecraft:stone
 fill ~6 ~2 ~-140 ~7 ~2 ~-140 minecraft:stone
-fill ~9 ~2 ~-140 ~10 ~2 ~-140 minecraft:stone
 fill ~3 ~2 ~-140 ~4 ~2 ~-140 minecraft:stone
 fill ~-2 ~2 ~-139 ~37 ~2 ~-123 minecraft:dirt
 fill ~34 ~3 ~-162 ~35 ~3 ~-162 minecraft:stone
@@ -734,51 +731,51 @@ setblock ~2 ~4 ~-129 minecraft:cobblestone
 setblock ~1 ~4 ~-129 minecraft:andesite
 fill ~27 ~4 ~-129 ~37 ~4 ~-129 minecraft:dirt
 setblock ~3 ~4 ~-129 minecraft:stone
-setblock ~3 ~4 ~-128 minecraft:andesite
 setblock ~-1 ~4 ~-128 minecraft:dandelion
+setblock ~3 ~4 ~-128 minecraft:andesite
 fill ~26 ~4 ~-128 ~37 ~4 ~-125 minecraft:dirt
 fill ~7 ~4 ~-128 ~25 ~4 ~-123 minecraft:grass_block
 fill ~36 ~4 ~-124 ~37 ~4 ~-123 minecraft:grass_block
 fill ~26 ~4 ~-124 ~35 ~4 ~-123 minecraft:dirt
-setblock ~15 ~5 ~-135 minecraft:short_grass
-setblock ~27 ~5 ~-135 minecraft:short_grass
 fill ~9 ~5 ~-135 ~9 ~11 ~-135 minecraft:dark_oak_log
+setblock ~27 ~5 ~-135 minecraft:short_grass
 setblock ~18 ~5 ~-135 minecraft:short_grass
+setblock ~15 ~5 ~-135 minecraft:short_grass
 setblock ~9 ~5 ~-134 minecraft:dandelion
 setblock ~22 ~5 ~-133 minecraft:short_grass
-setblock ~27 ~5 ~-131 minecraft:oxeye_daisy
 setblock ~4 ~5 ~-131 minecraft:stone
+setblock ~27 ~5 ~-131 minecraft:oxeye_daisy
 fill ~31 ~5 ~-131 ~36 ~5 ~-131 minecraft:grass_block
 fill ~3 ~5 ~-131 ~3 ~5 ~-130 minecraft:andesite
 setblock ~14 ~5 ~-130 minecraft:spruce_planks
 setblock ~4 ~5 ~-130 minecraft:cobblestone
 setblock ~2 ~5 ~-130 minecraft:cobblestone
 setblock ~16 ~5 ~-130 minecraft:spruce_planks
-setblock ~15 ~5 ~-130 minecraft:barrel[facing=up]
 fill ~28 ~5 ~-130 ~37 ~5 ~-130 minecraft:grass_block
-fill ~22 ~5 ~-129 ~26 ~5 ~-129 minecraft:oak_log[axis=x]
+setblock ~15 ~5 ~-130 minecraft:barrel[facing=up]
 setblock ~3 ~5 ~-129 minecraft:cobblestone
-setblock ~4 ~5 ~-129 minecraft:mossy_cobblestone
+fill ~22 ~5 ~-129 ~26 ~5 ~-129 minecraft:oak_log[axis=x]
 fill ~27 ~5 ~-129 ~37 ~5 ~-129 minecraft:grass_block
-setblock ~14 ~5 ~-129 minecraft:barrel[facing=up]
 setblock ~2 ~5 ~-129 minecraft:stone
+setblock ~14 ~5 ~-129 minecraft:barrel[facing=up]
 setblock ~18 ~5 ~-129 minecraft:short_grass
+setblock ~4 ~5 ~-129 minecraft:mossy_cobblestone
 setblock ~15 ~5 ~-127 minecraft:short_grass
 setblock ~21 ~5 ~-126 minecraft:spruce_planks
 setblock ~13 ~5 ~-126 minecraft:short_grass
-setblock ~20 ~5 ~-126 minecraft:barrel[facing=up]
 setblock ~19 ~5 ~-126 minecraft:spruce_planks
+setblock ~20 ~5 ~-126 minecraft:barrel[facing=up]
 fill ~26 ~5 ~-128 ~37 ~5 ~-125 minecraft:grass_block
-setblock ~8 ~5 ~-125 minecraft:short_grass
 fill ~17 ~5 ~-125 ~17 ~10 ~-125 minecraft:oak_log
+setblock ~8 ~5 ~-125 minecraft:short_grass
 fill ~26 ~5 ~-124 ~35 ~5 ~-123 minecraft:grass_block
-setblock ~14 ~5 ~-123 minecraft:short_grass
 setblock ~7 ~5 ~-123 minecraft:short_grass
+setblock ~14 ~5 ~-123 minecraft:short_grass
 fill ~14 ~6 ~-130 ~15 ~6 ~-130 minecraft:barrel[facing=up]
 fill ~27 ~6 ~-129 ~28 ~6 ~-129 minecraft:oak_log[axis=x]
 setblock ~34 ~6 ~-128 minecraft:cornflower
-fill ~19 ~6 ~-126 ~20 ~6 ~-126 minecraft:barrel[facing=up]
 fill ~29 ~6 ~-126 ~29 ~12 ~-126 minecraft:birch_log
+fill ~19 ~6 ~-126 ~20 ~6 ~-126 minecraft:barrel[facing=up]
 setblock ~31 ~6 ~-124 minecraft:cornflower
 setblock ~31 ~6 ~-123 minecraft:short_grass
 setblock ~28 ~7 ~-129 minecraft:moss_carpet

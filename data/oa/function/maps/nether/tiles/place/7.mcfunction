@@ -204,12 +204,10 @@ setblock ~100 ~-10 ~-191 minecraft:smooth_basalt
 fill ~93 ~-10 ~-191 ~93 ~-10 ~-190 minecraft:basalt[axis=y]
 fill ~92 ~-10 ~-191 ~92 ~-10 ~-190 minecraft:smooth_basalt
 fill ~83 ~-10 ~-191 ~83 ~-10 ~-190 minecraft:basalt[axis=y]
-setblock ~89 ~-10 ~-190 minecraft:basalt[axis=y]
 setblock ~103 ~-10 ~-190 minecraft:smooth_basalt
-fill ~85 ~-10 ~-190 ~87 ~-10 ~-190 minecraft:basalt[axis=y]
 fill ~101 ~-10 ~-190 ~102 ~-10 ~-190 minecraft:basalt[axis=y]
-setblock ~88 ~-10 ~-190 minecraft:coal_ore
 setblock ~91 ~-10 ~-190 minecraft:basalt[axis=y]
+fill ~85 ~-10 ~-190 ~89 ~-10 ~-190 minecraft:basalt[axis=y]
 fill ~99 ~-10 ~-190 ~100 ~-10 ~-190 minecraft:smooth_basalt
 fill ~94 ~-10 ~-190 ~97 ~-10 ~-190 minecraft:smooth_basalt
 setblock ~98 ~-10 ~-190 minecraft:basalt[axis=y]
@@ -960,72 +958,72 @@ fill ~108 ~4 ~-188 ~108 ~4 ~-187 minecraft:smooth_basalt
 setblock ~107 ~4 ~-187 minecraft:polished_basalt
 fill ~79 ~4 ~-187 ~83 ~4 ~-187 minecraft:basalt[axis=y]
 fill ~80 ~4 ~-186 ~83 ~4 ~-185 minecraft:basalt[axis=y]
-setblock ~84 ~4 ~-185 minecraft:smooth_basalt
-setblock ~104 ~4 ~-185 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-fill ~110 ~4 ~-185 ~111 ~4 ~-185 minecraft:basalt[axis=y]
 setblock ~103 ~4 ~-185 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~84 ~4 ~-185 minecraft:smooth_basalt
+fill ~110 ~4 ~-185 ~111 ~4 ~-185 minecraft:basalt[axis=y]
 setblock ~109 ~4 ~-185 minecraft:smooth_basalt
+setblock ~104 ~4 ~-185 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~81 ~4 ~-184 ~82 ~5 ~-184 minecraft:basalt[axis=y]
-setblock ~101 ~4 ~-184 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~83 ~4 ~-184 minecraft:smooth_basalt
-setblock ~109 ~4 ~-184 minecraft:basalt[axis=y]
 setblock ~102 ~4 ~-184 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~109 ~4 ~-184 minecraft:basalt[axis=y]
+setblock ~83 ~4 ~-184 minecraft:smooth_basalt
+setblock ~101 ~4 ~-184 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~111 ~4 ~-184 ~112 ~4 ~-184 minecraft:basalt[axis=y]
 setblock ~84 ~4 ~-184 minecraft:basalt[axis=y]
 fill ~110 ~4 ~-184 ~110 ~4 ~-183 minecraft:smooth_basalt
 fill ~81 ~4 ~-183 ~83 ~4 ~-183 minecraft:basalt[axis=y]
-setblock ~100 ~4 ~-183 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-fill ~84 ~4 ~-183 ~85 ~4 ~-183 minecraft:smooth_basalt
-setblock ~109 ~4 ~-183 minecraft:iron_block
-fill ~111 ~4 ~-183 ~113 ~4 ~-183 minecraft:basalt[axis=y]
 setblock ~99 ~4 ~-183 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~84 ~4 ~-183 ~85 ~4 ~-183 minecraft:smooth_basalt
+fill ~111 ~4 ~-183 ~113 ~4 ~-183 minecraft:basalt[axis=y]
+setblock ~100 ~4 ~-183 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~109 ~4 ~-183 minecraft:iron_block
 setblock ~85 ~4 ~-182 minecraft:smooth_basalt
-setblock ~97 ~4 ~-182 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~82 ~4 ~-182 ~84 ~4 ~-182 minecraft:basalt[axis=y]
 fill ~112 ~4 ~-182 ~113 ~4 ~-182 minecraft:basalt[axis=y]
+setblock ~106 ~4 ~-182 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~97 ~4 ~-182 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~107 ~4 ~-182 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~98 ~4 ~-182 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~106 ~4 ~-182 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-fill ~82 ~4 ~-182 ~84 ~4 ~-182 minecraft:basalt[axis=y]
 setblock ~110 ~4 ~-182 minecraft:basalt[axis=y]
 fill ~111 ~4 ~-182 ~111 ~4 ~-181 minecraft:smooth_basalt
 fill ~112 ~4 ~-181 ~114 ~4 ~-181 minecraft:basalt[axis=y]
+setblock ~96 ~4 ~-181 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~95 ~4 ~-181 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~94 ~4 ~-181 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~104 ~4 ~-181 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~105 ~4 ~-181 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~96 ~4 ~-181 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~104 ~4 ~-181 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~83 ~4 ~-181 ~86 ~4 ~-180 minecraft:basalt[axis=y]
-setblock ~103 ~4 ~-180 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~92 ~4 ~-180 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~93 ~4 ~-180 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~102 ~4 ~-180 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~112 ~4 ~-180 minecraft:smooth_basalt
 fill ~113 ~4 ~-180 ~114 ~5 ~-180 minecraft:basalt[axis=y]
 setblock ~111 ~4 ~-180 minecraft:basalt[axis=y]
-setblock ~112 ~4 ~-180 minecraft:smooth_basalt
-setblock ~102 ~4 ~-180 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~93 ~4 ~-180 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~90 ~4 ~-179 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~92 ~4 ~-180 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~103 ~4 ~-180 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~84 ~4 ~-179 ~87 ~4 ~-179 minecraft:basalt[axis=y]
+setblock ~90 ~4 ~-179 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~91 ~4 ~-179 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~101 ~4 ~-179 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~100 ~4 ~-179 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~112 ~4 ~-179 ~115 ~4 ~-178 minecraft:basalt[axis=y]
 fill ~84 ~4 ~-178 ~85 ~4 ~-178 minecraft:basalt[axis=y]
-setblock ~87 ~4 ~-178 minecraft:basalt[axis=y]
-setblock ~86 ~4 ~-178 minecraft:smooth_basalt
 setblock ~98 ~4 ~-178 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~87 ~4 ~-178 minecraft:basalt[axis=y]
 setblock ~99 ~4 ~-178 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~97 ~4 ~-177 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~86 ~4 ~-178 minecraft:smooth_basalt
 fill ~115 ~4 ~-177 ~116 ~4 ~-177 minecraft:basalt[axis=y]
-setblock ~96 ~4 ~-177 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~88 ~4 ~-177 minecraft:basalt[axis=y]
-setblock ~95 ~4 ~-177 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~113 ~4 ~-177 minecraft:basalt[axis=y]
+setblock ~97 ~4 ~-177 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~87 ~4 ~-177 minecraft:smooth_basalt
+setblock ~96 ~4 ~-177 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~95 ~4 ~-177 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~114 ~4 ~-177 ~114 ~4 ~-176 minecraft:smooth_basalt
 fill ~85 ~4 ~-177 ~86 ~4 ~-176 minecraft:basalt[axis=y]
 fill ~115 ~4 ~-176 ~117 ~5 ~-176 minecraft:basalt[axis=y]
-setblock ~94 ~4 ~-176 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
-fill ~87 ~4 ~-176 ~88 ~4 ~-176 minecraft:smooth_basalt
 setblock ~93 ~4 ~-176 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~87 ~4 ~-176 ~88 ~4 ~-176 minecraft:smooth_basalt
+setblock ~94 ~4 ~-176 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~116 ~4 ~-175 ~117 ~4 ~-175 minecraft:basalt[axis=y]
 setblock ~114 ~4 ~-175 minecraft:basalt[axis=y]
 setblock ~115 ~4 ~-175 minecraft:smooth_basalt
@@ -1047,7 +1045,6 @@ fill ~91 ~4 ~-170 ~91 ~4 ~-169 minecraft:smooth_basalt
 fill ~92 ~4 ~-170 ~92 ~4 ~-169 minecraft:basalt[axis=y]
 fill ~90 ~4 ~-168 ~91 ~4 ~-167 minecraft:basalt[axis=y]
 fill ~92 ~4 ~-168 ~93 ~4 ~-167 minecraft:smooth_basalt
-setblock ~94 ~4 ~-167 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~92 ~4 ~-165 ~94 ~4 ~-165 minecraft:basalt[axis=y]
 fill ~92 ~4 ~-164 ~93 ~4 ~-164 minecraft:basalt[axis=y]
 fill ~94 ~4 ~-164 ~95 ~4 ~-164 minecraft:smooth_basalt
@@ -1115,8 +1112,8 @@ setblock ~92 ~5 ~-175 minecraft:lantern[hanging=false]
 fill ~86 ~5 ~-175 ~87 ~5 ~-175 minecraft:basalt[axis=y]
 setblock ~116 ~5 ~-175 minecraft:smooth_basalt
 fill ~117 ~5 ~-175 ~117 ~5 ~-174 minecraft:basalt[axis=y]
-setblock ~116 ~5 ~-174 minecraft:polished_basalt[axis=x]
 setblock ~87 ~5 ~-174 minecraft:basalt[axis=y]
+setblock ~116 ~5 ~-174 minecraft:polished_basalt[axis=x]
 setblock ~90 ~5 ~-174 minecraft:lantern[hanging=false]
 fill ~87 ~5 ~-173 ~88 ~5 ~-173 minecraft:smooth_basalt
 fill ~89 ~5 ~-170 ~90 ~5 ~-170 minecraft:basalt[axis=y]
@@ -1161,8 +1158,8 @@ fill ~78 ~6 ~-171 ~82 ~6 ~-171 minecraft:netherrack
 fill ~78 ~6 ~-170 ~80 ~6 ~-170 minecraft:netherrack
 fill ~85 ~6 ~-170 ~87 ~7 ~-170 minecraft:blackstone
 setblock ~78 ~6 ~-169 minecraft:netherrack
-fill ~87 ~6 ~-166 ~87 ~7 ~-166 minecraft:iron_block
 fill ~90 ~6 ~-166 ~90 ~7 ~-166 minecraft:iron_block
+fill ~87 ~6 ~-166 ~87 ~7 ~-166 minecraft:iron_block
 fill ~88 ~6 ~-166 ~89 ~6 ~-166 minecraft:polished_blackstone_bricks
 fill ~81 ~6 ~-164 ~82 ~10 ~-163 minecraft:basalt[axis=y]
 fill ~113 ~7 ~-191 ~116 ~7 ~-191 minecraft:bone_block[axis=x]

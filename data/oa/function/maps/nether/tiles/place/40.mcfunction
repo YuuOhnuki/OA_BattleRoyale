@@ -56,16 +56,16 @@ setblock ~-171 ~5 ~-35 minecraft:magma_block
 setblock ~-184 ~5 ~-34 minecraft:blackstone
 fill ~-172 ~5 ~-34 ~-170 ~5 ~-34 minecraft:blackstone
 fill ~-178 ~5 ~-32 ~-177 ~5 ~-32 minecraft:polished_blackstone_bricks
-setblock ~-175 ~5 ~-32 minecraft:polished_blackstone_bricks
 fill ~-176 ~5 ~-32 ~-176 ~6 ~-32 minecraft:iron_block
+setblock ~-175 ~5 ~-32 minecraft:polished_blackstone_bricks
 fill ~-179 ~5 ~-32 ~-179 ~6 ~-32 minecraft:iron_block
 fill ~-191 ~5 ~-31 ~-189 ~5 ~-31 minecraft:blackstone
 setblock ~-191 ~5 ~-30 minecraft:blackstone
 setblock ~-189 ~5 ~-30 minecraft:blackstone
 setblock ~-190 ~5 ~-30 minecraft:magma_block
 setblock ~-171 ~5 ~-29 minecraft:blackstone
-setblock ~-172 ~5 ~-29 minecraft:barrel[facing=up,open=false]
 fill ~-191 ~5 ~-29 ~-189 ~5 ~-29 minecraft:blackstone
+setblock ~-172 ~5 ~-29 minecraft:barrel[facing=up,open=false]
 fill ~-167 ~5 ~-29 ~-166 ~9 ~-28 minecraft:basalt[axis=y]
 fill ~-196 ~5 ~-26 ~-163 ~5 ~-26 minecraft:rail[shape=east_west,waterlogged=false]
 fill ~-196 ~5 ~-22 ~-163 ~5 ~-22 minecraft:rail[shape=east_west,waterlogged=false]
@@ -80,8 +80,8 @@ fill ~-190 ~5 ~-9 ~-190 ~7 ~-9 minecraft:polished_blackstone_wall[east=none,west
 fill ~-175 ~5 ~-4 ~-175 ~7 ~-4 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-163 ~5 ~-3 minecraft:gilded_blackstone
 setblock ~-184 ~6 ~-37 minecraft:blackstone
-setblock ~-183 ~6 ~-36 minecraft:gilded_blackstone
 fill ~-185 ~6 ~-36 ~-184 ~6 ~-36 minecraft:netherrack
+setblock ~-183 ~6 ~-36 minecraft:gilded_blackstone
 fill ~-190 ~6 ~-36 ~-189 ~6 ~-35 minecraft:iron_block
 setblock ~-184 ~6 ~-35 minecraft:basalt
 setblock ~-183 ~6 ~-35 minecraft:netherrack
@@ -99,8 +99,8 @@ fill ~-186 ~17 ~-19 ~-163 ~17 ~-19 minecraft:yellow_terracotta
 fill ~-185 ~17 ~-18 ~-163 ~17 ~-18 minecraft:iron_block
 fill ~-186 ~17 ~-17 ~-163 ~17 ~-17 minecraft:iron_block
 fill ~-186 ~17 ~-16 ~-163 ~17 ~-16 minecraft:yellow_terracotta
-fill ~-184 ~18 ~-19 ~-163 ~18 ~-19 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-185 ~18 ~-19 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~-184 ~18 ~-19 ~-163 ~18 ~-19 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-182 ~18 ~-17 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-185 ~18 ~-16 ~-163 ~18 ~-16 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-186 ~18 ~-16 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]

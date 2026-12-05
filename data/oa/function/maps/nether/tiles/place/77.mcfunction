@@ -50,8 +50,8 @@ fill ~105 ~4 ~98 ~106 ~4 ~100 minecraft:polished_blackstone
 fill ~104 ~4 ~98 ~104 ~4 ~100 minecraft:gilded_blackstone
 fill ~117 ~4 ~100 ~117 ~4 ~101 minecraft:warped_nylium
 fill ~108 ~4 ~100 ~116 ~4 ~101 minecraft:netherrack
-fill ~92 ~4 ~93 ~100 ~4 ~102 minecraft:blackstone
 fill ~78 ~4 ~93 ~91 ~4 ~102 minecraft:dark_oak_planks
+fill ~92 ~4 ~93 ~100 ~4 ~102 minecraft:blackstone
 fill ~102 ~4 ~101 ~106 ~4 ~103 minecraft:polished_blackstone
 fill ~101 ~4 ~78 ~101 ~4 ~104 minecraft:polished_blackstone_bricks
 fill ~78 ~4 ~103 ~100 ~4 ~104 minecraft:blackstone
@@ -108,20 +108,19 @@ fill ~115 ~4 ~117 ~117 ~4 ~117 minecraft:netherrack
 setblock ~114 ~4 ~117 minecraft:polished_blackstone_bricks
 fill ~110 ~4 ~117 ~113 ~4 ~117 minecraft:polished_blackstone
 fill ~78 ~4 ~117 ~109 ~4 ~117 minecraft:netherrack
-fill ~78 ~5 ~78 ~78 ~7 ~78 minecraft:polished_blackstone
-fill ~78 ~9 ~78 ~78 ~11 ~78 minecraft:polished_blackstone
+fill ~88 ~5 ~78 ~88 ~6 ~78 minecraft:red_nether_bricks
+fill ~88 ~10 ~78 ~88 ~11 ~78 minecraft:red_nether_bricks
 fill ~79 ~5 ~78 ~86 ~6 ~78 minecraft:red_nether_bricks
-setblock ~87 ~5 ~78 minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~96 ~5 ~78 ~98 ~5 ~78 minecraft:warped_planks
 fill ~89 ~5 ~78 ~89 ~7 ~78 minecraft:polished_blackstone
 fill ~89 ~9 ~78 ~89 ~11 ~78 minecraft:polished_blackstone
-fill ~88 ~5 ~78 ~88 ~6 ~78 minecraft:red_nether_bricks
-fill ~88 ~10 ~78 ~88 ~11 ~78 minecraft:red_nether_bricks
+fill ~78 ~5 ~78 ~78 ~7 ~78 minecraft:polished_blackstone
+fill ~78 ~9 ~78 ~78 ~11 ~78 minecraft:polished_blackstone
 fill ~116 ~5 ~78 ~117 ~5 ~79 minecraft:polished_blackstone
-fill ~81 ~5 ~79 ~83 ~5 ~79 minecraft:spruce_planks
 setblock ~80 ~5 ~79 minecraft:spruce_stairs[facing=east,half=bottom,shape=straight]
-fill ~101 ~5 ~80 ~101 ~7 ~80 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~81 ~5 ~79 ~83 ~5 ~79 minecraft:spruce_planks
 fill ~116 ~5 ~80 ~117 ~5 ~80 minecraft:polished_blackstone_bricks
+fill ~101 ~5 ~80 ~101 ~7 ~80 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~79 ~5 ~81 minecraft:spruce_fence[east=false,west=true,south=true,north=false,waterlogged=false]
 setblock ~79 ~5 ~82 minecraft:crafting_table
 fill ~81 ~5 ~81 ~86 ~5 ~83 minecraft:gray_carpet
@@ -133,9 +132,8 @@ fill ~78 ~5 ~79 ~78 ~5 ~85 minecraft:red_nether_bricks
 fill ~78 ~9 ~79 ~78 ~9 ~85 minecraft:red_nether_bricks
 setblock ~87 ~5 ~85 minecraft:furnace[facing=north]
 setblock ~80 ~5 ~85 minecraft:barrel[facing=up]
-fill ~85 ~5 ~86 ~88 ~5 ~86 minecraft:red_nether_bricks
 fill ~79 ~5 ~86 ~83 ~5 ~86 minecraft:red_nether_bricks
-setblock ~84 ~5 ~86 minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~85 ~5 ~86 ~88 ~5 ~86 minecraft:red_nether_bricks
 fill ~89 ~5 ~86 ~89 ~7 ~86 minecraft:polished_blackstone
 fill ~89 ~9 ~86 ~89 ~11 ~86 minecraft:polished_blackstone
 fill ~78 ~5 ~86 ~78 ~7 ~86 minecraft:polished_blackstone
@@ -153,24 +151,23 @@ setblock ~113 ~5 ~91 minecraft:blackstone
 fill ~114 ~5 ~91 ~114 ~6 ~91 minecraft:basalt
 setblock ~112 ~5 ~91 minecraft:netherrack
 fill ~112 ~5 ~92 ~113 ~5 ~92 minecraft:netherrack
-setblock ~84 ~5 ~93 minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false,powered=false]
-fill ~79 ~5 ~93 ~83 ~5 ~93 minecraft:tuff_bricks
-fill ~85 ~5 ~93 ~90 ~5 ~93 minecraft:tuff_bricks
 fill ~78 ~5 ~93 ~78 ~7 ~93 minecraft:polished_tuff
 fill ~78 ~9 ~93 ~78 ~11 ~93 minecraft:polished_tuff
 fill ~78 ~13 ~93 ~78 ~15 ~93 minecraft:polished_tuff
 fill ~91 ~5 ~93 ~91 ~7 ~93 minecraft:polished_tuff
 fill ~91 ~9 ~93 ~91 ~11 ~93 minecraft:polished_tuff
 fill ~91 ~13 ~93 ~91 ~15 ~93 minecraft:polished_tuff
-setblock ~80 ~5 ~94 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~79 ~5 ~94 minecraft:chest[facing=south,type=single,waterlogged=false]
+fill ~79 ~5 ~93 ~83 ~5 ~93 minecraft:tuff_bricks
+fill ~85 ~5 ~93 ~90 ~5 ~93 minecraft:tuff_bricks
 setblock ~82 ~5 ~94 minecraft:barrel[facing=up]
 setblock ~82 ~9 ~94 minecraft:barrel[facing=up]
+setblock ~80 ~5 ~94 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~79 ~5 ~94 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~110 ~5 ~95 ~113 ~5 ~95 minecraft:bone_block[axis=x]
 setblock ~90 ~5 ~95 minecraft:barrel[facing=up]
 fill ~95 ~5 ~95 ~97 ~5 ~95 minecraft:crimson_planks
-setblock ~90 ~5 ~96 minecraft:flower_pot
 fill ~107 ~5 ~96 ~107 ~7 ~96 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~90 ~5 ~96 minecraft:flower_pot
 setblock ~90 ~5 ~97 minecraft:crafting_table
 fill ~81 ~5 ~96 ~88 ~5 ~99 minecraft:brown_carpet
 fill ~81 ~9 ~96 ~88 ~9 ~99 minecraft:brown_carpet
@@ -181,22 +178,21 @@ fill ~78 ~13 ~94 ~78 ~13 ~101 minecraft:tuff_bricks
 fill ~91 ~5 ~94 ~91 ~5 ~101 minecraft:tuff_bricks
 fill ~91 ~9 ~94 ~91 ~9 ~101 minecraft:tuff_bricks
 fill ~91 ~13 ~94 ~91 ~13 ~101 minecraft:tuff_bricks
-fill ~86 ~5 ~101 ~88 ~5 ~101 minecraft:dark_oak_planks
-fill ~86 ~13 ~101 ~88 ~13 ~101 minecraft:dark_oak_planks
 setblock ~89 ~5 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 setblock ~89 ~13 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
+fill ~86 ~5 ~101 ~88 ~5 ~101 minecraft:dark_oak_planks
+fill ~86 ~13 ~101 ~88 ~13 ~101 minecraft:dark_oak_planks
 setblock ~84 ~5 ~101 minecraft:crafting_table
-fill ~81 ~5 ~102 ~90 ~5 ~102 minecraft:tuff_bricks
-fill ~79 ~5 ~102 ~79 ~6 ~102 minecraft:tuff_bricks
-fill ~79 ~10 ~102 ~79 ~11 ~102 minecraft:tuff_bricks
-fill ~79 ~14 ~102 ~79 ~15 ~102 minecraft:tuff_bricks
-setblock ~80 ~5 ~102 minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~78 ~5 ~102 ~78 ~7 ~102 minecraft:polished_tuff
 fill ~78 ~9 ~102 ~78 ~11 ~102 minecraft:polished_tuff
 fill ~78 ~13 ~102 ~78 ~15 ~102 minecraft:polished_tuff
 fill ~91 ~5 ~102 ~91 ~7 ~102 minecraft:polished_tuff
 fill ~91 ~9 ~102 ~91 ~11 ~102 minecraft:polished_tuff
 fill ~91 ~13 ~102 ~91 ~15 ~102 minecraft:polished_tuff
+fill ~81 ~5 ~102 ~90 ~5 ~102 minecraft:tuff_bricks
+fill ~79 ~5 ~102 ~79 ~6 ~102 minecraft:tuff_bricks
+fill ~79 ~10 ~102 ~79 ~11 ~102 minecraft:tuff_bricks
+fill ~79 ~14 ~102 ~79 ~15 ~102 minecraft:tuff_bricks
 fill ~95 ~5 ~99 ~95 ~5 ~103 minecraft:polished_blackstone_bricks
 fill ~113 ~5 ~103 ~113 ~6 ~104 minecraft:basalt[axis=y]
 fill ~80 ~5 ~105 ~80 ~7 ~105 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
@@ -211,21 +207,20 @@ fill ~107 ~5 ~111 ~107 ~7 ~111 minecraft:polished_blackstone_wall[east=none,west
 fill ~96 ~5 ~111 ~96 ~7 ~111 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~113 ~5 ~112 ~114 ~9 ~113 minecraft:basalt[axis=y]
 fill ~85 ~5 ~113 ~85 ~6 ~113 minecraft:iron_block
-fill ~80 ~5 ~114 ~81 ~5 ~114 minecraft:polished_blackstone_bricks
 fill ~82 ~5 ~114 ~82 ~6 ~114 minecraft:iron_block
+fill ~80 ~5 ~114 ~81 ~5 ~114 minecraft:polished_blackstone_bricks
 fill ~79 ~5 ~114 ~79 ~6 ~114 minecraft:iron_block
 fill ~85 ~5 ~114 ~85 ~5 ~115 minecraft:polished_blackstone_bricks
 fill ~102 ~5 ~115 ~104 ~5 ~115 minecraft:blackstone
 setblock ~104 ~5 ~116 minecraft:blackstone
+fill ~85 ~5 ~116 ~85 ~6 ~116 minecraft:iron_block
 setblock ~103 ~5 ~116 minecraft:magma_block
 setblock ~102 ~5 ~116 minecraft:blackstone
-fill ~85 ~5 ~116 ~85 ~6 ~116 minecraft:iron_block
 fill ~92 ~5 ~116 ~93 ~7 ~117 minecraft:basalt[axis=y]
 fill ~102 ~5 ~117 ~104 ~5 ~117 minecraft:blackstone
 fill ~96 ~6 ~78 ~97 ~6 ~78 minecraft:warped_planks
-setblock ~87 ~6 ~78 minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~82 ~6 ~79 ~83 ~6 ~79 minecraft:spruce_planks
 setblock ~81 ~6 ~79 minecraft:spruce_stairs[facing=east,half=bottom,shape=straight]
+fill ~82 ~6 ~79 ~83 ~6 ~79 minecraft:spruce_planks
 setblock ~79 ~6 ~81 minecraft:spruce_pressure_plate
 fill ~78 ~6 ~79 ~78 ~7 ~82 minecraft:red_nether_bricks
 fill ~78 ~10 ~79 ~78 ~11 ~82 minecraft:red_nether_bricks
@@ -238,24 +233,23 @@ fill ~89 ~10 ~83 ~89 ~11 ~84 minecraft:glass_pane[east=false,west=false,south=tr
 fill ~78 ~6 ~83 ~78 ~7 ~84 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~78 ~10 ~83 ~78 ~11 ~84 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~95 ~6 ~83 ~95 ~6 ~85 minecraft:waxed_exposed_copper
-fill ~78 ~6 ~85 ~78 ~7 ~85 minecraft:red_nether_bricks
-fill ~78 ~10 ~85 ~78 ~11 ~85 minecraft:red_nether_bricks
 fill ~89 ~6 ~85 ~89 ~7 ~85 minecraft:red_nether_bricks
 fill ~89 ~10 ~85 ~89 ~11 ~85 minecraft:red_nether_bricks
-fill ~82 ~6 ~86 ~83 ~7 ~86 minecraft:red_nether_bricks
-fill ~80 ~6 ~86 ~81 ~7 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~80 ~10 ~86 ~81 ~11 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~85 ~6 ~86 ~85 ~7 ~86 minecraft:red_nether_bricks
-fill ~85 ~10 ~86 ~85 ~11 ~86 minecraft:red_nether_bricks
-setblock ~95 ~6 ~86 minecraft:waxed_cut_copper
-fill ~88 ~6 ~86 ~88 ~7 ~86 minecraft:red_nether_bricks
-fill ~88 ~10 ~86 ~88 ~11 ~86 minecraft:red_nether_bricks
-fill ~117 ~6 ~86 ~117 ~11 ~86 minecraft:warped_stem
-setblock ~84 ~6 ~86 minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~86 ~6 ~86 ~87 ~7 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~86 ~10 ~86 ~87 ~11 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~78 ~6 ~85 ~78 ~7 ~85 minecraft:red_nether_bricks
+fill ~78 ~10 ~85 ~78 ~11 ~85 minecraft:red_nether_bricks
 fill ~79 ~6 ~86 ~79 ~7 ~86 minecraft:red_nether_bricks
 fill ~79 ~10 ~86 ~79 ~11 ~86 minecraft:red_nether_bricks
+fill ~86 ~6 ~86 ~87 ~7 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~86 ~10 ~86 ~87 ~11 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~88 ~6 ~86 ~88 ~7 ~86 minecraft:red_nether_bricks
+fill ~88 ~10 ~86 ~88 ~11 ~86 minecraft:red_nether_bricks
+setblock ~95 ~6 ~86 minecraft:waxed_cut_copper
+fill ~82 ~6 ~86 ~83 ~7 ~86 minecraft:red_nether_bricks
+fill ~85 ~6 ~86 ~85 ~7 ~86 minecraft:red_nether_bricks
+fill ~85 ~10 ~86 ~85 ~11 ~86 minecraft:red_nether_bricks
+fill ~117 ~6 ~86 ~117 ~11 ~86 minecraft:warped_stem
+fill ~80 ~6 ~86 ~81 ~7 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~80 ~10 ~86 ~81 ~11 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~116 ~6 ~87 ~116 ~11 ~87 minecraft:warped_stem
 fill ~95 ~6 ~87 ~95 ~6 ~89 minecraft:waxed_exposed_copper
 fill ~113 ~6 ~89 ~114 ~6 ~89 minecraft:netherrack
@@ -263,29 +257,28 @@ setblock ~95 ~6 ~90 minecraft:waxed_cut_copper
 fill ~113 ~6 ~90 ~114 ~6 ~90 minecraft:basalt
 fill ~112 ~6 ~89 ~112 ~6 ~91 minecraft:blackstone
 setblock ~113 ~6 ~91 minecraft:netherrack
+fill ~88 ~6 ~93 ~89 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~88 ~10 ~93 ~89 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~88 ~14 ~93 ~89 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~86 ~6 ~93 ~86 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~85 ~6 ~93 ~85 ~7 ~93 minecraft:tuff_bricks
+fill ~83 ~6 ~93 ~83 ~7 ~93 minecraft:tuff_bricks
+fill ~82 ~6 ~93 ~82 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~87 ~6 ~93 ~87 ~7 ~93 minecraft:tuff_bricks
+fill ~87 ~10 ~93 ~87 ~11 ~93 minecraft:tuff_bricks
+fill ~87 ~14 ~93 ~87 ~15 ~93 minecraft:tuff_bricks
+fill ~80 ~6 ~93 ~80 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~80 ~10 ~93 ~80 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~80 ~14 ~93 ~80 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~79 ~6 ~93 ~79 ~7 ~93 minecraft:tuff_bricks
 fill ~79 ~10 ~93 ~79 ~11 ~93 minecraft:tuff_bricks
 fill ~79 ~14 ~93 ~79 ~15 ~93 minecraft:tuff_bricks
 fill ~90 ~6 ~93 ~90 ~7 ~93 minecraft:tuff_bricks
 fill ~90 ~10 ~93 ~90 ~11 ~93 minecraft:tuff_bricks
 fill ~90 ~14 ~93 ~90 ~15 ~93 minecraft:tuff_bricks
-fill ~82 ~6 ~93 ~82 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~81 ~6 ~93 ~81 ~7 ~93 minecraft:tuff_bricks
 fill ~81 ~10 ~93 ~81 ~11 ~93 minecraft:tuff_bricks
 fill ~81 ~14 ~93 ~81 ~15 ~93 minecraft:tuff_bricks
-fill ~80 ~6 ~93 ~80 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~80 ~10 ~93 ~80 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~80 ~14 ~93 ~80 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~85 ~6 ~93 ~85 ~7 ~93 minecraft:tuff_bricks
-fill ~86 ~6 ~93 ~86 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~83 ~6 ~93 ~83 ~7 ~93 minecraft:tuff_bricks
-fill ~88 ~6 ~93 ~89 ~7 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~88 ~10 ~93 ~89 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~88 ~14 ~93 ~89 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~84 ~6 ~93 minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~87 ~6 ~93 ~87 ~7 ~93 minecraft:tuff_bricks
-fill ~87 ~10 ~93 ~87 ~11 ~93 minecraft:tuff_bricks
-fill ~87 ~14 ~93 ~87 ~15 ~93 minecraft:tuff_bricks
 setblock ~80 ~6 ~94 minecraft:spruce_pressure_plate
 fill ~78 ~6 ~94 ~78 ~7 ~95 minecraft:tuff_bricks
 fill ~78 ~10 ~94 ~78 ~11 ~95 minecraft:tuff_bricks
@@ -311,16 +304,15 @@ setblock ~88 ~6 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=str
 setblock ~88 ~14 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~86 ~6 ~101 ~87 ~6 ~101 minecraft:dark_oak_planks
 fill ~86 ~14 ~101 ~87 ~14 ~101 minecraft:dark_oak_planks
+fill ~82 ~6 ~102 ~83 ~7 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~82 ~10 ~102 ~83 ~11 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~82 ~14 ~102 ~83 ~15 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~84 ~6 ~102 ~90 ~7 ~102 minecraft:tuff_bricks
 fill ~84 ~10 ~102 ~90 ~11 ~102 minecraft:tuff_bricks
 fill ~84 ~14 ~102 ~90 ~15 ~102 minecraft:tuff_bricks
 setblock ~81 ~6 ~102 minecraft:tuff_bricks
 fill ~81 ~10 ~102 ~81 ~11 ~102 minecraft:tuff_bricks
 fill ~81 ~14 ~102 ~81 ~15 ~102 minecraft:tuff_bricks
-fill ~82 ~6 ~102 ~83 ~7 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~82 ~10 ~102 ~83 ~11 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~82 ~14 ~102 ~83 ~15 ~102 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~80 ~6 ~102 minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~95 ~6 ~99 ~95 ~6 ~103 minecraft:polished_blackstone_brick_slab
 setblock ~116 ~6 ~108 minecraft:blackstone
 fill ~80 ~6 ~114 ~81 ~6 ~114 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
@@ -329,10 +321,10 @@ fill ~79 ~7 ~78 ~88 ~7 ~78 minecraft:red_nether_bricks
 fill ~79 ~9 ~78 ~88 ~9 ~78 minecraft:red_nether_bricks
 setblock ~82 ~7 ~79 minecraft:spruce_stairs[facing=east,half=bottom,shape=straight]
 setblock ~83 ~7 ~79 minecraft:spruce_planks
-setblock ~84 ~7 ~82 minecraft:lantern[hanging=true]
-setblock ~84 ~11 ~82 minecraft:lantern[hanging=true]
 setblock ~80 ~7 ~82 minecraft:lantern[hanging=true]
 setblock ~80 ~11 ~82 minecraft:lantern[hanging=true]
+setblock ~84 ~7 ~82 minecraft:lantern[hanging=true]
+setblock ~84 ~11 ~82 minecraft:lantern[hanging=true]
 setblock ~84 ~7 ~86 minecraft:polished_blackstone
 setblock ~84 ~7 ~93 minecraft:chiseled_tuff
 setblock ~89 ~7 ~97 minecraft:lantern[hanging=true]
@@ -374,8 +366,8 @@ fill ~78 ~17 ~94 ~78 ~17 ~101 minecraft:chiseled_tuff
 fill ~91 ~8 ~94 ~91 ~8 ~101 minecraft:chiseled_tuff
 fill ~91 ~12 ~94 ~91 ~12 ~101 minecraft:chiseled_tuff
 fill ~91 ~17 ~94 ~91 ~17 ~101 minecraft:chiseled_tuff
-setblock ~86 ~8 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 setblock ~90 ~8 ~101 minecraft:dark_oak_planks
+setblock ~86 ~8 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~79 ~8 ~101 ~85 ~8 ~101 minecraft:dark_oak_planks
 fill ~78 ~8 ~102 ~91 ~8 ~102 minecraft:chiseled_tuff
 fill ~78 ~12 ~102 ~91 ~12 ~102 minecraft:chiseled_tuff
@@ -389,45 +381,45 @@ setblock ~92 ~8 ~117 minecraft:basalt[axis=y]
 setblock ~88 ~9 ~81 minecraft:furnace[facing=west]
 setblock ~88 ~9 ~82 minecraft:composter
 setblock ~79 ~9 ~84 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~84 ~9 ~85 minecraft:crafting_table
 setblock ~82 ~9 ~85 minecraft:furnace[facing=north]
 setblock ~80 ~9 ~85 minecraft:flower_pot
+setblock ~84 ~9 ~85 minecraft:crafting_table
 fill ~79 ~9 ~86 ~88 ~9 ~86 minecraft:red_nether_bricks
 fill ~114 ~9 ~86 ~116 ~11 ~86 minecraft:warped_wart_block
-fill ~113 ~9 ~87 ~115 ~11 ~87 minecraft:warped_wart_block
 fill ~117 ~9 ~87 ~117 ~11 ~87 minecraft:warped_wart_block
-fill ~113 ~9 ~88 ~114 ~10 ~88 minecraft:warped_wart_block
+fill ~113 ~9 ~87 ~115 ~11 ~87 minecraft:warped_wart_block
 fill ~116 ~9 ~88 ~117 ~10 ~88 minecraft:warped_wart_block
+fill ~113 ~9 ~88 ~114 ~10 ~88 minecraft:warped_wart_block
 fill ~113 ~9 ~89 ~117 ~10 ~89 minecraft:warped_wart_block
 fill ~114 ~9 ~90 ~116 ~9 ~90 minecraft:warped_wart_block
 fill ~79 ~9 ~93 ~90 ~9 ~93 minecraft:tuff_bricks
 fill ~79 ~13 ~93 ~90 ~13 ~93 minecraft:tuff_bricks
-setblock ~86 ~9 ~94 minecraft:crafting_table
 setblock ~89 ~9 ~94 minecraft:flower_pot
+setblock ~86 ~9 ~94 minecraft:crafting_table
 setblock ~79 ~9 ~99 minecraft:composter
-setblock ~86 ~9 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight]
 fill ~87 ~9 ~100 ~89 ~9 ~100 minecraft:dark_oak_planks
+setblock ~86 ~9 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight]
 setblock ~82 ~9 ~101 minecraft:furnace[facing=north]
 setblock ~83 ~9 ~101 minecraft:flower_pot
 fill ~79 ~9 ~102 ~90 ~9 ~102 minecraft:tuff_bricks
 fill ~79 ~13 ~102 ~90 ~13 ~102 minecraft:tuff_bricks
-fill ~79 ~10 ~78 ~85 ~11 ~78 minecraft:red_nether_bricks
 fill ~86 ~10 ~78 ~87 ~11 ~78 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~79 ~10 ~78 ~85 ~11 ~78 minecraft:red_nether_bricks
 fill ~116 ~10 ~84 ~117 ~12 ~84 minecraft:warped_wart_block
 fill ~115 ~10 ~85 ~117 ~12 ~85 minecraft:warped_wart_block
-fill ~82 ~10 ~86 ~82 ~11 ~86 minecraft:red_nether_bricks
 fill ~83 ~10 ~86 ~84 ~11 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~82 ~10 ~86 ~82 ~11 ~86 minecraft:red_nether_bricks
 fill ~114 ~10 ~90 ~117 ~11 ~90 minecraft:warped_wart_block
-fill ~85 ~10 ~93 ~86 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~85 ~14 ~93 ~86 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~84 ~10 ~93 ~84 ~11 ~93 minecraft:tuff_bricks
-fill ~84 ~14 ~93 ~84 ~15 ~93 minecraft:tuff_bricks
 fill ~82 ~10 ~93 ~83 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~82 ~14 ~93 ~83 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~84 ~10 ~93 ~84 ~11 ~93 minecraft:tuff_bricks
+fill ~84 ~14 ~93 ~84 ~15 ~93 minecraft:tuff_bricks
+fill ~85 ~10 ~93 ~86 ~11 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~85 ~14 ~93 ~86 ~15 ~93 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~117 ~10 ~99 ~117 ~12 ~99 minecraft:warped_wart_block
+fill ~88 ~10 ~100 ~89 ~10 ~100 minecraft:dark_oak_planks
 fill ~116 ~10 ~100 ~117 ~10 ~100 minecraft:warped_wart_block
 fill ~116 ~12 ~100 ~117 ~12 ~100 minecraft:warped_wart_block
-fill ~88 ~10 ~100 ~89 ~10 ~100 minecraft:dark_oak_planks
 setblock ~87 ~10 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight]
 setblock ~117 ~10 ~101 minecraft:warped_wart_block
 setblock ~117 ~12 ~101 minecraft:warped_wart_block
@@ -458,18 +450,18 @@ setblock ~90 ~13 ~87 minecraft:deepslate_tile_stairs[facing=north,half=bottom,sh
 fill ~78 ~13 ~87 ~89 ~13 ~87 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
 fill ~115 ~13 ~86 ~117 ~13 ~88 minecraft:warped_wart_block
 setblock ~83 ~13 ~94 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~88 ~13 ~94 minecraft:flower_pot
 setblock ~86 ~13 ~94 minecraft:furnace[facing=south]
+setblock ~88 ~13 ~94 minecraft:flower_pot
 setblock ~79 ~13 ~98 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~117 ~13 ~100 ~117 ~13 ~101 minecraft:warped_wart_block
 setblock ~82 ~13 ~101 minecraft:flower_pot
 setblock ~80 ~13 ~101 minecraft:flower_pot
-fill ~79 ~14 ~78 ~88 ~14 ~78 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
-setblock ~89 ~14 ~78 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~78 ~14 ~78 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
-fill ~89 ~14 ~79 ~89 ~14 ~85 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
+setblock ~89 ~14 ~78 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
+fill ~79 ~14 ~78 ~88 ~14 ~78 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 fill ~79 ~14 ~79 ~88 ~14 ~85 minecraft:deepslate_tiles
 fill ~78 ~14 ~79 ~78 ~14 ~85 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
+fill ~89 ~14 ~79 ~89 ~14 ~85 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
 setblock ~89 ~14 ~86 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~79 ~14 ~86 ~88 ~14 ~86 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
 setblock ~78 ~14 ~86 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
@@ -508,12 +500,12 @@ fill ~78 ~16 ~101 ~86 ~16 ~101 minecraft:smooth_stone
 fill ~116 ~16 ~99 ~117 ~16 ~102 minecraft:warped_wart_block
 fill ~78 ~16 ~102 ~91 ~16 ~102 minecraft:smooth_stone
 fill ~117 ~16 ~103 ~117 ~16 ~104 minecraft:warped_wart_block
-setblock ~81 ~17 ~81 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
 fill ~82 ~17 ~81 ~85 ~17 ~81 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 setblock ~86 ~17 ~81 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
-fill ~82 ~17 ~82 ~85 ~17 ~82 minecraft:deepslate_tiles
+setblock ~81 ~17 ~81 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
 setblock ~86 ~17 ~82 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
 setblock ~81 ~17 ~82 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
+fill ~82 ~17 ~82 ~85 ~17 ~82 minecraft:deepslate_tiles
 setblock ~86 ~17 ~83 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~81 ~17 ~83 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
 fill ~82 ~17 ~83 ~85 ~17 ~83 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]

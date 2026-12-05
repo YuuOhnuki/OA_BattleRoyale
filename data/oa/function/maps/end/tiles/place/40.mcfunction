@@ -260,9 +260,7 @@ fill ~-202 ~3 ~-11 ~-178 ~3 ~-11 minecraft:end_stone
 fill ~-176 ~3 ~-11 ~-174 ~3 ~-11 minecraft:end_stone
 setblock ~-177 ~3 ~-11 minecraft:end_stone_bricks
 fill ~-202 ~3 ~-10 ~-175 ~3 ~-10 minecraft:end_stone
-setblock ~-173 ~3 ~-10 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-202 ~3 ~-9 ~-176 ~3 ~-9 minecraft:end_stone
-setblock ~-173 ~3 ~-9 minecraft:barrel[facing=up,open=false]
 fill ~-183 ~3 ~-8 ~-177 ~3 ~-8 minecraft:end_stone
 setblock ~-184 ~3 ~-8 minecraft:end_stone_bricks
 fill ~-202 ~3 ~-8 ~-185 ~3 ~-8 minecraft:end_stone
@@ -326,10 +324,10 @@ fill ~-202 ~4 ~-34 ~-200 ~4 ~-34 minecraft:end_stone
 fill ~-199 ~4 ~-34 ~-198 ~4 ~-34 minecraft:obsidian
 fill ~-186 ~4 ~-34 ~-180 ~4 ~-34 minecraft:end_stone
 setblock ~-196 ~4 ~-34 minecraft:end_stone_bricks
+setblock ~-168 ~4 ~-34 minecraft:end_stone_brick_slab
 fill ~-175 ~4 ~-34 ~-175 ~5 ~-34 minecraft:end_stone
 setblock ~-197 ~4 ~-34 minecraft:end_stone
 setblock ~-187 ~4 ~-34 minecraft:end_stone_bricks
-setblock ~-168 ~4 ~-34 minecraft:end_stone_brick_slab
 fill ~-177 ~4 ~-34 ~-176 ~4 ~-34 minecraft:end_stone_bricks
 setblock ~-178 ~4 ~-34 minecraft:end_stone
 fill ~-170 ~4 ~-34 ~-169 ~4 ~-34 minecraft:end_stone_bricks
@@ -437,8 +435,8 @@ fill ~-202 ~4 ~-7 ~-190 ~4 ~-7 minecraft:end_stone
 setblock ~-187 ~4 ~-6 minecraft:end_stone_bricks
 fill ~-202 ~4 ~-6 ~-188 ~4 ~-6 minecraft:end_stone
 setblock ~-193 ~4 ~-5 minecraft:end_stone_bricks
-fill ~-202 ~4 ~-5 ~-194 ~4 ~-5 minecraft:end_stone
 setblock ~-181 ~4 ~-5 minecraft:chorus_flower[age=5]
+fill ~-202 ~4 ~-5 ~-194 ~4 ~-5 minecraft:end_stone
 fill ~-192 ~4 ~-5 ~-188 ~4 ~-5 minecraft:end_stone
 fill ~-202 ~4 ~-4 ~-195 ~4 ~-4 minecraft:end_stone
 fill ~-193 ~4 ~-4 ~-188 ~4 ~-4 minecraft:end_stone
@@ -450,8 +448,8 @@ setblock ~-181 ~5 ~-38 minecraft:chorus_flower[age=5]
 fill ~-175 ~5 ~-36 ~-174 ~5 ~-36 minecraft:obsidian
 fill ~-176 ~5 ~-35 ~-175 ~5 ~-35 minecraft:end_stone_bricks
 setblock ~-174 ~5 ~-35 minecraft:end_stone
-setblock ~-174 ~5 ~-34 minecraft:end_stone_bricks
 fill ~-170 ~5 ~-34 ~-169 ~5 ~-34 minecraft:end_stone_brick_slab
+setblock ~-174 ~5 ~-34 minecraft:end_stone_bricks
 fill ~-196 ~5 ~-32 ~-189 ~5 ~-32 minecraft:end_stone
 setblock ~-197 ~5 ~-31 minecraft:end_stone_bricks
 fill ~-194 ~5 ~-31 ~-188 ~5 ~-31 minecraft:end_stone
@@ -473,19 +471,17 @@ fill ~-163 ~13 ~-36 ~-163 ~13 ~-28 minecraft:crying_obsidian
 fill ~-163 ~17 ~-36 ~-163 ~17 ~-28 minecraft:crying_obsidian
 fill ~-163 ~22 ~-36 ~-163 ~22 ~-28 minecraft:crying_obsidian
 fill ~-201 ~5 ~-28 ~-192 ~5 ~-28 minecraft:end_stone
+setblock ~-183 ~5 ~-28 minecraft:chorus_flower[age=5]
 setblock ~-175 ~5 ~-28 minecraft:end_stone
 setblock ~-191 ~5 ~-28 minecraft:end_stone_bricks
 setblock ~-202 ~5 ~-28 minecraft:end_stone_bricks
 fill ~-190 ~5 ~-28 ~-187 ~5 ~-28 minecraft:end_stone
-setblock ~-183 ~5 ~-28 minecraft:chorus_flower[age=5]
 fill ~-189 ~5 ~-27 ~-187 ~5 ~-27 minecraft:end_stone
 fill ~-202 ~5 ~-27 ~-191 ~5 ~-27 minecraft:end_stone
 setblock ~-190 ~5 ~-27 minecraft:end_stone_bricks
-setblock ~-182 ~5 ~-27 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-179 ~5 ~-30 ~-179 ~5 ~-26 minecraft:purpur_block
 fill ~-175 ~5 ~-27 ~-175 ~5 ~-26 minecraft:obsidian
 fill ~-174 ~5 ~-27 ~-173 ~5 ~-26 minecraft:end_stone
-setblock ~-182 ~5 ~-26 minecraft:barrel[facing=up,open=false]
 setblock ~-176 ~5 ~-26 minecraft:end_stone_bricks
 fill ~-202 ~5 ~-26 ~-187 ~5 ~-25 minecraft:end_stone
 setblock ~-174 ~5 ~-25 minecraft:obsidian
@@ -515,7 +511,9 @@ setblock ~-189 ~5 ~-19 minecraft:end_stone_bricks
 fill ~-196 ~5 ~-19 ~-190 ~5 ~-19 minecraft:end_stone
 setblock ~-202 ~5 ~-19 minecraft:end_stone
 fill ~-186 ~5 ~-19 ~-185 ~9 ~-18 minecraft:obsidian
+setblock ~-181 ~5 ~-18 minecraft:barrel[facing=up,open=false]
 setblock ~-200 ~5 ~-18 minecraft:end_stone_bricks
+setblock ~-180 ~5 ~-18 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-191 ~5 ~-18 ~-189 ~5 ~-18 minecraft:end_stone
 fill ~-199 ~5 ~-18 ~-193 ~5 ~-18 minecraft:end_stone
 setblock ~-192 ~5 ~-18 minecraft:end_stone_bricks

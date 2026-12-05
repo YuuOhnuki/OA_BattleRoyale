@@ -77,10 +77,9 @@ fill ~-63 ~3 ~-189 ~-43 ~3 ~-189 minecraft:netherrack
 fill ~-62 ~3 ~-188 ~-57 ~3 ~-188 minecraft:blackstone
 fill ~-82 ~3 ~-188 ~-69 ~3 ~-188 minecraft:netherrack
 fill ~-56 ~3 ~-188 ~-43 ~3 ~-188 minecraft:netherrack
-setblock ~-63 ~3 ~-188 minecraft:netherrack
+fill ~-63 ~3 ~-188 ~-63 ~3 ~-187 minecraft:netherrack
 fill ~-62 ~3 ~-187 ~-60 ~3 ~-187 minecraft:blackstone
 fill ~-82 ~3 ~-187 ~-66 ~3 ~-187 minecraft:netherrack
-setblock ~-63 ~3 ~-187 minecraft:coal_ore
 fill ~-59 ~3 ~-187 ~-43 ~3 ~-187 minecraft:netherrack
 fill ~-82 ~3 ~-186 ~-61 ~3 ~-182 minecraft:netherrack
 setblock ~-61 ~3 ~-181 minecraft:blackstone
@@ -112,20 +111,20 @@ setblock ~-82 ~3 ~-165 minecraft:magma_block
 fill ~-81 ~3 ~-165 ~-80 ~3 ~-165 minecraft:basalt[axis=y]
 fill ~-82 ~3 ~-164 ~-81 ~3 ~-164 minecraft:basalt[axis=y]
 setblock ~-80 ~3 ~-164 minecraft:blackstone
-setblock ~-76 ~3 ~-164 minecraft:netherrack
-setblock ~-74 ~3 ~-164 minecraft:netherrack
 fill ~-65 ~3 ~-164 ~-63 ~5 ~-164 minecraft:iron_block
 fill ~-65 ~7 ~-164 ~-63 ~9 ~-164 minecraft:iron_block
 fill ~-65 ~11 ~-164 ~-63 ~12 ~-164 minecraft:iron_block
-fill ~-55 ~3 ~-168 ~-53 ~3 ~-163 minecraft:netherrack
+setblock ~-76 ~3 ~-164 minecraft:netherrack
+setblock ~-74 ~3 ~-164 minecraft:netherrack
 fill ~-52 ~3 ~-168 ~-43 ~3 ~-163 minecraft:warped_planks
+fill ~-55 ~3 ~-168 ~-53 ~3 ~-163 minecraft:netherrack
 fill ~-75 ~3 ~-164 ~-75 ~3 ~-163 minecraft:basalt
-setblock ~-76 ~3 ~-163 minecraft:blackstone
-fill ~-74 ~3 ~-163 ~-74 ~4 ~-163 minecraft:blackstone
-fill ~-82 ~3 ~-163 ~-79 ~3 ~-163 minecraft:basalt[axis=y]
 fill ~-66 ~3 ~-163 ~-66 ~5 ~-163 minecraft:iron_block
 fill ~-66 ~7 ~-163 ~-66 ~9 ~-163 minecraft:iron_block
 fill ~-66 ~11 ~-163 ~-66 ~12 ~-163 minecraft:iron_block
+setblock ~-76 ~3 ~-163 minecraft:blackstone
+fill ~-74 ~3 ~-163 ~-74 ~4 ~-163 minecraft:blackstone
+fill ~-82 ~3 ~-163 ~-79 ~3 ~-163 minecraft:basalt[axis=y]
 fill ~-62 ~3 ~-163 ~-62 ~5 ~-163 minecraft:iron_block
 fill ~-62 ~7 ~-163 ~-62 ~9 ~-163 minecraft:iron_block
 fill ~-62 ~11 ~-163 ~-62 ~12 ~-163 minecraft:iron_block
@@ -138,8 +137,8 @@ fill ~-59 ~4 ~-186 ~-54 ~4 ~-186 minecraft:iron_block
 fill ~-53 ~4 ~-186 ~-53 ~7 ~-186 minecraft:polished_basalt
 fill ~-82 ~4 ~-185 ~-81 ~4 ~-185 minecraft:basalt
 setblock ~-55 ~4 ~-185 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~-58 ~4 ~-185 minecraft:grindstone[face=floor,facing=south]
 setblock ~-56 ~4 ~-185 minecraft:grindstone[face=floor,facing=south]
+setblock ~-58 ~4 ~-185 minecraft:grindstone[face=floor,facing=south]
 setblock ~-68 ~4 ~-184 minecraft:netherrack
 setblock ~-80 ~4 ~-184 minecraft:blackstone
 setblock ~-69 ~4 ~-184 minecraft:blackstone
@@ -150,19 +149,17 @@ fill ~-70 ~4 ~-183 ~-69 ~4 ~-183 minecraft:basalt
 setblock ~-59 ~4 ~-183 minecraft:grindstone[face=floor,facing=east]
 fill ~-60 ~4 ~-185 ~-60 ~4 ~-182 minecraft:iron_block
 fill ~-68 ~4 ~-183 ~-68 ~4 ~-182 minecraft:gilded_blackstone
-setblock ~-70 ~4 ~-182 minecraft:gilded_blackstone
 setblock ~-54 ~4 ~-182 minecraft:anvil[facing=west]
+setblock ~-70 ~4 ~-182 minecraft:gilded_blackstone
 setblock ~-69 ~4 ~-182 minecraft:blackstone
-setblock ~-60 ~4 ~-181 minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~-53 ~4 ~-185 ~-53 ~4 ~-180 minecraft:iron_block
 fill ~-78 ~4 ~-180 ~-76 ~4 ~-179 minecraft:waxed_cut_copper
-setblock ~-53 ~4 ~-179 minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 fill ~-60 ~4 ~-180 ~-60 ~6 ~-178 minecraft:iron_block
 fill ~-53 ~4 ~-178 ~-53 ~5 ~-178 minecraft:iron_block
 fill ~-60 ~4 ~-177 ~-60 ~7 ~-177 minecraft:polished_basalt
+fill ~-59 ~4 ~-177 ~-54 ~4 ~-177 minecraft:iron_block
 fill ~-53 ~4 ~-177 ~-53 ~7 ~-177 minecraft:polished_basalt
 setblock ~-48 ~4 ~-177 minecraft:blackstone
-fill ~-59 ~4 ~-177 ~-54 ~4 ~-177 minecraft:iron_block
 fill ~-47 ~4 ~-177 ~-47 ~4 ~-176 minecraft:netherrack
 fill ~-46 ~4 ~-177 ~-46 ~4 ~-176 minecraft:gilded_blackstone
 setblock ~-48 ~4 ~-176 minecraft:gilded_blackstone
@@ -170,18 +167,18 @@ fill ~-72 ~4 ~-176 ~-70 ~4 ~-175 minecraft:stripped_crimson_stem[axis=x]
 setblock ~-46 ~4 ~-175 minecraft:netherrack
 fill ~-48 ~4 ~-175 ~-47 ~4 ~-175 minecraft:gilded_blackstone
 fill ~-57 ~4 ~-172 ~-52 ~4 ~-172 minecraft:cracked_nether_bricks
-fill ~-60 ~4 ~-169 ~-58 ~4 ~-169 minecraft:nether_brick_slab
 setblock ~-78 ~4 ~-169 minecraft:blackstone
-fill ~-52 ~4 ~-168 ~-52 ~6 ~-168 minecraft:warped_stem
-fill ~-52 ~8 ~-168 ~-52 ~10 ~-168 minecraft:warped_stem
-fill ~-52 ~12 ~-168 ~-52 ~14 ~-168 minecraft:warped_stem
+fill ~-60 ~4 ~-169 ~-58 ~4 ~-169 minecraft:nether_brick_slab
+fill ~-43 ~4 ~-168 ~-43 ~6 ~-168 minecraft:warped_stem
+fill ~-43 ~8 ~-168 ~-43 ~10 ~-168 minecraft:warped_stem
+fill ~-43 ~12 ~-168 ~-43 ~14 ~-168 minecraft:warped_stem
 fill ~-51 ~4 ~-168 ~-44 ~4 ~-168 minecraft:basalt[axis=y]
 fill ~-51 ~8 ~-168 ~-44 ~8 ~-168 minecraft:basalt[axis=y]
 fill ~-51 ~12 ~-168 ~-44 ~12 ~-168 minecraft:basalt[axis=y]
 fill ~-51 ~17 ~-168 ~-44 ~17 ~-168 minecraft:basalt[axis=y]
-fill ~-43 ~4 ~-168 ~-43 ~6 ~-168 minecraft:warped_stem
-fill ~-43 ~8 ~-168 ~-43 ~10 ~-168 minecraft:warped_stem
-fill ~-43 ~12 ~-168 ~-43 ~14 ~-168 minecraft:warped_stem
+fill ~-52 ~4 ~-168 ~-52 ~6 ~-168 minecraft:warped_stem
+fill ~-52 ~8 ~-168 ~-52 ~10 ~-168 minecraft:warped_stem
+fill ~-52 ~12 ~-168 ~-52 ~14 ~-168 minecraft:warped_stem
 setblock ~-49 ~4 ~-167 minecraft:flower_pot
 setblock ~-47 ~4 ~-167 minecraft:barrel[facing=up]
 setblock ~-46 ~4 ~-167 minecraft:furnace[facing=south]
@@ -192,39 +189,37 @@ fill ~-43 ~12 ~-167 ~-43 ~14 ~-163 minecraft:basalt[axis=y]
 fill ~-52 ~4 ~-167 ~-52 ~4 ~-163 minecraft:basalt[axis=y]
 fill ~-52 ~8 ~-167 ~-52 ~8 ~-163 minecraft:basalt[axis=y]
 fill ~-52 ~12 ~-167 ~-52 ~12 ~-163 minecraft:basalt[axis=y]
+fill ~-44 ~4 ~-165 ~-44 ~4 ~-163 minecraft:warped_planks
 fill ~-49 ~4 ~-165 ~-46 ~4 ~-163 minecraft:cyan_carpet
 fill ~-49 ~8 ~-165 ~-46 ~8 ~-163 minecraft:cyan_carpet
 fill ~-49 ~12 ~-165 ~-46 ~12 ~-163 minecraft:cyan_carpet
-fill ~-44 ~4 ~-165 ~-44 ~4 ~-163 minecraft:warped_planks
 fill ~-82 ~4 ~-164 ~-82 ~4 ~-163 minecraft:basalt[axis=y]
 setblock ~-75 ~4 ~-163 minecraft:netherrack
 setblock ~-76 ~4 ~-163 minecraft:basalt
 setblock ~-82 ~5 ~-189 minecraft:bone_block[axis=y]
 fill ~-72 ~5 ~-187 ~-67 ~5 ~-187 minecraft:nether_brick_slab
+fill ~-59 ~5 ~-186 ~-59 ~7 ~-186 minecraft:iron_block
+fill ~-57 ~5 ~-186 ~-57 ~7 ~-186 minecraft:iron_block
 fill ~-56 ~5 ~-186 ~-55 ~7 ~-186 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-58 ~5 ~-186 ~-58 ~7 ~-186 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-54 ~5 ~-186 ~-54 ~7 ~-186 minecraft:iron_block
-fill ~-59 ~5 ~-186 ~-59 ~7 ~-186 minecraft:iron_block
-fill ~-57 ~5 ~-186 ~-57 ~7 ~-186 minecraft:iron_block
-fill ~-53 ~5 ~-185 ~-53 ~7 ~-185 minecraft:iron_block
 fill ~-60 ~5 ~-185 ~-60 ~7 ~-185 minecraft:iron_block
+fill ~-53 ~5 ~-185 ~-53 ~7 ~-185 minecraft:iron_block
 fill ~-82 ~5 ~-184 ~-81 ~5 ~-184 minecraft:basalt
 fill ~-60 ~5 ~-184 ~-60 ~7 ~-183 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-53 ~5 ~-184 ~-53 ~7 ~-183 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-82 ~5 ~-183 minecraft:blackstone
 setblock ~-69 ~5 ~-183 minecraft:netherrack
-fill ~-53 ~5 ~-182 ~-53 ~7 ~-182 minecraft:iron_block
 fill ~-60 ~5 ~-182 ~-60 ~6 ~-182 minecraft:iron_block
+fill ~-53 ~5 ~-182 ~-53 ~7 ~-182 minecraft:iron_block
 fill ~-53 ~5 ~-181 ~-53 ~7 ~-181 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-60 ~5 ~-181 minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 setblock ~-53 ~5 ~-180 minecraft:iron_block
 fill ~-78 ~5 ~-180 ~-77 ~5 ~-179 minecraft:waxed_cut_copper
-setblock ~-53 ~5 ~-179 minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+fill ~-59 ~5 ~-177 ~-59 ~7 ~-177 minecraft:iron_block
+fill ~-57 ~5 ~-177 ~-57 ~7 ~-177 minecraft:iron_block
 fill ~-56 ~5 ~-177 ~-55 ~7 ~-177 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-58 ~5 ~-177 ~-58 ~7 ~-177 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-54 ~5 ~-177 ~-54 ~7 ~-177 minecraft:iron_block
-fill ~-59 ~5 ~-177 ~-59 ~7 ~-177 minecraft:iron_block
-fill ~-57 ~5 ~-177 ~-57 ~7 ~-177 minecraft:iron_block
 setblock ~-46 ~5 ~-176 minecraft:netherrack
 fill ~-47 ~5 ~-177 ~-47 ~5 ~-175 minecraft:blackstone
 fill ~-48 ~5 ~-176 ~-48 ~5 ~-175 minecraft:basalt
@@ -258,9 +253,9 @@ fill ~-65 ~6 ~-164 ~-63 ~6 ~-164 minecraft:polished_blackstone_bricks
 fill ~-65 ~10 ~-164 ~-63 ~10 ~-164 minecraft:polished_blackstone_bricks
 setblock ~-66 ~6 ~-163 minecraft:polished_blackstone_bricks
 setblock ~-66 ~10 ~-163 minecraft:polished_blackstone_bricks
-setblock ~-44 ~6 ~-163 minecraft:warped_planks
 setblock ~-62 ~6 ~-163 minecraft:polished_blackstone_bricks
 setblock ~-62 ~10 ~-163 minecraft:polished_blackstone_bricks
+setblock ~-44 ~6 ~-163 minecraft:warped_planks
 setblock ~-57 ~7 ~-184 minecraft:shroomlight
 setblock ~-57 ~7 ~-180 minecraft:shroomlight
 fill ~-60 ~7 ~-182 ~-60 ~7 ~-178 minecraft:iron_block

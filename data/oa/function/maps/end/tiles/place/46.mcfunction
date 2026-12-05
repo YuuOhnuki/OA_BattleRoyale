@@ -40,9 +40,9 @@ fill ~68 ~1 ~-41 ~74 ~1 ~-34 minecraft:warped_planks
 fill ~68 ~5 ~-41 ~74 ~5 ~-34 minecraft:warped_planks
 fill ~39 ~1 ~-35 ~39 ~1 ~-34 minecraft:end_stone_bricks
 fill ~65 ~1 ~-34 ~67 ~1 ~-34 minecraft:end_stone_bricks
+setblock ~38 ~1 ~-34 minecraft:end_stone
 fill ~75 ~1 ~-34 ~77 ~1 ~-34 minecraft:end_stone_bricks
 fill ~40 ~1 ~-34 ~64 ~1 ~-34 minecraft:end_stone
-setblock ~38 ~1 ~-34 minecraft:end_stone
 fill ~66 ~1 ~-33 ~77 ~1 ~-33 minecraft:end_stone_bricks
 fill ~38 ~1 ~-33 ~65 ~1 ~-32 minecraft:end_stone
 setblock ~77 ~1 ~-32 minecraft:end_stone
@@ -68,8 +68,8 @@ fill ~43 ~2 ~-42 ~63 ~2 ~-42 minecraft:end_stone
 setblock ~40 ~2 ~-42 minecraft:smooth_quartz
 fill ~41 ~2 ~-42 ~42 ~2 ~-42 minecraft:end_stone_bricks
 fill ~38 ~2 ~-42 ~39 ~2 ~-42 minecraft:end_stone
-fill ~69 ~2 ~-41 ~73 ~2 ~-41 minecraft:white_terracotta
 fill ~74 ~2 ~-41 ~74 ~4 ~-41 minecraft:warped_stem
+fill ~69 ~2 ~-41 ~73 ~2 ~-41 minecraft:white_terracotta
 fill ~68 ~2 ~-41 ~68 ~4 ~-41 minecraft:warped_stem
 setblock ~59 ~2 ~-41 minecraft:end_stone_bricks
 fill ~60 ~2 ~-41 ~63 ~2 ~-41 minecraft:end_stone
@@ -80,15 +80,14 @@ fill ~40 ~2 ~-41 ~42 ~2 ~-41 minecraft:end_stone_bricks
 fill ~61 ~2 ~-40 ~64 ~2 ~-40 minecraft:end_stone
 fill ~43 ~2 ~-40 ~59 ~2 ~-40 minecraft:end_stone
 fill ~39 ~2 ~-40 ~42 ~2 ~-40 minecraft:end_stone_bricks
-setblock ~60 ~2 ~-40 minecraft:end_stone_bricks
 setblock ~70 ~2 ~-40 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~60 ~2 ~-40 minecraft:end_stone_bricks
 fill ~74 ~2 ~-40 ~74 ~4 ~-39 minecraft:white_terracotta
 fill ~39 ~2 ~-39 ~41 ~2 ~-39 minecraft:end_stone_bricks
 setblock ~69 ~2 ~-39 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~42 ~2 ~-39 minecraft:smooth_quartz
 fill ~43 ~2 ~-39 ~64 ~2 ~-39 minecraft:end_stone
 fill ~63 ~2 ~-38 ~64 ~2 ~-38 minecraft:end_stone
-setblock ~74 ~2 ~-38 minecraft:warped_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~62 ~2 ~-38 minecraft:end_stone_bricks
 fill ~39 ~2 ~-38 ~40 ~2 ~-38 minecraft:end_stone_bricks
 fill ~42 ~2 ~-38 ~61 ~2 ~-38 minecraft:end_stone
@@ -97,8 +96,8 @@ fill ~71 ~2 ~-38 ~71 ~2 ~-37 minecraft:cyan_carpet
 fill ~41 ~2 ~-37 ~62 ~2 ~-37 minecraft:end_stone
 setblock ~64 ~2 ~-37 minecraft:end_stone
 setblock ~40 ~2 ~-37 minecraft:smooth_quartz
-setblock ~69 ~2 ~-37 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~39 ~2 ~-37 minecraft:end_stone_bricks
+setblock ~69 ~2 ~-37 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~63 ~2 ~-37 minecraft:end_stone_bricks
 setblock ~73 ~2 ~-36 minecraft:flower_pot
 setblock ~39 ~2 ~-36 minecraft:smooth_quartz
@@ -107,9 +106,9 @@ fill ~68 ~2 ~-40 ~68 ~2 ~-35 minecraft:white_terracotta
 fill ~74 ~2 ~-37 ~74 ~2 ~-35 minecraft:white_terracotta
 fill ~41 ~2 ~-35 ~64 ~2 ~-35 minecraft:end_stone
 setblock ~40 ~2 ~-35 minecraft:end_stone_bricks
+fill ~74 ~2 ~-34 ~74 ~4 ~-34 minecraft:warped_stem
 fill ~69 ~2 ~-34 ~73 ~2 ~-34 minecraft:white_terracotta
 setblock ~42 ~2 ~-34 minecraft:end_stone_bricks
-fill ~74 ~2 ~-34 ~74 ~4 ~-34 minecraft:warped_stem
 fill ~43 ~2 ~-34 ~64 ~2 ~-34 minecraft:end_stone
 fill ~68 ~2 ~-34 ~68 ~4 ~-34 minecraft:warped_stem
 fill ~40 ~2 ~-34 ~41 ~2 ~-34 minecraft:end_stone
@@ -226,6 +225,7 @@ setblock ~69 ~2 ~-9 minecraft:end_stone_bricks
 fill ~67 ~2 ~-9 ~68 ~2 ~-9 minecraft:end_stone
 fill ~39 ~2 ~-8 ~77 ~2 ~-8 minecraft:end_stone
 fill ~39 ~2 ~-7 ~76 ~2 ~-7 minecraft:end_stone
+setblock ~38 ~2 ~-7 minecraft:barrel[facing=up,open=false]
 setblock ~77 ~2 ~-7 minecraft:end_stone_bricks
 fill ~39 ~2 ~-6 ~40 ~2 ~-6 minecraft:end_stone
 fill ~42 ~2 ~-6 ~77 ~2 ~-6 minecraft:end_stone
@@ -244,45 +244,44 @@ setblock ~45 ~3 ~-42 minecraft:smooth_quartz
 fill ~45 ~3 ~-41 ~54 ~3 ~-41 minecraft:end_stone
 setblock ~44 ~3 ~-41 minecraft:smooth_quartz
 fill ~69 ~3 ~-41 ~69 ~4 ~-41 minecraft:white_terracotta
-fill ~70 ~3 ~-41 ~71 ~4 ~-41 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~42 ~3 ~-41 ~43 ~3 ~-41 minecraft:end_stone_bricks
 fill ~72 ~3 ~-41 ~73 ~4 ~-41 minecraft:white_terracotta
-setblock ~70 ~3 ~-40 minecraft:spruce_pressure_plate
+fill ~42 ~3 ~-41 ~43 ~3 ~-41 minecraft:end_stone_bricks
+fill ~70 ~3 ~-41 ~71 ~4 ~-41 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~68 ~3 ~-40 ~68 ~4 ~-40 minecraft:white_terracotta
+setblock ~70 ~3 ~-40 minecraft:spruce_pressure_plate
 fill ~42 ~3 ~-40 ~43 ~3 ~-40 minecraft:smooth_quartz
 fill ~46 ~3 ~-40 ~46 ~3 ~-39 minecraft:end_stone_bricks
 fill ~44 ~3 ~-40 ~45 ~3 ~-39 minecraft:end_stone
 fill ~47 ~3 ~-40 ~54 ~3 ~-39 minecraft:end_stone
 setblock ~43 ~3 ~-39 minecraft:end_stone_bricks
 fill ~68 ~3 ~-39 ~68 ~4 ~-39 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~54 ~3 ~-38 minecraft:end_stone
 setblock ~53 ~3 ~-38 minecraft:end_stone_bricks
 fill ~44 ~3 ~-38 ~52 ~3 ~-38 minecraft:end_stone
-setblock ~74 ~3 ~-38 minecraft:warped_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+setblock ~54 ~3 ~-38 minecraft:end_stone
 fill ~68 ~3 ~-38 ~68 ~4 ~-38 minecraft:white_terracotta
-fill ~49 ~3 ~-37 ~54 ~3 ~-37 minecraft:end_stone
 setblock ~69 ~3 ~-37 minecraft:spruce_pressure_plate
+fill ~49 ~3 ~-37 ~54 ~3 ~-37 minecraft:end_stone
 fill ~74 ~3 ~-37 ~74 ~4 ~-37 minecraft:white_terracotta
+fill ~56 ~3 ~-37 ~56 ~4 ~-37 minecraft:amethyst_block
 fill ~44 ~3 ~-37 ~47 ~3 ~-37 minecraft:end_stone
 setblock ~48 ~3 ~-37 minecraft:end_stone_bricks
-fill ~56 ~3 ~-37 ~56 ~4 ~-37 minecraft:amethyst_block
 fill ~68 ~3 ~-37 ~68 ~4 ~-36 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~74 ~3 ~-36 ~74 ~4 ~-36 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~53 ~3 ~-36 ~54 ~3 ~-36 minecraft:end_stone
+fill ~74 ~3 ~-36 ~74 ~4 ~-36 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~44 ~3 ~-36 ~51 ~3 ~-36 minecraft:end_stone
 setblock ~52 ~3 ~-36 minecraft:end_stone_bricks
-fill ~50 ~3 ~-35 ~54 ~3 ~-35 minecraft:end_stone
 fill ~74 ~3 ~-35 ~74 ~4 ~-35 minecraft:white_terracotta
+fill ~68 ~3 ~-35 ~68 ~4 ~-35 minecraft:white_terracotta
 setblock ~49 ~3 ~-35 minecraft:end_stone_bricks
 fill ~44 ~3 ~-35 ~48 ~3 ~-35 minecraft:end_stone
-fill ~68 ~3 ~-35 ~68 ~4 ~-35 minecraft:white_terracotta
+fill ~50 ~3 ~-35 ~54 ~3 ~-35 minecraft:end_stone
 setblock ~44 ~3 ~-34 minecraft:end_stone_bricks
 fill ~48 ~3 ~-34 ~55 ~3 ~-34 minecraft:end_stone
 fill ~69 ~3 ~-34 ~69 ~4 ~-34 minecraft:white_terracotta
 setblock ~47 ~3 ~-34 minecraft:end_stone_bricks
-fill ~70 ~3 ~-34 ~71 ~4 ~-34 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~45 ~3 ~-34 ~46 ~3 ~-34 minecraft:end_stone
 fill ~72 ~3 ~-34 ~73 ~4 ~-34 minecraft:white_terracotta
+fill ~70 ~3 ~-34 ~71 ~4 ~-34 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~51 ~3 ~-33 ~55 ~3 ~-33 minecraft:end_stone
 setblock ~50 ~3 ~-33 minecraft:end_stone_bricks
 fill ~44 ~3 ~-33 ~47 ~3 ~-33 minecraft:end_stone
@@ -318,9 +317,9 @@ setblock ~47 ~3 ~-26 minecraft:end_stone_bricks
 fill ~48 ~3 ~-26 ~57 ~3 ~-26 minecraft:end_stone
 fill ~44 ~3 ~-26 ~46 ~3 ~-26 minecraft:end_stone
 fill ~44 ~3 ~-25 ~57 ~3 ~-24 minecraft:end_stone
-setblock ~64 ~3 ~-24 minecraft:spruce_planks
 setblock ~62 ~3 ~-24 minecraft:spruce_planks
 setblock ~63 ~3 ~-24 minecraft:barrel[facing=up,open=false]
+setblock ~64 ~3 ~-24 minecraft:spruce_planks
 fill ~44 ~3 ~-23 ~58 ~3 ~-23 minecraft:end_stone
 setblock ~63 ~3 ~-23 minecraft:spruce_planks
 setblock ~62 ~3 ~-23 minecraft:barrel[facing=up,open=false]
@@ -435,12 +434,12 @@ setblock ~50 ~4 ~-30 minecraft:end_stone_bricks
 fill ~64 ~4 ~-27 ~67 ~4 ~-27 minecraft:end_stone_brick_slab
 setblock ~48 ~4 ~-25 minecraft:obsidian
 setblock ~50 ~4 ~-24 minecraft:obsidian
-fill ~62 ~4 ~-24 ~63 ~4 ~-24 minecraft:barrel[facing=up,open=false]
 setblock ~46 ~4 ~-24 minecraft:end_stone
+fill ~62 ~4 ~-24 ~63 ~4 ~-24 minecraft:barrel[facing=up,open=false]
 fill ~47 ~4 ~-24 ~48 ~4 ~-23 minecraft:end_stone_bricks
 fill ~49 ~4 ~-24 ~49 ~4 ~-23 minecraft:end_stone
-fill ~50 ~4 ~-23 ~50 ~5 ~-23 minecraft:end_stone_bricks
 setblock ~57 ~4 ~-23 minecraft:chorus_flower[age=5]
+fill ~50 ~4 ~-23 ~50 ~5 ~-23 minecraft:end_stone_bricks
 fill ~45 ~4 ~-23 ~46 ~4 ~-22 minecraft:end_stone
 setblock ~48 ~4 ~-22 minecraft:end_stone
 setblock ~48 ~6 ~-22 minecraft:end_stone
@@ -476,9 +475,9 @@ fill ~54 ~4 ~-15 ~54 ~4 ~-11 minecraft:purpur_block
 fill ~42 ~4 ~-12 ~42 ~4 ~-11 minecraft:end_stone_bricks
 fill ~51 ~4 ~-11 ~53 ~4 ~-11 minecraft:end_stone
 fill ~47 ~4 ~-11 ~49 ~4 ~-11 minecraft:end_stone
-setblock ~76 ~4 ~-11 minecraft:coal_ore
 fill ~44 ~4 ~-11 ~46 ~4 ~-11 minecraft:obsidian
 setblock ~50 ~4 ~-11 minecraft:end_stone_bricks
+setblock ~76 ~4 ~-11 minecraft:coal_ore
 fill ~43 ~4 ~-12 ~43 ~4 ~-10 minecraft:end_stone
 fill ~48 ~4 ~-10 ~54 ~4 ~-10 minecraft:end_stone
 fill ~46 ~4 ~-10 ~47 ~4 ~-10 minecraft:end_stone_bricks
@@ -520,9 +519,9 @@ fill ~52 ~5 ~-32 ~53 ~5 ~-32 minecraft:end_stone
 fill ~49 ~5 ~-32 ~50 ~5 ~-32 minecraft:end_stone
 setblock ~51 ~5 ~-32 minecraft:end_stone_bricks
 setblock ~52 ~5 ~-31 minecraft:obsidian
-setblock ~49 ~5 ~-24 minecraft:end_stone
-setblock ~47 ~5 ~-24 minecraft:end_stone
 setblock ~48 ~5 ~-24 minecraft:redstone_ore
+setblock ~47 ~5 ~-24 minecraft:end_stone
+setblock ~49 ~5 ~-24 minecraft:end_stone
 setblock ~47 ~5 ~-23 minecraft:obsidian
 fill ~48 ~5 ~-23 ~49 ~5 ~-23 minecraft:end_stone
 fill ~46 ~5 ~-23 ~46 ~5 ~-22 minecraft:end_stone_bricks

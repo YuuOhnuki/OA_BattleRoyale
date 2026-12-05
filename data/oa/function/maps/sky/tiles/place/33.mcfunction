@@ -377,9 +377,9 @@ setblock ~-45 ~9 ~-46 minecraft:lantern[hanging=false]
 fill ~-53 ~9 ~-46 ~-51 ~9 ~-46 minecraft:stripped_spruce_log
 fill ~-50 ~9 ~-45 ~-50 ~10 ~-45 minecraft:stripped_spruce_log
 setblock ~-49 ~9 ~-45 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-49 ~9 ~-43 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-47 ~9 ~-43 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-48 ~9 ~-43 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-49 ~9 ~-43 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-80 ~10 ~-75 minecraft:lantern[hanging=false]
 setblock ~-78 ~10 ~-71 minecraft:lantern[hanging=false]
 setblock ~-82 ~10 ~-70 minecraft:lantern[hanging=false]
@@ -431,6 +431,7 @@ setblock ~-55 ~10 ~-61 minecraft:grass_block
 setblock ~-62 ~10 ~-61 minecraft:grass_block
 setblock ~-59 ~10 ~-61 minecraft:stone
 fill ~-76 ~10 ~-60 ~-75 ~10 ~-60 minecraft:grass_block
+fill ~-63 ~10 ~-60 ~-62 ~10 ~-60 minecraft:andesite
 setblock ~-77 ~10 ~-60 minecraft:stone
 setblock ~-61 ~10 ~-60 minecraft:grass_block
 fill ~-70 ~10 ~-60 ~-67 ~10 ~-60 minecraft:stone
@@ -438,14 +439,13 @@ setblock ~-55 ~10 ~-60 minecraft:andesite
 fill ~-73 ~10 ~-60 ~-72 ~10 ~-60 minecraft:stone
 fill ~-60 ~10 ~-60 ~-57 ~10 ~-60 minecraft:andesite
 fill ~-66 ~10 ~-60 ~-64 ~10 ~-60 minecraft:grass_block
-setblock ~-62 ~10 ~-60 minecraft:redstone_ore
-setblock ~-56 ~10 ~-60 minecraft:stone
 setblock ~-74 ~10 ~-60 minecraft:andesite
 setblock ~-71 ~10 ~-60 minecraft:andesite
-fill ~-63 ~10 ~-60 ~-63 ~10 ~-59 minecraft:andesite
+setblock ~-56 ~10 ~-60 minecraft:stone
 fill ~-65 ~10 ~-59 ~-64 ~10 ~-59 minecraft:grass_block
 setblock ~-73 ~10 ~-59 minecraft:grass_block
 fill ~-56 ~10 ~-59 ~-54 ~10 ~-59 minecraft:stone
+setblock ~-63 ~10 ~-59 minecraft:andesite
 fill ~-62 ~10 ~-59 ~-61 ~10 ~-59 minecraft:stone
 fill ~-69 ~10 ~-59 ~-67 ~10 ~-59 minecraft:stone
 fill ~-77 ~10 ~-59 ~-75 ~10 ~-59 minecraft:grass_block
@@ -487,12 +487,11 @@ fill ~-56 ~10 ~-57 ~-56 ~10 ~-56 minecraft:grass_block
 fill ~-59 ~10 ~-57 ~-59 ~10 ~-56 minecraft:stone
 fill ~-76 ~10 ~-56 ~-75 ~10 ~-56 minecraft:grass_block
 fill ~-73 ~10 ~-56 ~-71 ~10 ~-56 minecraft:andesite
+fill ~-58 ~10 ~-56 ~-57 ~10 ~-56 minecraft:andesite
 setblock ~-55 ~10 ~-56 minecraft:andesite
 setblock ~-54 ~10 ~-56 minecraft:stone
 setblock ~-74 ~10 ~-56 minecraft:stone
 fill ~-70 ~10 ~-56 ~-69 ~10 ~-56 minecraft:stone
-setblock ~-58 ~10 ~-56 minecraft:andesite
-setblock ~-57 ~10 ~-56 minecraft:coal_ore
 fill ~-78 ~10 ~-56 ~-77 ~10 ~-56 minecraft:stone
 setblock ~-71 ~10 ~-55 minecraft:andesite
 setblock ~-59 ~10 ~-55 minecraft:andesite
@@ -525,10 +524,10 @@ fill ~-59 ~10 ~-53 ~-58 ~10 ~-53 minecraft:stone
 setblock ~-78 ~10 ~-53 minecraft:grass_block
 fill ~-55 ~10 ~-53 ~-54 ~10 ~-52 minecraft:stone
 setblock ~-72 ~10 ~-52 minecraft:andesite
-setblock ~-59 ~10 ~-52 minecraft:cobblestone
 setblock ~-76 ~10 ~-52 minecraft:stone
 fill ~-74 ~10 ~-52 ~-73 ~10 ~-52 minecraft:stone
 setblock ~-70 ~10 ~-52 minecraft:grass_block
+setblock ~-59 ~10 ~-52 minecraft:cobblestone
 setblock ~-56 ~10 ~-52 minecraft:grass_block
 setblock ~-71 ~10 ~-52 minecraft:stone
 setblock ~-75 ~10 ~-52 minecraft:grass_block
@@ -550,8 +549,8 @@ fill ~-59 ~10 ~-51 ~-59 ~10 ~-50 minecraft:andesite
 setblock ~-57 ~10 ~-50 minecraft:grass_block
 setblock ~-77 ~10 ~-50 minecraft:grass_block
 setblock ~-72 ~10 ~-50 minecraft:grass_block
-fill ~-52 ~10 ~-50 ~-51 ~10 ~-50 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-55 ~10 ~-50 minecraft:stone
+fill ~-52 ~10 ~-50 ~-51 ~10 ~-50 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-56 ~10 ~-50 minecraft:andesite
 setblock ~-69 ~10 ~-50 minecraft:stone
 setblock ~-70 ~10 ~-50 minecraft:andesite
@@ -591,13 +590,14 @@ setblock ~-65 ~10 ~-47 minecraft:grass_block
 setblock ~-63 ~10 ~-47 minecraft:stone
 fill ~-58 ~10 ~-47 ~-57 ~10 ~-47 minecraft:stone
 setblock ~-53 ~10 ~-47 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-52 ~10 ~-46 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-70 ~10 ~-46 minecraft:grass_block
 setblock ~-66 ~10 ~-46 minecraft:grass_block
 fill ~-57 ~10 ~-46 ~-56 ~10 ~-46 minecraft:stone
 setblock ~-67 ~10 ~-46 minecraft:andesite
 setblock ~-53 ~10 ~-46 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~-51 ~10 ~-46 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-64 ~10 ~-46 minecraft:grass_block
+setblock ~-51 ~10 ~-46 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-71 ~10 ~-46 minecraft:andesite
 setblock ~-60 ~10 ~-46 minecraft:andesite
 setblock ~-75 ~10 ~-46 minecraft:andesite
@@ -607,7 +607,6 @@ setblock ~-65 ~10 ~-46 minecraft:stone
 fill ~-63 ~10 ~-46 ~-62 ~10 ~-46 minecraft:andesite
 setblock ~-73 ~10 ~-46 minecraft:grass_block
 setblock ~-59 ~10 ~-46 minecraft:stone
-setblock ~-52 ~10 ~-46 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-69 ~10 ~-46 minecraft:andesite
 fill ~-72 ~10 ~-47 ~-72 ~10 ~-45 minecraft:stone
 fill ~-70 ~10 ~-45 ~-69 ~10 ~-45 minecraft:andesite
@@ -650,29 +649,28 @@ setblock ~-72 ~11 ~-65 minecraft:waxed_copper_block
 setblock ~-77 ~11 ~-65 minecraft:waxed_copper_block
 setblock ~-71 ~11 ~-64 minecraft:waxed_copper_block
 setblock ~-76 ~11 ~-64 minecraft:waxed_copper_block
-setblock ~-58 ~11 ~-60 minecraft:barrel[facing=up,open=false]
+setblock ~-62 ~11 ~-61 minecraft:barrel[facing=up,open=false]
+setblock ~-61 ~11 ~-61 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-72 ~11 ~-60 ~-70 ~11 ~-60 minecraft:stone_bricks
-setblock ~-59 ~11 ~-60 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~-74 ~11 ~-57 minecraft:barrel[facing=up,open=false]
+setblock ~-74 ~11 ~-58 minecraft:barrel[facing=up,open=false]
+setblock ~-74 ~11 ~-57 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~-75 ~11 ~-56 minecraft:poppy
 fill ~-68 ~11 ~-56 ~-68 ~13 ~-56 minecraft:polished_andesite
 fill ~-68 ~15 ~-56 ~-68 ~17 ~-56 minecraft:polished_andesite
 fill ~-68 ~19 ~-56 ~-68 ~21 ~-56 minecraft:polished_andesite
-setblock ~-75 ~11 ~-56 minecraft:poppy
-fill ~-67 ~11 ~-56 ~-61 ~11 ~-56 minecraft:stone_bricks
-fill ~-67 ~15 ~-56 ~-61 ~15 ~-56 minecraft:stone_bricks
-fill ~-67 ~19 ~-56 ~-61 ~19 ~-56 minecraft:stone_bricks
-setblock ~-74 ~11 ~-56 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-60 ~11 ~-56 ~-60 ~13 ~-56 minecraft:polished_andesite
 fill ~-60 ~15 ~-56 ~-60 ~17 ~-56 minecraft:polished_andesite
 fill ~-60 ~19 ~-56 ~-60 ~21 ~-56 minecraft:polished_andesite
+fill ~-67 ~11 ~-56 ~-61 ~11 ~-56 minecraft:stone_bricks
+fill ~-67 ~15 ~-56 ~-61 ~15 ~-56 minecraft:stone_bricks
+fill ~-67 ~19 ~-56 ~-61 ~19 ~-56 minecraft:stone_bricks
 fill ~-60 ~11 ~-55 ~-60 ~11 ~-53 minecraft:stone_bricks
 setblock ~-76 ~11 ~-53 minecraft:andesite
 setblock ~-75 ~11 ~-53 minecraft:stone
-setblock ~-74 ~11 ~-52 minecraft:coal_ore
-setblock ~-54 ~11 ~-52 minecraft:stripped_spruce_log
-setblock ~-75 ~11 ~-52 minecraft:andesite
-setblock ~-60 ~11 ~-52 minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~-76 ~11 ~-52 minecraft:coal_ore
+setblock ~-54 ~11 ~-52 minecraft:stripped_spruce_log
+setblock ~-74 ~11 ~-52 minecraft:coal_ore
+setblock ~-75 ~11 ~-52 minecraft:andesite
 fill ~-67 ~11 ~-53 ~-67 ~11 ~-51 minecraft:spruce_planks
 fill ~-67 ~19 ~-53 ~-67 ~19 ~-51 minecraft:spruce_planks
 fill ~-75 ~11 ~-51 ~-74 ~11 ~-51 minecraft:cobblestone
@@ -717,7 +715,6 @@ fill ~-60 ~12 ~-54 ~-60 ~13 ~-54 minecraft:glass_pane[east=false,west=false,sout
 fill ~-60 ~12 ~-53 ~-60 ~13 ~-53 minecraft:stone_bricks
 fill ~-67 ~12 ~-53 ~-67 ~12 ~-52 minecraft:spruce_planks
 fill ~-67 ~20 ~-53 ~-67 ~20 ~-52 minecraft:spruce_planks
-setblock ~-60 ~12 ~-52 minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 setblock ~-54 ~12 ~-52 minecraft:lantern[hanging=false]
 fill ~-60 ~12 ~-51 ~-60 ~13 ~-51 minecraft:stone_bricks
 setblock ~-53 ~12 ~-51 minecraft:lantern[hanging=false]
@@ -785,6 +782,6 @@ fill ~-67 ~18 ~-53 ~-67 ~18 ~-50 minecraft:spruce_planks
 setblock ~-66 ~18 ~-50 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-61 ~19 ~-49 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-68 ~22 ~-56 ~-60 ~22 ~-53 minecraft:smooth_stone
-fill ~-66 ~22 ~-52 ~-60 ~22 ~-50 minecraft:smooth_stone
 fill ~-68 ~22 ~-52 ~-68 ~22 ~-50 minecraft:smooth_stone
+fill ~-66 ~22 ~-52 ~-60 ~22 ~-50 minecraft:smooth_stone
 fill ~-68 ~22 ~-49 ~-60 ~22 ~-48 minecraft:smooth_stone

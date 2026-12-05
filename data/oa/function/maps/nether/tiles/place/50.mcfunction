@@ -38,94 +38,92 @@ fill ~-177 ~5 ~1 ~-176 ~5 ~1 minecraft:blackstone
 fill ~-175 ~5 ~1 ~-175 ~6 ~1 minecraft:gilded_blackstone
 fill ~-178 ~5 ~1 ~-178 ~5 ~2 minecraft:netherrack
 fill ~-177 ~5 ~2 ~-177 ~6 ~2 minecraft:blackstone
-setblock ~-187 ~5 ~2 minecraft:barrel[facing=up,open=false]
-setblock ~-174 ~5 ~2 minecraft:blackstone
 setblock ~-186 ~5 ~2 minecraft:spruce_planks
 setblock ~-188 ~5 ~2 minecraft:spruce_planks
+setblock ~-187 ~5 ~2 minecraft:barrel[facing=up,open=false]
+setblock ~-174 ~5 ~2 minecraft:blackstone
 fill ~-176 ~5 ~2 ~-175 ~5 ~2 minecraft:gilded_blackstone
+setblock ~-188 ~5 ~3 minecraft:barrel[facing=up,open=false]
 setblock ~-176 ~5 ~3 minecraft:netherrack
-setblock ~-187 ~5 ~3 minecraft:spruce_planks
 setblock ~-175 ~5 ~3 minecraft:basalt
 setblock ~-177 ~5 ~3 minecraft:basalt
 fill ~-167 ~5 ~3 ~-165 ~5 ~3 minecraft:blackstone
-setblock ~-188 ~5 ~3 minecraft:barrel[facing=up,open=false]
+setblock ~-187 ~5 ~3 minecraft:spruce_planks
 setblock ~-167 ~5 ~4 minecraft:blackstone
 setblock ~-166 ~5 ~4 minecraft:magma_block
 setblock ~-165 ~5 ~4 minecraft:blackstone
 fill ~-167 ~5 ~5 ~-165 ~5 ~5 minecraft:blackstone
-fill ~-169 ~5 ~10 ~-169 ~10 ~10 minecraft:polished_basalt
 fill ~-189 ~5 ~10 ~-181 ~5 ~10 minecraft:iron_block
-fill ~-179 ~5 ~10 ~-170 ~5 ~10 minecraft:iron_block
 fill ~-190 ~5 ~10 ~-190 ~10 ~10 minecraft:polished_basalt
-setblock ~-180 ~5 ~10 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+fill ~-179 ~5 ~10 ~-170 ~5 ~10 minecraft:iron_block
+fill ~-169 ~5 ~10 ~-169 ~10 ~10 minecraft:polished_basalt
 setblock ~-184 ~5 ~11 minecraft:chest[facing=south,type=single,waterlogged=false]
-fill ~-180 ~5 ~13 ~-180 ~5 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-176 ~5 ~13 ~-176 ~5 ~14 minecraft:barrel[facing=up,open=false]
-fill ~-184 ~5 ~13 ~-184 ~5 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-172 ~5 ~13 ~-172 ~5 ~14 minecraft:barrel[facing=up,open=false]
-fill ~-180 ~5 ~19 ~-180 ~5 ~21 minecraft:barrel[facing=up,open=false]
+fill ~-184 ~5 ~13 ~-184 ~5 ~14 minecraft:barrel[facing=up,open=false]
+fill ~-180 ~5 ~13 ~-180 ~5 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-176 ~5 ~19 ~-176 ~5 ~21 minecraft:barrel[facing=up,open=false]
-fill ~-184 ~5 ~19 ~-184 ~5 ~21 minecraft:barrel[facing=up,open=false]
 fill ~-172 ~5 ~19 ~-172 ~5 ~21 minecraft:barrel[facing=up,open=false]
-fill ~-169 ~5 ~11 ~-169 ~5 ~22 minecraft:iron_block
-fill ~-169 ~13 ~11 ~-169 ~13 ~22 minecraft:iron_block
+fill ~-184 ~5 ~19 ~-184 ~5 ~21 minecraft:barrel[facing=up,open=false]
+fill ~-180 ~5 ~19 ~-180 ~5 ~21 minecraft:barrel[facing=up,open=false]
 fill ~-190 ~5 ~11 ~-190 ~5 ~22 minecraft:iron_block
 fill ~-190 ~13 ~11 ~-190 ~13 ~22 minecraft:iron_block
+fill ~-169 ~5 ~11 ~-169 ~5 ~22 minecraft:iron_block
+fill ~-169 ~13 ~11 ~-169 ~13 ~22 minecraft:iron_block
 setblock ~-182 ~5 ~22 minecraft:chest[facing=north,type=single,waterlogged=false]
+fill ~-189 ~5 ~23 ~-189 ~6 ~23 minecraft:iron_block
+fill ~-190 ~5 ~23 ~-190 ~10 ~23 minecraft:polished_basalt
 fill ~-187 ~5 ~23 ~-170 ~5 ~23 minecraft:iron_block
 fill ~-169 ~5 ~23 ~-169 ~10 ~23 minecraft:polished_basalt
-fill ~-189 ~5 ~23 ~-189 ~6 ~23 minecraft:iron_block
-setblock ~-188 ~5 ~23 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~-190 ~5 ~23 ~-190 ~10 ~23 minecraft:polished_basalt
 setblock ~-173 ~5 ~29 minecraft:netherrack
 setblock ~-174 ~5 ~29 minecraft:blackstone
 setblock ~-172 ~5 ~29 minecraft:gilded_blackstone
 fill ~-175 ~5 ~30 ~-174 ~5 ~30 minecraft:gilded_blackstone
 fill ~-172 ~5 ~30 ~-171 ~5 ~30 minecraft:gilded_blackstone
 setblock ~-173 ~5 ~30 minecraft:blackstone
-fill ~-165 ~5 ~31 ~-165 ~6 ~31 minecraft:iron_block
 fill ~-164 ~5 ~31 ~-163 ~5 ~31 minecraft:polished_blackstone_bricks
 fill ~-173 ~5 ~31 ~-172 ~5 ~31 minecraft:blackstone
 setblock ~-174 ~5 ~31 minecraft:netherrack
-fill ~-188 ~5 ~34 ~-188 ~7 ~34 minecraft:red_concrete
-fill ~-189 ~5 ~34 ~-189 ~7 ~34 minecraft:red_terracotta
-fill ~-178 ~5 ~34 ~-178 ~7 ~34 minecraft:black_terracotta
-fill ~-174 ~5 ~34 ~-174 ~7 ~34 minecraft:black_terracotta
-fill ~-179 ~5 ~34 ~-179 ~7 ~34 minecraft:black_concrete
-fill ~-165 ~5 ~34 ~-165 ~7 ~34 minecraft:gray_terracotta
-fill ~-173 ~5 ~34 ~-173 ~7 ~34 minecraft:black_concrete
-fill ~-175 ~5 ~34 ~-175 ~7 ~34 minecraft:black_concrete
-fill ~-177 ~5 ~34 ~-177 ~7 ~34 minecraft:black_concrete
+fill ~-165 ~5 ~31 ~-165 ~6 ~31 minecraft:iron_block
 fill ~-164 ~5 ~34 ~-164 ~7 ~34 minecraft:gray_concrete
+fill ~-175 ~5 ~34 ~-175 ~7 ~34 minecraft:black_concrete
 fill ~-190 ~5 ~34 ~-190 ~7 ~34 minecraft:red_concrete
 fill ~-176 ~5 ~34 ~-176 ~7 ~34 minecraft:black_terracotta
 fill ~-166 ~5 ~34 ~-166 ~7 ~34 minecraft:gray_concrete
 fill ~-192 ~5 ~34 ~-192 ~7 ~34 minecraft:red_concrete
 fill ~-163 ~5 ~34 ~-163 ~7 ~34 minecraft:gray_terracotta
 fill ~-187 ~5 ~34 ~-187 ~7 ~34 minecraft:red_terracotta
+fill ~-165 ~5 ~34 ~-165 ~7 ~34 minecraft:gray_terracotta
 fill ~-186 ~5 ~34 ~-186 ~7 ~34 minecraft:red_concrete
 fill ~-191 ~5 ~34 ~-191 ~7 ~34 minecraft:red_terracotta
+fill ~-188 ~5 ~34 ~-188 ~7 ~34 minecraft:red_concrete
+fill ~-189 ~5 ~34 ~-189 ~7 ~34 minecraft:red_terracotta
+fill ~-178 ~5 ~34 ~-178 ~7 ~34 minecraft:black_terracotta
+fill ~-174 ~5 ~34 ~-174 ~7 ~34 minecraft:black_terracotta
+fill ~-179 ~5 ~34 ~-179 ~7 ~34 minecraft:black_concrete
+fill ~-173 ~5 ~34 ~-173 ~7 ~34 minecraft:black_concrete
+fill ~-177 ~5 ~34 ~-177 ~7 ~34 minecraft:black_concrete
 fill ~-166 ~5 ~35 ~-163 ~5 ~35 minecraft:gray_terracotta
 fill ~-179 ~5 ~35 ~-173 ~5 ~35 minecraft:black_terracotta
 fill ~-192 ~5 ~35 ~-186 ~5 ~35 minecraft:red_terracotta
-fill ~-188 ~5 ~36 ~-188 ~7 ~36 minecraft:red_concrete
-fill ~-189 ~5 ~36 ~-189 ~7 ~36 minecraft:red_terracotta
-fill ~-178 ~5 ~36 ~-178 ~7 ~36 minecraft:black_terracotta
-fill ~-174 ~5 ~36 ~-174 ~7 ~36 minecraft:black_terracotta
-fill ~-179 ~5 ~36 ~-179 ~7 ~36 minecraft:black_concrete
-fill ~-165 ~5 ~36 ~-165 ~7 ~36 minecraft:gray_terracotta
-fill ~-173 ~5 ~36 ~-173 ~7 ~36 minecraft:black_concrete
-fill ~-175 ~5 ~36 ~-175 ~7 ~36 minecraft:black_concrete
-fill ~-177 ~5 ~36 ~-177 ~7 ~36 minecraft:black_concrete
 fill ~-164 ~5 ~36 ~-164 ~7 ~36 minecraft:gray_concrete
+fill ~-175 ~5 ~36 ~-175 ~7 ~36 minecraft:black_concrete
 fill ~-190 ~5 ~36 ~-190 ~7 ~36 minecraft:red_concrete
 fill ~-176 ~5 ~36 ~-176 ~7 ~36 minecraft:black_terracotta
 fill ~-166 ~5 ~36 ~-166 ~7 ~36 minecraft:gray_concrete
 fill ~-192 ~5 ~36 ~-192 ~7 ~36 minecraft:red_concrete
 fill ~-163 ~5 ~36 ~-163 ~7 ~36 minecraft:gray_terracotta
 fill ~-187 ~5 ~36 ~-187 ~7 ~36 minecraft:red_terracotta
+fill ~-165 ~5 ~36 ~-165 ~7 ~36 minecraft:gray_terracotta
 fill ~-186 ~5 ~36 ~-186 ~7 ~36 minecraft:red_concrete
 fill ~-191 ~5 ~36 ~-191 ~7 ~36 minecraft:red_terracotta
+fill ~-188 ~5 ~36 ~-188 ~7 ~36 minecraft:red_concrete
+fill ~-189 ~5 ~36 ~-189 ~7 ~36 minecraft:red_terracotta
+fill ~-178 ~5 ~36 ~-178 ~7 ~36 minecraft:black_terracotta
+fill ~-174 ~5 ~36 ~-174 ~7 ~36 minecraft:black_terracotta
+fill ~-179 ~5 ~36 ~-179 ~7 ~36 minecraft:black_concrete
+fill ~-173 ~5 ~36 ~-173 ~7 ~36 minecraft:black_concrete
+fill ~-177 ~5 ~36 ~-177 ~7 ~36 minecraft:black_concrete
 setblock ~-164 ~6 ~-1 minecraft:gilded_blackstone
 setblock ~-177 ~6 ~-1 minecraft:netherrack
 setblock ~-163 ~6 ~-1 minecraft:basalt
@@ -134,60 +132,58 @@ fill ~-176 ~6 ~0 ~-175 ~6 ~0 minecraft:basalt
 fill ~-177 ~6 ~0 ~-177 ~6 ~1 minecraft:gilded_blackstone
 setblock ~-178 ~6 ~1 minecraft:blackstone
 setblock ~-176 ~6 ~1 minecraft:blackstone
-fill ~-188 ~6 ~2 ~-187 ~6 ~2 minecraft:barrel[facing=up,open=false]
 fill ~-176 ~6 ~2 ~-175 ~6 ~2 minecraft:basalt
+fill ~-188 ~6 ~2 ~-187 ~6 ~2 minecraft:barrel[facing=up,open=false]
 setblock ~-176 ~6 ~3 minecraft:gilded_blackstone
-fill ~-188 ~6 ~10 ~-186 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-189 ~6 ~10 ~-189 ~10 ~10 minecraft:iron_block
+fill ~-179 ~6 ~10 ~-179 ~7 ~10 minecraft:iron_block
+fill ~-178 ~6 ~10 ~-176 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-174 ~6 ~10 ~-171 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-184 ~6 ~10 ~-182 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-185 ~6 ~10 ~-185 ~10 ~10 minecraft:iron_block
+fill ~-175 ~6 ~10 ~-175 ~10 ~10 minecraft:iron_block
+fill ~-188 ~6 ~10 ~-186 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-170 ~6 ~10 ~-170 ~10 ~10 minecraft:iron_block
 fill ~-181 ~6 ~10 ~-181 ~7 ~10 minecraft:iron_block
-fill ~-178 ~6 ~10 ~-176 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-189 ~6 ~10 ~-189 ~10 ~10 minecraft:iron_block
-fill ~-185 ~6 ~10 ~-185 ~10 ~10 minecraft:iron_block
-fill ~-179 ~6 ~10 ~-179 ~7 ~10 minecraft:iron_block
-setblock ~-180 ~6 ~10 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~-184 ~6 ~10 ~-182 ~10 ~10 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-175 ~6 ~10 ~-175 ~10 ~10 minecraft:iron_block
-fill ~-169 ~6 ~11 ~-169 ~10 ~12 minecraft:iron_block
 fill ~-190 ~6 ~11 ~-190 ~10 ~12 minecraft:iron_block
-setblock ~-180 ~6 ~13 minecraft:crimson_planks
+fill ~-169 ~6 ~11 ~-169 ~10 ~12 minecraft:iron_block
 setblock ~-176 ~6 ~13 minecraft:crimson_planks
-setblock ~-184 ~6 ~13 minecraft:crimson_planks
 setblock ~-172 ~6 ~13 minecraft:crimson_planks
-setblock ~-180 ~6 ~14 minecraft:barrel[facing=up,open=false]
+setblock ~-184 ~6 ~13 minecraft:crimson_planks
+setblock ~-180 ~6 ~13 minecraft:crimson_planks
 setblock ~-176 ~6 ~14 minecraft:barrel[facing=up,open=false]
-setblock ~-184 ~6 ~14 minecraft:barrel[facing=up,open=false]
 setblock ~-172 ~6 ~14 minecraft:barrel[facing=up,open=false]
-fill ~-169 ~6 ~13 ~-169 ~10 ~16 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~-184 ~6 ~14 minecraft:barrel[facing=up,open=false]
+setblock ~-180 ~6 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-190 ~6 ~13 ~-190 ~10 ~16 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-169 ~6 ~17 ~-169 ~10 ~17 minecraft:iron_block
+fill ~-169 ~6 ~13 ~-169 ~10 ~16 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-190 ~6 ~17 ~-190 ~10 ~17 minecraft:iron_block
-setblock ~-180 ~6 ~19 minecraft:crimson_planks
+fill ~-169 ~6 ~17 ~-169 ~10 ~17 minecraft:iron_block
 setblock ~-176 ~6 ~19 minecraft:crimson_planks
-setblock ~-184 ~6 ~19 minecraft:crimson_planks
 setblock ~-172 ~6 ~19 minecraft:crimson_planks
-setblock ~-180 ~6 ~20 minecraft:barrel[facing=up,open=false]
+setblock ~-184 ~6 ~19 minecraft:crimson_planks
+setblock ~-180 ~6 ~19 minecraft:crimson_planks
 setblock ~-176 ~6 ~20 minecraft:barrel[facing=up,open=false]
-setblock ~-184 ~6 ~20 minecraft:barrel[facing=up,open=false]
 setblock ~-172 ~6 ~20 minecraft:barrel[facing=up,open=false]
+setblock ~-184 ~6 ~20 minecraft:barrel[facing=up,open=false]
+setblock ~-180 ~6 ~20 minecraft:barrel[facing=up,open=false]
 fill ~-169 ~6 ~18 ~-169 ~10 ~21 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-190 ~6 ~18 ~-190 ~10 ~21 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-180 ~6 ~21 minecraft:crimson_planks
 setblock ~-176 ~6 ~21 minecraft:crimson_planks
-setblock ~-184 ~6 ~21 minecraft:crimson_planks
 setblock ~-172 ~6 ~21 minecraft:crimson_planks
-fill ~-169 ~6 ~22 ~-169 ~10 ~22 minecraft:iron_block
+setblock ~-184 ~6 ~21 minecraft:crimson_planks
+setblock ~-180 ~6 ~21 minecraft:crimson_planks
 fill ~-190 ~6 ~22 ~-190 ~10 ~22 minecraft:iron_block
-fill ~-175 ~6 ~23 ~-175 ~10 ~23 minecraft:iron_block
-fill ~-179 ~6 ~23 ~-176 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-187 ~6 ~23 minecraft:iron_block
-fill ~-170 ~6 ~23 ~-170 ~10 ~23 minecraft:iron_block
-fill ~-184 ~6 ~23 ~-181 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-188 ~6 ~23 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~-185 ~6 ~23 ~-185 ~10 ~23 minecraft:iron_block
+fill ~-169 ~6 ~22 ~-169 ~10 ~22 minecraft:iron_block
 fill ~-180 ~6 ~23 ~-180 ~10 ~23 minecraft:iron_block
 fill ~-174 ~6 ~23 ~-171 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-186 ~6 ~23 ~-186 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-185 ~6 ~23 ~-185 ~10 ~23 minecraft:iron_block
+fill ~-175 ~6 ~23 ~-175 ~10 ~23 minecraft:iron_block
+fill ~-179 ~6 ~23 ~-176 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-170 ~6 ~23 ~-170 ~10 ~23 minecraft:iron_block
+setblock ~-187 ~6 ~23 minecraft:iron_block
+fill ~-184 ~6 ~23 ~-181 ~10 ~23 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-174 ~6 ~30 ~-173 ~6 ~30 minecraft:blackstone
 fill ~-164 ~6 ~31 ~-163 ~6 ~31 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-166 ~6 ~35 ~-166 ~7 ~35 minecraft:gray_terracotta
@@ -209,45 +205,45 @@ fill ~-189 ~11 ~11 ~-170 ~11 ~22 minecraft:smooth_basalt
 fill ~-190 ~11 ~23 ~-169 ~11 ~23 minecraft:polished_blackstone_bricks
 setblock ~-163 ~12 ~9 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~12 ~9 ~-168 ~12 ~9 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~12 ~10 ~-169 ~12 ~23 minecraft:iron_block
 fill ~-190 ~12 ~10 ~-190 ~12 ~23 minecraft:iron_block
-setblock ~-163 ~12 ~24 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~12 ~10 ~-169 ~12 ~23 minecraft:iron_block
 fill ~-191 ~12 ~24 ~-168 ~12 ~24 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~12 ~24 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~13 ~10 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~13 ~10 ~-168 ~13 ~10 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-setblock ~-163 ~13 ~23 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 fill ~-191 ~13 ~23 ~-168 ~13 ~23 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~13 ~23 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~14 ~11 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~14 ~11 ~-168 ~14 ~11 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~14 ~12 ~-169 ~14 ~21 minecraft:iron_block
 fill ~-190 ~14 ~12 ~-190 ~14 ~21 minecraft:iron_block
-setblock ~-163 ~14 ~22 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~14 ~12 ~-169 ~14 ~21 minecraft:iron_block
 fill ~-191 ~14 ~22 ~-168 ~14 ~22 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~14 ~22 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~15 ~12 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~15 ~12 ~-168 ~15 ~12 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~15 ~13 ~-169 ~15 ~20 minecraft:iron_block
 fill ~-190 ~15 ~13 ~-190 ~15 ~20 minecraft:iron_block
-setblock ~-163 ~15 ~21 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~15 ~13 ~-169 ~15 ~20 minecraft:iron_block
 fill ~-191 ~15 ~21 ~-168 ~15 ~21 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~15 ~21 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~16 ~13 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~16 ~13 ~-168 ~16 ~13 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~16 ~14 ~-169 ~16 ~19 minecraft:iron_block
 fill ~-190 ~16 ~14 ~-190 ~16 ~19 minecraft:iron_block
-setblock ~-163 ~16 ~20 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~16 ~14 ~-169 ~16 ~19 minecraft:iron_block
 fill ~-191 ~16 ~20 ~-168 ~16 ~20 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~16 ~20 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~17 ~14 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~17 ~14 ~-168 ~17 ~14 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~17 ~15 ~-169 ~17 ~18 minecraft:iron_block
 fill ~-190 ~17 ~15 ~-190 ~17 ~18 minecraft:iron_block
-setblock ~-163 ~17 ~19 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~17 ~15 ~-169 ~17 ~18 minecraft:iron_block
 fill ~-191 ~17 ~19 ~-168 ~17 ~19 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~17 ~19 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~18 ~15 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~18 ~15 ~-168 ~18 ~15 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-fill ~-169 ~18 ~16 ~-169 ~18 ~17 minecraft:iron_block
 fill ~-190 ~18 ~16 ~-190 ~18 ~17 minecraft:iron_block
-setblock ~-163 ~18 ~18 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
+fill ~-169 ~18 ~16 ~-169 ~18 ~17 minecraft:iron_block
 fill ~-191 ~18 ~18 ~-168 ~18 ~18 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~18 ~18 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-163 ~19 ~16 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-191 ~19 ~16 ~-168 ~19 ~16 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
-setblock ~-163 ~19 ~17 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
 fill ~-191 ~19 ~17 ~-168 ~19 ~17 minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-163 ~19 ~17 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]

@@ -201,8 +201,8 @@ setblock ~-82 ~7 ~-109 minecraft:barrel[facing=up,open=false]
 fill ~-82 ~7 ~-105 ~-80 ~7 ~-105 minecraft:stone_bricks
 setblock ~-81 ~7 ~-102 minecraft:cobblestone
 fill ~-82 ~7 ~-101 ~-81 ~7 ~-101 minecraft:mossy_cobblestone
-setblock ~-81 ~7 ~-100 minecraft:mossy_cobblestone
 setblock ~-82 ~7 ~-100 minecraft:cobblestone
+setblock ~-81 ~7 ~-100 minecraft:mossy_cobblestone
 setblock ~-79 ~7 ~-97 minecraft:spruce_planks
 setblock ~-80 ~7 ~-97 minecraft:barrel[facing=up,open=false]
 setblock ~-81 ~7 ~-97 minecraft:spruce_planks
@@ -210,6 +210,6 @@ setblock ~-81 ~7 ~-96 minecraft:barrel[facing=up,open=false]
 setblock ~-80 ~7 ~-96 minecraft:spruce_planks
 fill ~-82 ~8 ~-105 ~-80 ~8 ~-105 minecraft:stone_brick_slab
 setblock ~-82 ~8 ~-102 minecraft:cobblestone
-setblock ~-81 ~8 ~-101 minecraft:mossy_cobblestone
 setblock ~-82 ~8 ~-101 minecraft:stone
+setblock ~-81 ~8 ~-101 minecraft:mossy_cobblestone
 fill ~-81 ~8 ~-97 ~-80 ~8 ~-97 minecraft:barrel[facing=up,open=false]

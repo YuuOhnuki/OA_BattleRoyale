@@ -47,7 +47,7 @@ fill ~-7 ~-6 ~38 ~-3 ~1 ~38 minecraft:stone
 fill ~-3 ~-6 ~67 ~-3 ~-2 ~67 minecraft:andesite
 fill ~-9 ~-6 ~69 ~-9 ~-2 ~70 minecraft:andesite
 fill ~-10 ~-6 ~70 ~-10 ~-2 ~70 minecraft:stone
-fill ~-11 ~-6 ~71 ~-7 ~-3 ~72 minecraft:stone
+fill ~-11 ~-6 ~71 ~-7 ~-2 ~72 minecraft:stone
 fill ~-11 ~-6 ~73 ~-3 ~-2 ~74 minecraft:stone
 fill ~-11 ~-6 ~75 ~-10 ~-2 ~75 minecraft:stone
 fill ~-10 ~-6 ~76 ~-10 ~-2 ~77 minecraft:stone
@@ -56,9 +56,6 @@ fill ~-5 ~-3 ~47 ~-5 ~1 ~47 minecraft:iron_chain[axis=y]
 fill ~-5 ~-3 ~53 ~-5 ~1 ~53 minecraft:iron_chain[axis=y]
 fill ~-5 ~-3 ~59 ~-5 ~1 ~59 minecraft:iron_chain[axis=y]
 fill ~-6 ~-3 ~64 ~-6 ~1 ~64 minecraft:iron_chain[axis=y]
-setblock ~-11 ~-2 ~71 minecraft:coal_ore
-fill ~-10 ~-2 ~71 ~-7 ~-2 ~71 minecraft:stone
-fill ~-11 ~-2 ~72 ~-7 ~-2 ~72 minecraft:stone
 fill ~-3 ~-1 ~67 ~-3 ~1 ~67 minecraft:dirt
 fill ~-5 ~-1 ~68 ~-3 ~1 ~68 minecraft:dirt
 fill ~-9 ~-1 ~69 ~-3 ~1 ~69 minecraft:dirt
@@ -111,8 +108,6 @@ setblock ~-5 ~3 ~59 minecraft:iron_bars[east=false,west=false,south=false,north=
 setblock ~-6 ~3 ~60 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~-6 ~3 ~61 ~-6 ~3 ~66 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-6 ~3 ~67 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~-3 ~3 ~70 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~-4 ~3 ~70 minecraft:barrel[facing=up,open=false]
 setblock ~-3 ~3 ~74 minecraft:andesite
 fill ~-7 ~3 ~74 ~-7 ~3 ~75 minecraft:stone
 fill ~-8 ~3 ~74 ~-8 ~3 ~75 minecraft:andesite
@@ -121,8 +116,8 @@ fill ~-8 ~3 ~76 ~-7 ~3 ~76 minecraft:stone
 setblock ~-4 ~4 ~38 minecraft:lantern[hanging=false]
 setblock ~-40 ~4 ~38 minecraft:polished_deepslate
 setblock ~-6 ~4 ~75 minecraft:andesite
-setblock ~-8 ~4 ~75 minecraft:andesite
 setblock ~-7 ~4 ~75 minecraft:mossy_cobblestone
+setblock ~-8 ~4 ~75 minecraft:andesite
 setblock ~-40 ~5 ~38 minecraft:deepslate_tiles
 fill ~-42 ~5 ~38 ~-41 ~5 ~39 minecraft:polished_deepslate
 fill ~-42 ~5 ~40 ~-42 ~5 ~41 minecraft:polished_deepslate

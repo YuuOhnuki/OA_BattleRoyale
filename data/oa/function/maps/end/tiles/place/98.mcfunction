@@ -504,7 +504,9 @@ setblock ~132 ~-1 ~185 minecraft:obsidian
 setblock ~131 ~-1 ~185 minecraft:end_stone_bricks
 setblock ~134 ~-1 ~186 minecraft:end_stone
 setblock ~133 ~-1 ~186 minecraft:obsidian
+setblock ~124 ~-1 ~186 minecraft:barrel[facing=up,open=false]
 setblock ~135 ~-1 ~186 minecraft:obsidian
+setblock ~125 ~-1 ~186 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~127 ~-1 ~186 ~132 ~-1 ~186 minecraft:end_stone
 fill ~126 ~-1 ~187 ~135 ~-1 ~187 minecraft:end_stone
 setblock ~133 ~-1 ~188 minecraft:obsidian
@@ -677,13 +679,13 @@ setblock ~134 ~1 ~158 minecraft:end_stone
 fill ~121 ~1 ~158 ~122 ~1 ~158 minecraft:obsidian
 setblock ~137 ~1 ~158 minecraft:obsidian
 setblock ~136 ~1 ~158 minecraft:end_stone
+fill ~147 ~1 ~158 ~155 ~1 ~158 minecraft:warped_planks
+fill ~147 ~5 ~158 ~155 ~5 ~158 minecraft:warped_planks
 setblock ~146 ~1 ~158 minecraft:end_stone_bricks
 setblock ~119 ~1 ~158 minecraft:end_stone_bricks
 fill ~138 ~1 ~158 ~145 ~1 ~158 minecraft:end_stone
 setblock ~135 ~1 ~158 minecraft:obsidian
 setblock ~120 ~1 ~158 minecraft:end_stone
-fill ~147 ~1 ~158 ~155 ~1 ~158 minecraft:warped_planks
-fill ~147 ~5 ~158 ~155 ~5 ~158 minecraft:warped_planks
 setblock ~118 ~1 ~158 minecraft:end_stone
 fill ~138 ~1 ~159 ~146 ~1 ~159 minecraft:end_stone
 setblock ~123 ~1 ~159 minecraft:end_stone
@@ -740,23 +742,23 @@ fill ~141 ~1 ~165 ~147 ~1 ~165 minecraft:end_stone
 setblock ~125 ~1 ~165 minecraft:obsidian
 fill ~118 ~1 ~166 ~125 ~1 ~166 minecraft:end_stone
 setblock ~126 ~1 ~166 minecraft:obsidian
-fill ~137 ~1 ~166 ~138 ~1 ~166 minecraft:polished_deepslate
 fill ~142 ~1 ~166 ~157 ~1 ~166 minecraft:end_stone
+fill ~137 ~1 ~166 ~138 ~1 ~166 minecraft:polished_deepslate
 fill ~139 ~1 ~166 ~141 ~1 ~166 minecraft:obsidian
 fill ~140 ~1 ~167 ~141 ~1 ~167 minecraft:obsidian
 setblock ~147 ~1 ~167 minecraft:end_stone_bricks
 fill ~142 ~1 ~167 ~143 ~1 ~167 minecraft:end_stone
+fill ~136 ~1 ~167 ~139 ~1 ~167 minecraft:polished_deepslate
 fill ~125 ~1 ~167 ~126 ~1 ~167 minecraft:end_stone
 fill ~145 ~1 ~167 ~146 ~1 ~167 minecraft:end_stone
 fill ~148 ~1 ~167 ~157 ~1 ~167 minecraft:end_stone
 fill ~118 ~1 ~167 ~123 ~1 ~167 minecraft:end_stone
-fill ~136 ~1 ~167 ~139 ~1 ~167 minecraft:polished_deepslate
 setblock ~144 ~1 ~167 minecraft:end_stone_bricks
 fill ~124 ~1 ~167 ~124 ~1 ~168 minecraft:obsidian
 setblock ~126 ~1 ~168 minecraft:obsidian
+fill ~134 ~1 ~168 ~139 ~1 ~168 minecraft:polished_deepslate
 setblock ~120 ~1 ~168 minecraft:end_stone_bricks
 setblock ~125 ~1 ~168 minecraft:end_stone
-fill ~134 ~1 ~168 ~139 ~1 ~168 minecraft:polished_deepslate
 setblock ~127 ~1 ~168 minecraft:end_stone
 fill ~121 ~1 ~168 ~123 ~1 ~168 minecraft:end_stone
 fill ~144 ~1 ~168 ~157 ~1 ~168 minecraft:end_stone
@@ -767,18 +769,18 @@ fill ~145 ~1 ~169 ~148 ~1 ~169 minecraft:end_stone
 fill ~126 ~1 ~169 ~127 ~1 ~169 minecraft:end_stone
 fill ~118 ~1 ~169 ~124 ~1 ~169 minecraft:end_stone
 fill ~140 ~1 ~169 ~143 ~1 ~169 minecraft:end_stone
+fill ~132 ~1 ~169 ~138 ~1 ~169 minecraft:polished_deepslate
 setblock ~149 ~1 ~169 minecraft:end_stone_bricks
 setblock ~125 ~1 ~169 minecraft:obsidian
 fill ~150 ~1 ~169 ~157 ~1 ~169 minecraft:end_stone
-fill ~132 ~1 ~169 ~138 ~1 ~169 minecraft:polished_deepslate
 setblock ~144 ~1 ~169 minecraft:end_stone_bricks
 fill ~143 ~1 ~170 ~144 ~1 ~170 minecraft:end_stone
 fill ~145 ~1 ~170 ~146 ~1 ~170 minecraft:end_stone_bricks
 fill ~147 ~1 ~170 ~149 ~1 ~170 minecraft:end_stone
-fill ~130 ~1 ~170 ~138 ~1 ~170 minecraft:polished_deepslate
 setblock ~151 ~1 ~170 minecraft:end_stone
 setblock ~150 ~1 ~170 minecraft:end_stone_bricks
 setblock ~152 ~1 ~170 minecraft:end_stone_bricks
+fill ~130 ~1 ~170 ~138 ~1 ~170 minecraft:polished_deepslate
 fill ~118 ~1 ~170 ~127 ~1 ~170 minecraft:end_stone
 fill ~140 ~1 ~170 ~141 ~1 ~170 minecraft:end_stone
 fill ~153 ~1 ~170 ~156 ~1 ~170 minecraft:end_stone
@@ -787,38 +789,38 @@ fill ~157 ~1 ~170 ~157 ~1 ~171 minecraft:end_stone_bricks
 setblock ~128 ~1 ~171 minecraft:end_stone
 setblock ~122 ~1 ~171 minecraft:end_stone_bricks
 fill ~119 ~1 ~171 ~121 ~1 ~171 minecraft:end_stone
+fill ~129 ~1 ~171 ~137 ~1 ~171 minecraft:polished_deepslate
 fill ~141 ~1 ~171 ~156 ~1 ~171 minecraft:end_stone
 fill ~123 ~1 ~171 ~125 ~1 ~171 minecraft:end_stone
 setblock ~118 ~1 ~171 minecraft:end_stone_bricks
 fill ~126 ~1 ~171 ~127 ~1 ~171 minecraft:obsidian
-fill ~129 ~1 ~171 ~137 ~1 ~171 minecraft:polished_deepslate
 fill ~140 ~1 ~171 ~140 ~1 ~172 minecraft:obsidian
 setblock ~126 ~1 ~172 minecraft:obsidian
-fill ~128 ~1 ~172 ~136 ~1 ~172 minecraft:polished_deepslate
 setblock ~119 ~1 ~172 minecraft:end_stone_bricks
+fill ~128 ~1 ~172 ~136 ~1 ~172 minecraft:polished_deepslate
 fill ~120 ~1 ~172 ~125 ~1 ~172 minecraft:end_stone
 setblock ~127 ~1 ~172 minecraft:end_stone
 setblock ~118 ~1 ~172 minecraft:end_stone
 fill ~141 ~1 ~172 ~157 ~1 ~173 minecraft:end_stone
 setblock ~127 ~1 ~173 minecraft:obsidian
 fill ~119 ~1 ~173 ~126 ~1 ~173 minecraft:end_stone
-fill ~128 ~1 ~173 ~134 ~1 ~173 minecraft:polished_deepslate
 setblock ~118 ~1 ~173 minecraft:end_stone_bricks
-fill ~128 ~1 ~174 ~132 ~1 ~174 minecraft:polished_deepslate
+fill ~128 ~1 ~173 ~134 ~1 ~173 minecraft:polished_deepslate
 setblock ~157 ~1 ~174 minecraft:end_stone_bricks
 setblock ~141 ~1 ~174 minecraft:obsidian
 fill ~142 ~1 ~174 ~156 ~1 ~174 minecraft:end_stone
+fill ~128 ~1 ~174 ~132 ~1 ~174 minecraft:polished_deepslate
 fill ~145 ~1 ~175 ~148 ~1 ~175 minecraft:end_stone
-setblock ~130 ~1 ~175 minecraft:polished_deepslate
+setblock ~128 ~1 ~175 minecraft:deepslate_tiles
 setblock ~149 ~1 ~175 minecraft:end_stone_bricks
 fill ~150 ~1 ~175 ~157 ~1 ~175 minecraft:end_stone
-setblock ~128 ~1 ~175 minecraft:deepslate_tiles
+setblock ~130 ~1 ~175 minecraft:polished_deepslate
 fill ~147 ~1 ~176 ~157 ~1 ~176 minecraft:end_stone
 setblock ~153 ~1 ~177 minecraft:end_stone
+fill ~119 ~1 ~177 ~122 ~1 ~177 minecraft:purpur_slab
 setblock ~152 ~1 ~177 minecraft:end_stone_bricks
 fill ~149 ~1 ~177 ~151 ~1 ~177 minecraft:end_stone
 fill ~155 ~1 ~177 ~157 ~1 ~177 minecraft:end_stone
-fill ~119 ~1 ~177 ~122 ~1 ~177 minecraft:purpur_slab
 setblock ~157 ~1 ~178 minecraft:end_stone_bricks
 fill ~155 ~1 ~178 ~156 ~1 ~178 minecraft:end_stone
 fill ~154 ~1 ~177 ~154 ~1 ~179 minecraft:end_stone_bricks
@@ -863,49 +865,45 @@ setblock ~157 ~1 ~200 minecraft:end_stone_bricks
 setblock ~156 ~1 ~200 minecraft:end_stone
 fill ~156 ~1 ~201 ~157 ~1 ~201 minecraft:obsidian
 fill ~156 ~1 ~202 ~157 ~1 ~202 minecraft:end_stone
-fill ~155 ~2 ~158 ~155 ~4 ~158 minecraft:warped_stem
 fill ~147 ~2 ~158 ~147 ~4 ~158 minecraft:warped_stem
+fill ~155 ~2 ~158 ~155 ~4 ~158 minecraft:warped_stem
 fill ~150 ~2 ~158 ~154 ~2 ~158 minecraft:white_terracotta
-setblock ~149 ~2 ~158 minecraft:warped_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~148 ~2 ~158 ~148 ~3 ~158 minecraft:white_terracotta
+setblock ~139 ~2 ~159 minecraft:spruce_planks
 setblock ~140 ~2 ~159 minecraft:barrel[facing=up,open=false]
 setblock ~141 ~2 ~159 minecraft:spruce_planks
-setblock ~139 ~2 ~159 minecraft:spruce_planks
-setblock ~120 ~2 ~160 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~121 ~2 ~160 minecraft:barrel[facing=up,open=false]
 setblock ~139 ~2 ~160 minecraft:barrel[facing=up,open=false]
 fill ~118 ~2 ~163 ~118 ~2 ~164 minecraft:redstone_ore
 fill ~119 ~2 ~163 ~119 ~2 ~164 minecraft:end_stone_bricks
 fill ~156 ~2 ~165 ~157 ~2 ~165 minecraft:purpur_block
 setblock ~118 ~2 ~165 minecraft:end_stone
 setblock ~139 ~2 ~166 minecraft:deepslate_tiles
-setblock ~137 ~2 ~166 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~138 ~2 ~166 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~137 ~2 ~166 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~136 ~2 ~167 minecraft:deepslate_tiles
 setblock ~135 ~2 ~168 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~134 ~2 ~168 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~150 ~2 ~169 ~153 ~2 ~169 minecraft:end_stone_bricks
 setblock ~133 ~2 ~169 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~132 ~2 ~169 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~138 ~2 ~170 minecraft:deepslate_tiles
+fill ~150 ~2 ~169 ~153 ~2 ~169 minecraft:end_stone_bricks
 setblock ~130 ~2 ~170 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~131 ~2 ~170 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~138 ~2 ~170 minecraft:deepslate_tiles
 fill ~128 ~2 ~171 ~129 ~2 ~171 minecraft:deepslate_tiles
 setblock ~137 ~2 ~171 minecraft:deepslate_tiles
-setblock ~136 ~2 ~172 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~135 ~2 ~172 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~136 ~2 ~172 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~133 ~2 ~173 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~134 ~2 ~173 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~132 ~2 ~174 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~131 ~2 ~174 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~132 ~2 ~174 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~128 ~2 ~175 minecraft:lantern[hanging=false]
 setblock ~130 ~2 ~175 minecraft:deepslate_tiles
 fill ~148 ~2 ~181 ~148 ~2 ~183 minecraft:purpur_slab
 fill ~155 ~2 ~184 ~155 ~2 ~188 minecraft:end_stone_bricks
-setblock ~149 ~3 ~158 minecraft:warped_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~154 ~3 ~158 ~154 ~4 ~158 minecraft:white_terracotta
-fill ~150 ~3 ~158 ~151 ~3 ~158 minecraft:white_terracotta
 fill ~152 ~3 ~158 ~153 ~4 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~150 ~3 ~158 ~151 ~3 ~158 minecraft:white_terracotta
+fill ~154 ~3 ~158 ~154 ~4 ~158 minecraft:white_terracotta
 fill ~139 ~3 ~159 ~140 ~3 ~159 minecraft:barrel[facing=up,open=false]
 fill ~156 ~3 ~165 ~157 ~3 ~165 minecraft:purpur_slab
 setblock ~139 ~3 ~166 minecraft:lantern[hanging=false]

@@ -50,83 +50,83 @@ fill ~-57 ~1 ~75 ~-43 ~1 ~77 minecraft:dirt
 fill ~-82 ~2 ~38 ~-43 ~3 ~41 minecraft:dirt
 fill ~-82 ~2 ~42 ~-61 ~3 ~53 minecraft:dirt
 fill ~-82 ~2 ~54 ~-43 ~3 ~77 minecraft:dirt
+setblock ~-55 ~4 ~38 minecraft:smooth_stone
+setblock ~-57 ~4 ~38 minecraft:smooth_stone
 setblock ~-48 ~4 ~38 minecraft:polished_andesite
 fill ~-63 ~4 ~38 ~-62 ~4 ~38 minecraft:polished_andesite
-setblock ~-59 ~4 ~38 minecraft:smooth_stone
+setblock ~-61 ~4 ~38 minecraft:smooth_stone
 setblock ~-44 ~4 ~38 minecraft:polished_andesite
-setblock ~-45 ~4 ~38 minecraft:smooth_stone
-setblock ~-43 ~4 ~38 minecraft:smooth_stone
 setblock ~-46 ~4 ~38 minecraft:polished_andesite
-setblock ~-53 ~4 ~38 minecraft:smooth_stone
-setblock ~-49 ~4 ~38 minecraft:smooth_stone
+setblock ~-59 ~4 ~38 minecraft:smooth_stone
 fill ~-65 ~4 ~38 ~-64 ~4 ~38 minecraft:gray_concrete
 setblock ~-66 ~4 ~38 minecraft:white_concrete
 setblock ~-50 ~4 ~38 minecraft:polished_andesite
-setblock ~-51 ~4 ~38 minecraft:smooth_stone
 fill ~-68 ~4 ~38 ~-67 ~4 ~38 minecraft:gray_concrete
-setblock ~-47 ~4 ~38 minecraft:smooth_stone
-setblock ~-55 ~4 ~38 minecraft:smooth_stone
-setblock ~-57 ~4 ~38 minecraft:smooth_stone
+setblock ~-43 ~4 ~38 minecraft:smooth_stone
+setblock ~-45 ~4 ~38 minecraft:smooth_stone
+setblock ~-53 ~4 ~38 minecraft:smooth_stone
 setblock ~-58 ~4 ~38 minecraft:polished_andesite
-setblock ~-61 ~4 ~38 minecraft:smooth_stone
+setblock ~-49 ~4 ~38 minecraft:smooth_stone
 setblock ~-54 ~4 ~38 minecraft:polished_andesite
 setblock ~-60 ~4 ~38 minecraft:polished_andesite
+setblock ~-51 ~4 ~38 minecraft:smooth_stone
+setblock ~-47 ~4 ~38 minecraft:smooth_stone
 setblock ~-56 ~4 ~38 minecraft:polished_andesite
 setblock ~-52 ~4 ~38 minecraft:polished_andesite
 setblock ~-49 ~4 ~39 minecraft:polished_andesite
-setblock ~-50 ~4 ~39 minecraft:smooth_stone
 setblock ~-51 ~4 ~39 minecraft:polished_andesite
 setblock ~-47 ~4 ~39 minecraft:polished_andesite
 setblock ~-55 ~4 ~39 minecraft:polished_andesite
 setblock ~-57 ~4 ~39 minecraft:polished_andesite
+setblock ~-46 ~4 ~39 minecraft:smooth_stone
+setblock ~-50 ~4 ~39 minecraft:smooth_stone
 setblock ~-58 ~4 ~39 minecraft:smooth_stone
+fill ~-63 ~4 ~39 ~-61 ~4 ~39 minecraft:polished_andesite
 setblock ~-54 ~4 ~39 minecraft:smooth_stone
+setblock ~-59 ~4 ~39 minecraft:polished_andesite
 setblock ~-60 ~4 ~39 minecraft:smooth_stone
 setblock ~-56 ~4 ~39 minecraft:smooth_stone
 setblock ~-52 ~4 ~39 minecraft:smooth_stone
-setblock ~-48 ~4 ~39 minecraft:smooth_stone
-fill ~-63 ~4 ~39 ~-61 ~4 ~39 minecraft:polished_andesite
-setblock ~-44 ~4 ~39 minecraft:smooth_stone
-setblock ~-59 ~4 ~39 minecraft:polished_andesite
 setblock ~-43 ~4 ~39 minecraft:polished_andesite
 setblock ~-45 ~4 ~39 minecraft:polished_andesite
-setblock ~-46 ~4 ~39 minecraft:smooth_stone
+setblock ~-48 ~4 ~39 minecraft:smooth_stone
 setblock ~-53 ~4 ~39 minecraft:polished_andesite
-fill ~-82 ~4 ~38 ~-80 ~4 ~40 minecraft:dirt
+setblock ~-44 ~4 ~39 minecraft:smooth_stone
 fill ~-79 ~4 ~38 ~-71 ~4 ~40 minecraft:grass_block
-setblock ~-48 ~4 ~40 minecraft:polished_andesite
-setblock ~-59 ~4 ~40 minecraft:smooth_stone
-setblock ~-44 ~4 ~40 minecraft:polished_andesite
-setblock ~-45 ~4 ~40 minecraft:smooth_stone
-setblock ~-43 ~4 ~40 minecraft:smooth_stone
-setblock ~-46 ~4 ~40 minecraft:polished_andesite
-setblock ~-53 ~4 ~40 minecraft:smooth_stone
-setblock ~-49 ~4 ~40 minecraft:smooth_stone
-setblock ~-57 ~4 ~40 minecraft:coal_ore
-setblock ~-50 ~4 ~40 minecraft:polished_andesite
-setblock ~-51 ~4 ~40 minecraft:smooth_stone
-setblock ~-47 ~4 ~40 minecraft:smooth_stone
+fill ~-82 ~4 ~38 ~-80 ~4 ~40 minecraft:dirt
 setblock ~-55 ~4 ~40 minecraft:smooth_stone
-setblock ~-58 ~4 ~40 minecraft:polished_andesite
+setblock ~-57 ~4 ~40 minecraft:smooth_stone
+setblock ~-48 ~4 ~40 minecraft:polished_andesite
 setblock ~-61 ~4 ~40 minecraft:smooth_stone
+setblock ~-44 ~4 ~40 minecraft:polished_andesite
+setblock ~-46 ~4 ~40 minecraft:polished_andesite
+setblock ~-59 ~4 ~40 minecraft:smooth_stone
+setblock ~-50 ~4 ~40 minecraft:polished_andesite
+setblock ~-43 ~4 ~40 minecraft:smooth_stone
+setblock ~-45 ~4 ~40 minecraft:smooth_stone
+setblock ~-53 ~4 ~40 minecraft:smooth_stone
+setblock ~-58 ~4 ~40 minecraft:polished_andesite
+setblock ~-49 ~4 ~40 minecraft:smooth_stone
 setblock ~-54 ~4 ~40 minecraft:polished_andesite
 setblock ~-60 ~4 ~40 minecraft:polished_andesite
+setblock ~-51 ~4 ~40 minecraft:smooth_stone
+setblock ~-47 ~4 ~40 minecraft:smooth_stone
 setblock ~-56 ~4 ~40 minecraft:polished_andesite
 setblock ~-52 ~4 ~40 minecraft:polished_andesite
 fill ~-68 ~4 ~39 ~-64 ~4 ~41 minecraft:gray_concrete
 setblock ~-48 ~4 ~41 minecraft:cobblestone
 fill ~-61 ~4 ~41 ~-49 ~4 ~41 minecraft:grass_block
-setblock ~-44 ~4 ~41 minecraft:smooth_stone
 setblock ~-43 ~4 ~41 minecraft:polished_andesite
 fill ~-47 ~4 ~41 ~-45 ~4 ~41 minecraft:grass_block
+setblock ~-44 ~4 ~41 minecraft:smooth_stone
 fill ~-78 ~4 ~41 ~-71 ~4 ~42 minecraft:grass_block
 fill ~-82 ~4 ~41 ~-79 ~4 ~42 minecraft:dirt
-setblock ~-44 ~4 ~42 minecraft:polished_andesite
 setblock ~-43 ~4 ~42 minecraft:smooth_stone
+setblock ~-44 ~4 ~42 minecraft:polished_andesite
 fill ~-77 ~4 ~43 ~-71 ~4 ~43 minecraft:grass_block
 setblock ~-43 ~4 ~43 minecraft:polished_andesite
-setblock ~-44 ~4 ~43 minecraft:smooth_stone
 fill ~-82 ~4 ~43 ~-78 ~4 ~43 minecraft:dirt
+setblock ~-44 ~4 ~43 minecraft:smooth_stone
 fill ~-65 ~4 ~42 ~-64 ~4 ~44 minecraft:gray_concrete
 fill ~-66 ~4 ~42 ~-66 ~4 ~44 minecraft:white_concrete
 fill ~-68 ~4 ~42 ~-67 ~4 ~44 minecraft:gray_concrete
@@ -149,17 +149,17 @@ fill ~-61 ~4 ~42 ~-61 ~4 ~48 minecraft:grass_block
 fill ~-82 ~4 ~46 ~-71 ~4 ~48 minecraft:dirt
 fill ~-65 ~4 ~48 ~-64 ~4 ~48 minecraft:gray_concrete
 setblock ~-66 ~4 ~48 minecraft:white_concrete
+setblock ~-43 ~4 ~48 minecraft:smooth_stone
 fill ~-68 ~4 ~48 ~-67 ~4 ~48 minecraft:gray_concrete
 setblock ~-44 ~4 ~48 minecraft:polished_andesite
-setblock ~-43 ~4 ~48 minecraft:smooth_stone
 setblock ~-43 ~4 ~49 minecraft:polished_andesite
 setblock ~-44 ~4 ~49 minecraft:smooth_stone
-setblock ~-43 ~4 ~50 minecraft:smooth_stone
 setblock ~-44 ~4 ~50 minecraft:polished_andesite
+setblock ~-43 ~4 ~50 minecraft:smooth_stone
 setblock ~-43 ~4 ~51 minecraft:polished_andesite
 setblock ~-44 ~4 ~51 minecraft:smooth_stone
-setblock ~-43 ~4 ~52 minecraft:smooth_stone
 setblock ~-44 ~4 ~52 minecraft:polished_andesite
+setblock ~-43 ~4 ~52 minecraft:smooth_stone
 fill ~-45 ~4 ~42 ~-45 ~4 ~53 minecraft:grass_block
 fill ~-60 ~4 ~42 ~-46 ~4 ~53 minecraft:oak_planks
 fill ~-65 ~4 ~49 ~-61 ~4 ~53 minecraft:grass_block
@@ -171,63 +171,63 @@ setblock ~-43 ~4 ~54 minecraft:smooth_stone
 setblock ~-44 ~4 ~54 minecraft:polished_andesite
 setblock ~-53 ~4 ~54 minecraft:cobblestone
 setblock ~-49 ~4 ~55 minecraft:polished_andesite
-setblock ~-50 ~4 ~55 minecraft:smooth_stone
+setblock ~-51 ~4 ~55 minecraft:polished_andesite
 setblock ~-47 ~4 ~55 minecraft:polished_andesite
 setblock ~-55 ~4 ~55 minecraft:polished_andesite
 setblock ~-57 ~4 ~55 minecraft:polished_andesite
+setblock ~-46 ~4 ~55 minecraft:smooth_stone
+setblock ~-61 ~4 ~55 minecraft:polished_andesite
+setblock ~-50 ~4 ~55 minecraft:smooth_stone
 setblock ~-58 ~4 ~55 minecraft:smooth_stone
 setblock ~-54 ~4 ~55 minecraft:smooth_stone
-setblock ~-61 ~4 ~55 minecraft:polished_andesite
+setblock ~-59 ~4 ~55 minecraft:polished_andesite
 setblock ~-60 ~4 ~55 minecraft:smooth_stone
 setblock ~-56 ~4 ~55 minecraft:smooth_stone
-setblock ~-51 ~4 ~55 minecraft:coal_ore
 setblock ~-52 ~4 ~55 minecraft:smooth_stone
-setblock ~-48 ~4 ~55 minecraft:smooth_stone
-setblock ~-44 ~4 ~55 minecraft:smooth_stone
-setblock ~-59 ~4 ~55 minecraft:polished_andesite
 setblock ~-43 ~4 ~55 minecraft:polished_andesite
 setblock ~-45 ~4 ~55 minecraft:polished_andesite
-setblock ~-46 ~4 ~55 minecraft:smooth_stone
+setblock ~-48 ~4 ~55 minecraft:smooth_stone
 setblock ~-53 ~4 ~55 minecraft:polished_andesite
-setblock ~-48 ~4 ~56 minecraft:polished_andesite
-setblock ~-59 ~4 ~56 minecraft:smooth_stone
-setblock ~-44 ~4 ~56 minecraft:polished_andesite
-setblock ~-45 ~4 ~56 minecraft:smooth_stone
-setblock ~-43 ~4 ~56 minecraft:smooth_stone
-setblock ~-46 ~4 ~56 minecraft:polished_andesite
-setblock ~-53 ~4 ~56 minecraft:smooth_stone
-setblock ~-47 ~4 ~56 minecraft:coal_ore
-setblock ~-49 ~4 ~56 minecraft:smooth_stone
-setblock ~-50 ~4 ~56 minecraft:polished_andesite
-setblock ~-51 ~4 ~56 minecraft:smooth_stone
+setblock ~-44 ~4 ~55 minecraft:smooth_stone
 setblock ~-55 ~4 ~56 minecraft:smooth_stone
 setblock ~-57 ~4 ~56 minecraft:smooth_stone
-setblock ~-58 ~4 ~56 minecraft:polished_andesite
+setblock ~-48 ~4 ~56 minecraft:polished_andesite
 setblock ~-61 ~4 ~56 minecraft:smooth_stone
+setblock ~-44 ~4 ~56 minecraft:polished_andesite
+setblock ~-46 ~4 ~56 minecraft:polished_andesite
+setblock ~-59 ~4 ~56 minecraft:smooth_stone
+setblock ~-50 ~4 ~56 minecraft:polished_andesite
+setblock ~-43 ~4 ~56 minecraft:smooth_stone
+setblock ~-45 ~4 ~56 minecraft:smooth_stone
+setblock ~-53 ~4 ~56 minecraft:smooth_stone
+setblock ~-58 ~4 ~56 minecraft:polished_andesite
+setblock ~-49 ~4 ~56 minecraft:smooth_stone
 setblock ~-54 ~4 ~56 minecraft:polished_andesite
 setblock ~-60 ~4 ~56 minecraft:polished_andesite
+setblock ~-51 ~4 ~56 minecraft:smooth_stone
+setblock ~-47 ~4 ~56 minecraft:smooth_stone
 setblock ~-56 ~4 ~56 minecraft:polished_andesite
 setblock ~-52 ~4 ~56 minecraft:polished_andesite
 fill ~-65 ~4 ~55 ~-62 ~4 ~57 minecraft:grass_block
 setblock ~-49 ~4 ~57 minecraft:polished_andesite
-setblock ~-50 ~4 ~57 minecraft:smooth_stone
 setblock ~-51 ~4 ~57 minecraft:polished_andesite
 setblock ~-47 ~4 ~57 minecraft:polished_andesite
 setblock ~-55 ~4 ~57 minecraft:polished_andesite
 setblock ~-57 ~4 ~57 minecraft:polished_andesite
+setblock ~-46 ~4 ~57 minecraft:smooth_stone
+setblock ~-61 ~4 ~57 minecraft:polished_andesite
+setblock ~-50 ~4 ~57 minecraft:smooth_stone
 setblock ~-58 ~4 ~57 minecraft:smooth_stone
 setblock ~-54 ~4 ~57 minecraft:smooth_stone
-setblock ~-61 ~4 ~57 minecraft:polished_andesite
+setblock ~-59 ~4 ~57 minecraft:polished_andesite
 setblock ~-60 ~4 ~57 minecraft:smooth_stone
 setblock ~-56 ~4 ~57 minecraft:smooth_stone
 setblock ~-52 ~4 ~57 minecraft:smooth_stone
-setblock ~-48 ~4 ~57 minecraft:smooth_stone
-setblock ~-44 ~4 ~57 minecraft:smooth_stone
-setblock ~-59 ~4 ~57 minecraft:polished_andesite
 setblock ~-43 ~4 ~57 minecraft:polished_andesite
 setblock ~-45 ~4 ~57 minecraft:polished_andesite
-setblock ~-46 ~4 ~57 minecraft:smooth_stone
+setblock ~-48 ~4 ~57 minecraft:smooth_stone
 setblock ~-53 ~4 ~57 minecraft:polished_andesite
+setblock ~-44 ~4 ~57 minecraft:smooth_stone
 fill ~-63 ~4 ~58 ~-43 ~4 ~59 minecraft:polished_andesite
 fill ~-63 ~4 ~60 ~-43 ~4 ~61 minecraft:gray_concrete
 fill ~-45 ~4 ~62 ~-43 ~4 ~62 minecraft:gray_concrete
@@ -258,16 +258,15 @@ fill ~-57 ~4 ~75 ~-43 ~4 ~77 minecraft:grass_block
 fill ~-82 ~5 ~38 ~-80 ~5 ~40 minecraft:grass_block
 setblock ~-74 ~5 ~40 minecraft:short_grass
 fill ~-82 ~5 ~41 ~-79 ~5 ~42 minecraft:grass_block
-setblock ~-48 ~5 ~42 minecraft:oak_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~-60 ~5 ~42 ~-60 ~8 ~42 minecraft:stone_bricks
-fill ~-46 ~5 ~42 ~-46 ~8 ~42 minecraft:stone_bricks
 fill ~-47 ~5 ~42 ~-47 ~6 ~42 minecraft:light_gray_terracotta
+fill ~-46 ~5 ~42 ~-46 ~8 ~42 minecraft:stone_bricks
 fill ~-59 ~5 ~42 ~-49 ~5 ~42 minecraft:light_gray_terracotta
-fill ~-82 ~5 ~43 ~-78 ~5 ~43 minecraft:grass_block
 setblock ~-53 ~5 ~43 minecraft:barrel[facing=up]
 setblock ~-76 ~5 ~43 minecraft:short_grass
-fill ~-82 ~5 ~44 ~-77 ~5 ~44 minecraft:grass_block
+fill ~-82 ~5 ~43 ~-78 ~5 ~43 minecraft:grass_block
 setblock ~-75 ~5 ~44 minecraft:short_grass
+fill ~-82 ~5 ~44 ~-77 ~5 ~44 minecraft:grass_block
 fill ~-82 ~5 ~45 ~-75 ~5 ~45 minecraft:grass_block
 setblock ~-74 ~5 ~45 minecraft:short_grass
 fill ~-62 ~5 ~45 ~-62 ~7 ~45 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
@@ -279,12 +278,11 @@ fill ~-68 ~5 ~49 ~-67 ~5 ~50 minecraft:gray_concrete
 setblock ~-59 ~5 ~50 minecraft:smoker[facing=east]
 fill ~-60 ~5 ~43 ~-60 ~5 ~52 minecraft:light_gray_terracotta
 fill ~-46 ~5 ~43 ~-46 ~5 ~52 minecraft:light_gray_terracotta
+setblock ~-49 ~5 ~52 minecraft:barrel[facing=up]
 setblock ~-55 ~5 ~52 minecraft:smoker[facing=north]
 setblock ~-59 ~5 ~52 minecraft:chest[facing=north,type=single,waterlogged=false]
-setblock ~-49 ~5 ~52 minecraft:barrel[facing=up]
 fill ~-68 ~5 ~51 ~-64 ~5 ~53 minecraft:gray_concrete
 fill ~-60 ~5 ~53 ~-60 ~9 ~53 minecraft:stone_bricks
-setblock ~-53 ~5 ~53 minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~-46 ~5 ~53 ~-46 ~9 ~53 minecraft:stone_bricks
 fill ~-59 ~5 ~53 ~-54 ~5 ~53 minecraft:light_gray_terracotta
 fill ~-52 ~5 ~53 ~-47 ~5 ~53 minecraft:light_gray_terracotta
@@ -331,27 +329,27 @@ fill ~-45 ~5 ~66 ~-45 ~7 ~66 minecraft:andesite_wall[east=none,west=none,south=n
 fill ~-81 ~5 ~66 ~-80 ~5 ~66 minecraft:polished_andesite
 setblock ~-74 ~5 ~66 minecraft:white_concrete
 fill ~-82 ~5 ~66 ~-82 ~5 ~67 minecraft:grass_block
-setblock ~-54 ~5 ~67 minecraft:black_concrete
 fill ~-73 ~5 ~67 ~-70 ~5 ~67 minecraft:gray_concrete
 fill ~-81 ~5 ~67 ~-76 ~5 ~67 minecraft:gray_concrete
 fill ~-75 ~5 ~67 ~-74 ~5 ~67 minecraft:white_concrete
 setblock ~-53 ~5 ~67 minecraft:blue_concrete
+setblock ~-54 ~5 ~67 minecraft:black_concrete
 fill ~-67 ~5 ~67 ~-65 ~5 ~67 minecraft:grass_block
 fill ~-69 ~5 ~67 ~-68 ~5 ~67 minecraft:polished_andesite
 setblock ~-52 ~5 ~67 minecraft:black_concrete
+setblock ~-58 ~5 ~68 minecraft:black_concrete
 fill ~-71 ~5 ~68 ~-70 ~5 ~68 minecraft:polished_andesite
 fill ~-81 ~5 ~68 ~-80 ~5 ~68 minecraft:gray_concrete
+setblock ~-82 ~5 ~68 minecraft:polished_andesite
 setblock ~-48 ~5 ~68 minecraft:short_grass
 setblock ~-63 ~5 ~68 minecraft:short_grass
-setblock ~-82 ~5 ~68 minecraft:polished_andesite
-setblock ~-56 ~5 ~68 minecraft:black_concrete
 fill ~-77 ~5 ~68 ~-72 ~5 ~68 minecraft:gray_concrete
 setblock ~-57 ~5 ~68 minecraft:gray_concrete
 fill ~-79 ~5 ~68 ~-78 ~5 ~68 minecraft:white_concrete
 fill ~-69 ~5 ~68 ~-65 ~5 ~68 minecraft:grass_block
-setblock ~-58 ~5 ~68 minecraft:black_concrete
-setblock ~-79 ~5 ~69 minecraft:white_concrete
+setblock ~-56 ~5 ~68 minecraft:black_concrete
 setblock ~-43 ~5 ~69 minecraft:poppy
+setblock ~-79 ~5 ~69 minecraft:white_concrete
 fill ~-82 ~5 ~69 ~-80 ~5 ~69 minecraft:gray_concrete
 fill ~-73 ~5 ~69 ~-72 ~5 ~69 minecraft:polished_andesite
 fill ~-71 ~5 ~69 ~-64 ~5 ~69 minecraft:grass_block
@@ -362,63 +360,61 @@ setblock ~-59 ~5 ~70 minecraft:short_grass
 fill ~-82 ~5 ~70 ~-76 ~5 ~70 minecraft:gray_concrete
 fill ~-75 ~5 ~70 ~-74 ~5 ~70 minecraft:polished_andesite
 fill ~-58 ~5 ~69 ~-56 ~5 ~71 minecraft:gray_concrete
-setblock ~-54 ~5 ~71 minecraft:black_concrete
 fill ~-82 ~5 ~71 ~-81 ~5 ~71 minecraft:white_concrete
 fill ~-80 ~5 ~71 ~-79 ~5 ~71 minecraft:gray_concrete
 fill ~-78 ~5 ~71 ~-76 ~5 ~71 minecraft:polished_andesite
-fill ~-75 ~5 ~71 ~-63 ~5 ~71 minecraft:grass_block
 setblock ~-53 ~5 ~71 minecraft:blue_concrete
+setblock ~-54 ~5 ~71 minecraft:black_concrete
+fill ~-75 ~5 ~71 ~-63 ~5 ~71 minecraft:grass_block
 setblock ~-52 ~5 ~71 minecraft:black_concrete
+setblock ~-58 ~5 ~72 minecraft:black_concrete
 fill ~-80 ~5 ~72 ~-79 ~5 ~72 minecraft:polished_andesite
 fill ~-78 ~5 ~72 ~-62 ~5 ~72 minecraft:grass_block
-setblock ~-56 ~5 ~72 minecraft:black_concrete
 setblock ~-57 ~5 ~72 minecraft:gray_concrete
 setblock ~-55 ~5 ~72 minecraft:short_grass
-setblock ~-58 ~5 ~72 minecraft:black_concrete
+setblock ~-56 ~5 ~72 minecraft:black_concrete
 fill ~-82 ~5 ~72 ~-81 ~5 ~73 minecraft:gray_concrete
 fill ~-80 ~5 ~73 ~-60 ~5 ~73 minecraft:grass_block
-fill ~-80 ~5 ~74 ~-59 ~5 ~74 minecraft:grass_block
 fill ~-49 ~5 ~74 ~-45 ~5 ~74 minecraft:spruce_log[axis=x]
+fill ~-80 ~5 ~74 ~-59 ~5 ~74 minecraft:grass_block
 fill ~-82 ~5 ~74 ~-81 ~5 ~74 minecraft:polished_andesite
 setblock ~-43 ~5 ~75 minecraft:short_grass
 fill ~-82 ~5 ~75 ~-58 ~5 ~77 minecraft:grass_block
 fill ~-47 ~5 ~77 ~-47 ~10 ~77 minecraft:birch_log
 setblock ~-82 ~6 ~40 minecraft:short_grass
 fill ~-51 ~6 ~42 ~-51 ~8 ~42 minecraft:light_gray_terracotta
-fill ~-50 ~6 ~42 ~-50 ~8 ~42 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-59 ~6 ~42 ~-59 ~8 ~42 minecraft:light_gray_terracotta
 fill ~-58 ~6 ~42 ~-56 ~8 ~42 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-54 ~6 ~42 ~-52 ~8 ~42 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-49 ~6 ~42 minecraft:light_gray_terracotta
+fill ~-50 ~6 ~42 ~-50 ~8 ~42 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-55 ~6 ~42 ~-55 ~8 ~42 minecraft:light_gray_terracotta
-setblock ~-48 ~6 ~42 minecraft:oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+setblock ~-49 ~6 ~42 minecraft:light_gray_terracotta
 fill ~-60 ~6 ~43 ~-60 ~8 ~43 minecraft:light_gray_terracotta
 fill ~-46 ~6 ~43 ~-46 ~8 ~43 minecraft:light_gray_terracotta
 setblock ~-80 ~6 ~44 minecraft:short_grass
 setblock ~-78 ~6 ~45 minecraft:cornflower
-fill ~-46 ~6 ~44 ~-46 ~8 ~46 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-60 ~6 ~44 ~-60 ~8 ~46 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-46 ~6 ~44 ~-46 ~8 ~46 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-80 ~6 ~46 minecraft:short_grass
-fill ~-60 ~6 ~47 ~-60 ~8 ~47 minecraft:light_gray_terracotta
-fill ~-46 ~6 ~47 ~-46 ~8 ~47 minecraft:light_gray_terracotta
 setblock ~-76 ~6 ~47 minecraft:short_grass
-setblock ~-81 ~6 ~48 minecraft:barrel[facing=up]
+fill ~-46 ~6 ~47 ~-46 ~8 ~47 minecraft:light_gray_terracotta
+fill ~-60 ~6 ~47 ~-60 ~8 ~47 minecraft:light_gray_terracotta
 setblock ~-80 ~6 ~48 minecraft:spruce_planks
+setblock ~-81 ~6 ~48 minecraft:barrel[facing=up]
 setblock ~-82 ~6 ~48 minecraft:spruce_planks
 fill ~-74 ~6 ~48 ~-73 ~6 ~48 minecraft:short_grass
 setblock ~-82 ~6 ~49 minecraft:barrel[facing=up]
 setblock ~-81 ~6 ~49 minecraft:spruce_planks
-fill ~-46 ~6 ~48 ~-46 ~8 ~50 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-60 ~6 ~48 ~-60 ~8 ~50 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-46 ~6 ~48 ~-46 ~8 ~50 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-60 ~6 ~51 ~-60 ~8 ~52 minecraft:light_gray_terracotta
 fill ~-46 ~6 ~51 ~-46 ~8 ~52 minecraft:light_gray_terracotta
-fill ~-59 ~6 ~53 ~-59 ~8 ~53 minecraft:light_gray_terracotta
 fill ~-47 ~6 ~53 ~-47 ~8 ~53 minecraft:light_gray_terracotta
+fill ~-59 ~6 ~53 ~-59 ~8 ~53 minecraft:light_gray_terracotta
 fill ~-58 ~6 ~53 ~-56 ~8 ~53 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-55 ~6 ~53 ~-54 ~7 ~53 minecraft:light_gray_terracotta
 fill ~-52 ~6 ~53 ~-51 ~7 ~53 minecraft:light_gray_terracotta
 fill ~-50 ~6 ~53 ~-48 ~8 ~53 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-53 ~6 ~53 minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 setblock ~-75 ~6 ~54 minecraft:short_grass
 fill ~-79 ~6 ~55 ~-79 ~12 ~55 minecraft:oak_log
 setblock ~-73 ~6 ~58 minecraft:short_grass
@@ -426,8 +422,8 @@ fill ~-70 ~6 ~59 ~-70 ~8 ~59 minecraft:andesite_wall[east=none,west=none,south=n
 setblock ~-74 ~6 ~59 minecraft:short_grass
 setblock ~-71 ~6 ~60 minecraft:short_grass
 setblock ~-72 ~6 ~61 minecraft:short_grass
-fill ~-72 ~6 ~62 ~-72 ~8 ~62 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-82 ~6 ~62 minecraft:short_grass
+fill ~-72 ~6 ~62 ~-72 ~8 ~62 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-81 ~6 ~63 minecraft:short_grass
 setblock ~-66 ~6 ~67 minecraft:short_grass
 fill ~-54 ~6 ~68 ~-54 ~6 ~70 minecraft:black_stained_glass
@@ -443,8 +439,8 @@ fill ~-68 ~6 ~70 ~-68 ~6 ~75 minecraft:cobblestone
 fill ~-77 ~6 ~75 ~-77 ~12 ~75 minecraft:dark_oak_log
 setblock ~-65 ~6 ~75 minecraft:short_grass
 fill ~-72 ~6 ~76 ~-72 ~11 ~76 minecraft:oak_log
-setblock ~-69 ~6 ~77 minecraft:short_grass
 setblock ~-65 ~6 ~77 minecraft:cornflower
+setblock ~-69 ~6 ~77 minecraft:short_grass
 fill ~-49 ~7 ~42 ~-47 ~8 ~42 minecraft:light_gray_terracotta
 fill ~-82 ~7 ~48 ~-81 ~7 ~48 minecraft:barrel[facing=up]
 setblock ~-53 ~7 ~53 minecraft:stone_bricks
@@ -476,11 +472,11 @@ fill ~-60 ~10 ~53 ~-46 ~10 ~53 minecraft:stone_bricks
 fill ~-73 ~10 ~74 ~-71 ~10 ~74 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-73 ~12 ~74 ~-71 ~12 ~74 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-74 ~10 ~75 ~-70 ~11 ~75 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
-fill ~-49 ~10 ~76 ~-45 ~11 ~76 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-71 ~10 ~76 ~-70 ~11 ~76 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-74 ~10 ~76 ~-74 ~11 ~76 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
-fill ~-46 ~10 ~77 ~-45 ~10 ~77 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~-49 ~10 ~76 ~-45 ~11 ~76 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-74 ~10 ~77 ~-70 ~11 ~77 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~-46 ~10 ~77 ~-45 ~10 ~77 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-78 ~11 ~53 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-80 ~11 ~53 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-81 ~11 ~54 ~-77 ~11 ~54 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
@@ -491,10 +487,10 @@ fill ~-80 ~13 ~57 ~-78 ~13 ~57 minecraft:oak_leaves[persistent=true,distance=1,w
 fill ~-78 ~11 ~72 ~-76 ~13 ~72 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-79 ~11 ~73 ~-78 ~11 ~73 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-76 ~11 ~73 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~-80 ~11 ~74 ~-78 ~11 ~74 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-73 ~11 ~74 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-76 ~11 ~74 ~-74 ~11 ~74 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-71 ~11 ~74 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
-fill ~-80 ~11 ~74 ~-78 ~11 ~74 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-76 ~11 ~75 ~-75 ~12 ~75 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-80 ~11 ~75 ~-79 ~12 ~75 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-80 ~11 ~76 ~-75 ~11 ~76 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false]

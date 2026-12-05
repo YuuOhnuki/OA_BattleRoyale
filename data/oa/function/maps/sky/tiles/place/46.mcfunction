@@ -224,8 +224,8 @@ fill ~65 ~2 ~-5 ~67 ~2 ~-4 minecraft:oak_planks
 fill ~38 ~2 ~-4 ~40 ~2 ~-4 minecraft:oak_planks
 fill ~41 ~2 ~-4 ~45 ~2 ~-4 minecraft:stripped_oak_log
 setblock ~68 ~2 ~-4 minecraft:oak_stairs[facing=north,half=bottom,shape=straight]
-setblock ~70 ~2 ~-3 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~40 ~2 ~-3 ~40 ~3 ~-3 minecraft:stripped_oak_log
+setblock ~70 ~2 ~-3 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~38 ~2 ~-3 ~39 ~2 ~-3 minecraft:andesite
 fill ~61 ~3 ~-42 ~71 ~5 ~-42 minecraft:stone
 fill ~62 ~3 ~-41 ~69 ~5 ~-41 minecraft:stone
@@ -241,11 +241,11 @@ fill ~66 ~3 ~-22 ~66 ~3 ~-21 minecraft:iron_bars[east=false,west=false,south=tru
 setblock ~62 ~3 ~-21 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~66 ~3 ~-20 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~62 ~3 ~-19 minecraft:polished_basalt
-setblock ~62 ~3 ~-15 minecraft:barrel[facing=up,open=false]
-setblock ~61 ~3 ~-15 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~65 ~3 ~-14 minecraft:barrel[facing=up,open=false]
 setblock ~66 ~3 ~-14 minecraft:spruce_planks
 setblock ~64 ~3 ~-14 minecraft:spruce_planks
+setblock ~61 ~3 ~-13 minecraft:barrel[facing=up,open=false]
+setblock ~61 ~3 ~-12 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~58 ~3 ~-11 minecraft:stripped_oak_log
 setblock ~55 ~3 ~-11 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~56 ~3 ~-11 ~57 ~3 ~-11 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
@@ -260,22 +260,22 @@ setblock ~40 ~3 ~-8 minecraft:oak_fence[east=true,west=false,south=false,north=f
 setblock ~63 ~3 ~-8 minecraft:stripped_oak_log
 setblock ~44 ~3 ~-8 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~67 ~3 ~-8 ~67 ~3 ~-7 minecraft:stripped_oak_log
-setblock ~57 ~3 ~-7 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~56 ~3 ~-7 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~57 ~3 ~-7 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~55 ~3 ~-6 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~52 ~3 ~-6 ~54 ~3 ~-6 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~68 ~3 ~-6 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~51 ~3 ~-6 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~64 ~3 ~-5 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~46 ~3 ~-5 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-fill ~47 ~3 ~-5 ~49 ~3 ~-5 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~50 ~3 ~-5 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~68 ~3 ~-5 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~46 ~3 ~-5 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~64 ~3 ~-5 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+fill ~47 ~3 ~-5 ~49 ~3 ~-5 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~42 ~3 ~-4 ~44 ~3 ~-4 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~45 ~3 ~-4 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~69 ~3 ~-4 minecraft:lantern[hanging=false]
 setblock ~41 ~3 ~-4 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~64 ~3 ~-4 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-fill ~42 ~3 ~-4 ~44 ~3 ~-4 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~38 ~3 ~-3 minecraft:stripped_oak_log
 setblock ~65 ~3 ~-3 minecraft:lantern[hanging=false]
 fill ~64 ~4 ~-32 ~64 ~4 ~-31 minecraft:polished_basalt
@@ -335,8 +335,8 @@ fill ~68 ~6 ~-36 ~68 ~6 ~-34 minecraft:iron_bars[east=false,west=false,south=tru
 setblock ~64 ~6 ~-33 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~68 ~6 ~-33 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~65 ~7 ~-40 minecraft:polished_basalt
-setblock ~69 ~7 ~-39 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~65 ~7 ~-39 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~69 ~7 ~-39 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~69 ~7 ~-38 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~65 ~7 ~-38 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~69 ~7 ~-37 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]

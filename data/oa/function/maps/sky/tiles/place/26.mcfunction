@@ -24,10 +24,7 @@ fill ~68 ~0 ~-121 ~69 ~3 ~-121 minecraft:stone
 fill ~61 ~0 ~-121 ~65 ~3 ~-121 minecraft:stone
 fill ~62 ~0 ~-120 ~66 ~6 ~-120 minecraft:stone
 fill ~58 ~4 ~-122 ~70 ~6 ~-122 minecraft:stone
-fill ~59 ~4 ~-121 ~69 ~5 ~-121 minecraft:stone
-fill ~61 ~6 ~-121 ~69 ~6 ~-121 minecraft:stone
-setblock ~60 ~6 ~-121 minecraft:redstone_ore
-setblock ~59 ~6 ~-121 minecraft:stone
+fill ~59 ~4 ~-121 ~69 ~6 ~-121 minecraft:stone
 setblock ~68 ~7 ~-122 minecraft:stone
 setblock ~60 ~7 ~-122 minecraft:andesite
 setblock ~59 ~7 ~-122 minecraft:grass_block
@@ -47,5 +44,5 @@ fill ~63 ~7 ~-121 ~63 ~7 ~-120 minecraft:andesite
 setblock ~66 ~7 ~-120 minecraft:grass_block
 setblock ~62 ~7 ~-120 minecraft:stone
 fill ~74 ~8 ~-122 ~77 ~8 ~-122 minecraft:stripped_oak_log
-setblock ~74 ~9 ~-122 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~75 ~9 ~-122 ~77 ~9 ~-122 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~74 ~9 ~-122 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]

@@ -44,6 +44,8 @@ fill ~164 ~5 ~-102 ~165 ~5 ~-102 minecraft:stripped_oak_log
 fill ~167 ~5 ~-101 ~167 ~13 ~-101 minecraft:iron_chain[axis=y]
 fill ~169 ~5 ~-101 ~169 ~13 ~-101 minecraft:iron_chain[axis=y]
 fill ~168 ~5 ~-99 ~168 ~12 ~-99 minecraft:stripped_spruce_log[axis=y]
+setblock ~168 ~5 ~-89 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~169 ~5 ~-89 minecraft:barrel[facing=up,open=false]
 fill ~168 ~5 ~-86 ~168 ~12 ~-86 minecraft:stripped_spruce_log[axis=y]
 fill ~167 ~5 ~-84 ~167 ~13 ~-84 minecraft:iron_chain[axis=y]
 fill ~169 ~5 ~-84 ~169 ~13 ~-84 minecraft:iron_chain[axis=y]
@@ -61,8 +63,8 @@ setblock ~165 ~6 ~-102 minecraft:oak_fence[east=false,west=true,south=false,nort
 setblock ~159 ~7 ~-109 minecraft:stripped_oak_log
 setblock ~159 ~7 ~-108 minecraft:oak_planks
 fill ~160 ~7 ~-108 ~161 ~7 ~-108 minecraft:stripped_oak_log
-setblock ~162 ~7 ~-107 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~164 ~7 ~-107 minecraft:lantern[hanging=false]
+setblock ~162 ~7 ~-107 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~163 ~7 ~-107 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~165 ~7 ~-106 minecraft:lantern[hanging=false]
 fill ~159 ~7 ~-107 ~160 ~7 ~-105 minecraft:oak_planks
@@ -79,8 +81,8 @@ setblock ~160 ~8 ~-108 minecraft:stripped_oak_log
 fill ~159 ~8 ~-108 ~159 ~8 ~-106 minecraft:oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~158 ~8 ~-108 ~158 ~8 ~-106 minecraft:oak_planks
 setblock ~158 ~8 ~-105 minecraft:stripped_oak_log
-setblock ~160 ~8 ~-104 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~159 ~8 ~-104 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~160 ~8 ~-104 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~158 ~9 ~-109 minecraft:stripped_oak_log
 setblock ~159 ~9 ~-109 minecraft:lantern[hanging=false]
 setblock ~160 ~9 ~-108 minecraft:lantern[hanging=false]

@@ -129,21 +129,21 @@ fill ~-80 ~3 ~-54 ~-61 ~3 ~-43 minecraft:dirt
 fill ~-53 ~4 ~-82 ~-43 ~4 ~-82 minecraft:grass_block
 fill ~-73 ~4 ~-82 ~-72 ~4 ~-81 minecraft:gray_concrete
 fill ~-52 ~4 ~-81 ~-43 ~4 ~-81 minecraft:grass_block
-setblock ~-64 ~4 ~-81 minecraft:short_grass
 fill ~-69 ~4 ~-81 ~-69 ~6 ~-81 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-64 ~4 ~-81 minecraft:short_grass
 setblock ~-61 ~4 ~-80 minecraft:short_grass
-fill ~-73 ~4 ~-80 ~-72 ~4 ~-80 minecraft:polished_andesite
 setblock ~-65 ~4 ~-80 minecraft:dandelion
+fill ~-73 ~4 ~-80 ~-72 ~4 ~-80 minecraft:polished_andesite
 setblock ~-59 ~4 ~-80 minecraft:short_grass
 setblock ~-54 ~4 ~-79 minecraft:short_grass
 fill ~-52 ~4 ~-79 ~-52 ~8 ~-79 minecraft:birch_log
 fill ~-51 ~4 ~-80 ~-43 ~4 ~-76 minecraft:grass_block
 fill ~-64 ~4 ~-76 ~-62 ~4 ~-76 minecraft:short_grass
 fill ~-52 ~4 ~-75 ~-43 ~4 ~-74 minecraft:grass_block
-setblock ~-79 ~4 ~-74 minecraft:oxeye_daisy
-setblock ~-81 ~4 ~-74 minecraft:poppy
 setblock ~-59 ~4 ~-74 minecraft:short_grass
 setblock ~-56 ~4 ~-74 minecraft:short_grass
+setblock ~-79 ~4 ~-74 minecraft:oxeye_daisy
+setblock ~-81 ~4 ~-74 minecraft:poppy
 fill ~-58 ~4 ~-73 ~-58 ~8 ~-73 minecraft:oak_log
 fill ~-53 ~4 ~-73 ~-43 ~4 ~-73 minecraft:grass_block
 fill ~-75 ~4 ~-72 ~-73 ~4 ~-72 minecraft:grass_block
@@ -197,18 +197,18 @@ fill ~-54 ~4 ~-60 ~-52 ~4 ~-60 minecraft:white_concrete
 fill ~-67 ~4 ~-59 ~-66 ~4 ~-59 minecraft:polished_andesite
 setblock ~-68 ~4 ~-59 minecraft:gray_concrete
 fill ~-65 ~4 ~-59 ~-43 ~4 ~-59 minecraft:gray_concrete
-fill ~-68 ~4 ~-58 ~-43 ~4 ~-58 minecraft:gray_concrete
 setblock ~-82 ~4 ~-58 minecraft:dandelion
+fill ~-68 ~4 ~-58 ~-43 ~4 ~-58 minecraft:gray_concrete
 fill ~-66 ~4 ~-57 ~-43 ~4 ~-56 minecraft:polished_andesite
 fill ~-68 ~4 ~-57 ~-67 ~4 ~-56 minecraft:gray_concrete
 setblock ~-48 ~4 ~-55 minecraft:cobblestone
 fill ~-68 ~4 ~-55 ~-64 ~4 ~-55 minecraft:gray_concrete
 fill ~-61 ~4 ~-55 ~-49 ~4 ~-55 minecraft:grass_block
-setblock ~-44 ~4 ~-55 minecraft:smooth_stone
 fill ~-47 ~4 ~-55 ~-45 ~4 ~-55 minecraft:grass_block
+setblock ~-44 ~4 ~-55 minecraft:smooth_stone
 setblock ~-81 ~4 ~-54 minecraft:birch_log[axis=x]
 setblock ~-44 ~4 ~-54 minecraft:polished_andesite
-setblock ~-44 ~4 ~-53 minecraft:coal_ore
+setblock ~-44 ~4 ~-53 minecraft:smooth_stone
 fill ~-65 ~4 ~-54 ~-64 ~4 ~-52 minecraft:gray_concrete
 fill ~-66 ~4 ~-54 ~-66 ~4 ~-52 minecraft:white_concrete
 fill ~-68 ~4 ~-54 ~-67 ~4 ~-52 minecraft:gray_concrete
@@ -231,8 +231,8 @@ fill ~-70 ~4 ~-60 ~-69 ~4 ~-43 minecraft:polished_andesite
 fill ~-43 ~4 ~-55 ~-43 ~4 ~-43 minecraft:grass_block
 fill ~-63 ~4 ~-55 ~-62 ~4 ~-43 minecraft:polished_andesite
 fill ~-45 ~4 ~-54 ~-45 ~4 ~-43 minecraft:grass_block
-fill ~-60 ~4 ~-54 ~-46 ~4 ~-43 minecraft:smooth_stone
 fill ~-61 ~4 ~-54 ~-61 ~4 ~-43 minecraft:grass_block
+fill ~-60 ~4 ~-54 ~-46 ~4 ~-43 minecraft:smooth_stone
 fill ~-68 ~4 ~-45 ~-64 ~4 ~-43 minecraft:gray_concrete
 setblock ~-44 ~4 ~-43 minecraft:smooth_stone
 setblock ~-44 ~5 ~-82 minecraft:short_grass
@@ -246,53 +246,52 @@ fill ~-48 ~5 ~-70 ~-47 ~5 ~-70 minecraft:cobblestone
 setblock ~-46 ~5 ~-70 minecraft:mossy_cobblestone
 fill ~-47 ~5 ~-69 ~-46 ~5 ~-69 minecraft:stone
 setblock ~-48 ~5 ~-69 minecraft:andesite
-setblock ~-44 ~5 ~-67 minecraft:short_grass
-fill ~-71 ~5 ~-67 ~-71 ~7 ~-67 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-63 ~5 ~-67 ~-63 ~10 ~-67 minecraft:oak_log
 setblock ~-51 ~5 ~-67 minecraft:poppy
+setblock ~-44 ~5 ~-67 minecraft:short_grass
+fill ~-71 ~5 ~-67 ~-71 ~7 ~-67 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-69 ~5 ~-66 minecraft:short_grass
-setblock ~-57 ~5 ~-65 minecraft:short_grass
 setblock ~-63 ~5 ~-65 minecraft:cornflower
-fill ~-59 ~5 ~-64 ~-59 ~7 ~-64 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~-76 ~5 ~-64 ~-76 ~9 ~-64 minecraft:oak_log
+setblock ~-57 ~5 ~-65 minecraft:short_grass
 setblock ~-73 ~5 ~-64 minecraft:short_grass
+fill ~-76 ~5 ~-64 ~-76 ~9 ~-64 minecraft:oak_log
+fill ~-59 ~5 ~-64 ~-59 ~7 ~-64 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-74 ~5 ~-63 minecraft:short_grass
 setblock ~-71 ~5 ~-62 minecraft:short_grass
-fill ~-45 ~5 ~-56 ~-45 ~7 ~-56 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-73 ~5 ~-56 minecraft:short_grass
-fill ~-80 ~5 ~-54 ~-75 ~5 ~-54 minecraft:birch_log[axis=x]
-setblock ~-48 ~5 ~-54 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
-fill ~-47 ~5 ~-54 ~-47 ~6 ~-54 minecraft:light_gray_concrete
-fill ~-47 ~10 ~-54 ~-47 ~11 ~-54 minecraft:light_gray_concrete
-fill ~-47 ~14 ~-54 ~-47 ~15 ~-54 minecraft:light_gray_concrete
-fill ~-47 ~18 ~-54 ~-47 ~19 ~-54 minecraft:light_gray_concrete
-fill ~-47 ~22 ~-54 ~-47 ~23 ~-54 minecraft:light_gray_concrete
-fill ~-47 ~26 ~-54 ~-47 ~27 ~-54 minecraft:light_gray_concrete
+fill ~-45 ~5 ~-56 ~-45 ~7 ~-56 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-59 ~5 ~-54 ~-49 ~5 ~-54 minecraft:light_gray_concrete
-fill ~-60 ~5 ~-54 ~-60 ~7 ~-54 minecraft:smooth_stone
-fill ~-60 ~9 ~-54 ~-60 ~11 ~-54 minecraft:smooth_stone
-fill ~-60 ~13 ~-54 ~-60 ~15 ~-54 minecraft:smooth_stone
-fill ~-60 ~17 ~-54 ~-60 ~19 ~-54 minecraft:smooth_stone
-fill ~-60 ~21 ~-54 ~-60 ~23 ~-54 minecraft:smooth_stone
-fill ~-60 ~25 ~-54 ~-60 ~27 ~-54 minecraft:smooth_stone
 fill ~-46 ~5 ~-54 ~-46 ~7 ~-54 minecraft:smooth_stone
 fill ~-46 ~9 ~-54 ~-46 ~11 ~-54 minecraft:smooth_stone
 fill ~-46 ~13 ~-54 ~-46 ~15 ~-54 minecraft:smooth_stone
 fill ~-46 ~17 ~-54 ~-46 ~19 ~-54 minecraft:smooth_stone
 fill ~-46 ~21 ~-54 ~-46 ~23 ~-54 minecraft:smooth_stone
 fill ~-46 ~25 ~-54 ~-46 ~27 ~-54 minecraft:smooth_stone
+fill ~-80 ~5 ~-54 ~-75 ~5 ~-54 minecraft:birch_log[axis=x]
+fill ~-47 ~5 ~-54 ~-47 ~6 ~-54 minecraft:light_gray_concrete
+fill ~-47 ~10 ~-54 ~-47 ~11 ~-54 minecraft:light_gray_concrete
+fill ~-47 ~14 ~-54 ~-47 ~15 ~-54 minecraft:light_gray_concrete
+fill ~-47 ~18 ~-54 ~-47 ~19 ~-54 minecraft:light_gray_concrete
+fill ~-47 ~22 ~-54 ~-47 ~23 ~-54 minecraft:light_gray_concrete
+fill ~-47 ~26 ~-54 ~-47 ~27 ~-54 minecraft:light_gray_concrete
+fill ~-60 ~5 ~-54 ~-60 ~7 ~-54 minecraft:smooth_stone
+fill ~-60 ~9 ~-54 ~-60 ~11 ~-54 minecraft:smooth_stone
+fill ~-60 ~13 ~-54 ~-60 ~15 ~-54 minecraft:smooth_stone
+fill ~-60 ~17 ~-54 ~-60 ~19 ~-54 minecraft:smooth_stone
+fill ~-60 ~21 ~-54 ~-60 ~23 ~-54 minecraft:smooth_stone
+fill ~-60 ~25 ~-54 ~-60 ~27 ~-54 minecraft:smooth_stone
+setblock ~-51 ~5 ~-53 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~-52 ~5 ~-53 minecraft:barrel[facing=up]
+setblock ~-52 ~9 ~-53 minecraft:barrel[facing=up]
 setblock ~-50 ~5 ~-53 minecraft:barrel[facing=up]
 fill ~-70 ~5 ~-53 ~-70 ~7 ~-53 minecraft:andesite_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-57 ~5 ~-53 ~-55 ~5 ~-53 minecraft:smooth_stone
+fill ~-57 ~13 ~-53 ~-55 ~13 ~-53 minecraft:smooth_stone
+fill ~-57 ~21 ~-53 ~-55 ~21 ~-53 minecraft:smooth_stone
 setblock ~-53 ~5 ~-53 minecraft:spruce_fence[east=true,west=false,south=false,north=true,waterlogged=false]
 setblock ~-58 ~5 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-58 ~13 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-58 ~21 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~-57 ~5 ~-53 ~-55 ~5 ~-53 minecraft:smooth_stone
-fill ~-57 ~13 ~-53 ~-55 ~13 ~-53 minecraft:smooth_stone
-fill ~-57 ~21 ~-53 ~-55 ~21 ~-53 minecraft:smooth_stone
-setblock ~-52 ~5 ~-53 minecraft:barrel[facing=up]
-setblock ~-52 ~9 ~-53 minecraft:barrel[facing=up]
-setblock ~-51 ~5 ~-53 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-47 ~5 ~-51 minecraft:lectern[facing=west]
 fill ~-72 ~5 ~-49 ~-71 ~5 ~-49 minecraft:short_grass
 setblock ~-75 ~5 ~-48 minecraft:dandelion
@@ -308,72 +307,71 @@ setblock ~-47 ~5 ~-45 minecraft:barrel[facing=up]
 setblock ~-59 ~5 ~-45 minecraft:barrel[facing=up]
 setblock ~-75 ~5 ~-44 minecraft:spruce_planks
 setblock ~-77 ~5 ~-44 minecraft:spruce_planks
-setblock ~-59 ~5 ~-44 minecraft:lectern[facing=east]
 setblock ~-76 ~5 ~-44 minecraft:barrel[facing=up]
-fill ~-60 ~5 ~-53 ~-60 ~5 ~-43 minecraft:light_gray_concrete
-fill ~-60 ~9 ~-53 ~-60 ~9 ~-43 minecraft:light_gray_concrete
-fill ~-60 ~13 ~-53 ~-60 ~13 ~-43 minecraft:light_gray_concrete
-fill ~-60 ~17 ~-53 ~-60 ~17 ~-43 minecraft:light_gray_concrete
-fill ~-60 ~21 ~-53 ~-60 ~21 ~-43 minecraft:light_gray_concrete
-fill ~-60 ~25 ~-53 ~-60 ~25 ~-43 minecraft:light_gray_concrete
+setblock ~-59 ~5 ~-44 minecraft:lectern[facing=east]
 fill ~-46 ~5 ~-53 ~-46 ~5 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~9 ~-53 ~-46 ~9 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~13 ~-53 ~-46 ~13 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~17 ~-53 ~-46 ~17 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~21 ~-53 ~-46 ~21 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~25 ~-53 ~-46 ~25 ~-43 minecraft:light_gray_concrete
-setblock ~-80 ~5 ~-43 minecraft:short_grass
+fill ~-60 ~5 ~-53 ~-60 ~5 ~-43 minecraft:light_gray_concrete
+fill ~-60 ~9 ~-53 ~-60 ~9 ~-43 minecraft:light_gray_concrete
+fill ~-60 ~13 ~-53 ~-60 ~13 ~-43 minecraft:light_gray_concrete
+fill ~-60 ~17 ~-53 ~-60 ~17 ~-43 minecraft:light_gray_concrete
+fill ~-60 ~21 ~-53 ~-60 ~21 ~-43 minecraft:light_gray_concrete
+fill ~-60 ~25 ~-53 ~-60 ~25 ~-43 minecraft:light_gray_concrete
 setblock ~-73 ~5 ~-43 minecraft:short_grass
+setblock ~-80 ~5 ~-43 minecraft:short_grass
 setblock ~-47 ~6 ~-70 minecraft:cobblestone
 setblock ~-46 ~6 ~-70 minecraft:andesite
 setblock ~-48 ~6 ~-70 minecraft:stone
-fill ~-50 ~6 ~-54 ~-49 ~6 ~-54 minecraft:light_gray_concrete
-setblock ~-75 ~6 ~-54 minecraft:moss_carpet
-fill ~-52 ~6 ~-54 ~-51 ~7 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-52 ~10 ~-54 ~-51 ~11 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-52 ~14 ~-54 ~-51 ~15 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-52 ~18 ~-54 ~-51 ~19 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-52 ~22 ~-54 ~-51 ~23 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-52 ~26 ~-54 ~-51 ~27 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-59 ~6 ~-54 ~-53 ~7 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~10 ~-54 ~-53 ~11 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~14 ~-54 ~-53 ~15 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~18 ~-54 ~-53 ~19 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~22 ~-54 ~-53 ~23 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~26 ~-54 ~-53 ~27 ~-54 minecraft:light_gray_concrete
-setblock ~-48 ~6 ~-54 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-setblock ~-57 ~6 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-setblock ~-57 ~14 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-setblock ~-57 ~22 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~-75 ~6 ~-54 minecraft:moss_carpet
+fill ~-50 ~6 ~-54 ~-49 ~6 ~-54 minecraft:light_gray_concrete
+fill ~-52 ~6 ~-54 ~-51 ~7 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-52 ~10 ~-54 ~-51 ~11 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-52 ~14 ~-54 ~-51 ~15 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-52 ~18 ~-54 ~-51 ~19 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-52 ~22 ~-54 ~-51 ~23 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-52 ~26 ~-54 ~-51 ~27 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-53 ~6 ~-53 minecraft:spruce_pressure_plate
 setblock ~-53 ~18 ~-53 minecraft:spruce_pressure_plate
 fill ~-56 ~6 ~-53 ~-55 ~6 ~-53 minecraft:smooth_stone
 fill ~-56 ~14 ~-53 ~-55 ~14 ~-53 minecraft:smooth_stone
 fill ~-56 ~22 ~-53 ~-55 ~22 ~-53 minecraft:smooth_stone
-fill ~-60 ~6 ~-53 ~-60 ~7 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~10 ~-53 ~-60 ~11 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~14 ~-53 ~-60 ~15 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~18 ~-53 ~-60 ~19 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~22 ~-53 ~-60 ~23 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~26 ~-53 ~-60 ~27 ~-50 minecraft:light_gray_concrete
+setblock ~-57 ~6 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~-57 ~14 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~-57 ~22 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~-46 ~6 ~-53 ~-46 ~7 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~10 ~-53 ~-46 ~11 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~14 ~-53 ~-46 ~15 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~18 ~-53 ~-46 ~19 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~22 ~-53 ~-46 ~23 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~26 ~-53 ~-46 ~27 ~-50 minecraft:light_gray_concrete
-fill ~-60 ~6 ~-49 ~-60 ~7 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~10 ~-49 ~-60 ~11 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~14 ~-49 ~-60 ~15 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~18 ~-49 ~-60 ~19 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~22 ~-49 ~-60 ~23 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~26 ~-49 ~-60 ~27 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~6 ~-53 ~-60 ~7 ~-50 minecraft:light_gray_concrete
+fill ~-60 ~10 ~-53 ~-60 ~11 ~-50 minecraft:light_gray_concrete
+fill ~-60 ~14 ~-53 ~-60 ~15 ~-50 minecraft:light_gray_concrete
+fill ~-60 ~18 ~-53 ~-60 ~19 ~-50 minecraft:light_gray_concrete
+fill ~-60 ~22 ~-53 ~-60 ~23 ~-50 minecraft:light_gray_concrete
+fill ~-60 ~26 ~-53 ~-60 ~27 ~-50 minecraft:light_gray_concrete
 fill ~-46 ~6 ~-49 ~-46 ~7 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~10 ~-49 ~-46 ~11 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~14 ~-49 ~-46 ~15 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~18 ~-49 ~-46 ~19 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~22 ~-49 ~-46 ~23 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~26 ~-49 ~-46 ~27 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~6 ~-49 ~-60 ~7 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~10 ~-49 ~-60 ~11 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~14 ~-49 ~-60 ~15 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~18 ~-49 ~-60 ~19 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~22 ~-49 ~-60 ~23 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~26 ~-49 ~-60 ~27 ~-48 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-60 ~6 ~-47 ~-60 ~7 ~-47 minecraft:light_gray_concrete
 fill ~-60 ~10 ~-47 ~-60 ~11 ~-47 minecraft:light_gray_concrete
 fill ~-60 ~14 ~-47 ~-60 ~15 ~-47 minecraft:light_gray_concrete
@@ -386,18 +384,18 @@ fill ~-46 ~14 ~-47 ~-46 ~15 ~-47 minecraft:light_gray_concrete
 fill ~-46 ~18 ~-47 ~-46 ~19 ~-47 minecraft:light_gray_concrete
 fill ~-46 ~22 ~-47 ~-46 ~23 ~-47 minecraft:light_gray_concrete
 fill ~-46 ~26 ~-47 ~-46 ~27 ~-47 minecraft:light_gray_concrete
-fill ~-60 ~6 ~-46 ~-60 ~7 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~10 ~-46 ~-60 ~11 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~14 ~-46 ~-60 ~15 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~18 ~-46 ~-60 ~19 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~22 ~-46 ~-60 ~23 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-60 ~26 ~-46 ~-60 ~27 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~6 ~-46 ~-46 ~7 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~10 ~-46 ~-46 ~11 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~14 ~-46 ~-46 ~15 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~18 ~-46 ~-46 ~19 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~22 ~-46 ~-46 ~23 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-46 ~26 ~-46 ~-46 ~27 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~6 ~-46 ~-60 ~7 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~10 ~-46 ~-60 ~11 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~14 ~-46 ~-60 ~15 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~18 ~-46 ~-60 ~19 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~22 ~-46 ~-60 ~23 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-60 ~26 ~-46 ~-60 ~27 ~-45 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-77 ~6 ~-44 ~-76 ~6 ~-44 minecraft:barrel[facing=up]
 fill ~-60 ~6 ~-44 ~-60 ~7 ~-43 minecraft:light_gray_concrete
 fill ~-60 ~10 ~-44 ~-60 ~11 ~-43 minecraft:light_gray_concrete
@@ -412,10 +410,10 @@ fill ~-46 ~18 ~-44 ~-46 ~19 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~22 ~-44 ~-46 ~23 ~-43 minecraft:light_gray_concrete
 fill ~-46 ~26 ~-44 ~-46 ~27 ~-43 minecraft:light_gray_concrete
 fill ~-60 ~7 ~-82 ~-56 ~9 ~-82 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
-setblock ~-69 ~7 ~-81 minecraft:lantern[hanging=false]
-fill ~-59 ~7 ~-81 ~-57 ~7 ~-81 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-53 ~7 ~-81 ~-51 ~7 ~-81 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-53 ~9 ~-81 ~-51 ~9 ~-81 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~-69 ~7 ~-81 minecraft:lantern[hanging=false]
+fill ~-59 ~7 ~-81 ~-57 ~7 ~-81 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-52 ~7 ~-80 ~-50 ~7 ~-80 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-51 ~7 ~-79 ~-50 ~8 ~-79 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-54 ~7 ~-79 ~-53 ~8 ~-79 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
@@ -435,6 +433,12 @@ setblock ~-55 ~23 ~-53 minecraft:smooth_stone
 setblock ~-56 ~7 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-56 ~15 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-56 ~23 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~-58 ~7 ~-48 minecraft:sea_lantern
+setblock ~-58 ~11 ~-48 minecraft:sea_lantern
+setblock ~-58 ~15 ~-48 minecraft:sea_lantern
+setblock ~-58 ~19 ~-48 minecraft:sea_lantern
+setblock ~-58 ~23 ~-48 minecraft:sea_lantern
+setblock ~-58 ~27 ~-48 minecraft:sea_lantern
 setblock ~-50 ~7 ~-48 minecraft:sea_lantern
 setblock ~-50 ~11 ~-48 minecraft:sea_lantern
 setblock ~-50 ~15 ~-48 minecraft:sea_lantern
@@ -447,12 +451,6 @@ setblock ~-54 ~15 ~-48 minecraft:sea_lantern
 setblock ~-54 ~19 ~-48 minecraft:sea_lantern
 setblock ~-54 ~23 ~-48 minecraft:sea_lantern
 setblock ~-54 ~27 ~-48 minecraft:sea_lantern
-setblock ~-58 ~7 ~-48 minecraft:sea_lantern
-setblock ~-58 ~11 ~-48 minecraft:sea_lantern
-setblock ~-58 ~15 ~-48 minecraft:sea_lantern
-setblock ~-58 ~19 ~-48 minecraft:sea_lantern
-setblock ~-58 ~23 ~-48 minecraft:sea_lantern
-setblock ~-58 ~27 ~-48 minecraft:sea_lantern
 fill ~-53 ~8 ~-81 ~-52 ~8 ~-81 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-57 ~8 ~-81 ~-57 ~9 ~-81 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-59 ~8 ~-81 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
@@ -476,12 +474,12 @@ fill ~-60 ~20 ~-54 ~-46 ~20 ~-54 minecraft:polished_andesite
 fill ~-60 ~24 ~-54 ~-46 ~24 ~-54 minecraft:polished_andesite
 fill ~-60 ~29 ~-54 ~-46 ~29 ~-54 minecraft:polished_andesite
 setblock ~-70 ~8 ~-53 minecraft:lantern[hanging=false]
-fill ~-54 ~8 ~-53 ~-47 ~8 ~-53 minecraft:smooth_stone
-fill ~-54 ~16 ~-53 ~-47 ~16 ~-53 minecraft:smooth_stone
-fill ~-54 ~24 ~-53 ~-47 ~24 ~-53 minecraft:smooth_stone
 setblock ~-55 ~8 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-55 ~16 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 setblock ~-55 ~24 ~-53 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~-54 ~8 ~-53 ~-47 ~8 ~-53 minecraft:smooth_stone
+fill ~-54 ~16 ~-53 ~-47 ~16 ~-53 minecraft:smooth_stone
+fill ~-54 ~24 ~-53 ~-47 ~24 ~-53 minecraft:smooth_stone
 setblock ~-59 ~8 ~-53 minecraft:smooth_stone
 setblock ~-59 ~16 ~-53 minecraft:smooth_stone
 setblock ~-59 ~24 ~-53 minecraft:smooth_stone
@@ -506,8 +504,8 @@ fill ~-47 ~9 ~-81 ~-45 ~11 ~-81 minecraft:oak_leaves[persistent=true,distance=1,
 fill ~-54 ~9 ~-79 ~-51 ~9 ~-79 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-52 ~9 ~-78 ~-50 ~9 ~-78 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-54 ~9 ~-78 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
-setblock ~-51 ~9 ~-77 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-53 ~9 ~-77 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~-51 ~9 ~-77 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-60 ~9 ~-74 ~-56 ~9 ~-72 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-64 ~9 ~-69 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~-62 ~9 ~-69 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
@@ -524,12 +522,12 @@ fill ~-59 ~13 ~-54 ~-47 ~13 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~17 ~-54 ~-47 ~17 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~21 ~-54 ~-47 ~21 ~-54 minecraft:light_gray_concrete
 fill ~-59 ~25 ~-54 ~-47 ~25 ~-54 minecraft:light_gray_concrete
-setblock ~-55 ~9 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-55 ~17 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-55 ~25 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~-58 ~9 ~-52 ~-56 ~9 ~-52 minecraft:smooth_stone
 fill ~-58 ~17 ~-52 ~-56 ~17 ~-52 minecraft:smooth_stone
 fill ~-58 ~25 ~-52 ~-56 ~25 ~-52 minecraft:smooth_stone
+setblock ~-55 ~9 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-55 ~17 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-55 ~25 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-47 ~9 ~-49 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-47 ~17 ~-49 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-47 ~21 ~-49 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
@@ -547,22 +545,22 @@ fill ~-59 ~10 ~-73 ~-57 ~10 ~-72 minecraft:oak_leaves[persistent=true,distance=1
 fill ~-64 ~10 ~-69 ~-62 ~11 ~-69 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-65 ~10 ~-66 ~-61 ~10 ~-66 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~-78 ~10 ~-65 ~-74 ~10 ~-63 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
-fill ~-49 ~10 ~-54 ~-48 ~11 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-49 ~14 ~-54 ~-48 ~15 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-49 ~18 ~-54 ~-48 ~19 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-49 ~22 ~-54 ~-48 ~23 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-49 ~26 ~-54 ~-48 ~27 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-50 ~10 ~-54 ~-50 ~11 ~-54 minecraft:light_gray_concrete
 fill ~-50 ~14 ~-54 ~-50 ~15 ~-54 minecraft:light_gray_concrete
 fill ~-50 ~18 ~-54 ~-50 ~19 ~-54 minecraft:light_gray_concrete
 fill ~-50 ~22 ~-54 ~-50 ~23 ~-54 minecraft:light_gray_concrete
 fill ~-50 ~26 ~-54 ~-50 ~27 ~-54 minecraft:light_gray_concrete
-setblock ~-56 ~10 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-56 ~18 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-56 ~26 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~-49 ~10 ~-54 ~-48 ~11 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-49 ~14 ~-54 ~-48 ~15 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-49 ~18 ~-54 ~-48 ~19 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-49 ~22 ~-54 ~-48 ~23 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-49 ~26 ~-54 ~-48 ~27 ~-54 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-58 ~10 ~-52 ~-57 ~10 ~-52 minecraft:smooth_stone
 fill ~-58 ~18 ~-52 ~-57 ~18 ~-52 minecraft:smooth_stone
 fill ~-58 ~26 ~-52 ~-57 ~26 ~-52 minecraft:smooth_stone
+setblock ~-56 ~10 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-56 ~18 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-56 ~26 ~-52 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-47 ~10 ~-49 minecraft:spruce_pressure_plate
 setblock ~-47 ~18 ~-49 minecraft:spruce_pressure_plate
 setblock ~-47 ~22 ~-49 minecraft:spruce_pressure_plate
@@ -596,11 +594,11 @@ setblock ~-59 ~13 ~-49 minecraft:spruce_fence[east=false,west=true,south=false,n
 setblock ~-59 ~17 ~-49 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-59 ~13 ~-46 minecraft:lectern[facing=east]
 setblock ~-47 ~13 ~-46 minecraft:barrel[facing=up]
-setblock ~-58 ~13 ~-43 minecraft:lectern[facing=north]
-setblock ~-52 ~13 ~-43 minecraft:lectern[facing=north]
+setblock ~-50 ~13 ~-43 minecraft:chiseled_bookshelf[facing=north]
 setblock ~-56 ~13 ~-43 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-56 ~21 ~-43 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~-50 ~13 ~-43 minecraft:chiseled_bookshelf[facing=north]
+setblock ~-52 ~13 ~-43 minecraft:lectern[facing=north]
+setblock ~-58 ~13 ~-43 minecraft:lectern[facing=north]
 setblock ~-59 ~14 ~-49 minecraft:spruce_pressure_plate
 setblock ~-59 ~18 ~-49 minecraft:spruce_pressure_plate
 setblock ~-56 ~14 ~-43 minecraft:spruce_pressure_plate
@@ -630,8 +628,8 @@ fill ~-54 ~28 ~-52 ~-46 ~28 ~-52 minecraft:smooth_stone
 fill ~-60 ~28 ~-52 ~-58 ~28 ~-52 minecraft:smooth_stone
 fill ~-60 ~28 ~-51 ~-46 ~28 ~-43 minecraft:smooth_stone
 setblock ~-48 ~29 ~-52 minecraft:cauldron
+setblock ~-52 ~29 ~-45 minecraft:light_gray_concrete
 setblock ~-48 ~29 ~-45 minecraft:iron_block
 setblock ~-51 ~29 ~-45 minecraft:iron_block
 setblock ~-49 ~29 ~-45 minecraft:light_gray_concrete
-setblock ~-52 ~29 ~-45 minecraft:light_gray_concrete
 setblock ~-48 ~30 ~-52 minecraft:light_blue_terracotta

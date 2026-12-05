@@ -371,9 +371,13 @@ setblock ~0 ~2 ~4 minecraft:end_stone_brick_stairs[facing=north,half=bottom,shap
 fill ~1 ~2 ~4 ~4 ~2 ~4 minecraft:bedrock
 setblock ~37 ~2 ~4 minecraft:smooth_quartz
 fill ~-2 ~2 ~4 ~-1 ~2 ~4 minecraft:bedrock
+setblock ~36 ~2 ~5 minecraft:barrel[facing=up,open=false]
 fill ~32 ~2 ~6 ~33 ~4 ~6 minecraft:obsidian
+setblock ~36 ~2 ~6 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~33 ~2 ~7 ~33 ~4 ~7 minecraft:obsidian
 fill ~36 ~2 ~9 ~36 ~3 ~9 minecraft:amethyst_block
+setblock ~32 ~2 ~12 minecraft:barrel[facing=up,open=false]
+setblock ~32 ~2 ~13 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~36 ~2 ~16 ~37 ~6 ~16 minecraft:obsidian
 fill ~36 ~2 ~17 ~36 ~6 ~17 minecraft:obsidian
 fill ~32 ~2 ~19 ~33 ~6 ~19 minecraft:obsidian
@@ -387,12 +391,12 @@ setblock ~19 ~2 ~34 minecraft:obsidian
 fill ~16 ~2 ~35 ~19 ~2 ~35 minecraft:end_stone
 setblock ~20 ~2 ~35 minecraft:end_stone_bricks
 fill ~28 ~2 ~35 ~29 ~3 ~36 minecraft:obsidian
-setblock ~10 ~2 ~36 minecraft:barrel[facing=up,open=false]
-setblock ~20 ~2 ~36 minecraft:coal_ore
 fill ~18 ~2 ~36 ~18 ~3 ~36 minecraft:end_stone_bricks
+setblock ~7 ~2 ~36 minecraft:barrel[facing=up,open=false]
+setblock ~8 ~2 ~36 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~16 ~2 ~36 ~17 ~2 ~36 minecraft:end_stone
+setblock ~20 ~2 ~36 minecraft:coal_ore
 setblock ~19 ~2 ~36 minecraft:end_stone
-setblock ~9 ~2 ~36 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~16 ~2 ~37 minecraft:end_stone
 fill ~20 ~2 ~37 ~20 ~3 ~37 minecraft:end_stone_bricks
 fill ~17 ~2 ~37 ~19 ~2 ~37 minecraft:obsidian
@@ -401,8 +405,8 @@ setblock ~2 ~3 ~0 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~0 ~3 ~0 minecraft:end_rod[facing=up]
 setblock ~-2 ~3 ~0 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~18 ~3 ~34 minecraft:end_stone
-fill ~17 ~3 ~35 ~18 ~3 ~35 minecraft:end_stone
 setblock ~19 ~3 ~35 minecraft:coal_ore
+fill ~17 ~3 ~35 ~18 ~3 ~35 minecraft:end_stone
 setblock ~16 ~3 ~36 minecraft:end_stone_bricks
 fill ~19 ~3 ~36 ~20 ~3 ~36 minecraft:end_stone
 fill ~17 ~3 ~36 ~17 ~3 ~37 minecraft:obsidian

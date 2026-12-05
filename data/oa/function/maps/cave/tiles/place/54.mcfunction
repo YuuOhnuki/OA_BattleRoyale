@@ -52,8 +52,7 @@ fill ~-27 ~-31 ~35 ~-3 ~-31 ~35 minecraft:deepslate
 fill ~-41 ~-31 ~35 ~-41 ~-27 ~35 minecraft:deepslate
 fill ~-6 ~-31 ~36 ~-3 ~-31 ~37 minecraft:stone
 fill ~-42 ~-31 ~36 ~-29 ~-31 ~37 minecraft:stone
-fill ~-28 ~-31 ~36 ~-7 ~-29 ~37 minecraft:deepslate
-fill ~-28 ~-27 ~36 ~-7 ~-27 ~37 minecraft:deepslate
+fill ~-28 ~-31 ~36 ~-7 ~-30 ~37 minecraft:deepslate
 setblock ~-27 ~-30 ~-2 minecraft:deepslate_tiles
 setblock ~-8 ~-30 ~-2 minecraft:deepslate_tiles
 fill ~-5 ~-30 ~-2 ~-4 ~-30 ~-2 minecraft:polished_deepslate
@@ -256,7 +255,7 @@ fill ~-18 ~-30 ~8 ~-17 ~-30 ~8 minecraft:deepslate_tiles
 setblock ~-22 ~-30 ~8 minecraft:deepslate_tiles
 fill ~-35 ~-30 ~8 ~-31 ~-30 ~8 minecraft:polished_deepslate
 fill ~-16 ~-30 ~8 ~-15 ~-30 ~8 minecraft:polished_deepslate
-fill ~-42 ~-30 ~7 ~-36 ~-28 ~9 minecraft:deepslate
+fill ~-42 ~-30 ~7 ~-36 ~-30 ~9 minecraft:deepslate
 fill ~-6 ~-30 ~8 ~-6 ~-30 ~9 minecraft:deepslate_tiles
 fill ~-5 ~-30 ~8 ~-5 ~-30 ~9 minecraft:polished_deepslate
 setblock ~-21 ~-30 ~9 minecraft:deepslate_tiles
@@ -330,7 +329,7 @@ fill ~-33 ~-30 ~12 ~-33 ~-30 ~14 minecraft:polished_deepslate
 fill ~-4 ~-30 ~12 ~-3 ~-30 ~14 minecraft:polished_deepslate
 fill ~-17 ~-30 ~13 ~-16 ~-30 ~14 minecraft:polished_deepslate
 fill ~-15 ~-30 ~13 ~-15 ~-30 ~14 minecraft:deepslate_tiles
-fill ~-42 ~-30 ~13 ~-34 ~-27 ~14 minecraft:deepslate
+fill ~-42 ~-30 ~13 ~-34 ~-30 ~14 minecraft:deepslate
 fill ~-32 ~-30 ~14 ~-26 ~-30 ~14 minecraft:deepslate_tiles
 fill ~-9 ~-30 ~14 ~-5 ~-30 ~14 minecraft:deepslate_tiles
 fill ~-14 ~-30 ~14 ~-10 ~-30 ~14 minecraft:polished_deepslate
@@ -345,7 +344,7 @@ fill ~-18 ~-30 ~15 ~-17 ~-30 ~15 minecraft:deepslate_tiles
 fill ~-32 ~-30 ~15 ~-26 ~-30 ~15 minecraft:polished_deepslate
 fill ~-16 ~-30 ~15 ~-11 ~-30 ~15 minecraft:polished_deepslate
 setblock ~-24 ~-30 ~15 minecraft:polished_deepslate
-fill ~-42 ~-30 ~15 ~-33 ~-27 ~16 minecraft:deepslate
+fill ~-42 ~-30 ~15 ~-33 ~-30 ~16 minecraft:deepslate
 fill ~-24 ~-30 ~16 ~-23 ~-30 ~16 minecraft:polished_deepslate
 fill ~-7 ~-30 ~16 ~-5 ~-30 ~16 minecraft:deepslate_tiles
 setblock ~-28 ~-30 ~16 minecraft:deepslate_tiles
@@ -532,8 +531,7 @@ setblock ~-29 ~-30 ~29 minecraft:stone
 setblock ~-32 ~-30 ~30 minecraft:stone
 setblock ~-29 ~-30 ~30 minecraft:gravel
 setblock ~-28 ~-30 ~30 minecraft:stone
-setblock ~-23 ~-30 ~30 minecraft:stone
-setblock ~-23 ~-26 ~30 minecraft:stone
+setblock ~-23 ~-30 ~30 minecraft:coal_ore
 setblock ~-19 ~-30 ~30 minecraft:deepslate_tiles
 fill ~-16 ~-30 ~30 ~-15 ~-30 ~30 minecraft:polished_deepslate
 setblock ~-33 ~-30 ~30 minecraft:gravel
@@ -541,7 +539,8 @@ setblock ~-14 ~-30 ~30 minecraft:deepslate_tiles
 setblock ~-27 ~-30 ~30 minecraft:andesite
 fill ~-11 ~-30 ~30 ~-5 ~-30 ~30 minecraft:polished_deepslate
 setblock ~-34 ~-30 ~30 minecraft:stone
-fill ~-22 ~-30 ~30 ~-21 ~-22 ~30 minecraft:deepslate
+fill ~-22 ~-30 ~30 ~-21 ~-30 ~30 minecraft:deepslate
+fill ~-22 ~-27 ~30 ~-21 ~-22 ~30 minecraft:deepslate
 fill ~-22 ~-20 ~30 ~-21 ~-1 ~30 minecraft:deepslate
 setblock ~-12 ~-30 ~30 minecraft:deepslate_tiles
 setblock ~-30 ~-30 ~30 minecraft:stone
@@ -598,7 +597,7 @@ setblock ~-38 ~-30 ~33 minecraft:stone
 fill ~-9 ~-30 ~33 ~-4 ~-30 ~33 minecraft:polished_deepslate
 fill ~-36 ~-30 ~33 ~-35 ~-30 ~33 minecraft:stone
 fill ~-30 ~-30 ~33 ~-28 ~-30 ~33 minecraft:stone
-fill ~-25 ~-30 ~33 ~-13 ~-27 ~33 minecraft:deepslate
+fill ~-25 ~-30 ~33 ~-13 ~-28 ~33 minecraft:deepslate
 fill ~-11 ~-30 ~33 ~-10 ~-30 ~33 minecraft:deepslate_tiles
 fill ~-3 ~-30 ~32 ~-3 ~-30 ~34 minecraft:deepslate_tiles
 fill ~-34 ~-30 ~34 ~-32 ~-30 ~34 minecraft:andesite
@@ -650,33 +649,41 @@ fill ~-6 ~-30 ~37 ~-5 ~-30 ~37 minecraft:andesite
 setblock ~-40 ~-30 ~37 minecraft:gravel
 setblock ~-18 ~-29 ~0 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-36 ~-29 ~2 ~-31 ~-29 ~2 minecraft:stone_bricks
-fill ~-14 ~-29 ~6 ~-12 ~-11 ~6 minecraft:polished_deepslate
 fill ~-25 ~-29 ~6 ~-25 ~-27 ~6 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 fill ~-29 ~-29 ~6 ~-29 ~-27 ~6 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
-fill ~-14 ~-29 ~7 ~-14 ~-11 ~7 minecraft:polished_deepslate
+fill ~-14 ~-29 ~6 ~-12 ~-11 ~6 minecraft:polished_deepslate
 fill ~-12 ~-29 ~7 ~-12 ~-11 ~7 minecraft:polished_deepslate
+fill ~-14 ~-29 ~7 ~-14 ~-11 ~7 minecraft:polished_deepslate
 fill ~-13 ~-29 ~7 ~-13 ~-11 ~7 minecraft:deepslate_tiles
+fill ~-37 ~-29 ~7 ~-36 ~-29 ~7 minecraft:deepslate_coal_ore
+fill ~-42 ~-29 ~7 ~-38 ~-29 ~7 minecraft:deepslate
+fill ~-42 ~-27 ~7 ~-38 ~-27 ~7 minecraft:deepslate
 fill ~-14 ~-29 ~8 ~-12 ~-11 ~8 minecraft:polished_deepslate
-fill ~-28 ~-29 ~9 ~-26 ~-29 ~9 minecraft:barrel[facing=up,open=false]
+fill ~-36 ~-29 ~8 ~-36 ~-29 ~9 minecraft:deepslate_coal_ore
+fill ~-42 ~-29 ~8 ~-37 ~-29 ~9 minecraft:deepslate
 setblock ~-29 ~-29 ~9 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~-28 ~-29 ~9 ~-26 ~-29 ~9 minecraft:barrel[facing=up,open=false]
 setblock ~-25 ~-29 ~9 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-6 ~-29 ~14 ~-4 ~-11 ~14 minecraft:polished_deepslate
 fill ~-5 ~-29 ~15 ~-5 ~-11 ~15 minecraft:deepslate_tiles
 fill ~-4 ~-29 ~15 ~-4 ~-11 ~15 minecraft:polished_deepslate
 fill ~-6 ~-29 ~15 ~-6 ~-11 ~15 minecraft:polished_deepslate
+fill ~-42 ~-29 ~13 ~-34 ~-27 ~16 minecraft:deepslate
+fill ~-33 ~-29 ~15 ~-33 ~-27 ~16 minecraft:deepslate_coal_ore
 fill ~-6 ~-29 ~16 ~-4 ~-11 ~16 minecraft:polished_deepslate
 fill ~-29 ~-29 ~12 ~-29 ~-29 ~17 minecraft:stone_bricks
-fill ~-19 ~-29 ~21 ~-19 ~-27 ~21 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 setblock ~-16 ~-29 ~21 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+fill ~-19 ~-29 ~21 ~-19 ~-27 ~21 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 fill ~-16 ~-29 ~22 ~-16 ~-29 ~24 minecraft:barrel[facing=up,open=false]
 fill ~-26 ~-29 ~21 ~-26 ~-29 ~25 minecraft:stone_bricks
-fill ~-19 ~-29 ~25 ~-19 ~-27 ~25 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 setblock ~-16 ~-29 ~25 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+fill ~-19 ~-29 ~25 ~-19 ~-27 ~25 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 setblock ~-11 ~-29 ~28 minecraft:barrel[facing=up,open=false]
 setblock ~-12 ~-29 ~28 minecraft:spruce_planks
 setblock ~-10 ~-29 ~28 minecraft:spruce_planks
 setblock ~-12 ~-29 ~29 minecraft:barrel[facing=up,open=false]
 setblock ~-11 ~-29 ~29 minecraft:spruce_planks
+fill ~-22 ~-29 ~30 ~-21 ~-29 ~30 minecraft:deepslate_coal_ore
 setblock ~-25 ~-29 ~30 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~-28 ~-29 ~28 ~-28 ~-29 ~31 minecraft:mossy_cobblestone
 setblock ~-25 ~-29 ~31 minecraft:barrel[facing=up,open=false]
@@ -686,29 +693,37 @@ setblock ~-35 ~-29 ~33 minecraft:barrel[facing=up,open=false]
 setblock ~-34 ~-29 ~35 minecraft:tuff
 setblock ~-33 ~-29 ~36 minecraft:tuff
 fill ~-35 ~-29 ~36 ~-34 ~-29 ~36 minecraft:stone
+fill ~-28 ~-29 ~36 ~-7 ~-28 ~36 minecraft:deepslate
 setblock ~-36 ~-29 ~37 minecraft:andesite
-fill ~-34 ~-29 ~37 ~-33 ~-29 ~37 minecraft:cobblestone
+fill ~-7 ~-29 ~37 ~-7 ~-28 ~37 minecraft:deepslate_coal_ore
+fill ~-28 ~-29 ~37 ~-8 ~-28 ~37 minecraft:deepslate
 fill ~-35 ~-29 ~37 ~-35 ~-28 ~37 minecraft:stone
+fill ~-34 ~-29 ~37 ~-33 ~-29 ~37 minecraft:cobblestone
 fill ~-36 ~-28 ~2 ~-31 ~-28 ~2 minecraft:stone_brick_slab
-fill ~-29 ~-28 ~9 ~-29 ~-27 ~9 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
+fill ~-36 ~-28 ~7 ~-36 ~-28 ~8 minecraft:deepslate_coal_ore
+fill ~-42 ~-28 ~7 ~-37 ~-28 ~8 minecraft:deepslate
 fill ~-25 ~-28 ~9 ~-25 ~-27 ~9 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
+fill ~-29 ~-28 ~9 ~-29 ~-27 ~9 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
+fill ~-42 ~-28 ~9 ~-36 ~-28 ~9 minecraft:deepslate
 fill ~-29 ~-28 ~12 ~-29 ~-28 ~17 minecraft:stone_brick_slab
 fill ~-16 ~-28 ~21 ~-16 ~-27 ~21 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 fill ~-26 ~-28 ~21 ~-26 ~-28 ~25 minecraft:stone_brick_slab
 fill ~-16 ~-28 ~25 ~-16 ~-27 ~25 minecraft:spruce_fence[east=false,west=false,south=false,north=false,waterlogged=false]
 fill ~-12 ~-28 ~28 ~-11 ~-28 ~28 minecraft:barrel[facing=up,open=false]
+setblock ~-22 ~-28 ~30 minecraft:deepslate_coal_ore
+setblock ~-21 ~-28 ~30 minecraft:deepslate
 fill ~-28 ~-28 ~28 ~-28 ~-28 ~31 minecraft:mossy_cobblestone_slab
 fill ~-9 ~-28 ~32 ~-7 ~-28 ~32 minecraft:stone_brick_slab
 setblock ~-36 ~-28 ~33 minecraft:coal_block
-fill ~-28 ~-28 ~36 ~-7 ~-28 ~36 minecraft:deepslate
 setblock ~-34 ~-28 ~36 minecraft:stone
 fill ~-34 ~-28 ~37 ~-33 ~-28 ~37 minecraft:tuff
-fill ~-28 ~-28 ~37 ~-8 ~-28 ~37 minecraft:deepslate
-setblock ~-7 ~-28 ~37 minecraft:deepslate_coal_ore
-setblock ~-38 ~-27 ~7 minecraft:deepslate_coal_ore
-fill ~-37 ~-27 ~7 ~-36 ~-27 ~7 minecraft:deepslate
-fill ~-42 ~-27 ~7 ~-39 ~-27 ~7 minecraft:deepslate
+setblock ~-36 ~-27 ~7 minecraft:deepslate
+setblock ~-37 ~-27 ~7 minecraft:deepslate_coal_ore
 fill ~-42 ~-27 ~8 ~-36 ~-27 ~9 minecraft:deepslate
+fill ~-14 ~-27 ~33 ~-13 ~-26 ~33 minecraft:deepslate_redstone_ore
+fill ~-25 ~-27 ~33 ~-15 ~-27 ~33 minecraft:deepslate
+fill ~-7 ~-27 ~36 ~-7 ~-27 ~37 minecraft:deepslate_coal_ore
+fill ~-28 ~-27 ~36 ~-8 ~-27 ~37 minecraft:deepslate
 fill ~-42 ~-26 ~-2 ~-39 ~-26 ~-2 minecraft:stone
 setblock ~-13 ~-26 ~5 minecraft:soul_lantern[hanging=false]
 fill ~-42 ~-26 ~7 ~-36 ~-25 ~7 minecraft:stone
@@ -750,6 +765,7 @@ fill ~-42 ~-26 ~27 ~-32 ~-26 ~27 minecraft:stone
 fill ~-42 ~-26 ~28 ~-33 ~-26 ~28 minecraft:stone
 fill ~-42 ~-26 ~29 ~-34 ~-26 ~29 minecraft:stone
 fill ~-42 ~-26 ~30 ~-35 ~-26 ~30 minecraft:stone
+setblock ~-23 ~-26 ~30 minecraft:stone
 fill ~-21 ~-26 ~31 ~-20 ~-24 ~31 minecraft:deepslate
 fill ~-21 ~-22 ~31 ~-20 ~-1 ~31 minecraft:deepslate
 fill ~-41 ~-26 ~31 ~-36 ~-26 ~31 minecraft:stone
@@ -758,10 +774,9 @@ fill ~-41 ~-26 ~32 ~-37 ~-26 ~32 minecraft:stone
 fill ~-21 ~-26 ~32 ~-17 ~-24 ~32 minecraft:deepslate
 fill ~-21 ~-22 ~32 ~-17 ~-1 ~32 minecraft:deepslate
 fill ~-25 ~-26 ~32 ~-22 ~-26 ~32 minecraft:stone
+fill ~-21 ~-26 ~33 ~-15 ~-26 ~33 minecraft:deepslate
 fill ~-26 ~-26 ~33 ~-22 ~-26 ~33 minecraft:stone
 fill ~-41 ~-26 ~33 ~-38 ~-26 ~33 minecraft:stone
-fill ~-21 ~-26 ~33 ~-13 ~-25 ~33 minecraft:deepslate
-fill ~-21 ~-23 ~33 ~-13 ~-1 ~33 minecraft:deepslate
 fill ~-41 ~-26 ~34 ~-39 ~-26 ~34 minecraft:stone
 fill ~-27 ~-26 ~34 ~-20 ~-26 ~34 minecraft:stone
 fill ~-19 ~-26 ~34 ~-10 ~-23 ~34 minecraft:deepslate
@@ -778,9 +793,9 @@ fill ~-8 ~-26 ~37 ~-7 ~-26 ~37 minecraft:stone
 fill ~-30 ~-26 ~37 ~-10 ~-25 ~37 minecraft:stone
 setblock ~-42 ~-26 ~37 minecraft:stone
 fill ~-42 ~-25 ~-2 ~-37 ~-25 ~-2 minecraft:stone
+fill ~-41 ~-25 ~6 ~-37 ~-25 ~6 minecraft:stone
 setblock ~-36 ~-25 ~6 minecraft:shroomlight
 setblock ~-42 ~-25 ~6 minecraft:shroomlight
-fill ~-41 ~-25 ~6 ~-37 ~-25 ~6 minecraft:stone
 fill ~-37 ~-25 ~10 ~-35 ~-25 ~11 minecraft:deepslate
 fill ~-37 ~-25 ~12 ~-34 ~-25 ~12 minecraft:deepslate
 fill ~-42 ~-25 ~23 ~-28 ~-21 ~23 minecraft:stone
@@ -797,6 +812,8 @@ fill ~-41 ~-25 ~31 ~-35 ~-25 ~31 minecraft:stone
 fill ~-41 ~-25 ~32 ~-36 ~-25 ~32 minecraft:stone
 fill ~-26 ~-25 ~32 ~-22 ~-25 ~33 minecraft:stone
 fill ~-41 ~-25 ~33 ~-37 ~-25 ~33 minecraft:stone
+fill ~-21 ~-25 ~33 ~-13 ~-25 ~33 minecraft:deepslate
+fill ~-21 ~-23 ~33 ~-13 ~-1 ~33 minecraft:deepslate
 setblock ~-27 ~-25 ~33 minecraft:shroomlight
 fill ~-28 ~-25 ~34 ~-20 ~-25 ~34 minecraft:stone
 fill ~-41 ~-25 ~34 ~-38 ~-25 ~34 minecraft:stone
@@ -843,8 +860,8 @@ fill ~-8 ~-24 ~37 ~-5 ~-24 ~37 minecraft:stone
 setblock ~-36 ~-23 ~-2 minecraft:deepslate
 fill ~-42 ~-23 ~-2 ~-37 ~-23 ~2 minecraft:stone
 fill ~-42 ~-23 ~3 ~-40 ~-23 ~3 minecraft:stone
-fill ~-38 ~-23 ~3 ~-37 ~-23 ~3 minecraft:stone
 setblock ~-39 ~-23 ~3 minecraft:shroomlight
+fill ~-38 ~-23 ~3 ~-37 ~-23 ~3 minecraft:stone
 fill ~-36 ~-23 ~3 ~-36 ~-23 ~4 minecraft:deepslate
 fill ~-42 ~-23 ~4 ~-37 ~-23 ~4 minecraft:stone
 fill ~-42 ~-23 ~5 ~-36 ~-23 ~7 minecraft:stone
@@ -856,22 +873,22 @@ fill ~-33 ~-23 ~19 ~-31 ~-23 ~19 minecraft:deepslate
 fill ~-33 ~-23 ~20 ~-30 ~-23 ~20 minecraft:deepslate
 fill ~-42 ~-23 ~25 ~-26 ~-21 ~25 minecraft:stone
 fill ~-42 ~-23 ~26 ~-25 ~-21 ~26 minecraft:stone
-setblock ~-24 ~-23 ~27 minecraft:deepslate
 fill ~-26 ~-23 ~27 ~-25 ~-23 ~27 minecraft:stone
-setblock ~-27 ~-23 ~27 minecraft:shroomlight
+setblock ~-24 ~-23 ~27 minecraft:deepslate
 fill ~-42 ~-23 ~27 ~-28 ~-23 ~27 minecraft:stone
+setblock ~-27 ~-23 ~27 minecraft:shroomlight
 fill ~-42 ~-23 ~28 ~-23 ~-20 ~28 minecraft:stone
 fill ~-42 ~-23 ~29 ~-22 ~-21 ~29 minecraft:stone
+fill ~-29 ~-23 ~30 ~-23 ~-23 ~30 minecraft:stone
 fill ~-42 ~-23 ~30 ~-31 ~-23 ~30 minecraft:stone
 setblock ~-30 ~-23 ~30 minecraft:shroomlight
-fill ~-29 ~-23 ~30 ~-23 ~-23 ~30 minecraft:stone
 fill ~-21 ~-23 ~31 ~-19 ~-23 ~31 minecraft:deepslate
 fill ~-42 ~-23 ~31 ~-22 ~-23 ~32 minecraft:stone
 fill ~-21 ~-23 ~32 ~-16 ~-23 ~32 minecraft:deepslate
+setblock ~-33 ~-23 ~33 minecraft:shroomlight
 fill ~-42 ~-23 ~33 ~-34 ~-23 ~33 minecraft:stone
 fill ~-12 ~-23 ~33 ~-12 ~-21 ~33 minecraft:stone
 fill ~-32 ~-23 ~33 ~-22 ~-23 ~33 minecraft:stone
-setblock ~-33 ~-23 ~33 minecraft:shroomlight
 fill ~-42 ~-23 ~34 ~-20 ~-1 ~34 minecraft:stone
 fill ~-16 ~-23 ~35 ~-6 ~-23 ~35 minecraft:deepslate
 fill ~-42 ~-23 ~35 ~-17 ~-1 ~35 minecraft:stone
@@ -1232,8 +1249,8 @@ fill ~-24 ~-13 ~19 ~-23 ~-13 ~19 minecraft:deepslate
 fill ~-30 ~-13 ~19 ~-25 ~-13 ~19 minecraft:stone
 fill ~-30 ~-13 ~20 ~-24 ~-13 ~20 minecraft:stone
 fill ~-23 ~-13 ~20 ~-22 ~-13 ~20 minecraft:deepslate
-setblock ~-21 ~-13 ~21 minecraft:glowstone
 setblock ~-22 ~-13 ~21 minecraft:deepslate
+setblock ~-21 ~-13 ~21 minecraft:glowstone
 fill ~-29 ~-13 ~21 ~-23 ~-13 ~21 minecraft:stone
 fill ~-21 ~-13 ~22 ~-20 ~-13 ~22 minecraft:deepslate
 fill ~-28 ~-13 ~22 ~-22 ~-13 ~22 minecraft:stone
@@ -1246,8 +1263,8 @@ fill ~-42 ~-13 ~25 ~-19 ~-13 ~25 minecraft:stone
 fill ~-42 ~-13 ~26 ~-17 ~-13 ~27 minecraft:stone
 fill ~-16 ~-13 ~27 ~-15 ~-13 ~27 minecraft:deepslate
 fill ~-13 ~-13 ~28 ~-11 ~-13 ~28 minecraft:deepslate
-fill ~-42 ~-13 ~28 ~-15 ~-13 ~28 minecraft:stone
 setblock ~-14 ~-13 ~28 minecraft:glowstone
+fill ~-42 ~-13 ~28 ~-15 ~-13 ~28 minecraft:stone
 fill ~-10 ~-13 ~29 ~-8 ~-13 ~29 minecraft:deepslate
 fill ~-42 ~-13 ~29 ~-11 ~-13 ~29 minecraft:stone
 fill ~-20 ~-13 ~30 ~-8 ~-13 ~30 minecraft:stone
@@ -1258,8 +1275,8 @@ fill ~-19 ~-13 ~31 ~-6 ~-13 ~31 minecraft:stone
 fill ~-5 ~-13 ~31 ~-4 ~-13 ~31 minecraft:deepslate
 fill ~-16 ~-13 ~32 ~-3 ~-1 ~32 minecraft:stone
 fill ~-28 ~-12 ~-2 ~-27 ~-12 ~-1 minecraft:deepslate
-setblock ~-28 ~-12 ~0 minecraft:glowstone
 setblock ~-27 ~-12 ~0 minecraft:deepslate
+setblock ~-28 ~-12 ~0 minecraft:glowstone
 fill ~-28 ~-12 ~1 ~-27 ~-12 ~1 minecraft:deepslate
 fill ~-28 ~-12 ~2 ~-26 ~-12 ~2 minecraft:deepslate
 fill ~-42 ~-12 ~-2 ~-29 ~-12 ~3 minecraft:stone
@@ -1346,10 +1363,10 @@ setblock ~-4 ~-11 ~29 minecraft:deepslate
 fill ~-20 ~-11 ~30 ~-3 ~-1 ~30 minecraft:stone
 fill ~-25 ~-10 ~-2 ~-3 ~-10 ~-1 minecraft:deepslate
 fill ~-25 ~-10 ~0 ~-22 ~-10 ~0 minecraft:deepslate
-setblock ~-21 ~-10 ~0 minecraft:glowstone
-setblock ~-14 ~-10 ~0 minecraft:glowstone
-fill ~-20 ~-10 ~0 ~-15 ~-10 ~0 minecraft:deepslate
 setblock ~-7 ~-10 ~0 minecraft:glowstone
+fill ~-20 ~-10 ~0 ~-15 ~-10 ~0 minecraft:deepslate
+setblock ~-14 ~-10 ~0 minecraft:glowstone
+setblock ~-21 ~-10 ~0 minecraft:glowstone
 setblock ~-8 ~-10 ~0 minecraft:sea_lantern
 fill ~-6 ~-10 ~0 ~-3 ~-10 ~0 minecraft:deepslate
 fill ~-13 ~-10 ~0 ~-9 ~-10 ~0 minecraft:deepslate
@@ -1360,9 +1377,9 @@ setblock ~-7 ~-10 ~4 minecraft:sea_lantern
 fill ~-25 ~-10 ~5 ~-3 ~-10 ~6 minecraft:deepslate
 fill ~-42 ~-10 ~-2 ~-26 ~-10 ~7 minecraft:stone
 fill ~-25 ~-10 ~7 ~-22 ~-10 ~7 minecraft:deepslate
+setblock ~-7 ~-10 ~7 minecraft:glowstone
 setblock ~-4 ~-10 ~7 minecraft:sea_lantern
 setblock ~-21 ~-10 ~7 minecraft:glowstone
-setblock ~-7 ~-10 ~7 minecraft:glowstone
 setblock ~-3 ~-10 ~7 minecraft:deepslate
 fill ~-20 ~-10 ~7 ~-8 ~-10 ~7 minecraft:deepslate
 fill ~-6 ~-10 ~7 ~-5 ~-10 ~7 minecraft:deepslate
@@ -1370,11 +1387,11 @@ fill ~-24 ~-10 ~8 ~-3 ~-10 ~9 minecraft:deepslate
 fill ~-23 ~-10 ~10 ~-3 ~-10 ~12 minecraft:deepslate
 fill ~-22 ~-10 ~13 ~-3 ~-10 ~13 minecraft:deepslate
 fill ~-33 ~-10 ~13 ~-23 ~-10 ~13 minecraft:stone
+setblock ~-7 ~-10 ~14 minecraft:glowstone
 fill ~-33 ~-10 ~14 ~-22 ~-10 ~14 minecraft:stone
+fill ~-20 ~-10 ~14 ~-15 ~-10 ~14 minecraft:deepslate
 setblock ~-21 ~-10 ~14 minecraft:glowstone
 setblock ~-14 ~-10 ~14 minecraft:glowstone
-fill ~-20 ~-10 ~14 ~-15 ~-10 ~14 minecraft:deepslate
-setblock ~-7 ~-10 ~14 minecraft:glowstone
 fill ~-6 ~-10 ~14 ~-3 ~-10 ~14 minecraft:deepslate
 fill ~-13 ~-10 ~14 ~-8 ~-10 ~14 minecraft:deepslate
 fill ~-21 ~-10 ~15 ~-3 ~-10 ~15 minecraft:deepslate
@@ -1389,10 +1406,10 @@ fill ~-17 ~-10 ~19 ~-3 ~-10 ~19 minecraft:deepslate
 fill ~-30 ~-10 ~19 ~-18 ~-10 ~19 minecraft:stone
 fill ~-30 ~-10 ~20 ~-17 ~-10 ~20 minecraft:stone
 fill ~-16 ~-10 ~20 ~-3 ~-10 ~20 minecraft:deepslate
+setblock ~-7 ~-10 ~21 minecraft:glowstone
 fill ~-29 ~-10 ~21 ~-16 ~-10 ~21 minecraft:stone
 setblock ~-15 ~-10 ~21 minecraft:deepslate
 setblock ~-14 ~-10 ~21 minecraft:glowstone
-setblock ~-7 ~-10 ~21 minecraft:glowstone
 fill ~-6 ~-10 ~21 ~-3 ~-10 ~21 minecraft:deepslate
 fill ~-13 ~-10 ~21 ~-8 ~-10 ~21 minecraft:deepslate
 fill ~-16 ~-10 ~22 ~-3 ~-10 ~22 minecraft:deepslate

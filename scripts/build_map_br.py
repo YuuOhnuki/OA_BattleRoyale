@@ -951,10 +951,11 @@ for t in range(9000):
 
 # ====================================================================== チェスト（足りない分は野外の物陰に）
 WANT = 165
+CHEST_SEP = [18]   # 1.9.307：野外のチェストどうしの間隔（『チェストが多い』地点のまわりでは半分）
 def ground_chest(x, z):
     y = G.h(x, z)
     if kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any() or WMASK[x + OFF, z + OFF] or y > 32: return False
-    if any(abs(x - c[0]) + abs(z - c[2]) < 18 for c in cv.chests + cv.riches): return False
+    if any(abs(x - c[0]) + abs(z - c[2]) < CHEST_SEP[0] for c in cv.chests + cv.riches): return False
     if not cv.get(x, y, z).startswith('minecraft:grass') and 'dirt' not in cv.get(x, y, z) and 'podzol' not in cv.get(x, y, z): return False
     cv.put(x, y + 1, z, 'minecraft:air')
     if not kit.chest(x, y + 1, z, ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))]): return False
@@ -965,20 +966,22 @@ def ground_chest(x, z):
     if cv.get(x + bx_, y + 1, z + bz_) == 'minecraft:air' and not any('chest' in cv.get(x + bx_ + a, y + 1, z + bz_ + b) for a in (-1, 0, 1) for b in (-1, 0, 1) if (a, b) != (-bx_, -bz_)):
         kit.put(x + bx_, y + 1, z + bz_, 'minecraft:barrel[facing=up]')
     return True
+# 1.9.307：大きな地点の役割（鉱石が多い・チェストが多い）。チェストが多い地点のまわりに先に置く
+kit.roles = mb.landmark_roles(kit)
+mb.bias_chests(kit, kit.roles, ground_chest, CHEST_SEP)
 t = 0
 while len(cv.chests) + len(cv.riches) < WANT and t < 20000:
     t += 1; x, z = int(rng.integers(-185, 186)), int(rng.integers(-185, 186))
     ground_chest(x, z)
 # 特別チェスト（金色の粒）：大きな地点の目立つ所。足りなければ既存のチェストを格上げ
-riches_want = 9
-while len(cv.riches) < riches_want and cv.chests:
-    c = cv.chests.pop(int(rng.integers(0, len(cv.chests)))); cv.riches.append(c)
+mb.pick_riches(kit, kit.roles, 12)   # 1.9.307：9→12。チェストが多い地点の近くから優先
 
 # ====================================================================== 鉱石（山の岩肌・岩・採石場）
-mb.ores_on_faces(kit, G, 190 - len(cv.ores), lambda x, z: MTN[x + OFF, z + OFF] > 8 or (abs(x - QC[0]) < 30 and abs(z - QC[1]) < 24) or True, kinds=(1, 3))
+mb.ore_veins(kit, G, 160, lambda x, z: MTN[x + OFF, z + OFF] > 8 or (abs(x - QC[0]) < 30 and abs(z - QC[1]) < 24) or True, kit.roles, kinds=(1, 3))   # 1.9.307：鉱脈（かたまり）で、鉱石が多い地点に偏らせる
 
 # ====================================================================== 開始地点（建物と地形のあとで決める）
 cands = mb.spawn_candidates(kit, G, lambda x, z: G.h(x, z) < 26 and not WMASK[x + OFF, z + OFF], step=5)
+cands = [c for c in cands if mb.near_chest(cv, c, 40)]   # 1.9.307：近くにチェストがある候補から選ぶ（選んだあとで落とすと20か所に届かない）
 sp = kit.pick_spawns(cands, n=20, min_sep=34, center_avoid=55)
 sp = [p for p in sp if mb.near_chest(cv, p, 40)]
 cv.spawns = sp

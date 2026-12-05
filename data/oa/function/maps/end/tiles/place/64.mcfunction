@@ -190,18 +190,18 @@ fill ~-30 ~-3 ~51 ~-3 ~-3 ~51 minecraft:end_stone
 fill ~-40 ~-3 ~52 ~-40 ~1 ~52 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-37 ~-3 ~52 ~-3 ~-3 ~53 minecraft:end_stone
 fill ~-42 ~-3 ~53 ~-42 ~0 ~53 minecraft:obsidian
-fill ~-35 ~-3 ~54 ~-34 ~-3 ~54 minecraft:end_stone_bricks
 fill ~-33 ~-3 ~54 ~-3 ~-3 ~54 minecraft:end_stone
 fill ~-38 ~-3 ~54 ~-38 ~-1 ~54 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-35 ~-3 ~54 ~-34 ~-3 ~54 minecraft:end_stone_bricks
 fill ~-37 ~-3 ~54 ~-36 ~-3 ~54 minecraft:end_stone
-fill ~-40 ~-3 ~55 ~-40 ~-2 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-38 ~-3 ~55 ~-3 ~-3 ~55 minecraft:end_stone
+fill ~-40 ~-3 ~55 ~-40 ~-2 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-35 ~-3 ~56 ~-3 ~-3 ~56 minecraft:end_stone
 setblock ~-36 ~-3 ~56 minecraft:end_stone_bricks
 fill ~-38 ~-3 ~56 ~-37 ~-3 ~56 minecraft:end_stone
 fill ~-40 ~-3 ~57 ~-40 ~-1 ~57 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-39 ~-3 ~58 ~-3 ~-3 ~58 minecraft:end_stone
 fill ~-42 ~-3 ~58 ~-42 ~-2 ~58 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-39 ~-3 ~58 ~-3 ~-3 ~58 minecraft:end_stone
 fill ~-34 ~-3 ~59 ~-34 ~-3 ~60 minecraft:end_stone_bricks
 fill ~-33 ~-3 ~59 ~-3 ~-3 ~60 minecraft:end_stone
 fill ~-40 ~-3 ~59 ~-35 ~-3 ~60 minecraft:end_stone
@@ -241,8 +241,8 @@ fill ~-37 ~-2 ~44 ~-33 ~-2 ~44 minecraft:end_stone
 fill ~-31 ~-2 ~44 ~-3 ~-2 ~44 minecraft:end_stone
 setblock ~-39 ~-2 ~44 minecraft:end_stone_bricks
 setblock ~-32 ~-2 ~44 minecraft:end_stone_bricks
-setblock ~-31 ~-2 ~45 minecraft:end_stone_bricks
 setblock ~-40 ~-2 ~45 minecraft:end_stone_brick_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-31 ~-2 ~45 minecraft:end_stone_bricks
 setblock ~-39 ~-2 ~45 minecraft:smooth_quartz
 fill ~-33 ~-2 ~45 ~-32 ~-2 ~45 minecraft:end_stone
 fill ~-30 ~-2 ~45 ~-3 ~-2 ~45 minecraft:end_stone
@@ -264,8 +264,10 @@ fill ~-30 ~-2 ~54 ~-3 ~-2 ~54 minecraft:end_stone
 setblock ~-30 ~-2 ~55 minecraft:end_stone_bricks
 setblock ~-31 ~-2 ~55 minecraft:end_stone
 fill ~-29 ~-2 ~55 ~-3 ~-2 ~55 minecraft:end_stone
-setblock ~-26 ~-2 ~56 minecraft:end_stone_bricks
+setblock ~-38 ~-2 ~56 minecraft:barrel[facing=up,open=false]
 fill ~-31 ~-2 ~56 ~-27 ~-2 ~56 minecraft:end_stone
+setblock ~-37 ~-2 ~56 minecraft:chest[facing=east,type=single,waterlogged=false]
+setblock ~-26 ~-2 ~56 minecraft:end_stone_bricks
 fill ~-25 ~-2 ~56 ~-3 ~-2 ~57 minecraft:end_stone
 fill ~-27 ~-2 ~57 ~-26 ~-2 ~57 minecraft:end_stone_bricks
 fill ~-31 ~-2 ~57 ~-28 ~-2 ~57 minecraft:end_stone
@@ -281,8 +283,8 @@ fill ~-33 ~-2 ~62 ~-3 ~-2 ~62 minecraft:end_stone
 fill ~-42 ~-2 ~62 ~-42 ~2 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-30 ~-2 ~63 minecraft:end_stone_bricks
 fill ~-29 ~-2 ~63 ~-3 ~-2 ~63 minecraft:end_stone
-fill ~-33 ~-2 ~63 ~-31 ~-2 ~63 minecraft:end_stone
 setblock ~-39 ~-2 ~63 minecraft:chorus_flower[age=5]
+fill ~-33 ~-2 ~63 ~-31 ~-2 ~63 minecraft:end_stone
 setblock ~-31 ~-2 ~64 minecraft:end_stone_bricks
 fill ~-33 ~-2 ~64 ~-32 ~-2 ~64 minecraft:end_stone
 fill ~-30 ~-2 ~64 ~-3 ~-2 ~64 minecraft:end_stone
@@ -325,8 +327,8 @@ setblock ~-13 ~-1 ~44 minecraft:end_stone_bricks
 setblock ~-28 ~-1 ~44 minecraft:end_stone_bricks
 fill ~-16 ~-1 ~44 ~-14 ~-1 ~44 minecraft:end_stone
 setblock ~-17 ~-1 ~44 minecraft:end_stone_bricks
-fill ~-26 ~-1 ~45 ~-15 ~-1 ~45 minecraft:end_stone
 fill ~-40 ~-1 ~45 ~-40 ~0 ~45 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-26 ~-1 ~45 ~-15 ~-1 ~45 minecraft:end_stone
 setblock ~-14 ~-1 ~45 minecraft:end_stone_bricks
 fill ~-13 ~-1 ~45 ~-3 ~-1 ~45 minecraft:end_stone
 setblock ~-9 ~-1 ~46 minecraft:end_stone_bricks
@@ -371,8 +373,8 @@ setblock ~-18 ~-1 ~57 minecraft:end_stone_bricks
 fill ~-17 ~-1 ~57 ~-3 ~-1 ~57 minecraft:end_stone
 fill ~-24 ~-1 ~57 ~-23 ~-1 ~57 minecraft:end_stone
 fill ~-21 ~-1 ~57 ~-19 ~-1 ~57 minecraft:end_stone
-setblock ~-42 ~-1 ~58 minecraft:chorus_flower[age=5]
 fill ~-24 ~-1 ~58 ~-3 ~-1 ~58 minecraft:end_stone
+setblock ~-42 ~-1 ~58 minecraft:chorus_flower[age=5]
 setblock ~-15 ~-1 ~59 minecraft:end_stone_bricks
 fill ~-14 ~-1 ~59 ~-3 ~-1 ~59 minecraft:end_stone
 setblock ~-16 ~-1 ~59 minecraft:end_stone
@@ -428,10 +430,10 @@ fill ~-35 ~0 ~38 ~-3 ~0 ~38 minecraft:end_stone
 setblock ~-40 ~0 ~38 minecraft:end_stone
 setblock ~-39 ~0 ~38 minecraft:end_stone_bricks
 fill ~-38 ~0 ~38 ~-38 ~0 ~39 minecraft:smooth_quartz
-fill ~-41 ~0 ~39 ~-41 ~3 ~39 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-39 ~0 ~39 minecraft:end_stone
 fill ~-37 ~0 ~39 ~-35 ~0 ~39 minecraft:end_stone_bricks
 setblock ~-34 ~0 ~39 minecraft:smooth_quartz
+fill ~-41 ~0 ~39 ~-41 ~3 ~39 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-33 ~0 ~39 ~-3 ~0 ~39 minecraft:end_stone
 fill ~-35 ~0 ~40 ~-30 ~0 ~40 minecraft:end_stone
 setblock ~-21 ~0 ~40 minecraft:end_stone_bricks
@@ -460,20 +462,20 @@ fill ~-6 ~0 ~44 ~-5 ~0 ~44 minecraft:end_stone
 fill ~-3 ~0 ~41 ~-3 ~0 ~47 minecraft:end_stone_bricks
 fill ~-4 ~0 ~41 ~-4 ~0 ~47 minecraft:smooth_quartz
 setblock ~-6 ~0 ~53 minecraft:end_stone
-fill ~-7 ~0 ~54 ~-6 ~0 ~54 minecraft:end_stone
 setblock ~-38 ~0 ~54 minecraft:chorus_flower[age=5]
+fill ~-7 ~0 ~54 ~-6 ~0 ~54 minecraft:end_stone
 fill ~-9 ~0 ~55 ~-6 ~0 ~55 minecraft:end_stone
 fill ~-10 ~0 ~56 ~-6 ~0 ~56 minecraft:end_stone
 fill ~-4 ~0 ~49 ~-3 ~0 ~57 minecraft:end_stone_bricks
 fill ~-5 ~0 ~49 ~-5 ~0 ~57 minecraft:smooth_quartz
 setblock ~-9 ~0 ~57 minecraft:end_stone_bricks
 fill ~-12 ~0 ~57 ~-10 ~0 ~57 minecraft:end_stone
-setblock ~-40 ~0 ~57 minecraft:chorus_flower[age=5]
 fill ~-7 ~0 ~57 ~-6 ~0 ~57 minecraft:end_stone_bricks
 setblock ~-8 ~0 ~57 minecraft:end_stone
+setblock ~-40 ~0 ~57 minecraft:chorus_flower[age=5]
 fill ~-4 ~0 ~58 ~-3 ~0 ~58 minecraft:end_stone
-fill ~-13 ~0 ~58 ~-6 ~0 ~58 minecraft:end_stone
 setblock ~-5 ~0 ~58 minecraft:end_stone_bricks
+fill ~-13 ~0 ~58 ~-6 ~0 ~58 minecraft:end_stone
 fill ~-13 ~0 ~59 ~-3 ~0 ~59 minecraft:end_stone
 fill ~-30 ~0 ~56 ~-30 ~0 ~60 minecraft:purpur_slab
 fill ~-14 ~0 ~60 ~-3 ~0 ~60 minecraft:end_stone
@@ -540,8 +542,6 @@ fill ~-3 ~1 ~38 ~-3 ~1 ~40 minecraft:end_stone_bricks
 fill ~-4 ~1 ~38 ~-4 ~1 ~40 minecraft:smooth_quartz
 setblock ~-9 ~1 ~40 minecraft:end_stone_bricks
 fill ~-8 ~1 ~40 ~-5 ~1 ~40 minecraft:end_stone
-setblock ~-8 ~1 ~41 minecraft:barrel[facing=up,open=false]
-setblock ~-8 ~1 ~42 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-40 ~1 ~45 minecraft:lantern[hanging=false]
 fill ~-10 ~1 ~56 ~-10 ~1 ~60 minecraft:end_stone_bricks
 fill ~-5 ~1 ~58 ~-5 ~1 ~60 minecraft:smooth_quartz
@@ -579,10 +579,10 @@ setblock ~-9 ~1 ~72 minecraft:end_stone_bricks
 fill ~-4 ~1 ~73 ~-3 ~1 ~73 minecraft:end_stone_bricks
 fill ~-9 ~1 ~73 ~-5 ~1 ~73 minecraft:end_stone
 setblock ~-9 ~1 ~74 minecraft:end_stone
-setblock ~-15 ~1 ~74 minecraft:coal_ore
 setblock ~-8 ~1 ~74 minecraft:end_stone_bricks
 setblock ~-16 ~1 ~74 minecraft:obsidian
 setblock ~-14 ~1 ~74 minecraft:end_stone
+setblock ~-15 ~1 ~74 minecraft:coal_ore
 fill ~-9 ~1 ~75 ~-8 ~1 ~75 minecraft:end_stone
 fill ~-15 ~1 ~75 ~-14 ~1 ~75 minecraft:end_stone
 setblock ~-16 ~1 ~75 minecraft:end_stone_bricks
@@ -601,13 +601,13 @@ setblock ~-14 ~2 ~61 minecraft:end_stone
 setblock ~-15 ~2 ~61 minecraft:obsidian
 setblock ~-16 ~2 ~61 minecraft:end_stone_bricks
 fill ~-17 ~2 ~62 ~-16 ~2 ~62 minecraft:end_stone
-fill ~-6 ~2 ~62 ~-6 ~4 ~62 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-14 ~2 ~62 ~-13 ~2 ~62 minecraft:end_stone
+fill ~-6 ~2 ~62 ~-6 ~4 ~62 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-14 ~2 ~63 minecraft:obsidian
 fill ~-16 ~2 ~63 ~-15 ~2 ~63 minecraft:end_stone
 setblock ~-15 ~2 ~64 minecraft:end_stone
-setblock ~-16 ~2 ~75 minecraft:obsidian
 setblock ~-15 ~2 ~75 minecraft:coal_ore
+setblock ~-16 ~2 ~75 minecraft:obsidian
 setblock ~-42 ~3 ~62 minecraft:chorus_flower[age=5]
 setblock ~-41 ~4 ~39 minecraft:chorus_flower[age=5]
 setblock ~-6 ~5 ~62 minecraft:lantern[hanging=false]

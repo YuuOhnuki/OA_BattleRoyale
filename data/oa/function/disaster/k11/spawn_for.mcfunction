@@ -3,7 +3,7 @@ execute store result score #mob_all br.tmp if entity @e[tag=oa.dis_mob]
 execute store result score #mob_capv br.tmp run data get storage oa:disaster cfg.mob_cap
 scoreboard players add #mob_all br.tmp 12
 execute if score #mob_all br.tmp > #mob_capv br.tmp run return 0
-execute store result score #mob_all br.tmp if entity @e[tag=oa.dis_pig]
+execute store result score #mob_all br.tmp if entity @e[tag=oa.dis_pig,tag=oa.pmode.chase]
 execute store result score #mob_capv br.tmp run data get storage oa:disaster cfg.pig_cap
 scoreboard players add #mob_all br.tmp 12
 execute if score #mob_all br.tmp > #mob_capv br.tmp run return 0

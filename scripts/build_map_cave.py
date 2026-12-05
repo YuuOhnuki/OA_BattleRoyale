@@ -748,12 +748,24 @@ def column(x, z):
 scatter(column, 70, lambda x, z: AREA[x + OFF, z + OFF] in (2, 4, 5, 6, 8) and CE[x + OFF, z + OFF] - FL[x + OFF, z + OFF] < 20)
 
 # ====================================================================== チェスト（足りない分は物陰に）・鉱石
+# 1.9.307：鉱脈の起点（空洞の壁の面、床から1〜3段上で横が空気の岩）。地点の役割の判定にも使う
+def cave_seed(x, z):
+    if OPEN[x + OFF, z + OFF]: return None
+    nb_ = [(a, b) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)) if OPEN[x + a + OFF, z + b + OFF] and not WATERM[x + a + OFF, z + b + OFF]]
+    if not nb_: return None
+    a, b = nb_[0]; y = int(FL[x + a + OFF, z + b + OFF]) + 1 + ((x * 7 + z * 13) % 3)
+    if kit.locked(x, y, z) or cv.get(x + a, y, z + b) != 'minecraft:air': return None
+    bl = cv.get(x, y, z)
+    if not any(h in bl for h in ('stone', 'deepslate', 'tuff', 'calcite', 'dripstone', 'andesite')) or any(s_ in bl for s_ in ('brick', 'stairs', 'slab', 'wall', 'polished', 'ore')) or not mb._host_ok(bl): return None
+    return y
+
+CHEST_SEP = [16]   # 1.9.307：野外のチェストどうしの間隔（『チェストが多い』地点のまわりでは半分）
 def ground_chest(x, z):
     if not OPEN[x + OFF, z + OFF] or WATERM[x + OFF, z + OFF]: return False
     y = G.h(x, z)
     if kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any(): return False
     if CE[x + OFF, z + OFF] - y < 4: return False
-    if any(abs(x - c[0]) + abs(z - c[2]) < 16 for c in cv.chests + cv.riches): return False
+    if any(abs(x - c[0]) + abs(z - c[2]) < CHEST_SEP[0] for c in cv.chests + cv.riches): return False
     if cv.get(x, y + 1, z) != 'minecraft:air' or not cv.solid(x, y, z): return False
     face = ['north', 'south', 'east', 'west'][int(rng.integers(0, 4))]
     if not kit.chest(x, y + 1, z, face): return False
@@ -761,26 +773,15 @@ def ground_chest(x, z):
     bx_, bz_ = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}[face]
     if cv.get(x + bx_, y + 1, z + bz_) == 'minecraft:air': kit.put(x + bx_, y + 1, z + bz_, 'minecraft:barrel[facing=up,open=false]')
     return True
+# 1.9.307：大きな地点の役割（鉱石が多い・チェストが多い）。チェストが多い地点のまわりに先に置く
+kit.roles = mb.landmark_roles(kit, seed_fn=cave_seed)
+mb.bias_chests(kit, kit.roles, ground_chest, CHEST_SEP)
 t = 0
 while len(cv.chests) + len(cv.riches) < 165 and t < 40000:
     t += 1; ground_chest(int(rng.integers(-186, 187)), int(rng.integers(-186, 187)))
-while len(cv.riches) < 9 and cv.chests:
-    cv.riches.append(cv.chests.pop(int(rng.integers(0, len(cv.chests)))))
-# 鉱石：空洞の壁の面（床から1〜3段上で、横が空気の岩）
-placed = 0; t = 0; used = []
-while placed < 220 and t < 60000:
-    t += 1
-    x, z = int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5)), int(rng.integers(-PLAY_HALF + 6, PLAY_HALF - 5))
-    if OPEN[x + OFF, z + OFF]: continue
-    nb_ = [(a, b) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)) if OPEN[x + a + OFF, z + b + OFF] and not WATERM[x + a + OFF, z + b + OFF]]
-    if not nb_: continue
-    a, b = nb_[0]; y = int(FL[x + a + OFF, z + b + OFF]) + 1 + int(rng.integers(0, 3))
-    bl = cv.get(x, y, z)
-    if kit.locked(x, y, z) or cv.get(x + a, y, z + b) != 'minecraft:air': continue
-    if not any(h in bl for h in ('stone', 'deepslate', 'tuff', 'calcite', 'dripstone', 'andesite')) or any(s in bl for s in ('brick', 'stairs', 'slab', 'wall', 'polished')): continue
-    if any(abs(x - p) + abs(z - q) < 5 for p, q in used[-300:]): continue
-    deep = 'deepslate' in bl
-    cv.ore(x, y, z, (2 if deep else 1) if placed % 2 == 0 else (4 if deep else 3)); used.append((x, z)); placed += 1
+mb.pick_riches(kit, kit.roles, 12)   # 1.9.307：9→12。チェストが多い地点の近くから優先
+# 鉱石：空洞の壁の面（床から1〜3段上で、横が空気の岩）。1.9.307 から鉱脈（かたまり）で、鉱石が多い地点に偏らせる
+mb.ore_veins(kit, G, 220, lambda x, z: True, kit.roles, kinds=(1, 3), seed_fn=cave_seed)
 
 # ====================================================================== 開始地点
 cands = []

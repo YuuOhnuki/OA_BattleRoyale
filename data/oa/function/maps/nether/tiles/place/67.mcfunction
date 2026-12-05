@@ -102,10 +102,9 @@ fill ~78 ~5 ~38 ~78 ~7 ~38 minecraft:crimson_stem
 fill ~78 ~9 ~38 ~78 ~11 ~38 minecraft:crimson_stem
 fill ~88 ~5 ~38 ~88 ~7 ~38 minecraft:crimson_stem
 fill ~88 ~9 ~38 ~88 ~11 ~38 minecraft:crimson_stem
-fill ~97 ~5 ~38 ~98 ~5 ~38 minecraft:crimson_planks
 fill ~87 ~5 ~38 ~87 ~6 ~38 minecraft:blackstone
 fill ~87 ~10 ~38 ~87 ~11 ~38 minecraft:blackstone
-setblock ~86 ~5 ~38 minecraft:crimson_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+fill ~97 ~5 ~38 ~98 ~5 ~38 minecraft:crimson_planks
 fill ~112 ~5 ~38 ~113 ~9 ~39 minecraft:basalt[axis=y]
 setblock ~80 ~5 ~39 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
 fill ~81 ~5 ~39 ~83 ~5 ~39 minecraft:crimson_planks
@@ -129,58 +128,56 @@ fill ~88 ~9 ~39 ~88 ~9 ~45 minecraft:blackstone
 fill ~88 ~14 ~39 ~88 ~14 ~45 minecraft:blackstone
 setblock ~86 ~5 ~45 minecraft:furnace[facing=north]
 setblock ~80 ~5 ~45 minecraft:composter
-setblock ~83 ~5 ~46 minecraft:crimson_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~88 ~5 ~46 ~88 ~7 ~46 minecraft:crimson_stem
-fill ~88 ~9 ~46 ~88 ~11 ~46 minecraft:crimson_stem
 fill ~78 ~5 ~46 ~78 ~7 ~46 minecraft:crimson_stem
 fill ~78 ~9 ~46 ~78 ~11 ~46 minecraft:crimson_stem
-fill ~98 ~5 ~46 ~98 ~6 ~46 minecraft:blast_furnace[facing=south,lit=true]
-setblock ~99 ~5 ~46 minecraft:iron_block
-fill ~84 ~5 ~46 ~87 ~5 ~46 minecraft:blackstone
-setblock ~95 ~5 ~46 minecraft:iron_block
-fill ~79 ~5 ~46 ~82 ~5 ~46 minecraft:blackstone
 fill ~94 ~5 ~46 ~94 ~6 ~46 minecraft:blast_furnace[facing=south,lit=true]
-setblock ~94 ~5 ~47 minecraft:smoker[facing=south,lit=false]
+setblock ~95 ~5 ~46 minecraft:iron_block
+fill ~88 ~5 ~46 ~88 ~7 ~46 minecraft:crimson_stem
+fill ~88 ~9 ~46 ~88 ~11 ~46 minecraft:crimson_stem
+fill ~98 ~5 ~46 ~98 ~6 ~46 minecraft:blast_furnace[facing=south,lit=true]
+fill ~84 ~5 ~46 ~87 ~5 ~46 minecraft:blackstone
+setblock ~99 ~5 ~46 minecraft:iron_block
+fill ~79 ~5 ~46 ~82 ~5 ~46 minecraft:blackstone
 fill ~95 ~5 ~47 ~95 ~6 ~47 minecraft:waxed_copper_block
 setblock ~98 ~5 ~47 minecraft:smoker[facing=south,lit=false]
 fill ~99 ~5 ~47 ~99 ~6 ~47 minecraft:waxed_copper_block
+setblock ~94 ~5 ~47 minecraft:smoker[facing=south,lit=false]
 fill ~101 ~5 ~48 ~101 ~7 ~48 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~92 ~5 ~50 ~97 ~5 ~50 minecraft:iron_block
 fill ~83 ~5 ~52 ~89 ~5 ~52 minecraft:polished_blackstone_bricks
 fill ~115 ~5 ~56 ~117 ~5 ~56 minecraft:netherrack
 fill ~96 ~5 ~56 ~98 ~5 ~56 minecraft:warped_planks
 setblock ~117 ~5 ~57 minecraft:netherrack
-fill ~96 ~5 ~57 ~97 ~5 ~57 minecraft:warped_planks
-fill ~90 ~5 ~57 ~90 ~7 ~57 minecraft:warped_stem
-fill ~90 ~9 ~57 ~90 ~11 ~57 minecraft:warped_stem
-fill ~90 ~13 ~57 ~90 ~15 ~57 minecraft:warped_stem
 setblock ~115 ~5 ~57 minecraft:basalt
 fill ~78 ~5 ~57 ~78 ~7 ~57 minecraft:warped_stem
 fill ~78 ~9 ~57 ~78 ~11 ~57 minecraft:warped_stem
 fill ~78 ~13 ~57 ~78 ~15 ~57 minecraft:warped_stem
+fill ~96 ~5 ~57 ~97 ~5 ~57 minecraft:warped_planks
+fill ~90 ~5 ~57 ~90 ~7 ~57 minecraft:warped_stem
+fill ~90 ~9 ~57 ~90 ~11 ~57 minecraft:warped_stem
+fill ~90 ~13 ~57 ~90 ~15 ~57 minecraft:warped_stem
 fill ~85 ~5 ~57 ~89 ~5 ~57 minecraft:basalt[axis=y]
 fill ~79 ~5 ~57 ~83 ~5 ~57 minecraft:basalt[axis=y]
-setblock ~84 ~5 ~57 minecraft:warped_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 setblock ~116 ~5 ~57 minecraft:blackstone
 fill ~116 ~5 ~58 ~117 ~5 ~58 minecraft:netherrack
 setblock ~86 ~5 ~58 minecraft:furnace[facing=south]
 setblock ~115 ~5 ~58 minecraft:blackstone
-setblock ~79 ~5 ~59 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~89 ~5 ~59 minecraft:furnace[facing=west]
 setblock ~89 ~13 ~59 minecraft:furnace[facing=west]
+setblock ~79 ~5 ~59 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~116 ~5 ~59 minecraft:netherrack
-setblock ~96 ~5 ~60 minecraft:iron_block
 fill ~95 ~5 ~60 ~95 ~6 ~60 minecraft:blast_furnace[facing=south,lit=true]
-setblock ~79 ~5 ~60 minecraft:barrel[facing=up]
+setblock ~96 ~5 ~60 minecraft:iron_block
 setblock ~111 ~5 ~60 minecraft:basalt
+setblock ~79 ~5 ~60 minecraft:barrel[facing=up]
 setblock ~112 ~5 ~60 minecraft:netherrack
 fill ~110 ~5 ~60 ~110 ~5 ~61 minecraft:blackstone
+setblock ~95 ~5 ~61 minecraft:smoker[facing=south,lit=false]
 fill ~111 ~5 ~61 ~112 ~5 ~61 minecraft:netherrack
 fill ~96 ~5 ~61 ~96 ~6 ~61 minecraft:waxed_copper_block
-setblock ~95 ~5 ~61 minecraft:smoker[facing=south,lit=false]
 setblock ~112 ~5 ~62 minecraft:basalt
-setblock ~111 ~5 ~62 minecraft:netherrack
 fill ~115 ~5 ~62 ~117 ~5 ~62 minecraft:cracked_nether_bricks
+setblock ~111 ~5 ~62 minecraft:netherrack
 setblock ~110 ~5 ~62 minecraft:basalt
 fill ~81 ~5 ~60 ~87 ~5 ~63 minecraft:cyan_carpet
 fill ~81 ~9 ~60 ~87 ~9 ~63 minecraft:cyan_carpet
@@ -198,17 +195,16 @@ fill ~90 ~18 ~58 ~90 ~18 ~65 minecraft:basalt[axis=y]
 setblock ~82 ~5 ~65 minecraft:composter
 fill ~85 ~5 ~65 ~87 ~5 ~65 minecraft:warped_planks
 setblock ~88 ~5 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
-setblock ~80 ~5 ~66 minecraft:warped_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-setblock ~96 ~5 ~66 minecraft:spruce_planks
-fill ~90 ~5 ~66 ~90 ~7 ~66 minecraft:warped_stem
-fill ~90 ~9 ~66 ~90 ~11 ~66 minecraft:warped_stem
-fill ~90 ~13 ~66 ~90 ~15 ~66 minecraft:warped_stem
 fill ~81 ~5 ~66 ~89 ~5 ~66 minecraft:basalt[axis=y]
-setblock ~98 ~5 ~66 minecraft:spruce_planks
 fill ~79 ~5 ~66 ~79 ~6 ~66 minecraft:basalt[axis=y]
 fill ~78 ~5 ~66 ~78 ~7 ~66 minecraft:warped_stem
 fill ~78 ~9 ~66 ~78 ~11 ~66 minecraft:warped_stem
 fill ~78 ~13 ~66 ~78 ~15 ~66 minecraft:warped_stem
+fill ~90 ~5 ~66 ~90 ~7 ~66 minecraft:warped_stem
+fill ~90 ~9 ~66 ~90 ~11 ~66 minecraft:warped_stem
+fill ~90 ~13 ~66 ~90 ~15 ~66 minecraft:warped_stem
+setblock ~96 ~5 ~66 minecraft:spruce_planks
+setblock ~98 ~5 ~66 minecraft:spruce_planks
 setblock ~97 ~5 ~66 minecraft:barrel[facing=up,open=false]
 setblock ~117 ~5 ~68 minecraft:netherrack
 setblock ~116 ~5 ~68 minecraft:blackstone
@@ -225,7 +221,6 @@ fill ~116 ~5 ~74 ~116 ~9 ~74 minecraft:warped_stem
 fill ~96 ~5 ~75 ~96 ~7 ~75 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~116 ~5 ~76 ~117 ~5 ~76 minecraft:polished_blackstone_bricks
 fill ~116 ~5 ~77 ~117 ~5 ~77 minecraft:polished_blackstone
-setblock ~86 ~6 ~38 minecraft:crimson_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 setblock ~81 ~6 ~39 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
 fill ~82 ~6 ~39 ~83 ~6 ~39 minecraft:crimson_planks
 setblock ~117 ~6 ~41 minecraft:basalt
@@ -234,8 +229,8 @@ fill ~78 ~6 ~39 ~78 ~7 ~42 minecraft:blackstone
 fill ~78 ~10 ~39 ~78 ~11 ~42 minecraft:blackstone
 fill ~88 ~6 ~39 ~88 ~7 ~42 minecraft:blackstone
 fill ~88 ~10 ~39 ~88 ~11 ~42 minecraft:blackstone
-fill ~95 ~6 ~42 ~96 ~6 ~42 minecraft:crimson_planks
 setblock ~117 ~6 ~42 minecraft:blackstone
+fill ~95 ~6 ~42 ~96 ~6 ~42 minecraft:crimson_planks
 fill ~88 ~6 ~43 ~88 ~7 ~44 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~88 ~10 ~43 ~88 ~11 ~44 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~78 ~6 ~43 ~78 ~7 ~44 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -244,35 +239,27 @@ fill ~88 ~6 ~45 ~88 ~7 ~45 minecraft:blackstone
 fill ~88 ~10 ~45 ~88 ~11 ~45 minecraft:blackstone
 fill ~78 ~6 ~45 ~78 ~7 ~45 minecraft:blackstone
 fill ~78 ~10 ~45 ~78 ~11 ~45 minecraft:blackstone
-setblock ~95 ~6 ~46 minecraft:hopper[facing=down,enabled=true]
+fill ~86 ~6 ~46 ~86 ~7 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~86 ~10 ~46 ~86 ~11 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~99 ~6 ~46 minecraft:hopper[facing=down,enabled=true]
 fill ~82 ~6 ~46 ~82 ~7 ~46 minecraft:blackstone
 fill ~82 ~10 ~46 ~82 ~11 ~46 minecraft:blackstone
 fill ~84 ~6 ~46 ~85 ~7 ~46 minecraft:blackstone
-fill ~80 ~6 ~46 ~81 ~7 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~80 ~10 ~46 ~81 ~11 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~87 ~6 ~46 ~87 ~7 ~46 minecraft:blackstone
 fill ~87 ~10 ~46 ~87 ~11 ~46 minecraft:blackstone
-fill ~86 ~6 ~46 ~86 ~7 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~86 ~10 ~46 ~86 ~11 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~79 ~6 ~46 ~79 ~7 ~46 minecraft:blackstone
 fill ~79 ~10 ~46 ~79 ~11 ~46 minecraft:blackstone
-setblock ~83 ~6 ~46 minecraft:crimson_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-setblock ~99 ~6 ~46 minecraft:hopper[facing=down,enabled=true]
-setblock ~96 ~6 ~50 minecraft:waxed_cut_copper
+setblock ~95 ~6 ~46 minecraft:hopper[facing=down,enabled=true]
+fill ~80 ~6 ~46 ~81 ~7 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~80 ~10 ~46 ~81 ~11 ~46 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~93 ~6 ~50 ~95 ~6 ~50 minecraft:iron_block
-setblock ~92 ~6 ~50 minecraft:waxed_cut_copper
+setblock ~96 ~6 ~50 minecraft:waxed_cut_copper
 setblock ~97 ~6 ~50 minecraft:iron_block
+setblock ~92 ~6 ~50 minecraft:waxed_cut_copper
 fill ~83 ~6 ~52 ~89 ~6 ~52 minecraft:polished_blackstone_brick_slab
-fill ~96 ~6 ~56 ~97 ~6 ~56 minecraft:warped_planks
 setblock ~116 ~6 ~56 minecraft:blackstone
+fill ~96 ~6 ~56 ~97 ~6 ~56 minecraft:warped_planks
 setblock ~115 ~6 ~56 minecraft:basalt
-fill ~87 ~6 ~57 ~88 ~7 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~87 ~10 ~57 ~88 ~11 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~87 ~14 ~57 ~88 ~15 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~81 ~6 ~57 ~82 ~7 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~81 ~10 ~57 ~82 ~11 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~81 ~14 ~57 ~82 ~15 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~84 ~6 ~57 minecraft:warped_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~89 ~6 ~57 ~89 ~7 ~57 minecraft:basalt[axis=y]
 fill ~89 ~10 ~57 ~89 ~11 ~57 minecraft:basalt[axis=y]
 fill ~89 ~14 ~57 ~89 ~15 ~57 minecraft:basalt[axis=y]
@@ -280,6 +267,12 @@ fill ~79 ~6 ~57 ~80 ~7 ~57 minecraft:basalt[axis=y]
 fill ~79 ~10 ~57 ~80 ~11 ~57 minecraft:basalt[axis=y]
 fill ~79 ~14 ~57 ~80 ~15 ~57 minecraft:basalt[axis=y]
 fill ~115 ~6 ~57 ~116 ~6 ~57 minecraft:blackstone
+fill ~87 ~6 ~57 ~88 ~7 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~87 ~10 ~57 ~88 ~11 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~87 ~14 ~57 ~88 ~15 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~81 ~6 ~57 ~82 ~7 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~81 ~10 ~57 ~82 ~11 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~81 ~14 ~57 ~82 ~15 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~83 ~6 ~57 ~83 ~7 ~57 minecraft:basalt[axis=y]
 fill ~83 ~10 ~57 ~83 ~11 ~57 minecraft:basalt[axis=y]
 fill ~83 ~14 ~57 ~83 ~15 ~57 minecraft:basalt[axis=y]
@@ -308,15 +301,14 @@ fill ~90 ~14 ~62 ~90 ~15 ~65 minecraft:basalt[axis=y]
 fill ~78 ~6 ~62 ~78 ~7 ~65 minecraft:basalt[axis=y]
 fill ~78 ~10 ~62 ~78 ~11 ~65 minecraft:basalt[axis=y]
 fill ~78 ~14 ~62 ~78 ~15 ~65 minecraft:basalt[axis=y]
-setblock ~87 ~6 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
 fill ~85 ~6 ~65 ~86 ~6 ~65 minecraft:warped_planks
+setblock ~87 ~6 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
+fill ~96 ~6 ~66 ~97 ~6 ~66 minecraft:barrel[facing=up,open=false]
+fill ~82 ~6 ~66 ~82 ~7 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~81 ~6 ~66 minecraft:basalt[axis=y]
-setblock ~80 ~6 ~66 minecraft:warped_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~83 ~6 ~66 ~89 ~7 ~66 minecraft:basalt[axis=y]
 fill ~83 ~10 ~66 ~89 ~11 ~66 minecraft:basalt[axis=y]
 fill ~83 ~14 ~66 ~89 ~15 ~66 minecraft:basalt[axis=y]
-fill ~82 ~6 ~66 ~82 ~7 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~96 ~6 ~66 ~97 ~6 ~66 minecraft:barrel[facing=up,open=false]
 setblock ~117 ~6 ~68 minecraft:blackstone
 setblock ~117 ~6 ~69 minecraft:coal_ore
 setblock ~116 ~6 ~69 minecraft:netherrack
@@ -330,23 +322,23 @@ fill ~79 ~7 ~38 ~87 ~7 ~38 minecraft:blackstone
 fill ~79 ~9 ~38 ~87 ~9 ~38 minecraft:blackstone
 setblock ~83 ~7 ~39 minecraft:crimson_planks
 setblock ~82 ~7 ~39 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
-setblock ~84 ~7 ~42 minecraft:lantern[hanging=true]
-setblock ~84 ~11 ~42 minecraft:lantern[hanging=true]
 setblock ~80 ~7 ~42 minecraft:lantern[hanging=true]
 setblock ~80 ~11 ~42 minecraft:lantern[hanging=true]
+setblock ~84 ~7 ~42 minecraft:lantern[hanging=true]
+setblock ~84 ~11 ~42 minecraft:lantern[hanging=true]
 setblock ~83 ~7 ~46 minecraft:stripped_crimson_stem
 setblock ~84 ~7 ~57 minecraft:stripped_warped_stem
-setblock ~84 ~7 ~61 minecraft:soul_lantern[hanging=true]
-setblock ~84 ~11 ~61 minecraft:soul_lantern[hanging=true]
-setblock ~84 ~15 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~80 ~7 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~80 ~11 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~80 ~15 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~88 ~7 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~88 ~11 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~88 ~15 ~61 minecraft:soul_lantern[hanging=true]
-setblock ~86 ~7 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
+setblock ~84 ~7 ~61 minecraft:soul_lantern[hanging=true]
+setblock ~84 ~11 ~61 minecraft:soul_lantern[hanging=true]
+setblock ~84 ~15 ~61 minecraft:soul_lantern[hanging=true]
 setblock ~85 ~7 ~65 minecraft:warped_planks
+setblock ~86 ~7 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
 fill ~79 ~7 ~66 ~81 ~7 ~66 minecraft:basalt[axis=y]
 fill ~78 ~8 ~38 ~88 ~8 ~38 minecraft:stripped_crimson_stem
 fill ~78 ~12 ~38 ~88 ~12 ~38 minecraft:stripped_crimson_stem
@@ -366,15 +358,15 @@ fill ~78 ~12 ~57 ~90 ~12 ~57 minecraft:stripped_warped_stem
 fill ~78 ~16 ~57 ~90 ~16 ~57 minecraft:stripped_warped_stem
 fill ~79 ~8 ~58 ~89 ~8 ~64 minecraft:warped_planks
 setblock ~107 ~8 ~64 minecraft:lantern[hanging=false]
-fill ~78 ~8 ~58 ~78 ~8 ~65 minecraft:stripped_warped_stem
-fill ~78 ~12 ~58 ~78 ~12 ~65 minecraft:stripped_warped_stem
-fill ~78 ~16 ~58 ~78 ~16 ~65 minecraft:stripped_warped_stem
 fill ~90 ~8 ~58 ~90 ~8 ~65 minecraft:stripped_warped_stem
 fill ~90 ~12 ~58 ~90 ~12 ~65 minecraft:stripped_warped_stem
 fill ~90 ~16 ~58 ~90 ~16 ~65 minecraft:stripped_warped_stem
+fill ~78 ~8 ~58 ~78 ~8 ~65 minecraft:stripped_warped_stem
+fill ~78 ~12 ~58 ~78 ~12 ~65 minecraft:stripped_warped_stem
+fill ~78 ~16 ~58 ~78 ~16 ~65 minecraft:stripped_warped_stem
 setblock ~85 ~8 ~65 minecraft:warped_stairs[facing=west,half=bottom,shape=straight]
-setblock ~89 ~8 ~65 minecraft:warped_planks
 fill ~79 ~8 ~65 ~84 ~8 ~65 minecraft:warped_planks
+setblock ~89 ~8 ~65 minecraft:warped_planks
 fill ~78 ~8 ~66 ~90 ~8 ~66 minecraft:stripped_warped_stem
 fill ~78 ~12 ~66 ~90 ~12 ~66 minecraft:stripped_warped_stem
 fill ~78 ~16 ~66 ~90 ~16 ~66 minecraft:stripped_warped_stem
@@ -388,16 +380,16 @@ setblock ~96 ~8 ~75 minecraft:lantern[hanging=false]
 setblock ~116 ~8 ~75 minecraft:warped_wart_block
 setblock ~79 ~9 ~41 minecraft:flower_pot
 setblock ~87 ~9 ~43 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~87 ~9 ~44 minecraft:flower_pot
 setblock ~79 ~9 ~44 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~87 ~9 ~44 minecraft:flower_pot
 setblock ~83 ~9 ~45 minecraft:crafting_table
 fill ~79 ~9 ~46 ~87 ~9 ~46 minecraft:blackstone
 fill ~79 ~9 ~57 ~89 ~9 ~57 minecraft:basalt[axis=y]
 fill ~79 ~13 ~57 ~89 ~13 ~57 minecraft:basalt[axis=y]
 setblock ~89 ~9 ~60 minecraft:composter
 fill ~89 ~9 ~62 ~89 ~10 ~62 minecraft:bookshelf
-fill ~86 ~9 ~64 ~88 ~9 ~64 minecraft:warped_planks
 setblock ~85 ~9 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
+fill ~86 ~9 ~64 ~88 ~9 ~64 minecraft:warped_planks
 setblock ~81 ~9 ~65 minecraft:crafting_table
 setblock ~80 ~9 ~65 minecraft:composter
 setblock ~83 ~9 ~65 minecraft:crafting_table
@@ -406,8 +398,8 @@ fill ~79 ~13 ~66 ~89 ~13 ~66 minecraft:basalt[axis=y]
 fill ~115 ~9 ~73 ~117 ~9 ~73 minecraft:warped_wart_block
 fill ~115 ~12 ~73 ~117 ~12 ~73 minecraft:warped_wart_block
 fill ~117 ~9 ~74 ~117 ~9 ~75 minecraft:warped_wart_block
-setblock ~112 ~10 ~38 minecraft:basalt[axis=y]
 fill ~86 ~10 ~38 ~86 ~11 ~38 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~112 ~10 ~38 minecraft:basalt[axis=y]
 fill ~112 ~10 ~39 ~113 ~10 ~39 minecraft:basalt[axis=y]
 setblock ~79 ~10 ~44 minecraft:spruce_pressure_plate
 fill ~85 ~10 ~46 ~85 ~11 ~46 minecraft:blackstone
@@ -416,25 +408,25 @@ fill ~86 ~10 ~57 ~86 ~11 ~57 minecraft:basalt[axis=y]
 fill ~86 ~14 ~57 ~86 ~15 ~57 minecraft:basalt[axis=y]
 fill ~84 ~10 ~57 ~85 ~11 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~84 ~14 ~57 ~85 ~15 ~57 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~86 ~10 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
 fill ~87 ~10 ~64 ~88 ~10 ~64 minecraft:warped_planks
-fill ~81 ~10 ~66 ~82 ~11 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~81 ~14 ~66 ~82 ~15 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~86 ~10 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
 fill ~79 ~10 ~66 ~80 ~11 ~66 minecraft:basalt[axis=y]
 fill ~79 ~14 ~66 ~80 ~15 ~66 minecraft:basalt[axis=y]
+fill ~81 ~10 ~66 ~82 ~11 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~81 ~14 ~66 ~82 ~15 ~66 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~116 ~10 ~70 ~117 ~12 ~70 minecraft:warped_wart_block
 fill ~115 ~10 ~71 ~117 ~12 ~71 minecraft:warped_wart_block
 fill ~114 ~10 ~73 ~117 ~10 ~74 minecraft:warped_wart_block
 fill ~116 ~10 ~75 ~117 ~11 ~75 minecraft:warped_wart_block
 setblock ~113 ~11 ~39 minecraft:basalt[axis=y]
-setblock ~87 ~11 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
 setblock ~88 ~11 ~64 minecraft:warped_planks
+setblock ~87 ~11 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
 fill ~115 ~11 ~73 ~117 ~11 ~74 minecraft:warped_wart_block
 fill ~79 ~12 ~39 ~87 ~12 ~45 minecraft:crimson_planks
 fill ~79 ~12 ~58 ~89 ~12 ~63 minecraft:warped_planks
+fill ~79 ~12 ~64 ~84 ~12 ~64 minecraft:warped_planks
 setblock ~88 ~12 ~64 minecraft:warped_stairs[facing=east,half=bottom,shape=straight]
 setblock ~89 ~12 ~64 minecraft:warped_planks
-fill ~79 ~12 ~64 ~84 ~12 ~64 minecraft:warped_planks
 fill ~79 ~12 ~65 ~89 ~12 ~65 minecraft:warped_planks
 fill ~116 ~12 ~74 ~117 ~12 ~74 minecraft:warped_wart_block
 fill ~88 ~13 ~38 ~88 ~13 ~46 minecraft:blackstone

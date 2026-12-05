@@ -489,8 +489,8 @@ setblock ~137 ~1 ~157 minecraft:obsidian
 setblock ~136 ~1 ~157 minecraft:end_stone
 fill ~134 ~1 ~157 ~135 ~1 ~157 minecraft:obsidian
 setblock ~129 ~2 ~118 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~129 ~2 ~120 minecraft:brewing_stand
 setblock ~144 ~2 ~120 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~129 ~2 ~120 minecraft:brewing_stand
 setblock ~129 ~2 ~121 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~144 ~2 ~123 minecraft:lectern[facing=west]
 setblock ~144 ~2 ~125 minecraft:chest[facing=west,type=single,waterlogged=false]
@@ -505,33 +505,29 @@ fill ~129 ~2 ~127 ~136 ~2 ~127 minecraft:white_concrete
 fill ~128 ~2 ~127 ~128 ~4 ~127 minecraft:purpur_pillar
 fill ~128 ~6 ~127 ~128 ~8 ~127 minecraft:purpur_pillar
 fill ~128 ~10 ~127 ~128 ~12 ~127 minecraft:purpur_pillar
-setblock ~137 ~2 ~127 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~145 ~2 ~127 ~145 ~4 ~127 minecraft:purpur_pillar
 fill ~145 ~6 ~127 ~145 ~8 ~127 minecraft:purpur_pillar
 fill ~145 ~10 ~127 ~145 ~12 ~127 minecraft:purpur_pillar
 fill ~138 ~2 ~127 ~144 ~2 ~127 minecraft:white_concrete
-setblock ~157 ~2 ~131 minecraft:spruce_planks
 setblock ~156 ~2 ~131 minecraft:barrel[facing=up,open=false]
 setblock ~155 ~2 ~131 minecraft:spruce_planks
 fill ~137 ~2 ~131 ~137 ~4 ~131 minecraft:amethyst_block
-setblock ~156 ~2 ~132 minecraft:spruce_planks
+setblock ~157 ~2 ~131 minecraft:spruce_planks
 setblock ~155 ~2 ~132 minecraft:barrel[facing=up,open=false]
+setblock ~156 ~2 ~132 minecraft:spruce_planks
 fill ~142 ~2 ~133 ~142 ~2 ~135 minecraft:purpur_block
 fill ~134 ~2 ~136 ~137 ~2 ~136 minecraft:end_stone_bricks
 setblock ~155 ~2 ~139 minecraft:chorus_flower[age=5]
 fill ~134 ~2 ~139 ~136 ~2 ~139 minecraft:purpur_block
-setblock ~139 ~2 ~139 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~138 ~2 ~139 minecraft:barrel[facing=up,open=false]
 setblock ~156 ~2 ~140 minecraft:chorus_flower[age=5]
 fill ~136 ~2 ~142 ~137 ~3 ~143 minecraft:obsidian
 fill ~142 ~2 ~140 ~142 ~2 ~144 minecraft:end_stone_bricks
 fill ~149 ~2 ~143 ~149 ~2 ~146 minecraft:end_stone_bricks
 fill ~154 ~2 ~142 ~154 ~2 ~147 minecraft:end_stone_bricks
-fill ~155 ~2 ~151 ~155 ~4 ~151 minecraft:warped_stem
-fill ~152 ~2 ~151 ~154 ~2 ~151 minecraft:white_terracotta
 fill ~147 ~2 ~151 ~147 ~4 ~151 minecraft:warped_stem
-setblock ~151 ~2 ~151 minecraft:warped_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+fill ~155 ~2 ~151 ~155 ~4 ~151 minecraft:warped_stem
 fill ~148 ~2 ~151 ~150 ~2 ~151 minecraft:white_terracotta
+fill ~152 ~2 ~151 ~154 ~2 ~151 minecraft:white_terracotta
 setblock ~153 ~2 ~152 minecraft:composter
 setblock ~154 ~2 ~154 minecraft:crafting_table
 fill ~150 ~2 ~154 ~152 ~2 ~155 minecraft:cyan_carpet
@@ -579,29 +575,28 @@ fill ~141 ~11 ~127 ~141 ~12 ~127 minecraft:white_concrete
 fill ~132 ~3 ~127 ~132 ~4 ~127 minecraft:white_concrete
 fill ~132 ~7 ~127 ~132 ~8 ~127 minecraft:white_concrete
 fill ~132 ~11 ~127 ~132 ~12 ~127 minecraft:white_concrete
+fill ~142 ~3 ~127 ~143 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~142 ~7 ~127 ~143 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~142 ~11 ~127 ~143 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~138 ~3 ~127 ~138 ~4 ~127 minecraft:white_concrete
 fill ~138 ~7 ~127 ~138 ~8 ~127 minecraft:white_concrete
 fill ~138 ~11 ~127 ~138 ~12 ~127 minecraft:white_concrete
 fill ~144 ~3 ~127 ~144 ~4 ~127 minecraft:white_concrete
 fill ~144 ~7 ~127 ~144 ~8 ~127 minecraft:white_concrete
 fill ~144 ~11 ~127 ~144 ~12 ~127 minecraft:white_concrete
+fill ~133 ~3 ~127 ~134 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~133 ~7 ~127 ~134 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~133 ~11 ~127 ~134 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~135 ~3 ~127 ~136 ~4 ~127 minecraft:white_concrete
+fill ~129 ~3 ~127 ~129 ~4 ~127 minecraft:white_concrete
+fill ~129 ~7 ~127 ~129 ~8 ~127 minecraft:white_concrete
+fill ~129 ~11 ~127 ~129 ~12 ~127 minecraft:white_concrete
 fill ~139 ~3 ~127 ~140 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~139 ~7 ~127 ~140 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~139 ~11 ~127 ~140 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~130 ~3 ~127 ~131 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~130 ~7 ~127 ~131 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~130 ~11 ~127 ~131 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~135 ~3 ~127 ~136 ~4 ~127 minecraft:white_concrete
-setblock ~137 ~3 ~127 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~129 ~3 ~127 ~129 ~4 ~127 minecraft:white_concrete
-fill ~129 ~7 ~127 ~129 ~8 ~127 minecraft:white_concrete
-fill ~129 ~11 ~127 ~129 ~12 ~127 minecraft:white_concrete
-fill ~142 ~3 ~127 ~143 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~142 ~7 ~127 ~143 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~142 ~11 ~127 ~143 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~133 ~3 ~127 ~134 ~4 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~133 ~7 ~127 ~134 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~133 ~11 ~127 ~134 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~155 ~3 ~131 ~156 ~3 ~131 minecraft:barrel[facing=up,open=false]
 fill ~142 ~3 ~133 ~142 ~3 ~135 minecraft:purpur_slab
 fill ~134 ~3 ~136 ~137 ~3 ~136 minecraft:end_stone_brick_slab
@@ -609,13 +604,12 @@ fill ~134 ~3 ~139 ~136 ~3 ~139 minecraft:purpur_slab
 fill ~142 ~3 ~140 ~142 ~3 ~144 minecraft:end_stone_brick_slab
 fill ~149 ~3 ~143 ~149 ~3 ~146 minecraft:end_stone_brick_slab
 fill ~154 ~3 ~142 ~154 ~3 ~147 minecraft:end_stone_brick_slab
-fill ~149 ~3 ~151 ~149 ~4 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~152 ~3 ~151 ~152 ~4 ~151 minecraft:white_terracotta
-setblock ~151 ~3 ~151 minecraft:warped_door[facing=north,half=upper,hinge=left,open=false,powered=false]
-fill ~153 ~3 ~151 ~153 ~4 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~154 ~3 ~151 ~154 ~4 ~151 minecraft:white_terracotta
 fill ~148 ~3 ~151 ~148 ~4 ~151 minecraft:white_terracotta
 fill ~150 ~3 ~151 ~150 ~4 ~151 minecraft:white_terracotta
+fill ~149 ~3 ~151 ~149 ~4 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~153 ~3 ~151 ~153 ~4 ~151 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~155 ~3 ~152 ~155 ~4 ~152 minecraft:white_terracotta
 fill ~147 ~3 ~152 ~147 ~4 ~152 minecraft:white_terracotta
 fill ~147 ~3 ~153 ~147 ~4 ~153 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -626,6 +620,9 @@ fill ~147 ~3 ~155 ~147 ~4 ~156 minecraft:cyan_stained_glass_pane[east=false,west
 fill ~155 ~3 ~155 ~155 ~4 ~156 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~155 ~3 ~157 ~155 ~4 ~157 minecraft:white_terracotta
 fill ~147 ~3 ~157 ~147 ~4 ~157 minecraft:white_terracotta
+setblock ~130 ~4 ~121 minecraft:end_rod
+setblock ~130 ~8 ~121 minecraft:end_rod
+setblock ~130 ~12 ~121 minecraft:end_rod
 setblock ~134 ~4 ~121 minecraft:end_rod
 setblock ~134 ~8 ~121 minecraft:end_rod
 setblock ~134 ~12 ~121 minecraft:end_rod
@@ -635,33 +632,30 @@ setblock ~138 ~12 ~121 minecraft:end_rod
 setblock ~142 ~4 ~121 minecraft:end_rod
 setblock ~142 ~8 ~121 minecraft:end_rod
 setblock ~142 ~12 ~121 minecraft:end_rod
-setblock ~130 ~4 ~121 minecraft:end_rod
-setblock ~130 ~8 ~121 minecraft:end_rod
-setblock ~130 ~12 ~121 minecraft:end_rod
 setblock ~153 ~4 ~125 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~137 ~4 ~127 minecraft:purpur_block
 fill ~136 ~4 ~142 ~136 ~4 ~143 minecraft:obsidian
 setblock ~151 ~4 ~151 minecraft:cyan_terracotta
-setblock ~149 ~4 ~154 minecraft:sea_lantern
 setblock ~153 ~4 ~154 minecraft:sea_lantern
+setblock ~149 ~4 ~154 minecraft:sea_lantern
 setblock ~137 ~5 ~131 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~129 ~6 ~118 ~129 ~7 ~118 minecraft:bookshelf
 setblock ~129 ~6 ~119 minecraft:brewing_stand
 setblock ~144 ~6 ~123 minecraft:enchanting_table
 setblock ~129 ~6 ~125 minecraft:lectern[facing=east]
-setblock ~137 ~6 ~126 minecraft:lectern[facing=north]
 setblock ~134 ~6 ~126 minecraft:barrel[facing=up]
 setblock ~135 ~6 ~126 minecraft:spruce_fence[east=false,west=true,south=true,north=false,waterlogged=false]
+setblock ~137 ~6 ~126 minecraft:lectern[facing=north]
 fill ~129 ~6 ~127 ~144 ~6 ~127 minecraft:white_concrete
 fill ~129 ~10 ~127 ~144 ~10 ~127 minecraft:white_concrete
 fill ~147 ~6 ~151 ~155 ~6 ~151 minecraft:cyan_terracotta
 fill ~147 ~6 ~152 ~147 ~6 ~157 minecraft:cyan_terracotta
 fill ~155 ~6 ~152 ~155 ~6 ~157 minecraft:cyan_terracotta
 setblock ~135 ~7 ~126 minecraft:spruce_pressure_plate
-fill ~135 ~7 ~127 ~135 ~8 ~127 minecraft:white_concrete
-fill ~135 ~11 ~127 ~135 ~12 ~127 minecraft:white_concrete
 fill ~136 ~7 ~127 ~137 ~8 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~136 ~11 ~127 ~137 ~12 ~127 minecraft:magenta_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~135 ~7 ~127 ~135 ~8 ~127 minecraft:white_concrete
+fill ~135 ~11 ~127 ~135 ~12 ~127 minecraft:white_concrete
 fill ~144 ~10 ~118 ~144 ~10 ~119 minecraft:enchanting_table
 setblock ~129 ~10 ~120 minecraft:enchanting_table
 setblock ~129 ~10 ~123 minecraft:enchanting_table

@@ -71,44 +71,42 @@ fill ~78 ~4 ~198 ~101 ~4 ~199 minecraft:netherrack
 fill ~78 ~4 ~200 ~100 ~4 ~202 minecraft:netherrack
 fill ~78 ~5 ~158 ~89 ~5 ~160 minecraft:netherrack
 fill ~117 ~5 ~159 ~117 ~6 ~160 minecraft:iron_block
+setblock ~113 ~5 ~160 minecraft:spruce_planks
 setblock ~111 ~5 ~160 minecraft:spruce_planks
 setblock ~112 ~5 ~160 minecraft:barrel[facing=up,open=false]
-setblock ~113 ~5 ~160 minecraft:spruce_planks
 fill ~78 ~5 ~161 ~88 ~5 ~161 minecraft:netherrack
 fill ~93 ~5 ~161 ~94 ~6 ~162 minecraft:basalt[axis=y]
-setblock ~95 ~5 ~166 minecraft:crimson_door[facing=north,half=lower,hinge=left,open=false,powered=false]
-fill ~96 ~5 ~166 ~96 ~6 ~166 minecraft:nether_bricks
 fill ~89 ~5 ~166 ~89 ~8 ~166 minecraft:red_nether_bricks
 fill ~97 ~5 ~166 ~97 ~8 ~166 minecraft:red_nether_bricks
 fill ~90 ~5 ~166 ~94 ~5 ~166 minecraft:nether_bricks
+fill ~96 ~5 ~166 ~96 ~6 ~166 minecraft:nether_bricks
 setblock ~103 ~5 ~167 minecraft:blackstone
 fill ~104 ~5 ~167 ~104 ~5 ~168 minecraft:netherrack
 fill ~105 ~5 ~167 ~105 ~5 ~168 minecraft:gilded_blackstone
-setblock ~90 ~5 ~168 minecraft:smithing_table
 setblock ~103 ~5 ~168 minecraft:basalt
+setblock ~90 ~5 ~168 minecraft:smithing_table
 setblock ~103 ~5 ~169 minecraft:blackstone
-setblock ~96 ~5 ~169 minecraft:blast_furnace[facing=west]
 setblock ~105 ~5 ~169 minecraft:netherrack
+setblock ~96 ~5 ~169 minecraft:blast_furnace[facing=west]
 setblock ~104 ~5 ~169 minecraft:gilded_blackstone
 fill ~110 ~5 ~168 ~110 ~5 ~170 minecraft:cracked_nether_bricks
-setblock ~96 ~5 ~170 minecraft:anvil[facing=west]
 setblock ~90 ~5 ~170 minecraft:hopper
-fill ~97 ~5 ~167 ~97 ~5 ~171 minecraft:nether_bricks
-fill ~97 ~11 ~167 ~97 ~11 ~171 minecraft:nether_bricks
+setblock ~96 ~5 ~170 minecraft:anvil[facing=west]
 fill ~89 ~5 ~167 ~89 ~5 ~171 minecraft:nether_bricks
 fill ~89 ~11 ~167 ~89 ~11 ~171 minecraft:nether_bricks
-setblock ~117 ~5 ~171 minecraft:barrel[facing=up,open=false]
+fill ~97 ~5 ~167 ~97 ~5 ~171 minecraft:nether_bricks
+fill ~97 ~11 ~167 ~97 ~11 ~171 minecraft:nether_bricks
 setblock ~116 ~5 ~171 minecraft:spruce_planks
-fill ~90 ~5 ~172 ~92 ~5 ~172 minecraft:nether_bricks
-setblock ~103 ~5 ~172 minecraft:spruce_planks
-setblock ~116 ~5 ~172 minecraft:barrel[facing=up,open=false]
-setblock ~93 ~5 ~172 minecraft:crimson_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~94 ~5 ~172 ~96 ~5 ~172 minecraft:nether_bricks
+setblock ~117 ~5 ~171 minecraft:barrel[facing=up,open=false]
 fill ~89 ~5 ~172 ~89 ~8 ~172 minecraft:red_nether_bricks
-setblock ~101 ~5 ~172 minecraft:spruce_planks
+fill ~90 ~5 ~172 ~92 ~5 ~172 minecraft:nether_bricks
 fill ~97 ~5 ~172 ~97 ~8 ~172 minecraft:red_nether_bricks
+setblock ~101 ~5 ~172 minecraft:spruce_planks
 setblock ~117 ~5 ~172 minecraft:spruce_planks
 setblock ~102 ~5 ~172 minecraft:barrel[facing=up,open=false]
+setblock ~103 ~5 ~172 minecraft:spruce_planks
+fill ~94 ~5 ~172 ~96 ~5 ~172 minecraft:nether_bricks
+setblock ~116 ~5 ~172 minecraft:barrel[facing=up,open=false]
 fill ~78 ~5 ~162 ~84 ~5 ~176 minecraft:netherrack
 fill ~86 ~5 ~174 ~86 ~5 ~176 minecraft:netherrack
 fill ~98 ~5 ~175 ~98 ~5 ~176 minecraft:netherrack
@@ -152,10 +150,9 @@ setblock ~83 ~6 ~164 minecraft:blackstone
 fill ~84 ~6 ~164 ~85 ~6 ~164 minecraft:netherrack
 setblock ~85 ~6 ~165 minecraft:netherrack
 fill ~83 ~6 ~165 ~84 ~6 ~165 minecraft:blackstone
+fill ~91 ~6 ~166 ~92 ~8 ~166 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~90 ~6 ~166 ~90 ~8 ~166 minecraft:nether_bricks
 fill ~93 ~6 ~166 ~94 ~6 ~166 minecraft:nether_bricks
-fill ~91 ~6 ~166 ~92 ~8 ~166 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~95 ~6 ~166 minecraft:crimson_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~97 ~6 ~167 ~97 ~8 ~167 minecraft:nether_bricks
 fill ~89 ~6 ~167 ~89 ~8 ~167 minecraft:nether_bricks
 setblock ~104 ~6 ~168 minecraft:blackstone
@@ -166,45 +163,43 @@ fill ~110 ~6 ~168 ~110 ~6 ~170 minecraft:nether_brick_slab
 fill ~81 ~6 ~170 ~82 ~6 ~170 minecraft:basalt
 fill ~79 ~6 ~170 ~80 ~6 ~170 minecraft:blackstone
 fill ~78 ~6 ~158 ~78 ~6 ~171 minecraft:netherrack
-fill ~97 ~6 ~170 ~97 ~8 ~171 minecraft:nether_bricks
 fill ~89 ~6 ~170 ~89 ~8 ~171 minecraft:nether_bricks
+fill ~97 ~6 ~170 ~97 ~8 ~171 minecraft:nether_bricks
 fill ~116 ~6 ~171 ~117 ~6 ~171 minecraft:barrel[facing=up,open=false]
 fill ~81 ~6 ~171 ~82 ~6 ~171 minecraft:blackstone
 setblock ~80 ~6 ~171 minecraft:basalt
+fill ~91 ~6 ~172 ~91 ~8 ~172 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~95 ~6 ~172 ~95 ~8 ~172 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~90 ~6 ~172 ~90 ~8 ~172 minecraft:nether_bricks
 fill ~94 ~6 ~172 ~94 ~7 ~172 minecraft:nether_bricks
 fill ~92 ~6 ~172 ~92 ~7 ~172 minecraft:nether_bricks
 fill ~101 ~6 ~172 ~102 ~6 ~172 minecraft:barrel[facing=up,open=false]
-fill ~91 ~6 ~172 ~91 ~8 ~172 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~96 ~6 ~172 ~96 ~8 ~172 minecraft:nether_bricks
-fill ~95 ~6 ~172 ~95 ~8 ~172 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~93 ~6 ~172 minecraft:crimson_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~78 ~6 ~172 ~81 ~6 ~173 minecraft:netherrack
 fill ~89 ~6 ~177 ~89 ~9 ~177 minecraft:crimson_stem
-fill ~95 ~6 ~177 ~95 ~9 ~177 minecraft:crimson_stem
 fill ~99 ~6 ~177 ~101 ~6 ~177 minecraft:blackstone
 fill ~90 ~6 ~177 ~94 ~6 ~177 minecraft:blackstone
+fill ~95 ~6 ~177 ~95 ~9 ~177 minecraft:crimson_stem
 setblock ~100 ~6 ~178 minecraft:magma_block
 setblock ~99 ~6 ~178 minecraft:blackstone
 setblock ~93 ~6 ~178 minecraft:anvil[facing=south]
 setblock ~101 ~6 ~178 minecraft:blackstone
 fill ~106 ~6 ~178 ~106 ~6 ~179 minecraft:basalt[axis=y]
-setblock ~94 ~6 ~179 minecraft:anvil[facing=west]
 fill ~99 ~6 ~179 ~101 ~6 ~179 minecraft:blackstone
+setblock ~94 ~6 ~179 minecraft:anvil[facing=west]
 fill ~89 ~6 ~178 ~89 ~6 ~180 minecraft:blackstone
-setblock ~89 ~6 ~181 minecraft:crimson_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~95 ~6 ~178 ~95 ~6 ~183 minecraft:blackstone
 fill ~89 ~6 ~182 ~89 ~8 ~183 minecraft:blackstone
 setblock ~92 ~6 ~183 minecraft:grindstone[face=floor,facing=north]
 fill ~89 ~6 ~184 ~89 ~9 ~184 minecraft:crimson_stem
-fill ~95 ~6 ~184 ~95 ~9 ~184 minecraft:crimson_stem
 fill ~90 ~6 ~184 ~94 ~6 ~184 minecraft:blackstone
+fill ~95 ~6 ~184 ~95 ~9 ~184 minecraft:crimson_stem
 fill ~80 ~6 ~174 ~81 ~6 ~187 minecraft:netherrack
 fill ~78 ~6 ~174 ~79 ~6 ~187 minecraft:blackstone
 setblock ~102 ~6 ~187 minecraft:bone_block[axis=y]
 fill ~85 ~6 ~188 ~85 ~7 ~188 minecraft:blackstone
-setblock ~87 ~6 ~188 minecraft:coal_ore
 setblock ~86 ~6 ~188 minecraft:gilded_blackstone
+setblock ~87 ~6 ~188 minecraft:coal_ore
 fill ~78 ~6 ~188 ~81 ~6 ~189 minecraft:netherrack
 fill ~84 ~6 ~189 ~88 ~6 ~189 minecraft:basalt
 fill ~91 ~6 ~189 ~92 ~6 ~189 minecraft:blackstone
@@ -249,7 +244,6 @@ fill ~95 ~7 ~178 ~95 ~9 ~178 minecraft:blackstone
 fill ~89 ~7 ~179 ~89 ~9 ~179 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~95 ~7 ~179 ~95 ~9 ~180 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~89 ~7 ~180 ~89 ~8 ~180 minecraft:blackstone
-setblock ~89 ~7 ~181 minecraft:crimson_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~95 ~7 ~181 ~95 ~9 ~181 minecraft:blackstone
 fill ~95 ~7 ~182 ~95 ~9 ~182 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~95 ~7 ~183 ~95 ~9 ~183 minecraft:blackstone
@@ -268,15 +262,15 @@ setblock ~91 ~7 ~190 minecraft:blackstone
 setblock ~87 ~7 ~191 minecraft:gilded_blackstone
 setblock ~86 ~7 ~191 minecraft:blackstone
 fill ~85 ~7 ~191 ~85 ~7 ~192 minecraft:basalt
-setblock ~91 ~8 ~169 minecraft:lantern[hanging=true]
 setblock ~95 ~8 ~169 minecraft:lantern[hanging=true]
+setblock ~91 ~8 ~169 minecraft:lantern[hanging=true]
 fill ~92 ~8 ~172 ~94 ~8 ~172 minecraft:nether_bricks
 setblock ~89 ~8 ~181 minecraft:stripped_crimson_stem
 fill ~108 ~8 ~189 ~109 ~8 ~189 minecraft:basalt[axis=y]
 fill ~89 ~9 ~166 ~97 ~9 ~166 minecraft:red_nether_bricks
+fill ~89 ~9 ~167 ~89 ~9 ~171 minecraft:red_nether_bricks
 fill ~97 ~9 ~167 ~97 ~9 ~171 minecraft:red_nether_bricks
 fill ~90 ~9 ~167 ~96 ~9 ~171 minecraft:nether_bricks
-fill ~89 ~9 ~167 ~89 ~9 ~171 minecraft:red_nether_bricks
 fill ~89 ~9 ~172 ~97 ~9 ~172 minecraft:red_nether_bricks
 setblock ~92 ~9 ~179 minecraft:lantern[hanging=true]
 fill ~89 ~9 ~180 ~89 ~9 ~183 minecraft:blackstone
@@ -293,11 +287,11 @@ fill ~89 ~10 ~178 ~89 ~10 ~183 minecraft:stripped_crimson_stem
 fill ~89 ~10 ~184 ~95 ~10 ~184 minecraft:stripped_crimson_stem
 fill ~88 ~11 ~166 ~98 ~11 ~166 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~88 ~11 ~172 ~98 ~11 ~172 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
-setblock ~96 ~11 ~176 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~88 ~11 ~176 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~89 ~11 ~176 ~95 ~11 ~176 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
-fill ~96 ~11 ~177 ~96 ~11 ~184 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
+setblock ~96 ~11 ~176 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~88 ~11 ~177 ~88 ~11 ~184 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
+fill ~96 ~11 ~177 ~96 ~11 ~184 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
 setblock ~96 ~11 ~185 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
 setblock ~88 ~11 ~185 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~89 ~11 ~185 ~95 ~11 ~185 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
@@ -305,35 +299,35 @@ fill ~88 ~12 ~167 ~98 ~12 ~167 minecraft:blackstone_stairs[facing=south,half=bot
 fill ~97 ~12 ~168 ~97 ~12 ~170 minecraft:nether_bricks
 fill ~89 ~12 ~168 ~89 ~12 ~170 minecraft:nether_bricks
 fill ~88 ~12 ~171 ~98 ~12 ~171 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
-fill ~90 ~12 ~177 ~94 ~12 ~177 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 setblock ~89 ~12 ~177 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
 setblock ~95 ~12 ~177 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
+fill ~90 ~12 ~177 ~94 ~12 ~177 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 fill ~89 ~12 ~178 ~89 ~12 ~183 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
 fill ~95 ~12 ~178 ~95 ~12 ~183 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
-fill ~90 ~12 ~184 ~94 ~12 ~184 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~89 ~12 ~184 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
 setblock ~95 ~12 ~184 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
+fill ~90 ~12 ~184 ~94 ~12 ~184 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 fill ~88 ~13 ~168 ~98 ~13 ~168 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight]
 setblock ~97 ~13 ~169 minecraft:nether_bricks
 setblock ~89 ~13 ~169 minecraft:nether_bricks
 fill ~88 ~13 ~170 ~98 ~13 ~170 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight]
-setblock ~94 ~13 ~178 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~91 ~13 ~178 ~93 ~13 ~178 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
+setblock ~94 ~13 ~178 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 setblock ~90 ~13 ~178 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~94 ~13 ~179 ~94 ~13 ~182 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
 fill ~91 ~13 ~179 ~93 ~13 ~182 minecraft:crimson_planks
 fill ~90 ~13 ~179 ~90 ~13 ~182 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
-setblock ~90 ~13 ~183 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~91 ~13 ~183 ~93 ~13 ~183 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~94 ~13 ~183 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
+setblock ~90 ~13 ~183 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~88 ~14 ~169 ~98 ~14 ~169 minecraft:blackstone_slab
 setblock ~93 ~14 ~179 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
-setblock ~91 ~14 ~179 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
 setblock ~92 ~14 ~179 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
-fill ~93 ~14 ~180 ~93 ~14 ~181 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
-fill ~91 ~14 ~180 ~91 ~14 ~181 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
+setblock ~91 ~14 ~179 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
 fill ~92 ~14 ~180 ~92 ~14 ~181 minecraft:crimson_planks
-setblock ~92 ~14 ~182 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
+fill ~91 ~14 ~180 ~91 ~14 ~181 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
+fill ~93 ~14 ~180 ~93 ~14 ~181 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
 setblock ~93 ~14 ~182 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
+setblock ~92 ~14 ~182 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~91 ~14 ~182 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
 fill ~92 ~15 ~180 ~92 ~15 ~181 minecraft:crimson_slab

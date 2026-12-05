@@ -271,9 +271,9 @@ fill ~-124 ~-31 ~168 ~-123 ~-31 ~168 minecraft:cobbled_deepslate
 fill ~-144 ~-31 ~168 ~-141 ~-31 ~168 minecraft:deepslate
 fill ~-132 ~-31 ~168 ~-131 ~-31 ~168 minecraft:sculk
 fill ~-149 ~-31 ~168 ~-146 ~-31 ~168 minecraft:deepslate
+fill ~-138 ~-31 ~168 ~-136 ~-31 ~168 minecraft:cracked_deepslate_bricks
 setblock ~-151 ~-31 ~168 minecraft:deepslate
 fill ~-158 ~-31 ~168 ~-153 ~-31 ~168 minecraft:deepslate
-fill ~-138 ~-31 ~168 ~-136 ~-31 ~168 minecraft:cracked_deepslate_bricks
 setblock ~-150 ~-31 ~168 minecraft:sculk
 fill ~-127 ~-31 ~167 ~-127 ~-31 ~169 minecraft:sculk
 fill ~-128 ~-31 ~168 ~-128 ~-31 ~169 minecraft:cobbled_deepslate
@@ -439,25 +439,22 @@ fill ~-125 ~-31 ~179 ~-124 ~-31 ~179 minecraft:sculk
 fill ~-140 ~-31 ~179 ~-139 ~-31 ~179 minecraft:sculk
 fill ~-162 ~-31 ~180 ~-124 ~-31 ~180 minecraft:deepslate
 setblock ~-123 ~-31 ~180 minecraft:sculk
-fill ~-162 ~-31 ~181 ~-125 ~-31 ~181 minecraft:deepslate
-fill ~-162 ~-29 ~181 ~-125 ~-27 ~181 minecraft:deepslate
+fill ~-162 ~-31 ~181 ~-125 ~-27 ~181 minecraft:deepslate
 setblock ~-124 ~-31 ~181 minecraft:cobbled_deepslate
 setblock ~-123 ~-31 ~181 minecraft:deepslate
 setblock ~-123 ~-21 ~181 minecraft:deepslate
 setblock ~-123 ~-31 ~182 minecraft:cobbled_deepslate
-fill ~-162 ~-31 ~182 ~-124 ~-31 ~182 minecraft:deepslate
-fill ~-162 ~-29 ~182 ~-124 ~-27 ~182 minecraft:deepslate
+fill ~-162 ~-31 ~182 ~-124 ~-27 ~182 minecraft:deepslate
 fill ~-162 ~-31 ~183 ~-123 ~-27 ~202 minecraft:deepslate
-setblock ~-131 ~-30 ~158 minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~-134 ~-30 ~158 ~-132 ~-30 ~158 minecraft:deepslate_bricks
 fill ~-130 ~-30 ~158 ~-128 ~-30 ~158 minecraft:deepslate_bricks
 fill ~-127 ~-30 ~158 ~-127 ~-27 ~158 minecraft:polished_deepslate
 fill ~-127 ~-25 ~158 ~-127 ~-22 ~158 minecraft:polished_deepslate
 fill ~-135 ~-30 ~158 ~-135 ~-27 ~158 minecraft:polished_deepslate
 fill ~-135 ~-25 ~158 ~-135 ~-22 ~158 minecraft:polished_deepslate
-fill ~-134 ~-30 ~158 ~-132 ~-30 ~158 minecraft:deepslate_bricks
 fill ~-159 ~-30 ~162 ~-158 ~-30 ~162 minecraft:cobbled_deepslate
-setblock ~-138 ~-30 ~162 minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false]
 setblock ~-128 ~-30 ~162 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false]
+setblock ~-138 ~-30 ~162 minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false]
 fill ~-157 ~-30 ~162 ~-157 ~-30 ~163 minecraft:coal_ore
 setblock ~-158 ~-30 ~163 minecraft:deepslate
 setblock ~-158 ~-15 ~163 minecraft:deepslate
@@ -468,49 +465,44 @@ setblock ~-157 ~-30 ~164 minecraft:cobbled_deepslate
 setblock ~-159 ~-30 ~164 minecraft:deepslate
 setblock ~-159 ~-16 ~164 minecraft:deepslate
 setblock ~-158 ~-30 ~164 minecraft:tuff
-setblock ~-135 ~-30 ~168 minecraft:cracked_deepslate_bricks
 fill ~-138 ~-30 ~168 ~-136 ~-30 ~168 minecraft:deepslate_brick_slab
+setblock ~-135 ~-30 ~168 minecraft:cracked_deepslate_bricks
 fill ~-129 ~-30 ~169 ~-127 ~-30 ~169 minecraft:tuff
 setblock ~-127 ~-30 ~170 minecraft:cobbled_deepslate
 setblock ~-126 ~-30 ~170 minecraft:tuff
 setblock ~-130 ~-30 ~170 minecraft:deepslate
 setblock ~-129 ~-30 ~170 minecraft:cobbled_deepslate
 setblock ~-128 ~-30 ~170 minecraft:tuff
-fill ~-146 ~-30 ~171 ~-143 ~-30 ~171 minecraft:cracked_deepslate_bricks
 fill ~-130 ~-30 ~171 ~-128 ~-30 ~171 minecraft:cobbled_deepslate
 setblock ~-126 ~-30 ~171 minecraft:cobbled_deepslate
 setblock ~-127 ~-30 ~171 minecraft:deepslate
+fill ~-146 ~-30 ~171 ~-143 ~-30 ~171 minecraft:cracked_deepslate_bricks
 setblock ~-128 ~-30 ~172 minecraft:cobbled_deepslate
 fill ~-127 ~-30 ~172 ~-126 ~-30 ~172 minecraft:tuff
 setblock ~-130 ~-30 ~172 minecraft:tuff
 fill ~-129 ~-30 ~172 ~-129 ~-30 ~173 minecraft:deepslate
 fill ~-128 ~-30 ~173 ~-127 ~-30 ~173 minecraft:cobbled_deepslate
-fill ~-162 ~-30 ~174 ~-144 ~-30 ~174 minecraft:deepslate
-setblock ~-143 ~-30 ~174 minecraft:deepslate_coal_ore
 fill ~-138 ~-30 ~174 ~-136 ~-23 ~176 minecraft:deepslate
 fill ~-124 ~-30 ~177 ~-123 ~-17 ~177 minecraft:deepslate
 fill ~-125 ~-30 ~178 ~-123 ~-20 ~178 minecraft:deepslate
 fill ~-125 ~-18 ~178 ~-123 ~-17 ~178 minecraft:deepslate
 fill ~-136 ~-30 ~178 ~-130 ~-26 ~178 minecraft:deepslate
 fill ~-136 ~-23 ~178 ~-130 ~-1 ~178 minecraft:deepslate
-fill ~-162 ~-30 ~175 ~-143 ~-30 ~179 minecraft:deepslate
+fill ~-162 ~-30 ~174 ~-143 ~-27 ~179 minecraft:deepslate
 fill ~-124 ~-30 ~179 ~-124 ~-21 ~179 minecraft:deepslate
 setblock ~-124 ~-18 ~179 minecraft:deepslate
 fill ~-162 ~-30 ~180 ~-142 ~-27 ~180 minecraft:deepslate
 fill ~-139 ~-30 ~180 ~-127 ~-27 ~180 minecraft:deepslate
 fill ~-139 ~-25 ~180 ~-127 ~-25 ~180 minecraft:deepslate
 fill ~-139 ~-23 ~180 ~-127 ~-1 ~180 minecraft:deepslate
-fill ~-162 ~-30 ~181 ~-125 ~-30 ~182 minecraft:deepslate
-setblock ~-124 ~-30 ~182 minecraft:deepslate_redstone_ore
-fill ~-133 ~-29 ~158 ~-133 ~-27 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-131 ~-29 ~158 minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~-128 ~-29 ~158 ~-128 ~-27 ~158 minecraft:deepslate_bricks
-fill ~-128 ~-24 ~158 ~-128 ~-22 ~158 minecraft:deepslate_bricks
-fill ~-129 ~-29 ~158 ~-129 ~-27 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-132 ~-29 ~158 ~-132 ~-28 ~158 minecraft:deepslate_bricks
 fill ~-130 ~-29 ~158 ~-130 ~-28 ~158 minecraft:deepslate_bricks
 fill ~-134 ~-29 ~158 ~-134 ~-27 ~158 minecraft:deepslate_bricks
 fill ~-134 ~-24 ~158 ~-134 ~-22 ~158 minecraft:deepslate_bricks
+fill ~-128 ~-29 ~158 ~-128 ~-27 ~158 minecraft:deepslate_bricks
+fill ~-128 ~-24 ~158 ~-128 ~-22 ~158 minecraft:deepslate_bricks
+fill ~-133 ~-29 ~158 ~-133 ~-27 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-129 ~-29 ~158 ~-129 ~-27 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-132 ~-29 ~158 ~-132 ~-28 ~158 minecraft:deepslate_bricks
 fill ~-158 ~-29 ~163 ~-157 ~-29 ~163 minecraft:tuff
 fill ~-150 ~-29 ~163 ~-147 ~-29 ~163 minecraft:deepslate_brick_slab
 setblock ~-159 ~-29 ~163 minecraft:cobbled_deepslate
@@ -519,15 +511,14 @@ setblock ~-128 ~-29 ~169 minecraft:tuff
 setblock ~-127 ~-29 ~170 minecraft:tuff
 setblock ~-128 ~-29 ~170 minecraft:cobbled_deepslate
 fill ~-130 ~-29 ~170 ~-129 ~-29 ~170 minecraft:tuff
-fill ~-146 ~-29 ~171 ~-143 ~-29 ~171 minecraft:deepslate_brick_slab
 fill ~-129 ~-29 ~171 ~-127 ~-29 ~171 minecraft:deepslate
 setblock ~-130 ~-29 ~171 minecraft:tuff
+fill ~-146 ~-29 ~171 ~-143 ~-29 ~171 minecraft:deepslate_brick_slab
 fill ~-126 ~-29 ~171 ~-126 ~-29 ~172 minecraft:cobbled_deepslate
 fill ~-128 ~-29 ~172 ~-127 ~-29 ~172 minecraft:deepslate
 fill ~-130 ~-29 ~172 ~-129 ~-29 ~172 minecraft:tuff
 setblock ~-128 ~-29 ~173 minecraft:cobbled_deepslate
 setblock ~-129 ~-29 ~173 minecraft:deepslate
-fill ~-162 ~-29 ~174 ~-143 ~-27 ~179 minecraft:deepslate
 setblock ~-131 ~-28 ~158 minecraft:chiseled_deepslate
 fill ~-132 ~-27 ~158 ~-130 ~-27 ~158 minecraft:deepslate_bricks
 fill ~-135 ~-26 ~158 ~-127 ~-26 ~158 minecraft:chiseled_deepslate
@@ -579,9 +570,9 @@ fill ~-137 ~-25 ~178 ~-130 ~-25 ~178 minecraft:deepslate
 fill ~-145 ~-25 ~177 ~-142 ~-25 ~179 minecraft:deepslate
 fill ~-126 ~-25 ~180 ~-126 ~-22 ~180 minecraft:stone
 fill ~-128 ~-25 ~182 ~-123 ~-25 ~182 minecraft:deepslate
-fill ~-130 ~-24 ~158 ~-129 ~-22 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-131 ~-24 ~158 ~-131 ~-22 ~158 minecraft:deepslate_bricks
 fill ~-133 ~-24 ~158 ~-132 ~-22 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-130 ~-24 ~158 ~-129 ~-22 ~158 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-162 ~-24 ~170 ~-162 ~-23 ~170 minecraft:stone
 fill ~-155 ~-24 ~171 ~-153 ~-24 ~171 minecraft:stone
 setblock ~-160 ~-24 ~171 minecraft:deepslate
@@ -762,8 +753,8 @@ fill ~-159 ~-17 ~166 ~-158 ~-17 ~166 minecraft:deepslate
 fill ~-158 ~-17 ~167 ~-156 ~-17 ~167 minecraft:deepslate
 fill ~-162 ~-17 ~167 ~-159 ~-17 ~167 minecraft:stone
 fill ~-162 ~-17 ~168 ~-155 ~-17 ~168 minecraft:stone
-fill ~-153 ~-17 ~168 ~-152 ~-17 ~168 minecraft:deepslate
 setblock ~-154 ~-17 ~168 minecraft:verdant_froglight
+fill ~-153 ~-17 ~168 ~-152 ~-17 ~168 minecraft:deepslate
 fill ~-150 ~-17 ~169 ~-148 ~-17 ~169 minecraft:deepslate
 fill ~-162 ~-17 ~169 ~-151 ~-17 ~169 minecraft:stone
 fill ~-162 ~-17 ~170 ~-144 ~-17 ~170 minecraft:stone
@@ -836,10 +827,10 @@ fill ~-162 ~-15 ~166 ~-156 ~-15 ~166 minecraft:stone
 fill ~-152 ~-15 ~167 ~-150 ~-15 ~167 minecraft:deepslate
 fill ~-162 ~-15 ~167 ~-153 ~-15 ~167 minecraft:stone
 fill ~-162 ~-15 ~168 ~-149 ~-15 ~168 minecraft:stone
+setblock ~-147 ~-15 ~168 minecraft:verdant_froglight
 setblock ~-140 ~-15 ~168 minecraft:verdant_froglight
 setblock ~-139 ~-15 ~168 minecraft:deepslate
 setblock ~-148 ~-15 ~168 minecraft:deepslate
-setblock ~-147 ~-15 ~168 minecraft:verdant_froglight
 fill ~-146 ~-15 ~168 ~-144 ~-15 ~168 minecraft:deepslate
 fill ~-139 ~-15 ~169 ~-137 ~-15 ~169 minecraft:deepslate
 setblock ~-140 ~-15 ~169 minecraft:stone
@@ -856,8 +847,8 @@ fill ~-134 ~-15 ~173 ~-131 ~-15 ~173 minecraft:deepslate
 fill ~-130 ~-15 ~174 ~-129 ~-15 ~174 minecraft:deepslate
 fill ~-142 ~-15 ~174 ~-131 ~-15 ~174 minecraft:stone
 fill ~-142 ~-15 ~175 ~-128 ~-15 ~175 minecraft:stone
-setblock ~-126 ~-15 ~175 minecraft:verdant_froglight
 setblock ~-127 ~-15 ~175 minecraft:deepslate
+setblock ~-126 ~-15 ~175 minecraft:verdant_froglight
 fill ~-142 ~-15 ~176 ~-126 ~-15 ~176 minecraft:stone
 fill ~-125 ~-15 ~176 ~-124 ~-15 ~176 minecraft:deepslate
 fill ~-142 ~-15 ~177 ~-124 ~-15 ~177 minecraft:stone
@@ -946,9 +937,9 @@ fill ~-162 ~-12 ~158 ~-157 ~-12 ~159 minecraft:stone
 fill ~-156 ~-12 ~159 ~-153 ~-12 ~159 minecraft:deepslate
 fill ~-155 ~-12 ~160 ~-152 ~-12 ~160 minecraft:deepslate
 fill ~-162 ~-12 ~160 ~-156 ~-12 ~161 minecraft:stone
-fill ~-153 ~-12 ~161 ~-152 ~-12 ~161 minecraft:deepslate
-setblock ~-155 ~-12 ~161 minecraft:deepslate
 setblock ~-154 ~-12 ~161 minecraft:verdant_froglight
+setblock ~-155 ~-12 ~161 minecraft:deepslate
+fill ~-153 ~-12 ~161 ~-152 ~-12 ~161 minecraft:deepslate
 fill ~-162 ~-12 ~162 ~-155 ~-12 ~162 minecraft:stone
 fill ~-154 ~-12 ~162 ~-150 ~-12 ~162 minecraft:deepslate
 fill ~-152 ~-12 ~163 ~-148 ~-12 ~163 minecraft:deepslate
@@ -985,8 +976,8 @@ fill ~-151 ~-11 ~160 ~-144 ~-11 ~160 minecraft:deepslate
 fill ~-124 ~-11 ~160 ~-123 ~-11 ~160 minecraft:deepslate
 fill ~-162 ~-11 ~160 ~-152 ~-11 ~161 minecraft:stone
 fill ~-146 ~-11 ~161 ~-143 ~-11 ~161 minecraft:deepslate
-fill ~-151 ~-11 ~161 ~-148 ~-11 ~161 minecraft:deepslate
 setblock ~-147 ~-11 ~161 minecraft:verdant_froglight
+fill ~-151 ~-11 ~161 ~-148 ~-11 ~161 minecraft:deepslate
 fill ~-149 ~-11 ~162 ~-130 ~-11 ~162 minecraft:deepslate
 fill ~-162 ~-11 ~162 ~-150 ~-11 ~162 minecraft:stone
 fill ~-147 ~-11 ~163 ~-127 ~-11 ~163 minecraft:deepslate
@@ -1018,12 +1009,12 @@ fill ~-162 ~-10 ~160 ~-144 ~-10 ~160 minecraft:stone
 fill ~-124 ~-10 ~160 ~-123 ~-10 ~160 minecraft:stone
 fill ~-143 ~-10 ~160 ~-125 ~-10 ~160 minecraft:deepslate
 fill ~-162 ~-10 ~161 ~-143 ~-10 ~161 minecraft:stone
-setblock ~-140 ~-10 ~161 minecraft:verdant_froglight
 setblock ~-133 ~-10 ~161 minecraft:verdant_froglight
-setblock ~-126 ~-10 ~161 minecraft:verdant_froglight
 fill ~-125 ~-10 ~161 ~-123 ~-10 ~161 minecraft:deepslate
+setblock ~-140 ~-10 ~161 minecraft:verdant_froglight
 fill ~-139 ~-10 ~161 ~-134 ~-10 ~161 minecraft:deepslate
 fill ~-142 ~-10 ~161 ~-141 ~-10 ~161 minecraft:deepslate
+setblock ~-126 ~-10 ~161 minecraft:verdant_froglight
 fill ~-132 ~-10 ~161 ~-127 ~-10 ~161 minecraft:deepslate
 fill ~-162 ~-10 ~162 ~-130 ~-10 ~162 minecraft:stone
 fill ~-129 ~-10 ~162 ~-123 ~-10 ~162 minecraft:deepslate

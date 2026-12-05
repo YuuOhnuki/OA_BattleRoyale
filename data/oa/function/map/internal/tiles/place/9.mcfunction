@@ -149,9 +149,11 @@ fill ~158 ~22 ~-198 ~190 ~22 ~-194 minecraft:stone
 fill ~191 ~22 ~-196 ~191 ~22 ~-194 minecraft:andesite
 setblock ~192 ~22 ~-194 minecraft:stone
 setblock ~193 ~22 ~-193 minecraft:andesite
-fill ~158 ~22 ~-193 ~192 ~22 ~-193 minecraft:stone
+fill ~158 ~22 ~-193 ~192 ~22 ~-192 minecraft:stone
+setblock ~194 ~22 ~-192 minecraft:stone
+setblock ~193 ~22 ~-192 minecraft:coal_ore
 fill ~195 ~22 ~-192 ~195 ~22 ~-191 minecraft:andesite
-fill ~158 ~22 ~-192 ~194 ~22 ~-191 minecraft:stone
+fill ~158 ~22 ~-191 ~194 ~22 ~-191 minecraft:stone
 fill ~196 ~22 ~-191 ~198 ~22 ~-191 minecraft:stone
 setblock ~199 ~22 ~-191 minecraft:andesite
 fill ~199 ~22 ~-190 ~200 ~22 ~-190 minecraft:stone
@@ -195,28 +197,32 @@ setblock ~159 ~23 ~-192 minecraft:stone
 setblock ~163 ~23 ~-192 minecraft:andesite
 fill ~160 ~23 ~-192 ~161 ~23 ~-192 minecraft:andesite
 setblock ~162 ~23 ~-192 minecraft:stone
-setblock ~192 ~23 ~-192 minecraft:andesite
+fill ~192 ~23 ~-192 ~192 ~23 ~-191 minecraft:coal_ore
+fill ~166 ~23 ~-191 ~191 ~23 ~-191 minecraft:stone
 setblock ~160 ~23 ~-191 minecraft:stone
 setblock ~161 ~23 ~-191 minecraft:andesite
 setblock ~158 ~23 ~-191 minecraft:stone
+setblock ~193 ~23 ~-191 minecraft:stone
 fill ~162 ~23 ~-191 ~163 ~23 ~-191 minecraft:stone
 fill ~164 ~23 ~-191 ~165 ~23 ~-191 minecraft:andesite
 setblock ~159 ~23 ~-191 minecraft:andesite
-fill ~166 ~23 ~-191 ~193 ~23 ~-190 minecraft:stone
 setblock ~158 ~23 ~-190 minecraft:andesite
+fill ~161 ~23 ~-190 ~163 ~23 ~-190 minecraft:stone
 setblock ~194 ~23 ~-190 minecraft:andesite
-setblock ~165 ~23 ~-190 minecraft:andesite
-fill ~161 ~23 ~-190 ~164 ~23 ~-190 minecraft:stone
 setblock ~159 ~23 ~-190 minecraft:stone
 setblock ~160 ~23 ~-190 minecraft:andesite
-setblock ~161 ~23 ~-189 minecraft:stone
+fill ~166 ~23 ~-190 ~193 ~23 ~-190 minecraft:stone
+fill ~164 ~23 ~-190 ~165 ~23 ~-190 minecraft:redstone_ore
 fill ~159 ~23 ~-189 ~160 ~23 ~-189 minecraft:andesite
+setblock ~161 ~23 ~-189 minecraft:stone
 setblock ~162 ~23 ~-189 minecraft:andesite
-fill ~163 ~23 ~-189 ~196 ~23 ~-189 minecraft:stone
+fill ~163 ~23 ~-189 ~165 ~23 ~-189 minecraft:redstone_ore
+fill ~166 ~23 ~-189 ~196 ~23 ~-189 minecraft:stone
 setblock ~196 ~23 ~-188 minecraft:andesite
 fill ~166 ~23 ~-188 ~195 ~23 ~-188 minecraft:stone
+setblock ~165 ~23 ~-188 minecraft:redstone_ore
 fill ~197 ~23 ~-188 ~198 ~23 ~-188 minecraft:stone
-fill ~164 ~23 ~-188 ~165 ~23 ~-188 minecraft:andesite
+setblock ~164 ~23 ~-188 minecraft:andesite
 fill ~162 ~23 ~-188 ~163 ~23 ~-188 minecraft:stone
 fill ~160 ~23 ~-188 ~161 ~23 ~-188 minecraft:andesite
 fill ~196 ~23 ~-187 ~199 ~23 ~-187 minecraft:stone
@@ -295,19 +301,20 @@ fill ~162 ~24 ~-195 ~188 ~24 ~-195 minecraft:stone
 setblock ~161 ~24 ~-195 minecraft:andesite
 setblock ~189 ~24 ~-195 minecraft:andesite
 fill ~165 ~24 ~-194 ~189 ~24 ~-194 minecraft:stone
+fill ~161 ~24 ~-194 ~161 ~29 ~-194 minecraft:birch_log
 setblock ~164 ~24 ~-194 minecraft:andesite
 setblock ~163 ~24 ~-194 minecraft:stone
-fill ~161 ~24 ~-194 ~161 ~29 ~-194 minecraft:birch_log
 setblock ~165 ~24 ~-193 minecraft:andesite
 fill ~166 ~24 ~-193 ~190 ~24 ~-193 minecraft:stone
 setblock ~165 ~24 ~-192 minecraft:stone
 fill ~167 ~24 ~-192 ~190 ~24 ~-192 minecraft:stone
 setblock ~166 ~24 ~-192 minecraft:andesite
-fill ~166 ~24 ~-191 ~191 ~24 ~-191 minecraft:stone
+setblock ~191 ~24 ~-191 minecraft:coal_ore
+fill ~166 ~24 ~-191 ~190 ~24 ~-190 minecraft:stone
 setblock ~191 ~24 ~-190 minecraft:andesite
-setblock ~192 ~24 ~-190 minecraft:stone
-fill ~166 ~24 ~-190 ~190 ~24 ~-190 minecraft:stone
-fill ~166 ~24 ~-189 ~192 ~24 ~-189 minecraft:stone
+fill ~192 ~24 ~-190 ~192 ~24 ~-189 minecraft:coal_ore
+setblock ~166 ~24 ~-189 minecraft:redstone_ore
+fill ~167 ~24 ~-189 ~191 ~24 ~-189 minecraft:stone
 fill ~167 ~24 ~-188 ~193 ~24 ~-188 minecraft:stone
 setblock ~166 ~24 ~-188 minecraft:andesite
 fill ~166 ~24 ~-187 ~194 ~24 ~-187 minecraft:stone
@@ -524,8 +531,8 @@ setblock ~169 ~27 ~-196 minecraft:andesite
 fill ~180 ~27 ~-196 ~182 ~27 ~-196 minecraft:andesite
 fill ~168 ~27 ~-195 ~184 ~27 ~-195 minecraft:stone
 fill ~170 ~27 ~-194 ~184 ~27 ~-194 minecraft:stone
-fill ~168 ~27 ~-194 ~169 ~27 ~-194 minecraft:andesite
 setblock ~185 ~27 ~-194 minecraft:andesite
+fill ~168 ~27 ~-194 ~169 ~27 ~-194 minecraft:andesite
 fill ~169 ~27 ~-193 ~186 ~27 ~-193 minecraft:stone
 fill ~168 ~27 ~-193 ~168 ~27 ~-191 minecraft:andesite
 fill ~169 ~27 ~-192 ~187 ~27 ~-191 minecraft:stone
@@ -555,12 +562,11 @@ setblock ~198 ~27 ~-175 minecraft:andesite
 fill ~170 ~27 ~-175 ~197 ~27 ~-175 minecraft:stone
 fill ~166 ~27 ~-176 ~166 ~27 ~-174 minecraft:andesite
 fill ~171 ~27 ~-174 ~198 ~27 ~-174 minecraft:stone
-setblock ~166 ~27 ~-173 minecraft:stone
 fill ~171 ~27 ~-173 ~197 ~27 ~-172 minecraft:stone
 fill ~198 ~27 ~-173 ~198 ~27 ~-172 minecraft:andesite
-fill ~166 ~27 ~-172 ~166 ~27 ~-171 minecraft:andesite
 fill ~167 ~27 ~-174 ~170 ~27 ~-170 minecraft:dirt
 fill ~171 ~27 ~-171 ~198 ~27 ~-170 minecraft:stone
+fill ~166 ~27 ~-173 ~166 ~27 ~-169 minecraft:redstone_ore
 setblock ~197 ~27 ~-169 minecraft:andesite
 setblock ~195 ~27 ~-169 minecraft:andesite
 setblock ~196 ~27 ~-169 minecraft:stone
@@ -568,8 +574,8 @@ fill ~172 ~27 ~-169 ~194 ~28 ~-169 minecraft:stone
 fill ~195 ~27 ~-168 ~196 ~27 ~-168 minecraft:stone
 setblock ~194 ~27 ~-168 minecraft:andesite
 fill ~172 ~27 ~-168 ~193 ~28 ~-168 minecraft:stone
-fill ~166 ~27 ~-170 ~166 ~27 ~-167 minecraft:stone
 fill ~167 ~27 ~-169 ~171 ~27 ~-167 minecraft:dirt
+fill ~166 ~27 ~-168 ~166 ~27 ~-167 minecraft:stone
 fill ~172 ~27 ~-167 ~194 ~27 ~-167 minecraft:stone
 fill ~172 ~27 ~-166 ~193 ~27 ~-166 minecraft:stone
 fill ~166 ~27 ~-166 ~169 ~27 ~-166 minecraft:stone
@@ -581,21 +587,21 @@ fill ~173 ~28 ~-198 ~174 ~28 ~-198 minecraft:stone
 setblock ~175 ~28 ~-198 minecraft:andesite
 fill ~175 ~28 ~-197 ~177 ~28 ~-197 minecraft:andesite
 fill ~172 ~28 ~-197 ~174 ~28 ~-197 minecraft:stone
-fill ~160 ~28 ~-196 ~162 ~30 ~-196 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~171 ~28 ~-196 ~179 ~28 ~-196 minecraft:stone
+fill ~160 ~28 ~-196 ~162 ~30 ~-196 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~172 ~28 ~-195 ~178 ~28 ~-195 minecraft:stone
 setblock ~171 ~28 ~-195 minecraft:andesite
+fill ~159 ~28 ~-195 ~163 ~30 ~-195 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~170 ~28 ~-195 minecraft:stone
 fill ~179 ~28 ~-195 ~181 ~28 ~-195 minecraft:andesite
-fill ~159 ~28 ~-195 ~163 ~30 ~-195 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~159 ~28 ~-194 ~160 ~29 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~162 ~28 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~170 ~28 ~-194 ~183 ~28 ~-194 minecraft:stone
-fill ~159 ~28 ~-194 ~160 ~29 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~169 ~28 ~-193 minecraft:andesite
 fill ~170 ~28 ~-193 ~182 ~28 ~-193 minecraft:stone
-fill ~160 ~28 ~-193 ~163 ~28 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~185 ~28 ~-193 minecraft:andesite
 setblock ~183 ~28 ~-193 minecraft:andesite
+fill ~160 ~28 ~-193 ~163 ~28 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~184 ~28 ~-193 minecraft:stone
 fill ~160 ~28 ~-192 ~162 ~30 ~-192 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~169 ~28 ~-192 ~186 ~28 ~-190 minecraft:stone
@@ -650,8 +656,8 @@ setblock ~178 ~29 ~-195 minecraft:andesite
 fill ~162 ~29 ~-194 ~163 ~29 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~171 ~29 ~-194 ~180 ~29 ~-194 minecraft:stone
 fill ~170 ~29 ~-193 ~179 ~29 ~-193 minecraft:stone
-fill ~180 ~29 ~-193 ~182 ~29 ~-193 minecraft:andesite
 fill ~159 ~29 ~-193 ~163 ~29 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~180 ~29 ~-193 ~182 ~29 ~-193 minecraft:andesite
 setblock ~170 ~29 ~-192 minecraft:andesite
 setblock ~169 ~29 ~-192 minecraft:stone
 setblock ~183 ~29 ~-192 minecraft:andesite
@@ -695,17 +701,17 @@ fill ~191 ~29 ~-164 ~191 ~29 ~-163 minecraft:andesite
 fill ~172 ~29 ~-164 ~190 ~30 ~-163 minecraft:stone
 fill ~173 ~30 ~-195 ~176 ~30 ~-195 minecraft:stone
 setblock ~159 ~30 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
-fill ~161 ~30 ~-194 ~163 ~30 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~172 ~30 ~-194 minecraft:stone
 fill ~174 ~30 ~-194 ~178 ~30 ~-194 minecraft:stone
+fill ~161 ~30 ~-194 ~163 ~30 ~-194 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~173 ~30 ~-194 minecraft:andesite
-setblock ~163 ~30 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~173 ~30 ~-193 ~177 ~31 ~-193 minecraft:stone
 setblock ~179 ~30 ~-193 minecraft:stone
 setblock ~172 ~30 ~-193 minecraft:andesite
 setblock ~171 ~30 ~-193 minecraft:stone
-setblock ~178 ~30 ~-193 minecraft:andesite
+setblock ~163 ~30 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~159 ~30 ~-193 ~161 ~30 ~-193 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false]
+setblock ~178 ~30 ~-193 minecraft:andesite
 setblock ~181 ~30 ~-192 minecraft:andesite
 fill ~172 ~30 ~-192 ~180 ~30 ~-192 minecraft:stone
 setblock ~171 ~30 ~-192 minecraft:andesite
@@ -756,8 +762,7 @@ fill ~172 ~31 ~-191 ~178 ~31 ~-191 minecraft:stone
 fill ~179 ~31 ~-191 ~181 ~31 ~-191 minecraft:andesite
 setblock ~171 ~31 ~-191 minecraft:andesite
 fill ~170 ~31 ~-190 ~181 ~31 ~-190 minecraft:stone
-setblock ~183 ~31 ~-190 minecraft:coal_ore
-setblock ~182 ~31 ~-190 minecraft:andesite
+fill ~182 ~31 ~-190 ~183 ~31 ~-190 minecraft:andesite
 fill ~170 ~31 ~-189 ~185 ~31 ~-189 minecraft:stone
 fill ~170 ~31 ~-188 ~186 ~31 ~-188 minecraft:stone
 fill ~170 ~31 ~-187 ~187 ~31 ~-187 minecraft:stone
@@ -780,8 +785,9 @@ fill ~172 ~31 ~-175 ~194 ~31 ~-175 minecraft:stone
 fill ~172 ~31 ~-174 ~195 ~31 ~-174 minecraft:stone
 fill ~172 ~31 ~-173 ~194 ~31 ~-172 minecraft:stone
 fill ~167 ~31 ~-177 ~171 ~31 ~-171 minecraft:dirt
+fill ~172 ~31 ~-171 ~191 ~31 ~-171 minecraft:stone
 setblock ~193 ~31 ~-171 minecraft:andesite
-fill ~172 ~31 ~-171 ~192 ~31 ~-171 minecraft:stone
+setblock ~192 ~31 ~-171 minecraft:coal_ore
 fill ~173 ~31 ~-170 ~191 ~31 ~-169 minecraft:stone
 fill ~167 ~31 ~-170 ~172 ~31 ~-167 minecraft:dirt
 fill ~173 ~31 ~-168 ~190 ~31 ~-167 minecraft:stone
@@ -827,8 +833,9 @@ setblock ~193 ~32 ~-172 minecraft:andesite
 setblock ~167 ~32 ~-172 minecraft:stone
 fill ~168 ~32 ~-185 ~170 ~32 ~-171 minecraft:dirt
 fill ~171 ~32 ~-181 ~181 ~39 ~-171 minecraft:cobblestone
+fill ~182 ~32 ~-171 ~190 ~32 ~-171 minecraft:stone
+setblock ~191 ~32 ~-171 minecraft:coal_ore
 setblock ~167 ~32 ~-171 minecraft:andesite
-fill ~182 ~32 ~-171 ~191 ~32 ~-171 minecraft:stone
 setblock ~167 ~32 ~-170 minecraft:stone
 setblock ~190 ~32 ~-170 minecraft:andesite
 fill ~173 ~32 ~-170 ~189 ~32 ~-170 minecraft:stone
@@ -857,9 +864,8 @@ fill ~179 ~33 ~-189 ~180 ~33 ~-189 minecraft:andesite
 fill ~172 ~33 ~-189 ~178 ~33 ~-189 minecraft:stone
 setblock ~171 ~33 ~-189 minecraft:andesite
 setblock ~181 ~33 ~-189 minecraft:stone
-setblock ~171 ~33 ~-188 minecraft:coal_ore
-fill ~172 ~33 ~-188 ~180 ~33 ~-188 minecraft:stone
 fill ~181 ~33 ~-188 ~183 ~33 ~-188 minecraft:andesite
+fill ~171 ~33 ~-188 ~180 ~33 ~-188 minecraft:stone
 setblock ~185 ~33 ~-187 minecraft:andesite
 fill ~171 ~33 ~-187 ~184 ~33 ~-186 minecraft:stone
 setblock ~170 ~33 ~-186 minecraft:andesite
@@ -884,25 +890,26 @@ setblock ~187 ~33 ~-178 minecraft:andesite
 setblock ~191 ~33 ~-178 minecraft:andesite
 setblock ~188 ~33 ~-178 minecraft:stone
 fill ~182 ~33 ~-177 ~184 ~33 ~-177 minecraft:stone
-setblock ~165 ~33 ~-177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 fill ~185 ~33 ~-177 ~186 ~33 ~-177 minecraft:dirt
 fill ~189 ~33 ~-177 ~191 ~33 ~-177 minecraft:stone
 setblock ~188 ~33 ~-177 minecraft:andesite
 setblock ~187 ~33 ~-177 minecraft:stone
+setblock ~165 ~33 ~-177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
 setblock ~192 ~33 ~-177 minecraft:andesite
 fill ~187 ~33 ~-176 ~193 ~33 ~-176 minecraft:stone
 fill ~184 ~33 ~-176 ~186 ~33 ~-175 minecraft:dirt
-fill ~182 ~33 ~-176 ~183 ~33 ~-175 minecraft:stone
 fill ~165 ~33 ~-176 ~167 ~33 ~-175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false]
+fill ~182 ~33 ~-176 ~183 ~33 ~-175 minecraft:stone
 fill ~189 ~33 ~-175 ~193 ~33 ~-175 minecraft:stone
 setblock ~188 ~33 ~-175 minecraft:andesite
 setblock ~187 ~33 ~-175 minecraft:stone
 fill ~185 ~33 ~-174 ~186 ~33 ~-174 minecraft:dirt
 fill ~182 ~33 ~-174 ~184 ~33 ~-174 minecraft:stone
 fill ~187 ~33 ~-174 ~193 ~33 ~-174 minecraft:stone
-fill ~182 ~33 ~-172 ~191 ~33 ~-172 minecraft:stone
+fill ~182 ~33 ~-172 ~190 ~33 ~-172 minecraft:stone
+setblock ~191 ~33 ~-172 minecraft:coal_ore
 fill ~168 ~33 ~-181 ~170 ~35 ~-171 minecraft:dirt
-setblock ~190 ~33 ~-171 minecraft:stone
+setblock ~190 ~33 ~-171 minecraft:coal_ore
 fill ~182 ~33 ~-171 ~188 ~33 ~-171 minecraft:stone
 fill ~189 ~33 ~-171 ~189 ~33 ~-169 minecraft:andesite
 fill ~168 ~33 ~-170 ~172 ~33 ~-169 minecraft:dirt
@@ -1187,7 +1194,6 @@ fill ~176 ~40 ~-169 ~182 ~40 ~-169 minecraft:snow_block
 fill ~175 ~40 ~-168 ~184 ~40 ~-168 minecraft:snow_block
 fill ~178 ~40 ~-167 ~185 ~40 ~-167 minecraft:snow_block
 fill ~180 ~41 ~-181 ~180 ~42 ~-181 minecraft:white_concrete
-setblock ~179 ~41 ~-181 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~181 ~41 ~-181 ~181 ~44 ~-181 minecraft:light_gray_concrete
 fill ~171 ~41 ~-181 ~171 ~44 ~-181 minecraft:light_gray_concrete
 fill ~172 ~41 ~-181 ~178 ~41 ~-181 minecraft:white_concrete
@@ -1196,20 +1202,18 @@ setblock ~174 ~41 ~-180 minecraft:chest[facing=south,type=single,waterlogged=fal
 fill ~172 ~41 ~-176 ~172 ~41 ~-175 minecraft:lectern[facing=east]
 fill ~171 ~41 ~-180 ~171 ~41 ~-172 minecraft:white_concrete
 fill ~181 ~41 ~-180 ~181 ~41 ~-172 minecraft:white_concrete
-setblock ~172 ~41 ~-172 minecraft:chest[facing=north,type=single,waterlogged=false]
-setblock ~178 ~41 ~-172 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~174 ~41 ~-172 minecraft:lectern[facing=north]
-fill ~177 ~41 ~-171 ~180 ~41 ~-171 minecraft:white_concrete
+setblock ~178 ~41 ~-172 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~172 ~41 ~-172 minecraft:chest[facing=north,type=single,waterlogged=false]
 fill ~181 ~41 ~-171 ~181 ~44 ~-171 minecraft:light_gray_concrete
-setblock ~176 ~41 ~-171 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~172 ~41 ~-171 ~175 ~41 ~-171 minecraft:white_concrete
+fill ~177 ~41 ~-171 ~180 ~41 ~-171 minecraft:white_concrete
 fill ~171 ~41 ~-171 ~171 ~44 ~-171 minecraft:light_gray_concrete
+fill ~172 ~41 ~-171 ~175 ~41 ~-171 minecraft:white_concrete
 fill ~173 ~42 ~-181 ~174 ~44 ~-181 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~172 ~42 ~-181 ~172 ~44 ~-181 minecraft:white_concrete
 fill ~176 ~42 ~-181 ~177 ~44 ~-181 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~175 ~42 ~-181 ~175 ~44 ~-181 minecraft:white_concrete
 setblock ~178 ~42 ~-181 minecraft:white_concrete
-setblock ~179 ~42 ~-181 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~171 ~42 ~-180 ~171 ~44 ~-180 minecraft:white_concrete
 fill ~181 ~42 ~-180 ~181 ~44 ~-180 minecraft:white_concrete
 fill ~171 ~42 ~-179 ~171 ~44 ~-178 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -1223,78 +1227,77 @@ fill ~181 ~42 ~-174 ~181 ~44 ~-174 minecraft:white_concrete
 fill ~171 ~42 ~-173 ~171 ~44 ~-173 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~181 ~42 ~-173 ~181 ~44 ~-173 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~171 ~42 ~-172 ~171 ~44 ~-172 minecraft:white_concrete
-fill ~181 ~42 ~-172 ~181 ~44 ~-172 minecraft:white_concrete
 setblock ~178 ~42 ~-172 minecraft:spruce_pressure_plate
+fill ~181 ~42 ~-172 ~181 ~44 ~-172 minecraft:white_concrete
 fill ~180 ~42 ~-171 ~180 ~44 ~-171 minecraft:white_concrete
 fill ~173 ~42 ~-171 ~174 ~44 ~-171 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~176 ~42 ~-171 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~172 ~42 ~-171 ~172 ~44 ~-171 minecraft:white_concrete
 fill ~175 ~42 ~-171 ~175 ~43 ~-171 minecraft:white_concrete
 fill ~179 ~42 ~-171 ~179 ~44 ~-171 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~177 ~42 ~-171 ~178 ~43 ~-171 minecraft:white_concrete
 fill ~178 ~43 ~-181 ~180 ~44 ~-181 minecraft:white_concrete
 setblock ~176 ~43 ~-171 minecraft:light_gray_concrete
-setblock ~177 ~44 ~-176 minecraft:sea_lantern
 setblock ~173 ~44 ~-176 minecraft:sea_lantern
+setblock ~177 ~44 ~-176 minecraft:sea_lantern
 fill ~175 ~44 ~-171 ~178 ~44 ~-171 minecraft:white_concrete
 fill ~171 ~45 ~-181 ~181 ~45 ~-181 minecraft:light_gray_concrete
+fill ~172 ~45 ~-180 ~180 ~45 ~-172 minecraft:smooth_stone
 fill ~171 ~45 ~-180 ~171 ~45 ~-172 minecraft:light_gray_concrete
 fill ~181 ~45 ~-180 ~181 ~45 ~-172 minecraft:light_gray_concrete
-fill ~172 ~45 ~-180 ~180 ~45 ~-172 minecraft:smooth_stone
 fill ~171 ~45 ~-171 ~181 ~45 ~-171 minecraft:light_gray_concrete
 setblock ~182 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~170 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
 fill ~171 ~46 ~-182 ~181 ~46 ~-182 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
-fill ~170 ~46 ~-181 ~170 ~46 ~-171 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 fill ~182 ~46 ~-181 ~182 ~46 ~-171 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
-setblock ~170 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+fill ~170 ~46 ~-181 ~170 ~46 ~-171 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 setblock ~182 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~171 ~46 ~-170 ~181 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
-fill ~172 ~47 ~-181 ~180 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+setblock ~170 ~46 ~-170 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
 setblock ~171 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~172 ~47 ~-181 ~180 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~181 ~47 ~-181 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
-fill ~181 ~47 ~-180 ~181 ~47 ~-172 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~172 ~47 ~-180 ~180 ~47 ~-172 minecraft:quartz_block
 fill ~171 ~47 ~-180 ~171 ~47 ~-172 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
-setblock ~181 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
-fill ~172 ~47 ~-171 ~180 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+fill ~181 ~47 ~-180 ~181 ~47 ~-172 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 setblock ~171 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
-setblock ~172 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~172 ~47 ~-171 ~180 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~181 ~47 ~-171 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~173 ~48 ~-180 ~179 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~180 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
-fill ~180 ~48 ~-179 ~180 ~48 ~-173 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
+setblock ~172 ~48 ~-180 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
 fill ~172 ~48 ~-179 ~172 ~48 ~-173 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 fill ~173 ~48 ~-179 ~179 ~48 ~-173 minecraft:quartz_block
-setblock ~180 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~180 ~48 ~-179 ~180 ~48 ~-173 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 setblock ~172 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
 fill ~173 ~48 ~-172 ~179 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
-fill ~174 ~49 ~-179 ~178 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
-setblock ~173 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+setblock ~180 ~48 ~-172 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~179 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
+setblock ~173 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
+fill ~174 ~49 ~-179 ~178 ~49 ~-179 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
+fill ~174 ~49 ~-178 ~178 ~49 ~-174 minecraft:quartz_block
 fill ~173 ~49 ~-178 ~173 ~49 ~-174 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 fill ~179 ~49 ~-178 ~179 ~49 ~-174 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
-fill ~174 ~49 ~-178 ~178 ~49 ~-174 minecraft:quartz_block
-setblock ~179 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~174 ~49 ~-173 ~178 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~179 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~173 ~49 ~-173 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
-fill ~175 ~50 ~-178 ~177 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~178 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~174 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
-fill ~174 ~50 ~-177 ~174 ~50 ~-175 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
+fill ~175 ~50 ~-178 ~177 ~50 ~-178 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 fill ~178 ~50 ~-177 ~178 ~50 ~-175 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 fill ~175 ~50 ~-177 ~177 ~50 ~-175 minecraft:quartz_block
-setblock ~174 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+fill ~174 ~50 ~-177 ~174 ~50 ~-175 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
 setblock ~178 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~175 ~50 ~-174 ~177 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~174 ~50 ~-174 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
 setblock ~175 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left]
 setblock ~176 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight]
 setblock ~177 ~51 ~-177 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~176 ~51 ~-176 minecraft:quartz_block
-setblock ~177 ~51 ~-176 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 setblock ~175 ~51 ~-176 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]
-setblock ~177 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
-setblock ~176 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~177 ~51 ~-176 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight]
 setblock ~175 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~176 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]
+setblock ~177 ~51 ~-175 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~176 ~52 ~-176 minecraft:quartz_slab
 fill ~158 ~13 ~-189 ~158 ~20 ~-189 minecraft:water
 fill ~158 ~13 ~-188 ~159 ~20 ~-187 minecraft:water

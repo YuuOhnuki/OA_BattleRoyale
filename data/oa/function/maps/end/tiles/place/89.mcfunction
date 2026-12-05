@@ -439,16 +439,14 @@ setblock ~165 ~1 ~157 minecraft:end_stone_bricks
 setblock ~175 ~1 ~157 minecraft:end_stone_bricks
 setblock ~164 ~2 ~118 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~158 ~2 ~118 ~158 ~2 ~121 minecraft:end_stone_bricks
-setblock ~158 ~2 ~122 minecraft:birch_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 setblock ~165 ~2 ~123 minecraft:smithing_table
 fill ~166 ~2 ~118 ~166 ~2 ~124 minecraft:end_stone_bricks
 setblock ~159 ~2 ~124 minecraft:anvil[facing=east]
-setblock ~166 ~2 ~125 minecraft:birch_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~159 ~2 ~125 minecraft:barrel[facing=up]
 fill ~158 ~2 ~123 ~158 ~2 ~126 minecraft:end_stone_bricks
-setblock ~160 ~2 ~126 minecraft:blast_furnace[facing=north]
 fill ~166 ~2 ~126 ~166 ~3 ~126 minecraft:end_stone_bricks
 setblock ~161 ~2 ~126 minecraft:hopper
+setblock ~160 ~2 ~126 minecraft:blast_furnace[facing=north]
 fill ~166 ~2 ~127 ~166 ~4 ~127 minecraft:purpur_pillar
 fill ~158 ~2 ~127 ~158 ~4 ~127 minecraft:purpur_pillar
 fill ~159 ~2 ~127 ~165 ~2 ~127 minecraft:end_stone_bricks
@@ -467,32 +465,32 @@ setblock ~163 ~2 ~135 minecraft:end_stone
 setblock ~162 ~2 ~135 minecraft:end_stone_bricks
 fill ~184 ~2 ~134 ~184 ~2 ~138 minecraft:purpur_slab
 setblock ~167 ~2 ~138 minecraft:chorus_flower[age=5]
+setblock ~171 ~2 ~138 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~171 ~2 ~139 minecraft:barrel[facing=up,open=false]
 fill ~176 ~2 ~141 ~180 ~2 ~141 minecraft:end_stone_brick_slab
 fill ~172 ~2 ~155 ~174 ~2 ~155 minecraft:end_stone_bricks
 fill ~175 ~2 ~155 ~177 ~2 ~155 minecraft:end_stone_brick_slab
 fill ~161 ~2 ~153 ~161 ~2 ~156 minecraft:purpur_block
 fill ~166 ~2 ~156 ~166 ~5 ~156 minecraft:obsidian
-setblock ~189 ~2 ~157 minecraft:end_stone
-fill ~167 ~2 ~157 ~167 ~4 ~157 minecraft:obsidian
 setblock ~188 ~2 ~157 minecraft:coal_ore
+fill ~167 ~2 ~157 ~167 ~4 ~157 minecraft:obsidian
+setblock ~189 ~2 ~157 minecraft:end_stone
 fill ~166 ~3 ~118 ~166 ~4 ~118 minecraft:end_stone_bricks
 fill ~158 ~3 ~118 ~158 ~4 ~118 minecraft:end_stone_bricks
-fill ~166 ~3 ~119 ~166 ~4 ~120 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~158 ~3 ~119 ~158 ~4 ~120 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~166 ~3 ~119 ~166 ~4 ~120 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~166 ~3 ~121 ~166 ~4 ~121 minecraft:end_stone_bricks
 fill ~158 ~3 ~121 ~158 ~4 ~121 minecraft:end_stone_bricks
-setblock ~158 ~3 ~122 minecraft:birch_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~166 ~3 ~122 ~166 ~4 ~123 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~158 ~3 ~123 ~158 ~4 ~124 minecraft:end_stone_bricks
 setblock ~166 ~3 ~124 minecraft:end_stone_bricks
-setblock ~166 ~3 ~125 minecraft:birch_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 fill ~158 ~3 ~125 ~158 ~4 ~125 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~158 ~3 ~126 ~158 ~4 ~126 minecraft:end_stone_bricks
 fill ~162 ~3 ~127 ~162 ~4 ~127 minecraft:end_stone_bricks
-fill ~159 ~3 ~127 ~159 ~4 ~127 minecraft:end_stone_bricks
-fill ~163 ~3 ~127 ~164 ~4 ~127 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~160 ~3 ~127 ~161 ~4 ~127 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~159 ~3 ~127 ~159 ~4 ~127 minecraft:end_stone_bricks
 fill ~165 ~3 ~127 ~165 ~4 ~127 minecraft:end_stone_bricks
+fill ~163 ~3 ~127 ~164 ~4 ~127 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~186 ~3 ~147 minecraft:obsidian
 setblock ~187 ~3 ~148 minecraft:obsidian
 fill ~172 ~3 ~155 ~174 ~3 ~155 minecraft:end_stone_brick_slab

@@ -274,31 +274,31 @@ fill ~-154 ~3 ~-160 ~-148 ~3 ~-160 minecraft:black_concrete
 fill ~-154 ~7 ~-160 ~-148 ~7 ~-160 minecraft:black_concrete
 fill ~-154 ~11 ~-160 ~-148 ~11 ~-160 minecraft:black_concrete
 fill ~-154 ~15 ~-160 ~-148 ~15 ~-160 minecraft:black_concrete
-fill ~-155 ~3 ~-160 ~-155 ~5 ~-160 minecraft:purpur_pillar
-fill ~-155 ~7 ~-160 ~-155 ~9 ~-160 minecraft:purpur_pillar
-fill ~-155 ~11 ~-160 ~-155 ~13 ~-160 minecraft:purpur_pillar
-fill ~-155 ~15 ~-160 ~-155 ~17 ~-160 minecraft:purpur_pillar
+setblock ~-130 ~3 ~-160 minecraft:barrel[facing=up,open=false]
 fill ~-147 ~3 ~-160 ~-147 ~5 ~-160 minecraft:purpur_pillar
 fill ~-147 ~7 ~-160 ~-147 ~9 ~-160 minecraft:purpur_pillar
 fill ~-147 ~11 ~-160 ~-147 ~13 ~-160 minecraft:purpur_pillar
 fill ~-147 ~15 ~-160 ~-147 ~17 ~-160 minecraft:purpur_pillar
+fill ~-155 ~3 ~-160 ~-155 ~5 ~-160 minecraft:purpur_pillar
+fill ~-155 ~7 ~-160 ~-155 ~9 ~-160 minecraft:purpur_pillar
+fill ~-155 ~11 ~-160 ~-155 ~13 ~-160 minecraft:purpur_pillar
+fill ~-155 ~15 ~-160 ~-155 ~17 ~-160 minecraft:purpur_pillar
+setblock ~-131 ~3 ~-160 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-125 ~3 ~-161 ~-125 ~3 ~-159 minecraft:end_stone_bricks
+fill ~-153 ~3 ~-159 ~-153 ~4 ~-159 minecraft:bookshelf
 fill ~-155 ~3 ~-159 ~-155 ~4 ~-159 minecraft:black_concrete
 fill ~-155 ~8 ~-159 ~-155 ~9 ~-159 minecraft:black_concrete
 fill ~-155 ~12 ~-159 ~-155 ~13 ~-159 minecraft:black_concrete
 fill ~-155 ~16 ~-159 ~-155 ~17 ~-159 minecraft:black_concrete
-fill ~-153 ~3 ~-159 ~-153 ~4 ~-159 minecraft:bookshelf
-setblock ~-155 ~3 ~-158 minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 setblock ~-148 ~3 ~-158 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-148 ~15 ~-158 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~-147 ~3 ~-159 ~-147 ~3 ~-156 minecraft:black_concrete
 fill ~-162 ~3 ~-157 ~-162 ~7 ~-156 minecraft:obsidian
-fill ~-143 ~3 ~-155 ~-143 ~5 ~-155 minecraft:amethyst_block
 fill ~-125 ~3 ~-155 ~-125 ~5 ~-155 minecraft:purpur_pillar
 fill ~-125 ~7 ~-155 ~-125 ~9 ~-155 minecraft:purpur_pillar
-setblock ~-147 ~3 ~-155 minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 fill ~-124 ~3 ~-155 ~-123 ~5 ~-155 minecraft:black_concrete
 fill ~-124 ~7 ~-155 ~-123 ~9 ~-155 minecraft:black_concrete
+fill ~-143 ~3 ~-155 ~-143 ~5 ~-155 minecraft:amethyst_block
 setblock ~-123 ~3 ~-154 minecraft:cauldron
 fill ~-152 ~3 ~-157 ~-150 ~3 ~-153 minecraft:black_carpet
 fill ~-152 ~7 ~-157 ~-150 ~7 ~-153 minecraft:black_carpet
@@ -307,17 +307,21 @@ fill ~-152 ~15 ~-157 ~-150 ~15 ~-153 minecraft:black_carpet
 fill ~-154 ~3 ~-155 ~-154 ~3 ~-153 minecraft:polished_blackstone
 fill ~-154 ~11 ~-155 ~-154 ~11 ~-153 minecraft:polished_blackstone
 setblock ~-124 ~3 ~-153 minecraft:anvil[facing=east]
-setblock ~-162 ~3 ~-152 minecraft:spruce_planks
 setblock ~-154 ~3 ~-152 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-154 ~11 ~-152 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-162 ~3 ~-152 minecraft:spruce_planks
 fill ~-155 ~3 ~-157 ~-155 ~4 ~-151 minecraft:black_concrete
 fill ~-155 ~8 ~-157 ~-155 ~9 ~-151 minecraft:black_concrete
 fill ~-155 ~12 ~-157 ~-155 ~13 ~-151 minecraft:black_concrete
 fill ~-155 ~16 ~-157 ~-155 ~17 ~-151 minecraft:black_concrete
 fill ~-147 ~3 ~-154 ~-147 ~3 ~-151 minecraft:black_concrete
-setblock ~-150 ~3 ~-151 minecraft:chiseled_bookshelf[facing=north]
 fill ~-152 ~3 ~-151 ~-152 ~4 ~-151 minecraft:bookshelf
 setblock ~-151 ~3 ~-151 minecraft:barrel[facing=up]
+setblock ~-150 ~3 ~-151 minecraft:chiseled_bookshelf[facing=north]
+fill ~-147 ~3 ~-150 ~-147 ~5 ~-150 minecraft:purpur_pillar
+fill ~-147 ~7 ~-150 ~-147 ~9 ~-150 minecraft:purpur_pillar
+fill ~-147 ~11 ~-150 ~-147 ~13 ~-150 minecraft:purpur_pillar
+fill ~-147 ~15 ~-150 ~-147 ~17 ~-150 minecraft:purpur_pillar
 fill ~-154 ~3 ~-150 ~-148 ~3 ~-150 minecraft:black_concrete
 fill ~-154 ~7 ~-150 ~-148 ~7 ~-150 minecraft:black_concrete
 fill ~-154 ~11 ~-150 ~-148 ~11 ~-150 minecraft:black_concrete
@@ -326,16 +330,11 @@ fill ~-155 ~3 ~-150 ~-155 ~5 ~-150 minecraft:purpur_pillar
 fill ~-155 ~7 ~-150 ~-155 ~9 ~-150 minecraft:purpur_pillar
 fill ~-155 ~11 ~-150 ~-155 ~13 ~-150 minecraft:purpur_pillar
 fill ~-155 ~15 ~-150 ~-155 ~17 ~-150 minecraft:purpur_pillar
-fill ~-147 ~3 ~-150 ~-147 ~5 ~-150 minecraft:purpur_pillar
-fill ~-147 ~7 ~-150 ~-147 ~9 ~-150 minecraft:purpur_pillar
-fill ~-147 ~11 ~-150 ~-147 ~13 ~-150 minecraft:purpur_pillar
-fill ~-147 ~15 ~-150 ~-147 ~17 ~-150 minecraft:purpur_pillar
 fill ~-125 ~3 ~-154 ~-125 ~3 ~-149 minecraft:black_concrete
 fill ~-125 ~7 ~-154 ~-125 ~7 ~-149 minecraft:black_concrete
 fill ~-124 ~3 ~-148 ~-124 ~4 ~-148 minecraft:black_concrete
 fill ~-125 ~3 ~-148 ~-125 ~5 ~-148 minecraft:purpur_pillar
 fill ~-125 ~7 ~-148 ~-125 ~9 ~-148 minecraft:purpur_pillar
-setblock ~-123 ~3 ~-148 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~-141 ~3 ~-149 ~-141 ~3 ~-145 minecraft:purpur_block
 fill ~-148 ~3 ~-144 ~-148 ~4 ~-144 minecraft:amethyst_block
 fill ~-136 ~3 ~-144 ~-136 ~4 ~-144 minecraft:amethyst_block
@@ -371,6 +370,10 @@ setblock ~-144 ~3 ~-125 minecraft:obsidian
 setblock ~-143 ~3 ~-125 minecraft:end_stone
 setblock ~-124 ~3 ~-124 minecraft:end_stone_bricks
 fill ~-139 ~4 ~-162 ~-136 ~4 ~-162 minecraft:purpur_slab
+fill ~-150 ~4 ~-160 ~-149 ~5 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~8 ~-160 ~-149 ~9 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~12 ~-160 ~-149 ~13 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~16 ~-160 ~-149 ~17 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-154 ~4 ~-160 ~-151 ~5 ~-160 minecraft:black_concrete
 fill ~-154 ~8 ~-160 ~-151 ~9 ~-160 minecraft:black_concrete
 fill ~-154 ~12 ~-160 ~-151 ~13 ~-160 minecraft:black_concrete
@@ -379,10 +382,6 @@ fill ~-148 ~4 ~-160 ~-148 ~5 ~-160 minecraft:black_concrete
 fill ~-148 ~8 ~-160 ~-148 ~9 ~-160 minecraft:black_concrete
 fill ~-148 ~12 ~-160 ~-148 ~13 ~-160 minecraft:black_concrete
 fill ~-148 ~16 ~-160 ~-148 ~17 ~-160 minecraft:black_concrete
-fill ~-150 ~4 ~-160 ~-149 ~5 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~8 ~-160 ~-149 ~9 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~12 ~-160 ~-149 ~13 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~16 ~-160 ~-149 ~17 ~-160 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-125 ~4 ~-161 ~-125 ~4 ~-159 minecraft:end_stone_brick_slab
 fill ~-147 ~4 ~-159 ~-147 ~5 ~-159 minecraft:black_concrete
 fill ~-147 ~8 ~-159 ~-147 ~9 ~-159 minecraft:black_concrete
@@ -390,13 +389,11 @@ fill ~-147 ~12 ~-159 ~-147 ~13 ~-159 minecraft:black_concrete
 fill ~-147 ~16 ~-159 ~-147 ~17 ~-159 minecraft:black_concrete
 setblock ~-148 ~4 ~-158 minecraft:spruce_pressure_plate
 setblock ~-148 ~16 ~-158 minecraft:spruce_pressure_plate
-setblock ~-155 ~4 ~-158 minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~-147 ~4 ~-158 ~-147 ~5 ~-158 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~8 ~-158 ~-147 ~9 ~-158 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~12 ~-158 ~-147 ~13 ~-158 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~16 ~-158 ~-147 ~17 ~-158 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~4 ~-157 ~-147 ~5 ~-156 minecraft:black_concrete
-setblock ~-147 ~4 ~-155 minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 fill ~-154 ~4 ~-155 ~-154 ~4 ~-154 minecraft:polished_blackstone
 fill ~-154 ~12 ~-155 ~-154 ~12 ~-154 minecraft:polished_blackstone
 fill ~-147 ~4 ~-154 ~-147 ~5 ~-154 minecraft:black_concrete
@@ -405,10 +402,10 @@ fill ~-147 ~12 ~-154 ~-147 ~13 ~-154 minecraft:black_concrete
 fill ~-147 ~16 ~-154 ~-147 ~17 ~-154 minecraft:black_concrete
 fill ~-125 ~4 ~-154 ~-125 ~5 ~-154 minecraft:black_concrete
 fill ~-125 ~8 ~-154 ~-125 ~9 ~-154 minecraft:black_concrete
-setblock ~-154 ~4 ~-153 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
-setblock ~-154 ~12 ~-153 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 fill ~-125 ~4 ~-153 ~-125 ~5 ~-153 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-125 ~8 ~-153 ~-125 ~9 ~-153 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~-154 ~4 ~-153 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-154 ~12 ~-153 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 fill ~-147 ~4 ~-153 ~-147 ~5 ~-152 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~8 ~-153 ~-147 ~9 ~-152 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~12 ~-153 ~-147 ~13 ~-152 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -417,6 +414,10 @@ fill ~-147 ~4 ~-151 ~-147 ~5 ~-151 minecraft:black_concrete
 fill ~-147 ~8 ~-151 ~-147 ~9 ~-151 minecraft:black_concrete
 fill ~-147 ~12 ~-151 ~-147 ~13 ~-151 minecraft:black_concrete
 fill ~-147 ~16 ~-151 ~-147 ~17 ~-151 minecraft:black_concrete
+fill ~-150 ~4 ~-150 ~-149 ~5 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~8 ~-150 ~-149 ~9 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~12 ~-150 ~-149 ~13 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-150 ~16 ~-150 ~-149 ~17 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-154 ~4 ~-150 ~-151 ~5 ~-150 minecraft:black_concrete
 fill ~-154 ~8 ~-150 ~-151 ~9 ~-150 minecraft:black_concrete
 fill ~-154 ~12 ~-150 ~-151 ~13 ~-150 minecraft:black_concrete
@@ -425,13 +426,8 @@ fill ~-148 ~4 ~-150 ~-148 ~5 ~-150 minecraft:black_concrete
 fill ~-148 ~8 ~-150 ~-148 ~9 ~-150 minecraft:black_concrete
 fill ~-148 ~12 ~-150 ~-148 ~13 ~-150 minecraft:black_concrete
 fill ~-148 ~16 ~-150 ~-148 ~17 ~-150 minecraft:black_concrete
-fill ~-150 ~4 ~-150 ~-149 ~5 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~8 ~-150 ~-149 ~9 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~12 ~-150 ~-149 ~13 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-150 ~16 ~-150 ~-149 ~17 ~-150 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-125 ~4 ~-152 ~-125 ~5 ~-149 minecraft:black_concrete
 fill ~-125 ~8 ~-152 ~-125 ~9 ~-149 minecraft:black_concrete
-setblock ~-123 ~4 ~-148 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~-141 ~4 ~-149 ~-141 ~4 ~-145 minecraft:purpur_slab
 fill ~-123 ~4 ~-144 ~-123 ~4 ~-140 minecraft:end_stone_brick_slab
 setblock ~-149 ~4 ~-135 minecraft:obsidian
@@ -447,9 +443,9 @@ setblock ~-151 ~5 ~-156 minecraft:end_rod
 setblock ~-151 ~9 ~-156 minecraft:end_rod
 setblock ~-151 ~13 ~-156 minecraft:end_rod
 setblock ~-151 ~17 ~-156 minecraft:end_rod
-setblock ~-147 ~5 ~-155 minecraft:crying_obsidian
 setblock ~-154 ~5 ~-155 minecraft:polished_blackstone
 setblock ~-154 ~13 ~-155 minecraft:polished_blackstone
+setblock ~-147 ~5 ~-155 minecraft:crying_obsidian
 setblock ~-154 ~5 ~-154 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-154 ~13 ~-154 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-151 ~5 ~-152 minecraft:end_rod
@@ -516,8 +512,8 @@ fill ~-133 ~6 ~-130 ~-133 ~6 ~-129 minecraft:purple_stained_glass
 fill ~-134 ~6 ~-128 ~-134 ~6 ~-126 minecraft:purple_stained_glass
 setblock ~-147 ~6 ~-126 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~-135 ~6 ~-125 ~-135 ~6 ~-123 minecraft:purple_stained_glass
-setblock ~-150 ~7 ~-159 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~-152 ~7 ~-159 ~-152 ~8 ~-159 minecraft:bookshelf
+setblock ~-150 ~7 ~-159 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~-148 ~7 ~-158 minecraft:lectern[facing=west]
 setblock ~-154 ~7 ~-157 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-153 ~7 ~-155 minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight]
@@ -573,8 +569,8 @@ setblock ~-130 ~9 ~-131 minecraft:purple_stained_glass
 setblock ~-131 ~9 ~-130 minecraft:purple_stained_glass
 fill ~-132 ~9 ~-129 ~-132 ~9 ~-128 minecraft:purple_stained_glass
 fill ~-133 ~9 ~-127 ~-133 ~9 ~-123 minecraft:purple_stained_glass
-fill ~-152 ~10 ~-155 ~-148 ~10 ~-152 minecraft:polished_blackstone
 fill ~-154 ~10 ~-155 ~-154 ~10 ~-152 minecraft:polished_blackstone
+fill ~-152 ~10 ~-155 ~-148 ~10 ~-152 minecraft:polished_blackstone
 setblock ~-153 ~10 ~-152 minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight]
 fill ~-125 ~10 ~-133 ~-123 ~10 ~-133 minecraft:purple_stained_glass
 fill ~-128 ~10 ~-132 ~-123 ~10 ~-132 minecraft:purple_stained_glass
@@ -584,9 +580,9 @@ setblock ~-131 ~10 ~-129 minecraft:purple_stained_glass
 fill ~-132 ~10 ~-128 ~-131 ~10 ~-128 minecraft:purple_stained_glass
 fill ~-132 ~10 ~-127 ~-132 ~10 ~-126 minecraft:purple_stained_glass
 fill ~-133 ~10 ~-125 ~-132 ~10 ~-123 minecraft:purple_stained_glass
+setblock ~-149 ~11 ~-159 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~-151 ~11 ~-159 minecraft:barrel[facing=up]
 setblock ~-151 ~15 ~-159 minecraft:barrel[facing=up]
-setblock ~-149 ~11 ~-159 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~-154 ~11 ~-158 minecraft:lectern[facing=east]
 setblock ~-148 ~11 ~-152 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-149 ~11 ~-151 minecraft:barrel[facing=up]

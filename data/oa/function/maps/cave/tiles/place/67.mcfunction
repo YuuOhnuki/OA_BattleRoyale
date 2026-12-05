@@ -52,9 +52,9 @@ fill ~103 ~-29 ~63 ~117 ~-29 ~63 minecraft:stone
 fill ~105 ~-29 ~64 ~117 ~-29 ~64 minecraft:stone
 fill ~78 ~-29 ~64 ~104 ~-27 ~64 minecraft:deepslate
 fill ~107 ~-29 ~65 ~117 ~-29 ~65 minecraft:stone
-fill ~78 ~-29 ~65 ~106 ~-28 ~65 minecraft:deepslate
+fill ~78 ~-29 ~65 ~106 ~-27 ~65 minecraft:deepslate
 fill ~108 ~-29 ~66 ~117 ~-29 ~66 minecraft:stone
-fill ~78 ~-29 ~66 ~107 ~-28 ~66 minecraft:deepslate
+fill ~78 ~-29 ~66 ~107 ~-27 ~66 minecraft:deepslate
 fill ~78 ~-29 ~67 ~109 ~-27 ~67 minecraft:deepslate
 fill ~110 ~-29 ~67 ~117 ~-29 ~67 minecraft:stone
 fill ~78 ~-29 ~68 ~110 ~-27 ~68 minecraft:deepslate
@@ -306,16 +306,16 @@ setblock ~117 ~-28 ~75 minecraft:coarse_dirt
 fill ~105 ~-27 ~38 ~106 ~-27 ~38 minecraft:barrel[facing=up,open=false]
 setblock ~117 ~-27 ~38 minecraft:stone
 setblock ~112 ~-27 ~38 minecraft:gravel
-setblock ~110 ~-27 ~38 minecraft:stone
 setblock ~111 ~-27 ~38 minecraft:cobblestone
+setblock ~110 ~-27 ~38 minecraft:stone
 setblock ~117 ~-27 ~39 minecraft:coal_ore
 fill ~107 ~-27 ~46 ~108 ~-19 ~46 minecraft:stone
 fill ~106 ~-27 ~47 ~108 ~-21 ~47 minecraft:stone
-fill ~113 ~-27 ~48 ~113 ~-17 ~48 minecraft:stripped_spruce_log[axis=y]
 fill ~107 ~-27 ~48 ~107 ~-19 ~48 minecraft:stone
 fill ~117 ~-27 ~48 ~117 ~-17 ~48 minecraft:stripped_spruce_log[axis=y]
-fill ~106 ~-27 ~53 ~106 ~-21 ~53 minecraft:stripped_spruce_log[axis=y]
+fill ~113 ~-27 ~48 ~113 ~-17 ~48 minecraft:stripped_spruce_log[axis=y]
 fill ~110 ~-27 ~53 ~110 ~-21 ~53 minecraft:stripped_spruce_log[axis=y]
+fill ~106 ~-27 ~53 ~106 ~-21 ~53 minecraft:stripped_spruce_log[axis=y]
 fill ~106 ~-27 ~54 ~107 ~-27 ~54 minecraft:stone
 setblock ~105 ~-27 ~54 minecraft:gravel
 fill ~107 ~-27 ~55 ~108 ~-27 ~55 minecraft:coarse_dirt
@@ -352,10 +352,8 @@ setblock ~103 ~-27 ~60 minecraft:coarse_dirt
 fill ~107 ~-27 ~60 ~107 ~-26 ~60 minecraft:barrel[facing=up,open=false]
 setblock ~106 ~-27 ~60 minecraft:gravel
 fill ~106 ~-27 ~61 ~106 ~-26 ~61 minecraft:barrel[facing=up,open=false]
-fill ~114 ~-27 ~64 ~114 ~-20 ~64 minecraft:stripped_spruce_log[axis=y]
 fill ~110 ~-27 ~64 ~110 ~-20 ~64 minecraft:stripped_spruce_log[axis=y]
-fill ~78 ~-27 ~65 ~106 ~-27 ~66 minecraft:deepslate
-setblock ~107 ~-27 ~66 minecraft:deepslate_coal_ore
+fill ~114 ~-27 ~64 ~114 ~-20 ~64 minecraft:stripped_spruce_log[axis=y]
 fill ~117 ~-27 ~70 ~117 ~-18 ~71 minecraft:stone
 setblock ~117 ~-26 ~38 minecraft:cobblestone
 setblock ~111 ~-26 ~38 minecraft:gravel
@@ -370,8 +368,7 @@ fill ~78 ~-26 ~59 ~100 ~-23 ~60 minecraft:stone
 setblock ~106 ~-26 ~60 minecraft:spruce_planks
 fill ~78 ~-26 ~61 ~101 ~-24 ~62 minecraft:stone
 fill ~78 ~-26 ~63 ~102 ~-25 ~63 minecraft:stone
-fill ~78 ~-26 ~64 ~104 ~-26 ~64 minecraft:stone
-fill ~78 ~-24 ~64 ~104 ~-23 ~64 minecraft:stone
+fill ~78 ~-26 ~64 ~104 ~-23 ~64 minecraft:stone
 fill ~78 ~-26 ~65 ~106 ~-22 ~65 minecraft:stone
 fill ~78 ~-26 ~66 ~107 ~-23 ~66 minecraft:stone
 fill ~78 ~-26 ~67 ~109 ~-22 ~67 minecraft:stone
@@ -383,8 +380,6 @@ fill ~78 ~-26 ~73 ~114 ~-25 ~74 minecraft:stone
 fill ~78 ~-26 ~75 ~116 ~-22 ~75 minecraft:stone
 fill ~78 ~-26 ~76 ~117 ~-22 ~77 minecraft:stone
 fill ~106 ~-25 ~60 ~107 ~-25 ~60 minecraft:barrel[facing=up,open=false]
-setblock ~104 ~-25 ~64 minecraft:coal_ore
-fill ~78 ~-25 ~64 ~103 ~-25 ~64 minecraft:stone
 fill ~78 ~-24 ~38 ~103 ~-24 ~40 minecraft:stone
 fill ~78 ~-24 ~41 ~104 ~-24 ~54 minecraft:stone
 fill ~78 ~-24 ~63 ~103 ~-22 ~63 minecraft:stone
@@ -422,23 +417,23 @@ fill ~78 ~-21 ~72 ~114 ~-21 ~73 minecraft:stone
 fill ~78 ~-21 ~75 ~117 ~-20 ~77 minecraft:stone
 fill ~78 ~-20 ~38 ~104 ~-20 ~39 minecraft:stone
 fill ~78 ~-20 ~40 ~105 ~-20 ~41 minecraft:stone
-fill ~78 ~-20 ~42 ~104 ~-20 ~42 minecraft:stone
 setblock ~105 ~-20 ~42 minecraft:glowstone
+fill ~78 ~-20 ~42 ~104 ~-20 ~42 minecraft:stone
 fill ~78 ~-20 ~43 ~105 ~-20 ~44 minecraft:stone
 fill ~78 ~-20 ~45 ~104 ~-20 ~45 minecraft:stone
 fill ~78 ~-20 ~46 ~105 ~-20 ~46 minecraft:stone
 fill ~78 ~-20 ~47 ~108 ~-19 ~47 minecraft:stone
 fill ~78 ~-20 ~48 ~105 ~-19 ~48 minecraft:stone
-fill ~78 ~-20 ~49 ~104 ~-20 ~49 minecraft:stone
 setblock ~105 ~-20 ~49 minecraft:glowstone
+fill ~78 ~-20 ~49 ~104 ~-20 ~49 minecraft:stone
 fill ~106 ~-20 ~53 ~110 ~-20 ~53 minecraft:spruce_planks
 fill ~78 ~-20 ~56 ~103 ~-20 ~57 minecraft:stone
 fill ~78 ~-20 ~58 ~102 ~-20 ~60 minecraft:stone
 fill ~78 ~-20 ~61 ~103 ~-20 ~61 minecraft:stone
 fill ~78 ~-20 ~62 ~104 ~-20 ~63 minecraft:stone
 setblock ~105 ~-20 ~63 minecraft:glowstone
-setblock ~112 ~-20 ~64 minecraft:lantern[hanging=true]
 fill ~78 ~-20 ~64 ~107 ~-20 ~64 minecraft:stone
+setblock ~112 ~-20 ~64 minecraft:lantern[hanging=true]
 fill ~78 ~-20 ~65 ~108 ~-20 ~65 minecraft:stone
 fill ~78 ~-20 ~66 ~109 ~-20 ~66 minecraft:stone
 fill ~78 ~-20 ~67 ~111 ~-20 ~67 minecraft:stone
@@ -473,8 +468,8 @@ fill ~78 ~-18 ~49 ~106 ~-18 ~49 minecraft:stone
 fill ~78 ~-18 ~50 ~107 ~-18 ~53 minecraft:stone
 fill ~78 ~-18 ~54 ~106 ~-18 ~54 minecraft:stone
 fill ~78 ~-18 ~55 ~105 ~-18 ~55 minecraft:stone
-fill ~78 ~-18 ~56 ~104 ~-18 ~56 minecraft:stone
 setblock ~105 ~-18 ~56 minecraft:glowstone
+fill ~78 ~-18 ~56 ~104 ~-18 ~56 minecraft:stone
 fill ~78 ~-18 ~57 ~105 ~-18 ~57 minecraft:stone
 fill ~78 ~-18 ~58 ~104 ~-18 ~60 minecraft:stone
 fill ~78 ~-18 ~61 ~107 ~-18 ~62 minecraft:stone

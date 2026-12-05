@@ -138,9 +138,9 @@ setblock ~-45 ~-29 ~73 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~-47 ~-29 ~74 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~-44 ~-29 ~75 ~-43 ~-29 ~75 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~-49 ~-29 ~75 minecraft:amethyst_cluster[facing=up,waterlogged=false]
+fill ~-70 ~-29 ~77 ~-70 ~-11 ~77 minecraft:ladder[facing=south,waterlogged=false]
 setblock ~-67 ~-29 ~77 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~-63 ~-29 ~77 minecraft:amethyst_cluster[facing=up,waterlogged=false]
-fill ~-70 ~-29 ~77 ~-70 ~-11 ~77 minecraft:ladder[facing=south,waterlogged=false]
 fill ~-82 ~-28 ~38 ~-43 ~-5 ~65 minecraft:end_stone
 fill ~-82 ~-28 ~66 ~-45 ~-4 ~66 minecraft:end_stone
 fill ~-82 ~-28 ~67 ~-47 ~-4 ~67 minecraft:end_stone
@@ -337,13 +337,13 @@ fill ~-64 ~-3 ~40 ~-55 ~-3 ~40 minecraft:end_stone
 fill ~-82 ~-3 ~40 ~-66 ~-3 ~41 minecraft:end_stone
 fill ~-65 ~-3 ~40 ~-65 ~-3 ~41 minecraft:end_stone_bricks
 fill ~-44 ~-3 ~41 ~-43 ~-3 ~41 minecraft:end_stone
-fill ~-46 ~-3 ~41 ~-46 ~-2 ~41 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-64 ~-3 ~41 ~-56 ~-3 ~41 minecraft:end_stone
-fill ~-56 ~-3 ~42 ~-56 ~1 ~42 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-82 ~-3 ~42 ~-57 ~-3 ~42 minecraft:end_stone
+fill ~-46 ~-3 ~41 ~-46 ~-2 ~41 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-43 ~-3 ~42 minecraft:end_stone
-setblock ~-56 ~-3 ~43 minecraft:chorus_flower[age=5]
+fill ~-82 ~-3 ~42 ~-57 ~-3 ~42 minecraft:end_stone
+fill ~-56 ~-3 ~42 ~-56 ~1 ~42 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-3 ~43 ~-58 ~-3 ~43 minecraft:end_stone
+setblock ~-56 ~-3 ~43 minecraft:chorus_flower[age=5]
 fill ~-82 ~-3 ~44 ~-73 ~-3 ~44 minecraft:end_stone
 fill ~-65 ~-3 ~44 ~-59 ~-3 ~44 minecraft:end_stone
 fill ~-71 ~-3 ~44 ~-69 ~-3 ~44 minecraft:end_stone
@@ -352,22 +352,20 @@ setblock ~-72 ~-3 ~44 minecraft:end_stone_bricks
 setblock ~-68 ~-3 ~44 minecraft:end_stone_bricks
 fill ~-58 ~-3 ~44 ~-58 ~-3 ~45 minecraft:end_stone_bricks
 fill ~-66 ~-3 ~44 ~-66 ~-3 ~45 minecraft:end_stone_bricks
-fill ~-48 ~-3 ~45 ~-48 ~0 ~45 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-69 ~-3 ~45 ~-67 ~-3 ~45 minecraft:end_stone
 setblock ~-62 ~-3 ~45 minecraft:end_stone_bricks
 fill ~-82 ~-3 ~45 ~-71 ~-3 ~45 minecraft:end_stone
 fill ~-65 ~-3 ~45 ~-63 ~-3 ~45 minecraft:end_stone
-setblock ~-49 ~-3 ~45 minecraft:barrel[facing=up,open=false]
-fill ~-56 ~-3 ~45 ~-56 ~-2 ~45 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-70 ~-3 ~45 minecraft:end_stone_bricks
 fill ~-61 ~-3 ~45 ~-59 ~-3 ~45 minecraft:end_stone
-setblock ~-50 ~-3 ~45 minecraft:chest[facing=west,type=single,waterlogged=false]
+fill ~-48 ~-3 ~45 ~-48 ~0 ~45 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-56 ~-3 ~45 ~-56 ~-2 ~45 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-54 ~-3 ~46 ~-54 ~-2 ~46 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-71 ~-3 ~46 ~-69 ~-3 ~46 minecraft:end_stone
 fill ~-67 ~-3 ~46 ~-58 ~-3 ~46 minecraft:end_stone
 fill ~-82 ~-3 ~46 ~-73 ~-3 ~46 minecraft:end_stone
 setblock ~-72 ~-3 ~46 minecraft:end_stone_bricks
 setblock ~-68 ~-3 ~46 minecraft:end_stone_bricks
-fill ~-54 ~-3 ~46 ~-54 ~-2 ~46 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-3 ~47 ~-74 ~-3 ~47 minecraft:end_stone
 setblock ~-58 ~-3 ~47 minecraft:end_stone_bricks
 fill ~-72 ~-3 ~47 ~-70 ~-3 ~47 minecraft:end_stone
@@ -393,9 +391,9 @@ fill ~-60 ~-3 ~49 ~-59 ~-3 ~49 minecraft:end_stone
 fill ~-49 ~-3 ~50 ~-49 ~-1 ~50 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-82 ~-3 ~50 ~-58 ~-3 ~50 minecraft:end_stone
 setblock ~-57 ~-3 ~50 minecraft:end_stone_bricks
-fill ~-54 ~-3 ~51 ~-54 ~-2 ~51 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-72 ~-3 ~51 minecraft:end_stone_bricks
 fill ~-71 ~-3 ~51 ~-57 ~-3 ~51 minecraft:end_stone
+fill ~-54 ~-3 ~51 ~-54 ~-2 ~51 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-3 ~51 ~-73 ~-3 ~51 minecraft:end_stone
 fill ~-82 ~-3 ~52 ~-69 ~-3 ~52 minecraft:end_stone
 setblock ~-68 ~-3 ~52 minecraft:end_stone_bricks
@@ -416,8 +414,8 @@ setblock ~-70 ~-3 ~55 minecraft:end_stone_bricks
 setblock ~-66 ~-3 ~55 minecraft:end_stone_bricks
 fill ~-55 ~-3 ~56 ~-54 ~-3 ~56 minecraft:smooth_quartz
 fill ~-82 ~-3 ~56 ~-74 ~-3 ~56 minecraft:end_stone
-fill ~-43 ~-3 ~56 ~-43 ~0 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-73 ~-3 ~56 minecraft:end_stone_bricks
+fill ~-43 ~-3 ~56 ~-43 ~0 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-72 ~-3 ~56 ~-57 ~-3 ~56 minecraft:end_stone
 setblock ~-56 ~-3 ~56 minecraft:end_stone_bricks
 fill ~-55 ~-3 ~57 ~-54 ~-3 ~57 minecraft:end_stone_bricks
@@ -442,9 +440,9 @@ fill ~-71 ~-3 ~59 ~-70 ~-3 ~59 minecraft:end_stone
 fill ~-57 ~-3 ~59 ~-54 ~-3 ~59 minecraft:end_stone_bricks
 setblock ~-69 ~-3 ~59 minecraft:end_stone_bricks
 setblock ~-72 ~-3 ~59 minecraft:end_stone_bricks
+fill ~-49 ~-3 ~60 ~-49 ~0 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-54 ~-3 ~60 minecraft:smooth_quartz
 fill ~-58 ~-3 ~60 ~-55 ~-3 ~60 minecraft:end_stone_bricks
-fill ~-49 ~-3 ~60 ~-49 ~0 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-53 ~-3 ~60 ~-52 ~-3 ~60 minecraft:end_stone
 fill ~-82 ~-3 ~60 ~-59 ~-3 ~61 minecraft:end_stone
 fill ~-58 ~-3 ~61 ~-56 ~-3 ~61 minecraft:end_stone_bricks
@@ -542,16 +540,16 @@ setblock ~-67 ~-3 ~74 minecraft:end_stone_brick_wall[east=low,west=none,south=no
 setblock ~-65 ~-3 ~74 minecraft:end_stone
 setblock ~-43 ~-2 ~38 minecraft:end_stone
 fill ~-82 ~-2 ~38 ~-80 ~-2 ~38 minecraft:end_stone
-fill ~-78 ~-2 ~38 ~-71 ~-2 ~38 minecraft:end_stone
 fill ~-58 ~-2 ~38 ~-58 ~0 ~38 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-78 ~-2 ~38 ~-71 ~-2 ~38 minecraft:end_stone
 setblock ~-79 ~-2 ~38 minecraft:end_stone_bricks
 fill ~-67 ~-2 ~38 ~-67 ~-2 ~39 minecraft:purpur_block
 setblock ~-72 ~-2 ~39 minecraft:end_stone
 setblock ~-76 ~-2 ~39 minecraft:end_stone_bricks
 setblock ~-73 ~-2 ~39 minecraft:end_stone_bricks
-fill ~-53 ~-2 ~39 ~-53 ~0 ~39 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-75 ~-2 ~39 ~-74 ~-2 ~39 minecraft:end_stone
 setblock ~-43 ~-2 ~39 minecraft:end_stone_bricks
+fill ~-53 ~-2 ~39 ~-53 ~0 ~39 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~39 ~-77 ~-2 ~39 minecraft:end_stone
 fill ~-82 ~-2 ~40 ~-73 ~-2 ~40 minecraft:end_stone
 fill ~-77 ~-2 ~41 ~-73 ~-2 ~41 minecraft:end_stone
@@ -561,8 +559,8 @@ fill ~-67 ~-2 ~42 ~-67 ~-1 ~42 minecraft:chorus_plant[down=true,up=true,north=fa
 setblock ~-63 ~-2 ~43 minecraft:chorus_flower[age=5]
 fill ~-66 ~-2 ~44 ~-65 ~0 ~44 minecraft:obsidian
 fill ~-82 ~-2 ~42 ~-74 ~-2 ~45 minecraft:end_stone
-fill ~-58 ~-2 ~45 ~-58 ~-1 ~45 minecraft:amethyst_block
 fill ~-66 ~-2 ~45 ~-66 ~0 ~45 minecraft:obsidian
+fill ~-58 ~-2 ~45 ~-58 ~-1 ~45 minecraft:amethyst_block
 fill ~-82 ~-2 ~46 ~-80 ~-2 ~46 minecraft:end_stone
 fill ~-78 ~-2 ~46 ~-74 ~-2 ~46 minecraft:end_stone
 fill ~-72 ~-2 ~46 ~-72 ~-1 ~46 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
@@ -576,46 +574,46 @@ fill ~-82 ~-2 ~49 ~-74 ~-2 ~49 minecraft:end_stone
 fill ~-82 ~-2 ~50 ~-76 ~-2 ~50 minecraft:end_stone
 setblock ~-75 ~-2 ~50 minecraft:end_stone_bricks
 setblock ~-74 ~-2 ~50 minecraft:end_stone
-fill ~-67 ~-2 ~51 ~-67 ~-1 ~51 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-57 ~-2 ~51 ~-57 ~-1 ~51 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-67 ~-2 ~51 ~-67 ~-1 ~51 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~51 ~-74 ~-2 ~52 minecraft:end_stone
 fill ~-73 ~-2 ~52 ~-73 ~-1 ~52 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-61 ~-2 ~52 ~-61 ~1 ~52 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~53 ~-79 ~-2 ~53 minecraft:end_stone
 setblock ~-78 ~-2 ~53 minecraft:end_stone_bricks
-fill ~-77 ~-2 ~53 ~-76 ~-2 ~53 minecraft:end_stone
 fill ~-58 ~-2 ~53 ~-58 ~2 ~53 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-77 ~-2 ~53 ~-76 ~-2 ~53 minecraft:end_stone
 setblock ~-74 ~-2 ~53 minecraft:end_stone
 setblock ~-75 ~-2 ~53 minecraft:end_stone_bricks
 fill ~-82 ~-2 ~54 ~-74 ~-2 ~54 minecraft:end_stone
 setblock ~-73 ~-2 ~54 minecraft:chorus_flower[age=5]
 fill ~-82 ~-2 ~55 ~-75 ~-2 ~55 minecraft:end_stone
-fill ~-67 ~-2 ~55 ~-67 ~2 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-69 ~-2 ~55 ~-69 ~0 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-setblock ~-74 ~-2 ~55 minecraft:end_stone_bricks
 fill ~-64 ~-2 ~55 ~-64 ~2 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-59 ~-2 ~56 ~-59 ~1 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-67 ~-2 ~55 ~-67 ~2 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+setblock ~-74 ~-2 ~55 minecraft:end_stone_bricks
+fill ~-69 ~-2 ~55 ~-69 ~0 ~55 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-62 ~-2 ~56 ~-62 ~0 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-73 ~-2 ~56 ~-73 ~1 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-59 ~-2 ~56 ~-59 ~1 ~56 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~56 ~-74 ~-2 ~58 minecraft:end_stone
 fill ~-66 ~-2 ~58 ~-66 ~1 ~58 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~59 ~-78 ~-2 ~59 minecraft:end_stone
-fill ~-69 ~-2 ~59 ~-69 ~1 ~59 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-61 ~-2 ~59 ~-61 ~1 ~59 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-54 ~-2 ~59 ~-54 ~0 ~59 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-61 ~-2 ~59 ~-61 ~1 ~59 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-69 ~-2 ~59 ~-69 ~1 ~59 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-77 ~-2 ~59 ~-77 ~-2 ~60 minecraft:end_stone_bricks
 fill ~-76 ~-2 ~59 ~-74 ~-2 ~60 minecraft:end_stone
 setblock ~-80 ~-2 ~60 minecraft:end_stone_bricks
-fill ~-72 ~-2 ~60 ~-72 ~-1 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~60 ~-81 ~-2 ~60 minecraft:end_stone
 fill ~-79 ~-2 ~60 ~-78 ~-2 ~60 minecraft:end_stone
+fill ~-72 ~-2 ~60 ~-72 ~-1 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~61 ~-80 ~-2 ~61 minecraft:end_stone
-fill ~-70 ~-2 ~61 ~-70 ~2 ~61 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-78 ~-2 ~61 ~-74 ~-2 ~61 minecraft:end_stone
-fill ~-65 ~-2 ~61 ~-65 ~-1 ~61 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-70 ~-2 ~61 ~-70 ~2 ~61 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-79 ~-2 ~61 minecraft:end_stone_bricks
-fill ~-52 ~-2 ~62 ~-52 ~2 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-65 ~-2 ~61 ~-65 ~-1 ~61 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~62 ~-74 ~-2 ~62 minecraft:end_stone
+fill ~-52 ~-2 ~62 ~-52 ~2 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-2 ~63 ~-75 ~-2 ~63 minecraft:end_stone
 fill ~-60 ~-2 ~63 ~-60 ~0 ~63 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-74 ~-2 ~63 minecraft:end_stone_bricks
@@ -663,16 +661,16 @@ fill ~-82 ~-1 ~38 ~-81 ~-1 ~39 minecraft:end_stone
 fill ~-79 ~-1 ~39 ~-79 ~3 ~39 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-81 ~-1 ~40 minecraft:end_stone
 setblock ~-82 ~-1 ~40 minecraft:end_stone_bricks
-setblock ~-82 ~-1 ~41 minecraft:end_stone
-setblock ~-46 ~-1 ~41 minecraft:chorus_flower[age=5]
 fill ~-79 ~-1 ~41 ~-79 ~3 ~41 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+setblock ~-46 ~-1 ~41 minecraft:chorus_flower[age=5]
+setblock ~-82 ~-1 ~41 minecraft:end_stone
 setblock ~-82 ~-1 ~42 minecraft:end_stone_bricks
 fill ~-79 ~-1 ~43 ~-79 ~1 ~43 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-1 ~43 ~-82 ~-1 ~44 minecraft:end_stone
 setblock ~-56 ~-1 ~45 minecraft:chorus_flower[age=5]
 setblock ~-54 ~-1 ~46 minecraft:chorus_flower[age=5]
-fill ~-80 ~-1 ~48 ~-80 ~2 ~48 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-78 ~-1 ~48 ~-78 ~3 ~48 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-80 ~-1 ~48 ~-80 ~2 ~48 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-54 ~-1 ~51 minecraft:chorus_flower[age=5]
 fill ~-82 ~-1 ~45 ~-81 ~-1 ~54 minecraft:end_stone
 fill ~-79 ~-1 ~54 ~-79 ~2 ~54 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
@@ -681,8 +679,8 @@ fill ~-82 ~-1 ~55 ~-82 ~-1 ~56 minecraft:end_stone_bricks
 fill ~-81 ~-1 ~55 ~-81 ~-1 ~56 minecraft:end_stone
 fill ~-77 ~-1 ~57 ~-77 ~2 ~57 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-76 ~-1 ~59 ~-76 ~0 ~59 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-80 ~-1 ~62 ~-80 ~0 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-74 ~-1 ~62 ~-74 ~2 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
+fill ~-80 ~-1 ~62 ~-80 ~0 ~62 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~-1 ~57 ~-81 ~-1 ~63 minecraft:end_stone
 fill ~-77 ~-1 ~63 ~-77 ~0 ~63 minecraft:amethyst_block
 fill ~-81 ~-1 ~64 ~-80 ~-1 ~64 minecraft:end_stone
@@ -708,13 +706,13 @@ fill ~-82 ~0 ~42 ~-82 ~2 ~42 minecraft:chorus_plant[down=true,up=true,north=fals
 setblock ~-58 ~0 ~45 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~-72 ~0 ~46 minecraft:chorus_flower[age=5]
 setblock ~-49 ~0 ~50 minecraft:lantern[hanging=false]
-setblock ~-57 ~0 ~51 minecraft:chorus_flower[age=5]
 setblock ~-67 ~0 ~51 minecraft:chorus_flower[age=5]
+setblock ~-57 ~0 ~51 minecraft:chorus_flower[age=5]
 setblock ~-73 ~0 ~52 minecraft:chorus_flower[age=5]
 fill ~-81 ~0 ~53 ~-81 ~4 ~53 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 fill ~-82 ~0 ~57 ~-82 ~2 ~57 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
-fill ~-81 ~0 ~60 ~-81 ~3 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-72 ~0 ~60 minecraft:chorus_flower[age=5]
+fill ~-81 ~0 ~60 ~-81 ~3 ~60 minecraft:chorus_plant[down=true,up=true,north=false,south=false,east=false,west=false]
 setblock ~-65 ~0 ~61 minecraft:chorus_flower[age=5]
 fill ~-82 ~0 ~64 ~-82 ~0 ~65 minecraft:obsidian
 setblock ~-82 ~0 ~66 minecraft:end_stone
@@ -727,8 +725,8 @@ fill ~-66 ~1 ~44 ~-66 ~1 ~45 minecraft:obsidian
 setblock ~-48 ~1 ~45 minecraft:chorus_flower[age=5]
 setblock ~-51 ~1 ~48 minecraft:chorus_flower[age=5]
 setblock ~-69 ~1 ~55 minecraft:chorus_flower[age=5]
-setblock ~-62 ~1 ~56 minecraft:chorus_flower[age=5]
 setblock ~-43 ~1 ~56 minecraft:chorus_flower[age=5]
+setblock ~-62 ~1 ~56 minecraft:chorus_flower[age=5]
 setblock ~-54 ~1 ~59 minecraft:lantern[hanging=false]
 setblock ~-76 ~1 ~59 minecraft:chorus_flower[age=5]
 setblock ~-49 ~1 ~60 minecraft:chorus_flower[age=5]
@@ -755,8 +753,8 @@ setblock ~-64 ~3 ~55 minecraft:chorus_flower[age=5]
 setblock ~-82 ~3 ~57 minecraft:chorus_flower[age=5]
 setblock ~-77 ~3 ~57 minecraft:chorus_flower[age=5]
 setblock ~-70 ~3 ~61 minecraft:chorus_flower[age=5]
-setblock ~-52 ~3 ~62 minecraft:chorus_flower[age=5]
 setblock ~-74 ~3 ~62 minecraft:chorus_flower[age=5]
+setblock ~-52 ~3 ~62 minecraft:chorus_flower[age=5]
 setblock ~-81 ~3 ~72 minecraft:obsidian
 setblock ~-79 ~4 ~39 minecraft:chorus_flower[age=5]
 setblock ~-79 ~4 ~41 minecraft:chorus_flower[age=5]

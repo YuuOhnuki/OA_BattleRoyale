@@ -306,8 +306,8 @@ fill ~-152 ~0 ~-47 ~-150 ~0 ~-47 minecraft:snow_block
 setblock ~-139 ~0 ~-47 minecraft:snow_block
 setblock ~-149 ~0 ~-47 minecraft:packed_ice
 setblock ~-140 ~0 ~-47 minecraft:packed_ice
-setblock ~-145 ~0 ~-46 minecraft:cobblestone
 setblock ~-151 ~0 ~-46 minecraft:packed_ice
+setblock ~-145 ~0 ~-46 minecraft:cobblestone
 fill ~-150 ~0 ~-46 ~-146 ~0 ~-46 minecraft:snow_block
 fill ~-144 ~0 ~-46 ~-140 ~0 ~-46 minecraft:snow_block
 setblock ~-149 ~0 ~-45 minecraft:snow_block
@@ -333,46 +333,44 @@ setblock ~-148 ~1 ~-59 minecraft:deepslate_tiles
 setblock ~-147 ~1 ~-59 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-144 ~1 ~-58 minecraft:deepslate_tiles
 setblock ~-148 ~1 ~-57 minecraft:deepslate_tiles
-fill ~-148 ~1 ~-53 ~-148 ~3 ~-53 minecraft:stripped_oak_log
 fill ~-147 ~1 ~-53 ~-143 ~1 ~-53 minecraft:white_terracotta
+fill ~-148 ~1 ~-53 ~-148 ~3 ~-53 minecraft:stripped_oak_log
 fill ~-142 ~1 ~-53 ~-142 ~3 ~-53 minecraft:stripped_oak_log
 fill ~-144 ~1 ~-52 ~-144 ~2 ~-52 minecraft:bookshelf
 setblock ~-143 ~1 ~-51 minecraft:crafting_table
 setblock ~-145 ~1 ~-50 minecraft:red_carpet
 setblock ~-143 ~1 ~-50 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-147 ~1 ~-49 ~-147 ~2 ~-49 minecraft:bookshelf
-fill ~-142 ~1 ~-52 ~-142 ~1 ~-48 minecraft:white_terracotta
-fill ~-142 ~6 ~-52 ~-142 ~6 ~-48 minecraft:white_terracotta
 fill ~-148 ~1 ~-52 ~-148 ~1 ~-48 minecraft:white_terracotta
 fill ~-148 ~6 ~-52 ~-148 ~6 ~-48 minecraft:white_terracotta
-fill ~-148 ~1 ~-47 ~-148 ~3 ~-47 minecraft:stripped_oak_log
-setblock ~-145 ~1 ~-47 minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~-142 ~1 ~-52 ~-142 ~1 ~-48 minecraft:white_terracotta
+fill ~-142 ~6 ~-52 ~-142 ~6 ~-48 minecraft:white_terracotta
 fill ~-147 ~1 ~-47 ~-146 ~3 ~-47 minecraft:white_terracotta
-fill ~-142 ~1 ~-47 ~-142 ~3 ~-47 minecraft:stripped_oak_log
+fill ~-148 ~1 ~-47 ~-148 ~3 ~-47 minecraft:stripped_oak_log
 fill ~-144 ~1 ~-47 ~-143 ~3 ~-47 minecraft:white_terracotta
+fill ~-142 ~1 ~-47 ~-142 ~3 ~-47 minecraft:stripped_oak_log
 fill ~-145 ~2 ~-65 ~-144 ~2 ~-65 minecraft:polished_deepslate
 fill ~-145 ~2 ~-64 ~-141 ~2 ~-64 minecraft:polished_deepslate
 fill ~-146 ~2 ~-63 ~-141 ~2 ~-63 minecraft:polished_deepslate
 fill ~-146 ~2 ~-62 ~-142 ~2 ~-62 minecraft:polished_deepslate
 fill ~-145 ~2 ~-61 ~-143 ~2 ~-61 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
-setblock ~-142 ~2 ~-61 minecraft:deepslate_tiles
 setblock ~-147 ~2 ~-61 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+setblock ~-142 ~2 ~-61 minecraft:deepslate_tiles
 setblock ~-143 ~2 ~-60 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-147 ~2 ~-60 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
-setblock ~-143 ~2 ~-59 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-148 ~2 ~-59 minecraft:lantern[hanging=false]
+setblock ~-143 ~2 ~-59 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-144 ~2 ~-58 minecraft:lantern[hanging=false]
 setblock ~-148 ~2 ~-57 minecraft:lantern[hanging=false]
-fill ~-146 ~2 ~-53 ~-145 ~3 ~-53 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-144 ~2 ~-53 ~-143 ~3 ~-53 minecraft:white_terracotta
+fill ~-146 ~2 ~-53 ~-145 ~3 ~-53 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-147 ~2 ~-53 ~-147 ~3 ~-53 minecraft:white_terracotta
-fill ~-142 ~2 ~-52 ~-142 ~3 ~-52 minecraft:white_terracotta
 fill ~-148 ~2 ~-52 ~-148 ~3 ~-52 minecraft:white_terracotta
+fill ~-142 ~2 ~-52 ~-142 ~3 ~-52 minecraft:white_terracotta
 fill ~-148 ~2 ~-51 ~-148 ~3 ~-50 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-142 ~2 ~-51 ~-142 ~3 ~-50 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-148 ~2 ~-49 ~-148 ~3 ~-48 minecraft:white_terracotta
 fill ~-142 ~2 ~-49 ~-142 ~3 ~-48 minecraft:white_terracotta
-setblock ~-145 ~2 ~-47 minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~-154 ~3 ~-82 ~-123 ~5 ~-82 minecraft:dirt
 fill ~-153 ~3 ~-81 ~-123 ~5 ~-81 minecraft:dirt
 fill ~-151 ~3 ~-80 ~-123 ~5 ~-80 minecraft:dirt
@@ -388,26 +386,26 @@ fill ~-123 ~3 ~-71 ~-123 ~5 ~-71 minecraft:dirt
 fill ~-143 ~3 ~-68 ~-139 ~3 ~-68 minecraft:polished_deepslate
 fill ~-144 ~3 ~-67 ~-139 ~3 ~-67 minecraft:polished_deepslate
 fill ~-144 ~3 ~-66 ~-140 ~3 ~-66 minecraft:polished_deepslate
-fill ~-143 ~3 ~-65 ~-140 ~3 ~-65 minecraft:polished_deepslate
 setblock ~-144 ~3 ~-65 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-145 ~3 ~-65 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+fill ~-143 ~3 ~-65 ~-140 ~3 ~-65 minecraft:polished_deepslate
 setblock ~-145 ~3 ~-64 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-141 ~3 ~-64 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~-146 ~3 ~-63 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-141 ~3 ~-63 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
-setblock ~-146 ~3 ~-62 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~-146 ~3 ~-63 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-142 ~3 ~-62 minecraft:deepslate_tiles
+setblock ~-146 ~3 ~-62 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-142 ~3 ~-61 minecraft:lantern[hanging=false]
 setblock ~-146 ~3 ~-50 minecraft:lantern[hanging=true]
 setblock ~-145 ~3 ~-47 minecraft:stripped_oak_log
 fill ~-142 ~4 ~-71 ~-137 ~4 ~-71 minecraft:polished_deepslate
 fill ~-142 ~4 ~-70 ~-138 ~4 ~-70 minecraft:polished_deepslate
 fill ~-143 ~4 ~-69 ~-138 ~4 ~-69 minecraft:polished_deepslate
+setblock ~-139 ~4 ~-68 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~-143 ~4 ~-68 minecraft:deepslate_tiles
 fill ~-142 ~4 ~-68 ~-140 ~4 ~-68 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
-setblock ~-139 ~4 ~-68 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~-139 ~4 ~-67 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-144 ~4 ~-67 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+setblock ~-139 ~4 ~-67 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-144 ~4 ~-66 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-140 ~4 ~-66 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-140 ~4 ~-65 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
@@ -420,8 +418,8 @@ fill ~-148 ~4 ~-47 ~-142 ~4 ~-47 minecraft:stripped_oak_log
 fill ~-140 ~5 ~-74 ~-139 ~5 ~-74 minecraft:polished_deepslate
 fill ~-140 ~5 ~-73 ~-136 ~5 ~-73 minecraft:polished_deepslate
 fill ~-141 ~5 ~-72 ~-136 ~5 ~-72 minecraft:polished_deepslate
-fill ~-140 ~5 ~-71 ~-138 ~5 ~-71 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-142 ~5 ~-71 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+fill ~-140 ~5 ~-71 ~-138 ~5 ~-71 minecraft:polished_deepslate_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-137 ~5 ~-71 minecraft:deepslate_tiles
 setblock ~-138 ~5 ~-70 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 setblock ~-142 ~5 ~-70 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
@@ -506,30 +504,30 @@ setblock ~-123 ~6 ~-73 minecraft:grass_block
 setblock ~-140 ~6 ~-73 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-126 ~6 ~-73 ~-125 ~6 ~-73 minecraft:grass_block
 setblock ~-124 ~6 ~-73 minecraft:moss_block
-setblock ~-136 ~6 ~-72 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-125 ~6 ~-72 ~-123 ~6 ~-72 minecraft:grass_block
+setblock ~-136 ~6 ~-72 minecraft:deepslate_tile_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-141 ~6 ~-72 minecraft:deepslate_tiles
 setblock ~-137 ~6 ~-71 minecraft:lantern[hanging=false]
 setblock ~-123 ~6 ~-71 minecraft:moss_block
 setblock ~-143 ~6 ~-69 minecraft:lantern[hanging=false]
 fill ~-149 ~6 ~-53 ~-141 ~6 ~-53 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight]
 fill ~-149 ~6 ~-47 ~-141 ~6 ~-47 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-144 ~7 ~-80 minecraft:barrel[facing=up,open=false]
 setblock ~-138 ~7 ~-80 minecraft:barrel[facing=up,open=false]
-setblock ~-143 ~7 ~-80 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~-143 ~7 ~-80 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~-139 ~7 ~-80 minecraft:spruce_planks
 setblock ~-137 ~7 ~-80 minecraft:spruce_planks
-setblock ~-126 ~7 ~-79 minecraft:redstone_ore
-setblock ~-143 ~7 ~-79 minecraft:barrel[facing=up,open=false]
 setblock ~-127 ~7 ~-79 minecraft:mossy_cobblestone
+setblock ~-126 ~7 ~-79 minecraft:redstone_ore
 setblock ~-128 ~7 ~-79 minecraft:andesite
-setblock ~-128 ~7 ~-78 minecraft:mossy_cobblestone
-fill ~-126 ~7 ~-78 ~-126 ~8 ~-78 minecraft:stone
 fill ~-127 ~7 ~-78 ~-127 ~8 ~-78 minecraft:cobblestone
+fill ~-126 ~7 ~-78 ~-126 ~8 ~-78 minecraft:stone
+setblock ~-128 ~7 ~-78 minecraft:mossy_cobblestone
 fill ~-132 ~7 ~-80 ~-132 ~7 ~-77 minecraft:stone_bricks
-fill ~-128 ~7 ~-77 ~-128 ~8 ~-77 minecraft:cobblestone
-setblock ~-129 ~7 ~-77 minecraft:mossy_cobblestone
-setblock ~-127 ~7 ~-77 minecraft:stone
 fill ~-126 ~7 ~-77 ~-125 ~7 ~-77 minecraft:mossy_cobblestone
+setblock ~-129 ~7 ~-77 minecraft:mossy_cobblestone
+fill ~-128 ~7 ~-77 ~-128 ~8 ~-77 minecraft:cobblestone
+setblock ~-127 ~7 ~-77 minecraft:stone
 setblock ~-125 ~7 ~-76 minecraft:andesite
 setblock ~-127 ~7 ~-76 minecraft:cobblestone
 setblock ~-135 ~7 ~-76 minecraft:deepslate_tiles
@@ -546,11 +544,11 @@ fill ~-142 ~7 ~-51 ~-142 ~7 ~-49 minecraft:white_terracotta
 fill ~-149 ~7 ~-48 ~-141 ~7 ~-48 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight]
 fill ~-139 ~8 ~-80 ~-138 ~8 ~-80 minecraft:barrel[facing=up,open=false]
 fill ~-132 ~8 ~-80 ~-132 ~8 ~-77 minecraft:stone_brick_slab
-setblock ~-127 ~8 ~-77 minecraft:andesite
 setblock ~-126 ~8 ~-77 minecraft:mossy_cobblestone
+setblock ~-127 ~8 ~-77 minecraft:andesite
 fill ~-127 ~8 ~-76 ~-126 ~8 ~-76 minecraft:cobblestone
-setblock ~-128 ~8 ~-76 minecraft:mossy_cobblestone
 setblock ~-135 ~8 ~-76 minecraft:lantern[hanging=false]
+setblock ~-128 ~8 ~-76 minecraft:mossy_cobblestone
 fill ~-139 ~8 ~-76 ~-139 ~8 ~-75 minecraft:lantern[hanging=false]
 setblock ~-135 ~8 ~-74 minecraft:lantern[hanging=false]
 fill ~-149 ~8 ~-51 ~-141 ~8 ~-51 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight]

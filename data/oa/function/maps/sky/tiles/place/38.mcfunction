@@ -74,8 +74,7 @@ fill ~148 ~-6 ~-64 ~148 ~-2 ~-64 minecraft:andesite
 fill ~140 ~-6 ~-63 ~144 ~-6 ~-63 minecraft:stone
 fill ~150 ~-6 ~-63 ~153 ~-2 ~-63 minecraft:stone
 fill ~144 ~-6 ~-62 ~152 ~-6 ~-62 minecraft:stone
-setblock ~139 ~-6 ~-62 minecraft:andesite
-fill ~139 ~-4 ~-62 ~139 ~-2 ~-62 minecraft:andesite
+fill ~139 ~-6 ~-62 ~139 ~-2 ~-62 minecraft:andesite
 fill ~140 ~-6 ~-62 ~142 ~-2 ~-62 minecraft:stone
 fill ~151 ~-6 ~-61 ~151 ~-2 ~-61 minecraft:stone
 fill ~139 ~-6 ~-61 ~145 ~-2 ~-61 minecraft:stone
@@ -105,7 +104,6 @@ fill ~141 ~-5 ~-65 ~141 ~-2 ~-65 minecraft:andesite
 fill ~144 ~-5 ~-65 ~145 ~-2 ~-65 minecraft:stone
 fill ~140 ~-5 ~-64 ~147 ~-2 ~-64 minecraft:stone
 fill ~139 ~-5 ~-63 ~144 ~-2 ~-63 minecraft:stone
-setblock ~139 ~-5 ~-62 minecraft:coal_ore
 fill ~144 ~-5 ~-62 ~153 ~-2 ~-62 minecraft:stone
 fill ~152 ~-5 ~-61 ~153 ~-2 ~-61 minecraft:andesite
 fill ~148 ~-5 ~-60 ~153 ~-2 ~-60 minecraft:stone
@@ -191,9 +189,9 @@ fill ~142 ~2 ~-61 ~142 ~2 ~-60 minecraft:grass_block
 fill ~153 ~2 ~-60 ~156 ~2 ~-60 minecraft:oak_planks
 fill ~157 ~2 ~-60 ~157 ~3 ~-60 minecraft:stripped_oak_log
 fill ~150 ~2 ~-60 ~152 ~2 ~-60 minecraft:grass_block
+setblock ~142 ~2 ~-59 minecraft:cobblestone
 setblock ~152 ~2 ~-59 minecraft:grass_block
 fill ~138 ~2 ~-59 ~141 ~2 ~-59 minecraft:grass_block
-setblock ~142 ~2 ~-59 minecraft:cobblestone
 fill ~153 ~2 ~-59 ~155 ~2 ~-59 minecraft:oak_planks
 fill ~156 ~2 ~-59 ~156 ~2 ~-58 minecraft:stripped_oak_log
 fill ~151 ~2 ~-59 ~151 ~2 ~-58 minecraft:moss_block
@@ -251,9 +249,9 @@ fill ~155 ~3 ~-66 ~155 ~3 ~-64 minecraft:stripped_oak_log
 fill ~156 ~3 ~-66 ~157 ~3 ~-64 minecraft:oak_planks
 fill ~156 ~3 ~-63 ~157 ~3 ~-63 minecraft:oak_stairs[facing=north,half=bottom,shape=straight]
 setblock ~154 ~3 ~-63 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~154 ~3 ~-62 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~149 ~3 ~-62 ~149 ~5 ~-62 minecraft:polished_andesite
 fill ~143 ~3 ~-62 ~143 ~5 ~-62 minecraft:polished_andesite
-setblock ~154 ~3 ~-62 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~144 ~3 ~-62 ~148 ~3 ~-62 minecraft:stone_bricks
 fill ~144 ~8 ~-62 ~148 ~8 ~-62 minecraft:stone_bricks
 setblock ~145 ~3 ~-61 minecraft:furnace[facing=south]
@@ -261,9 +259,8 @@ fill ~143 ~3 ~-61 ~143 ~5 ~-60 minecraft:stone_bricks
 setblock ~148 ~3 ~-60 minecraft:flower_pot
 setblock ~146 ~3 ~-59 minecraft:red_carpet
 setblock ~156 ~3 ~-59 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~143 ~3 ~-59 minecraft:spruce_door[facing=west,half=lower,hinge=left,open=false,powered=false]
-setblock ~148 ~3 ~-58 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~151 ~3 ~-58 minecraft:stripped_oak_log
+setblock ~148 ~3 ~-58 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~156 ~3 ~-58 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~149 ~3 ~-61 ~149 ~3 ~-57 minecraft:stone_bricks
 fill ~143 ~3 ~-58 ~143 ~5 ~-57 minecraft:stone_bricks
@@ -275,8 +272,8 @@ fill ~144 ~8 ~-56 ~148 ~8 ~-56 minecraft:stone_bricks
 setblock ~146 ~3 ~-51 minecraft:polished_basalt
 setblock ~141 ~3 ~-50 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~141 ~3 ~-49 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~141 ~3 ~-48 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~145 ~3 ~-48 minecraft:polished_basalt
+setblock ~141 ~3 ~-48 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~145 ~3 ~-47 minecraft:lantern[hanging=false]
 setblock ~157 ~4 ~-69 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~157 ~4 ~-68 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -290,7 +287,6 @@ fill ~144 ~4 ~-62 ~145 ~5 ~-62 minecraft:stone_bricks
 fill ~149 ~4 ~-61 ~149 ~5 ~-61 minecraft:stone_bricks
 setblock ~157 ~4 ~-60 minecraft:lantern[hanging=false]
 fill ~149 ~4 ~-60 ~149 ~5 ~-59 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~143 ~4 ~-59 minecraft:spruce_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 setblock ~151 ~4 ~-58 minecraft:lantern[hanging=false]
 fill ~149 ~4 ~-58 ~149 ~5 ~-57 minecraft:stone_bricks
 fill ~148 ~4 ~-56 ~148 ~5 ~-56 minecraft:stone_bricks
@@ -307,16 +303,16 @@ fill ~143 ~6 ~-61 ~143 ~6 ~-57 minecraft:chiseled_stone_bricks
 fill ~143 ~6 ~-56 ~149 ~6 ~-56 minecraft:chiseled_stone_bricks
 fill ~143 ~7 ~-62 ~149 ~7 ~-62 minecraft:stone_bricks
 fill ~143 ~7 ~-56 ~149 ~7 ~-56 minecraft:stone_bricks
-fill ~142 ~7 ~-63 ~142 ~7 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~150 ~7 ~-63 ~150 ~7 ~-55 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
-fill ~143 ~8 ~-63 ~143 ~8 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~142 ~7 ~-63 ~142 ~7 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~149 ~8 ~-63 ~149 ~8 ~-55 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~143 ~8 ~-63 ~143 ~8 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~145 ~9 ~-62 ~147 ~9 ~-62 minecraft:stone_bricks
 fill ~145 ~9 ~-56 ~147 ~9 ~-56 minecraft:stone_bricks
-fill ~148 ~9 ~-63 ~148 ~9 ~-55 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~144 ~9 ~-63 ~144 ~9 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~148 ~9 ~-63 ~148 ~9 ~-55 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 setblock ~146 ~10 ~-62 minecraft:stone_bricks
 setblock ~146 ~10 ~-56 minecraft:stone_bricks
-fill ~145 ~10 ~-63 ~145 ~10 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~147 ~10 ~-63 ~147 ~10 ~-55 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~145 ~10 ~-63 ~145 ~10 ~-55 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~146 ~11 ~-63 ~146 ~11 ~-55 minecraft:stone_brick_slab

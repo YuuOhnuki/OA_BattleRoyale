@@ -259,7 +259,8 @@ fill ~182 ~-3 ~6 ~189 ~-3 ~6 minecraft:stone
 fill ~161 ~-3 ~6 ~162 ~2 ~6 minecraft:stone
 fill ~188 ~-3 ~7 ~188 ~2 ~7 minecraft:andesite
 fill ~161 ~-3 ~7 ~170 ~2 ~7 minecraft:stone
-fill ~179 ~-3 ~8 ~188 ~2 ~8 minecraft:stone
+setblock ~188 ~-3 ~8 minecraft:coal_ore
+fill ~179 ~-3 ~8 ~187 ~-3 ~8 minecraft:stone
 fill ~162 ~-3 ~8 ~170 ~2 ~8 minecraft:stone
 fill ~186 ~-3 ~9 ~187 ~2 ~9 minecraft:stone
 fill ~163 ~-3 ~9 ~171 ~5 ~9 minecraft:stone
@@ -296,8 +297,10 @@ fill ~160 ~-2 ~4 ~164 ~2 ~4 minecraft:stone
 fill ~181 ~-2 ~5 ~190 ~2 ~5 minecraft:stone
 fill ~160 ~-2 ~5 ~160 ~2 ~5 minecraft:andesite
 fill ~182 ~-2 ~6 ~190 ~2 ~6 minecraft:stone
-fill ~189 ~-2 ~7 ~190 ~2 ~7 minecraft:stone
-setblock ~189 ~-2 ~8 minecraft:andesite
+setblock ~190 ~-2 ~7 minecraft:stone
+setblock ~190 ~6 ~7 minecraft:stone
+fill ~189 ~-2 ~7 ~189 ~-2 ~8 minecraft:coal_ore
+fill ~179 ~-2 ~8 ~188 ~2 ~8 minecraft:stone
 fill ~188 ~-2 ~9 ~188 ~2 ~9 minecraft:andesite
 fill ~189 ~-2 ~9 ~189 ~2 ~9 minecraft:stone
 fill ~182 ~-2 ~10 ~187 ~-2 ~10 minecraft:stone
@@ -321,7 +324,9 @@ fill ~171 ~-2 ~16 ~173 ~2 ~16 minecraft:stone
 fill ~180 ~-2 ~16 ~180 ~2 ~16 minecraft:andesite
 fill ~173 ~-2 ~17 ~178 ~-2 ~17 minecraft:stone
 fill ~160 ~-1 ~-2 ~160 ~2 ~-1 minecraft:andesite
-fill ~189 ~-1 ~8 ~190 ~2 ~8 minecraft:andesite
+fill ~189 ~-1 ~7 ~190 ~2 ~7 minecraft:stone
+setblock ~190 ~-1 ~8 minecraft:coal_ore
+setblock ~189 ~-1 ~8 minecraft:andesite
 fill ~182 ~-1 ~10 ~188 ~2 ~10 minecraft:stone
 fill ~185 ~-1 ~11 ~187 ~2 ~11 minecraft:stone
 fill ~186 ~-1 ~12 ~186 ~2 ~12 minecraft:stone
@@ -343,6 +348,7 @@ fill ~175 ~-1 ~18 ~175 ~2 ~18 minecraft:stone
 fill ~176 ~-1 ~18 ~176 ~2 ~19 minecraft:andesite
 setblock ~177 ~-1 ~19 minecraft:stone
 fill ~174 ~-1 ~19 ~175 ~-1 ~19 minecraft:stone
+fill ~189 ~0 ~8 ~190 ~2 ~8 minecraft:andesite
 fill ~169 ~0 ~15 ~170 ~2 ~16 minecraft:andesite
 fill ~170 ~0 ~17 ~181 ~5 ~17 minecraft:stone
 fill ~179 ~0 ~18 ~180 ~2 ~18 minecraft:andesite
@@ -422,10 +428,9 @@ setblock ~190 ~6 ~0 minecraft:stone
 fill ~167 ~6 ~0 ~168 ~6 ~0 minecraft:andesite
 setblock ~185 ~6 ~1 minecraft:stone
 fill ~163 ~6 ~1 ~168 ~6 ~1 minecraft:stone
-setblock ~182 ~6 ~1 minecraft:stone
-setblock ~171 ~6 ~1 minecraft:cobblestone
 setblock ~187 ~6 ~1 minecraft:stone
-setblock ~181 ~6 ~1 minecraft:coal_ore
+fill ~188 ~6 ~1 ~189 ~6 ~1 minecraft:grass_block
+setblock ~171 ~6 ~1 minecraft:cobblestone
 setblock ~183 ~6 ~1 minecraft:andesite
 setblock ~170 ~6 ~1 minecraft:stone
 setblock ~184 ~6 ~1 minecraft:grass_block
@@ -433,7 +438,7 @@ setblock ~190 ~6 ~1 minecraft:andesite
 setblock ~186 ~6 ~1 minecraft:andesite
 setblock ~169 ~6 ~1 minecraft:andesite
 setblock ~161 ~6 ~1 minecraft:stone
-fill ~188 ~6 ~1 ~189 ~6 ~1 minecraft:grass_block
+fill ~181 ~6 ~1 ~182 ~6 ~1 minecraft:stone
 fill ~162 ~6 ~0 ~162 ~6 ~2 minecraft:grass_block
 fill ~186 ~6 ~2 ~187 ~6 ~2 minecraft:grass_block
 fill ~167 ~6 ~2 ~168 ~6 ~2 minecraft:grass_block
@@ -459,11 +464,11 @@ fill ~182 ~6 ~3 ~183 ~6 ~3 minecraft:grass_block
 setblock ~166 ~6 ~3 minecraft:andesite
 fill ~185 ~6 ~4 ~186 ~6 ~4 minecraft:stone
 setblock ~168 ~6 ~4 minecraft:andesite
-setblock ~181 ~6 ~4 minecraft:cobblestone
 fill ~158 ~6 ~4 ~159 ~6 ~4 minecraft:waxed_cut_copper
 fill ~160 ~6 ~4 ~165 ~6 ~4 minecraft:stone
 setblock ~189 ~6 ~4 minecraft:grass_block
 fill ~169 ~6 ~4 ~171 ~6 ~4 minecraft:stone
+setblock ~181 ~6 ~4 minecraft:cobblestone
 setblock ~188 ~6 ~4 minecraft:andesite
 setblock ~187 ~6 ~4 minecraft:grass_block
 fill ~166 ~6 ~4 ~167 ~6 ~4 minecraft:grass_block
@@ -503,7 +508,6 @@ setblock ~168 ~6 ~7 minecraft:andesite
 setblock ~162 ~6 ~7 minecraft:stone
 fill ~169 ~6 ~7 ~171 ~6 ~7 minecraft:stone
 setblock ~167 ~6 ~7 minecraft:stone
-setblock ~190 ~6 ~7 minecraft:stone
 setblock ~163 ~6 ~7 minecraft:andesite
 fill ~165 ~6 ~7 ~166 ~6 ~7 minecraft:andesite
 setblock ~189 ~6 ~7 minecraft:andesite
@@ -630,52 +634,48 @@ setblock ~177 ~6 ~19 minecraft:andesite
 setblock ~174 ~6 ~20 minecraft:andesite
 setblock ~176 ~6 ~20 minecraft:andesite
 setblock ~175 ~6 ~20 minecraft:stone
-setblock ~185 ~7 ~-2 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~167 ~7 ~-2 minecraft:mossy_cobblestone
-setblock ~184 ~7 ~-2 minecraft:barrel[facing=up,open=false]
 fill ~172 ~7 ~-1 ~172 ~10 ~-1 minecraft:polished_andesite
 fill ~180 ~7 ~-1 ~180 ~10 ~-1 minecraft:polished_andesite
 fill ~173 ~7 ~-1 ~179 ~7 ~-1 minecraft:stone_bricks
 fill ~173 ~13 ~-1 ~179 ~13 ~-1 minecraft:stone_bricks
-setblock ~174 ~7 ~0 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~158 ~7 ~0 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~159 ~7 ~0 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~177 ~7 ~0 minecraft:anvil[facing=south]
+setblock ~158 ~7 ~0 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~174 ~7 ~0 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~160 ~7 ~0 minecraft:waxed_copper_block
 fill ~172 ~7 ~0 ~172 ~8 ~0 minecraft:stone_bricks
-setblock ~159 ~7 ~0 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~164 ~7 ~1 minecraft:mossy_cobblestone
 setblock ~163 ~7 ~1 minecraft:andesite
-setblock ~172 ~7 ~1 minecraft:spruce_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+setblock ~162 ~7 ~2 minecraft:stone
 setblock ~163 ~7 ~2 minecraft:mossy_cobblestone
 setblock ~179 ~7 ~2 minecraft:barrel[facing=up]
-setblock ~162 ~7 ~2 minecraft:stone
 setblock ~164 ~7 ~2 minecraft:andesite
 fill ~180 ~7 ~0 ~180 ~7 ~3 minecraft:stone_bricks
 fill ~162 ~7 ~3 ~164 ~7 ~3 minecraft:andesite
 fill ~185 ~7 ~3 ~189 ~7 ~3 minecraft:stone_bricks
-setblock ~158 ~7 ~4 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~180 ~7 ~4 minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]
-setblock ~173 ~7 ~4 minecraft:hopper
-setblock ~160 ~7 ~4 minecraft:waxed_copper_block
 setblock ~159 ~7 ~4 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~173 ~7 ~6 minecraft:chest[facing=east,type=single,waterlogged=false]
+setblock ~173 ~7 ~4 minecraft:hopper
+setblock ~158 ~7 ~4 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~160 ~7 ~4 minecraft:waxed_copper_block
 setblock ~166 ~7 ~6 minecraft:spruce_planks
-setblock ~179 ~7 ~6 minecraft:cauldron
-setblock ~167 ~7 ~6 minecraft:barrel[facing=up,open=false]
+setblock ~185 ~7 ~6 minecraft:barrel[facing=up,open=false]
+setblock ~173 ~7 ~6 minecraft:chest[facing=east,type=single,waterlogged=false]
+setblock ~184 ~7 ~6 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~168 ~7 ~6 minecraft:spruce_planks
+setblock ~167 ~7 ~6 minecraft:barrel[facing=up,open=false]
+setblock ~179 ~7 ~6 minecraft:cauldron
 setblock ~167 ~7 ~7 minecraft:spruce_planks
 setblock ~166 ~7 ~7 minecraft:barrel[facing=up,open=false]
 fill ~172 ~7 ~2 ~172 ~7 ~9 minecraft:stone_bricks
 fill ~180 ~7 ~5 ~180 ~7 ~9 minecraft:stone_bricks
-setblock ~185 ~7 ~9 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~186 ~7 ~9 minecraft:barrel[facing=up,open=false]
 setblock ~175 ~7 ~9 minecraft:blast_furnace[facing=north]
 fill ~172 ~7 ~10 ~172 ~10 ~10 minecraft:polished_andesite
 fill ~180 ~7 ~10 ~180 ~10 ~10 minecraft:polished_andesite
 fill ~173 ~7 ~10 ~179 ~7 ~10 minecraft:stone_bricks
 fill ~173 ~13 ~10 ~179 ~13 ~10 minecraft:stone_bricks
-setblock ~178 ~7 ~15 minecraft:barrel[facing=up,open=false]
-setblock ~178 ~7 ~16 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~179 ~7 ~15 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~179 ~7 ~16 minecraft:barrel[facing=up,open=false]
 fill ~174 ~7 ~16 ~174 ~7 ~18 minecraft:stone_bricks
 fill ~176 ~8 ~-1 ~176 ~10 ~-1 minecraft:stone_bricks
 setblock ~176 ~16 ~-1 minecraft:stone_bricks
@@ -685,18 +685,16 @@ fill ~173 ~8 ~-1 ~173 ~10 ~-1 minecraft:stone_bricks
 fill ~177 ~8 ~-1 ~178 ~10 ~-1 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~180 ~8 ~0 ~180 ~10 ~0 minecraft:stone_bricks
 setblock ~160 ~8 ~0 minecraft:lantern[hanging=false]
-setblock ~172 ~8 ~1 minecraft:spruce_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~180 ~8 ~1 ~180 ~10 ~2 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~162 ~8 ~2 minecraft:andesite
 fill ~172 ~8 ~2 ~172 ~8 ~3 minecraft:stone_bricks
 fill ~180 ~8 ~3 ~180 ~9 ~3 minecraft:stone_bricks
 fill ~185 ~8 ~3 ~189 ~8 ~3 minecraft:stone_brick_slab
-setblock ~180 ~8 ~4 minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 setblock ~160 ~8 ~4 minecraft:lantern[hanging=false]
 fill ~172 ~8 ~4 ~172 ~10 ~5 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~180 ~8 ~5 ~180 ~9 ~6 minecraft:stone_bricks
-fill ~172 ~8 ~6 ~172 ~10 ~6 minecraft:stone_bricks
 fill ~166 ~8 ~6 ~167 ~8 ~6 minecraft:barrel[facing=up,open=false]
+fill ~172 ~8 ~6 ~172 ~10 ~6 minecraft:stone_bricks
 fill ~172 ~8 ~7 ~172 ~10 ~8 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~180 ~8 ~7 ~180 ~10 ~8 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~172 ~8 ~9 ~172 ~10 ~9 minecraft:stone_bricks
@@ -720,18 +718,18 @@ fill ~180 ~11 ~0 ~180 ~11 ~9 minecraft:chiseled_stone_bricks
 fill ~172 ~11 ~10 ~180 ~11 ~10 minecraft:chiseled_stone_bricks
 fill ~172 ~12 ~-1 ~180 ~12 ~-1 minecraft:stone_bricks
 fill ~172 ~12 ~10 ~180 ~12 ~10 minecraft:stone_bricks
-fill ~181 ~12 ~-2 ~181 ~12 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~171 ~12 ~-2 ~171 ~12 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~180 ~13 ~-2 ~180 ~13 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~181 ~12 ~-2 ~181 ~12 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~172 ~13 ~-2 ~172 ~13 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~180 ~13 ~-2 ~180 ~13 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~174 ~14 ~-1 ~178 ~14 ~-1 minecraft:stone_bricks
 fill ~174 ~14 ~10 ~178 ~14 ~10 minecraft:stone_bricks
-fill ~173 ~14 ~-2 ~173 ~14 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~179 ~14 ~-2 ~179 ~14 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~173 ~14 ~-2 ~173 ~14 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~175 ~15 ~-1 ~177 ~15 ~-1 minecraft:stone_bricks
 fill ~175 ~15 ~10 ~177 ~15 ~10 minecraft:stone_bricks
 fill ~178 ~15 ~-2 ~178 ~15 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~174 ~15 ~-2 ~174 ~15 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~177 ~16 ~-2 ~177 ~16 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~175 ~16 ~-2 ~175 ~16 ~11 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~177 ~16 ~-2 ~177 ~16 ~11 minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~176 ~17 ~-2 ~176 ~17 ~11 minecraft:stone_brick_slab

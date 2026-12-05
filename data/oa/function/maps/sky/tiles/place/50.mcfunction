@@ -186,8 +186,8 @@ fill ~-177 ~1 ~31 ~-175 ~1 ~31 minecraft:stone_brick_stairs[facing=north,half=bo
 fill ~-174 ~1 ~31 ~-174 ~1 ~32 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~-178 ~1 ~31 ~-178 ~1 ~33 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~-174 ~1 ~33 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
-setblock ~-178 ~1 ~34 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-173 ~1 ~34 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
+setblock ~-178 ~1 ~34 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-177 ~1 ~35 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 fill ~-173 ~1 ~35 ~-173 ~1 ~37 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~-177 ~1 ~36 ~-177 ~1 ~37 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
@@ -195,10 +195,10 @@ fill ~-179 ~2 ~16 ~-175 ~2 ~18 minecraft:stone_bricks
 fill ~-179 ~2 ~19 ~-174 ~2 ~19 minecraft:stone_bricks
 fill ~-178 ~2 ~20 ~-174 ~2 ~23 minecraft:stone_bricks
 fill ~-177 ~2 ~24 ~-175 ~2 ~24 minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight]
-fill ~-178 ~2 ~24 ~-178 ~2 ~29 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~-174 ~2 ~24 ~-174 ~2 ~29 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~-178 ~2 ~30 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+fill ~-178 ~2 ~24 ~-178 ~2 ~29 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~-174 ~2 ~30 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~-178 ~2 ~30 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-183 ~3 ~-2 ~-180 ~3 ~-2 minecraft:andesite
 fill ~-189 ~3 ~-2 ~-187 ~3 ~-2 minecraft:andesite
 setblock ~-163 ~3 ~-2 minecraft:polished_deepslate
@@ -359,8 +359,8 @@ setblock ~-179 ~3 ~19 minecraft:stone_brick_wall[east=none,west=none,south=none,
 setblock ~-178 ~3 ~20 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 fill ~-174 ~3 ~20 ~-174 ~3 ~22 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 fill ~-178 ~3 ~21 ~-178 ~3 ~22 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
-setblock ~-178 ~3 ~23 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-174 ~3 ~23 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~-178 ~3 ~23 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-164 ~4 ~-2 minecraft:deepslate_tiles
 setblock ~-163 ~4 ~-2 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-171 ~4 ~-2 ~-171 ~6 ~-1 minecraft:stone_bricks
@@ -387,32 +387,32 @@ fill ~-179 ~12 ~0 ~-179 ~14 ~0 minecraft:polished_andesite
 fill ~-179 ~16 ~0 ~-179 ~18 ~0 minecraft:polished_andesite
 setblock ~-186 ~4 ~1 minecraft:stone
 setblock ~-188 ~4 ~1 minecraft:stone
-setblock ~-186 ~4 ~2 minecraft:cobblestone
 setblock ~-187 ~4 ~2 minecraft:mossy_cobblestone
 setblock ~-188 ~4 ~2 minecraft:andesite
 setblock ~-163 ~4 ~2 minecraft:deepslate_tiles
-setblock ~-183 ~4 ~4 minecraft:cobblestone
+setblock ~-186 ~4 ~2 minecraft:cobblestone
 fill ~-182 ~4 ~4 ~-181 ~4 ~4 minecraft:redstone_ore
+setblock ~-183 ~4 ~4 minecraft:cobblestone
 fill ~-176 ~4 ~4 ~-172 ~4 ~4 minecraft:stone_bricks
 fill ~-183 ~4 ~5 ~-181 ~4 ~5 minecraft:andesite
 setblock ~-183 ~4 ~6 minecraft:mossy_cobblestone
 fill ~-182 ~4 ~6 ~-181 ~4 ~6 minecraft:cobblestone
 fill ~-177 ~4 ~7 ~-175 ~4 ~7 minecraft:andesite
 setblock ~-175 ~4 ~8 minecraft:mossy_cobblestone
+setblock ~-177 ~4 ~9 minecraft:cobblestone
 setblock ~-176 ~4 ~9 minecraft:mossy_cobblestone
 setblock ~-175 ~4 ~9 minecraft:cobblestone
-setblock ~-177 ~4 ~9 minecraft:cobblestone
 setblock ~-179 ~4 ~12 minecraft:chiseled_stone_bricks
 setblock ~-175 ~4 ~13 minecraft:stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false]
 fill ~-179 ~4 ~13 ~-179 ~4 ~14 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~-175 ~4 ~14 minecraft:stone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~-179 ~4 ~15 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-175 ~4 ~15 minecraft:stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
+setblock ~-164 ~5 ~-2 minecraft:lantern[hanging=false]
 fill ~-179 ~5 ~-2 ~-179 ~6 ~-2 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-179 ~9 ~-2 ~-179 ~10 ~-2 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-179 ~13 ~-2 ~-179 ~14 ~-2 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-179 ~17 ~-2 ~-179 ~18 ~-2 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-164 ~5 ~-2 minecraft:lantern[hanging=false]
 fill ~-179 ~5 ~-1 ~-179 ~6 ~-1 minecraft:stone_bricks
 fill ~-179 ~9 ~-1 ~-179 ~10 ~-1 minecraft:stone_bricks
 fill ~-179 ~13 ~-1 ~-179 ~14 ~-1 minecraft:stone_bricks
@@ -434,8 +434,8 @@ setblock ~-163 ~5 ~2 minecraft:lantern[hanging=false]
 fill ~-176 ~5 ~4 ~-172 ~5 ~4 minecraft:stone_brick_slab
 fill ~-182 ~5 ~5 ~-181 ~5 ~5 minecraft:mossy_cobblestone
 setblock ~-176 ~5 ~7 minecraft:mossy_cobblestone
-setblock ~-175 ~5 ~8 minecraft:cobblestone
 setblock ~-177 ~5 ~8 minecraft:cobblestone
+setblock ~-175 ~5 ~8 minecraft:cobblestone
 setblock ~-176 ~5 ~8 minecraft:stone
 setblock ~-179 ~5 ~12 minecraft:lantern[hanging=false]
 setblock ~-175 ~6 ~-2 minecraft:lantern[hanging=true]

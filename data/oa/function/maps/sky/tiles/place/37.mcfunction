@@ -130,12 +130,11 @@ fill ~79 ~6 ~-66 ~79 ~6 ~-65 minecraft:stone
 fill ~78 ~6 ~-66 ~78 ~6 ~-65 minecraft:andesite
 setblock ~80 ~6 ~-65 minecraft:grass_block
 fill ~81 ~6 ~-65 ~85 ~6 ~-65 minecraft:waxed_cut_copper
-setblock ~80 ~6 ~-64 minecraft:coal_ore
 fill ~78 ~6 ~-64 ~79 ~6 ~-64 minecraft:grass_block
 fill ~82 ~6 ~-64 ~83 ~6 ~-64 minecraft:stone
 setblock ~84 ~6 ~-64 minecraft:grass_block
+fill ~80 ~6 ~-64 ~80 ~6 ~-63 minecraft:stone
 fill ~81 ~6 ~-64 ~81 ~6 ~-63 minecraft:grass_block
-setblock ~80 ~6 ~-63 minecraft:stone
 setblock ~82 ~6 ~-63 minecraft:andesite
 fill ~84 ~6 ~-63 ~85 ~6 ~-63 minecraft:andesite
 setblock ~83 ~6 ~-63 minecraft:grass_block
@@ -226,12 +225,10 @@ fill ~83 ~7 ~-67 ~85 ~7 ~-67 minecraft:waxed_cut_copper_stairs[facing=north,half
 setblock ~86 ~7 ~-66 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~85 ~7 ~-65 minecraft:waxed_copper_block
 setblock ~80 ~7 ~-65 minecraft:waxed_copper_block
-setblock ~78 ~7 ~-61 minecraft:barrel[facing=up,open=false]
-setblock ~79 ~7 ~-61 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~79 ~7 ~-58 ~80 ~7 ~-58 minecraft:mossy_cobblestone
+setblock ~81 ~7 ~-57 minecraft:cobblestone
 setblock ~80 ~7 ~-57 minecraft:mossy_cobblestone
 setblock ~79 ~7 ~-57 minecraft:coal_ore
-setblock ~81 ~7 ~-57 minecraft:cobblestone
 setblock ~80 ~7 ~-56 minecraft:coal_ore
 fill ~90 ~8 ~-77 ~95 ~8 ~-77 minecraft:waxed_cut_copper
 fill ~88 ~8 ~-76 ~94 ~8 ~-76 minecraft:waxed_cut_copper
@@ -241,12 +238,12 @@ fill ~87 ~8 ~-73 ~89 ~8 ~-73 minecraft:waxed_cut_copper_stairs[facing=north,half
 setblock ~86 ~8 ~-73 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~90 ~8 ~-73 ~90 ~8 ~-72 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~86 ~8 ~-72 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~90 ~8 ~-71 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~84 ~8 ~-71 minecraft:waxed_copper_block
+setblock ~90 ~8 ~-71 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~88 ~8 ~-70 minecraft:waxed_copper_block
 setblock ~83 ~8 ~-70 minecraft:waxed_copper_block
-setblock ~82 ~8 ~-69 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~87 ~8 ~-69 minecraft:waxed_copper_block
+setblock ~82 ~8 ~-69 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~86 ~8 ~-68 minecraft:waxed_copper_block
 setblock ~82 ~8 ~-68 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~82 ~8 ~-67 minecraft:lantern[hanging=false]
@@ -292,8 +289,8 @@ setblock ~104 ~10 ~-81 minecraft:grass_block
 setblock ~114 ~10 ~-81 minecraft:grass_block
 fill ~105 ~10 ~-81 ~107 ~10 ~-81 minecraft:calcite
 fill ~108 ~10 ~-81 ~109 ~10 ~-81 minecraft:grass_block
-fill ~106 ~10 ~-80 ~109 ~10 ~-80 minecraft:calcite
 setblock ~91 ~10 ~-80 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+fill ~106 ~10 ~-80 ~109 ~10 ~-80 minecraft:calcite
 setblock ~96 ~10 ~-80 minecraft:waxed_copper_block
 setblock ~110 ~10 ~-80 minecraft:grass_block
 setblock ~95 ~10 ~-79 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]

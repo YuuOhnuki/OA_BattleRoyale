@@ -62,14 +62,14 @@ fill ~-121 ~5 ~-1 ~-120 ~6 ~-1 minecraft:basalt[axis=y]
 fill ~-112 ~5 ~-1 ~-110 ~5 ~-1 minecraft:blackstone
 fill ~-120 ~5 ~0 ~-120 ~7 ~0 minecraft:basalt[axis=y]
 fill ~-85 ~5 ~0 ~-85 ~7 ~0 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~-115 ~5 ~3 minecraft:spruce_planks
-setblock ~-97 ~5 ~3 minecraft:spruce_planks
-setblock ~-117 ~5 ~3 minecraft:spruce_planks
 setblock ~-99 ~5 ~3 minecraft:spruce_planks
 setblock ~-116 ~5 ~3 minecraft:barrel[facing=up,open=false]
 setblock ~-98 ~5 ~3 minecraft:barrel[facing=up,open=false]
-setblock ~-117 ~5 ~4 minecraft:barrel[facing=up,open=false]
+setblock ~-115 ~5 ~3 minecraft:spruce_planks
+setblock ~-97 ~5 ~3 minecraft:spruce_planks
+setblock ~-117 ~5 ~3 minecraft:spruce_planks
 setblock ~-99 ~5 ~4 minecraft:barrel[facing=up,open=false]
+setblock ~-117 ~5 ~4 minecraft:barrel[facing=up,open=false]
 setblock ~-116 ~5 ~4 minecraft:spruce_planks
 fill ~-104 ~5 ~8 ~-103 ~5 ~8 minecraft:blackstone
 fill ~-105 ~5 ~8 ~-105 ~5 ~9 minecraft:basalt
@@ -78,41 +78,39 @@ fill ~-113 ~5 ~10 ~-113 ~10 ~10 minecraft:polished_blackstone_bricks
 setblock ~-105 ~5 ~10 minecraft:netherrack
 fill ~-122 ~5 ~10 ~-114 ~5 ~10 minecraft:waxed_cut_copper
 setblock ~-104 ~5 ~10 minecraft:basalt
-setblock ~-95 ~5 ~10 minecraft:gilded_blackstone
 setblock ~-103 ~5 ~10 minecraft:netherrack
-setblock ~-117 ~5 ~11 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~-95 ~5 ~10 minecraft:gilded_blackstone
 fill ~-96 ~5 ~11 ~-94 ~5 ~11 minecraft:basalt
+setblock ~-117 ~5 ~11 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-96 ~5 ~12 minecraft:blackstone
+setblock ~-93 ~5 ~12 minecraft:redstone_ore
 setblock ~-97 ~5 ~12 minecraft:basalt
 fill ~-95 ~5 ~12 ~-94 ~5 ~12 minecraft:basalt
-setblock ~-93 ~5 ~12 minecraft:redstone_ore
 setblock ~-95 ~5 ~13 minecraft:blackstone
 setblock ~-94 ~5 ~13 minecraft:basalt
 setblock ~-96 ~5 ~13 minecraft:gilded_blackstone
 fill ~-109 ~5 ~10 ~-109 ~5 ~14 minecraft:cracked_nether_bricks
-fill ~-120 ~5 ~13 ~-120 ~5 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-116 ~5 ~13 ~-116 ~5 ~14 minecraft:barrel[facing=up,open=false]
+fill ~-120 ~5 ~13 ~-120 ~5 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-106 ~5 ~15 ~-104 ~5 ~15 minecraft:blackstone
+setblock ~-83 ~5 ~16 minecraft:spruce_planks
 setblock ~-104 ~5 ~16 minecraft:blackstone
 setblock ~-105 ~5 ~16 minecraft:magma_block
 fill ~-91 ~5 ~16 ~-91 ~7 ~16 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~-83 ~5 ~16 minecraft:spruce_planks
 setblock ~-106 ~5 ~16 minecraft:blackstone
-fill ~-106 ~5 ~17 ~-104 ~5 ~17 minecraft:blackstone
 setblock ~-83 ~5 ~17 minecraft:barrel[facing=up,open=false]
-fill ~-98 ~5 ~20 ~-98 ~6 ~20 minecraft:iron_block
+fill ~-106 ~5 ~17 ~-104 ~5 ~17 minecraft:blackstone
 fill ~-97 ~5 ~20 ~-96 ~5 ~20 minecraft:polished_blackstone_bricks
 fill ~-95 ~5 ~20 ~-95 ~6 ~20 minecraft:iron_block
-fill ~-120 ~5 ~19 ~-120 ~5 ~21 minecraft:barrel[facing=up,open=false]
+fill ~-98 ~5 ~20 ~-98 ~6 ~20 minecraft:iron_block
 fill ~-116 ~5 ~19 ~-116 ~5 ~21 minecraft:barrel[facing=up,open=false]
+fill ~-120 ~5 ~19 ~-120 ~5 ~21 minecraft:barrel[facing=up,open=false]
 fill ~-113 ~5 ~11 ~-113 ~5 ~22 minecraft:waxed_cut_copper
 fill ~-113 ~13 ~11 ~-113 ~13 ~22 minecraft:waxed_cut_copper
 fill ~-113 ~5 ~23 ~-113 ~10 ~23 minecraft:polished_blackstone_bricks
 fill ~-122 ~5 ~23 ~-114 ~5 ~23 minecraft:waxed_cut_copper
 fill ~-98 ~5 ~25 ~-96 ~5 ~26 minecraft:polished_basalt[axis=x]
 fill ~-109 ~5 ~25 ~-107 ~5 ~26 minecraft:polished_basalt[axis=x]
-setblock ~-94 ~5 ~26 minecraft:barrel[facing=up,open=false]
-setblock ~-93 ~5 ~26 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-101 ~5 ~29 ~-100 ~5 ~29 minecraft:basalt
 setblock ~-99 ~5 ~29 minecraft:blackstone
 setblock ~-102 ~5 ~30 minecraft:gilded_blackstone
@@ -129,40 +127,40 @@ setblock ~-100 ~5 ~32 minecraft:basalt
 setblock ~-98 ~5 ~32 minecraft:blackstone
 setblock ~-101 ~5 ~32 minecraft:blackstone
 setblock ~-101 ~5 ~33 minecraft:basalt
-setblock ~-100 ~5 ~33 minecraft:gilded_blackstone
 fill ~-105 ~5 ~33 ~-105 ~6 ~33 minecraft:iron_block
+setblock ~-100 ~5 ~33 minecraft:gilded_blackstone
 setblock ~-99 ~5 ~33 minecraft:basalt
-fill ~-122 ~5 ~34 ~-122 ~7 ~34 minecraft:red_terracotta
-fill ~-110 ~5 ~34 ~-110 ~7 ~34 minecraft:black_concrete
-fill ~-112 ~5 ~34 ~-112 ~7 ~34 minecraft:black_concrete
-fill ~-113 ~5 ~34 ~-113 ~7 ~34 minecraft:black_terracotta
-fill ~-111 ~5 ~34 ~-111 ~7 ~34 minecraft:black_terracotta
-fill ~-108 ~5 ~34 ~-108 ~7 ~34 minecraft:black_concrete
-fill ~-109 ~5 ~34 ~-109 ~7 ~34 minecraft:black_terracotta
 fill ~-121 ~5 ~34 ~-121 ~7 ~34 minecraft:red_concrete
 fill ~-114 ~5 ~34 ~-114 ~7 ~34 minecraft:black_concrete
+fill ~-122 ~5 ~34 ~-122 ~7 ~34 minecraft:red_terracotta
+fill ~-110 ~5 ~34 ~-110 ~7 ~34 minecraft:black_concrete
+fill ~-113 ~5 ~34 ~-113 ~7 ~34 minecraft:black_terracotta
+fill ~-111 ~5 ~34 ~-111 ~7 ~34 minecraft:black_terracotta
+fill ~-112 ~5 ~34 ~-112 ~7 ~34 minecraft:black_concrete
+fill ~-108 ~5 ~34 ~-108 ~7 ~34 minecraft:black_concrete
+fill ~-109 ~5 ~34 ~-109 ~7 ~34 minecraft:black_terracotta
 fill ~-105 ~5 ~34 ~-105 ~5 ~35 minecraft:polished_blackstone_bricks
-fill ~-114 ~5 ~35 ~-108 ~5 ~35 minecraft:black_terracotta
 fill ~-122 ~5 ~35 ~-121 ~5 ~35 minecraft:red_terracotta
-fill ~-122 ~5 ~36 ~-122 ~7 ~36 minecraft:red_terracotta
-fill ~-110 ~5 ~36 ~-110 ~7 ~36 minecraft:black_concrete
-fill ~-112 ~5 ~36 ~-112 ~7 ~36 minecraft:black_concrete
-fill ~-113 ~5 ~36 ~-113 ~7 ~36 minecraft:black_terracotta
-fill ~-111 ~5 ~36 ~-111 ~7 ~36 minecraft:black_terracotta
-fill ~-108 ~5 ~36 ~-108 ~7 ~36 minecraft:black_concrete
-fill ~-109 ~5 ~36 ~-109 ~7 ~36 minecraft:black_terracotta
+fill ~-114 ~5 ~35 ~-108 ~5 ~35 minecraft:black_terracotta
 fill ~-121 ~5 ~36 ~-121 ~7 ~36 minecraft:red_concrete
 fill ~-105 ~5 ~36 ~-105 ~6 ~36 minecraft:iron_block
 fill ~-114 ~5 ~36 ~-114 ~7 ~36 minecraft:black_concrete
+fill ~-122 ~5 ~36 ~-122 ~7 ~36 minecraft:red_terracotta
+fill ~-110 ~5 ~36 ~-110 ~7 ~36 minecraft:black_concrete
+fill ~-113 ~5 ~36 ~-113 ~7 ~36 minecraft:black_terracotta
+fill ~-111 ~5 ~36 ~-111 ~7 ~36 minecraft:black_terracotta
+fill ~-112 ~5 ~36 ~-112 ~7 ~36 minecraft:black_concrete
+fill ~-108 ~5 ~36 ~-108 ~7 ~36 minecraft:black_concrete
+fill ~-109 ~5 ~36 ~-109 ~7 ~36 minecraft:black_terracotta
 setblock ~-105 ~5 ~37 minecraft:polished_blackstone_bricks
 fill ~-117 ~6 ~3 ~-116 ~6 ~3 minecraft:barrel[facing=up,open=false]
 fill ~-99 ~6 ~3 ~-98 ~6 ~3 minecraft:barrel[facing=up,open=false]
 setblock ~-104 ~6 ~9 minecraft:blackstone
 setblock ~-103 ~6 ~9 minecraft:netherrack
 fill ~-114 ~6 ~10 ~-114 ~10 ~10 minecraft:waxed_cut_copper
-fill ~-118 ~6 ~10 ~-115 ~10 ~10 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-119 ~6 ~10 ~-119 ~10 ~10 minecraft:waxed_cut_copper
 fill ~-122 ~6 ~10 ~-120 ~10 ~10 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-119 ~6 ~10 ~-119 ~10 ~10 minecraft:waxed_cut_copper
+fill ~-118 ~6 ~10 ~-115 ~10 ~10 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-94 ~6 ~11 minecraft:gilded_blackstone
 setblock ~-95 ~6 ~11 minecraft:redstone_ore
 fill ~-113 ~6 ~11 ~-113 ~10 ~12 minecraft:waxed_cut_copper
@@ -171,24 +169,24 @@ setblock ~-116 ~6 ~13 minecraft:crimson_planks
 setblock ~-120 ~6 ~13 minecraft:crimson_planks
 setblock ~-95 ~6 ~13 minecraft:netherrack
 fill ~-109 ~6 ~10 ~-109 ~6 ~14 minecraft:nether_brick_slab
-setblock ~-120 ~6 ~14 minecraft:barrel[facing=up,open=false]
 setblock ~-116 ~6 ~14 minecraft:barrel[facing=up,open=false]
+setblock ~-120 ~6 ~14 minecraft:barrel[facing=up,open=false]
 fill ~-113 ~6 ~13 ~-113 ~10 ~16 minecraft:gray_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-83 ~6 ~16 minecraft:barrel[facing=up,open=false]
 fill ~-113 ~6 ~17 ~-113 ~10 ~17 minecraft:waxed_cut_copper
-setblock ~-116 ~6 ~19 minecraft:crimson_planks
 setblock ~-120 ~6 ~19 minecraft:crimson_planks
-setblock ~-120 ~6 ~20 minecraft:barrel[facing=up,open=false]
+setblock ~-116 ~6 ~19 minecraft:crimson_planks
 setblock ~-116 ~6 ~20 minecraft:barrel[facing=up,open=false]
 fill ~-97 ~6 ~20 ~-96 ~6 ~20 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-120 ~6 ~20 minecraft:barrel[facing=up,open=false]
 fill ~-113 ~6 ~18 ~-113 ~10 ~21 minecraft:gray_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-116 ~6 ~21 minecraft:crimson_planks
 setblock ~-120 ~6 ~21 minecraft:crimson_planks
+setblock ~-116 ~6 ~21 minecraft:crimson_planks
 fill ~-113 ~6 ~22 ~-113 ~10 ~22 minecraft:waxed_cut_copper
 fill ~-114 ~6 ~23 ~-114 ~10 ~23 minecraft:waxed_cut_copper
-fill ~-118 ~6 ~23 ~-115 ~10 ~23 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-119 ~6 ~23 ~-119 ~10 ~23 minecraft:waxed_cut_copper
 fill ~-122 ~6 ~23 ~-120 ~10 ~23 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-119 ~6 ~23 ~-119 ~10 ~23 minecraft:waxed_cut_copper
+fill ~-118 ~6 ~23 ~-115 ~10 ~23 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-109 ~6 ~25 ~-108 ~6 ~26 minecraft:polished_basalt[axis=x]
 fill ~-98 ~6 ~25 ~-97 ~6 ~26 minecraft:polished_basalt[axis=x]
 fill ~-100 ~6 ~29 ~-100 ~6 ~30 minecraft:netherrack
@@ -206,8 +204,8 @@ fill ~-114 ~6 ~35 ~-114 ~7 ~35 minecraft:black_terracotta
 setblock ~-105 ~6 ~37 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 setblock ~-85 ~8 ~0 minecraft:lantern[hanging=false]
 setblock ~-91 ~8 ~16 minecraft:lantern[hanging=false]
-setblock ~-119 ~10 ~16 minecraft:shroomlight
 setblock ~-115 ~10 ~16 minecraft:shroomlight
+setblock ~-119 ~10 ~16 minecraft:shroomlight
 fill ~-122 ~11 ~10 ~-113 ~11 ~10 minecraft:polished_blackstone_bricks
 fill ~-113 ~11 ~11 ~-113 ~11 ~22 minecraft:polished_blackstone_bricks
 fill ~-122 ~11 ~11 ~-114 ~11 ~22 minecraft:polished_deepslate

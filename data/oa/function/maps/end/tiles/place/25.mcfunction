@@ -277,12 +277,12 @@ fill ~25 ~7 ~-100 ~25 ~9 ~-100 minecraft:purpur_pillar
 fill ~25 ~11 ~-100 ~25 ~13 ~-100 minecraft:purpur_pillar
 setblock ~15 ~3 ~-100 minecraft:end_stone_bricks
 fill ~14 ~3 ~-99 ~20 ~3 ~-99 minecraft:end_stone
-setblock ~12 ~3 ~-99 minecraft:end_stone
 fill ~28 ~3 ~-99 ~30 ~3 ~-99 minecraft:polished_blackstone
 fill ~28 ~11 ~-99 ~30 ~11 ~-99 minecraft:polished_blackstone
-setblock ~13 ~3 ~-99 minecraft:end_stone_bricks
+setblock ~12 ~3 ~-99 minecraft:end_stone
 setblock ~27 ~3 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 setblock ~27 ~11 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
+setblock ~13 ~3 ~-99 minecraft:end_stone_bricks
 fill ~-2 ~3 ~-101 ~4 ~3 ~-98 minecraft:end_stone
 fill ~12 ~3 ~-98 ~19 ~3 ~-98 minecraft:end_stone
 fill ~11 ~3 ~-106 ~11 ~3 ~-97 minecraft:smooth_quartz
@@ -315,20 +315,21 @@ fill ~-2 ~3 ~-94 ~1 ~3 ~-93 minecraft:end_stone
 fill ~2 ~3 ~-94 ~2 ~3 ~-93 minecraft:end_stone_bricks
 fill ~3 ~3 ~-94 ~3 ~3 ~-93 minecraft:end_stone
 fill ~5 ~3 ~-94 ~9 ~3 ~-93 minecraft:end_stone_bricks
-fill ~30 ~3 ~-92 ~32 ~3 ~-92 minecraft:black_concrete
 fill ~26 ~3 ~-92 ~28 ~3 ~-92 minecraft:black_concrete
 fill ~33 ~3 ~-92 ~33 ~5 ~-92 minecraft:purpur_pillar
 fill ~33 ~7 ~-92 ~33 ~9 ~-92 minecraft:purpur_pillar
 fill ~33 ~11 ~-92 ~33 ~13 ~-92 minecraft:purpur_pillar
-setblock ~29 ~3 ~-92 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+fill ~30 ~3 ~-92 ~32 ~3 ~-92 minecraft:black_concrete
 fill ~25 ~3 ~-92 ~25 ~5 ~-92 minecraft:purpur_pillar
 fill ~25 ~7 ~-92 ~25 ~9 ~-92 minecraft:purpur_pillar
 fill ~25 ~11 ~-92 ~25 ~13 ~-92 minecraft:purpur_pillar
 fill ~-2 ~3 ~-92 ~3 ~3 ~-91 minecraft:end_stone
 fill ~-2 ~3 ~-90 ~2 ~3 ~-90 minecraft:end_stone
 fill ~-2 ~3 ~-89 ~0 ~3 ~-89 minecraft:end_stone
+setblock ~15 ~3 ~-89 minecraft:barrel[facing=up,open=false]
 fill ~35 ~3 ~-88 ~36 ~4 ~-88 minecraft:obsidian
 setblock ~-2 ~3 ~-88 minecraft:end_stone
+setblock ~15 ~3 ~-88 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~35 ~3 ~-87 ~35 ~4 ~-87 minecraft:obsidian
 fill ~4 ~3 ~-86 ~4 ~5 ~-86 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~16 ~3 ~-83 minecraft:end_stone_bricks
@@ -354,8 +355,8 @@ fill ~1 ~4 ~-118 ~1 ~4 ~-117 minecraft:end_stone_bricks
 setblock ~9 ~4 ~-117 minecraft:purpur_block
 setblock ~5 ~4 ~-117 minecraft:end_stone
 fill ~7 ~4 ~-117 ~8 ~4 ~-117 minecraft:end_stone_bricks
-fill ~10 ~4 ~-117 ~11 ~4 ~-117 minecraft:end_stone_bricks
 fill ~16 ~4 ~-117 ~16 ~6 ~-117 minecraft:amethyst_block
+fill ~10 ~4 ~-117 ~11 ~4 ~-117 minecraft:end_stone_bricks
 fill ~20 ~4 ~-116 ~20 ~5 ~-116 minecraft:end_stone_bricks
 setblock ~0 ~4 ~-116 minecraft:end_stone_bricks
 setblock ~-2 ~4 ~-116 minecraft:end_stone_bricks
@@ -386,17 +387,19 @@ setblock ~-2 ~4 ~-110 minecraft:end_stone
 fill ~6 ~4 ~-117 ~6 ~4 ~-109 minecraft:smooth_quartz
 fill ~12 ~4 ~-117 ~12 ~4 ~-109 minecraft:smooth_quartz
 fill ~7 ~4 ~-110 ~11 ~4 ~-109 minecraft:end_stone_bricks
+setblock ~16 ~4 ~-109 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~17 ~4 ~-109 minecraft:barrel[facing=up,open=false]
 fill ~-2 ~4 ~-109 ~5 ~4 ~-107 minecraft:end_stone
 setblock ~6 ~4 ~-107 minecraft:end_stone_bricks
 fill ~-2 ~4 ~-106 ~0 ~4 ~-106 minecraft:end_stone
 setblock ~1 ~4 ~-106 minecraft:end_stone_bricks
 fill ~2 ~4 ~-106 ~4 ~4 ~-106 minecraft:end_stone
 fill ~-2 ~4 ~-104 ~-1 ~4 ~-104 minecraft:end_stone
+fill ~29 ~4 ~-99 ~30 ~4 ~-99 minecraft:polished_blackstone
+fill ~29 ~12 ~-99 ~30 ~12 ~-99 minecraft:polished_blackstone
 setblock ~28 ~4 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 setblock ~28 ~12 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 fill ~11 ~4 ~-99 ~11 ~6 ~-99 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~29 ~4 ~-99 ~30 ~4 ~-99 minecraft:polished_blackstone
-fill ~29 ~12 ~-99 ~30 ~12 ~-99 minecraft:polished_blackstone
 fill ~25 ~4 ~-99 ~25 ~5 ~-96 minecraft:black_concrete
 fill ~25 ~8 ~-99 ~25 ~9 ~-96 minecraft:black_concrete
 fill ~25 ~12 ~-99 ~25 ~13 ~-96 minecraft:black_concrete
@@ -410,25 +413,22 @@ fill ~33 ~12 ~-95 ~33 ~13 ~-94 minecraft:purple_stained_glass_pane[east=false,we
 fill ~25 ~4 ~-95 ~25 ~5 ~-94 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~25 ~8 ~-95 ~25 ~9 ~-94 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~25 ~12 ~-95 ~25 ~13 ~-94 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~33 ~4 ~-93 ~33 ~5 ~-93 minecraft:black_concrete
-fill ~33 ~8 ~-93 ~33 ~9 ~-93 minecraft:black_concrete
-fill ~33 ~12 ~-93 ~33 ~13 ~-93 minecraft:black_concrete
 fill ~25 ~4 ~-93 ~25 ~5 ~-93 minecraft:black_concrete
 fill ~25 ~8 ~-93 ~25 ~9 ~-93 minecraft:black_concrete
 fill ~25 ~12 ~-93 ~25 ~13 ~-93 minecraft:black_concrete
-fill ~27 ~4 ~-92 ~27 ~5 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~33 ~4 ~-93 ~33 ~5 ~-93 minecraft:black_concrete
+fill ~33 ~8 ~-93 ~33 ~9 ~-93 minecraft:black_concrete
+fill ~33 ~12 ~-93 ~33 ~13 ~-93 minecraft:black_concrete
 fill ~28 ~4 ~-92 ~28 ~5 ~-92 minecraft:black_concrete
-fill ~31 ~4 ~-92 ~31 ~5 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~30 ~4 ~-92 ~30 ~5 ~-92 minecraft:black_concrete
 fill ~26 ~4 ~-92 ~26 ~5 ~-92 minecraft:black_concrete
 fill ~26 ~8 ~-92 ~26 ~9 ~-92 minecraft:black_concrete
 fill ~26 ~12 ~-92 ~26 ~13 ~-92 minecraft:black_concrete
-setblock ~29 ~4 ~-92 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
 fill ~32 ~4 ~-92 ~32 ~5 ~-92 minecraft:black_concrete
 fill ~32 ~8 ~-92 ~32 ~9 ~-92 minecraft:black_concrete
 fill ~32 ~12 ~-92 ~32 ~13 ~-92 minecraft:black_concrete
-setblock ~0 ~4 ~-90 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~1 ~4 ~-90 minecraft:barrel[facing=up,open=false]
+fill ~27 ~4 ~-92 ~27 ~5 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~31 ~4 ~-92 ~31 ~5 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~16 ~4 ~-83 minecraft:end_stone_brick_slab
 fill ~19 ~5 ~-122 ~21 ~5 ~-122 minecraft:end_stone
 fill ~19 ~5 ~-121 ~20 ~6 ~-121 minecraft:end_stone
@@ -445,12 +445,12 @@ setblock ~29 ~5 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=botto
 setblock ~29 ~13 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 setblock ~30 ~5 ~-99 minecraft:polished_blackstone
 setblock ~30 ~13 ~-99 minecraft:polished_blackstone
-setblock ~31 ~5 ~-96 minecraft:end_rod
-setblock ~31 ~9 ~-96 minecraft:end_rod
-setblock ~31 ~13 ~-96 minecraft:end_rod
 setblock ~27 ~5 ~-96 minecraft:end_rod
 setblock ~27 ~9 ~-96 minecraft:end_rod
 setblock ~27 ~13 ~-96 minecraft:end_rod
+setblock ~31 ~5 ~-96 minecraft:end_rod
+setblock ~31 ~9 ~-96 minecraft:end_rod
+setblock ~31 ~13 ~-96 minecraft:end_rod
 setblock ~29 ~5 ~-92 minecraft:crying_obsidian
 setblock ~36 ~5 ~-88 minecraft:obsidian
 setblock ~20 ~6 ~-122 minecraft:end_stone
@@ -458,8 +458,8 @@ setblock ~20 ~6 ~-120 minecraft:end_stone
 fill ~25 ~6 ~-100 ~33 ~6 ~-100 minecraft:crying_obsidian
 fill ~25 ~10 ~-100 ~33 ~10 ~-100 minecraft:crying_obsidian
 fill ~25 ~15 ~-100 ~33 ~15 ~-100 minecraft:crying_obsidian
-setblock ~30 ~6 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 fill ~31 ~6 ~-99 ~32 ~6 ~-99 minecraft:polished_blackstone
+setblock ~30 ~6 ~-99 minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight]
 setblock ~26 ~6 ~-99 minecraft:polished_blackstone
 setblock ~-2 ~6 ~-95 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~33 ~6 ~-99 ~33 ~6 ~-93 minecraft:crying_obsidian
@@ -479,21 +479,21 @@ fill ~27 ~7 ~-98 ~29 ~7 ~-98 minecraft:polished_blackstone
 setblock ~30 ~7 ~-98 minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight]
 fill ~26 ~7 ~-92 ~32 ~7 ~-92 minecraft:black_concrete
 fill ~26 ~11 ~-92 ~32 ~11 ~-92 minecraft:black_concrete
-fill ~-2 ~8 ~-122 ~0 ~8 ~-122 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 setblock ~1 ~8 ~-122 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=outer_left]
+fill ~-2 ~8 ~-122 ~0 ~8 ~-122 minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight]
 fill ~28 ~8 ~-116 ~29 ~8 ~-116 minecraft:obsidian
 setblock ~29 ~8 ~-115 minecraft:obsidian
 setblock ~6 ~8 ~-112 minecraft:lantern[hanging=false]
 setblock ~29 ~8 ~-98 minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight]
 fill ~27 ~8 ~-98 ~28 ~8 ~-98 minecraft:polished_blackstone
+fill ~27 ~8 ~-92 ~28 ~9 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~27 ~12 ~-92 ~28 ~13 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~30 ~8 ~-92 ~31 ~9 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~30 ~12 ~-92 ~31 ~13 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~29 ~8 ~-92 ~29 ~9 ~-92 minecraft:black_concrete
 fill ~29 ~12 ~-92 ~29 ~13 ~-92 minecraft:black_concrete
-fill ~27 ~8 ~-92 ~28 ~9 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~27 ~12 ~-92 ~28 ~13 ~-92 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~28 ~9 ~-98 minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight]
 setblock ~27 ~9 ~-98 minecraft:polished_blackstone
+setblock ~28 ~9 ~-98 minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight]
 fill ~26 ~10 ~-99 ~32 ~10 ~-99 minecraft:polished_blackstone
 fill ~31 ~10 ~-98 ~32 ~10 ~-98 minecraft:polished_blackstone
 setblock ~27 ~10 ~-98 minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight]

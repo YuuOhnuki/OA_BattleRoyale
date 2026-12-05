@@ -51,13 +51,13 @@ fill ~-2 ~4 ~109 ~37 ~4 ~110 minecraft:polished_blackstone
 fill ~-2 ~4 ~111 ~37 ~4 ~111 minecraft:polished_blackstone_bricks
 fill ~-2 ~4 ~112 ~37 ~4 ~112 minecraft:blackstone
 fill ~-2 ~4 ~113 ~37 ~4 ~117 minecraft:netherrack
+fill ~-1 ~5 ~78 ~-1 ~6 ~78 minecraft:blast_furnace[facing=south,lit=true]
+setblock ~11 ~5 ~78 minecraft:spruce_planks
 setblock ~0 ~5 ~78 minecraft:iron_block
 setblock ~10 ~5 ~78 minecraft:barrel[facing=up,open=false]
 setblock ~9 ~5 ~78 minecraft:spruce_planks
-fill ~-1 ~5 ~78 ~-1 ~6 ~78 minecraft:blast_furnace[facing=south,lit=true]
-setblock ~11 ~5 ~78 minecraft:spruce_planks
-fill ~14 ~5 ~79 ~20 ~5 ~79 minecraft:polished_blackstone_bricks
 setblock ~9 ~5 ~79 minecraft:barrel[facing=up,open=false]
+fill ~14 ~5 ~79 ~20 ~5 ~79 minecraft:polished_blackstone_bricks
 setblock ~-1 ~5 ~79 minecraft:smoker[facing=south,lit=false]
 fill ~0 ~5 ~79 ~0 ~6 ~79 minecraft:waxed_copper_block
 fill ~29 ~5 ~80 ~29 ~7 ~80 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
@@ -65,40 +65,54 @@ fill ~1 ~5 ~82 ~6 ~5 ~82 minecraft:polished_blackstone_bricks
 fill ~17 ~5 ~82 ~22 ~5 ~82 minecraft:polished_blackstone_bricks
 fill ~9 ~5 ~83 ~11 ~5 ~83 minecraft:crimson_planks
 fill ~9 ~5 ~84 ~10 ~5 ~84 minecraft:crimson_planks
+setblock ~15 ~5 ~85 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~4 ~5 ~85 ~6 ~5 ~85 minecraft:crimson_planks
+setblock ~27 ~5 ~85 minecraft:barrel[facing=up,open=false]
+setblock ~16 ~5 ~85 minecraft:barrel[facing=up,open=false]
 setblock ~4 ~5 ~86 minecraft:crimson_planks
 setblock ~-1 ~5 ~86 minecraft:spruce_planks
 fill ~-2 ~5 ~86 ~-2 ~6 ~86 minecraft:barrel[facing=up,open=false]
-setblock ~21 ~5 ~87 minecraft:spruce_planks
-setblock ~23 ~5 ~87 minecraft:spruce_planks
+setblock ~27 ~5 ~86 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~22 ~5 ~87 minecraft:barrel[facing=up,open=false]
+setblock ~23 ~5 ~87 minecraft:spruce_planks
+setblock ~21 ~5 ~87 minecraft:spruce_planks
+setblock ~37 ~5 ~90 minecraft:barrel[facing=up,open=false]
+setblock ~18 ~5 ~91 minecraft:barrel[facing=up,open=false]
+setblock ~37 ~5 ~91 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~19 ~5 ~91 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~10 ~5 ~88 ~14 ~5 ~92 minecraft:polished_blackstone_bricks
+setblock ~1 ~5 ~92 minecraft:barrel[facing=up,open=false]
 fill ~4 ~5 ~92 ~6 ~5 ~92 minecraft:warped_planks
-fill ~25 ~5 ~93 ~27 ~5 ~93 minecraft:crimson_planks
 setblock ~4 ~5 ~93 minecraft:warped_planks
+fill ~25 ~5 ~93 ~27 ~5 ~93 minecraft:crimson_planks
+setblock ~1 ~5 ~93 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~25 ~5 ~94 minecraft:crimson_planks
 fill ~19 ~5 ~94 ~21 ~5 ~94 minecraft:crimson_planks
-fill ~19 ~5 ~95 ~20 ~5 ~95 minecraft:crimson_planks
-setblock ~12 ~5 ~95 minecraft:barrel[facing=up,open=false]
 setblock ~11 ~5 ~95 minecraft:spruce_planks
+setblock ~12 ~5 ~95 minecraft:barrel[facing=up,open=false]
 setblock ~13 ~5 ~95 minecraft:spruce_planks
-setblock ~11 ~5 ~96 minecraft:barrel[facing=up,open=false]
+fill ~19 ~5 ~95 ~20 ~5 ~95 minecraft:crimson_planks
 fill ~35 ~5 ~96 ~35 ~7 ~96 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~11 ~5 ~96 minecraft:barrel[facing=up,open=false]
 setblock ~12 ~5 ~96 minecraft:spruce_planks
 fill ~1 ~5 ~98 ~6 ~5 ~98 minecraft:polished_blackstone_bricks
 fill ~17 ~5 ~98 ~22 ~5 ~98 minecraft:polished_blackstone_bricks
-fill ~11 ~5 ~99 ~13 ~5 ~99 minecraft:crimson_planks
 fill ~25 ~5 ~99 ~27 ~5 ~99 minecraft:warped_planks
+fill ~11 ~5 ~99 ~13 ~5 ~99 minecraft:crimson_planks
 setblock ~25 ~5 ~100 minecraft:warped_planks
-setblock ~3 ~5 ~102 minecraft:spruce_planks
 setblock ~19 ~5 ~102 minecraft:spruce_planks
-setblock ~20 ~5 ~102 minecraft:barrel[facing=up,open=false]
 setblock ~21 ~5 ~102 minecraft:spruce_planks
 setblock ~1 ~5 ~102 minecraft:spruce_planks
+setblock ~16 ~5 ~102 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~2 ~5 ~102 minecraft:barrel[facing=up,open=false]
+setblock ~3 ~5 ~102 minecraft:spruce_planks
+setblock ~20 ~5 ~102 minecraft:barrel[facing=up,open=false]
+setblock ~15 ~5 ~102 minecraft:barrel[facing=up,open=false]
+setblock ~27 ~5 ~103 minecraft:chest[facing=east,type=single,waterlogged=false]
+fill ~7 ~5 ~103 ~11 ~5 ~103 minecraft:waxed_exposed_copper
+setblock ~26 ~5 ~103 minecraft:barrel[facing=up,open=false]
 setblock ~2 ~5 ~103 minecraft:spruce_planks
 setblock ~1 ~5 ~103 minecraft:barrel[facing=up,open=false]
-fill ~7 ~5 ~103 ~11 ~5 ~103 minecraft:waxed_exposed_copper
 fill ~16 ~5 ~105 ~16 ~7 ~105 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~0 ~5 ~111 ~0 ~7 ~111 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~32 ~5 ~111 ~32 ~7 ~111 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
@@ -112,16 +126,16 @@ setblock ~13 ~5 ~114 minecraft:blackstone
 fill ~14 ~5 ~115 ~15 ~5 ~115 minecraft:basalt
 fill ~6 ~5 ~115 ~10 ~5 ~115 minecraft:cracked_nether_bricks
 setblock ~13 ~5 ~115 minecraft:netherrack
+setblock ~30 ~5 ~116 minecraft:barrel[facing=up,open=false]
 setblock ~31 ~5 ~116 minecraft:spruce_planks
 setblock ~29 ~5 ~116 minecraft:spruce_planks
-setblock ~30 ~5 ~116 minecraft:barrel[facing=up,open=false]
-setblock ~30 ~5 ~117 minecraft:spruce_planks
 setblock ~29 ~5 ~117 minecraft:barrel[facing=up,open=false]
-fill ~9 ~6 ~78 ~10 ~6 ~78 minecraft:barrel[facing=up,open=false]
+setblock ~30 ~5 ~117 minecraft:spruce_planks
 setblock ~0 ~6 ~78 minecraft:hopper[facing=down,enabled=true]
+fill ~9 ~6 ~78 ~10 ~6 ~78 minecraft:barrel[facing=up,open=false]
 fill ~14 ~6 ~79 ~20 ~6 ~79 minecraft:polished_blackstone_brick_slab
-fill ~17 ~6 ~82 ~22 ~6 ~82 minecraft:polished_blackstone_brick_slab
 fill ~1 ~6 ~82 ~6 ~6 ~82 minecraft:polished_blackstone_brick_slab
+fill ~17 ~6 ~82 ~22 ~6 ~82 minecraft:polished_blackstone_brick_slab
 fill ~9 ~6 ~83 ~10 ~6 ~83 minecraft:crimson_planks
 fill ~4 ~6 ~85 ~5 ~6 ~85 minecraft:crimson_planks
 fill ~21 ~6 ~87 ~22 ~6 ~87 minecraft:barrel[facing=up,open=false]
@@ -131,14 +145,14 @@ fill ~4 ~6 ~92 ~5 ~6 ~92 minecraft:warped_planks
 fill ~25 ~6 ~93 ~26 ~6 ~93 minecraft:crimson_planks
 fill ~19 ~6 ~94 ~20 ~6 ~94 minecraft:crimson_planks
 fill ~11 ~6 ~95 ~12 ~6 ~95 minecraft:barrel[facing=up,open=false]
-fill ~17 ~6 ~98 ~22 ~6 ~98 minecraft:polished_blackstone_brick_slab
 fill ~1 ~6 ~98 ~6 ~6 ~98 minecraft:polished_blackstone_brick_slab
-fill ~25 ~6 ~99 ~26 ~6 ~99 minecraft:warped_planks
+fill ~17 ~6 ~98 ~22 ~6 ~98 minecraft:polished_blackstone_brick_slab
 fill ~11 ~6 ~99 ~12 ~6 ~99 minecraft:crimson_planks
-fill ~1 ~6 ~102 ~2 ~6 ~102 minecraft:barrel[facing=up,open=false]
+fill ~25 ~6 ~99 ~26 ~6 ~99 minecraft:warped_planks
 fill ~19 ~6 ~102 ~20 ~6 ~102 minecraft:barrel[facing=up,open=false]
-setblock ~11 ~6 ~103 minecraft:waxed_cut_copper
+fill ~1 ~6 ~102 ~2 ~6 ~102 minecraft:barrel[facing=up,open=false]
 fill ~8 ~6 ~103 ~10 ~6 ~103 minecraft:waxed_exposed_copper
+setblock ~11 ~6 ~103 minecraft:waxed_cut_copper
 setblock ~7 ~6 ~103 minecraft:waxed_cut_copper
 setblock ~34 ~6 ~113 minecraft:magma_block
 setblock ~14 ~6 ~114 minecraft:netherrack

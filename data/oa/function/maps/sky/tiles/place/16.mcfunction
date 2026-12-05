@@ -180,8 +180,6 @@ setblock ~65 ~7 ~-123 minecraft:grass_block
 fill ~72 ~7 ~-123 ~73 ~7 ~-123 minecraft:stripped_oak_log
 fill ~68 ~7 ~-123 ~70 ~7 ~-123 minecraft:stone
 setblock ~62 ~7 ~-123 minecraft:grass_block
-setblock ~65 ~8 ~-131 minecraft:barrel[facing=up,open=false]
-setblock ~64 ~8 ~-131 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~74 ~8 ~-127 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~73 ~8 ~-127 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~72 ~8 ~-127 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
@@ -192,12 +190,12 @@ setblock ~62 ~8 ~-126 minecraft:mossy_cobblestone
 setblock ~63 ~8 ~-126 minecraft:cobblestone
 fill ~75 ~8 ~-126 ~77 ~8 ~-126 minecraft:stripped_oak_log
 fill ~62 ~8 ~-125 ~63 ~8 ~-125 minecraft:cobblestone
-setblock ~68 ~8 ~-125 minecraft:barrel[facing=up,open=false]
-setblock ~68 ~8 ~-124 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~66 ~8 ~-124 minecraft:barrel[facing=up,open=false]
+setblock ~67 ~8 ~-124 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~74 ~8 ~-125 ~77 ~8 ~-123 minecraft:oak_planks
 setblock ~71 ~8 ~-123 minecraft:stripped_oak_log
 fill ~72 ~8 ~-123 ~73 ~8 ~-123 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~75 ~9 ~-126 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~76 ~9 ~-126 ~77 ~9 ~-126 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~62 ~9 ~-126 minecraft:stone
+setblock ~75 ~9 ~-126 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~71 ~9 ~-123 minecraft:lantern[hanging=false]

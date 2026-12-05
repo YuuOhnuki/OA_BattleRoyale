@@ -10,18 +10,35 @@ fill ~158 ~-24 ~-42 ~202 ~-17 ~-3 minecraft:basalt
 fill ~158 ~-16 ~-42 ~202 ~-5 ~-3 minecraft:netherrack
 fill ~158 ~-4 ~-42 ~202 ~3 ~-29 minecraft:netherrack
 fill ~158 ~-4 ~-28 ~162 ~3 ~-18 minecraft:blackstone
-fill ~163 ~-4 ~-28 ~202 ~4 ~-18 minecraft:netherrack
+fill ~163 ~-4 ~-28 ~202 ~3 ~-18 minecraft:netherrack
 fill ~158 ~-4 ~-17 ~202 ~3 ~-3 minecraft:netherrack
 fill ~168 ~4 ~-42 ~169 ~4 ~-42 minecraft:polished_blackstone
-fill ~171 ~4 ~-42 ~202 ~4 ~-42 minecraft:netherrack
-setblock ~170 ~4 ~-42 minecraft:redstone_ore
+fill ~170 ~4 ~-42 ~202 ~4 ~-42 minecraft:netherrack
 fill ~158 ~4 ~-42 ~167 ~4 ~-42 minecraft:netherrack
-fill ~158 ~4 ~-41 ~202 ~4 ~-30 minecraft:netherrack
+fill ~158 ~4 ~-41 ~202 ~4 ~-41 minecraft:netherrack
+fill ~158 ~4 ~-40 ~164 ~4 ~-40 minecraft:netherrack
+setblock ~165 ~4 ~-40 minecraft:redstone_ore
+fill ~164 ~4 ~-39 ~165 ~4 ~-39 minecraft:redstone_ore
+fill ~158 ~4 ~-39 ~163 ~4 ~-39 minecraft:netherrack
+fill ~166 ~4 ~-40 ~202 ~4 ~-38 minecraft:netherrack
+fill ~163 ~4 ~-38 ~165 ~4 ~-38 minecraft:redstone_ore
+fill ~158 ~4 ~-38 ~162 ~4 ~-38 minecraft:netherrack
+fill ~158 ~4 ~-37 ~202 ~4 ~-32 minecraft:netherrack
+fill ~167 ~4 ~-31 ~202 ~4 ~-31 minecraft:netherrack
+setblock ~166 ~4 ~-31 minecraft:redstone_ore
+fill ~158 ~4 ~-31 ~165 ~4 ~-30 minecraft:netherrack
+fill ~166 ~4 ~-30 ~167 ~4 ~-30 minecraft:redstone_ore
+fill ~168 ~4 ~-30 ~202 ~4 ~-30 minecraft:netherrack
 setblock ~160 ~4 ~-29 minecraft:blackstone
-fill ~161 ~4 ~-29 ~202 ~4 ~-29 minecraft:netherrack
+fill ~161 ~4 ~-29 ~165 ~4 ~-29 minecraft:netherrack
 fill ~158 ~4 ~-29 ~159 ~4 ~-29 minecraft:netherrack
+fill ~166 ~4 ~-29 ~166 ~4 ~-28 minecraft:redstone_ore
+fill ~167 ~4 ~-29 ~202 ~4 ~-28 minecraft:netherrack
+fill ~163 ~4 ~-28 ~165 ~4 ~-28 minecraft:netherrack
 fill ~158 ~4 ~-28 ~162 ~4 ~-18 minecraft:polished_deepslate
-fill ~158 ~4 ~-17 ~202 ~4 ~-17 minecraft:netherrack
+fill ~163 ~4 ~-27 ~202 ~4 ~-17 minecraft:netherrack
+fill ~159 ~4 ~-17 ~162 ~4 ~-17 minecraft:redstone_ore
+setblock ~158 ~4 ~-17 minecraft:netherrack
 fill ~158 ~4 ~-16 ~201 ~4 ~-16 minecraft:netherrack
 fill ~197 ~4 ~-15 ~201 ~4 ~-15 minecraft:netherrack
 fill ~158 ~4 ~-15 ~196 ~4 ~-15 minecraft:polished_blackstone_bricks
@@ -66,20 +83,19 @@ fill ~166 ~5 ~-35 ~167 ~5 ~-35 minecraft:blackstone
 fill ~180 ~5 ~-35 ~182 ~5 ~-35 minecraft:blackstone
 setblock ~158 ~5 ~-34 minecraft:blackstone
 fill ~188 ~5 ~-34 ~190 ~5 ~-34 minecraft:cracked_nether_bricks
+setblock ~176 ~5 ~-33 minecraft:spruce_planks
 setblock ~174 ~5 ~-33 minecraft:spruce_planks
 setblock ~175 ~5 ~-33 minecraft:barrel[facing=up,open=false]
-setblock ~176 ~5 ~-33 minecraft:spruce_planks
 setblock ~174 ~5 ~-32 minecraft:barrel[facing=up,open=false]
 setblock ~165 ~5 ~-32 minecraft:barrel[facing=up,open=false]
 setblock ~166 ~5 ~-32 minecraft:blackstone
+setblock ~170 ~5 ~-29 minecraft:spruce_planks
 setblock ~171 ~5 ~-29 minecraft:barrel[facing=up,open=false]
 setblock ~172 ~5 ~-29 minecraft:spruce_planks
-setblock ~170 ~5 ~-29 minecraft:spruce_planks
 fill ~188 ~5 ~-29 ~190 ~5 ~-28 minecraft:stripped_crimson_stem[axis=x]
 fill ~158 ~5 ~-28 ~159 ~5 ~-28 minecraft:waxed_cut_copper
 fill ~179 ~5 ~-28 ~181 ~5 ~-28 minecraft:blackstone
 fill ~161 ~5 ~-28 ~161 ~6 ~-28 minecraft:waxed_cut_copper
-setblock ~160 ~5 ~-28 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~162 ~5 ~-28 ~162 ~7 ~-28 minecraft:polished_blackstone_bricks
 fill ~162 ~9 ~-28 ~162 ~11 ~-28 minecraft:polished_blackstone_bricks
 fill ~162 ~13 ~-28 ~162 ~15 ~-28 minecraft:polished_blackstone_bricks
@@ -91,31 +107,31 @@ fill ~161 ~5 ~-25 ~161 ~6 ~-25 minecraft:bookshelf
 fill ~161 ~13 ~-25 ~161 ~14 ~-25 minecraft:bookshelf
 setblock ~161 ~5 ~-24 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~161 ~9 ~-24 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~171 ~5 ~-24 ~171 ~6 ~-24 minecraft:iron_block
 fill ~168 ~5 ~-24 ~168 ~6 ~-24 minecraft:iron_block
 setblock ~172 ~5 ~-24 minecraft:polished_blackstone_bricks
-fill ~171 ~5 ~-24 ~171 ~6 ~-24 minecraft:iron_block
 fill ~169 ~5 ~-24 ~170 ~5 ~-24 minecraft:polished_blackstone_bricks
-setblock ~181 ~5 ~-22 minecraft:basalt
 fill ~182 ~5 ~-22 ~183 ~5 ~-22 minecraft:gilded_blackstone
+setblock ~181 ~5 ~-22 minecraft:basalt
 fill ~158 ~5 ~-25 ~159 ~5 ~-21 minecraft:red_carpet
 fill ~158 ~9 ~-25 ~159 ~9 ~-21 minecraft:red_carpet
 fill ~158 ~13 ~-25 ~159 ~13 ~-21 minecraft:red_carpet
 fill ~171 ~5 ~-21 ~172 ~5 ~-21 minecraft:netherrack
 setblock ~184 ~5 ~-21 minecraft:netherrack
 fill ~182 ~5 ~-21 ~183 ~5 ~-21 minecraft:basalt
-fill ~180 ~5 ~-21 ~180 ~6 ~-21 minecraft:blackstone
 setblock ~161 ~5 ~-21 minecraft:chest[facing=west,type=single,waterlogged=false]
+fill ~180 ~5 ~-21 ~180 ~6 ~-21 minecraft:blackstone
 fill ~181 ~5 ~-21 ~181 ~5 ~-20 minecraft:gilded_blackstone
+setblock ~161 ~5 ~-20 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~161 ~13 ~-20 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~174 ~5 ~-20 minecraft:netherrack
 setblock ~183 ~5 ~-20 minecraft:gilded_blackstone
 fill ~180 ~5 ~-20 ~180 ~6 ~-20 minecraft:netherrack
-setblock ~189 ~5 ~-20 minecraft:barrel[facing=up,open=false]
 setblock ~182 ~5 ~-20 minecraft:blackstone
 setblock ~190 ~5 ~-20 minecraft:blackstone
-setblock ~161 ~5 ~-20 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~161 ~13 ~-20 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~170 ~5 ~-20 minecraft:blackstone
 fill ~171 ~5 ~-20 ~173 ~5 ~-20 minecraft:gilded_blackstone
+setblock ~189 ~5 ~-20 minecraft:barrel[facing=up,open=false]
 fill ~162 ~5 ~-27 ~162 ~5 ~-19 minecraft:waxed_cut_copper
 fill ~162 ~9 ~-27 ~162 ~9 ~-19 minecraft:waxed_cut_copper
 fill ~162 ~13 ~-27 ~162 ~13 ~-19 minecraft:waxed_cut_copper
@@ -156,9 +172,9 @@ fill ~173 ~5 ~-5 ~173 ~6 ~-5 minecraft:blackstone
 setblock ~175 ~5 ~-5 minecraft:blackstone
 fill ~190 ~5 ~-4 ~192 ~5 ~-3 minecraft:stripped_crimson_stem[axis=x]
 fill ~167 ~5 ~-3 ~168 ~5 ~-3 minecraft:polished_blackstone_bricks
-fill ~166 ~5 ~-3 ~166 ~6 ~-3 minecraft:iron_block
-fill ~185 ~5 ~-3 ~186 ~8 ~-3 minecraft:basalt[axis=y]
 fill ~163 ~5 ~-3 ~163 ~6 ~-3 minecraft:iron_block
+fill ~185 ~5 ~-3 ~186 ~8 ~-3 minecraft:basalt[axis=y]
+fill ~166 ~5 ~-3 ~166 ~6 ~-3 minecraft:iron_block
 fill ~164 ~5 ~-3 ~165 ~5 ~-3 minecraft:polished_blackstone_bricks
 setblock ~190 ~6 ~-38 minecraft:basalt
 setblock ~190 ~6 ~-37 minecraft:blackstone
@@ -171,7 +187,6 @@ setblock ~166 ~6 ~-32 minecraft:magma_block
 fill ~170 ~6 ~-29 ~171 ~6 ~-29 minecraft:barrel[facing=up,open=false]
 fill ~188 ~6 ~-29 ~189 ~6 ~-28 minecraft:stripped_crimson_stem[axis=x]
 setblock ~159 ~6 ~-28 minecraft:waxed_cut_copper
-setblock ~160 ~6 ~-28 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~158 ~6 ~-28 ~158 ~7 ~-28 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~162 ~6 ~-27 ~162 ~7 ~-24 minecraft:waxed_cut_copper
 fill ~162 ~10 ~-27 ~162 ~11 ~-24 minecraft:waxed_cut_copper
@@ -190,15 +205,15 @@ fill ~162 ~6 ~-21 ~162 ~7 ~-21 minecraft:waxed_cut_copper
 fill ~162 ~10 ~-21 ~162 ~11 ~-21 minecraft:waxed_cut_copper
 fill ~162 ~14 ~-21 ~162 ~15 ~-21 minecraft:waxed_cut_copper
 fill ~183 ~6 ~-21 ~183 ~6 ~-20 minecraft:netherrack
-setblock ~173 ~6 ~-20 minecraft:coal_ore
-fill ~181 ~6 ~-20 ~182 ~6 ~-20 minecraft:basalt
-setblock ~171 ~6 ~-20 minecraft:gilded_blackstone
 fill ~162 ~6 ~-20 ~162 ~7 ~-20 minecraft:gray_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~162 ~10 ~-20 ~162 ~11 ~-20 minecraft:gray_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~162 ~14 ~-20 ~162 ~15 ~-20 minecraft:gray_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~181 ~6 ~-20 ~182 ~6 ~-20 minecraft:basalt
+setblock ~171 ~6 ~-20 minecraft:gilded_blackstone
+setblock ~173 ~6 ~-20 minecraft:coal_ore
+setblock ~190 ~6 ~-20 minecraft:magma_block
 setblock ~161 ~6 ~-20 minecraft:spruce_pressure_plate
 setblock ~161 ~14 ~-20 minecraft:spruce_pressure_plate
-setblock ~190 ~6 ~-20 minecraft:magma_block
 fill ~172 ~6 ~-20 ~172 ~6 ~-19 minecraft:blackstone
 setblock ~181 ~6 ~-19 minecraft:netherrack
 fill ~182 ~6 ~-19 ~183 ~6 ~-19 minecraft:blackstone
@@ -210,15 +225,15 @@ setblock ~173 ~6 ~-19 minecraft:basalt
 setblock ~174 ~6 ~-19 minecraft:blackstone
 setblock ~171 ~6 ~-19 minecraft:netherrack
 setblock ~181 ~6 ~-18 minecraft:basalt
-setblock ~171 ~6 ~-18 minecraft:gilded_blackstone
-setblock ~173 ~6 ~-18 minecraft:netherrack
+setblock ~172 ~6 ~-18 minecraft:coal_ore
 fill ~158 ~6 ~-18 ~159 ~7 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~158 ~10 ~-18 ~159 ~11 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~158 ~14 ~-18 ~159 ~15 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~171 ~6 ~-18 minecraft:gilded_blackstone
+setblock ~173 ~6 ~-18 minecraft:netherrack
 fill ~160 ~6 ~-18 ~161 ~7 ~-18 minecraft:waxed_cut_copper
 fill ~160 ~10 ~-18 ~161 ~11 ~-18 minecraft:waxed_cut_copper
 fill ~160 ~14 ~-18 ~161 ~15 ~-18 minecraft:waxed_cut_copper
-setblock ~172 ~6 ~-18 minecraft:coal_ore
 fill ~167 ~6 ~-7 ~167 ~7 ~-7 minecraft:basalt[axis=y]
 fill ~190 ~6 ~-4 ~191 ~6 ~-3 minecraft:stripped_crimson_stem[axis=x]
 setblock ~168 ~6 ~-3 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
@@ -247,10 +262,10 @@ setblock ~158 ~9 ~-27 minecraft:spruce_fence[east=false,west=false,south=false,n
 setblock ~160 ~9 ~-27 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~161 ~9 ~-21 minecraft:barrel[facing=up]
 setblock ~160 ~9 ~-19 minecraft:lectern[facing=north]
-fill ~158 ~10 ~-28 ~159 ~11 ~-28 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~158 ~14 ~-28 ~159 ~15 ~-28 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~160 ~10 ~-28 ~161 ~11 ~-28 minecraft:waxed_cut_copper
 fill ~160 ~14 ~-28 ~161 ~15 ~-28 minecraft:waxed_cut_copper
+fill ~158 ~10 ~-28 ~159 ~11 ~-28 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~158 ~14 ~-28 ~159 ~15 ~-28 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~158 ~10 ~-27 minecraft:spruce_pressure_plate
 setblock ~160 ~10 ~-27 minecraft:spruce_pressure_plate
 setblock ~159 ~13 ~-27 minecraft:barrel[facing=up]

@@ -557,8 +557,7 @@ fill ~-125 ~-9 ~81 ~-124 ~-9 ~81 minecraft:stone
 fill ~-127 ~-9 ~82 ~-127 ~-4 ~83 minecraft:andesite
 fill ~-126 ~-9 ~82 ~-123 ~-4 ~83 minecraft:stone
 fill ~-130 ~-9 ~83 ~-128 ~-9 ~83 minecraft:stone
-setblock ~-131 ~-9 ~84 minecraft:redstone_ore
-setblock ~-130 ~-9 ~84 minecraft:stone
+fill ~-131 ~-9 ~84 ~-130 ~-9 ~84 minecraft:stone
 fill ~-129 ~-9 ~84 ~-128 ~-4 ~84 minecraft:andesite
 fill ~-134 ~-9 ~85 ~-129 ~-9 ~85 minecraft:stone
 setblock ~-138 ~-9 ~85 minecraft:stone
@@ -749,8 +748,8 @@ fill ~-159 ~-3 ~97 ~-123 ~-1 ~104 minecraft:dirt
 fill ~-159 ~-3 ~105 ~-151 ~-1 ~107 minecraft:dirt
 fill ~-158 ~-3 ~108 ~-151 ~-1 ~111 minecraft:dirt
 fill ~-157 ~-3 ~112 ~-151 ~-1 ~114 minecraft:dirt
-fill ~-150 ~-3 ~105 ~-136 ~-1 ~115 minecraft:cobblestone
 fill ~-135 ~-3 ~105 ~-123 ~-1 ~115 minecraft:dirt
+fill ~-150 ~-3 ~105 ~-136 ~-1 ~115 minecraft:cobblestone
 fill ~-156 ~-3 ~115 ~-151 ~-1 ~115 minecraft:dirt
 fill ~-156 ~-3 ~116 ~-123 ~-1 ~117 minecraft:dirt
 setblock ~-123 ~0 ~78 minecraft:grass_block
@@ -1002,13 +1001,13 @@ setblock ~-140 ~0 ~103 minecraft:moss_block
 fill ~-144 ~0 ~103 ~-141 ~0 ~103 minecraft:grass_block
 fill ~-132 ~0 ~103 ~-132 ~0 ~104 minecraft:moss_block
 fill ~-159 ~0 ~104 ~-158 ~0 ~104 minecraft:grass_block
-setblock ~-143 ~0 ~104 minecraft:cobblestone
-setblock ~-157 ~0 ~104 minecraft:moss_block
 setblock ~-142 ~0 ~104 minecraft:moss_block
-fill ~-156 ~0 ~104 ~-153 ~0 ~104 minecraft:grass_block
+setblock ~-157 ~0 ~104 minecraft:moss_block
 fill ~-141 ~0 ~104 ~-140 ~0 ~104 minecraft:grass_block
+fill ~-156 ~0 ~104 ~-153 ~0 ~104 minecraft:grass_block
 setblock ~-136 ~0 ~104 minecraft:moss_block
 fill ~-131 ~0 ~104 ~-129 ~0 ~104 minecraft:grass_block
+setblock ~-143 ~0 ~104 minecraft:cobblestone
 fill ~-138 ~0 ~104 ~-137 ~0 ~104 minecraft:grass_block
 setblock ~-128 ~0 ~104 minecraft:moss_block
 setblock ~-152 ~0 ~104 minecraft:moss_block
@@ -1097,18 +1096,18 @@ fill ~-135 ~0 ~115 ~-125 ~0 ~115 minecraft:grass_block
 fill ~-156 ~0 ~115 ~-151 ~0 ~115 minecraft:grass_block
 fill ~-156 ~0 ~116 ~-154 ~0 ~116 minecraft:grass_block
 setblock ~-139 ~0 ~116 minecraft:grass_block
-setblock ~-148 ~0 ~116 minecraft:cobblestone
+setblock ~-138 ~0 ~116 minecraft:moss_block
 fill ~-150 ~0 ~116 ~-149 ~0 ~116 minecraft:grass_block
 setblock ~-152 ~0 ~116 minecraft:grass_block
 setblock ~-153 ~0 ~116 minecraft:moss_block
 setblock ~-151 ~0 ~116 minecraft:moss_block
 setblock ~-147 ~0 ~116 minecraft:moss_block
-setblock ~-138 ~0 ~116 minecraft:moss_block
 fill ~-137 ~0 ~116 ~-131 ~0 ~116 minecraft:grass_block
 setblock ~-130 ~0 ~116 minecraft:moss_block
-fill ~-141 ~0 ~116 ~-140 ~0 ~116 minecraft:moss_block
-fill ~-146 ~0 ~116 ~-142 ~0 ~116 minecraft:grass_block
 fill ~-129 ~0 ~116 ~-123 ~0 ~116 minecraft:grass_block
+fill ~-141 ~0 ~116 ~-140 ~0 ~116 minecraft:moss_block
+setblock ~-148 ~0 ~116 minecraft:cobblestone
+fill ~-146 ~0 ~116 ~-142 ~0 ~116 minecraft:grass_block
 setblock ~-155 ~0 ~117 minecraft:moss_block
 setblock ~-137 ~0 ~117 minecraft:moss_block
 fill ~-128 ~0 ~117 ~-125 ~0 ~117 minecraft:grass_block
@@ -1126,107 +1125,108 @@ setblock ~-138 ~0 ~117 minecraft:grass_block
 setblock ~-162 ~1 ~82 minecraft:stripped_oak_log
 fill ~-162 ~1 ~83 ~-162 ~1 ~84 minecraft:oak_planks
 fill ~-161 ~1 ~84 ~-159 ~1 ~84 minecraft:stripped_oak_log
-setblock ~-131 ~1 ~85 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~-132 ~1 ~85 minecraft:barrel[facing=up,open=false]
 fill ~-158 ~1 ~85 ~-157 ~1 ~85 minecraft:stripped_oak_log
 fill ~-162 ~1 ~85 ~-159 ~1 ~85 minecraft:oak_planks
 setblock ~-134 ~1 ~86 minecraft:short_grass
 fill ~-162 ~1 ~86 ~-157 ~1 ~87 minecraft:oak_planks
-setblock ~-154 ~1 ~87 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-156 ~1 ~87 ~-155 ~1 ~87 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-134 ~1 ~87 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~-154 ~1 ~87 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-139 ~1 ~87 ~-138 ~1 ~88 minecraft:hay_block[axis=y]
 fill ~-162 ~1 ~88 ~-160 ~1 ~88 minecraft:stripped_oak_log
+setblock ~-134 ~1 ~88 minecraft:barrel[facing=up,open=false]
 fill ~-159 ~1 ~88 ~-157 ~1 ~88 minecraft:oak_planks
 fill ~-128 ~1 ~89 ~-127 ~1 ~89 minecraft:mossy_cobblestone
-setblock ~-147 ~1 ~89 minecraft:chest[facing=west,type=single,waterlogged=false]
-setblock ~-146 ~1 ~89 minecraft:barrel[facing=up,open=false]
 setblock ~-157 ~1 ~89 minecraft:oak_stairs[facing=west,half=bottom,shape=straight]
 fill ~-159 ~1 ~89 ~-158 ~1 ~89 minecraft:stripped_oak_log
-setblock ~-125 ~1 ~90 minecraft:cobblestone
+setblock ~-148 ~1 ~90 minecraft:barrel[facing=up,open=false]
 setblock ~-144 ~1 ~90 minecraft:mossy_cobblestone
+setblock ~-125 ~1 ~90 minecraft:cobblestone
 setblock ~-143 ~1 ~90 minecraft:stone
 fill ~-127 ~1 ~90 ~-126 ~1 ~90 minecraft:stone
 fill ~-142 ~1 ~90 ~-142 ~1 ~91 minecraft:cobblestone
-fill ~-127 ~1 ~91 ~-126 ~1 ~91 minecraft:cobblestone
-setblock ~-129 ~1 ~91 minecraft:cobblestone
-setblock ~-156 ~1 ~91 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
-setblock ~-134 ~1 ~91 minecraft:stone
-fill ~-144 ~1 ~91 ~-143 ~1 ~91 minecraft:andesite
-setblock ~-125 ~1 ~91 minecraft:stone
 setblock ~-157 ~1 ~91 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~-144 ~1 ~91 ~-143 ~1 ~91 minecraft:andesite
+setblock ~-134 ~1 ~91 minecraft:stone
+fill ~-127 ~1 ~91 ~-126 ~1 ~91 minecraft:cobblestone
+setblock ~-156 ~1 ~91 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~-125 ~1 ~91 minecraft:stone
+setblock ~-129 ~1 ~91 minecraft:cobblestone
+setblock ~-148 ~1 ~91 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-128 ~1 ~91 ~-128 ~2 ~92 minecraft:mossy_cobblestone
-setblock ~-143 ~1 ~92 minecraft:cobblestone
+setblock ~-134 ~1 ~92 minecraft:cobblestone
 setblock ~-129 ~1 ~92 minecraft:andesite
+setblock ~-143 ~1 ~92 minecraft:cobblestone
 setblock ~-144 ~1 ~92 minecraft:andesite
 setblock ~-142 ~1 ~92 minecraft:andesite
 setblock ~-135 ~1 ~92 minecraft:andesite
 setblock ~-126 ~1 ~92 minecraft:cobblestone
 setblock ~-136 ~1 ~92 minecraft:cobblestone
 setblock ~-127 ~1 ~92 minecraft:stone
-setblock ~-134 ~1 ~92 minecraft:cobblestone
 setblock ~-154 ~1 ~92 minecraft:stripped_oak_log
 fill ~-133 ~1 ~92 ~-133 ~1 ~93 minecraft:stone
 setblock ~-128 ~1 ~93 minecraft:stone
 setblock ~-135 ~1 ~93 minecraft:cobblestone
 setblock ~-135 ~1 ~94 minecraft:stone
-setblock ~-154 ~1 ~94 minecraft:mossy_cobblestone
-setblock ~-155 ~1 ~94 minecraft:cobblestone
 setblock ~-150 ~1 ~94 minecraft:spruce_planks
+setblock ~-154 ~1 ~94 minecraft:mossy_cobblestone
 setblock ~-134 ~1 ~94 minecraft:mossy_cobblestone
-setblock ~-149 ~1 ~94 minecraft:barrel[facing=up,open=false]
+setblock ~-155 ~1 ~94 minecraft:cobblestone
 setblock ~-148 ~1 ~94 minecraft:spruce_planks
+setblock ~-149 ~1 ~94 minecraft:barrel[facing=up,open=false]
+setblock ~-154 ~1 ~95 minecraft:cobblestone
 setblock ~-144 ~1 ~95 minecraft:barrel[facing=up,open=false]
-setblock ~-153 ~1 ~95 minecraft:mossy_cobblestone
 setblock ~-134 ~1 ~95 minecraft:stone
 setblock ~-143 ~1 ~95 minecraft:spruce_planks
+setblock ~-153 ~1 ~95 minecraft:mossy_cobblestone
 setblock ~-145 ~1 ~95 minecraft:spruce_planks
-setblock ~-154 ~1 ~95 minecraft:cobblestone
 setblock ~-155 ~1 ~95 minecraft:stone
 setblock ~-154 ~1 ~96 minecraft:mossy_cobblestone
+setblock ~-128 ~1 ~96 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~-145 ~1 ~96 minecraft:barrel[facing=up,open=false]
 fill ~-123 ~1 ~96 ~-123 ~1 ~97 minecraft:stone
+setblock ~-128 ~1 ~97 minecraft:barrel[facing=up,open=false]
 setblock ~-137 ~1 ~98 minecraft:cobblestone
+setblock ~-153 ~1 ~99 minecraft:cobblestone
 fill ~-131 ~1 ~99 ~-130 ~1 ~99 minecraft:stone
 setblock ~-129 ~1 ~99 minecraft:andesite
 setblock ~-136 ~1 ~99 minecraft:cobblestone
 setblock ~-144 ~1 ~99 minecraft:redstone_ore
 setblock ~-154 ~1 ~99 minecraft:andesite
 fill ~-138 ~1 ~99 ~-137 ~1 ~99 minecraft:stone
-setblock ~-153 ~1 ~99 minecraft:cobblestone
 setblock ~-155 ~1 ~99 minecraft:stone
 fill ~-155 ~1 ~100 ~-154 ~1 ~100 minecraft:mossy_cobblestone
 setblock ~-131 ~1 ~100 minecraft:cobblestone
 setblock ~-137 ~1 ~100 minecraft:andesite
 setblock ~-130 ~1 ~100 minecraft:mossy_cobblestone
 setblock ~-129 ~1 ~100 minecraft:cobblestone
-setblock ~-150 ~1 ~100 minecraft:barrel[facing=up,open=false]
-setblock ~-153 ~1 ~100 minecraft:andesite
 setblock ~-143 ~1 ~100 minecraft:andesite
+setblock ~-153 ~1 ~100 minecraft:andesite
+setblock ~-149 ~1 ~100 minecraft:barrel[facing=up,open=false]
+setblock ~-150 ~1 ~100 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-142 ~1 ~99 ~-142 ~1 ~101 minecraft:mossy_cobblestone
 fill ~-144 ~1 ~100 ~-144 ~1 ~101 minecraft:mossy_cobblestone
-setblock ~-150 ~1 ~101 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~-154 ~1 ~101 minecraft:mossy_cobblestone
-setblock ~-131 ~1 ~101 minecraft:mossy_cobblestone
-fill ~-130 ~1 ~101 ~-129 ~1 ~101 minecraft:stone
-setblock ~-153 ~1 ~101 minecraft:cobblestone
-setblock ~-155 ~1 ~101 minecraft:stone
 setblock ~-143 ~1 ~101 minecraft:redstone_ore
+setblock ~-153 ~1 ~101 minecraft:cobblestone
+setblock ~-154 ~1 ~101 minecraft:mossy_cobblestone
+fill ~-130 ~1 ~101 ~-129 ~1 ~101 minecraft:stone
+setblock ~-131 ~1 ~101 minecraft:mossy_cobblestone
+setblock ~-155 ~1 ~101 minecraft:stone
 fill ~-126 ~1 ~100 ~-126 ~1 ~102 minecraft:stone_bricks
 setblock ~-131 ~1 ~104 minecraft:stone
 fill ~-130 ~1 ~104 ~-129 ~1 ~104 minecraft:cobblestone
-setblock ~-143 ~1 ~105 minecraft:birch_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 setblock ~-131 ~1 ~105 minecraft:cobblestone
+fill ~-149 ~1 ~105 ~-144 ~1 ~105 minecraft:light_blue_terracotta
 fill ~-142 ~1 ~105 ~-137 ~1 ~105 minecraft:light_blue_terracotta
 fill ~-136 ~1 ~105 ~-136 ~5 ~105 minecraft:stripped_birch_log
 setblock ~-130 ~1 ~105 minecraft:stone
-fill ~-149 ~1 ~105 ~-144 ~1 ~105 minecraft:light_blue_terracotta
 fill ~-150 ~1 ~105 ~-150 ~5 ~105 minecraft:stripped_birch_log
 fill ~-129 ~1 ~105 ~-129 ~1 ~106 minecraft:mossy_cobblestone
-setblock ~-124 ~1 ~106 minecraft:cobblestone
-fill ~-130 ~1 ~106 ~-130 ~2 ~106 minecraft:cobblestone
 setblock ~-139 ~1 ~106 minecraft:anvil[facing=south]
-setblock ~-131 ~1 ~106 minecraft:andesite
+fill ~-130 ~1 ~106 ~-130 ~2 ~106 minecraft:cobblestone
+setblock ~-124 ~1 ~106 minecraft:cobblestone
 setblock ~-145 ~1 ~106 minecraft:grindstone[face=floor,facing=south]
+setblock ~-131 ~1 ~106 minecraft:andesite
 fill ~-123 ~1 ~106 ~-123 ~1 ~107 minecraft:stone
 setblock ~-124 ~1 ~107 minecraft:redstone_ore
 setblock ~-123 ~1 ~108 minecraft:andesite
@@ -1235,10 +1235,12 @@ fill ~-154 ~1 ~106 ~-154 ~1 ~109 minecraft:stone_bricks
 setblock ~-123 ~1 ~111 minecraft:spruce_planks
 setblock ~-125 ~1 ~111 minecraft:spruce_planks
 setblock ~-124 ~1 ~111 minecraft:barrel[facing=up,open=false]
+setblock ~-137 ~1 ~112 minecraft:barrel[facing=up]
+setblock ~-155 ~1 ~112 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~-124 ~1 ~112 minecraft:spruce_planks
 setblock ~-125 ~1 ~112 minecraft:barrel[facing=up,open=false]
-setblock ~-137 ~1 ~112 minecraft:barrel[facing=up]
 setblock ~-129 ~1 ~113 minecraft:barrel[facing=up,open=false]
+setblock ~-155 ~1 ~113 minecraft:barrel[facing=up,open=false]
 setblock ~-130 ~1 ~113 minecraft:spruce_planks
 setblock ~-128 ~1 ~113 minecraft:spruce_planks
 fill ~-150 ~1 ~106 ~-150 ~1 ~114 minecraft:light_blue_terracotta
@@ -1246,17 +1248,14 @@ fill ~-150 ~8 ~106 ~-150 ~8 ~114 minecraft:light_blue_terracotta
 fill ~-136 ~1 ~106 ~-136 ~1 ~114 minecraft:light_blue_terracotta
 fill ~-136 ~8 ~106 ~-136 ~8 ~114 minecraft:light_blue_terracotta
 setblock ~-129 ~1 ~114 minecraft:spruce_planks
-setblock ~-130 ~1 ~114 minecraft:barrel[facing=up,open=false]
 fill ~-145 ~1 ~114 ~-143 ~1 ~114 minecraft:grindstone[face=floor,facing=north]
-setblock ~-148 ~1 ~115 minecraft:birch_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~-136 ~1 ~115 ~-136 ~5 ~115 minecraft:stripped_birch_log
+setblock ~-130 ~1 ~114 minecraft:barrel[facing=up,open=false]
 fill ~-149 ~1 ~115 ~-149 ~2 ~115 minecraft:light_blue_terracotta
-fill ~-147 ~1 ~115 ~-137 ~1 ~115 minecraft:light_blue_terracotta
-setblock ~-123 ~1 ~115 minecraft:chest[facing=north,type=single,waterlogged=false]
+fill ~-136 ~1 ~115 ~-136 ~5 ~115 minecraft:stripped_birch_log
 fill ~-150 ~1 ~115 ~-150 ~5 ~115 minecraft:stripped_birch_log
-setblock ~-123 ~1 ~116 minecraft:barrel[facing=up,open=false]
-setblock ~-126 ~1 ~117 minecraft:spruce_planks
+fill ~-147 ~1 ~115 ~-137 ~1 ~115 minecraft:light_blue_terracotta
 setblock ~-127 ~1 ~117 minecraft:barrel[facing=up,open=false]
+setblock ~-126 ~1 ~117 minecraft:spruce_planks
 setblock ~-128 ~1 ~117 minecraft:spruce_planks
 setblock ~-162 ~2 ~82 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-159 ~2 ~84 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
@@ -1265,9 +1264,9 @@ setblock ~-160 ~2 ~84 minecraft:oak_fence[east=true,west=true,south=false,north=
 setblock ~-158 ~2 ~85 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-157 ~2 ~85 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-139 ~2 ~87 minecraft:hay_block[axis=x]
-setblock ~-160 ~2 ~88 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-162 ~2 ~88 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-161 ~2 ~88 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-160 ~2 ~88 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-159 ~2 ~89 minecraft:oak_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-158 ~2 ~89 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-128 ~2 ~90 minecraft:stone
@@ -1276,16 +1275,16 @@ setblock ~-127 ~2 ~91 minecraft:andesite
 setblock ~-144 ~2 ~91 minecraft:cobblestone
 setblock ~-143 ~2 ~91 minecraft:stone
 setblock ~-126 ~2 ~91 minecraft:stone
-setblock ~-127 ~2 ~92 minecraft:cobblestone
 setblock ~-154 ~2 ~92 minecraft:lantern[hanging=false]
 setblock ~-126 ~2 ~92 minecraft:andesite
+setblock ~-127 ~2 ~92 minecraft:cobblestone
 fill ~-134 ~2 ~92 ~-133 ~2 ~92 minecraft:stone
 setblock ~-135 ~2 ~93 minecraft:andesite
 setblock ~-133 ~2 ~93 minecraft:cobblestone
 setblock ~-134 ~2 ~93 minecraft:mossy_cobblestone
-fill ~-150 ~2 ~94 ~-149 ~2 ~94 minecraft:barrel[facing=up,open=false]
-setblock ~-135 ~2 ~94 minecraft:mossy_cobblestone
 setblock ~-134 ~2 ~94 minecraft:cobblestone
+setblock ~-135 ~2 ~94 minecraft:mossy_cobblestone
+fill ~-150 ~2 ~94 ~-149 ~2 ~94 minecraft:barrel[facing=up,open=false]
 fill ~-145 ~2 ~95 ~-144 ~2 ~95 minecraft:barrel[facing=up,open=false]
 setblock ~-154 ~2 ~99 minecraft:mossy_cobblestone
 setblock ~-153 ~2 ~99 minecraft:coal_ore
@@ -1297,41 +1296,39 @@ setblock ~-154 ~2 ~101 minecraft:andesite
 fill ~-126 ~2 ~100 ~-126 ~2 ~102 minecraft:stone_brick_slab
 fill ~-139 ~2 ~105 ~-138 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-145 ~2 ~105 ~-145 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-148 ~2 ~105 ~-147 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-137 ~2 ~105 ~-137 ~5 ~105 minecraft:light_blue_terracotta
 fill ~-149 ~2 ~105 ~-149 ~5 ~105 minecraft:light_blue_terracotta
-fill ~-140 ~2 ~105 ~-140 ~5 ~105 minecraft:light_blue_terracotta
 fill ~-146 ~2 ~105 ~-146 ~5 ~105 minecraft:light_blue_terracotta
-fill ~-141 ~2 ~105 ~-141 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-148 ~2 ~105 ~-147 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-140 ~2 ~105 ~-140 ~5 ~105 minecraft:light_blue_terracotta
+fill ~-137 ~2 ~105 ~-137 ~5 ~105 minecraft:light_blue_terracotta
 fill ~-144 ~2 ~105 ~-144 ~3 ~105 minecraft:light_blue_terracotta
 fill ~-142 ~2 ~105 ~-142 ~3 ~105 minecraft:light_blue_terracotta
-setblock ~-143 ~2 ~105 minecraft:birch_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+fill ~-141 ~2 ~105 ~-141 ~5 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-136 ~2 ~106 ~-136 ~5 ~106 minecraft:light_blue_terracotta
 fill ~-150 ~2 ~106 ~-150 ~5 ~106 minecraft:light_blue_terracotta
-fill ~-150 ~2 ~107 ~-150 ~5 ~107 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-123 ~2 ~107 minecraft:mossy_cobblestone
 fill ~-136 ~2 ~107 ~-136 ~5 ~107 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-150 ~2 ~107 ~-150 ~5 ~107 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-136 ~2 ~108 ~-136 ~5 ~108 minecraft:light_blue_terracotta
 fill ~-150 ~2 ~108 ~-150 ~5 ~108 minecraft:light_blue_terracotta
 fill ~-154 ~2 ~106 ~-154 ~2 ~109 minecraft:stone_brick_slab
-fill ~-150 ~2 ~109 ~-150 ~5 ~110 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-136 ~2 ~109 ~-136 ~5 ~110 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-150 ~2 ~109 ~-150 ~5 ~110 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-136 ~2 ~111 ~-136 ~5 ~111 minecraft:light_blue_terracotta
 fill ~-150 ~2 ~111 ~-150 ~5 ~111 minecraft:light_blue_terracotta
 fill ~-125 ~2 ~111 ~-124 ~2 ~111 minecraft:barrel[facing=up,open=false]
-fill ~-150 ~2 ~112 ~-150 ~5 ~113 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-136 ~2 ~112 ~-136 ~5 ~113 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-150 ~2 ~112 ~-150 ~5 ~113 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-130 ~2 ~113 ~-129 ~2 ~113 minecraft:barrel[facing=up,open=false]
 fill ~-136 ~2 ~114 ~-136 ~5 ~114 minecraft:light_blue_terracotta
 fill ~-150 ~2 ~114 ~-150 ~5 ~114 minecraft:light_blue_terracotta
+fill ~-142 ~2 ~115 ~-141 ~5 ~115 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-139 ~2 ~115 ~-138 ~5 ~115 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-143 ~2 ~115 ~-143 ~5 ~115 minecraft:light_blue_terracotta
-fill ~-145 ~2 ~115 ~-144 ~5 ~115 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-140 ~2 ~115 ~-140 ~5 ~115 minecraft:light_blue_terracotta
+fill ~-145 ~2 ~115 ~-144 ~5 ~115 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-147 ~2 ~115 ~-146 ~2 ~115 minecraft:light_blue_terracotta
 fill ~-137 ~2 ~115 ~-137 ~5 ~115 minecraft:light_blue_terracotta
-setblock ~-148 ~2 ~115 minecraft:birch_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~-142 ~2 ~115 ~-141 ~5 ~115 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-128 ~2 ~117 ~-127 ~2 ~117 minecraft:barrel[facing=up,open=false]
 setblock ~-143 ~3 ~105 minecraft:stripped_birch_log
 fill ~-149 ~3 ~115 ~-146 ~5 ~115 minecraft:light_blue_terracotta
@@ -1340,9 +1337,9 @@ setblock ~-146 ~5 ~110 minecraft:lantern[hanging=true]
 setblock ~-142 ~5 ~110 minecraft:lantern[hanging=true]
 setblock ~-138 ~5 ~110 minecraft:lantern[hanging=true]
 fill ~-150 ~6 ~105 ~-136 ~6 ~105 minecraft:stripped_birch_log
-fill ~-136 ~6 ~106 ~-136 ~6 ~114 minecraft:stripped_birch_log
 fill ~-149 ~6 ~106 ~-137 ~6 ~114 minecraft:birch_planks
 fill ~-150 ~6 ~106 ~-150 ~6 ~114 minecraft:stripped_birch_log
+fill ~-136 ~6 ~106 ~-136 ~6 ~114 minecraft:stripped_birch_log
 fill ~-150 ~6 ~115 ~-136 ~6 ~115 minecraft:stripped_birch_log
 fill ~-151 ~7 ~104 ~-135 ~7 ~104 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 fill ~-136 ~7 ~105 ~-136 ~7 ~115 minecraft:light_blue_terracotta

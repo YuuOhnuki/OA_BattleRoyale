@@ -31,7 +31,7 @@ fill ~158 ~-31 ~163 ~160 ~-31 ~163 minecraft:stone
 setblock ~158 ~-31 ~164 minecraft:stone
 setblock ~160 ~-31 ~164 minecraft:stone
 setblock ~159 ~-31 ~164 minecraft:clay
-fill ~161 ~-31 ~162 ~202 ~-28 ~165 minecraft:deepslate
+fill ~161 ~-31 ~162 ~202 ~-27 ~165 minecraft:deepslate
 setblock ~158 ~-31 ~165 minecraft:clay
 setblock ~160 ~-31 ~165 minecraft:clay
 setblock ~159 ~-31 ~165 minecraft:stone
@@ -54,7 +54,7 @@ setblock ~161 ~-31 ~171 minecraft:clay
 setblock ~162 ~-31 ~171 minecraft:stone
 setblock ~160 ~-31 ~171 minecraft:stone
 setblock ~158 ~-31 ~171 minecraft:clay
-fill ~163 ~-31 ~168 ~202 ~-28 ~172 minecraft:deepslate
+fill ~163 ~-31 ~168 ~202 ~-27 ~172 minecraft:deepslate
 fill ~158 ~-31 ~172 ~162 ~-31 ~172 minecraft:stone
 setblock ~159 ~-31 ~173 minecraft:stone
 setblock ~160 ~-31 ~173 minecraft:clay
@@ -81,14 +81,6 @@ setblock ~162 ~-30 ~169 minecraft:clay
 fill ~162 ~-30 ~170 ~162 ~-30 ~171 minecraft:stone
 fill ~161 ~-30 ~172 ~162 ~-30 ~172 minecraft:clay
 fill ~158 ~-29 ~164 ~158 ~-29 ~167 minecraft:mossy_cobblestone_slab
-fill ~161 ~-27 ~162 ~202 ~-27 ~162 minecraft:deepslate
-fill ~162 ~-27 ~163 ~202 ~-27 ~163 minecraft:deepslate
-setblock ~161 ~-27 ~163 minecraft:deepslate_coal_ore
-fill ~161 ~-27 ~164 ~202 ~-27 ~165 minecraft:deepslate
-fill ~163 ~-27 ~168 ~202 ~-27 ~169 minecraft:deepslate
-setblock ~163 ~-27 ~170 minecraft:deepslate_coal_ore
-fill ~164 ~-27 ~170 ~202 ~-27 ~170 minecraft:deepslate
-fill ~163 ~-27 ~171 ~202 ~-27 ~172 minecraft:deepslate
 fill ~164 ~-26 ~158 ~202 ~-23 ~158 minecraft:stone
 fill ~163 ~-26 ~159 ~202 ~-23 ~159 minecraft:stone
 fill ~162 ~-26 ~160 ~202 ~-25 ~161 minecraft:stone

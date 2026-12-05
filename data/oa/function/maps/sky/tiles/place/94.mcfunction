@@ -42,8 +42,7 @@ setblock ~-30 ~-8 ~159 minecraft:stone
 setblock ~-3 ~-8 ~164 minecraft:stone
 setblock ~-3 ~3 ~164 minecraft:stone
 fill ~-3 ~-8 ~165 ~-3 ~-2 ~165 minecraft:andesite
-setblock ~-5 ~-8 ~165 minecraft:stone
-setblock ~-4 ~-8 ~165 minecraft:coal_ore
+fill ~-5 ~-8 ~165 ~-4 ~-8 ~165 minecraft:stone
 fill ~-6 ~-8 ~166 ~-3 ~-2 ~167 minecraft:stone
 setblock ~-7 ~-8 ~167 minecraft:andesite
 fill ~-7 ~-8 ~168 ~-3 ~-8 ~168 minecraft:stone
@@ -328,49 +327,47 @@ fill ~-11 ~2 ~189 ~-10 ~2 ~189 minecraft:moss_block
 fill ~-5 ~2 ~190 ~-3 ~2 ~190 minecraft:grass_block
 fill ~-10 ~2 ~190 ~-7 ~2 ~190 minecraft:grass_block
 setblock ~-6 ~2 ~190 minecraft:moss_block
-setblock ~-19 ~3 ~158 minecraft:lantern[hanging=false]
-setblock ~-14 ~3 ~158 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-12 ~3 ~158 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-19 ~3 ~158 minecraft:lantern[hanging=false]
 setblock ~-13 ~3 ~158 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-11 ~3 ~160 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-14 ~3 ~158 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-18 ~3 ~160 minecraft:lantern[hanging=false]
+setblock ~-11 ~3 ~160 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-10 ~3 ~160 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-17 ~3 ~160 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-16 ~3 ~160 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-9 ~3 ~160 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~-14 ~3 ~162 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-15 ~3 ~162 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-13 ~3 ~162 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-setblock ~-11 ~3 ~164 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-14 ~3 ~162 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-12 ~3 ~164 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-11 ~3 ~164 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-3 ~3 ~165 minecraft:mossy_cobblestone
 setblock ~-9 ~3 ~165 minecraft:deepslate_tiles
-setblock ~-5 ~3 ~166 minecraft:barrel[facing=up,open=false]
-setblock ~-6 ~3 ~166 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~-6 ~3 ~169 minecraft:mossy_cobblestone
 setblock ~-6 ~3 ~170 minecraft:andesite
 setblock ~-5 ~3 ~170 minecraft:mossy_cobblestone
-setblock ~-7 ~3 ~170 minecraft:cobblestone
 setblock ~-8 ~3 ~170 minecraft:andesite
-setblock ~-8 ~3 ~171 minecraft:cobblestone
-fill ~-5 ~3 ~171 ~-5 ~4 ~171 minecraft:andesite
+setblock ~-7 ~3 ~170 minecraft:cobblestone
 fill ~-7 ~3 ~171 ~-6 ~3 ~171 minecraft:stone
+fill ~-5 ~3 ~171 ~-5 ~4 ~171 minecraft:andesite
+setblock ~-8 ~3 ~171 minecraft:cobblestone
 setblock ~-4 ~3 ~171 minecraft:cobblestone
-setblock ~-7 ~3 ~172 minecraft:cobblestone
 fill ~-6 ~3 ~172 ~-5 ~3 ~172 minecraft:stone
+setblock ~-7 ~3 ~172 minecraft:cobblestone
 setblock ~-6 ~3 ~173 minecraft:mossy_cobblestone
-setblock ~-9 ~3 ~175 minecraft:barrel[facing=up,open=false]
-setblock ~-9 ~3 ~176 minecraft:chest[facing=south,type=single,waterlogged=false]
+setblock ~-9 ~3 ~177 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~-4 ~3 ~178 minecraft:stone
-setblock ~-6 ~3 ~178 minecraft:cobblestone
 setblock ~-5 ~3 ~178 minecraft:mossy_cobblestone
+setblock ~-6 ~3 ~178 minecraft:cobblestone
+setblock ~-9 ~3 ~178 minecraft:barrel[facing=up,open=false]
 setblock ~-4 ~3 ~179 minecraft:andesite
 fill ~-6 ~3 ~179 ~-6 ~3 ~180 minecraft:mossy_cobblestone
-setblock ~-4 ~3 ~180 minecraft:cobblestone
 setblock ~-5 ~3 ~180 minecraft:andesite
+setblock ~-4 ~3 ~180 minecraft:cobblestone
 setblock ~-9 ~3 ~184 minecraft:spruce_planks
-setblock ~-7 ~3 ~184 minecraft:spruce_planks
 setblock ~-8 ~3 ~184 minecraft:barrel[facing=up,open=false]
+setblock ~-7 ~3 ~184 minecraft:spruce_planks
 setblock ~-4 ~3 ~185 minecraft:mossy_cobblestone
 fill ~-3 ~3 ~184 ~-3 ~3 ~186 minecraft:cobblestone
 setblock ~-4 ~3 ~186 minecraft:stone

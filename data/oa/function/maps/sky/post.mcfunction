@@ -1,6 +1,6 @@
 # 生成: scripts/build_map_sky.py（直接編集しない）。生成完了後に呼ばれる（開始地点と地点名の登録）
 data modify storage oa:spawn_points dim set value "oa:br_sky"
-data modify storage oa:spawn_points points set value [{x:-128.5d,y:87.0d,z:-140.5d},{x:132.5d,y:85.0d,z:148.5d},{x:148.5d,y:91.0d,z:-128.5d},{x:-144.5d,y:81.0d,z:128.5d},{x:-4.5d,y:83.0d,z:176.5d},{x:-180.5d,y:84.0d,z:-12.5d},{x:168.5d,y:87.0d,z:4.5d},{x:-8.5d,y:89.0d,z:-184.5d},{x:64.5d,y:87.0d,z:-52.5d},{x:60.5d,y:81.0d,z:68.5d},{x:-68.5d,y:89.0d,z:52.5d},{x:-72.5d,y:91.0d,z:-52.5d},{x:128.5d,y:85.0d,z:84.5d},{x:-92.5d,y:81.0d,z:108.5d},{x:112.5d,y:91.0d,z:-88.5d},{x:-108.5d,y:87.0d,z:-92.5d},{x:92.5d,y:85.0d,z:120.5d},{x:100.5d,y:91.0d,z:-136.5d},{x:-132.5d,y:81.0d,z:88.5d},{x:-104.5d,y:81.0d,z:144.5d}]
+data modify storage oa:spawn_points points set value [{x:128.5d,y:85.0d,z:136.5d},{x:-132.5d,y:87.0d,z:-140.5d},{x:-144.5d,y:81.0d,z:128.5d},{x:148.5d,y:91.0d,z:-128.5d},{x:-4.5d,y:83.0d,z:176.5d},{x:-180.5d,y:84.0d,z:-12.5d},{x:168.5d,y:87.0d,z:4.5d},{x:-8.5d,y:89.0d,z:-176.5d},{x:64.5d,y:87.0d,z:-52.5d},{x:-68.5d,y:89.0d,z:52.5d},{x:-72.5d,y:91.0d,z:-52.5d},{x:60.5d,y:81.0d,z:68.5d},{x:-92.5d,y:81.0d,z:108.5d},{x:112.5d,y:91.0d,z:-88.5d},{x:-108.5d,y:87.0d,z:-92.5d},{x:100.5d,y:91.0d,z:-136.5d},{x:132.5d,y:85.0d,z:88.5d},{x:-132.5d,y:81.0d,z:88.5d},{x:92.5d,y:85.0d,z:120.5d},{x:-104.5d,y:81.0d,z:144.5d}]
 data modify storage oa:maps layout.sky set value []
 data modify storage oa:maps layout.sky append value {x:0,z:0,name:"空中港"}
 data modify storage oa:maps layout.sky append value {x:-118,z:-108,name:"浮遊都市"}
@@ -8,32 +8,9 @@ data modify storage oa:maps layout.sky append value {x:120,z:-116,name:"空の�
 data modify storage oa:maps layout.sky append value {x:-120,z:112,name:"雲の農園"}
 data modify storage oa:maps layout.sky append value {x:118,z:116,name:"風車の高原"}
 data modify storage oa:maps layout.sky append value {x:2,z:-116,name:"大型飛行船"}
-data modify storage oa:maps layout.sky append value {x:-178,z:-4,name:"灯台の島"}
-data modify storage oa:maps layout.sky append value {x:176,z:2,name:"鍛冶場の島"}
 data modify storage oa:maps layout.sky append value {x:4,z:176,name:"庭園の島"}
-data modify storage oa:maps layout.sky append value {x:-14,z:-178,name:"気球の発着場"}
-data modify storage oa:maps layout.sky append value {x:70,z:-56,name:"遺跡の島"}
-data modify storage oa:maps layout.sky append value {x:-64,z:58,name:"雪の島"}
-data modify storage oa:maps layout.sky append value {x:64,z:62,name:"砂の島"}
-data modify storage oa:maps layout.sky append value {x:-66,z:-52,name:"見張りの岩"}
-data modify storage oa:maps layout.sky append value {x:-33,z:150,name:"見張り小屋"}
-data modify storage oa:maps layout.sky append value {x:64,z:-126,name:"物置の島"}
-data modify storage oa:maps layout.sky append value {x:132,z:3,name:"祠の島"}
-data modify storage oa:maps layout.sky append value {x:-174,z:49,name:"花の島"}
-data modify storage oa:maps layout.sky append value {x:-98,z:27,name:"井戸の島"}
-data modify storage oa:maps layout.sky append value {x:78,z:23,name:"古い塔"}
-data modify storage oa:maps layout.sky append value {x:-126,z:9,name:"鐘の島"}
-data modify storage oa:maps layout.sky append value {x:-137,z:178,name:"休憩所"}
-data modify storage oa:maps layout.sky append value {x:143,z:180,name:"岩の小島"}
-data modify storage oa:maps layout.sky append value {x:146,z:-58,name:"風見の島"}
-data modify storage oa:maps layout.sky append value {x:135,z:-25,name:"補給所"}
-data modify storage oa:maps layout.sky append value {x:-78,z:-170,name:"釣り場"}
-data modify storage oa:maps layout.sky append value {x:-146,z:-50,name:"苔の島"}
-data modify storage oa:maps layout.sky append value {x:63,z:-13,name:"星見台"}
-data modify storage oa:maps layout.sky append value {x:38,z:136,name:"木の島"}
-data modify storage oa:maps layout.sky append value {x:-4,z:74,name:"灯の小島"}
-data modify storage oa:maps layout.sky append value {x:168,z:-92,name:"小さな飛行船"}
-data modify storage oa:maps layout.sky append value {x:-170,z:80,name:"交易の飛行船"}
+data modify storage oa:maps layout.sky append value {x:176,z:2,name:"鍛冶場の島"}
+data modify storage oa:maps layout.sky append value {x:-178,z:-4,name:"灯台の島"}
 data remove storage oa:maps sky_region
 data modify storage oa:maps sky_bridges set value []
 data modify storage oa:maps sky_bridges append value {ax:153,az:-110,bx:166,bz:-103,y:84,w:3}

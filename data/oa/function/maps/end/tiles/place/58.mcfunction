@@ -203,7 +203,6 @@ fill ~141 ~0 ~36 ~156 ~0 ~36 minecraft:end_stone
 setblock ~157 ~0 ~36 minecraft:end_stone_bricks
 fill ~118 ~0 ~34 ~118 ~0 ~37 minecraft:smooth_quartz
 fill ~137 ~1 ~-2 ~137 ~3 ~-2 minecraft:purpur_pillar
-setblock ~140 ~1 ~-2 minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]
 fill ~150 ~1 ~-2 ~157 ~1 ~-2 minecraft:end_stone
 fill ~138 ~1 ~-2 ~139 ~3 ~-2 minecraft:black_concrete
 fill ~141 ~1 ~-2 ~142 ~3 ~-2 minecraft:black_concrete
@@ -211,23 +210,23 @@ fill ~143 ~1 ~-2 ~143 ~3 ~-2 minecraft:purpur_pillar
 fill ~149 ~1 ~-1 ~153 ~1 ~-1 minecraft:end_stone
 fill ~155 ~1 ~-1 ~157 ~1 ~-1 minecraft:end_stone
 setblock ~154 ~1 ~-1 minecraft:end_stone_bricks
-setblock ~119 ~1 ~0 minecraft:barrel[facing=up,open=false]
 setblock ~157 ~1 ~0 minecraft:end_stone
-setblock ~118 ~1 ~0 minecraft:spruce_planks
+setblock ~120 ~1 ~0 minecraft:spruce_planks
+setblock ~119 ~1 ~0 minecraft:barrel[facing=up,open=false]
 fill ~149 ~1 ~0 ~155 ~1 ~0 minecraft:end_stone
 setblock ~156 ~1 ~0 minecraft:end_stone_bricks
-setblock ~120 ~1 ~0 minecraft:spruce_planks
+setblock ~118 ~1 ~0 minecraft:spruce_planks
 fill ~149 ~1 ~1 ~157 ~1 ~1 minecraft:end_stone
 setblock ~142 ~1 ~1 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~157 ~1 ~2 minecraft:end_stone
-setblock ~142 ~1 ~2 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~138 ~1 ~2 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~149 ~1 ~2 ~155 ~1 ~2 minecraft:end_stone
 setblock ~156 ~1 ~2 minecraft:end_stone_bricks
-setblock ~138 ~1 ~2 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
-fill ~143 ~1 ~-1 ~143 ~1 ~3 minecraft:black_concrete
-fill ~143 ~6 ~-1 ~143 ~6 ~3 minecraft:black_concrete
+setblock ~142 ~1 ~2 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~137 ~1 ~-1 ~137 ~1 ~3 minecraft:black_concrete
 fill ~137 ~6 ~-1 ~137 ~6 ~3 minecraft:black_concrete
+fill ~143 ~1 ~-1 ~143 ~1 ~3 minecraft:black_concrete
+fill ~143 ~6 ~-1 ~143 ~6 ~3 minecraft:black_concrete
 fill ~149 ~1 ~3 ~157 ~1 ~3 minecraft:end_stone
 setblock ~139 ~1 ~3 minecraft:grindstone[face=floor,facing=north]
 fill ~126 ~1 ~2 ~126 ~1 ~4 minecraft:end_stone_bricks
@@ -397,8 +396,6 @@ setblock ~128 ~1 ~33 minecraft:end_stone_bricks
 setblock ~125 ~1 ~33 minecraft:end_stone_bricks
 fill ~143 ~1 ~34 ~144 ~1 ~34 minecraft:end_stone
 setblock ~145 ~1 ~34 minecraft:end_stone_bricks
-setblock ~152 ~1 ~34 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~151 ~1 ~34 minecraft:barrel[facing=up,open=false]
 fill ~118 ~1 ~34 ~118 ~3 ~34 minecraft:purpur_pillar
 fill ~123 ~1 ~34 ~130 ~1 ~34 minecraft:end_stone
 fill ~133 ~1 ~34 ~137 ~1 ~34 minecraft:end_stone
@@ -423,7 +420,6 @@ setblock ~157 ~1 ~37 minecraft:end_stone_bricks
 fill ~126 ~1 ~37 ~131 ~1 ~37 minecraft:end_stone
 setblock ~132 ~1 ~37 minecraft:end_stone_bricks
 setblock ~143 ~1 ~37 minecraft:end_stone_bricks
-setblock ~140 ~2 ~-2 minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]
 fill ~137 ~2 ~-1 ~137 ~3 ~0 minecraft:black_concrete
 fill ~143 ~2 ~-1 ~143 ~3 ~0 minecraft:black_concrete
 fill ~118 ~2 ~0 ~119 ~2 ~0 minecraft:barrel[facing=up,open=false]
@@ -432,27 +428,27 @@ fill ~143 ~2 ~1 ~143 ~3 ~2 minecraft:purple_stained_glass_pane[east=false,west=f
 setblock ~138 ~2 ~2 minecraft:spruce_pressure_plate
 setblock ~142 ~2 ~2 minecraft:spruce_pressure_plate
 fill ~137 ~2 ~3 ~137 ~3 ~3 minecraft:black_concrete
-fill ~151 ~2 ~3 ~151 ~4 ~3 minecraft:amethyst_block
 fill ~143 ~2 ~3 ~143 ~3 ~3 minecraft:black_concrete
+fill ~151 ~2 ~3 ~151 ~4 ~3 minecraft:amethyst_block
 fill ~126 ~2 ~2 ~126 ~2 ~4 minecraft:end_stone_brick_slab
-fill ~138 ~2 ~4 ~139 ~3 ~4 minecraft:black_concrete
 fill ~142 ~2 ~4 ~142 ~3 ~4 minecraft:black_concrete
 fill ~140 ~2 ~4 ~141 ~3 ~4 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~138 ~2 ~4 ~139 ~3 ~4 minecraft:black_concrete
 setblock ~155 ~2 ~8 minecraft:end_stone
 setblock ~154 ~2 ~8 minecraft:end_stone_bricks
 fill ~155 ~2 ~9 ~155 ~2 ~10 minecraft:end_stone_bricks
 fill ~153 ~2 ~9 ~154 ~2 ~10 minecraft:end_stone
+setblock ~142 ~2 ~15 minecraft:spruce_planks
 setblock ~141 ~2 ~15 minecraft:barrel[facing=up,open=false]
-setblock ~140 ~2 ~15 minecraft:spruce_planks
 setblock ~131 ~2 ~15 minecraft:end_stone_bricks
 setblock ~132 ~2 ~15 minecraft:obsidian
 setblock ~133 ~2 ~15 minecraft:end_stone
-setblock ~142 ~2 ~15 minecraft:spruce_planks
+setblock ~140 ~2 ~15 minecraft:spruce_planks
 setblock ~134 ~2 ~16 minecraft:end_stone
 setblock ~140 ~2 ~16 minecraft:barrel[facing=up,open=false]
-setblock ~141 ~2 ~16 minecraft:spruce_planks
 fill ~132 ~2 ~16 ~133 ~2 ~16 minecraft:obsidian
 setblock ~131 ~2 ~16 minecraft:end_stone
+setblock ~141 ~2 ~16 minecraft:spruce_planks
 fill ~122 ~2 ~17 ~123 ~2 ~17 minecraft:end_stone
 setblock ~130 ~2 ~17 minecraft:obsidian
 setblock ~121 ~2 ~17 minecraft:obsidian
@@ -490,8 +486,8 @@ fill ~124 ~2 ~34 ~125 ~2 ~35 minecraft:end_stone
 fill ~128 ~2 ~34 ~128 ~2 ~35 minecraft:end_stone_bricks
 fill ~118 ~2 ~35 ~118 ~3 ~35 minecraft:end_stone_bricks
 fill ~126 ~2 ~35 ~127 ~3 ~35 minecraft:obsidian
-setblock ~125 ~2 ~36 minecraft:end_stone
 fill ~126 ~2 ~36 ~127 ~2 ~36 minecraft:end_stone_bricks
+setblock ~125 ~2 ~36 minecraft:end_stone
 fill ~118 ~2 ~36 ~118 ~3 ~37 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~140 ~3 ~-2 minecraft:crying_obsidian
 setblock ~141 ~3 ~1 minecraft:end_rod
@@ -504,9 +500,9 @@ setblock ~133 ~3 ~17 minecraft:obsidian
 setblock ~123 ~3 ~17 minecraft:end_stone_bricks
 setblock ~122 ~3 ~17 minecraft:end_stone
 setblock ~130 ~3 ~17 minecraft:end_stone
+setblock ~133 ~3 ~18 minecraft:coal_ore
 setblock ~131 ~3 ~18 minecraft:coal_ore
 setblock ~132 ~3 ~18 minecraft:obsidian
-setblock ~133 ~3 ~18 minecraft:coal_ore
 fill ~121 ~3 ~17 ~121 ~3 ~19 minecraft:obsidian
 fill ~122 ~3 ~18 ~123 ~3 ~19 minecraft:end_stone
 setblock ~136 ~3 ~24 minecraft:coal_ore

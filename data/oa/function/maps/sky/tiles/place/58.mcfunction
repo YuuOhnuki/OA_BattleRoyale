@@ -193,15 +193,15 @@ setblock ~133 ~1 ~10 minecraft:moss_block
 fill ~131 ~1 ~11 ~132 ~1 ~11 minecraft:grass_block
 setblock ~135 ~2 ~-2 minecraft:stripped_oak_log
 setblock ~131 ~2 ~-2 minecraft:stripped_oak_log
-setblock ~140 ~2 ~1 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~141 ~2 ~1 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~128 ~2 ~2 minecraft:barrel[facing=up,open=false]
-setblock ~129 ~2 ~2 minecraft:chest[facing=east,type=single,waterlogged=false]
+setblock ~140 ~2 ~1 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~128 ~2 ~2 minecraft:chest[facing=west,type=single,waterlogged=false]
+setblock ~129 ~2 ~2 minecraft:barrel[facing=up,open=false]
 fill ~133 ~2 ~3 ~135 ~2 ~3 minecraft:stone_bricks
 fill ~141 ~2 ~2 ~141 ~2 ~4 minecraft:waxed_cut_copper_stairs[facing=east,half=bottom,shape=straight]
 fill ~142 ~2 ~1 ~145 ~2 ~5 minecraft:waxed_cut_copper
-setblock ~140 ~2 ~5 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~141 ~2 ~5 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~140 ~2 ~5 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~132 ~2 ~7 ~132 ~2 ~9 minecraft:stone_bricks
 setblock ~131 ~3 ~-2 minecraft:lantern[hanging=false]
 setblock ~135 ~3 ~-2 minecraft:lantern[hanging=false]
@@ -213,19 +213,19 @@ fill ~146 ~3 ~1 ~149 ~3 ~5 minecraft:waxed_cut_copper
 setblock ~142 ~3 ~5 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~143 ~3 ~5 ~145 ~3 ~5 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~132 ~3 ~7 ~132 ~3 ~9 minecraft:stone_brick_slab
-setblock ~146 ~4 ~1 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~147 ~4 ~1 ~149 ~4 ~1 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~146 ~4 ~1 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~150 ~4 ~0 ~153 ~4 ~4 minecraft:waxed_cut_copper
 fill ~149 ~4 ~2 ~149 ~4 ~4 minecraft:waxed_cut_copper_stairs[facing=east,half=bottom,shape=straight]
-setblock ~146 ~4 ~5 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
-fill ~147 ~4 ~5 ~149 ~4 ~5 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~150 ~4 ~5 minecraft:waxed_cut_copper
+fill ~147 ~4 ~5 ~149 ~4 ~5 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~146 ~4 ~5 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~151 ~5 ~0 ~153 ~5 ~0 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~150 ~5 ~0 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~153 ~5 ~1 ~153 ~5 ~3 minecraft:waxed_cut_copper_stairs[facing=east,half=bottom,shape=straight]
 fill ~154 ~5 ~0 ~157 ~5 ~4 minecraft:waxed_cut_copper
-fill ~152 ~5 ~4 ~153 ~5 ~4 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~151 ~5 ~4 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+fill ~152 ~5 ~4 ~153 ~5 ~4 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~150 ~5 ~5 minecraft:waxed_copper_block
 fill ~155 ~6 ~0 ~157 ~6 ~0 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~154 ~6 ~0 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]

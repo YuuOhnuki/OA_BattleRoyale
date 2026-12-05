@@ -504,14 +504,13 @@ setblock ~-95 ~-2 ~93 minecraft:obsidian
 fill ~-98 ~-2 ~93 ~-96 ~-2 ~93 minecraft:end_stone
 fill ~-122 ~-2 ~93 ~-101 ~-2 ~93 minecraft:end_stone
 setblock ~-84 ~-2 ~93 minecraft:end_stone
+fill ~-97 ~-2 ~94 ~-95 ~-2 ~94 minecraft:end_stone
 setblock ~-93 ~-2 ~94 minecraft:end_stone
-fill ~-122 ~-2 ~94 ~-95 ~-2 ~94 minecraft:end_stone
-fill ~-86 ~-2 ~94 ~-85 ~-2 ~94 minecraft:end_stone
 setblock ~-84 ~-2 ~94 minecraft:obsidian
+fill ~-86 ~-2 ~94 ~-85 ~-2 ~94 minecraft:end_stone
 setblock ~-87 ~-2 ~94 minecraft:obsidian
 fill ~-94 ~-2 ~94 ~-94 ~-2 ~95 minecraft:obsidian
 fill ~-91 ~-2 ~95 ~-90 ~-2 ~95 minecraft:obsidian
-fill ~-122 ~-2 ~95 ~-98 ~-2 ~95 minecraft:end_stone
 setblock ~-86 ~-2 ~95 minecraft:end_stone
 setblock ~-89 ~-2 ~95 minecraft:end_stone
 fill ~-97 ~-2 ~95 ~-96 ~-2 ~95 minecraft:obsidian
@@ -519,17 +518,21 @@ setblock ~-95 ~-2 ~95 minecraft:end_stone
 setblock ~-85 ~-2 ~95 minecraft:obsidian
 fill ~-88 ~-2 ~95 ~-87 ~-2 ~95 minecraft:obsidian
 fill ~-93 ~-2 ~95 ~-92 ~-2 ~95 minecraft:end_stone
+fill ~-98 ~-2 ~94 ~-98 ~-2 ~96 minecraft:redstone_ore
+fill ~-122 ~-2 ~94 ~-99 ~-2 ~96 minecraft:end_stone
 fill ~-84 ~-2 ~95 ~-83 ~-2 ~96 minecraft:end_stone
 fill ~-92 ~-2 ~96 ~-91 ~-2 ~96 minecraft:end_stone
 fill ~-88 ~-2 ~96 ~-87 ~-2 ~96 minecraft:end_stone
 setblock ~-93 ~-2 ~96 minecraft:obsidian
 fill ~-86 ~-2 ~96 ~-85 ~-2 ~96 minecraft:obsidian
-fill ~-122 ~-2 ~96 ~-94 ~-2 ~96 minecraft:end_stone
+fill ~-97 ~-2 ~96 ~-94 ~-2 ~96 minecraft:end_stone
 fill ~-90 ~-2 ~96 ~-89 ~-2 ~97 minecraft:obsidian
 fill ~-86 ~-2 ~97 ~-83 ~-2 ~97 minecraft:end_stone
-fill ~-122 ~-2 ~97 ~-91 ~-2 ~97 minecraft:end_stone
+fill ~-99 ~-2 ~97 ~-98 ~-2 ~97 minecraft:redstone_ore
 setblock ~-87 ~-2 ~97 minecraft:obsidian
+fill ~-122 ~-2 ~97 ~-100 ~-2 ~97 minecraft:end_stone
 setblock ~-88 ~-2 ~97 minecraft:end_stone
+fill ~-97 ~-2 ~97 ~-91 ~-2 ~97 minecraft:end_stone
 fill ~-122 ~-2 ~98 ~-102 ~-2 ~98 minecraft:end_stone
 fill ~-93 ~-2 ~98 ~-83 ~-2 ~98 minecraft:end_stone
 setblock ~-94 ~-2 ~98 minecraft:end_stone_bricks
@@ -609,11 +612,11 @@ fill ~-122 ~-2 ~116 ~-83 ~-2 ~117 minecraft:end_stone
 fill ~-102 ~-1 ~78 ~-101 ~-1 ~78 minecraft:end_stone
 fill ~-86 ~-1 ~78 ~-83 ~-1 ~78 minecraft:end_stone
 setblock ~-89 ~-1 ~78 minecraft:end_stone_bricks
+setblock ~-119 ~-1 ~78 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-96 ~-1 ~78 ~-95 ~-1 ~78 minecraft:end_stone
 setblock ~-103 ~-1 ~78 minecraft:obsidian
 fill ~-93 ~-1 ~78 ~-90 ~-1 ~78 minecraft:end_stone
 setblock ~-87 ~-1 ~78 minecraft:end_stone_bricks
-setblock ~-119 ~-1 ~78 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false]
 fill ~-100 ~-1 ~78 ~-97 ~-1 ~78 minecraft:obsidian
 setblock ~-88 ~-1 ~78 minecraft:end_stone
 fill ~-94 ~-1 ~78 ~-94 ~-1 ~79 minecraft:end_stone_bricks
@@ -751,7 +754,6 @@ fill ~-101 ~-1 ~117 ~-89 ~-1 ~117 minecraft:end_stone_bricks
 fill ~-122 ~-1 ~117 ~-102 ~0 ~117 minecraft:end_stone
 setblock ~-83 ~-1 ~117 minecraft:end_stone_bricks
 setblock ~-120 ~0 ~79 minecraft:lantern[hanging=false]
-setblock ~-122 ~0 ~85 minecraft:barrel[facing=up,open=false]
 fill ~-122 ~0 ~92 ~-120 ~1 ~92 minecraft:end_stone
 fill ~-122 ~0 ~93 ~-117 ~1 ~93 minecraft:end_stone
 fill ~-122 ~0 ~94 ~-116 ~1 ~94 minecraft:end_stone
@@ -902,8 +904,8 @@ setblock ~-122 ~7 ~97 minecraft:end_stone
 fill ~-122 ~7 ~98 ~-120 ~7 ~98 minecraft:end_stone
 fill ~-122 ~7 ~99 ~-118 ~7 ~99 minecraft:end_stone
 fill ~-122 ~7 ~100 ~-116 ~7 ~101 minecraft:end_stone
-fill ~-113 ~7 ~101 ~-113 ~12 ~101 minecraft:ladder[facing=north,waterlogged=false]
 setblock ~-115 ~7 ~101 minecraft:end_stone_bricks
+fill ~-113 ~7 ~101 ~-113 ~12 ~101 minecraft:ladder[facing=north,waterlogged=false]
 fill ~-122 ~7 ~105 ~-111 ~7 ~105 minecraft:end_stone
 setblock ~-109 ~7 ~107 minecraft:obsidian
 setblock ~-108 ~7 ~107 minecraft:end_stone
@@ -1047,8 +1049,8 @@ setblock ~-121 ~13 ~105 minecraft:end_stone_bricks
 setblock ~-121 ~13 ~106 minecraft:obsidian
 setblock ~-122 ~13 ~106 minecraft:end_stone
 setblock ~-117 ~13 ~112 minecraft:end_stone
-fill ~-118 ~13 ~113 ~-117 ~13 ~113 minecraft:obsidian
 setblock ~-116 ~13 ~113 minecraft:redstone_ore
+fill ~-118 ~13 ~113 ~-117 ~13 ~113 minecraft:obsidian
 setblock ~-115 ~13 ~113 minecraft:end_stone
 fill ~-117 ~13 ~114 ~-115 ~13 ~114 minecraft:end_stone
 fill ~-119 ~13 ~114 ~-118 ~13 ~114 minecraft:end_stone_bricks

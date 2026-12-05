@@ -16,9 +16,9 @@ fill ~143 ~-10 ~180 ~143 ~-2 ~180 minecraft:andesite
 setblock ~142 ~-10 ~180 minecraft:stone
 fill ~142 ~-10 ~181 ~144 ~-10 ~181 minecraft:stone
 setblock ~140 ~-10 ~181 minecraft:stone
-setblock ~144 ~-9 ~174 minecraft:redstone_ore
+setblock ~144 ~-9 ~174 minecraft:stone
 setblock ~143 ~-9 ~175 minecraft:andesite
-fill ~139 ~-9 ~175 ~139 ~-8 ~175 minecraft:stone
+setblock ~139 ~-9 ~175 minecraft:coal_ore
 fill ~141 ~-9 ~176 ~144 ~-9 ~176 minecraft:stone
 setblock ~145 ~-9 ~176 minecraft:andesite
 fill ~140 ~-9 ~177 ~145 ~-9 ~177 minecraft:stone
@@ -37,13 +37,15 @@ setblock ~144 ~-8 ~173 minecraft:andesite
 setblock ~143 ~-8 ~173 minecraft:stone
 fill ~144 ~-8 ~174 ~145 ~-8 ~174 minecraft:stone
 setblock ~147 ~-8 ~174 minecraft:stone
-fill ~140 ~-8 ~174 ~142 ~-8 ~174 minecraft:stone
+fill ~140 ~-8 ~174 ~142 ~-7 ~174 minecraft:stone
 fill ~143 ~-8 ~174 ~143 ~-2 ~175 minecraft:andesite
 fill ~140 ~-8 ~175 ~140 ~-2 ~175 minecraft:andesite
 fill ~144 ~-8 ~175 ~146 ~-8 ~175 minecraft:stone
 fill ~141 ~-8 ~175 ~142 ~-2 ~175 minecraft:stone
-fill ~138 ~-8 ~176 ~144 ~-8 ~176 minecraft:stone
+fill ~139 ~-8 ~175 ~139 ~-8 ~176 minecraft:coal_ore
 fill ~145 ~-8 ~176 ~147 ~-2 ~176 minecraft:andesite
+fill ~140 ~-8 ~176 ~144 ~-8 ~176 minecraft:stone
+setblock ~138 ~-8 ~176 minecraft:stone
 fill ~138 ~-8 ~177 ~148 ~-8 ~177 minecraft:stone
 fill ~138 ~-8 ~178 ~139 ~-2 ~178 minecraft:andesite
 fill ~145 ~-8 ~178 ~150 ~-2 ~178 minecraft:stone
@@ -59,12 +61,12 @@ setblock ~141 ~-7 ~171 minecraft:stone
 fill ~144 ~-7 ~172 ~145 ~-2 ~172 minecraft:stone
 fill ~143 ~-7 ~172 ~143 ~-2 ~172 minecraft:andesite
 fill ~140 ~-7 ~172 ~142 ~-7 ~172 minecraft:stone
+fill ~140 ~-7 ~173 ~143 ~-7 ~173 minecraft:stone
 fill ~144 ~-7 ~173 ~145 ~-2 ~173 minecraft:andesite
-fill ~139 ~-7 ~173 ~143 ~-7 ~173 minecraft:stone
 fill ~146 ~-7 ~173 ~146 ~-2 ~173 minecraft:stone
-fill ~139 ~-7 ~174 ~142 ~-2 ~174 minecraft:stone
-fill ~138 ~-7 ~174 ~138 ~-2 ~174 minecraft:andesite
+setblock ~139 ~-7 ~173 minecraft:coal_ore
 fill ~144 ~-7 ~174 ~147 ~-7 ~174 minecraft:stone
+fill ~138 ~-7 ~174 ~139 ~-7 ~174 minecraft:coal_ore
 fill ~136 ~-7 ~175 ~139 ~-2 ~175 minecraft:stone
 fill ~144 ~-7 ~175 ~148 ~-7 ~175 minecraft:stone
 fill ~148 ~-7 ~176 ~149 ~-2 ~176 minecraft:stone
@@ -98,7 +100,10 @@ fill ~138 ~-6 ~172 ~142 ~-2 ~172 minecraft:stone
 fill ~146 ~-6 ~172 ~146 ~-2 ~172 minecraft:andesite
 fill ~137 ~-6 ~173 ~143 ~-2 ~173 minecraft:stone
 fill ~147 ~-6 ~173 ~147 ~-2 ~173 minecraft:andesite
-fill ~136 ~-6 ~174 ~137 ~-2 ~174 minecraft:stone
+setblock ~136 ~-6 ~174 minecraft:stone
+fill ~139 ~-6 ~174 ~142 ~-2 ~174 minecraft:stone
+fill ~138 ~-6 ~174 ~138 ~-2 ~174 minecraft:andesite
+setblock ~137 ~-6 ~174 minecraft:coal_ore
 fill ~144 ~-6 ~174 ~148 ~-2 ~174 minecraft:stone
 fill ~144 ~-6 ~175 ~149 ~-2 ~175 minecraft:stone
 fill ~150 ~-6 ~176 ~150 ~-2 ~176 minecraft:andesite
@@ -124,6 +129,7 @@ fill ~144 ~-6 ~186 ~145 ~-6 ~186 minecraft:stone
 fill ~149 ~-6 ~186 ~149 ~-2 ~186 minecraft:andesite
 fill ~146 ~-6 ~186 ~146 ~-2 ~186 minecraft:andesite
 fill ~147 ~-6 ~186 ~148 ~-2 ~186 minecraft:stone
+fill ~136 ~-5 ~174 ~137 ~-2 ~174 minecraft:stone
 fill ~135 ~-5 ~176 ~135 ~-2 ~176 minecraft:andesite
 fill ~135 ~-5 ~177 ~148 ~-2 ~177 minecraft:stone
 fill ~135 ~-5 ~178 ~137 ~-2 ~178 minecraft:stone
@@ -244,9 +250,9 @@ fill ~136 ~2 ~184 ~138 ~2 ~184 minecraft:grass_block
 setblock ~151 ~2 ~184 minecraft:grass_block
 setblock ~135 ~2 ~184 minecraft:moss_block
 fill ~150 ~2 ~184 ~150 ~2 ~185 minecraft:moss_block
+setblock ~142 ~2 ~185 minecraft:cobblestone
 fill ~143 ~2 ~185 ~146 ~2 ~185 minecraft:grass_block
 fill ~135 ~2 ~185 ~141 ~2 ~185 minecraft:grass_block
-setblock ~142 ~2 ~185 minecraft:cobblestone
 fill ~148 ~2 ~185 ~149 ~2 ~185 minecraft:grass_block
 setblock ~147 ~2 ~185 minecraft:moss_block
 fill ~140 ~2 ~186 ~145 ~2 ~186 minecraft:grass_block
@@ -274,28 +280,27 @@ fill ~135 ~3 ~164 ~139 ~3 ~164 minecraft:waxed_cut_copper
 fill ~135 ~3 ~165 ~140 ~3 ~165 minecraft:waxed_cut_copper
 fill ~136 ~3 ~166 ~140 ~3 ~167 minecraft:waxed_cut_copper
 fill ~137 ~3 ~168 ~139 ~3 ~168 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight]
-setblock ~136 ~3 ~168 minecraft:waxed_copper_block
 setblock ~141 ~3 ~168 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~141 ~3 ~169 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~136 ~3 ~168 minecraft:waxed_copper_block
 setblock ~137 ~3 ~169 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~137 ~3 ~170 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~141 ~3 ~169 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~142 ~3 ~170 minecraft:waxed_copper_block
+setblock ~137 ~3 ~170 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~138 ~3 ~171 ~138 ~3 ~172 minecraft:waxed_copper_block
 setblock ~142 ~3 ~172 minecraft:waxed_copper_block
+fill ~145 ~3 ~178 ~145 ~5 ~178 minecraft:stripped_birch_log
 fill ~139 ~3 ~178 ~139 ~5 ~178 minecraft:stripped_birch_log
 fill ~140 ~3 ~178 ~144 ~3 ~178 minecraft:light_blue_terracotta
-fill ~145 ~3 ~178 ~145 ~5 ~178 minecraft:stripped_birch_log
-setblock ~140 ~3 ~180 minecraft:grindstone[face=floor,facing=east]
 setblock ~144 ~3 ~180 minecraft:anvil[facing=west]
+setblock ~140 ~3 ~180 minecraft:grindstone[face=floor,facing=east]
 setblock ~140 ~3 ~181 minecraft:chest[facing=east,type=single,waterlogged=false]
 setblock ~144 ~3 ~182 minecraft:grindstone[face=floor,facing=west]
-fill ~145 ~3 ~179 ~145 ~3 ~183 minecraft:light_blue_terracotta
 fill ~139 ~3 ~179 ~139 ~3 ~183 minecraft:light_blue_terracotta
-fill ~140 ~3 ~184 ~141 ~5 ~184 minecraft:light_blue_terracotta
-setblock ~142 ~3 ~184 minecraft:birch_door[facing=south,half=lower,hinge=left,open=false,powered=false]
-fill ~143 ~3 ~184 ~144 ~5 ~184 minecraft:light_blue_terracotta
+fill ~145 ~3 ~179 ~145 ~3 ~183 minecraft:light_blue_terracotta
 fill ~145 ~3 ~184 ~145 ~5 ~184 minecraft:stripped_birch_log
 fill ~139 ~3 ~184 ~139 ~5 ~184 minecraft:stripped_birch_log
+fill ~143 ~3 ~184 ~144 ~5 ~184 minecraft:light_blue_terracotta
+fill ~140 ~3 ~184 ~141 ~5 ~184 minecraft:light_blue_terracotta
 fill ~132 ~4 ~158 ~137 ~4 ~158 minecraft:waxed_cut_copper
 fill ~133 ~4 ~159 ~137 ~4 ~159 minecraft:waxed_cut_copper
 fill ~134 ~4 ~160 ~136 ~4 ~160 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight]
@@ -304,14 +309,14 @@ fill ~133 ~4 ~160 ~133 ~4 ~161 minecraft:iron_bars[east=false,west=false,south=t
 setblock ~137 ~4 ~161 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~133 ~4 ~162 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~138 ~4 ~162 minecraft:waxed_copper_block
-setblock ~134 ~4 ~163 minecraft:waxed_copper_block
 setblock ~139 ~4 ~163 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~134 ~4 ~163 minecraft:waxed_copper_block
 setblock ~135 ~4 ~164 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~139 ~4 ~164 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~140 ~4 ~165 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~135 ~4 ~165 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~136 ~4 ~166 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~140 ~4 ~166 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
+setblock ~136 ~4 ~166 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~136 ~4 ~167 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~140 ~4 ~167 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~136 ~4 ~168 minecraft:lantern[hanging=false]
@@ -321,38 +326,37 @@ setblock ~142 ~4 ~172 minecraft:lantern[hanging=false]
 fill ~141 ~4 ~178 ~142 ~5 ~178 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~143 ~4 ~178 ~144 ~5 ~178 minecraft:light_blue_terracotta
 fill ~140 ~4 ~178 ~140 ~5 ~178 minecraft:light_blue_terracotta
-fill ~145 ~4 ~179 ~145 ~5 ~179 minecraft:light_blue_terracotta
 fill ~139 ~4 ~179 ~139 ~5 ~179 minecraft:light_blue_terracotta
+fill ~145 ~4 ~179 ~145 ~5 ~179 minecraft:light_blue_terracotta
 fill ~145 ~4 ~180 ~145 ~5 ~181 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~139 ~4 ~180 ~139 ~5 ~181 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~145 ~4 ~182 ~145 ~5 ~183 minecraft:light_blue_terracotta
 fill ~139 ~4 ~182 ~139 ~5 ~183 minecraft:light_blue_terracotta
-setblock ~142 ~4 ~184 minecraft:birch_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+fill ~145 ~4 ~182 ~145 ~5 ~183 minecraft:light_blue_terracotta
 setblock ~132 ~5 ~158 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~137 ~5 ~158 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~137 ~5 ~159 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~133 ~5 ~159 minecraft:waxed_copper_block
+setblock ~137 ~5 ~159 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~138 ~5 ~162 minecraft:lantern[hanging=false]
 setblock ~134 ~5 ~163 minecraft:lantern[hanging=false]
 setblock ~141 ~5 ~181 minecraft:lantern[hanging=true]
 setblock ~142 ~5 ~184 minecraft:stripped_birch_log
 setblock ~133 ~6 ~159 minecraft:lantern[hanging=false]
 fill ~139 ~6 ~178 ~145 ~6 ~178 minecraft:stripped_birch_log
+fill ~145 ~6 ~179 ~145 ~6 ~183 minecraft:stripped_birch_log
 fill ~139 ~6 ~179 ~139 ~6 ~183 minecraft:stripped_birch_log
 fill ~140 ~6 ~179 ~144 ~6 ~183 minecraft:birch_planks
-fill ~145 ~6 ~179 ~145 ~6 ~183 minecraft:stripped_birch_log
 fill ~139 ~6 ~184 ~145 ~6 ~184 minecraft:stripped_birch_log
-fill ~139 ~7 ~177 ~145 ~7 ~177 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 setblock ~138 ~7 ~177 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
 setblock ~146 ~7 ~177 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
+fill ~139 ~7 ~177 ~145 ~7 ~177 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 fill ~138 ~7 ~178 ~138 ~7 ~184 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
 fill ~146 ~7 ~178 ~146 ~7 ~184 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
+setblock ~138 ~7 ~185 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
 setblock ~146 ~7 ~185 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 fill ~139 ~7 ~185 ~145 ~7 ~185 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
-setblock ~138 ~7 ~185 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
-setblock ~139 ~8 ~178 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
 fill ~140 ~8 ~178 ~144 ~8 ~178 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
 setblock ~145 ~8 ~178 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
+setblock ~139 ~8 ~178 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
 fill ~145 ~8 ~179 ~145 ~8 ~183 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
 fill ~139 ~8 ~179 ~139 ~8 ~183 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
 fill ~140 ~8 ~179 ~144 ~8 ~183 minecraft:deepslate_tiles
@@ -366,15 +370,15 @@ fill ~140 ~9 ~180 ~140 ~9 ~182 minecraft:deepslate_tile_stairs[facing=east,half=
 fill ~144 ~9 ~180 ~144 ~9 ~182 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
 fill ~141 ~9 ~180 ~143 ~9 ~182 minecraft:deepslate_tiles
 fill ~141 ~9 ~183 ~143 ~9 ~183 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
-setblock ~144 ~9 ~183 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~140 ~9 ~183 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~144 ~9 ~183 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~142 ~10 ~180 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight]
-setblock ~143 ~10 ~180 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~141 ~10 ~180 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_left]
+setblock ~143 ~10 ~180 minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=outer_right]
 setblock ~143 ~10 ~181 minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight]
 setblock ~141 ~10 ~181 minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight]
 setblock ~142 ~10 ~181 minecraft:deepslate_tiles
-setblock ~143 ~10 ~182 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
-setblock ~142 ~10 ~182 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
 setblock ~141 ~10 ~182 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_right]
+setblock ~142 ~10 ~182 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight]
+setblock ~143 ~10 ~182 minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=outer_left]
 setblock ~142 ~11 ~181 minecraft:deepslate_tile_slab

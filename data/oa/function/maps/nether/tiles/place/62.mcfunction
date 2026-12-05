@@ -73,28 +73,28 @@ fill ~-99 ~4 ~77 ~-97 ~4 ~77 minecraft:polished_blackstone_bricks
 fill ~-90 ~4 ~77 ~-86 ~4 ~77 minecraft:polished_blackstone
 fill ~-94 ~5 ~41 ~-93 ~5 ~41 minecraft:basalt[axis=y]
 setblock ~-94 ~5 ~42 minecraft:basalt[axis=y]
+fill ~-114 ~5 ~43 ~-114 ~7 ~43 minecraft:orange_concrete
+fill ~-122 ~5 ~43 ~-122 ~7 ~43 minecraft:gray_terracotta
+setblock ~-103 ~5 ~43 minecraft:basalt[axis=y]
+fill ~-110 ~5 ~43 ~-110 ~7 ~43 minecraft:orange_concrete
+fill ~-113 ~5 ~43 ~-113 ~7 ~43 minecraft:orange_terracotta
+fill ~-111 ~5 ~43 ~-111 ~7 ~43 minecraft:orange_terracotta
 fill ~-112 ~5 ~43 ~-112 ~7 ~43 minecraft:orange_concrete
 fill ~-108 ~5 ~43 ~-108 ~7 ~43 minecraft:orange_concrete
 fill ~-121 ~5 ~43 ~-121 ~7 ~43 minecraft:gray_concrete
 fill ~-109 ~5 ~43 ~-109 ~7 ~43 minecraft:orange_terracotta
-setblock ~-103 ~5 ~43 minecraft:basalt[axis=y]
-fill ~-114 ~5 ~43 ~-114 ~7 ~43 minecraft:orange_concrete
-fill ~-122 ~5 ~43 ~-122 ~7 ~43 minecraft:gray_terracotta
-fill ~-110 ~5 ~43 ~-110 ~7 ~43 minecraft:orange_concrete
-fill ~-113 ~5 ~43 ~-113 ~7 ~43 minecraft:orange_terracotta
-fill ~-111 ~5 ~43 ~-111 ~7 ~43 minecraft:orange_terracotta
-fill ~-122 ~5 ~44 ~-121 ~5 ~44 minecraft:gray_terracotta
-fill ~-114 ~5 ~44 ~-108 ~5 ~44 minecraft:orange_terracotta
 fill ~-102 ~5 ~44 ~-102 ~6 ~44 minecraft:basalt[axis=y]
-fill ~-112 ~5 ~45 ~-112 ~7 ~45 minecraft:orange_concrete
-fill ~-108 ~5 ~45 ~-108 ~7 ~45 minecraft:orange_concrete
-fill ~-121 ~5 ~45 ~-121 ~7 ~45 minecraft:gray_concrete
-fill ~-109 ~5 ~45 ~-109 ~7 ~45 minecraft:orange_terracotta
+fill ~-114 ~5 ~44 ~-108 ~5 ~44 minecraft:orange_terracotta
+fill ~-122 ~5 ~44 ~-121 ~5 ~44 minecraft:gray_terracotta
 fill ~-114 ~5 ~45 ~-114 ~7 ~45 minecraft:orange_concrete
 fill ~-122 ~5 ~45 ~-122 ~7 ~45 minecraft:gray_terracotta
 fill ~-110 ~5 ~45 ~-110 ~7 ~45 minecraft:orange_concrete
 fill ~-113 ~5 ~45 ~-113 ~7 ~45 minecraft:orange_terracotta
 fill ~-111 ~5 ~45 ~-111 ~7 ~45 minecraft:orange_terracotta
+fill ~-112 ~5 ~45 ~-112 ~7 ~45 minecraft:orange_concrete
+fill ~-108 ~5 ~45 ~-108 ~7 ~45 minecraft:orange_concrete
+fill ~-121 ~5 ~45 ~-121 ~7 ~45 minecraft:gray_concrete
+fill ~-109 ~5 ~45 ~-109 ~7 ~45 minecraft:orange_terracotta
 fill ~-91 ~5 ~48 ~-91 ~7 ~48 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-98 ~5 ~49 minecraft:gilded_blackstone
 setblock ~-97 ~5 ~49 minecraft:netherrack
@@ -108,12 +108,12 @@ setblock ~-98 ~5 ~51 minecraft:netherrack
 fill ~-97 ~5 ~51 ~-96 ~5 ~51 minecraft:blackstone
 setblock ~-100 ~5 ~51 minecraft:gilded_blackstone
 setblock ~-99 ~5 ~51 minecraft:blackstone
+fill ~-122 ~5 ~52 ~-121 ~5 ~52 minecraft:cracked_nether_bricks
 setblock ~-99 ~5 ~52 minecraft:netherrack
 setblock ~-97 ~5 ~52 minecraft:blackstone
 setblock ~-98 ~5 ~52 minecraft:gilded_blackstone
 setblock ~-100 ~5 ~52 minecraft:basalt
 setblock ~-114 ~5 ~52 minecraft:blackstone
-fill ~-122 ~5 ~52 ~-121 ~5 ~52 minecraft:cracked_nether_bricks
 setblock ~-112 ~5 ~52 minecraft:blackstone
 setblock ~-113 ~5 ~52 minecraft:netherrack
 setblock ~-96 ~5 ~52 minecraft:gilded_blackstone
@@ -142,8 +142,8 @@ setblock ~-100 ~5 ~62 minecraft:gilded_blackstone
 setblock ~-101 ~5 ~62 minecraft:blackstone
 fill ~-114 ~5 ~63 ~-112 ~5 ~64 minecraft:waxed_cut_copper
 fill ~-85 ~5 ~64 ~-85 ~7 ~64 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~-120 ~5 ~65 ~-119 ~5 ~65 minecraft:polished_blackstone_bricks
 fill ~-118 ~5 ~65 ~-118 ~6 ~65 minecraft:iron_block
+fill ~-120 ~5 ~65 ~-119 ~5 ~65 minecraft:polished_blackstone_bricks
 fill ~-121 ~5 ~65 ~-121 ~6 ~65 minecraft:iron_block
 setblock ~-99 ~5 ~67 minecraft:netherrack
 fill ~-122 ~5 ~67 ~-120 ~5 ~67 minecraft:netherrack
@@ -175,8 +175,8 @@ fill ~-117 ~5 ~75 ~-117 ~10 ~75 minecraft:crimson_stem
 setblock ~-110 ~5 ~77 minecraft:barrel[facing=up,open=false]
 setblock ~-109 ~5 ~77 minecraft:blackstone
 fill ~-93 ~6 ~41 ~-93 ~7 ~41 minecraft:basalt[axis=y]
-setblock ~-112 ~6 ~44 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-114 ~6 ~44 ~-114 ~7 ~44 minecraft:orange_terracotta
+setblock ~-112 ~6 ~44 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~-98 ~6 ~49 ~-98 ~6 ~50 minecraft:blackstone
 setblock ~-97 ~6 ~50 minecraft:netherrack
 setblock ~-99 ~6 ~50 minecraft:gilded_blackstone
@@ -184,8 +184,8 @@ fill ~-96 ~6 ~50 ~-96 ~6 ~51 minecraft:basalt
 fill ~-98 ~6 ~51 ~-97 ~6 ~51 minecraft:gilded_blackstone
 setblock ~-99 ~6 ~51 minecraft:basalt
 fill ~-100 ~6 ~51 ~-100 ~6 ~52 minecraft:blackstone
-fill ~-99 ~6 ~52 ~-97 ~6 ~52 minecraft:netherrack
 fill ~-122 ~6 ~52 ~-121 ~6 ~52 minecraft:nether_brick_slab
+fill ~-99 ~6 ~52 ~-97 ~6 ~52 minecraft:netherrack
 setblock ~-113 ~6 ~52 minecraft:basalt
 fill ~-99 ~6 ~53 ~-98 ~6 ~53 minecraft:gilded_blackstone
 setblock ~-101 ~6 ~58 minecraft:basalt
@@ -209,8 +209,8 @@ setblock ~-98 ~6 ~70 minecraft:blackstone
 setblock ~-97 ~6 ~70 minecraft:basalt
 fill ~-100 ~6 ~70 ~-100 ~6 ~71 minecraft:basalt
 fill ~-113 ~6 ~69 ~-113 ~6 ~72 minecraft:nether_brick_slab
-setblock ~-110 ~6 ~77 minecraft:crimson_stem
 setblock ~-109 ~6 ~77 minecraft:magma_block
+setblock ~-110 ~6 ~77 minecraft:crimson_stem
 fill ~-120 ~7 ~58 ~-119 ~7 ~58 minecraft:basalt[axis=y]
 fill ~-110 ~7 ~67 ~-110 ~7 ~68 minecraft:basalt[axis=y]
 fill ~-110 ~7 ~77 ~-109 ~9 ~77 minecraft:crimson_stem
@@ -228,8 +228,8 @@ setblock ~-108 ~8 ~77 minecraft:nether_wart_block
 setblock ~-108 ~9 ~53 minecraft:basalt[axis=y]
 fill ~-118 ~9 ~73 ~-116 ~9 ~73 minecraft:nether_wart_block
 fill ~-119 ~9 ~74 ~-115 ~9 ~74 minecraft:nether_wart_block
-setblock ~-116 ~9 ~75 minecraft:nether_wart_block
 fill ~-119 ~9 ~75 ~-118 ~9 ~75 minecraft:nether_wart_block
+setblock ~-116 ~9 ~75 minecraft:nether_wart_block
 fill ~-119 ~9 ~76 ~-115 ~9 ~76 minecraft:nether_wart_block
 fill ~-122 ~9 ~77 ~-120 ~9 ~77 minecraft:nether_wart_block
 fill ~-108 ~9 ~77 ~-105 ~10 ~77 minecraft:nether_wart_block
@@ -238,15 +238,15 @@ fill ~-112 ~9 ~77 ~-111 ~9 ~77 minecraft:nether_wart_block
 setblock ~-106 ~10 ~68 minecraft:basalt[axis=y]
 fill ~-122 ~10 ~71 ~-120 ~11 ~71 minecraft:nether_wart_block
 fill ~-122 ~10 ~72 ~-119 ~11 ~72 minecraft:nether_wart_block
-fill ~-120 ~10 ~73 ~-116 ~11 ~73 minecraft:nether_wart_block
 fill ~-122 ~10 ~73 ~-122 ~11 ~73 minecraft:nether_wart_block
+fill ~-120 ~10 ~73 ~-116 ~11 ~73 minecraft:nether_wart_block
 fill ~-122 ~10 ~74 ~-115 ~10 ~74 minecraft:nether_wart_block
-fill ~-111 ~10 ~75 ~-108 ~10 ~75 minecraft:nether_wart_block
 fill ~-116 ~10 ~75 ~-115 ~10 ~75 minecraft:nether_wart_block
 fill ~-122 ~10 ~75 ~-118 ~10 ~75 minecraft:nether_wart_block
+fill ~-111 ~10 ~75 ~-108 ~10 ~75 minecraft:nether_wart_block
+fill ~-112 ~10 ~76 ~-107 ~10 ~76 minecraft:nether_wart_block
 fill ~-120 ~10 ~76 ~-116 ~10 ~76 minecraft:nether_wart_block
 fill ~-120 ~12 ~76 ~-116 ~12 ~76 minecraft:nether_wart_block
-fill ~-112 ~10 ~76 ~-107 ~10 ~76 minecraft:nether_wart_block
 fill ~-122 ~10 ~77 ~-116 ~11 ~77 minecraft:nether_wart_block
 fill ~-109 ~10 ~77 ~-109 ~11 ~77 minecraft:crimson_stem
 fill ~-112 ~10 ~77 ~-110 ~10 ~77 minecraft:nether_wart_block
@@ -260,8 +260,8 @@ fill ~-111 ~11 ~77 ~-110 ~12 ~77 minecraft:nether_wart_block
 fill ~-122 ~12 ~71 ~-121 ~12 ~71 minecraft:nether_wart_block
 fill ~-122 ~12 ~72 ~-119 ~12 ~73 minecraft:nether_wart_block
 fill ~-122 ~12 ~74 ~-116 ~12 ~74 minecraft:nether_wart_block
-fill ~-121 ~12 ~75 ~-120 ~12 ~75 minecraft:nether_wart_block
 fill ~-118 ~12 ~75 ~-117 ~12 ~75 minecraft:nether_wart_block
+fill ~-121 ~12 ~75 ~-120 ~12 ~75 minecraft:nether_wart_block
 setblock ~-111 ~12 ~76 minecraft:nether_wart_block
 fill ~-109 ~12 ~76 ~-107 ~12 ~76 minecraft:nether_wart_block
 fill ~-121 ~12 ~77 ~-117 ~12 ~77 minecraft:nether_wart_block

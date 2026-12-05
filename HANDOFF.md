@@ -1,4 +1,12 @@
-# 引き継ぎメモ（1.9.306 時点）
+# 引き継ぎメモ（1.9.307 時点）
+
+## 1.9.307
+
+- 扉なし（`citykit.Kit.door` は空気。`mat`・`hinge` は互換のため受け取るだけ）。
+- 地図・補給の地点名は `mapbase.landmarks(kit)`（大すべて＋中から最大3）。`export` が `write_post`・`write_supply_region` に渡す。`places` はマニフェストに残すだけ。
+- 地点の役割 `kit.roles = mb.landmark_roles(kit[, seed_fn])` は各マップのチェストの直前で決める。洞窟は空洞の中に岩が少ないので `cave_seed` を渡す（ほぼ全部0点→建物の少ない所が選ばれる）。鉱脈が置けない地点は `boulder(..., ore=…)` の岩で補う。
+- 落とし穴：開始地点を選んだあとに `near_chest` で落とすと、チェストを偏らせたときに20に届かない。候補の段階で絞る。
+- ブタの大行進の隊列の種類はタグ `oa.pmode.chase|sweep|orbit`。プラグイン `DisasterService.parade` が種類で動きを分ける。形は `ParadeGeometry.offset(mode, row, col, heading)`。
 
 ## 1.9.306
 

@@ -18,8 +18,7 @@ fill ~78 ~-30 ~-14 ~108 ~-27 ~-12 minecraft:deepslate
 fill ~108 ~-30 ~-11 ~117 ~-30 ~-8 minecraft:stone
 fill ~78 ~-30 ~-11 ~107 ~-27 ~-8 minecraft:deepslate
 fill ~107 ~-30 ~-7 ~117 ~-30 ~-6 minecraft:stone
-fill ~78 ~-30 ~-7 ~106 ~-29 ~-6 minecraft:deepslate
-fill ~78 ~-27 ~-7 ~106 ~-27 ~-6 minecraft:deepslate
+fill ~78 ~-30 ~-7 ~106 ~-27 ~-6 minecraft:deepslate
 fill ~106 ~-30 ~-5 ~117 ~-30 ~-5 minecraft:stone
 fill ~78 ~-30 ~-5 ~105 ~-30 ~-5 minecraft:deepslate
 fill ~78 ~-30 ~-4 ~110 ~-30 ~-4 minecraft:deepslate
@@ -119,9 +118,6 @@ fill ~105 ~-29 ~-3 ~114 ~-29 ~-3 minecraft:stone
 fill ~115 ~-29 ~-3 ~116 ~-29 ~-3 minecraft:coarse_dirt
 fill ~113 ~-28 ~-13 ~113 ~-21 ~-13 minecraft:stripped_spruce_log[axis=y]
 fill ~117 ~-28 ~-13 ~117 ~-21 ~-13 minecraft:stripped_spruce_log[axis=y]
-setblock ~106 ~-28 ~-7 minecraft:deepslate_redstone_ore
-fill ~78 ~-28 ~-7 ~105 ~-28 ~-7 minecraft:deepslate
-fill ~78 ~-28 ~-6 ~106 ~-28 ~-6 minecraft:deepslate
 setblock ~110 ~-28 ~-4 minecraft:coarse_dirt
 setblock ~109 ~-28 ~-4 minecraft:gravel
 setblock ~108 ~-28 ~-4 minecraft:stone

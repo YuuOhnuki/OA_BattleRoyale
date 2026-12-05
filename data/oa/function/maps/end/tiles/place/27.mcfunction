@@ -91,29 +91,33 @@ setblock ~78 ~2 ~-118 minecraft:end_stone_bricks
 fill ~101 ~2 ~-118 ~102 ~2 ~-118 minecraft:end_stone_bricks
 fill ~103 ~2 ~-118 ~114 ~2 ~-118 minecraft:end_stone
 fill ~79 ~2 ~-118 ~96 ~2 ~-118 minecraft:end_stone
-fill ~113 ~2 ~-117 ~114 ~2 ~-117 minecraft:end_stone
 fill ~111 ~2 ~-117 ~112 ~2 ~-117 minecraft:end_stone_bricks
 fill ~78 ~2 ~-117 ~88 ~2 ~-117 minecraft:end_stone
+fill ~113 ~2 ~-117 ~114 ~2 ~-117 minecraft:end_stone
 setblock ~89 ~2 ~-117 minecraft:end_stone_bricks
+fill ~100 ~2 ~-117 ~110 ~2 ~-117 minecraft:end_stone
+fill ~90 ~2 ~-117 ~97 ~2 ~-117 minecraft:end_stone
 setblock ~115 ~2 ~-117 minecraft:smooth_quartz
-fill ~90 ~2 ~-117 ~110 ~2 ~-117 minecraft:end_stone
 fill ~116 ~2 ~-117 ~117 ~2 ~-117 minecraft:end_stone_bricks
+fill ~98 ~2 ~-117 ~99 ~2 ~-116 minecraft:redstone_ore
 fill ~104 ~2 ~-116 ~107 ~2 ~-116 minecraft:end_stone
 fill ~108 ~2 ~-116 ~109 ~2 ~-116 minecraft:end_stone_bricks
 setblock ~96 ~2 ~-116 minecraft:end_stone_bricks
 fill ~78 ~2 ~-116 ~81 ~2 ~-116 minecraft:end_stone
 setblock ~82 ~2 ~-116 minecraft:end_stone_bricks
-fill ~97 ~2 ~-116 ~99 ~2 ~-116 minecraft:end_stone
 fill ~100 ~2 ~-116 ~103 ~2 ~-116 minecraft:end_stone_bricks
 fill ~115 ~2 ~-116 ~117 ~2 ~-116 minecraft:end_stone_bricks
 fill ~83 ~2 ~-116 ~95 ~2 ~-116 minecraft:end_stone
 fill ~110 ~2 ~-116 ~113 ~2 ~-116 minecraft:end_stone
 setblock ~114 ~2 ~-116 minecraft:smooth_quartz
+setblock ~97 ~2 ~-116 minecraft:end_stone
+fill ~78 ~2 ~-115 ~98 ~2 ~-115 minecraft:end_stone
 fill ~107 ~2 ~-115 ~108 ~2 ~-115 minecraft:end_stone_bricks
 fill ~114 ~2 ~-115 ~117 ~2 ~-115 minecraft:end_stone_bricks
 fill ~109 ~2 ~-115 ~112 ~2 ~-115 minecraft:end_stone
 setblock ~113 ~2 ~-115 minecraft:smooth_quartz
-fill ~78 ~2 ~-115 ~106 ~2 ~-115 minecraft:end_stone
+fill ~100 ~2 ~-115 ~106 ~2 ~-115 minecraft:end_stone
+setblock ~99 ~2 ~-115 minecraft:redstone_ore
 fill ~78 ~2 ~-114 ~87 ~2 ~-114 minecraft:end_stone
 setblock ~99 ~2 ~-114 minecraft:end_stone_bricks
 setblock ~112 ~2 ~-114 minecraft:smooth_quartz
@@ -371,61 +375,61 @@ setblock ~110 ~2 ~-83 minecraft:end_stone
 fill ~109 ~2 ~-83 ~109 ~3 ~-83 minecraft:end_stone_bricks
 fill ~84 ~3 ~-122 ~84 ~4 ~-122 minecraft:amethyst_block
 setblock ~84 ~7 ~-122 minecraft:amethyst_block
-fill ~100 ~3 ~-121 ~101 ~5 ~-121 minecraft:amethyst_block
 fill ~104 ~3 ~-121 ~104 ~4 ~-121 minecraft:amethyst_block
-fill ~100 ~3 ~-120 ~100 ~4 ~-120 minecraft:amethyst_block
+fill ~100 ~3 ~-121 ~101 ~5 ~-121 minecraft:amethyst_block
 fill ~89 ~3 ~-120 ~90 ~3 ~-120 minecraft:amethyst_block
 fill ~78 ~3 ~-120 ~79 ~3 ~-120 minecraft:amethyst_block
+fill ~100 ~3 ~-120 ~100 ~4 ~-120 minecraft:amethyst_block
+setblock ~78 ~3 ~-119 minecraft:amethyst_block
 fill ~108 ~3 ~-119 ~109 ~3 ~-119 minecraft:amethyst_block
 setblock ~89 ~3 ~-119 minecraft:amethyst_block
-setblock ~78 ~3 ~-119 minecraft:amethyst_block
 setblock ~108 ~3 ~-118 minecraft:amethyst_block
-fill ~81 ~3 ~-115 ~81 ~5 ~-115 minecraft:amethyst_block
 fill ~85 ~3 ~-115 ~86 ~6 ~-115 minecraft:amethyst_block
 fill ~95 ~3 ~-115 ~96 ~7 ~-115 minecraft:amethyst_block
+fill ~81 ~3 ~-115 ~81 ~5 ~-115 minecraft:amethyst_block
 fill ~85 ~3 ~-114 ~85 ~5 ~-114 minecraft:amethyst_block
 fill ~95 ~3 ~-114 ~95 ~5 ~-114 minecraft:amethyst_block
 fill ~104 ~3 ~-112 ~105 ~3 ~-112 minecraft:amethyst_block
 setblock ~104 ~3 ~-111 minecraft:amethyst_block
 fill ~113 ~3 ~-110 ~113 ~5 ~-110 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~79 ~3 ~-109 ~80 ~6 ~-109 minecraft:amethyst_block
 fill ~95 ~3 ~-109 ~96 ~3 ~-109 minecraft:amethyst_block
+fill ~79 ~3 ~-109 ~80 ~6 ~-109 minecraft:amethyst_block
 fill ~79 ~3 ~-108 ~79 ~5 ~-108 minecraft:amethyst_block
 setblock ~95 ~3 ~-108 minecraft:amethyst_block
 fill ~106 ~3 ~-107 ~106 ~5 ~-107 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~115 ~3 ~-107 ~116 ~3 ~-107 minecraft:amethyst_block
-setblock ~115 ~3 ~-106 minecraft:amethyst_block
 fill ~87 ~3 ~-106 ~88 ~4 ~-106 minecraft:amethyst_block
+setblock ~115 ~3 ~-106 minecraft:amethyst_block
 setblock ~87 ~3 ~-105 minecraft:amethyst_block
 fill ~78 ~3 ~-103 ~79 ~3 ~-103 minecraft:amethyst_block
 setblock ~78 ~3 ~-102 minecraft:amethyst_block
 setblock ~83 ~3 ~-100 minecraft:end_stone
-fill ~114 ~3 ~-100 ~115 ~6 ~-100 minecraft:amethyst_block
 setblock ~82 ~3 ~-100 minecraft:end_stone_bricks
-fill ~108 ~3 ~-99 ~109 ~6 ~-99 minecraft:amethyst_block
-fill ~91 ~3 ~-99 ~92 ~6 ~-99 minecraft:amethyst_block
-fill ~83 ~3 ~-99 ~84 ~3 ~-99 minecraft:end_stone
-fill ~114 ~3 ~-99 ~114 ~5 ~-99 minecraft:amethyst_block
+fill ~114 ~3 ~-100 ~115 ~6 ~-100 minecraft:amethyst_block
 setblock ~82 ~3 ~-99 minecraft:coal_ore
-setblock ~83 ~3 ~-98 minecraft:coal_ore
+fill ~91 ~3 ~-99 ~92 ~6 ~-99 minecraft:amethyst_block
+fill ~114 ~3 ~-99 ~114 ~5 ~-99 minecraft:amethyst_block
+fill ~108 ~3 ~-99 ~109 ~6 ~-99 minecraft:amethyst_block
+fill ~83 ~3 ~-99 ~84 ~3 ~-99 minecraft:end_stone
 fill ~91 ~3 ~-98 ~91 ~5 ~-98 minecraft:amethyst_block
-setblock ~84 ~3 ~-98 minecraft:end_stone
 fill ~108 ~3 ~-98 ~108 ~5 ~-98 minecraft:amethyst_block
+setblock ~84 ~3 ~-98 minecraft:end_stone
+setblock ~83 ~3 ~-98 minecraft:coal_ore
 setblock ~82 ~3 ~-98 minecraft:obsidian
-fill ~99 ~3 ~-96 ~99 ~5 ~-96 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~78 ~3 ~-96 ~78 ~4 ~-96 minecraft:amethyst_block
 setblock ~83 ~3 ~-96 minecraft:end_stone
+fill ~99 ~3 ~-96 ~99 ~5 ~-96 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~81 ~3 ~-95 ~86 ~3 ~-95 minecraft:end_stone
-fill ~116 ~3 ~-95 ~117 ~3 ~-95 minecraft:amethyst_block
 setblock ~93 ~3 ~-95 minecraft:smooth_quartz
+fill ~116 ~3 ~-95 ~117 ~3 ~-95 minecraft:amethyst_block
 setblock ~116 ~3 ~-94 minecraft:amethyst_block
 setblock ~93 ~3 ~-94 minecraft:end_stone_bricks
-fill ~90 ~3 ~-94 ~91 ~3 ~-94 minecraft:end_stone_bricks
-setblock ~92 ~3 ~-94 minecraft:smooth_quartz
-fill ~81 ~3 ~-94 ~89 ~3 ~-94 minecraft:end_stone
 fill ~109 ~3 ~-94 ~110 ~4 ~-94 minecraft:amethyst_block
-fill ~92 ~3 ~-93 ~94 ~3 ~-93 minecraft:end_stone_bricks
+fill ~90 ~3 ~-94 ~91 ~3 ~-94 minecraft:end_stone_bricks
+fill ~81 ~3 ~-94 ~89 ~3 ~-94 minecraft:end_stone
+setblock ~92 ~3 ~-94 minecraft:smooth_quartz
 setblock ~109 ~3 ~-93 minecraft:amethyst_block
+fill ~92 ~3 ~-93 ~94 ~3 ~-93 minecraft:end_stone_bricks
 setblock ~91 ~3 ~-93 minecraft:smooth_quartz
 setblock ~89 ~3 ~-93 minecraft:end_stone_bricks
 fill ~80 ~3 ~-93 ~88 ~3 ~-93 minecraft:end_stone
@@ -434,26 +438,26 @@ fill ~80 ~3 ~-92 ~89 ~3 ~-92 minecraft:end_stone
 fill ~91 ~3 ~-92 ~94 ~3 ~-92 minecraft:end_stone_bricks
 setblock ~90 ~3 ~-92 minecraft:smooth_quartz
 fill ~96 ~3 ~-92 ~97 ~3 ~-92 minecraft:end_stone
+fill ~101 ~3 ~-91 ~102 ~3 ~-91 minecraft:amethyst_block
 fill ~90 ~3 ~-91 ~93 ~3 ~-91 minecraft:end_stone_bricks
 fill ~95 ~3 ~-91 ~98 ~3 ~-91 minecraft:end_stone
 setblock ~89 ~3 ~-91 minecraft:smooth_quartz
-fill ~101 ~3 ~-91 ~102 ~3 ~-91 minecraft:amethyst_block
 setblock ~94 ~3 ~-91 minecraft:smooth_quartz
 fill ~80 ~3 ~-91 ~88 ~3 ~-91 minecraft:end_stone
+setblock ~101 ~3 ~-90 minecraft:amethyst_block
 fill ~94 ~3 ~-90 ~96 ~3 ~-90 minecraft:end_stone
-fill ~79 ~3 ~-90 ~80 ~4 ~-90 minecraft:amethyst_block
 setblock ~93 ~3 ~-90 minecraft:smooth_quartz
 setblock ~98 ~3 ~-90 minecraft:end_stone
-setblock ~101 ~3 ~-90 minecraft:amethyst_block
 setblock ~97 ~3 ~-90 minecraft:end_stone_bricks
 fill ~81 ~3 ~-90 ~87 ~3 ~-90 minecraft:end_stone
 setblock ~88 ~3 ~-90 minecraft:smooth_quartz
 fill ~89 ~3 ~-90 ~92 ~3 ~-90 minecraft:end_stone_bricks
-setblock ~79 ~3 ~-89 minecraft:amethyst_block
+fill ~79 ~3 ~-90 ~80 ~4 ~-90 minecraft:amethyst_block
 setblock ~87 ~3 ~-89 minecraft:smooth_quartz
 fill ~88 ~3 ~-89 ~91 ~3 ~-89 minecraft:end_stone_bricks
 fill ~93 ~3 ~-89 ~98 ~3 ~-89 minecraft:end_stone
 fill ~80 ~3 ~-89 ~86 ~3 ~-89 minecraft:end_stone
+setblock ~79 ~3 ~-89 minecraft:amethyst_block
 setblock ~92 ~3 ~-89 minecraft:smooth_quartz
 setblock ~86 ~3 ~-88 minecraft:smooth_quartz
 setblock ~91 ~3 ~-88 minecraft:smooth_quartz
@@ -507,8 +511,8 @@ fill ~78 ~4 ~-103 ~78 ~5 ~-103 minecraft:amethyst_block
 fill ~116 ~4 ~-96 ~117 ~6 ~-96 minecraft:amethyst_block
 fill ~116 ~4 ~-95 ~116 ~5 ~-95 minecraft:amethyst_block
 fill ~92 ~4 ~-93 ~92 ~6 ~-93 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-fill ~100 ~4 ~-92 ~101 ~4 ~-92 minecraft:amethyst_block
 fill ~84 ~4 ~-92 ~85 ~4 ~-92 minecraft:amethyst_block
+fill ~100 ~4 ~-92 ~101 ~4 ~-92 minecraft:amethyst_block
 setblock ~84 ~4 ~-91 minecraft:amethyst_block
 setblock ~104 ~5 ~-121 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 fill ~87 ~5 ~-106 ~87 ~6 ~-106 minecraft:purple_stained_glass
@@ -516,14 +520,14 @@ fill ~109 ~5 ~-94 ~109 ~6 ~-94 minecraft:purple_stained_glass
 fill ~83 ~5 ~-93 ~84 ~5 ~-93 minecraft:amethyst_block
 setblock ~100 ~5 ~-92 minecraft:amethyst_block
 setblock ~79 ~5 ~-90 minecraft:amethyst_block
-setblock ~89 ~6 ~-121 minecraft:amethyst_block
 setblock ~100 ~6 ~-121 minecraft:amethyst_block
+setblock ~89 ~6 ~-121 minecraft:amethyst_block
 fill ~108 ~6 ~-120 ~108 ~7 ~-120 minecraft:amethyst_block
 setblock ~81 ~6 ~-115 minecraft:amethyst_cluster[facing=up,waterlogged=false]
 setblock ~113 ~6 ~-110 minecraft:lantern[hanging=false]
 fill ~94 ~6 ~-109 ~94 ~7 ~-109 minecraft:amethyst_block
-setblock ~114 ~6 ~-107 minecraft:amethyst_block
 setblock ~106 ~6 ~-107 minecraft:lantern[hanging=false]
+setblock ~114 ~6 ~-107 minecraft:amethyst_block
 setblock ~99 ~6 ~-96 minecraft:lantern[hanging=false]
 fill ~83 ~6 ~-93 ~83 ~7 ~-93 minecraft:purple_stained_glass
 fill ~100 ~6 ~-92 ~100 ~7 ~-92 minecraft:purple_stained_glass

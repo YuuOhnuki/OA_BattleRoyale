@@ -18,8 +18,7 @@ fill ~78 ~-36 ~-166 ~103 ~-27 ~-166 minecraft:deepslate
 fill ~101 ~-36 ~-165 ~117 ~-1 ~-165 minecraft:calcite
 fill ~78 ~-36 ~-165 ~100 ~-27 ~-165 minecraft:deepslate
 fill ~78 ~-36 ~-164 ~98 ~-27 ~-164 minecraft:deepslate
-fill ~99 ~-36 ~-164 ~117 ~-24 ~-164 minecraft:calcite
-fill ~99 ~-22 ~-164 ~117 ~-1 ~-164 minecraft:calcite
+fill ~99 ~-36 ~-164 ~117 ~-1 ~-164 minecraft:calcite
 fill ~78 ~-36 ~-163 ~96 ~-27 ~-163 minecraft:deepslate
 fill ~117 ~-36 ~-163 ~117 ~-28 ~-163 minecraft:calcite
 fill ~117 ~-25 ~-163 ~117 ~-21 ~-163 minecraft:calcite
@@ -44,15 +43,12 @@ fill ~111 ~-26 ~-163 ~112 ~-26 ~-163 minecraft:smooth_basalt
 fill ~105 ~-26 ~-163 ~106 ~-26 ~-163 minecraft:smooth_basalt
 fill ~113 ~-26 ~-163 ~117 ~-26 ~-163 minecraft:calcite
 fill ~107 ~-26 ~-163 ~110 ~-26 ~-163 minecraft:calcite
-fill ~116 ~-23 ~-164 ~117 ~-23 ~-164 minecraft:calcite
-fill ~99 ~-23 ~-164 ~114 ~-23 ~-164 minecraft:calcite
-setblock ~115 ~-23 ~-164 minecraft:coal_ore
 fill ~116 ~-20 ~-163 ~117 ~-20 ~-163 minecraft:calcite
 setblock ~104 ~-20 ~-163 minecraft:stone
 setblock ~105 ~-20 ~-163 minecraft:calcite
-setblock ~109 ~-19 ~-163 minecraft:amethyst_cluster[facing=down,waterlogged=false]
 fill ~104 ~-19 ~-163 ~105 ~-19 ~-163 minecraft:stone
 fill ~106 ~-19 ~-163 ~107 ~-19 ~-163 minecraft:calcite
+setblock ~109 ~-19 ~-163 minecraft:amethyst_cluster[facing=down,waterlogged=false]
 fill ~116 ~-19 ~-163 ~116 ~-18 ~-163 minecraft:stone
 fill ~104 ~-18 ~-163 ~107 ~-18 ~-163 minecraft:stone
 fill ~114 ~-18 ~-163 ~115 ~-18 ~-163 minecraft:calcite

@@ -27,3 +27,5 @@ fill ~-1 ~2 ~79 ~0 ~2 ~79 minecraft:grass_block
 fill ~-2 ~2 ~80 ~0 ~2 ~80 minecraft:grass_block
 fill ~-2 ~2 ~81 ~-1 ~2 ~81 minecraft:grass_block
 setblock ~-2 ~2 ~82 minecraft:grass_block
+setblock ~-2 ~3 ~78 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~-2 ~3 ~79 minecraft:barrel[facing=up,open=false]

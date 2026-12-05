@@ -637,7 +637,9 @@ fill ~13 ~3 ~82 ~16 ~3 ~82 minecraft:end_stone
 setblock ~17 ~3 ~82 minecraft:end_stone_bricks
 fill ~21 ~3 ~82 ~23 ~3 ~82 minecraft:end_stone
 setblock ~26 ~3 ~82 minecraft:end_stone
+setblock ~11 ~3 ~82 minecraft:barrel[facing=up,open=false]
 fill ~28 ~3 ~82 ~37 ~3 ~82 minecraft:end_stone
+setblock ~10 ~3 ~82 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~27 ~3 ~82 minecraft:end_stone_bricks
 fill ~23 ~3 ~83 ~37 ~3 ~83 minecraft:end_stone
 fill ~14 ~3 ~83 ~21 ~3 ~83 minecraft:end_stone
@@ -677,11 +679,9 @@ setblock ~24 ~3 ~89 minecraft:end_stone_bricks
 fill ~19 ~3 ~89 ~19 ~3 ~90 minecraft:end_stone_bricks
 fill ~16 ~3 ~89 ~18 ~3 ~90 minecraft:end_stone
 setblock ~28 ~3 ~90 minecraft:end_stone_bricks
-setblock ~7 ~3 ~90 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~34 ~3 ~90 minecraft:end_stone_bricks
 fill ~29 ~3 ~90 ~33 ~3 ~90 minecraft:end_stone
 fill ~35 ~3 ~90 ~37 ~3 ~90 minecraft:end_stone
-setblock ~6 ~3 ~90 minecraft:barrel[facing=up,open=false]
+setblock ~34 ~3 ~90 minecraft:end_stone_bricks
 fill ~20 ~3 ~90 ~27 ~3 ~90 minecraft:end_stone
 fill ~17 ~3 ~91 ~37 ~3 ~91 minecraft:end_stone
 fill ~34 ~3 ~92 ~37 ~3 ~92 minecraft:end_stone
@@ -696,9 +696,9 @@ fill ~23 ~3 ~93 ~30 ~3 ~93 minecraft:end_stone
 setblock ~31 ~3 ~93 minecraft:end_stone_bricks
 fill ~18 ~3 ~93 ~21 ~3 ~93 minecraft:end_stone
 setblock ~22 ~3 ~93 minecraft:end_stone_bricks
+fill ~12 ~3 ~93 ~12 ~5 ~93 minecraft:amethyst_block
 fill ~32 ~3 ~93 ~35 ~3 ~93 minecraft:end_stone
 setblock ~36 ~3 ~93 minecraft:end_stone_bricks
-fill ~12 ~3 ~93 ~12 ~5 ~93 minecraft:amethyst_block
 fill ~25 ~3 ~94 ~28 ~3 ~94 minecraft:end_stone
 fill ~18 ~3 ~94 ~22 ~3 ~94 minecraft:end_stone
 fill ~23 ~3 ~94 ~24 ~3 ~94 minecraft:end_stone_bricks
@@ -749,7 +749,9 @@ setblock ~36 ~4 ~94 minecraft:obsidian
 setblock ~37 ~4 ~94 minecraft:end_stone_bricks
 fill ~36 ~4 ~95 ~37 ~4 ~95 minecraft:end_stone
 fill ~20 ~4 ~95 ~21 ~8 ~95 minecraft:obsidian
+setblock ~26 ~4 ~95 minecraft:barrel[facing=up,open=false]
 setblock ~37 ~4 ~96 minecraft:end_stone
+setblock ~26 ~4 ~96 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~36 ~5 ~78 ~36 ~6 ~78 minecraft:amethyst_block
 fill ~24 ~5 ~81 ~25 ~5 ~81 minecraft:end_stone_brick_slab
 setblock ~26 ~5 ~81 minecraft:end_stone_bricks

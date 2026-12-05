@@ -16,7 +16,7 @@ fill ~-122 ~-3 ~8 ~-122 ~1 ~8 minecraft:stone
 fill ~-122 ~-3 ~9 ~-120 ~-3 ~11 minecraft:stone
 fill ~-122 ~-3 ~12 ~-122 ~1 ~12 minecraft:andesite
 setblock ~-122 ~-3 ~13 minecraft:stone
-setblock ~-93 ~-3 ~29 minecraft:stone
+setblock ~-93 ~-3 ~29 minecraft:coal_ore
 fill ~-122 ~-2 ~3 ~-122 ~1 ~4 minecraft:stone
 fill ~-122 ~-2 ~5 ~-121 ~1 ~5 minecraft:stone
 fill ~-121 ~-2 ~6 ~-121 ~1 ~6 minecraft:stone
@@ -30,16 +30,17 @@ setblock ~-122 ~-2 ~14 minecraft:andesite
 setblock ~-96 ~-2 ~25 minecraft:stone
 setblock ~-98 ~-2 ~26 minecraft:stone
 fill ~-97 ~-2 ~26 ~-97 ~-2 ~27 minecraft:andesite
-fill ~-96 ~-2 ~27 ~-95 ~-2 ~27 minecraft:stone
+fill ~-96 ~-2 ~27 ~-95 ~-1 ~27 minecraft:stone
 fill ~-99 ~-2 ~27 ~-98 ~-2 ~27 minecraft:stone
-setblock ~-94 ~-2 ~28 minecraft:redstone_ore
 fill ~-99 ~-2 ~28 ~-95 ~-2 ~28 minecraft:stone
+setblock ~-94 ~-2 ~28 minecraft:coal_ore
 fill ~-93 ~-2 ~28 ~-93 ~-2 ~29 minecraft:stone
 fill ~-98 ~-2 ~29 ~-97 ~4 ~29 minecraft:andesite
-fill ~-96 ~-2 ~29 ~-95 ~4 ~29 minecraft:stone
-setblock ~-94 ~-2 ~29 minecraft:andesite
+fill ~-95 ~-2 ~29 ~-94 ~-2 ~29 minecraft:coal_ore
+setblock ~-96 ~-2 ~29 minecraft:stone
+fill ~-95 ~-2 ~30 ~-94 ~-2 ~30 minecraft:stone
 setblock ~-96 ~-2 ~30 minecraft:andesite
-fill ~-95 ~-2 ~30 ~-93 ~-2 ~30 minecraft:stone
+setblock ~-93 ~-2 ~30 minecraft:coal_ore
 setblock ~-97 ~-2 ~30 minecraft:stone
 setblock ~-94 ~-2 ~31 minecraft:stone
 fill ~-122 ~-1 ~14 ~-121 ~1 ~14 minecraft:andesite
@@ -51,12 +52,14 @@ fill ~-99 ~-1 ~25 ~-95 ~-1 ~25 minecraft:stone
 fill ~-97 ~-1 ~26 ~-96 ~4 ~26 minecraft:andesite
 fill ~-95 ~-1 ~26 ~-94 ~-1 ~26 minecraft:stone
 fill ~-100 ~-1 ~26 ~-98 ~-1 ~27 minecraft:stone
-fill ~-96 ~-1 ~27 ~-92 ~-1 ~27 minecraft:stone
-fill ~-97 ~-1 ~27 ~-97 ~4 ~27 minecraft:andesite
 setblock ~-102 ~-1 ~27 minecraft:stone
+setblock ~-94 ~-1 ~27 minecraft:coal_ore
+fill ~-97 ~-1 ~27 ~-97 ~4 ~27 minecraft:andesite
+fill ~-93 ~-1 ~27 ~-92 ~-1 ~27 minecraft:stone
 fill ~-101 ~-1 ~28 ~-95 ~4 ~28 minecraft:stone
 fill ~-93 ~-1 ~28 ~-91 ~-1 ~29 minecraft:stone
 fill ~-94 ~-1 ~28 ~-94 ~4 ~29 minecraft:andesite
+fill ~-96 ~-1 ~29 ~-95 ~4 ~29 minecraft:stone
 fill ~-100 ~-1 ~29 ~-99 ~-1 ~29 minecraft:stone
 fill ~-95 ~-1 ~30 ~-91 ~-1 ~30 minecraft:stone
 fill ~-99 ~-1 ~30 ~-97 ~-1 ~30 minecraft:stone
@@ -192,8 +195,8 @@ fill ~-104 ~5 ~32 ~-91 ~7 ~32 minecraft:dirt
 fill ~-102 ~5 ~33 ~-93 ~7 ~33 minecraft:dirt
 fill ~-100 ~5 ~34 ~-96 ~7 ~34 minecraft:dirt
 setblock ~-120 ~6 ~11 minecraft:deepslate_tiles
-setblock ~-117 ~6 ~12 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-118 ~6 ~12 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-117 ~6 ~12 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-117 ~6 ~13 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 fill ~-117 ~6 ~14 ~-114 ~6 ~15 minecraft:polished_deepslate
 fill ~-119 ~6 ~16 ~-118 ~6 ~16 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
@@ -202,20 +205,20 @@ fill ~-117 ~6 ~16 ~-111 ~6 ~17 minecraft:polished_deepslate
 fill ~-117 ~6 ~18 ~-112 ~6 ~18 minecraft:polished_deepslate
 fill ~-114 ~6 ~19 ~-112 ~6 ~20 minecraft:polished_deepslate
 setblock ~-120 ~7 ~11 minecraft:lantern[hanging=false]
-setblock ~-116 ~7 ~14 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-114 ~7 ~14 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-115 ~7 ~14 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-setblock ~-113 ~7 ~16 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~-116 ~7 ~14 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-112 ~7 ~16 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-111 ~7 ~16 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
+setblock ~-113 ~7 ~16 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-110 ~7 ~17 ~-109 ~7 ~17 minecraft:polished_deepslate
 setblock ~-111 ~7 ~17 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
-setblock ~-115 ~7 ~18 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
-fill ~-111 ~7 ~18 ~-108 ~7 ~18 minecraft:polished_deepslate
 setblock ~-117 ~7 ~18 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-111 ~7 ~18 ~-108 ~7 ~18 minecraft:polished_deepslate
 setblock ~-116 ~7 ~18 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
-fill ~-113 ~7 ~20 ~-112 ~7 ~20 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-115 ~7 ~18 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-114 ~7 ~20 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
+fill ~-113 ~7 ~20 ~-112 ~7 ~20 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-111 ~7 ~19 ~-106 ~7 ~21 minecraft:polished_deepslate
 fill ~-109 ~7 ~22 ~-107 ~7 ~22 minecraft:polished_deepslate
 fill ~-108 ~7 ~23 ~-107 ~7 ~23 minecraft:polished_deepslate
@@ -324,9 +327,9 @@ setblock ~-103 ~9 ~21 minecraft:deepslate_tile_wall[east=none,west=low,south=non
 setblock ~-105 ~9 ~21 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-104 ~9 ~21 minecraft:deepslate_tile_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-109 ~9 ~22 minecraft:lantern[hanging=false]
-setblock ~-100 ~9 ~23 minecraft:chest[facing=north,type=single,waterlogged=false]
 setblock ~-96 ~9 ~23 minecraft:poppy
-setblock ~-100 ~9 ~24 minecraft:barrel[facing=up,open=false]
+setblock ~-99 ~9 ~24 minecraft:barrel[facing=up,open=false]
+setblock ~-100 ~9 ~24 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~-105 ~9 ~25 minecraft:deepslate_tile_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-106 ~9 ~25 minecraft:deepslate_tile_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-97 ~9 ~26 ~-95 ~9 ~26 minecraft:stone_bricks
@@ -334,8 +337,8 @@ setblock ~-103 ~9 ~26 minecraft:deepslate_tiles
 setblock ~-96 ~9 ~30 minecraft:short_grass
 setblock ~-92 ~9 ~30 minecraft:polished_basalt
 setblock ~-96 ~9 ~31 minecraft:chest[facing=south,type=single,waterlogged=false]
-setblock ~-103 ~10 ~26 minecraft:lantern[hanging=false]
 fill ~-97 ~10 ~26 ~-95 ~10 ~26 minecraft:stone_brick_slab
+setblock ~-103 ~10 ~26 minecraft:lantern[hanging=false]
 setblock ~-92 ~10 ~30 minecraft:lantern[hanging=false]
 setblock ~-90 ~10 ~32 minecraft:lantern[hanging=false]
 setblock ~-89 ~10 ~33 minecraft:lantern[hanging=false]

@@ -312,16 +312,12 @@ setblock ~-139 ~2 ~-83 minecraft:end_stone_bricks
 fill ~-138 ~2 ~-83 ~-135 ~2 ~-83 minecraft:end_stone
 fill ~-156 ~2 ~-83 ~-154 ~2 ~-83 minecraft:end_stone
 fill ~-135 ~3 ~-122 ~-135 ~4 ~-121 minecraft:end_stone_bricks
-setblock ~-151 ~3 ~-121 minecraft:chest[facing=east,type=single,waterlogged=false]
-setblock ~-152 ~3 ~-121 minecraft:barrel[facing=up,open=false]
 fill ~-134 ~3 ~-120 ~-134 ~4 ~-119 minecraft:end_stone_bricks
 fill ~-133 ~3 ~-118 ~-133 ~4 ~-118 minecraft:end_stone_bricks
 fill ~-133 ~3 ~-117 ~-132 ~4 ~-117 minecraft:end_stone_bricks
 fill ~-132 ~3 ~-116 ~-131 ~4 ~-116 minecraft:end_stone_bricks
 fill ~-131 ~3 ~-115 ~-130 ~4 ~-115 minecraft:end_stone_bricks
-setblock ~-139 ~3 ~-115 minecraft:barrel[facing=up,open=false]
 fill ~-129 ~3 ~-114 ~-128 ~4 ~-114 minecraft:end_stone_bricks
-setblock ~-139 ~3 ~-114 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-156 ~3 ~-115 ~-156 ~3 ~-113 minecraft:end_stone_bricks
 fill ~-127 ~3 ~-113 ~-126 ~4 ~-113 minecraft:end_stone_bricks
 fill ~-144 ~3 ~-109 ~-144 ~4 ~-109 minecraft:obsidian
@@ -344,11 +340,6 @@ setblock ~-145 ~3 ~-101 minecraft:obsidian
 fill ~-142 ~3 ~-101 ~-141 ~3 ~-101 minecraft:end_stone_bricks
 setblock ~-143 ~3 ~-101 minecraft:end_stone
 fill ~-149 ~3 ~-101 ~-149 ~8 ~-100 minecraft:obsidian
-fill ~-124 ~3 ~-100 ~-124 ~5 ~-100 minecraft:warped_stem
-fill ~-124 ~7 ~-100 ~-124 ~9 ~-100 minecraft:warped_stem
-fill ~-124 ~11 ~-100 ~-124 ~13 ~-100 minecraft:warped_stem
-fill ~-124 ~15 ~-100 ~-124 ~17 ~-100 minecraft:warped_stem
-fill ~-124 ~19 ~-100 ~-124 ~21 ~-100 minecraft:warped_stem
 fill ~-132 ~3 ~-100 ~-132 ~5 ~-100 minecraft:warped_stem
 fill ~-132 ~7 ~-100 ~-132 ~9 ~-100 minecraft:warped_stem
 fill ~-132 ~11 ~-100 ~-132 ~13 ~-100 minecraft:warped_stem
@@ -362,12 +353,17 @@ fill ~-131 ~7 ~-100 ~-125 ~7 ~-100 minecraft:white_terracotta
 fill ~-131 ~11 ~-100 ~-125 ~11 ~-100 minecraft:white_terracotta
 fill ~-131 ~15 ~-100 ~-125 ~15 ~-100 minecraft:white_terracotta
 fill ~-131 ~19 ~-100 ~-125 ~19 ~-100 minecraft:white_terracotta
+fill ~-124 ~3 ~-100 ~-124 ~5 ~-100 minecraft:warped_stem
+fill ~-124 ~7 ~-100 ~-124 ~9 ~-100 minecraft:warped_stem
+fill ~-124 ~11 ~-100 ~-124 ~13 ~-100 minecraft:warped_stem
+fill ~-124 ~15 ~-100 ~-124 ~17 ~-100 minecraft:warped_stem
+fill ~-124 ~19 ~-100 ~-124 ~21 ~-100 minecraft:warped_stem
 setblock ~-144 ~3 ~-99 minecraft:end_stone_bricks
 setblock ~-142 ~3 ~-99 minecraft:end_stone_bricks
 setblock ~-145 ~3 ~-99 minecraft:end_stone
 setblock ~-141 ~3 ~-99 minecraft:obsidian
-setblock ~-129 ~3 ~-99 minecraft:enchanting_table
 setblock ~-128 ~3 ~-99 minecraft:lectern[facing=south]
+setblock ~-129 ~3 ~-99 minecraft:enchanting_table
 setblock ~-143 ~3 ~-99 minecraft:end_stone
 setblock ~-125 ~3 ~-98 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-125 ~11 ~-98 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
@@ -375,7 +371,6 @@ setblock ~-125 ~19 ~-98 minecraft:warped_stairs[facing=south,half=bottom,shape=s
 fill ~-143 ~3 ~-98 ~-142 ~3 ~-98 minecraft:end_stone_bricks
 fill ~-132 ~3 ~-99 ~-132 ~3 ~-97 minecraft:white_terracotta
 setblock ~-148 ~3 ~-97 minecraft:chorus_flower[age=5]
-setblock ~-132 ~3 ~-96 minecraft:warped_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~-125 ~3 ~-97 ~-125 ~3 ~-95 minecraft:warped_planks
 fill ~-125 ~11 ~-97 ~-125 ~11 ~-95 minecraft:warped_planks
 fill ~-125 ~19 ~-97 ~-125 ~19 ~-95 minecraft:warped_planks
@@ -385,50 +380,48 @@ fill ~-124 ~11 ~-99 ~-124 ~13 ~-93 minecraft:white_terracotta
 fill ~-124 ~15 ~-99 ~-124 ~17 ~-93 minecraft:white_terracotta
 fill ~-124 ~19 ~-99 ~-124 ~21 ~-93 minecraft:white_terracotta
 fill ~-132 ~3 ~-95 ~-132 ~3 ~-93 minecraft:white_terracotta
-setblock ~-129 ~3 ~-93 minecraft:brewing_stand
 fill ~-153 ~3 ~-93 ~-153 ~5 ~-93 minecraft:purpur_pillar
 fill ~-153 ~7 ~-93 ~-153 ~9 ~-93 minecraft:purpur_pillar
 fill ~-153 ~11 ~-93 ~-153 ~13 ~-93 minecraft:purpur_pillar
-fill ~-127 ~3 ~-93 ~-127 ~4 ~-93 minecraft:bookshelf
 fill ~-145 ~3 ~-93 ~-145 ~5 ~-93 minecraft:purpur_pillar
 fill ~-145 ~7 ~-93 ~-145 ~9 ~-93 minecraft:purpur_pillar
 fill ~-145 ~11 ~-93 ~-145 ~13 ~-93 minecraft:purpur_pillar
+fill ~-127 ~3 ~-93 ~-127 ~4 ~-93 minecraft:bookshelf
 fill ~-152 ~3 ~-93 ~-146 ~3 ~-93 minecraft:end_stone_bricks
 fill ~-152 ~7 ~-93 ~-146 ~7 ~-93 minecraft:end_stone_bricks
 fill ~-152 ~11 ~-93 ~-146 ~11 ~-93 minecraft:end_stone_bricks
-fill ~-124 ~3 ~-92 ~-124 ~5 ~-92 minecraft:warped_stem
-fill ~-124 ~7 ~-92 ~-124 ~9 ~-92 minecraft:warped_stem
-fill ~-124 ~11 ~-92 ~-124 ~13 ~-92 minecraft:warped_stem
-fill ~-124 ~15 ~-92 ~-124 ~17 ~-92 minecraft:warped_stem
-fill ~-124 ~19 ~-92 ~-124 ~21 ~-92 minecraft:warped_stem
-setblock ~-149 ~3 ~-92 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
-setblock ~-149 ~11 ~-92 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~-129 ~3 ~-93 minecraft:brewing_stand
 fill ~-132 ~3 ~-92 ~-132 ~5 ~-92 minecraft:warped_stem
 fill ~-132 ~7 ~-92 ~-132 ~9 ~-92 minecraft:warped_stem
 fill ~-132 ~11 ~-92 ~-132 ~13 ~-92 minecraft:warped_stem
 fill ~-132 ~15 ~-92 ~-132 ~17 ~-92 minecraft:warped_stem
 fill ~-132 ~19 ~-92 ~-132 ~21 ~-92 minecraft:warped_stem
+setblock ~-149 ~3 ~-92 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~-149 ~11 ~-92 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false]
 fill ~-131 ~3 ~-92 ~-125 ~3 ~-92 minecraft:white_terracotta
 fill ~-131 ~7 ~-92 ~-125 ~7 ~-92 minecraft:white_terracotta
 fill ~-131 ~11 ~-92 ~-125 ~11 ~-92 minecraft:white_terracotta
 fill ~-131 ~15 ~-92 ~-125 ~15 ~-92 minecraft:white_terracotta
 fill ~-131 ~19 ~-92 ~-125 ~19 ~-92 minecraft:white_terracotta
+fill ~-124 ~3 ~-92 ~-124 ~5 ~-92 minecraft:warped_stem
+fill ~-124 ~7 ~-92 ~-124 ~9 ~-92 minecraft:warped_stem
+fill ~-124 ~11 ~-92 ~-124 ~13 ~-92 minecraft:warped_stem
+fill ~-124 ~15 ~-92 ~-124 ~17 ~-92 minecraft:warped_stem
+fill ~-124 ~19 ~-92 ~-124 ~21 ~-92 minecraft:warped_stem
 setblock ~-146 ~3 ~-91 minecraft:end_stone_brick_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-146 ~11 ~-91 minecraft:end_stone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~-162 ~3 ~-89 ~-159 ~3 ~-89 minecraft:purpur_block
 fill ~-153 ~3 ~-92 ~-153 ~3 ~-88 minecraft:end_stone_bricks
 fill ~-146 ~3 ~-90 ~-146 ~3 ~-88 minecraft:smooth_quartz
 fill ~-146 ~11 ~-90 ~-146 ~11 ~-88 minecraft:smooth_quartz
-setblock ~-153 ~3 ~-87 minecraft:birch_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~-145 ~3 ~-92 ~-145 ~4 ~-85 minecraft:end_stone_bricks
 fill ~-150 ~3 ~-90 ~-148 ~3 ~-85 minecraft:purple_carpet
 fill ~-150 ~7 ~-90 ~-148 ~7 ~-85 minecraft:purple_carpet
 fill ~-150 ~11 ~-90 ~-148 ~11 ~-85 minecraft:purple_carpet
 setblock ~-152 ~3 ~-85 minecraft:lectern[facing=east]
-setblock ~-145 ~3 ~-84 minecraft:birch_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 fill ~-153 ~3 ~-86 ~-153 ~3 ~-83 minecraft:end_stone_bricks
-fill ~-147 ~3 ~-83 ~-147 ~4 ~-83 minecraft:bookshelf
 setblock ~-149 ~3 ~-83 minecraft:lectern[facing=north]
+fill ~-147 ~3 ~-83 ~-147 ~4 ~-83 minecraft:bookshelf
 setblock ~-151 ~3 ~-83 minecraft:barrel[facing=up]
 fill ~-145 ~3 ~-83 ~-145 ~4 ~-83 minecraft:end_stone_bricks
 fill ~-145 ~8 ~-83 ~-145 ~9 ~-83 minecraft:end_stone_bricks
@@ -476,15 +469,11 @@ setblock ~-125 ~4 ~-97 minecraft:warped_stairs[facing=south,half=bottom,shape=st
 setblock ~-125 ~12 ~-97 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-125 ~20 ~-97 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
 fill ~-132 ~4 ~-97 ~-132 ~5 ~-97 minecraft:white_terracotta
-setblock ~-132 ~4 ~-96 minecraft:warped_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~-125 ~4 ~-96 ~-125 ~4 ~-95 minecraft:warped_planks
 fill ~-125 ~12 ~-96 ~-125 ~12 ~-95 minecraft:warped_planks
 fill ~-125 ~20 ~-96 ~-125 ~20 ~-95 minecraft:warped_planks
 fill ~-132 ~4 ~-95 ~-132 ~5 ~-95 minecraft:white_terracotta
 fill ~-132 ~4 ~-94 ~-132 ~5 ~-94 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-fill ~-151 ~4 ~-93 ~-150 ~5 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-151 ~8 ~-93 ~-150 ~9 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~-151 ~12 ~-93 ~-150 ~13 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-149 ~4 ~-93 ~-146 ~5 ~-93 minecraft:end_stone_bricks
 fill ~-149 ~8 ~-93 ~-146 ~9 ~-93 minecraft:end_stone_bricks
 fill ~-149 ~12 ~-93 ~-146 ~13 ~-93 minecraft:end_stone_bricks
@@ -496,16 +485,16 @@ fill ~-132 ~20 ~-93 ~-132 ~21 ~-93 minecraft:white_terracotta
 fill ~-152 ~4 ~-93 ~-152 ~5 ~-93 minecraft:end_stone_bricks
 fill ~-152 ~8 ~-93 ~-152 ~9 ~-93 minecraft:end_stone_bricks
 fill ~-152 ~12 ~-93 ~-152 ~13 ~-93 minecraft:end_stone_bricks
-fill ~-128 ~4 ~-92 ~-125 ~5 ~-92 minecraft:white_terracotta
-fill ~-128 ~8 ~-92 ~-125 ~9 ~-92 minecraft:white_terracotta
-fill ~-128 ~12 ~-92 ~-125 ~13 ~-92 minecraft:white_terracotta
-fill ~-128 ~16 ~-92 ~-125 ~17 ~-92 minecraft:white_terracotta
-fill ~-128 ~20 ~-92 ~-125 ~21 ~-92 minecraft:white_terracotta
+fill ~-151 ~4 ~-93 ~-150 ~5 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-151 ~8 ~-93 ~-150 ~9 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~-151 ~12 ~-93 ~-150 ~13 ~-93 minecraft:purple_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-131 ~4 ~-92 ~-131 ~5 ~-92 minecraft:white_terracotta
 fill ~-131 ~8 ~-92 ~-131 ~9 ~-92 minecraft:white_terracotta
 fill ~-131 ~12 ~-92 ~-131 ~13 ~-92 minecraft:white_terracotta
 fill ~-131 ~16 ~-92 ~-131 ~17 ~-92 minecraft:white_terracotta
 fill ~-131 ~20 ~-92 ~-131 ~21 ~-92 minecraft:white_terracotta
+setblock ~-149 ~4 ~-92 minecraft:spruce_pressure_plate
+setblock ~-149 ~12 ~-92 minecraft:spruce_pressure_plate
 fill ~-153 ~4 ~-92 ~-153 ~5 ~-92 minecraft:end_stone_bricks
 fill ~-153 ~8 ~-92 ~-153 ~9 ~-92 minecraft:end_stone_bricks
 fill ~-153 ~12 ~-92 ~-153 ~13 ~-92 minecraft:end_stone_bricks
@@ -514,8 +503,11 @@ fill ~-130 ~8 ~-92 ~-129 ~9 ~-92 minecraft:cyan_stained_glass_pane[east=true,wes
 fill ~-130 ~12 ~-92 ~-129 ~13 ~-92 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-130 ~16 ~-92 ~-129 ~17 ~-92 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-130 ~20 ~-92 ~-129 ~21 ~-92 minecraft:cyan_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-149 ~4 ~-92 minecraft:spruce_pressure_plate
-setblock ~-149 ~12 ~-92 minecraft:spruce_pressure_plate
+fill ~-128 ~4 ~-92 ~-125 ~5 ~-92 minecraft:white_terracotta
+fill ~-128 ~8 ~-92 ~-125 ~9 ~-92 minecraft:white_terracotta
+fill ~-128 ~12 ~-92 ~-125 ~13 ~-92 minecraft:white_terracotta
+fill ~-128 ~16 ~-92 ~-125 ~17 ~-92 minecraft:white_terracotta
+fill ~-128 ~20 ~-92 ~-125 ~21 ~-92 minecraft:white_terracotta
 fill ~-153 ~4 ~-91 ~-153 ~5 ~-90 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-153 ~8 ~-91 ~-153 ~9 ~-90 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-153 ~12 ~-91 ~-153 ~13 ~-90 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
@@ -525,14 +517,12 @@ fill ~-162 ~4 ~-89 ~-159 ~4 ~-89 minecraft:purpur_slab
 fill ~-153 ~4 ~-89 ~-153 ~5 ~-88 minecraft:end_stone_bricks
 fill ~-146 ~4 ~-89 ~-146 ~4 ~-88 minecraft:smooth_quartz
 fill ~-146 ~12 ~-89 ~-146 ~12 ~-88 minecraft:smooth_quartz
-setblock ~-153 ~4 ~-87 minecraft:birch_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 fill ~-153 ~4 ~-86 ~-153 ~5 ~-86 minecraft:end_stone_bricks
 fill ~-153 ~8 ~-86 ~-153 ~9 ~-86 minecraft:end_stone_bricks
 fill ~-153 ~12 ~-86 ~-153 ~13 ~-86 minecraft:end_stone_bricks
 fill ~-153 ~4 ~-85 ~-153 ~5 ~-84 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-153 ~8 ~-85 ~-153 ~9 ~-84 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-153 ~12 ~-85 ~-153 ~13 ~-84 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-145 ~4 ~-84 minecraft:birch_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 fill ~-153 ~4 ~-83 ~-153 ~5 ~-83 minecraft:end_stone_bricks
 fill ~-153 ~8 ~-83 ~-153 ~9 ~-83 minecraft:end_stone_bricks
 fill ~-153 ~12 ~-83 ~-153 ~13 ~-83 minecraft:end_stone_bricks
@@ -595,16 +585,16 @@ fill ~-131 ~6 ~-98 ~-126 ~6 ~-95 minecraft:warped_planks
 fill ~-131 ~14 ~-98 ~-126 ~14 ~-95 minecraft:warped_planks
 setblock ~-125 ~6 ~-95 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-125 ~14 ~-95 minecraft:warped_stairs[facing=south,half=bottom,shape=straight]
-fill ~-132 ~6 ~-99 ~-132 ~6 ~-93 minecraft:cyan_terracotta
-fill ~-132 ~10 ~-99 ~-132 ~10 ~-93 minecraft:cyan_terracotta
-fill ~-132 ~14 ~-99 ~-132 ~14 ~-93 minecraft:cyan_terracotta
-fill ~-132 ~18 ~-99 ~-132 ~18 ~-93 minecraft:cyan_terracotta
-fill ~-132 ~23 ~-99 ~-132 ~23 ~-93 minecraft:cyan_terracotta
 fill ~-124 ~6 ~-99 ~-124 ~6 ~-93 minecraft:cyan_terracotta
 fill ~-124 ~10 ~-99 ~-124 ~10 ~-93 minecraft:cyan_terracotta
 fill ~-124 ~14 ~-99 ~-124 ~14 ~-93 minecraft:cyan_terracotta
 fill ~-124 ~18 ~-99 ~-124 ~18 ~-93 minecraft:cyan_terracotta
 fill ~-124 ~23 ~-99 ~-124 ~23 ~-93 minecraft:cyan_terracotta
+fill ~-132 ~6 ~-99 ~-132 ~6 ~-93 minecraft:cyan_terracotta
+fill ~-132 ~10 ~-99 ~-132 ~10 ~-93 minecraft:cyan_terracotta
+fill ~-132 ~14 ~-99 ~-132 ~14 ~-93 minecraft:cyan_terracotta
+fill ~-132 ~18 ~-99 ~-132 ~18 ~-93 minecraft:cyan_terracotta
+fill ~-132 ~23 ~-99 ~-132 ~23 ~-93 minecraft:cyan_terracotta
 fill ~-131 ~6 ~-94 ~-125 ~6 ~-93 minecraft:warped_planks
 fill ~-131 ~10 ~-94 ~-125 ~10 ~-93 minecraft:warped_planks
 fill ~-131 ~14 ~-94 ~-125 ~14 ~-93 minecraft:warped_planks
@@ -681,9 +671,9 @@ fill ~-132 ~12 ~-95 ~-132 ~13 ~-94 minecraft:cyan_stained_glass_pane[east=false,
 fill ~-132 ~16 ~-95 ~-132 ~17 ~-94 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-132 ~20 ~-95 ~-132 ~21 ~-94 minecraft:cyan_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-147 ~8 ~-91 ~-147 ~8 ~-90 minecraft:smooth_quartz
+setblock ~-147 ~8 ~-89 minecraft:end_stone_brick_stairs[facing=north,half=bottom,shape=straight]
 fill ~-153 ~8 ~-89 ~-153 ~9 ~-89 minecraft:end_stone_bricks
 fill ~-153 ~12 ~-89 ~-153 ~13 ~-89 minecraft:end_stone_bricks
-setblock ~-147 ~8 ~-89 minecraft:end_stone_brick_stairs[facing=north,half=bottom,shape=straight]
 fill ~-153 ~8 ~-88 ~-153 ~9 ~-87 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-153 ~12 ~-88 ~-153 ~13 ~-87 minecraft:purple_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-145 ~8 ~-92 ~-145 ~9 ~-86 minecraft:end_stone_bricks

@@ -19,7 +19,7 @@ setblock ~-135 ~-2 ~176 minecraft:andesite
 fill ~-137 ~-2 ~176 ~-137 ~4 ~176 minecraft:andesite
 fill ~-136 ~-2 ~176 ~-136 ~4 ~176 minecraft:stone
 fill ~-140 ~-2 ~177 ~-135 ~-2 ~177 minecraft:stone
-fill ~-135 ~-2 ~178 ~-134 ~-1 ~178 minecraft:stone
+fill ~-135 ~-2 ~178 ~-134 ~-2 ~178 minecraft:stone
 fill ~-140 ~-2 ~178 ~-139 ~-2 ~178 minecraft:stone
 setblock ~-142 ~-2 ~178 minecraft:stone
 fill ~-137 ~-2 ~179 ~-134 ~-2 ~179 minecraft:stone
@@ -45,7 +45,7 @@ fill ~-141 ~-1 ~175 ~-134 ~-1 ~175 minecraft:stone
 fill ~-135 ~-1 ~176 ~-134 ~4 ~176 minecraft:andesite
 fill ~-141 ~-1 ~176 ~-140 ~-1 ~176 minecraft:stone
 fill ~-141 ~-1 ~177 ~-133 ~-1 ~177 minecraft:stone
-setblock ~-133 ~-1 ~178 minecraft:redstone_ore
+fill ~-135 ~-1 ~178 ~-133 ~-1 ~178 minecraft:stone
 fill ~-142 ~-1 ~178 ~-139 ~4 ~179 minecraft:stone
 fill ~-132 ~-1 ~179 ~-132 ~4 ~179 minecraft:andesite
 fill ~-137 ~-1 ~179 ~-133 ~4 ~179 minecraft:stone
@@ -145,8 +145,8 @@ fill ~-140 ~2 ~185 ~-132 ~4 ~185 minecraft:stone
 setblock ~-130 ~4 ~158 minecraft:polished_basalt
 setblock ~-134 ~4 ~158 minecraft:polished_basalt
 fill ~-133 ~4 ~158 ~-131 ~4 ~158 minecraft:polished_blackstone_bricks
-fill ~-133 ~5 ~158 ~-131 ~5 ~158 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-134 ~5 ~158 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
+fill ~-133 ~5 ~158 ~-131 ~5 ~158 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~-134 ~5 ~159 ~-134 ~6 ~159 minecraft:polished_basalt
 fill ~-133 ~5 ~159 ~-131 ~5 ~159 minecraft:polished_blackstone_bricks
 fill ~-130 ~5 ~158 ~-130 ~5 ~160 minecraft:polished_basalt
@@ -173,8 +173,8 @@ fill ~-142 ~5 ~185 ~-132 ~7 ~185 minecraft:dirt
 fill ~-140 ~5 ~186 ~-135 ~7 ~186 minecraft:dirt
 setblock ~-130 ~6 ~158 minecraft:lantern[hanging=false]
 setblock ~-130 ~6 ~159 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
-setblock ~-135 ~6 ~160 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-130 ~6 ~160 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
+setblock ~-135 ~6 ~160 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-135 ~6 ~161 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-134 ~6 ~161 ~-132 ~6 ~161 minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight]
 fill ~-135 ~6 ~162 ~-135 ~7 ~162 minecraft:polished_basalt
@@ -198,8 +198,8 @@ fill ~-136 ~7 ~167 ~-133 ~7 ~167 minecraft:polished_blackstone_bricks
 setblock ~-137 ~7 ~167 minecraft:polished_basalt
 setblock ~-135 ~8 ~162 minecraft:lantern[hanging=false]
 setblock ~-132 ~8 ~164 minecraft:lantern[hanging=false]
-setblock ~-136 ~8 ~165 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-132 ~8 ~165 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
+setblock ~-136 ~8 ~165 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 setblock ~-132 ~8 ~166 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false]
 setblock ~-136 ~8 ~166 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
 setblock ~-132 ~8 ~167 minecraft:iron_bars[east=false,west=false,south=false,north=true,waterlogged=false]
@@ -235,9 +235,9 @@ fill ~-144 ~8 ~175 ~-143 ~8 ~175 minecraft:snow_block
 setblock ~-142 ~8 ~175 minecraft:packed_ice
 fill ~-144 ~8 ~176 ~-142 ~8 ~176 minecraft:snow_block
 fill ~-134 ~8 ~176 ~-130 ~8 ~176 minecraft:snow_block
+setblock ~-134 ~8 ~177 minecraft:cobblestone
 fill ~-131 ~8 ~177 ~-129 ~8 ~177 minecraft:packed_ice
 fill ~-145 ~8 ~177 ~-143 ~8 ~177 minecraft:snow_block
-setblock ~-134 ~8 ~177 minecraft:cobblestone
 setblock ~-142 ~8 ~177 minecraft:packed_ice
 fill ~-133 ~8 ~177 ~-132 ~8 ~177 minecraft:snow_block
 setblock ~-145 ~8 ~178 minecraft:snow_block
@@ -304,7 +304,6 @@ fill ~-141 ~9 ~174 ~-141 ~11 ~174 minecraft:polished_andesite
 fill ~-140 ~9 ~174 ~-136 ~9 ~174 minecraft:stone_bricks
 setblock ~-137 ~9 ~175 minecraft:smithing_table
 fill ~-135 ~9 ~175 ~-135 ~11 ~176 minecraft:stone_bricks
-setblock ~-135 ~9 ~177 minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~-136 ~9 ~179 minecraft:anvil[facing=west]
 fill ~-141 ~9 ~175 ~-141 ~9 ~180 minecraft:stone_bricks
 fill ~-135 ~9 ~178 ~-135 ~9 ~180 minecraft:stone_bricks
@@ -321,7 +320,6 @@ fill ~-140 ~10 ~174 ~-140 ~11 ~174 minecraft:stone_bricks
 fill ~-141 ~10 ~175 ~-141 ~11 ~175 minecraft:stone_bricks
 fill ~-141 ~10 ~176 ~-141 ~11 ~176 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-141 ~10 ~177 ~-141 ~11 ~177 minecraft:stone_bricks
-setblock ~-135 ~10 ~177 minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 fill ~-135 ~10 ~178 ~-135 ~11 ~178 minecraft:stone_bricks
 fill ~-141 ~10 ~178 ~-141 ~11 ~179 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-135 ~10 ~179 ~-135 ~11 ~179 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]

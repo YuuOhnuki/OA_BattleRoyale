@@ -17,12 +17,20 @@ fill ~129 ~4 ~-42 ~135 ~4 ~-42 minecraft:polished_blackstone
 fill ~132 ~4 ~-41 ~133 ~4 ~-41 minecraft:polished_blackstone
 fill ~118 ~4 ~-41 ~131 ~4 ~-41 minecraft:netherrack
 fill ~134 ~4 ~-41 ~157 ~4 ~-41 minecraft:netherrack
-fill ~118 ~4 ~-40 ~157 ~4 ~-29 minecraft:netherrack
+fill ~118 ~4 ~-40 ~157 ~4 ~-31 minecraft:netherrack
+setblock ~142 ~4 ~-30 minecraft:coal_ore
+fill ~143 ~4 ~-30 ~157 ~4 ~-30 minecraft:netherrack
+fill ~118 ~4 ~-30 ~141 ~4 ~-30 minecraft:netherrack
+fill ~145 ~4 ~-29 ~157 ~4 ~-29 minecraft:netherrack
+fill ~118 ~4 ~-29 ~139 ~4 ~-29 minecraft:netherrack
+fill ~140 ~4 ~-29 ~144 ~4 ~-29 minecraft:coal_ore
 fill ~150 ~4 ~-28 ~157 ~4 ~-18 minecraft:polished_deepslate
-fill ~118 ~4 ~-17 ~155 ~4 ~-17 minecraft:netherrack
-setblock ~156 ~4 ~-17 minecraft:blackstone
 setblock ~157 ~4 ~-17 minecraft:netherrack
-fill ~118 ~4 ~-16 ~157 ~4 ~-16 minecraft:netherrack
+fill ~149 ~4 ~-17 ~155 ~4 ~-17 minecraft:netherrack
+setblock ~156 ~4 ~-17 minecraft:blackstone
+fill ~147 ~4 ~-17 ~148 ~4 ~-16 minecraft:coal_ore
+fill ~118 ~4 ~-17 ~146 ~4 ~-16 minecraft:netherrack
+fill ~149 ~4 ~-16 ~157 ~4 ~-16 minecraft:netherrack
 fill ~118 ~4 ~-15 ~143 ~4 ~-15 minecraft:netherrack
 fill ~144 ~4 ~-15 ~157 ~4 ~-15 minecraft:polished_blackstone_bricks
 fill ~118 ~4 ~-14 ~131 ~4 ~-14 minecraft:netherrack
@@ -60,11 +68,16 @@ fill ~118 ~4 ~-8 ~132 ~4 ~-8 minecraft:polished_blackstone
 fill ~145 ~4 ~-8 ~157 ~4 ~-8 minecraft:netherrack
 fill ~133 ~4 ~-8 ~144 ~4 ~-8 minecraft:polished_blackstone_bricks
 fill ~122 ~4 ~-7 ~132 ~4 ~-7 minecraft:polished_blackstone_bricks
-fill ~133 ~4 ~-7 ~157 ~4 ~-7 minecraft:netherrack
+fill ~133 ~4 ~-7 ~137 ~4 ~-7 minecraft:netherrack
+fill ~140 ~4 ~-7 ~157 ~4 ~-7 minecraft:netherrack
+fill ~138 ~4 ~-7 ~139 ~4 ~-7 minecraft:coal_ore
 fill ~118 ~4 ~-7 ~121 ~4 ~-7 minecraft:polished_blackstone
-fill ~122 ~4 ~-6 ~157 ~4 ~-6 minecraft:netherrack
+fill ~122 ~4 ~-6 ~137 ~4 ~-6 minecraft:netherrack
 fill ~118 ~4 ~-6 ~121 ~4 ~-6 minecraft:polished_blackstone_bricks
-fill ~118 ~4 ~-5 ~157 ~4 ~-3 minecraft:netherrack
+fill ~138 ~4 ~-6 ~138 ~4 ~-5 minecraft:coal_ore
+fill ~139 ~4 ~-6 ~157 ~4 ~-5 minecraft:netherrack
+fill ~118 ~4 ~-5 ~137 ~4 ~-5 minecraft:netherrack
+fill ~118 ~4 ~-4 ~157 ~4 ~-3 minecraft:netherrack
 fill ~119 ~5 ~-37 ~120 ~5 ~-37 minecraft:netherrack
 setblock ~155 ~5 ~-37 minecraft:gilded_blackstone
 setblock ~121 ~5 ~-37 minecraft:basalt
@@ -116,23 +129,23 @@ fill ~150 ~13 ~-28 ~150 ~15 ~-28 minecraft:polished_blackstone_bricks
 fill ~143 ~5 ~-28 ~143 ~5 ~-27 minecraft:blackstone
 fill ~144 ~5 ~-28 ~144 ~5 ~-27 minecraft:netherrack
 fill ~130 ~5 ~-28 ~130 ~5 ~-27 minecraft:netherrack
-fill ~124 ~5 ~-27 ~124 ~6 ~-27 minecraft:iron_block
 fill ~145 ~5 ~-27 ~146 ~5 ~-27 minecraft:blackstone
-setblock ~152 ~5 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
-setblock ~152 ~13 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
+fill ~124 ~5 ~-27 ~124 ~6 ~-27 minecraft:iron_block
 fill ~153 ~5 ~-27 ~155 ~5 ~-27 minecraft:polished_deepslate
 fill ~153 ~13 ~-27 ~155 ~13 ~-27 minecraft:polished_deepslate
 setblock ~133 ~5 ~-27 minecraft:basalt
 fill ~131 ~5 ~-27 ~132 ~5 ~-27 minecraft:blackstone
+setblock ~152 ~5 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
+setblock ~152 ~13 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 setblock ~132 ~5 ~-26 minecraft:netherrack
 setblock ~143 ~5 ~-26 minecraft:netherrack
 fill ~144 ~5 ~-26 ~145 ~5 ~-26 minecraft:basalt
 fill ~124 ~5 ~-26 ~124 ~5 ~-25 minecraft:polished_blackstone_bricks
 fill ~138 ~5 ~-25 ~139 ~5 ~-25 minecraft:gilded_blackstone
 setblock ~137 ~5 ~-25 minecraft:blackstone
-fill ~124 ~5 ~-24 ~124 ~6 ~-24 minecraft:iron_block
 fill ~137 ~5 ~-24 ~138 ~5 ~-24 minecraft:netherrack
 setblock ~139 ~5 ~-24 minecraft:gilded_blackstone
+fill ~124 ~5 ~-24 ~124 ~6 ~-24 minecraft:iron_block
 setblock ~138 ~5 ~-23 minecraft:blackstone
 setblock ~127 ~5 ~-23 minecraft:gilded_blackstone
 setblock ~151 ~5 ~-23 minecraft:chiseled_bookshelf[facing=east]
@@ -141,8 +154,8 @@ setblock ~139 ~5 ~-23 minecraft:netherrack
 fill ~128 ~5 ~-23 ~128 ~5 ~-22 minecraft:basalt
 fill ~119 ~5 ~-23 ~120 ~6 ~-22 minecraft:basalt[axis=y]
 fill ~129 ~5 ~-23 ~129 ~5 ~-22 minecraft:gilded_blackstone
-setblock ~151 ~5 ~-22 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~132 ~5 ~-22 ~134 ~5 ~-22 minecraft:blackstone
+setblock ~151 ~5 ~-22 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~127 ~5 ~-22 minecraft:netherrack
 fill ~153 ~5 ~-25 ~157 ~5 ~-21 minecraft:red_carpet
 fill ~153 ~9 ~-25 ~157 ~9 ~-21 minecraft:red_carpet
@@ -152,17 +165,17 @@ fill ~128 ~5 ~-21 ~129 ~5 ~-21 minecraft:netherrack
 setblock ~133 ~5 ~-21 minecraft:magma_block
 setblock ~134 ~5 ~-21 minecraft:blackstone
 setblock ~127 ~5 ~-21 minecraft:basalt
-fill ~132 ~5 ~-20 ~134 ~5 ~-20 minecraft:blackstone
-setblock ~142 ~5 ~-20 minecraft:spruce_planks
-setblock ~140 ~5 ~-20 minecraft:spruce_planks
 setblock ~141 ~5 ~-20 minecraft:barrel[facing=up,open=false]
+fill ~132 ~5 ~-20 ~134 ~5 ~-20 minecraft:blackstone
+setblock ~140 ~5 ~-20 minecraft:spruce_planks
+setblock ~142 ~5 ~-20 minecraft:spruce_planks
 fill ~150 ~5 ~-27 ~150 ~5 ~-19 minecraft:waxed_cut_copper
 fill ~150 ~9 ~-27 ~150 ~9 ~-19 minecraft:waxed_cut_copper
 fill ~150 ~13 ~-27 ~150 ~13 ~-19 minecraft:waxed_cut_copper
-setblock ~151 ~5 ~-19 minecraft:chest[facing=north,type=single,waterlogged=false]
-setblock ~140 ~5 ~-19 minecraft:barrel[facing=up,open=false]
 setblock ~141 ~5 ~-19 minecraft:spruce_planks
 setblock ~153 ~5 ~-19 minecraft:lectern[facing=north]
+setblock ~151 ~5 ~-19 minecraft:chest[facing=north,type=single,waterlogged=false]
+setblock ~140 ~5 ~-19 minecraft:barrel[facing=up,open=false]
 fill ~151 ~5 ~-18 ~155 ~5 ~-18 minecraft:waxed_cut_copper
 fill ~150 ~5 ~-18 ~150 ~7 ~-18 minecraft:polished_blackstone_bricks
 fill ~150 ~9 ~-18 ~150 ~11 ~-18 minecraft:polished_blackstone_bricks
@@ -170,14 +183,13 @@ fill ~150 ~13 ~-18 ~150 ~15 ~-18 minecraft:polished_blackstone_bricks
 fill ~157 ~5 ~-18 ~157 ~7 ~-18 minecraft:waxed_cut_copper
 fill ~157 ~10 ~-18 ~157 ~11 ~-18 minecraft:waxed_cut_copper
 fill ~157 ~14 ~-18 ~157 ~15 ~-18 minecraft:waxed_cut_copper
-setblock ~156 ~5 ~-18 minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]
 fill ~118 ~5 ~-16 ~118 ~9 ~-15 minecraft:basalt[axis=y]
 fill ~141 ~5 ~-14 ~141 ~7 ~-14 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~156 ~5 ~-9 ~156 ~7 ~-9 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~126 ~5 ~-7 ~126 ~7 ~-7 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
-setblock ~144 ~5 ~-6 minecraft:barrel[facing=up,open=false]
 setblock ~145 ~5 ~-6 minecraft:spruce_planks
 setblock ~143 ~5 ~-6 minecraft:spruce_planks
+setblock ~144 ~5 ~-6 minecraft:barrel[facing=up,open=false]
 setblock ~144 ~5 ~-5 minecraft:spruce_planks
 setblock ~143 ~5 ~-5 minecraft:barrel[facing=up,open=false]
 fill ~118 ~5 ~-3 ~121 ~5 ~-3 minecraft:cracked_nether_bricks
@@ -202,11 +214,11 @@ fill ~131 ~6 ~-28 ~133 ~6 ~-28 minecraft:basalt
 fill ~144 ~6 ~-28 ~144 ~6 ~-27 minecraft:blackstone
 setblock ~153 ~6 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 setblock ~153 ~14 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
-fill ~154 ~6 ~-27 ~155 ~6 ~-27 minecraft:polished_deepslate
-fill ~154 ~14 ~-27 ~155 ~14 ~-27 minecraft:polished_deepslate
 fill ~131 ~6 ~-27 ~132 ~6 ~-27 minecraft:basalt
 setblock ~143 ~6 ~-27 minecraft:basalt
 setblock ~133 ~6 ~-27 minecraft:netherrack
+fill ~154 ~6 ~-27 ~155 ~6 ~-27 minecraft:polished_deepslate
+fill ~154 ~14 ~-27 ~155 ~14 ~-27 minecraft:polished_deepslate
 fill ~143 ~6 ~-26 ~144 ~6 ~-26 minecraft:netherrack
 fill ~124 ~6 ~-26 ~124 ~6 ~-25 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false]
 setblock ~138 ~6 ~-25 minecraft:gilded_blackstone
@@ -232,14 +244,13 @@ fill ~140 ~6 ~-20 ~141 ~6 ~-20 minecraft:barrel[facing=up,open=false]
 fill ~150 ~6 ~-19 ~150 ~7 ~-19 minecraft:waxed_cut_copper
 fill ~150 ~10 ~-19 ~150 ~11 ~-19 minecraft:waxed_cut_copper
 fill ~150 ~14 ~-19 ~150 ~15 ~-19 minecraft:waxed_cut_copper
-setblock ~156 ~6 ~-18 minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]
-fill ~152 ~6 ~-18 ~153 ~7 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~152 ~10 ~-18 ~153 ~11 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-fill ~152 ~14 ~-18 ~153 ~15 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~154 ~6 ~-18 ~155 ~7 ~-18 minecraft:waxed_cut_copper
 fill ~151 ~6 ~-18 ~151 ~7 ~-18 minecraft:waxed_cut_copper
 fill ~151 ~10 ~-18 ~151 ~11 ~-18 minecraft:waxed_cut_copper
 fill ~151 ~14 ~-18 ~151 ~15 ~-18 minecraft:waxed_cut_copper
+fill ~152 ~6 ~-18 ~153 ~7 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~152 ~10 ~-18 ~153 ~11 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+fill ~152 ~14 ~-18 ~153 ~15 ~-18 minecraft:gray_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~143 ~6 ~-6 ~144 ~6 ~-6 minecraft:barrel[facing=up,open=false]
 fill ~118 ~6 ~-3 ~121 ~6 ~-3 minecraft:nether_brick_slab
 setblock ~137 ~7 ~-36 minecraft:basalt[axis=y]
@@ -248,19 +259,19 @@ setblock ~154 ~15 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bott
 setblock ~155 ~7 ~-27 minecraft:polished_deepslate
 setblock ~155 ~15 ~-27 minecraft:polished_deepslate
 fill ~119 ~7 ~-23 ~119 ~8 ~-23 minecraft:basalt[axis=y]
-setblock ~156 ~7 ~-23 minecraft:shroomlight
-setblock ~156 ~11 ~-23 minecraft:shroomlight
-setblock ~156 ~15 ~-23 minecraft:shroomlight
 setblock ~152 ~7 ~-23 minecraft:shroomlight
 setblock ~152 ~11 ~-23 minecraft:shroomlight
 setblock ~152 ~15 ~-23 minecraft:shroomlight
+setblock ~156 ~7 ~-23 minecraft:shroomlight
+setblock ~156 ~11 ~-23 minecraft:shroomlight
+setblock ~156 ~15 ~-23 minecraft:shroomlight
 fill ~120 ~7 ~-22 ~120 ~8 ~-22 minecraft:basalt[axis=y]
 setblock ~156 ~7 ~-18 minecraft:polished_blackstone_bricks
 fill ~150 ~8 ~-28 ~157 ~8 ~-28 minecraft:polished_blackstone_bricks
 fill ~150 ~12 ~-28 ~157 ~12 ~-28 minecraft:polished_blackstone_bricks
 fill ~150 ~17 ~-28 ~157 ~17 ~-28 minecraft:polished_blackstone_bricks
-setblock ~155 ~8 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 fill ~156 ~8 ~-27 ~157 ~8 ~-27 minecraft:polished_deepslate
+setblock ~155 ~8 ~-27 minecraft:polished_deepslate_stairs[facing=east,half=bottom,shape=straight]
 setblock ~151 ~8 ~-27 minecraft:polished_deepslate
 fill ~150 ~8 ~-27 ~150 ~8 ~-19 minecraft:polished_blackstone_bricks
 fill ~150 ~12 ~-27 ~150 ~12 ~-19 minecraft:polished_blackstone_bricks
@@ -272,8 +283,8 @@ fill ~150 ~17 ~-18 ~157 ~17 ~-18 minecraft:polished_blackstone_bricks
 setblock ~141 ~8 ~-14 minecraft:lantern[hanging=false]
 setblock ~156 ~8 ~-9 minecraft:lantern[hanging=false]
 setblock ~126 ~8 ~-7 minecraft:lantern[hanging=false]
-setblock ~155 ~9 ~-26 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight]
 fill ~152 ~9 ~-26 ~154 ~9 ~-26 minecraft:polished_deepslate
+setblock ~155 ~9 ~-26 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight]
 setblock ~151 ~9 ~-23 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~151 ~9 ~-18 ~157 ~9 ~-18 minecraft:waxed_cut_copper
 fill ~151 ~13 ~-18 ~157 ~13 ~-18 minecraft:waxed_cut_copper
@@ -289,9 +300,9 @@ fill ~155 ~14 ~-18 ~156 ~15 ~-18 minecraft:gray_stained_glass_pane[east=true,wes
 setblock ~152 ~11 ~-26 minecraft:polished_deepslate
 setblock ~153 ~11 ~-26 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight]
 fill ~151 ~12 ~-27 ~157 ~12 ~-27 minecraft:polished_deepslate
-fill ~156 ~12 ~-26 ~157 ~12 ~-26 minecraft:polished_deepslate
-setblock ~151 ~12 ~-26 minecraft:polished_deepslate
 setblock ~152 ~12 ~-26 minecraft:polished_deepslate_stairs[facing=west,half=bottom,shape=straight]
+setblock ~151 ~12 ~-26 minecraft:polished_deepslate
+fill ~156 ~12 ~-26 ~157 ~12 ~-26 minecraft:polished_deepslate
 fill ~151 ~12 ~-25 ~157 ~12 ~-19 minecraft:polished_deepslate
 setblock ~157 ~13 ~-27 minecraft:lectern[facing=south]
 setblock ~151 ~13 ~-20 minecraft:lectern[facing=east]

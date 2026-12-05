@@ -116,9 +116,9 @@ fill ~-85 ~8 ~41 ~-83 ~8 ~41 minecraft:polished_blackstone_bricks
 fill ~-85 ~8 ~42 ~-83 ~8 ~42 minecraft:polished_basalt
 setblock ~-84 ~9 ~38 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-83 ~9 ~38 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-83 ~9 ~42 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-84 ~9 ~42 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-85 ~9 ~42 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~-83 ~9 ~42 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-89 ~10 ~38 minecraft:lantern[hanging=false]
 setblock ~-88 ~10 ~39 minecraft:lantern[hanging=false]
 setblock ~-87 ~10 ~40 minecraft:lantern[hanging=false]

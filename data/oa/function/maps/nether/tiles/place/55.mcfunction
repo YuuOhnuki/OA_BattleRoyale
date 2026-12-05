@@ -195,11 +195,9 @@ fill ~17 ~4 ~23 ~18 ~4 ~23 minecraft:gilded_blackstone
 fill ~19 ~4 ~23 ~22 ~4 ~23 minecraft:polished_blackstone_bricks
 fill ~-2 ~4 ~23 ~1 ~4 ~23 minecraft:blackstone
 fill ~6 ~4 ~23 ~7 ~4 ~23 minecraft:gilded_blackstone
-fill ~0 ~4 ~24 ~2 ~4 ~24 minecraft:blackstone
 fill ~17 ~4 ~24 ~21 ~4 ~24 minecraft:polished_blackstone_bricks
+fill ~-2 ~4 ~24 ~2 ~4 ~24 minecraft:blackstone
 fill ~8 ~4 ~24 ~16 ~4 ~24 minecraft:gilded_blackstone
-setblock ~-1 ~4 ~24 minecraft:redstone_ore
-setblock ~-2 ~4 ~24 minecraft:blackstone
 fill ~3 ~4 ~24 ~7 ~4 ~24 minecraft:polished_blackstone_bricks
 fill ~22 ~4 ~24 ~28 ~4 ~24 minecraft:blackstone
 fill ~30 ~4 ~23 ~34 ~4 ~25 minecraft:polished_blackstone
@@ -310,17 +308,18 @@ fill ~20 ~5 ~14 ~20 ~7 ~14 minecraft:polished_blackstone_bricks
 setblock ~6 ~5 ~14 minecraft:chest[facing=east,type=single,waterlogged=false]
 fill ~14 ~5 ~14 ~14 ~29 ~14 minecraft:orange_stained_glass
 fill ~4 ~5 ~14 ~4 ~7 ~14 minecraft:polished_blackstone_bricks
+setblock ~37 ~5 ~15 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~11 ~5 ~15 ~13 ~30 ~15 minecraft:orange_stained_glass
 fill ~4 ~5 ~15 ~5 ~8 ~15 minecraft:polished_blackstone_bricks
 fill ~4 ~12 ~15 ~5 ~12 ~15 minecraft:polished_blackstone_bricks
 fill ~4 ~20 ~15 ~5 ~20 ~15 minecraft:polished_blackstone_bricks
 fill ~18 ~5 ~15 ~20 ~8 ~15 minecraft:polished_blackstone_bricks
+fill ~29 ~5 ~16 ~29 ~7 ~16 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~5 ~5 ~16 ~5 ~9 ~16 minecraft:polished_blackstone_bricks
 fill ~5 ~11 ~16 ~5 ~15 ~16 minecraft:polished_blackstone_bricks
 fill ~5 ~17 ~16 ~5 ~21 ~16 minecraft:polished_blackstone_bricks
 fill ~5 ~23 ~16 ~5 ~27 ~16 minecraft:polished_blackstone_bricks
 setblock ~5 ~29 ~16 minecraft:polished_blackstone_bricks
-fill ~29 ~5 ~16 ~29 ~7 ~16 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~19 ~5 ~16 ~19 ~9 ~16 minecraft:polished_blackstone_bricks
 fill ~19 ~11 ~16 ~19 ~15 ~16 minecraft:polished_blackstone_bricks
 fill ~19 ~17 ~16 ~19 ~21 ~16 minecraft:polished_blackstone_bricks
@@ -362,9 +361,13 @@ setblock ~24 ~5 ~24 minecraft:waxed_copper_block
 setblock ~0 ~5 ~24 minecraft:waxed_copper_block
 setblock ~25 ~5 ~25 minecraft:waxed_copper_block
 setblock ~-1 ~5 ~25 minecraft:waxed_copper_block
+setblock ~37 ~5 ~26 minecraft:chest[facing=east,type=single,waterlogged=false]
+setblock ~36 ~5 ~26 minecraft:barrel[facing=up,open=false]
 fill ~16 ~5 ~29 ~16 ~7 ~29 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~0 ~5 ~35 ~0 ~7 ~35 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~32 ~5 ~35 ~32 ~7 ~35 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
+setblock ~26 ~5 ~36 minecraft:barrel[facing=up,open=false]
+setblock ~26 ~5 ~37 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~21 ~5 ~37 ~23 ~5 ~37 minecraft:warped_planks
 setblock ~-1 ~6 ~-1 minecraft:waxed_cut_copper
 setblock ~25 ~6 ~-1 minecraft:waxed_cut_copper
@@ -589,37 +592,37 @@ fill ~6 ~12 ~16 ~18 ~12 ~16 minecraft:polished_blackstone_brick_slab[type=top,wa
 fill ~7 ~12 ~17 ~17 ~12 ~17 minecraft:polished_blackstone_brick_slab[type=top,waterlogged=false]
 fill ~8 ~12 ~18 ~16 ~12 ~18 minecraft:polished_blackstone_brick_slab[type=top,waterlogged=false]
 fill ~10 ~12 ~19 ~14 ~12 ~19 minecraft:polished_blackstone_brick_slab[type=top,waterlogged=false]
+fill ~11 ~13 ~8 ~13 ~13 ~8 minecraft:iron_bars[east=true,west=true,south=true,north=false,waterlogged=false]
 setblock ~14 ~13 ~8 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false]
 setblock ~10 ~13 ~8 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false]
-fill ~11 ~13 ~8 ~13 ~13 ~8 minecraft:iron_bars[east=true,west=true,south=true,north=false,waterlogged=false]
+setblock ~10 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
 setblock ~9 ~13 ~9 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false]
 setblock ~14 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
 setblock ~15 ~13 ~9 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false]
-setblock ~10 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
+setblock ~9 ~13 ~10 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
 setblock ~15 ~13 ~10 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
 setblock ~8 ~13 ~10 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false]
 setblock ~16 ~13 ~10 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false]
-setblock ~9 ~13 ~10 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
-fill ~8 ~13 ~11 ~8 ~13 ~13 minecraft:iron_bars[east=true,west=false,south=true,north=true,waterlogged=false]
 fill ~16 ~13 ~11 ~16 ~13 ~13 minecraft:iron_bars[east=false,west=true,south=true,north=true,waterlogged=false]
-setblock ~15 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
-setblock ~16 ~13 ~14 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false]
+fill ~8 ~13 ~11 ~8 ~13 ~13 minecraft:iron_bars[east=true,west=false,south=true,north=true,waterlogged=false]
 setblock ~8 ~13 ~14 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false]
 setblock ~9 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
-setblock ~14 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
-setblock ~9 ~13 ~15 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false]
+setblock ~15 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
+setblock ~16 ~13 ~14 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false]
 setblock ~15 ~13 ~15 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false]
 setblock ~10 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
-setblock ~10 ~13 ~16 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false]
+setblock ~14 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false]
+setblock ~9 ~13 ~15 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false]
 fill ~11 ~13 ~16 ~13 ~13 ~16 minecraft:iron_bars[east=true,west=true,south=false,north=true,waterlogged=false]
 setblock ~14 ~13 ~16 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false]
+setblock ~10 ~13 ~16 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false]
 setblock ~37 ~13 ~37 minecraft:crimson_stairs[facing=south,half=bottom,shape=outer_left]
 setblock ~37 ~14 ~-2 minecraft:waxed_cut_copper_stairs[facing=south,half=bottom,shape=straight]
 fill ~29 ~14 ~12 ~32 ~14 ~12 minecraft:waxed_copper_block
 setblock ~33 ~14 ~12 minecraft:waxed_cut_copper
 setblock ~28 ~14 ~12 minecraft:waxed_cut_copper
-fill ~34 ~14 ~12 ~36 ~14 ~12 minecraft:waxed_copper_block
 setblock ~37 ~14 ~12 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight]
+fill ~34 ~14 ~12 ~36 ~14 ~12 minecraft:waxed_copper_block
 setblock ~37 ~15 ~-1 minecraft:waxed_cut_copper_stairs[facing=south,half=bottom,shape=straight]
 setblock ~37 ~15 ~11 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight]
 setblock ~37 ~16 ~0 minecraft:waxed_cut_copper_stairs[facing=south,half=bottom,shape=straight]

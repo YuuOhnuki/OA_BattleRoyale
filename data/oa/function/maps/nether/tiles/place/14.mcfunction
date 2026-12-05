@@ -76,16 +76,16 @@ fill ~-39 ~4 ~-160 ~-8 ~4 ~-159 minecraft:netherrack
 fill ~-7 ~4 ~-157 ~-7 ~6 ~-157 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-39 ~4 ~-158 ~-9 ~4 ~-156 minecraft:netherrack
 fill ~-38 ~4 ~-155 ~-9 ~4 ~-155 minecraft:netherrack
-fill ~-37 ~4 ~-154 ~-36 ~4 ~-154 minecraft:polished_blackstone_bricks
-fill ~-34 ~4 ~-154 ~-9 ~4 ~-154 minecraft:netherrack
-fill ~-35 ~4 ~-154 ~-35 ~5 ~-154 minecraft:iron_block
 fill ~-38 ~4 ~-154 ~-38 ~5 ~-154 minecraft:iron_block
+fill ~-34 ~4 ~-154 ~-9 ~4 ~-154 minecraft:netherrack
+fill ~-37 ~4 ~-154 ~-36 ~4 ~-154 minecraft:polished_blackstone_bricks
+fill ~-35 ~4 ~-154 ~-35 ~5 ~-154 minecraft:iron_block
 fill ~-32 ~4 ~-153 ~-10 ~4 ~-153 minecraft:netherrack
 fill ~-30 ~4 ~-152 ~-10 ~4 ~-152 minecraft:netherrack
 fill ~-29 ~4 ~-151 ~-11 ~4 ~-151 minecraft:netherrack
 fill ~-28 ~4 ~-150 ~-11 ~4 ~-149 minecraft:netherrack
-fill ~-42 ~4 ~-149 ~-39 ~4 ~-149 minecraft:blackstone
 fill ~-38 ~4 ~-149 ~-38 ~7 ~-149 minecraft:crimson_stem
+fill ~-42 ~4 ~-149 ~-39 ~4 ~-149 minecraft:blackstone
 setblock ~-41 ~4 ~-148 minecraft:barrel[facing=up]
 fill ~-27 ~4 ~-148 ~-11 ~4 ~-146 minecraft:netherrack
 setblock ~-39 ~4 ~-145 minecraft:anvil[facing=west]
@@ -93,19 +93,18 @@ fill ~-26 ~4 ~-145 ~-11 ~4 ~-144 minecraft:netherrack
 fill ~-6 ~4 ~-144 ~-6 ~6 ~-144 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-38 ~4 ~-148 ~-38 ~4 ~-143 minecraft:blackstone
 setblock ~-42 ~4 ~-143 minecraft:anvil[facing=north]
-fill ~-42 ~4 ~-142 ~-39 ~4 ~-142 minecraft:blackstone
 fill ~-38 ~4 ~-142 ~-38 ~7 ~-142 minecraft:crimson_stem
-fill ~-29 ~4 ~-140 ~-25 ~4 ~-140 minecraft:tuff_bricks
-fill ~-29 ~10 ~-140 ~-25 ~10 ~-140 minecraft:tuff_bricks
+fill ~-42 ~4 ~-142 ~-39 ~4 ~-142 minecraft:blackstone
 fill ~-24 ~4 ~-140 ~-24 ~7 ~-140 minecraft:polished_tuff
 fill ~-30 ~4 ~-140 ~-30 ~7 ~-140 minecraft:polished_tuff
+fill ~-29 ~4 ~-140 ~-25 ~4 ~-140 minecraft:tuff_bricks
+fill ~-29 ~10 ~-140 ~-25 ~10 ~-140 minecraft:tuff_bricks
 fill ~-20 ~4 ~-143 ~-11 ~4 ~-139 minecraft:netherrack
-setblock ~-28 ~4 ~-139 minecraft:lectern[facing=south]
 fill ~-30 ~4 ~-139 ~-30 ~5 ~-139 minecraft:tuff_bricks
+setblock ~-28 ~4 ~-139 minecraft:lectern[facing=south]
 fill ~-39 ~4 ~-138 ~-38 ~4 ~-138 minecraft:basalt
 fill ~-37 ~4 ~-138 ~-37 ~5 ~-138 minecraft:netherrack
 setblock ~-25 ~4 ~-138 minecraft:barrel[facing=up]
-setblock ~-30 ~4 ~-138 minecraft:dark_oak_door[facing=west,half=lower,hinge=left,open=false,powered=false]
 fill ~-36 ~4 ~-138 ~-36 ~4 ~-137 minecraft:basalt
 fill ~-20 ~4 ~-138 ~-12 ~4 ~-137 minecraft:netherrack
 setblock ~-37 ~4 ~-137 minecraft:gilded_blackstone
@@ -122,19 +121,18 @@ setblock ~-40 ~4 ~-135 minecraft:blackstone
 fill ~-37 ~4 ~-135 ~-36 ~4 ~-135 minecraft:basalt
 fill ~-39 ~4 ~-135 ~-38 ~4 ~-135 minecraft:netherrack
 setblock ~-29 ~4 ~-135 minecraft:lectern[facing=east]
-setblock ~-24 ~4 ~-135 minecraft:dark_oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~-39 ~4 ~-134 minecraft:netherrack
 fill ~-20 ~4 ~-134 ~-14 ~4 ~-134 minecraft:netherrack
 fill ~-38 ~4 ~-134 ~-37 ~4 ~-134 minecraft:gilded_blackstone
 fill ~-20 ~4 ~-133 ~-15 ~4 ~-133 minecraft:netherrack
-fill ~-20 ~4 ~-132 ~-16 ~4 ~-132 minecraft:netherrack
 setblock ~-25 ~4 ~-132 minecraft:barrel[facing=up]
+fill ~-20 ~4 ~-132 ~-16 ~4 ~-132 minecraft:netherrack
 fill ~-30 ~4 ~-137 ~-30 ~4 ~-131 minecraft:tuff_bricks
 fill ~-24 ~4 ~-134 ~-24 ~4 ~-131 minecraft:tuff_bricks
-fill ~-29 ~4 ~-130 ~-25 ~4 ~-130 minecraft:tuff_bricks
-fill ~-29 ~10 ~-130 ~-25 ~10 ~-130 minecraft:tuff_bricks
 fill ~-24 ~4 ~-130 ~-24 ~7 ~-130 minecraft:polished_tuff
 fill ~-30 ~4 ~-130 ~-30 ~7 ~-130 minecraft:polished_tuff
+fill ~-29 ~4 ~-130 ~-25 ~4 ~-130 minecraft:tuff_bricks
+fill ~-29 ~10 ~-130 ~-25 ~10 ~-130 minecraft:tuff_bricks
 fill ~-10 ~4 ~-128 ~-10 ~6 ~-128 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-3 ~4 ~-127 minecraft:basalt
 setblock ~-18 ~4 ~-127 minecraft:basalt[axis=y]
@@ -142,8 +140,6 @@ fill ~-18 ~4 ~-126 ~-17 ~5 ~-126 minecraft:basalt[axis=y]
 setblock ~-4 ~4 ~-126 minecraft:basalt
 setblock ~-3 ~4 ~-126 minecraft:blackstone
 setblock ~-3 ~4 ~-125 minecraft:gilded_blackstone
-setblock ~-21 ~4 ~-125 minecraft:barrel[facing=up,open=false]
-setblock ~-21 ~4 ~-124 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-32 ~4 ~-124 ~-30 ~4 ~-124 minecraft:gilded_blackstone
 fill ~-26 ~4 ~-125 ~-26 ~4 ~-123 minecraft:cracked_nether_bricks
 setblock ~-30 ~4 ~-123 minecraft:basalt
@@ -168,19 +164,17 @@ setblock ~-26 ~5 ~-154 minecraft:netherrack
 fill ~-24 ~5 ~-154 ~-23 ~5 ~-154 minecraft:blackstone
 setblock ~-25 ~5 ~-154 minecraft:basalt
 setblock ~-22 ~5 ~-154 minecraft:netherrack
-fill ~-37 ~5 ~-154 ~-36 ~5 ~-154 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 fill ~-34 ~5 ~-154 ~-33 ~5 ~-154 minecraft:polished_blackstone_bricks
+fill ~-37 ~5 ~-154 ~-36 ~5 ~-154 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
 setblock ~-22 ~5 ~-153 minecraft:basalt
 fill ~-25 ~5 ~-153 ~-24 ~5 ~-153 minecraft:basalt
 setblock ~-23 ~5 ~-153 minecraft:blackstone
-setblock ~-12 ~5 ~-152 minecraft:barrel[facing=up,open=false]
 setblock ~-25 ~5 ~-152 minecraft:basalt
-setblock ~-13 ~5 ~-152 minecraft:chest[facing=west,type=single,waterlogged=false]
 fill ~-24 ~5 ~-152 ~-23 ~5 ~-152 minecraft:netherrack
-setblock ~-25 ~5 ~-149 minecraft:netherrack
-setblock ~-21 ~5 ~-149 minecraft:barrel[facing=up,open=false]
-fill ~-42 ~5 ~-149 ~-42 ~7 ~-149 minecraft:blackstone
 fill ~-41 ~5 ~-149 ~-40 ~7 ~-149 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-25 ~5 ~-149 minecraft:netherrack
+fill ~-42 ~5 ~-149 ~-42 ~7 ~-149 minecraft:blackstone
+setblock ~-21 ~5 ~-149 minecraft:barrel[facing=up,open=false]
 setblock ~-27 ~5 ~-149 minecraft:netherrack
 fill ~-39 ~5 ~-149 ~-39 ~7 ~-149 minecraft:blackstone
 setblock ~-20 ~5 ~-149 minecraft:blackstone
@@ -198,30 +192,28 @@ fill ~-38 ~5 ~-143 ~-38 ~7 ~-143 minecraft:blackstone
 fill ~-39 ~5 ~-142 ~-39 ~7 ~-142 minecraft:blackstone
 fill ~-42 ~5 ~-142 ~-42 ~7 ~-142 minecraft:blackstone
 fill ~-41 ~5 ~-142 ~-40 ~7 ~-142 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-16 ~5 ~-141 minecraft:barrel[facing=up,open=false]
 setblock ~-15 ~5 ~-141 minecraft:blackstone
+setblock ~-16 ~5 ~-141 minecraft:barrel[facing=up,open=false]
+fill ~-26 ~5 ~-140 ~-25 ~7 ~-140 minecraft:tuff_bricks
 fill ~-28 ~5 ~-140 ~-27 ~7 ~-140 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-29 ~5 ~-140 ~-29 ~7 ~-140 minecraft:tuff_bricks
-fill ~-26 ~5 ~-140 ~-25 ~7 ~-140 minecraft:tuff_bricks
 fill ~-24 ~5 ~-139 ~-24 ~7 ~-139 minecraft:tuff_bricks
 fill ~-24 ~5 ~-138 ~-24 ~7 ~-138 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-30 ~5 ~-138 minecraft:dark_oak_door[facing=west,half=upper,hinge=left,open=false,powered=false]
 setblock ~-38 ~5 ~-138 minecraft:gilded_blackstone
 setblock ~-37 ~5 ~-137 minecraft:blackstone
-setblock ~-30 ~5 ~-137 minecraft:tuff_bricks
+fill ~-19 ~5 ~-137 ~-19 ~6 ~-137 minecraft:iron_block
 setblock ~-36 ~5 ~-137 minecraft:gilded_blackstone
+fill ~-16 ~5 ~-137 ~-16 ~6 ~-137 minecraft:iron_block
 fill ~-18 ~5 ~-137 ~-17 ~5 ~-137 minecraft:polished_blackstone_bricks
 setblock ~-39 ~5 ~-137 minecraft:gilded_blackstone
-fill ~-19 ~5 ~-137 ~-19 ~6 ~-137 minecraft:iron_block
 setblock ~-38 ~5 ~-137 minecraft:basalt
-fill ~-16 ~5 ~-137 ~-16 ~6 ~-137 minecraft:iron_block
+setblock ~-30 ~5 ~-137 minecraft:tuff_bricks
 fill ~-24 ~5 ~-137 ~-24 ~6 ~-136 minecraft:tuff_bricks
 setblock ~-37 ~5 ~-136 minecraft:gilded_blackstone
 setblock ~-36 ~5 ~-136 minecraft:redstone_ore
 setblock ~-38 ~5 ~-136 minecraft:redstone_ore
-fill ~-40 ~5 ~-136 ~-39 ~5 ~-135 minecraft:blackstone
 fill ~-30 ~5 ~-136 ~-30 ~7 ~-135 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
-setblock ~-24 ~5 ~-135 minecraft:dark_oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+fill ~-40 ~5 ~-136 ~-39 ~5 ~-135 minecraft:blackstone
 fill ~-38 ~5 ~-135 ~-37 ~5 ~-135 minecraft:basalt
 fill ~-24 ~5 ~-134 ~-24 ~6 ~-134 minecraft:tuff_bricks
 fill ~-39 ~5 ~-134 ~-38 ~5 ~-134 minecraft:basalt
@@ -230,9 +222,9 @@ fill ~-24 ~5 ~-133 ~-24 ~7 ~-132 minecraft:orange_stained_glass_pane[east=false,
 fill ~-30 ~5 ~-133 ~-30 ~7 ~-132 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false]
 fill ~-24 ~5 ~-131 ~-24 ~7 ~-131 minecraft:tuff_bricks
 fill ~-30 ~5 ~-131 ~-30 ~7 ~-131 minecraft:tuff_bricks
+fill ~-26 ~5 ~-130 ~-25 ~7 ~-130 minecraft:tuff_bricks
 fill ~-28 ~5 ~-130 ~-27 ~7 ~-130 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-29 ~5 ~-130 ~-29 ~7 ~-130 minecraft:tuff_bricks
-fill ~-26 ~5 ~-130 ~-25 ~7 ~-130 minecraft:tuff_bricks
 setblock ~-3 ~5 ~-126 minecraft:netherrack
 setblock ~-32 ~5 ~-124 minecraft:blackstone
 setblock ~-30 ~5 ~-124 minecraft:blackstone
@@ -271,50 +263,50 @@ fill ~-24 ~7 ~-137 ~-24 ~7 ~-134 minecraft:tuff_bricks
 setblock ~-27 ~7 ~-132 minecraft:lantern[hanging=true]
 setblock ~-10 ~7 ~-128 minecraft:lantern[hanging=false]
 fill ~-42 ~8 ~-149 ~-38 ~8 ~-149 minecraft:stripped_crimson_stem
+fill ~-38 ~8 ~-148 ~-38 ~8 ~-143 minecraft:stripped_crimson_stem
 fill ~-42 ~8 ~-148 ~-39 ~8 ~-143 minecraft:crimson_planks
 fill ~-42 ~10 ~-148 ~-39 ~10 ~-143 minecraft:crimson_planks
-fill ~-38 ~8 ~-148 ~-38 ~8 ~-143 minecraft:stripped_crimson_stem
 fill ~-42 ~8 ~-142 ~-38 ~8 ~-142 minecraft:stripped_crimson_stem
 fill ~-30 ~8 ~-140 ~-24 ~8 ~-140 minecraft:chiseled_tuff
-fill ~-30 ~8 ~-139 ~-30 ~8 ~-131 minecraft:chiseled_tuff
 fill ~-24 ~8 ~-139 ~-24 ~8 ~-131 minecraft:chiseled_tuff
 fill ~-29 ~8 ~-139 ~-25 ~8 ~-131 minecraft:dark_oak_planks
+fill ~-30 ~8 ~-139 ~-30 ~8 ~-131 minecraft:chiseled_tuff
 fill ~-30 ~8 ~-130 ~-24 ~8 ~-130 minecraft:chiseled_tuff
 setblock ~-37 ~9 ~-150 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~-42 ~9 ~-150 ~-38 ~9 ~-150 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 fill ~-37 ~9 ~-149 ~-37 ~9 ~-142 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-37 ~9 ~-141 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
 fill ~-42 ~9 ~-141 ~-38 ~9 ~-141 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-37 ~9 ~-141 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
 fill ~-30 ~9 ~-140 ~-24 ~9 ~-140 minecraft:tuff_bricks
 fill ~-30 ~9 ~-130 ~-24 ~9 ~-130 minecraft:tuff_bricks
 fill ~-23 ~9 ~-141 ~-23 ~9 ~-129 minecraft:tuff_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~-31 ~9 ~-141 ~-31 ~9 ~-129 minecraft:tuff_brick_stairs[facing=east,half=bottom,shape=straight]
-setblock ~-38 ~10 ~-149 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~-42 ~10 ~-149 ~-39 ~10 ~-149 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
+setblock ~-38 ~10 ~-149 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
 fill ~-38 ~10 ~-148 ~-38 ~10 ~-143 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
-fill ~-42 ~10 ~-142 ~-39 ~10 ~-142 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-38 ~10 ~-142 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
-fill ~-24 ~10 ~-141 ~-24 ~10 ~-129 minecraft:tuff_brick_stairs[facing=west,half=bottom,shape=straight]
+fill ~-42 ~10 ~-142 ~-39 ~10 ~-142 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 fill ~-30 ~10 ~-141 ~-30 ~10 ~-129 minecraft:tuff_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~-24 ~10 ~-141 ~-24 ~10 ~-129 minecraft:tuff_brick_stairs[facing=west,half=bottom,shape=straight]
 fill ~-42 ~11 ~-148 ~-40 ~11 ~-148 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-39 ~11 ~-148 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
-fill ~-42 ~11 ~-147 ~-40 ~11 ~-144 minecraft:crimson_planks
 fill ~-39 ~11 ~-147 ~-39 ~11 ~-144 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
-setblock ~-39 ~11 ~-143 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
+fill ~-42 ~11 ~-147 ~-40 ~11 ~-144 minecraft:crimson_planks
 fill ~-42 ~11 ~-143 ~-40 ~11 ~-143 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-39 ~11 ~-143 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
 fill ~-28 ~11 ~-140 ~-26 ~11 ~-140 minecraft:tuff_bricks
 fill ~-28 ~11 ~-130 ~-26 ~11 ~-130 minecraft:tuff_bricks
 fill ~-29 ~11 ~-141 ~-29 ~11 ~-129 minecraft:tuff_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~-25 ~11 ~-141 ~-25 ~11 ~-129 minecraft:tuff_brick_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-40 ~12 ~-147 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left]
-setblock ~-41 ~12 ~-147 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 setblock ~-42 ~12 ~-147 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right]
+setblock ~-41 ~12 ~-147 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight]
 fill ~-41 ~12 ~-146 ~-41 ~12 ~-145 minecraft:crimson_planks
-fill ~-40 ~12 ~-146 ~-40 ~12 ~-145 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
 fill ~-42 ~12 ~-146 ~-42 ~12 ~-145 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight]
+fill ~-40 ~12 ~-146 ~-40 ~12 ~-145 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-40 ~12 ~-144 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right]
-setblock ~-41 ~12 ~-144 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-42 ~12 ~-144 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left]
+setblock ~-41 ~12 ~-144 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight]
 setblock ~-27 ~12 ~-140 minecraft:tuff_bricks
 setblock ~-27 ~12 ~-130 minecraft:tuff_bricks
 fill ~-26 ~12 ~-141 ~-26 ~12 ~-129 minecraft:tuff_brick_stairs[facing=west,half=bottom,shape=straight]

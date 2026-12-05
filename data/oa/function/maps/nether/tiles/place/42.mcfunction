@@ -16,10 +16,7 @@ fill ~-87 ~4 ~-34 ~-86 ~4 ~-32 minecraft:polished_blackstone
 fill ~-88 ~4 ~-34 ~-88 ~4 ~-32 minecraft:gilded_blackstone
 fill ~-90 ~4 ~-34 ~-89 ~4 ~-32 minecraft:polished_blackstone
 fill ~-90 ~4 ~-31 ~-86 ~4 ~-29 minecraft:polished_blackstone
-fill ~-122 ~4 ~-42 ~-93 ~4 ~-28 minecraft:netherrack
-fill ~-110 ~4 ~-27 ~-93 ~4 ~-27 minecraft:netherrack
-fill ~-122 ~4 ~-27 ~-112 ~4 ~-27 minecraft:netherrack
-setblock ~-111 ~4 ~-27 minecraft:redstone_ore
+fill ~-122 ~4 ~-42 ~-93 ~4 ~-27 minecraft:netherrack
 fill ~-87 ~4 ~-28 ~-86 ~4 ~-26 minecraft:polished_blackstone
 fill ~-88 ~4 ~-28 ~-88 ~4 ~-26 minecraft:gilded_blackstone
 fill ~-90 ~4 ~-28 ~-89 ~4 ~-26 minecraft:polished_blackstone
@@ -68,10 +65,10 @@ fill ~-88 ~4 ~-4 ~-88 ~4 ~-3 minecraft:gilded_blackstone
 fill ~-90 ~4 ~-4 ~-89 ~4 ~-3 minecraft:polished_blackstone
 fill ~-84 ~4 ~-4 ~-83 ~4 ~-3 minecraft:blackstone
 fill ~-104 ~5 ~-42 ~-103 ~5 ~-42 minecraft:blackstone
-fill ~-98 ~5 ~-42 ~-98 ~6 ~-42 minecraft:iron_block
 fill ~-97 ~5 ~-42 ~-96 ~5 ~-42 minecraft:polished_blackstone_bricks
-setblock ~-102 ~5 ~-42 minecraft:basalt
 fill ~-95 ~5 ~-42 ~-95 ~6 ~-42 minecraft:iron_block
+setblock ~-102 ~5 ~-42 minecraft:basalt
+fill ~-98 ~5 ~-42 ~-98 ~6 ~-42 minecraft:iron_block
 setblock ~-94 ~5 ~-42 minecraft:polished_blackstone_bricks
 fill ~-122 ~5 ~-41 ~-122 ~5 ~-40 minecraft:stripped_crimson_stem[axis=x]
 setblock ~-113 ~5 ~-40 minecraft:netherrack
@@ -110,21 +107,21 @@ setblock ~-116 ~5 ~-17 minecraft:basalt
 fill ~-99 ~5 ~-16 ~-98 ~5 ~-16 minecraft:blackstone
 fill ~-111 ~5 ~-16 ~-110 ~5 ~-16 minecraft:blackstone
 setblock ~-118 ~5 ~-16 minecraft:netherrack
-fill ~-91 ~5 ~-16 ~-91 ~7 ~-16 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 setblock ~-101 ~5 ~-16 minecraft:blackstone
 fill ~-117 ~5 ~-16 ~-116 ~5 ~-16 minecraft:basalt
 setblock ~-100 ~5 ~-16 minecraft:gilded_blackstone
+fill ~-91 ~5 ~-16 ~-91 ~7 ~-16 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-113 ~5 ~-16 ~-112 ~5 ~-16 minecraft:netherrack
 setblock ~-109 ~5 ~-16 minecraft:netherrack
 setblock ~-99 ~5 ~-15 minecraft:netherrack
 setblock ~-118 ~5 ~-15 minecraft:blackstone
-setblock ~-100 ~5 ~-15 minecraft:basalt
 setblock ~-117 ~5 ~-15 minecraft:coal_ore
+setblock ~-100 ~5 ~-15 minecraft:basalt
 setblock ~-113 ~5 ~-15 minecraft:blackstone
 fill ~-110 ~5 ~-15 ~-109 ~5 ~-15 minecraft:blackstone
 fill ~-112 ~5 ~-15 ~-111 ~5 ~-15 minecraft:basalt
-fill ~-106 ~5 ~-15 ~-104 ~5 ~-14 minecraft:polished_basalt[axis=x]
 fill ~-98 ~5 ~-15 ~-98 ~5 ~-14 minecraft:blackstone
+fill ~-106 ~5 ~-15 ~-104 ~5 ~-14 minecraft:polished_basalt[axis=x]
 setblock ~-101 ~5 ~-14 minecraft:gilded_blackstone
 setblock ~-100 ~5 ~-14 minecraft:blackstone
 setblock ~-111 ~5 ~-14 minecraft:basalt
@@ -133,8 +130,8 @@ fill ~-96 ~5 ~-11 ~-96 ~7 ~-11 minecraft:polished_blackstone_wall[east=none,west
 fill ~-112 ~5 ~-5 ~-112 ~7 ~-5 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false]
 fill ~-112 ~5 ~-3 ~-110 ~5 ~-3 minecraft:blackstone
 setblock ~-103 ~6 ~-42 minecraft:basalt
-setblock ~-94 ~6 ~-42 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 fill ~-97 ~6 ~-42 ~-96 ~6 ~-42 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false]
+setblock ~-94 ~6 ~-42 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false]
 setblock ~-114 ~6 ~-39 minecraft:netherrack
 fill ~-105 ~6 ~-35 ~-104 ~6 ~-34 minecraft:stripped_crimson_stem[axis=x]
 setblock ~-118 ~6 ~-34 minecraft:netherrack

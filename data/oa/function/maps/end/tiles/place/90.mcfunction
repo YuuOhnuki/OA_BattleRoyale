@@ -274,13 +274,13 @@ setblock ~-164 ~-1 ~162 minecraft:end_stone_bricks
 fill ~-202 ~-1 ~162 ~-196 ~-1 ~162 minecraft:end_stone
 setblock ~-163 ~-1 ~162 minecraft:end_stone
 fill ~-168 ~-1 ~162 ~-165 ~-1 ~162 minecraft:end_stone
-setblock ~-187 ~-1 ~163 minecraft:spruce_planks
 setblock ~-169 ~-1 ~163 minecraft:end_stone_bricks
-setblock ~-188 ~-1 ~163 minecraft:barrel[facing=up,open=false]
-setblock ~-189 ~-1 ~163 minecraft:spruce_planks
 fill ~-168 ~-1 ~163 ~-167 ~-1 ~163 minecraft:end_stone
+setblock ~-187 ~-1 ~163 minecraft:spruce_planks
 fill ~-165 ~-1 ~163 ~-163 ~-1 ~163 minecraft:end_stone
 setblock ~-166 ~-1 ~163 minecraft:end_stone_bricks
+setblock ~-188 ~-1 ~163 minecraft:barrel[facing=up,open=false]
+setblock ~-189 ~-1 ~163 minecraft:spruce_planks
 fill ~-202 ~-1 ~163 ~-197 ~-1 ~164 minecraft:end_stone
 fill ~-182 ~-1 ~164 ~-179 ~-1 ~164 minecraft:end_stone_brick_slab
 fill ~-169 ~-1 ~164 ~-163 ~-1 ~166 minecraft:end_stone
@@ -334,25 +334,27 @@ setblock ~-166 ~-1 ~178 minecraft:end_stone_bricks
 fill ~-173 ~-1 ~179 ~-171 ~-1 ~179 minecraft:end_stone
 fill ~-168 ~-1 ~179 ~-163 ~-1 ~179 minecraft:end_stone
 fill ~-170 ~-1 ~179 ~-169 ~-1 ~179 minecraft:end_stone_bricks
+setblock ~-174 ~-1 ~179 minecraft:barrel[facing=up,open=false]
 setblock ~-172 ~-1 ~180 minecraft:end_stone_bricks
 setblock ~-173 ~-1 ~180 minecraft:end_stone
 fill ~-171 ~-1 ~180 ~-169 ~-1 ~180 minecraft:end_stone
+setblock ~-174 ~-1 ~180 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-167 ~-1 ~180 ~-163 ~-1 ~181 minecraft:end_stone
 fill ~-168 ~-1 ~180 ~-168 ~-1 ~181 minecraft:end_stone_bricks
 fill ~-170 ~-1 ~181 ~-169 ~-1 ~181 minecraft:end_stone
 fill ~-171 ~-1 ~181 ~-171 ~-1 ~182 minecraft:end_stone_bricks
 fill ~-173 ~-1 ~181 ~-172 ~-1 ~182 minecraft:end_stone
-setblock ~-187 ~-1 ~182 minecraft:spruce_planks
-setblock ~-186 ~-1 ~182 minecraft:barrel[facing=up,open=false]
 setblock ~-185 ~-1 ~182 minecraft:spruce_planks
+setblock ~-186 ~-1 ~182 minecraft:barrel[facing=up,open=false]
+setblock ~-187 ~-1 ~182 minecraft:spruce_planks
 fill ~-170 ~-1 ~182 ~-163 ~-1 ~182 minecraft:end_stone
 setblock ~-172 ~-1 ~183 minecraft:end_stone_bricks
 fill ~-166 ~-1 ~183 ~-163 ~-1 ~183 minecraft:end_stone
-setblock ~-186 ~-1 ~183 minecraft:spruce_planks
+setblock ~-187 ~-1 ~183 minecraft:barrel[facing=up,open=false]
 fill ~-171 ~-1 ~183 ~-168 ~-1 ~183 minecraft:end_stone
 setblock ~-167 ~-1 ~183 minecraft:end_stone_bricks
 fill ~-174 ~-1 ~183 ~-173 ~-1 ~183 minecraft:end_stone
-setblock ~-187 ~-1 ~183 minecraft:barrel[facing=up,open=false]
+setblock ~-186 ~-1 ~183 minecraft:spruce_planks
 setblock ~-168 ~-1 ~184 minecraft:end_stone_bricks
 fill ~-174 ~-1 ~184 ~-169 ~-1 ~184 minecraft:end_stone
 fill ~-167 ~-1 ~184 ~-163 ~-1 ~184 minecraft:end_stone
@@ -445,15 +447,15 @@ setblock ~-165 ~0 ~176 minecraft:end_stone_bricks
 fill ~-165 ~0 ~177 ~-163 ~0 ~180 minecraft:end_stone
 fill ~-187 ~0 ~182 ~-186 ~0 ~182 minecraft:barrel[facing=up,open=false]
 fill ~-166 ~0 ~181 ~-163 ~0 ~185 minecraft:end_stone
-setblock ~-175 ~0 ~185 minecraft:end_stone
 setblock ~-176 ~0 ~185 minecraft:coal_ore
+setblock ~-175 ~0 ~185 minecraft:end_stone
 fill ~-176 ~0 ~186 ~-175 ~0 ~186 minecraft:end_stone
 fill ~-167 ~0 ~186 ~-163 ~0 ~186 minecraft:end_stone
 setblock ~-177 ~0 ~186 minecraft:obsidian
-setblock ~-175 ~0 ~187 minecraft:coal_ore
 setblock ~-176 ~0 ~187 minecraft:obsidian
 fill ~-167 ~0 ~187 ~-166 ~0 ~187 minecraft:end_stone_bricks
 fill ~-165 ~0 ~187 ~-163 ~0 ~187 minecraft:end_stone
+setblock ~-175 ~0 ~187 minecraft:coal_ore
 fill ~-169 ~0 ~187 ~-168 ~1 ~187 minecraft:obsidian
 fill ~-168 ~0 ~188 ~-163 ~0 ~188 minecraft:end_stone
 setblock ~-164 ~0 ~189 minecraft:end_stone_bricks
@@ -499,8 +501,6 @@ setblock ~-163 ~1 ~165 minecraft:purpur_block
 setblock ~-168 ~1 ~173 minecraft:end_stone_bricks
 setblock ~-169 ~1 ~173 minecraft:end_stone
 fill ~-168 ~1 ~174 ~-168 ~1 ~175 minecraft:end_stone
-setblock ~-164 ~1 ~182 minecraft:barrel[facing=up,open=false]
-setblock ~-164 ~1 ~183 minecraft:chest[facing=south,type=single,waterlogged=false]
 setblock ~-176 ~1 ~186 minecraft:end_stone
 setblock ~-168 ~1 ~188 minecraft:obsidian
 setblock ~-163 ~2 ~165 minecraft:purpur_slab

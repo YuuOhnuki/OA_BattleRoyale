@@ -144,9 +144,9 @@ fill ~-82 ~6 ~-164 ~-81 ~6 ~-163 minecraft:waxed_cut_copper
 fill ~-49 ~7 ~-176 ~-43 ~7 ~-176 minecraft:stripped_spruce_log
 fill ~-58 ~7 ~-175 ~-50 ~7 ~-175 minecraft:stripped_spruce_log
 fill ~-49 ~7 ~-175 ~-43 ~7 ~-175 minecraft:spruce_planks
-fill ~-65 ~7 ~-174 ~-60 ~7 ~-174 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-66 ~7 ~-174 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~-58 ~7 ~-174 ~-43 ~7 ~-174 minecraft:spruce_planks
+fill ~-65 ~7 ~-174 ~-60 ~7 ~-174 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 fill ~-59 ~7 ~-174 ~-59 ~8 ~-174 minecraft:stripped_spruce_log
 setblock ~-67 ~7 ~-173 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-70 ~7 ~-173 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
@@ -155,35 +155,35 @@ fill ~-59 ~7 ~-173 ~-43 ~7 ~-173 minecraft:spruce_planks
 fill ~-48 ~7 ~-172 ~-43 ~7 ~-172 minecraft:stripped_spruce_log
 fill ~-59 ~7 ~-172 ~-49 ~7 ~-172 minecraft:spruce_planks
 fill ~-60 ~7 ~-173 ~-60 ~7 ~-171 minecraft:spruce_stairs[facing=east,half=bottom,shape=straight]
-setblock ~-79 ~7 ~-171 minecraft:cobblestone
 fill ~-57 ~7 ~-171 ~-49 ~7 ~-171 minecraft:stripped_spruce_log
 setblock ~-80 ~7 ~-171 minecraft:stone
+setblock ~-79 ~7 ~-171 minecraft:cobblestone
+setblock ~-74 ~7 ~-171 minecraft:barrel[facing=up,open=false]
 fill ~-59 ~7 ~-171 ~-58 ~7 ~-171 minecraft:spruce_planks
+fill ~-80 ~7 ~-170 ~-79 ~7 ~-170 minecraft:cobblestone
+setblock ~-74 ~7 ~-170 minecraft:chest[facing=south,type=single,waterlogged=false]
 fill ~-64 ~7 ~-170 ~-60 ~7 ~-170 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-81 ~7 ~-170 minecraft:stone
 fill ~-59 ~7 ~-170 ~-58 ~7 ~-170 minecraft:stripped_spruce_log
 setblock ~-65 ~7 ~-170 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-fill ~-80 ~7 ~-170 ~-79 ~7 ~-170 minecraft:cobblestone
 fill ~-81 ~7 ~-169 ~-80 ~7 ~-169 minecraft:andesite
-setblock ~-79 ~7 ~-169 minecraft:cobblestone
-fill ~-70 ~7 ~-169 ~-67 ~7 ~-169 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-71 ~7 ~-169 minecraft:stripped_spruce_log
+fill ~-70 ~7 ~-169 ~-67 ~7 ~-169 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
+setblock ~-79 ~7 ~-169 minecraft:cobblestone
 setblock ~-66 ~7 ~-169 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-79 ~7 ~-167 minecraft:cornflower
-setblock ~-78 ~7 ~-166 minecraft:barrel[facing=up,open=false]
-setblock ~-79 ~7 ~-166 minecraft:chest[facing=west,type=single,waterlogged=false]
 setblock ~-80 ~7 ~-164 minecraft:waxed_copper_block
 setblock ~-81 ~7 ~-163 minecraft:iron_bars[east=false,west=false,south=true,north=false,waterlogged=false]
 fill ~-48 ~8 ~-176 ~-43 ~8 ~-176 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-49 ~8 ~-176 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~-50 ~8 ~-175 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-57 ~8 ~-175 ~-51 ~8 ~-175 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-58 ~8 ~-175 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
-setblock ~-48 ~8 ~-172 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~-50 ~8 ~-175 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 fill ~-47 ~8 ~-172 ~-43 ~8 ~-172 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
-setblock ~-49 ~8 ~-171 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
+setblock ~-48 ~8 ~-172 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 fill ~-56 ~8 ~-171 ~-50 ~8 ~-171 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false]
 setblock ~-57 ~8 ~-171 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
+setblock ~-49 ~8 ~-171 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-59 ~8 ~-170 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false]
 setblock ~-58 ~8 ~-170 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false]
 setblock ~-71 ~8 ~-169 minecraft:lantern[hanging=false]
