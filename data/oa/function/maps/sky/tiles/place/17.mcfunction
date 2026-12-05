@@ -296,12 +296,10 @@ fill ~95 ~-4 ~-130 ~95 ~7 ~-130 minecraft:andesite strict
 fill ~81 ~-4 ~-129 ~81 ~6 ~-129 minecraft:stone strict
 fill ~82 ~-4 ~-129 ~82 ~6 ~-129 minecraft:andesite strict
 fill ~80 ~-4 ~-129 ~80 ~6 ~-129 minecraft:andesite strict
-setblock ~80 ~11 ~-129 minecraft:andesite strict
 fill ~92 ~-4 ~-129 ~105 ~6 ~-129 minecraft:stone strict
 fill ~83 ~-4 ~-129 ~84 ~6 ~-129 minecraft:stone strict
 fill ~78 ~-4 ~-129 ~78 ~6 ~-129 minecraft:andesite strict
 fill ~79 ~-4 ~-129 ~79 ~6 ~-129 minecraft:stone strict
-setblock ~79 ~11 ~-129 minecraft:stone strict
 setblock ~115 ~-3 ~-146 minecraft:andesite strict
 fill ~115 ~-3 ~-144 ~117 ~-3 ~-144 minecraft:stone strict
 fill ~113 ~-3 ~-143 ~114 ~6 ~-143 minecraft:andesite strict
@@ -309,6 +307,7 @@ fill ~115 ~-3 ~-143 ~115 ~6 ~-142 minecraft:stone strict
 fill ~116 ~-3 ~-143 ~116 ~6 ~-142 minecraft:andesite strict
 fill ~117 ~-3 ~-143 ~117 ~6 ~-142 minecraft:stone strict
 fill ~108 ~-3 ~-142 ~108 ~-2 ~-142 minecraft:stone strict
+setblock ~108 ~11 ~-142 minecraft:stone strict
 fill ~112 ~-3 ~-142 ~113 ~-3 ~-142 minecraft:stone strict
 fill ~111 ~-3 ~-141 ~117 ~6 ~-141 minecraft:stone strict
 fill ~103 ~-3 ~-140 ~103 ~-2 ~-140 minecraft:stone strict
@@ -425,7 +424,6 @@ setblock ~111 ~0 ~-149 minecraft:stone strict
 fill ~111 ~0 ~-148 ~111 ~6 ~-148 minecraft:andesite strict
 fill ~112 ~0 ~-148 ~117 ~6 ~-148 minecraft:stone strict
 fill ~112 ~0 ~-147 ~112 ~6 ~-147 minecraft:andesite strict
-setblock ~112 ~12 ~-147 minecraft:andesite strict
 setblock ~106 ~0 ~-147 minecraft:dripstone_block strict
 setblock ~111 ~0 ~-147 minecraft:stone strict
 fill ~113 ~0 ~-147 ~117 ~6 ~-147 minecraft:stone strict
@@ -500,7 +498,7 @@ fill ~94 ~1 ~-137 ~98 ~1 ~-137 minecraft:stone strict
 fill ~92 ~1 ~-136 ~99 ~6 ~-136 minecraft:stone strict
 fill ~107 ~2 ~-153 ~108 ~6 ~-153 minecraft:stone strict
 fill ~108 ~2 ~-152 ~111 ~6 ~-152 minecraft:stone strict
-fill ~105 ~2 ~-152 ~106 ~2 ~-152 minecraft:stone strict
+fill ~105 ~2 ~-152 ~106 ~5 ~-152 minecraft:stone strict
 fill ~106 ~2 ~-151 ~113 ~2 ~-151 minecraft:stone strict
 fill ~108 ~2 ~-150 ~108 ~7 ~-150 minecraft:andesite strict
 fill ~117 ~2 ~-150 ~117 ~6 ~-150 minecraft:stone strict
@@ -530,8 +528,8 @@ fill ~110 ~3 ~-153 ~110 ~6 ~-153 minecraft:stone strict
 fill ~109 ~3 ~-153 ~109 ~6 ~-153 minecraft:andesite strict
 fill ~113 ~3 ~-152 ~114 ~3 ~-152 minecraft:stone strict
 fill ~112 ~3 ~-152 ~112 ~6 ~-152 minecraft:andesite strict
-fill ~104 ~3 ~-152 ~106 ~7 ~-152 minecraft:stone strict
-fill ~104 ~3 ~-151 ~117 ~3 ~-151 minecraft:stone strict
+fill ~104 ~3 ~-152 ~104 ~3 ~-151 minecraft:redstone_ore strict
+fill ~105 ~3 ~-151 ~117 ~3 ~-151 minecraft:stone strict
 fill ~103 ~3 ~-150 ~107 ~8 ~-150 minecraft:stone strict
 fill ~106 ~3 ~-149 ~109 ~7 ~-149 minecraft:stone strict
 fill ~103 ~3 ~-149 ~104 ~3 ~-148 minecraft:stone strict
@@ -557,6 +555,7 @@ fill ~94 ~3 ~-140 ~97 ~3 ~-140 minecraft:stone strict
 setblock ~91 ~3 ~-140 minecraft:stone strict
 fill ~87 ~3 ~-139 ~100 ~6 ~-139 minecraft:stone strict
 fill ~117 ~4 ~-155 ~117 ~8 ~-155 minecraft:iron_chain[axis=y] strict
+fill ~104 ~4 ~-152 ~104 ~5 ~-152 minecraft:redstone_ore strict
 fill ~117 ~4 ~-152 ~117 ~6 ~-152 minecraft:andesite strict
 fill ~113 ~4 ~-152 ~116 ~6 ~-152 minecraft:stone strict
 fill ~103 ~4 ~-151 ~117 ~6 ~-151 minecraft:stone strict
@@ -586,6 +585,7 @@ fill ~95 ~5 ~-143 ~95 ~8 ~-143 minecraft:andesite strict
 fill ~96 ~5 ~-143 ~98 ~7 ~-143 minecraft:stone strict
 fill ~91 ~5 ~-142 ~97 ~7 ~-142 minecraft:stone strict
 fill ~90 ~5 ~-141 ~94 ~7 ~-141 minecraft:stone strict
+fill ~104 ~6 ~-152 ~106 ~7 ~-152 minecraft:stone strict
 fill ~99 ~6 ~-147 ~99 ~8 ~-147 minecraft:stone strict
 fill ~98 ~6 ~-146 ~101 ~8 ~-146 minecraft:stone strict
 fill ~99 ~6 ~-145 ~101 ~8 ~-145 minecraft:stone strict
@@ -644,9 +644,7 @@ fill ~78 ~7 ~-128 ~93 ~7 ~-128 minecraft:calcite strict
 fill ~101 ~7 ~-127 ~117 ~7 ~-127 minecraft:calcite strict
 fill ~98 ~7 ~-127 ~100 ~7 ~-127 minecraft:stone strict
 fill ~78 ~7 ~-127 ~97 ~7 ~-127 minecraft:calcite strict
-fill ~78 ~7 ~-126 ~95 ~9 ~-123 minecraft:calcite strict
-fill ~96 ~7 ~-126 ~104 ~9 ~-123 minecraft:quartz_bricks strict
-fill ~105 ~7 ~-126 ~117 ~9 ~-123 minecraft:calcite strict
+fill ~78 ~7 ~-126 ~117 ~7 ~-123 minecraft:calcite strict
 fill ~104 ~8 ~-152 ~117 ~9 ~-152 minecraft:calcite strict
 fill ~103 ~8 ~-151 ~105 ~8 ~-151 minecraft:stone strict
 fill ~106 ~8 ~-151 ~117 ~8 ~-151 minecraft:calcite strict
@@ -675,7 +673,7 @@ fill ~78 ~8 ~-133 ~97 ~8 ~-133 minecraft:calcite strict
 fill ~98 ~8 ~-132 ~117 ~8 ~-132 minecraft:calcite strict
 fill ~78 ~8 ~-132 ~96 ~8 ~-132 minecraft:calcite strict
 setblock ~97 ~8 ~-132 minecraft:stone strict
-fill ~78 ~8 ~-131 ~117 ~8 ~-127 minecraft:calcite strict
+fill ~78 ~8 ~-131 ~117 ~8 ~-123 minecraft:calcite strict
 fill ~117 ~9 ~-158 ~117 ~9 ~-155 minecraft:polished_deepslate strict
 fill ~103 ~9 ~-151 ~117 ~9 ~-151 minecraft:calcite strict
 fill ~102 ~9 ~-150 ~117 ~9 ~-150 minecraft:calcite strict
@@ -687,7 +685,7 @@ fill ~97 ~9 ~-145 ~117 ~9 ~-145 minecraft:calcite strict
 fill ~96 ~9 ~-144 ~117 ~9 ~-144 minecraft:calcite strict
 fill ~94 ~9 ~-143 ~117 ~9 ~-143 minecraft:calcite strict
 fill ~91 ~9 ~-142 ~117 ~9 ~-142 minecraft:calcite strict
-fill ~78 ~9 ~-141 ~117 ~9 ~-127 minecraft:calcite strict
+fill ~78 ~9 ~-141 ~117 ~9 ~-123 minecraft:calcite strict
 setblock ~117 ~10 ~-158 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false] strict
 fill ~117 ~10 ~-157 ~117 ~10 ~-155 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
 fill ~116 ~10 ~-154 ~117 ~10 ~-153 minecraft:polished_deepslate strict
@@ -841,10 +839,10 @@ fill ~78 ~10 ~-138 ~79 ~10 ~-137 minecraft:grass_block strict
 setblock ~84 ~10 ~-137 minecraft:smooth_quartz strict
 fill ~105 ~10 ~-137 ~107 ~10 ~-137 minecraft:grass_block strict
 fill ~87 ~10 ~-137 ~88 ~10 ~-137 minecraft:calcite strict
+setblock ~110 ~10 ~-137 minecraft:redstone_ore strict
 fill ~85 ~10 ~-137 ~86 ~10 ~-137 minecraft:grass_block strict
 setblock ~82 ~10 ~-137 minecraft:calcite strict
 fill ~99 ~10 ~-137 ~100 ~10 ~-137 minecraft:smooth_quartz strict
-setblock ~110 ~10 ~-137 minecraft:calcite strict
 setblock ~115 ~10 ~-137 minecraft:smooth_quartz strict
 setblock ~101 ~10 ~-137 minecraft:grass_block strict
 fill ~116 ~10 ~-137 ~117 ~10 ~-137 minecraft:grass_block strict
@@ -864,8 +862,9 @@ setblock ~79 ~10 ~-136 minecraft:smooth_quartz strict
 fill ~84 ~10 ~-136 ~86 ~10 ~-136 minecraft:smooth_quartz strict
 fill ~102 ~10 ~-136 ~103 ~10 ~-136 minecraft:smooth_quartz strict
 fill ~115 ~10 ~-136 ~116 ~10 ~-136 minecraft:smooth_quartz strict
+fill ~80 ~10 ~-136 ~82 ~10 ~-136 minecraft:calcite strict
 setblock ~99 ~10 ~-136 minecraft:grass_block strict
-fill ~110 ~10 ~-136 ~112 ~10 ~-136 minecraft:calcite strict
+fill ~110 ~10 ~-136 ~112 ~10 ~-136 minecraft:redstone_ore strict
 setblock ~78 ~10 ~-136 minecraft:grass_block strict
 fill ~100 ~10 ~-136 ~101 ~10 ~-136 minecraft:calcite strict
 fill ~88 ~10 ~-136 ~89 ~10 ~-136 minecraft:smooth_quartz strict
@@ -874,30 +873,29 @@ setblock ~106 ~10 ~-136 minecraft:calcite strict
 setblock ~117 ~10 ~-136 minecraft:grass_block strict
 setblock ~105 ~10 ~-136 minecraft:smooth_quartz strict
 setblock ~107 ~10 ~-136 minecraft:grass_block strict
-fill ~80 ~10 ~-136 ~82 ~10 ~-136 minecraft:calcite strict
 fill ~113 ~10 ~-137 ~114 ~10 ~-135 minecraft:quartz_bricks strict
 fill ~109 ~10 ~-135 ~110 ~10 ~-135 minecraft:grass_block strict
 setblock ~79 ~10 ~-135 minecraft:grass_block strict
 fill ~107 ~10 ~-135 ~108 ~10 ~-135 minecraft:calcite strict
 setblock ~112 ~10 ~-135 minecraft:grass_block strict
 setblock ~106 ~10 ~-135 minecraft:smooth_quartz strict
-fill ~115 ~10 ~-135 ~117 ~10 ~-135 minecraft:smooth_quartz strict
+setblock ~111 ~10 ~-135 minecraft:redstone_ore strict
 fill ~82 ~10 ~-135 ~83 ~10 ~-135 minecraft:calcite strict
+setblock ~78 ~10 ~-135 minecraft:quartz_bricks strict
 setblock ~105 ~10 ~-135 minecraft:grass_block strict
 fill ~86 ~10 ~-135 ~101 ~10 ~-135 minecraft:calcite strict
 fill ~84 ~10 ~-135 ~85 ~10 ~-135 minecraft:smooth_quartz strict
-setblock ~78 ~10 ~-135 minecraft:quartz_bricks strict
-setblock ~111 ~10 ~-135 minecraft:calcite strict
+fill ~115 ~10 ~-135 ~117 ~10 ~-135 minecraft:smooth_quartz strict
 fill ~102 ~10 ~-135 ~104 ~10 ~-135 minecraft:smooth_quartz strict
 fill ~80 ~10 ~-135 ~80 ~10 ~-134 minecraft:calcite strict
 fill ~81 ~10 ~-135 ~81 ~10 ~-134 minecraft:grass_block strict
 fill ~88 ~10 ~-134 ~91 ~10 ~-134 minecraft:grass_block strict
 fill ~86 ~10 ~-134 ~87 ~10 ~-134 minecraft:calcite strict
+setblock ~83 ~10 ~-134 minecraft:grass_block strict
 setblock ~85 ~10 ~-134 minecraft:smooth_quartz strict
 fill ~92 ~10 ~-134 ~113 ~10 ~-134 minecraft:calcite strict
 setblock ~114 ~10 ~-134 minecraft:grass_block strict
 setblock ~82 ~10 ~-134 minecraft:smooth_quartz strict
-setblock ~83 ~10 ~-134 minecraft:grass_block strict
 setblock ~84 ~10 ~-134 minecraft:calcite strict
 fill ~115 ~10 ~-134 ~115 ~10 ~-133 minecraft:smooth_quartz strict
 fill ~116 ~10 ~-134 ~116 ~10 ~-133 minecraft:grass_block strict
@@ -908,11 +906,10 @@ fill ~85 ~10 ~-133 ~87 ~10 ~-133 minecraft:smooth_quartz strict
 setblock ~90 ~10 ~-133 minecraft:grass_block strict
 setblock ~91 ~10 ~-133 minecraft:smooth_quartz strict
 setblock ~88 ~10 ~-133 minecraft:calcite strict
-setblock ~89 ~10 ~-133 minecraft:smooth_quartz strict
 setblock ~80 ~10 ~-133 minecraft:smooth_quartz strict
+setblock ~89 ~10 ~-133 minecraft:smooth_quartz strict
 fill ~117 ~10 ~-134 ~117 ~10 ~-132 minecraft:calcite strict
 setblock ~83 ~10 ~-132 minecraft:calcite strict
-fill ~78 ~10 ~-132 ~80 ~10 ~-132 minecraft:quartz_bricks strict
 fill ~115 ~10 ~-132 ~116 ~10 ~-132 minecraft:grass_block strict
 fill ~88 ~10 ~-132 ~89 ~10 ~-132 minecraft:calcite strict
 fill ~90 ~10 ~-132 ~91 ~10 ~-132 minecraft:grass_block strict
@@ -920,11 +917,12 @@ setblock ~81 ~10 ~-132 minecraft:calcite strict
 setblock ~85 ~10 ~-132 minecraft:calcite strict
 fill ~86 ~10 ~-132 ~87 ~10 ~-132 minecraft:smooth_quartz strict
 setblock ~82 ~10 ~-132 minecraft:smooth_quartz strict
+fill ~78 ~10 ~-132 ~80 ~10 ~-132 minecraft:quartz_bricks strict
 fill ~92 ~10 ~-133 ~114 ~10 ~-131 minecraft:calcite strict
 fill ~84 ~10 ~-132 ~84 ~10 ~-131 minecraft:grass_block strict
 setblock ~78 ~10 ~-131 minecraft:smooth_quartz strict
-setblock ~117 ~10 ~-131 minecraft:smooth_quartz strict
 fill ~79 ~10 ~-131 ~81 ~10 ~-131 minecraft:quartz_bricks strict
+setblock ~117 ~10 ~-131 minecraft:smooth_quartz strict
 setblock ~88 ~10 ~-131 minecraft:grass_block strict
 setblock ~85 ~10 ~-131 minecraft:smooth_quartz strict
 fill ~82 ~10 ~-131 ~83 ~10 ~-131 minecraft:calcite strict
@@ -938,24 +936,24 @@ fill ~84 ~10 ~-130 ~85 ~10 ~-130 minecraft:calcite strict
 fill ~87 ~10 ~-130 ~88 ~10 ~-130 minecraft:smooth_quartz strict
 setblock ~89 ~10 ~-130 minecraft:grass_block strict
 fill ~78 ~10 ~-130 ~79 ~10 ~-130 minecraft:grass_block strict
+fill ~80 ~10 ~-130 ~81 ~10 ~-130 minecraft:quartz_bricks strict
 fill ~82 ~10 ~-130 ~83 ~10 ~-130 minecraft:smooth_quartz strict
 fill ~113 ~10 ~-130 ~114 ~10 ~-130 minecraft:calcite strict
 fill ~92 ~10 ~-130 ~108 ~10 ~-130 minecraft:calcite strict
 setblock ~110 ~10 ~-130 minecraft:smooth_quartz strict
-fill ~80 ~10 ~-130 ~81 ~10 ~-130 minecraft:quartz_bricks strict
 fill ~116 ~10 ~-131 ~116 ~10 ~-129 minecraft:calcite strict
 fill ~117 ~10 ~-130 ~117 ~10 ~-129 minecraft:grass_block strict
 setblock ~83 ~10 ~-129 minecraft:calcite strict
 fill ~86 ~10 ~-129 ~88 ~10 ~-129 minecraft:calcite strict
 setblock ~113 ~10 ~-129 minecraft:smooth_quartz strict
 setblock ~90 ~10 ~-129 minecraft:grass_block strict
-fill ~80 ~10 ~-129 ~82 ~10 ~-129 minecraft:quartz_bricks strict
 fill ~91 ~10 ~-129 ~106 ~10 ~-129 minecraft:calcite strict
 setblock ~85 ~10 ~-129 minecraft:smooth_quartz strict
 fill ~78 ~10 ~-129 ~79 ~10 ~-129 minecraft:calcite strict
 setblock ~107 ~10 ~-129 minecraft:grass_block strict
 fill ~114 ~10 ~-129 ~115 ~10 ~-129 minecraft:grass_block strict
 setblock ~84 ~10 ~-129 minecraft:grass_block strict
+fill ~80 ~10 ~-129 ~82 ~10 ~-129 minecraft:quartz_bricks strict
 setblock ~89 ~10 ~-129 minecraft:smooth_quartz strict
 fill ~109 ~10 ~-130 ~109 ~10 ~-128 minecraft:grass_block strict
 fill ~111 ~10 ~-130 ~112 ~10 ~-128 minecraft:quartz_bricks strict
@@ -964,57 +962,61 @@ fill ~110 ~10 ~-129 ~110 ~10 ~-128 minecraft:calcite strict
 fill ~84 ~10 ~-128 ~85 ~10 ~-128 minecraft:calcite strict
 setblock ~86 ~10 ~-128 minecraft:grass_block strict
 fill ~88 ~10 ~-128 ~89 ~10 ~-128 minecraft:grass_block strict
+setblock ~103 ~10 ~-128 minecraft:grass_block strict
 fill ~113 ~10 ~-128 ~117 ~10 ~-128 minecraft:calcite strict
 setblock ~105 ~10 ~-128 minecraft:calcite strict
 fill ~106 ~10 ~-128 ~107 ~10 ~-128 minecraft:grass_block strict
 setblock ~79 ~10 ~-128 minecraft:grass_block strict
 setblock ~91 ~10 ~-128 minecraft:grass_block strict
+fill ~81 ~10 ~-128 ~83 ~10 ~-128 minecraft:quartz_bricks strict
 setblock ~104 ~10 ~-128 minecraft:smooth_quartz strict
 setblock ~78 ~10 ~-128 minecraft:calcite strict
-fill ~81 ~10 ~-128 ~83 ~10 ~-128 minecraft:quartz_bricks strict
 setblock ~80 ~10 ~-128 minecraft:calcite strict
+fill ~92 ~10 ~-128 ~102 ~10 ~-128 minecraft:calcite strict
 setblock ~87 ~10 ~-128 minecraft:calcite strict
-fill ~94 ~10 ~-128 ~103 ~10 ~-128 minecraft:grass_block strict
-fill ~92 ~10 ~-128 ~93 ~10 ~-128 minecraft:calcite strict
-fill ~82 ~10 ~-127 ~84 ~10 ~-127 minecraft:quartz_bricks strict
-fill ~78 ~10 ~-127 ~79 ~10 ~-127 minecraft:calcite strict
+fill ~78 ~10 ~-127 ~79 ~10 ~-127 minecraft:redstone_ore strict
 fill ~85 ~10 ~-127 ~86 ~10 ~-127 minecraft:smooth_quartz strict
+fill ~97 ~10 ~-127 ~100 ~10 ~-127 minecraft:calcite strict
 setblock ~116 ~10 ~-127 minecraft:calcite strict
 setblock ~105 ~10 ~-127 minecraft:grass_block strict
 fill ~87 ~10 ~-127 ~88 ~10 ~-127 minecraft:calcite strict
 fill ~91 ~10 ~-127 ~93 ~10 ~-127 minecraft:grass_block strict
-fill ~94 ~10 ~-127 ~95 ~10 ~-127 minecraft:smooth_quartz strict
-fill ~98 ~10 ~-127 ~101 ~10 ~-127 minecraft:grass_block strict
 setblock ~96 ~10 ~-127 minecraft:grass_block strict
 setblock ~106 ~10 ~-127 minecraft:smooth_quartz strict
 fill ~108 ~10 ~-127 ~109 ~10 ~-127 minecraft:calcite strict
 fill ~103 ~10 ~-127 ~104 ~10 ~-127 minecraft:smooth_quartz strict
 setblock ~117 ~10 ~-127 minecraft:smooth_quartz strict
 setblock ~81 ~10 ~-127 minecraft:smooth_quartz strict
-setblock ~97 ~10 ~-127 minecraft:calcite strict
+setblock ~101 ~10 ~-127 minecraft:grass_block strict
 fill ~113 ~10 ~-127 ~114 ~10 ~-127 minecraft:calcite strict
 setblock ~80 ~10 ~-127 minecraft:grass_block strict
 setblock ~102 ~10 ~-127 minecraft:calcite strict
 setblock ~112 ~10 ~-127 minecraft:smooth_quartz strict
+fill ~82 ~10 ~-127 ~84 ~10 ~-127 minecraft:quartz_bricks strict
 setblock ~115 ~10 ~-127 minecraft:grass_block strict
 setblock ~107 ~10 ~-127 minecraft:grass_block strict
 fill ~90 ~10 ~-128 ~90 ~10 ~-126 minecraft:calcite strict
+fill ~94 ~10 ~-127 ~95 ~10 ~-126 minecraft:smooth_quartz strict
 fill ~89 ~10 ~-127 ~89 ~10 ~-126 minecraft:grass_block strict
-setblock ~86 ~10 ~-126 minecraft:calcite strict
-fill ~94 ~10 ~-126 ~104 ~10 ~-126 minecraft:smooth_quartz strict
 fill ~83 ~10 ~-126 ~84 ~10 ~-126 minecraft:quartz_bricks strict
+setblock ~86 ~10 ~-126 minecraft:calcite strict
+fill ~97 ~10 ~-126 ~100 ~10 ~-126 minecraft:grass_block strict
 setblock ~88 ~10 ~-126 minecraft:calcite strict
+setblock ~96 ~10 ~-126 minecraft:calcite strict
 fill ~79 ~10 ~-126 ~80 ~10 ~-126 minecraft:smooth_quartz strict
 setblock ~78 ~10 ~-126 minecraft:grass_block strict
 fill ~91 ~10 ~-126 ~92 ~10 ~-126 minecraft:smooth_quartz strict
 setblock ~85 ~10 ~-126 minecraft:smooth_quartz strict
+setblock ~102 ~10 ~-126 minecraft:grass_block strict
 fill ~112 ~10 ~-126 ~115 ~10 ~-126 minecraft:grass_block strict
 setblock ~87 ~10 ~-126 minecraft:grass_block strict
 setblock ~116 ~10 ~-126 minecraft:smooth_quartz strict
 setblock ~117 ~10 ~-126 minecraft:grass_block strict
 fill ~105 ~10 ~-126 ~108 ~10 ~-126 minecraft:grass_block strict
+fill ~103 ~10 ~-126 ~104 ~10 ~-126 minecraft:calcite strict
 setblock ~81 ~10 ~-126 minecraft:calcite strict
 fill ~110 ~10 ~-127 ~111 ~10 ~-125 minecraft:quartz_bricks strict
+fill ~101 ~10 ~-126 ~101 ~10 ~-125 minecraft:smooth_quartz strict
 fill ~82 ~10 ~-126 ~82 ~10 ~-125 minecraft:grass_block strict
 fill ~93 ~10 ~-126 ~93 ~10 ~-125 minecraft:calcite strict
 fill ~109 ~10 ~-126 ~109 ~10 ~-125 minecraft:smooth_quartz strict
@@ -1022,59 +1024,68 @@ setblock ~108 ~10 ~-125 minecraft:calcite strict
 setblock ~116 ~10 ~-125 minecraft:grass_block strict
 setblock ~94 ~10 ~-125 minecraft:grass_block strict
 setblock ~105 ~10 ~-125 minecraft:grass_block strict
+setblock ~97 ~10 ~-125 minecraft:smooth_quartz strict
 fill ~87 ~10 ~-125 ~88 ~10 ~-125 minecraft:calcite strict
 setblock ~114 ~10 ~-125 minecraft:grass_block strict
 setblock ~92 ~10 ~-125 minecraft:grass_block strict
+setblock ~96 ~10 ~-125 minecraft:grass_block strict
 setblock ~95 ~10 ~-125 minecraft:calcite strict
 setblock ~89 ~10 ~-125 minecraft:smooth_quartz strict
+fill ~83 ~10 ~-125 ~85 ~10 ~-125 minecraft:quartz_bricks strict
 setblock ~115 ~10 ~-125 minecraft:smooth_quartz strict
 setblock ~81 ~10 ~-125 minecraft:smooth_quartz strict
 fill ~90 ~10 ~-125 ~91 ~10 ~-125 minecraft:calcite strict
 setblock ~107 ~10 ~-125 minecraft:smooth_quartz strict
 setblock ~86 ~10 ~-125 minecraft:smooth_quartz strict
+fill ~102 ~10 ~-125 ~104 ~10 ~-125 minecraft:calcite strict
 setblock ~106 ~10 ~-125 minecraft:calcite strict
 setblock ~113 ~10 ~-125 minecraft:smooth_quartz strict
 fill ~79 ~10 ~-125 ~80 ~10 ~-125 minecraft:grass_block strict
-fill ~83 ~10 ~-125 ~85 ~10 ~-125 minecraft:quartz_bricks strict
 fill ~112 ~10 ~-125 ~112 ~10 ~-124 minecraft:calcite strict
 fill ~117 ~10 ~-125 ~117 ~10 ~-124 minecraft:calcite strict
+fill ~98 ~10 ~-125 ~100 ~10 ~-124 minecraft:calcite strict
 setblock ~79 ~10 ~-124 minecraft:smooth_quartz strict
-fill ~92 ~10 ~-124 ~94 ~10 ~-124 minecraft:coal_ore strict
-setblock ~95 ~10 ~-124 minecraft:quartz_bricks strict
 setblock ~88 ~10 ~-124 minecraft:smooth_quartz strict
+fill ~101 ~10 ~-124 ~102 ~10 ~-124 minecraft:grass_block strict
+fill ~108 ~10 ~-124 ~109 ~10 ~-124 minecraft:smooth_quartz strict
 setblock ~82 ~10 ~-124 minecraft:smooth_quartz strict
-setblock ~105 ~10 ~-124 minecraft:calcite strict
 setblock ~83 ~10 ~-124 minecraft:calcite strict
 fill ~90 ~10 ~-124 ~91 ~10 ~-124 minecraft:smooth_quartz strict
+fill ~103 ~10 ~-124 ~105 ~10 ~-124 minecraft:calcite strict
+setblock ~114 ~10 ~-124 minecraft:calcite strict
 setblock ~106 ~10 ~-124 minecraft:smooth_quartz strict
 fill ~115 ~10 ~-124 ~116 ~10 ~-124 minecraft:grass_block strict
+setblock ~110 ~10 ~-124 minecraft:calcite strict
+setblock ~97 ~10 ~-124 minecraft:grass_block strict
 setblock ~111 ~10 ~-124 minecraft:smooth_quartz strict
-setblock ~114 ~10 ~-124 minecraft:redstone_ore strict
-setblock ~108 ~10 ~-124 minecraft:smooth_quartz strict
+fill ~92 ~10 ~-124 ~96 ~10 ~-124 minecraft:calcite strict
+fill ~84 ~10 ~-124 ~86 ~10 ~-124 minecraft:quartz_bricks strict
 setblock ~80 ~10 ~-124 minecraft:calcite strict
 setblock ~87 ~10 ~-124 minecraft:calcite strict
 setblock ~81 ~10 ~-124 minecraft:grass_block strict
 setblock ~89 ~10 ~-124 minecraft:calcite strict
 setblock ~107 ~10 ~-124 minecraft:grass_block strict
-fill ~84 ~10 ~-124 ~86 ~10 ~-124 minecraft:quartz_bricks strict
-fill ~96 ~10 ~-125 ~104 ~10 ~-123 minecraft:smooth_quartz strict
 fill ~78 ~10 ~-125 ~78 ~10 ~-123 minecraft:calcite strict
 fill ~113 ~10 ~-124 ~113 ~10 ~-123 minecraft:grass_block strict
-fill ~109 ~10 ~-124 ~110 ~10 ~-123 minecraft:quartz_bricks strict
-setblock ~92 ~10 ~-123 minecraft:coal_ore strict
-fill ~94 ~10 ~-123 ~95 ~10 ~-123 minecraft:coal_ore strict
-setblock ~93 ~10 ~-123 minecraft:grass_block strict
-setblock ~112 ~10 ~-123 minecraft:smooth_quartz strict
-fill ~81 ~10 ~-123 ~82 ~10 ~-123 minecraft:calcite strict
-fill ~79 ~10 ~-123 ~80 ~10 ~-123 minecraft:grass_block strict
-fill ~85 ~10 ~-123 ~86 ~10 ~-123 minecraft:quartz_bricks strict
-fill ~88 ~10 ~-123 ~91 ~10 ~-123 minecraft:calcite strict
-fill ~116 ~10 ~-123 ~117 ~10 ~-123 minecraft:grass_block strict
-fill ~114 ~10 ~-123 ~115 ~10 ~-123 minecraft:redstone_ore strict
+fill ~101 ~10 ~-123 ~102 ~10 ~-123 minecraft:calcite strict
+setblock ~99 ~10 ~-123 minecraft:calcite strict
+fill ~96 ~10 ~-123 ~98 ~10 ~-123 minecraft:grass_block strict
 fill ~83 ~10 ~-123 ~84 ~10 ~-123 minecraft:smooth_quartz strict
-fill ~105 ~10 ~-123 ~108 ~10 ~-123 minecraft:calcite strict
-setblock ~111 ~10 ~-123 minecraft:calcite strict
+setblock ~109 ~10 ~-123 minecraft:quartz_bricks strict
 setblock ~87 ~10 ~-123 minecraft:smooth_quartz strict
+setblock ~93 ~10 ~-123 minecraft:grass_block strict
+fill ~81 ~10 ~-123 ~82 ~10 ~-123 minecraft:calcite strict
+setblock ~100 ~10 ~-123 minecraft:smooth_quartz strict
+fill ~116 ~10 ~-123 ~117 ~10 ~-123 minecraft:grass_block strict
+fill ~88 ~10 ~-123 ~92 ~10 ~-123 minecraft:calcite strict
+fill ~94 ~10 ~-123 ~95 ~10 ~-123 minecraft:calcite strict
+fill ~85 ~10 ~-123 ~86 ~10 ~-123 minecraft:quartz_bricks strict
+setblock ~112 ~10 ~-123 minecraft:smooth_quartz strict
+fill ~79 ~10 ~-123 ~80 ~10 ~-123 minecraft:grass_block strict
+fill ~103 ~10 ~-123 ~104 ~10 ~-123 minecraft:grass_block strict
+fill ~110 ~10 ~-123 ~111 ~10 ~-123 minecraft:calcite strict
+fill ~114 ~10 ~-123 ~115 ~10 ~-123 minecraft:calcite strict
+fill ~105 ~10 ~-123 ~108 ~10 ~-123 minecraft:calcite strict
 setblock ~116 ~11 ~-154 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false] strict
 setblock ~116 ~11 ~-153 minecraft:deepslate_tile_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
 setblock ~116 ~11 ~-152 minecraft:deepslate_tiles strict
@@ -1090,20 +1101,15 @@ fill ~108 ~11 ~-150 ~108 ~11 ~-149 minecraft:smooth_quartz strict
 fill ~101 ~11 ~-149 ~107 ~11 ~-149 minecraft:calcite strict
 setblock ~110 ~11 ~-149 minecraft:calcite strict
 fill ~109 ~11 ~-149 ~109 ~11 ~-148 minecraft:grass_block strict
-fill ~113 ~11 ~-148 ~114 ~11 ~-148 minecraft:stone strict
 fill ~100 ~11 ~-148 ~108 ~11 ~-148 minecraft:calcite strict
+setblock ~112 ~11 ~-148 minecraft:barrel[facing=up,open=false] strict
 setblock ~110 ~11 ~-148 minecraft:smooth_quartz strict
-setblock ~112 ~11 ~-148 minecraft:cobblestone strict
-fill ~111 ~11 ~-148 ~111 ~11 ~-147 minecraft:stone strict
 fill ~99 ~11 ~-147 ~107 ~11 ~-147 minecraft:calcite strict
-fill ~112 ~11 ~-147 ~113 ~11 ~-147 minecraft:andesite strict
-setblock ~114 ~11 ~-147 minecraft:cobblestone strict
 fill ~108 ~11 ~-147 ~110 ~11 ~-147 minecraft:smooth_quartz strict
-fill ~113 ~11 ~-146 ~114 ~11 ~-146 minecraft:mossy_cobblestone strict
-setblock ~112 ~11 ~-146 minecraft:cobblestone strict
+setblock ~112 ~11 ~-147 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+fill ~117 ~11 ~-147 ~117 ~11 ~-146 minecraft:mossy_cobblestone strict
 fill ~98 ~11 ~-146 ~108 ~11 ~-146 minecraft:calcite strict
 setblock ~109 ~11 ~-146 minecraft:smooth_quartz strict
-setblock ~113 ~11 ~-145 minecraft:mossy_cobblestone strict
 setblock ~106 ~11 ~-145 minecraft:calcite strict
 fill ~97 ~11 ~-145 ~102 ~11 ~-145 minecraft:calcite strict
 fill ~103 ~11 ~-145 ~105 ~11 ~-145 minecraft:grass_block strict
@@ -1116,78 +1122,81 @@ setblock ~103 ~11 ~-144 minecraft:calcite strict
 setblock ~102 ~11 ~-144 minecraft:smooth_quartz strict
 fill ~94 ~11 ~-143 ~97 ~11 ~-143 minecraft:calcite strict
 fill ~98 ~11 ~-143 ~99 ~11 ~-143 minecraft:smooth_quartz strict
-fill ~110 ~11 ~-142 ~111 ~11 ~-142 minecraft:mossy_cobblestone strict
 setblock ~91 ~11 ~-142 minecraft:grass_block strict
 setblock ~98 ~11 ~-142 minecraft:smooth_quartz strict
+setblock ~109 ~11 ~-142 minecraft:cobblestone strict
 fill ~92 ~11 ~-142 ~97 ~11 ~-142 minecraft:calcite strict
-setblock ~112 ~11 ~-142 minecraft:cobblestone strict
-setblock ~113 ~11 ~-141 minecraft:cobblestone strict
-setblock ~109 ~11 ~-141 minecraft:redstone_ore strict
-setblock ~97 ~11 ~-141 minecraft:grass_block strict
+setblock ~107 ~11 ~-142 minecraft:andesite strict
+setblock ~108 ~11 ~-141 minecraft:andesite strict
 fill ~90 ~11 ~-141 ~91 ~11 ~-141 minecraft:grass_block strict
+setblock ~109 ~11 ~-141 minecraft:mossy_cobblestone strict
 fill ~92 ~11 ~-141 ~96 ~11 ~-141 minecraft:calcite strict
-setblock ~110 ~11 ~-141 minecraft:stone strict
-setblock ~112 ~11 ~-141 minecraft:stone strict
+setblock ~107 ~11 ~-141 minecraft:cobblestone strict
 setblock ~98 ~11 ~-141 minecraft:calcite strict
-fill ~111 ~11 ~-141 ~111 ~11 ~-140 minecraft:andesite strict
-setblock ~98 ~11 ~-140 minecraft:stone strict
+fill ~97 ~11 ~-141 ~97 ~11 ~-140 minecraft:grass_block strict
+fill ~107 ~11 ~-140 ~108 ~11 ~-140 minecraft:mossy_cobblestone strict
 fill ~90 ~11 ~-140 ~96 ~11 ~-140 minecraft:calcite strict
-setblock ~99 ~11 ~-140 minecraft:andesite strict
-setblock ~110 ~11 ~-140 minecraft:cobblestone strict
-setblock ~97 ~11 ~-140 minecraft:mossy_cobblestone strict
-setblock ~112 ~11 ~-140 minecraft:cobblestone strict
-setblock ~114 ~11 ~-139 minecraft:barrel[facing=up,open=false] strict
+setblock ~97 ~11 ~-139 minecraft:smooth_quartz strict
 setblock ~90 ~11 ~-139 minecraft:calcite strict
 setblock ~91 ~11 ~-139 minecraft:grass_block strict
-setblock ~115 ~11 ~-139 minecraft:chest[facing=east,type=single,waterlogged=false] strict
-setblock ~99 ~11 ~-139 minecraft:mossy_cobblestone strict
-fill ~92 ~11 ~-139 ~95 ~11 ~-139 minecraft:calcite strict
-fill ~96 ~11 ~-139 ~98 ~11 ~-139 minecraft:cobblestone strict
-setblock ~99 ~11 ~-138 minecraft:cobblestone strict
-setblock ~98 ~11 ~-138 minecraft:stone strict
-fill ~90 ~11 ~-138 ~96 ~11 ~-138 minecraft:calcite strict
-setblock ~97 ~11 ~-138 minecraft:cobblestone strict
-setblock ~87 ~11 ~-137 minecraft:spruce_planks strict
-setblock ~89 ~11 ~-137 minecraft:spruce_planks strict
-setblock ~88 ~11 ~-137 minecraft:barrel[facing=up,open=false] strict
+fill ~92 ~11 ~-139 ~96 ~11 ~-139 minecraft:calcite strict
+fill ~112 ~11 ~-139 ~115 ~11 ~-139 minecraft:stone_bricks strict
+setblock ~102 ~11 ~-138 minecraft:mossy_cobblestone strict
+setblock ~80 ~11 ~-138 minecraft:cobblestone strict
+fill ~90 ~11 ~-138 ~97 ~11 ~-138 minecraft:calcite strict
+setblock ~78 ~11 ~-138 minecraft:andesite strict
+setblock ~100 ~11 ~-138 minecraft:cobblestone strict
+setblock ~101 ~11 ~-138 minecraft:andesite strict
+setblock ~102 ~11 ~-137 minecraft:cobblestone strict
 setblock ~97 ~11 ~-137 minecraft:grass_block strict
 setblock ~90 ~11 ~-137 minecraft:calcite strict
+setblock ~100 ~11 ~-137 minecraft:redstone_ore strict
 setblock ~91 ~11 ~-137 minecraft:grass_block strict
 fill ~92 ~11 ~-137 ~96 ~11 ~-137 minecraft:calcite strict
+setblock ~88 ~11 ~-137 minecraft:mossy_cobblestone strict
+fill ~111 ~11 ~-137 ~111 ~14 ~-137 minecraft:quartz_pillar[axis=y] strict
+setblock ~89 ~11 ~-137 minecraft:stone strict
+setblock ~78 ~11 ~-137 minecraft:stone strict
 setblock ~98 ~11 ~-137 minecraft:calcite strict
-fill ~81 ~11 ~-136 ~83 ~11 ~-136 minecraft:andesite strict
-fill ~93 ~11 ~-136 ~98 ~11 ~-135 minecraft:calcite strict
+fill ~79 ~11 ~-138 ~79 ~11 ~-136 minecraft:mossy_cobblestone strict
+fill ~80 ~11 ~-137 ~80 ~11 ~-136 minecraft:andesite strict
+fill ~101 ~11 ~-137 ~101 ~11 ~-136 minecraft:mossy_cobblestone strict
+setblock ~88 ~11 ~-136 minecraft:stone strict
+setblock ~105 ~11 ~-136 minecraft:cobblestone strict
+setblock ~100 ~11 ~-136 minecraft:stone strict
+setblock ~107 ~11 ~-136 minecraft:cobblestone strict
+setblock ~106 ~11 ~-136 minecraft:stone strict
+setblock ~102 ~11 ~-136 minecraft:redstone_ore strict
+setblock ~78 ~11 ~-136 minecraft:coal_ore strict
+fill ~83 ~11 ~-136 ~83 ~15 ~-136 minecraft:quartz_pillar[axis=y] strict
+setblock ~90 ~11 ~-136 minecraft:stone strict
 fill ~91 ~11 ~-136 ~91 ~11 ~-135 minecraft:smooth_quartz strict
-fill ~109 ~11 ~-136 ~109 ~11 ~-135 minecraft:stone_bricks strict
+fill ~93 ~11 ~-136 ~98 ~11 ~-135 minecraft:calcite strict
+fill ~89 ~11 ~-136 ~89 ~11 ~-135 minecraft:mossy_cobblestone strict
 setblock ~99 ~11 ~-135 minecraft:smooth_quartz strict
-setblock ~81 ~11 ~-135 minecraft:stone strict
-setblock ~82 ~11 ~-135 minecraft:andesite strict
-fill ~100 ~11 ~-135 ~100 ~17 ~-135 minecraft:quartz_pillar[axis=y] strict
-setblock ~83 ~11 ~-135 minecraft:stone strict
+setblock ~105 ~11 ~-135 minecraft:stone strict
+fill ~106 ~11 ~-135 ~107 ~11 ~-135 minecraft:andesite strict
 fill ~92 ~11 ~-136 ~92 ~11 ~-134 minecraft:grass_block strict
-fill ~115 ~11 ~-134 ~115 ~14 ~-134 minecraft:quartz_pillar[axis=y] strict
 fill ~109 ~11 ~-134 ~110 ~11 ~-134 minecraft:calcite strict
+setblock ~105 ~11 ~-134 minecraft:andesite strict
 setblock ~99 ~11 ~-134 minecraft:calcite strict
-setblock ~106 ~11 ~-134 minecraft:calcite strict
 setblock ~100 ~11 ~-134 minecraft:smooth_quartz strict
 setblock ~101 ~11 ~-134 minecraft:grass_block strict
-setblock ~82 ~11 ~-134 minecraft:cobblestone strict
-fill ~107 ~11 ~-134 ~108 ~11 ~-134 minecraft:grass_block strict
-fill ~104 ~11 ~-134 ~105 ~11 ~-134 minecraft:smooth_quartz strict
+setblock ~104 ~11 ~-134 minecraft:smooth_quartz strict
+setblock ~106 ~11 ~-134 minecraft:cobblestone strict
 fill ~93 ~11 ~-134 ~95 ~11 ~-134 minecraft:calcite strict
 setblock ~98 ~11 ~-134 minecraft:smooth_quartz strict
 setblock ~111 ~11 ~-134 minecraft:grass_block strict
 setblock ~103 ~11 ~-134 minecraft:grass_block strict
 fill ~96 ~11 ~-134 ~97 ~11 ~-134 minecraft:grass_block strict
+setblock ~107 ~11 ~-134 minecraft:andesite strict
+setblock ~108 ~11 ~-134 minecraft:grass_block strict
 fill ~102 ~11 ~-134 ~102 ~11 ~-133 minecraft:calcite strict
-setblock ~86 ~11 ~-133 minecraft:spruce_planks strict
 fill ~95 ~11 ~-133 ~96 ~11 ~-133 minecraft:calcite strict
 setblock ~97 ~11 ~-133 minecraft:smooth_quartz strict
 fill ~100 ~11 ~-133 ~101 ~11 ~-133 minecraft:grass_block strict
 setblock ~109 ~11 ~-133 minecraft:grass_block strict
 fill ~110 ~11 ~-133 ~111 ~11 ~-133 minecraft:smooth_quartz strict
-setblock ~87 ~11 ~-133 minecraft:barrel[facing=up,open=false] strict
-setblock ~88 ~11 ~-133 minecraft:spruce_planks strict
 fill ~103 ~11 ~-133 ~104 ~11 ~-133 minecraft:grass_block strict
 setblock ~106 ~11 ~-133 minecraft:smooth_quartz strict
 fill ~98 ~11 ~-133 ~99 ~11 ~-133 minecraft:calcite strict
@@ -1196,16 +1205,20 @@ setblock ~107 ~11 ~-133 minecraft:calcite strict
 setblock ~114 ~11 ~-133 minecraft:grass_block strict
 fill ~92 ~11 ~-133 ~94 ~11 ~-133 minecraft:grass_block strict
 setblock ~105 ~11 ~-133 minecraft:calcite strict
+setblock ~82 ~11 ~-132 minecraft:stone strict
 setblock ~96 ~11 ~-132 minecraft:smooth_quartz strict
 setblock ~94 ~11 ~-132 minecraft:grass_block strict
 setblock ~99 ~11 ~-132 minecraft:calcite strict
+fill ~86 ~11 ~-132 ~88 ~11 ~-132 minecraft:stone_bricks strict
 setblock ~92 ~11 ~-132 minecraft:grass_block strict
+setblock ~80 ~11 ~-132 minecraft:stone strict
 setblock ~95 ~11 ~-132 minecraft:calcite strict
 setblock ~93 ~11 ~-132 minecraft:calcite strict
 setblock ~97 ~11 ~-132 minecraft:calcite strict
 setblock ~104 ~11 ~-132 minecraft:smooth_quartz strict
 setblock ~107 ~11 ~-132 minecraft:smooth_quartz strict
 setblock ~98 ~11 ~-132 minecraft:grass_block strict
+setblock ~81 ~11 ~-132 minecraft:cobblestone strict
 fill ~105 ~11 ~-132 ~106 ~11 ~-132 minecraft:calcite strict
 fill ~101 ~11 ~-132 ~102 ~11 ~-132 minecraft:smooth_quartz strict
 fill ~110 ~11 ~-132 ~111 ~11 ~-132 minecraft:grass_block strict
@@ -1214,62 +1227,63 @@ setblock ~108 ~11 ~-132 minecraft:grass_block strict
 fill ~112 ~11 ~-134 ~113 ~11 ~-131 minecraft:quartz_bricks strict
 fill ~109 ~11 ~-132 ~109 ~11 ~-131 minecraft:calcite strict
 fill ~103 ~11 ~-132 ~103 ~11 ~-131 minecraft:calcite strict
+fill ~80 ~11 ~-131 ~81 ~11 ~-131 minecraft:mossy_cobblestone strict
 setblock ~106 ~11 ~-131 minecraft:calcite strict
 fill ~107 ~11 ~-131 ~108 ~11 ~-131 minecraft:grass_block strict
 setblock ~100 ~11 ~-131 minecraft:smooth_quartz strict
 fill ~101 ~11 ~-131 ~102 ~11 ~-131 minecraft:grass_block strict
-setblock ~79 ~11 ~-131 minecraft:andesite strict
 setblock ~111 ~11 ~-131 minecraft:calcite strict
 fill ~92 ~11 ~-131 ~93 ~11 ~-131 minecraft:smooth_quartz strict
 setblock ~94 ~11 ~-131 minecraft:calcite strict
 fill ~98 ~11 ~-131 ~99 ~11 ~-131 minecraft:calcite strict
 fill ~104 ~11 ~-131 ~105 ~11 ~-131 minecraft:grass_block strict
 fill ~95 ~11 ~-131 ~97 ~11 ~-131 minecraft:grass_block strict
-fill ~80 ~11 ~-131 ~81 ~11 ~-131 minecraft:cobblestone strict
 setblock ~110 ~11 ~-131 minecraft:grass_block strict
 fill ~114 ~11 ~-132 ~114 ~11 ~-130 minecraft:calcite strict
+fill ~82 ~11 ~-131 ~82 ~11 ~-130 minecraft:cobblestone strict
 fill ~99 ~11 ~-130 ~100 ~11 ~-130 minecraft:smooth_quartz strict
-setblock ~116 ~11 ~-130 minecraft:barrel[facing=up,open=false] strict
+setblock ~80 ~11 ~-130 minecraft:andesite strict
 setblock ~113 ~11 ~-130 minecraft:smooth_quartz strict
-setblock ~117 ~11 ~-130 minecraft:spruce_planks strict
 setblock ~93 ~11 ~-130 minecraft:calcite strict
-setblock ~115 ~11 ~-130 minecraft:spruce_planks strict
 fill ~104 ~11 ~-130 ~108 ~11 ~-130 minecraft:grass_block strict
 fill ~94 ~11 ~-130 ~95 ~11 ~-130 minecraft:smooth_quartz strict
-setblock ~82 ~11 ~-130 minecraft:mossy_cobblestone strict
 setblock ~103 ~11 ~-130 minecraft:smooth_quartz strict
-setblock ~80 ~11 ~-130 minecraft:mossy_cobblestone strict
 fill ~96 ~11 ~-130 ~98 ~11 ~-130 minecraft:calcite strict
 setblock ~92 ~11 ~-130 minecraft:grass_block strict
+fill ~81 ~11 ~-130 ~81 ~12 ~-130 minecraft:mossy_cobblestone strict
 fill ~101 ~11 ~-130 ~102 ~11 ~-130 minecraft:calcite strict
-fill ~78 ~11 ~-130 ~79 ~11 ~-130 minecraft:andesite strict
-fill ~81 ~11 ~-130 ~81 ~11 ~-129 minecraft:coal_ore strict
-setblock ~115 ~11 ~-129 minecraft:barrel[facing=up,open=false] strict
 fill ~100 ~11 ~-129 ~101 ~11 ~-129 minecraft:grass_block strict
 setblock ~99 ~11 ~-129 minecraft:calcite strict
 setblock ~97 ~11 ~-129 minecraft:grass_block strict
 setblock ~104 ~11 ~-129 minecraft:smooth_quartz strict
-setblock ~95 ~11 ~-129 minecraft:grass_block strict
 setblock ~98 ~11 ~-129 minecraft:smooth_quartz strict
-setblock ~94 ~11 ~-129 minecraft:calcite strict
 fill ~102 ~11 ~-129 ~103 ~11 ~-129 minecraft:calcite strict
 setblock ~93 ~11 ~-129 minecraft:smooth_quartz strict
 setblock ~96 ~11 ~-129 minecraft:calcite strict
+fill ~95 ~11 ~-129 ~95 ~11 ~-128 minecraft:grass_block strict
+fill ~94 ~11 ~-129 ~94 ~11 ~-128 minecraft:calcite strict
+setblock ~102 ~11 ~-128 minecraft:calcite strict
+fill ~96 ~11 ~-128 ~97 ~11 ~-128 minecraft:calcite strict
+fill ~78 ~11 ~-128 ~78 ~15 ~-128 minecraft:quartz_pillar[axis=y] strict
+fill ~98 ~11 ~-128 ~99 ~11 ~-128 minecraft:grass_block strict
+setblock ~101 ~11 ~-128 minecraft:grass_block strict
+setblock ~100 ~11 ~-128 minecraft:calcite strict
 fill ~92 ~11 ~-129 ~92 ~11 ~-127 minecraft:stone_bricks strict
 setblock ~109 ~11 ~-127 minecraft:spruce_planks strict
 setblock ~110 ~11 ~-127 minecraft:barrel[facing=up,open=false] strict
+fill ~98 ~11 ~-127 ~100 ~11 ~-127 minecraft:grass_block strict
 setblock ~111 ~11 ~-127 minecraft:spruce_planks strict
-fill ~97 ~11 ~-126 ~103 ~11 ~-126 minecraft:quartz_bricks strict
 setblock ~109 ~11 ~-126 minecraft:barrel[facing=up,open=false] strict
-fill ~96 ~11 ~-126 ~96 ~14 ~-126 minecraft:quartz_pillar strict
-fill ~104 ~11 ~-126 ~104 ~14 ~-126 minecraft:quartz_pillar strict
-setblock ~98 ~11 ~-125 minecraft:chest[facing=south,type=single,waterlogged=false] strict
-fill ~96 ~11 ~-125 ~96 ~12 ~-125 minecraft:quartz_bricks strict
-setblock ~103 ~11 ~-124 minecraft:crafting_table strict
-fill ~79 ~11 ~-124 ~79 ~14 ~-124 minecraft:quartz_pillar[axis=y] strict
-fill ~104 ~11 ~-125 ~104 ~11 ~-123 minecraft:quartz_bricks strict
-fill ~96 ~11 ~-123 ~96 ~12 ~-123 minecraft:quartz_bricks strict
-fill ~99 ~11 ~-123 ~101 ~11 ~-123 minecraft:red_carpet strict
+setblock ~85 ~11 ~-124 minecraft:redstone_ore strict
+setblock ~81 ~11 ~-124 minecraft:barrel[facing=up,open=false] strict
+setblock ~82 ~11 ~-124 minecraft:spruce_planks strict
+setblock ~86 ~11 ~-124 minecraft:stone strict
+setblock ~80 ~11 ~-124 minecraft:spruce_planks strict
+fill ~87 ~11 ~-124 ~87 ~11 ~-123 minecraft:mossy_cobblestone strict
+setblock ~80 ~11 ~-123 minecraft:barrel[facing=up,open=false] strict
+fill ~85 ~11 ~-123 ~86 ~11 ~-123 minecraft:stone strict
+setblock ~98 ~11 ~-123 minecraft:cornflower strict
+setblock ~91 ~11 ~-123 minecraft:stone strict
 setblock ~116 ~12 ~-152 minecraft:lantern[hanging=false] strict
 fill ~103 ~12 ~-151 ~104 ~12 ~-151 minecraft:grass_block strict
 setblock ~105 ~12 ~-151 minecraft:calcite strict
@@ -1286,147 +1300,138 @@ setblock ~100 ~12 ~-148 minecraft:grass_block strict
 fill ~102 ~12 ~-148 ~103 ~12 ~-148 minecraft:grass_block strict
 setblock ~101 ~12 ~-148 minecraft:calcite strict
 setblock ~107 ~12 ~-148 minecraft:grass_block strict
-fill ~113 ~12 ~-148 ~113 ~12 ~-147 minecraft:cobblestone strict
-setblock ~105 ~12 ~-147 minecraft:andesite strict
 setblock ~101 ~12 ~-147 minecraft:smooth_quartz strict
-setblock ~104 ~12 ~-147 minecraft:cobblestone strict
 fill ~99 ~12 ~-147 ~100 ~12 ~-147 minecraft:calcite strict
 fill ~106 ~12 ~-147 ~107 ~12 ~-147 minecraft:calcite strict
-setblock ~103 ~12 ~-147 minecraft:smooth_quartz strict
+fill ~104 ~12 ~-147 ~105 ~12 ~-147 minecraft:grass_block strict
 setblock ~102 ~12 ~-147 minecraft:grass_block strict
 fill ~109 ~12 ~-149 ~109 ~12 ~-146 minecraft:stone_bricks strict
+fill ~103 ~12 ~-147 ~103 ~12 ~-146 minecraft:smooth_quartz strict
 setblock ~102 ~12 ~-146 minecraft:calcite strict
 setblock ~99 ~12 ~-146 minecraft:calcite strict
-fill ~104 ~12 ~-146 ~105 ~12 ~-146 minecraft:cobblestone strict
 setblock ~106 ~12 ~-146 minecraft:calcite strict
+setblock ~105 ~12 ~-146 minecraft:smooth_quartz strict
+setblock ~104 ~12 ~-146 minecraft:grass_block strict
 fill ~100 ~12 ~-146 ~101 ~12 ~-146 minecraft:smooth_quartz strict
-setblock ~103 ~12 ~-146 minecraft:andesite strict
 fill ~98 ~12 ~-146 ~98 ~12 ~-145 minecraft:smooth_quartz strict
-setblock ~99 ~12 ~-145 minecraft:grass_block strict
 setblock ~97 ~12 ~-145 minecraft:calcite strict
 fill ~100 ~12 ~-145 ~101 ~12 ~-145 minecraft:calcite strict
-setblock ~103 ~12 ~-145 minecraft:cobblestone strict
-setblock ~106 ~12 ~-145 minecraft:andesite strict
-setblock ~102 ~12 ~-145 minecraft:stone strict
-fill ~104 ~12 ~-145 ~105 ~12 ~-144 minecraft:stone strict
-setblock ~103 ~12 ~-144 minecraft:mossy_cobblestone strict
+setblock ~99 ~12 ~-145 minecraft:grass_block strict
 fill ~97 ~12 ~-144 ~98 ~12 ~-144 minecraft:calcite strict
 setblock ~96 ~12 ~-144 minecraft:grass_block strict
-setblock ~106 ~12 ~-144 minecraft:mossy_cobblestone strict
 fill ~96 ~12 ~-143 ~97 ~12 ~-143 minecraft:grass_block strict
-setblock ~103 ~12 ~-143 minecraft:coal_ore strict
-setblock ~104 ~12 ~-143 minecraft:cobblestone strict
+setblock ~99 ~12 ~-143 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~100 ~12 ~-143 minecraft:barrel[facing=up,open=false] strict
 fill ~94 ~12 ~-143 ~95 ~12 ~-143 minecraft:calcite strict
-setblock ~111 ~12 ~-142 minecraft:stone strict
 fill ~95 ~12 ~-142 ~97 ~12 ~-142 minecraft:smooth_quartz strict
-setblock ~112 ~12 ~-142 minecraft:andesite strict
 setblock ~92 ~12 ~-142 minecraft:grass_block strict
 fill ~93 ~12 ~-142 ~94 ~12 ~-142 minecraft:calcite strict
-fill ~111 ~12 ~-141 ~112 ~12 ~-141 minecraft:andesite strict
+setblock ~108 ~12 ~-141 minecraft:cobblestone strict
 fill ~95 ~12 ~-141 ~96 ~12 ~-141 minecraft:calcite strict
 fill ~93 ~12 ~-141 ~94 ~12 ~-141 minecraft:grass_block strict
 fill ~92 ~12 ~-141 ~92 ~12 ~-140 minecraft:smooth_quartz strict
 fill ~93 ~12 ~-140 ~95 ~12 ~-140 minecraft:grass_block strict
-setblock ~110 ~12 ~-140 minecraft:mossy_cobblestone strict
-setblock ~111 ~12 ~-140 minecraft:redstone_ore strict
 setblock ~96 ~12 ~-140 minecraft:calcite strict
 setblock ~95 ~12 ~-139 minecraft:smooth_quartz strict
-setblock ~98 ~12 ~-139 minecraft:stone strict
 setblock ~94 ~12 ~-139 minecraft:calcite strict
 setblock ~92 ~12 ~-139 minecraft:grass_block strict
 setblock ~96 ~12 ~-139 minecraft:grass_block strict
-setblock ~97 ~12 ~-139 minecraft:mossy_cobblestone strict
 setblock ~93 ~12 ~-139 minecraft:smooth_quartz strict
+fill ~112 ~12 ~-139 ~115 ~12 ~-139 minecraft:stone_brick_slab strict
 setblock ~93 ~12 ~-138 minecraft:grass_block strict
-setblock ~98 ~12 ~-138 minecraft:andesite strict
 setblock ~94 ~12 ~-138 minecraft:smooth_quartz strict
 setblock ~96 ~12 ~-138 minecraft:smooth_quartz strict
 setblock ~95 ~12 ~-138 minecraft:grass_block strict
+setblock ~101 ~12 ~-138 minecraft:mossy_cobblestone strict
 setblock ~92 ~12 ~-138 minecraft:calcite strict
-fill ~87 ~12 ~-137 ~88 ~12 ~-137 minecraft:barrel[facing=up,open=false] strict
+setblock ~80 ~12 ~-137 minecraft:coal_ore strict
+setblock ~79 ~12 ~-137 minecraft:andesite strict
+setblock ~102 ~12 ~-137 minecraft:stone strict
 fill ~92 ~12 ~-137 ~95 ~12 ~-137 minecraft:calcite strict
 fill ~96 ~12 ~-137 ~96 ~12 ~-136 minecraft:grass_block strict
+fill ~101 ~12 ~-137 ~101 ~12 ~-136 minecraft:cobblestone strict
 setblock ~95 ~12 ~-136 minecraft:smooth_quartz strict
+setblock ~106 ~12 ~-136 minecraft:cobblestone strict
 setblock ~94 ~12 ~-136 minecraft:grass_block strict
 setblock ~93 ~12 ~-136 minecraft:smooth_quartz strict
-fill ~109 ~12 ~-136 ~109 ~12 ~-135 minecraft:stone_brick_slab strict
-fill ~93 ~12 ~-135 ~95 ~12 ~-135 minecraft:grass_block strict
-setblock ~82 ~12 ~-135 minecraft:cobblestone strict
 setblock ~96 ~12 ~-135 minecraft:smooth_quartz strict
-setblock ~109 ~12 ~-134 minecraft:stone_bricks strict
-fill ~106 ~12 ~-134 ~106 ~15 ~-134 minecraft:quartz_pillar[axis=y] strict
+setblock ~106 ~12 ~-135 minecraft:mossy_cobblestone strict
+fill ~93 ~12 ~-135 ~95 ~12 ~-135 minecraft:grass_block strict
 fill ~94 ~12 ~-134 ~95 ~12 ~-134 minecraft:calcite strict
 setblock ~99 ~12 ~-133 minecraft:smooth_quartz strict
-setblock ~101 ~12 ~-133 minecraft:barrel[facing=up,open=false] strict
-setblock ~100 ~12 ~-133 minecraft:spruce_planks strict
-fill ~86 ~12 ~-133 ~87 ~12 ~-133 minecraft:barrel[facing=up,open=false] strict
-setblock ~102 ~12 ~-133 minecraft:spruce_planks strict
+setblock ~93 ~12 ~-133 minecraft:short_grass strict
+fill ~95 ~12 ~-133 ~95 ~15 ~-133 minecraft:quartz_pillar[axis=y] strict
+setblock ~100 ~12 ~-133 minecraft:short_grass strict
 setblock ~98 ~12 ~-133 minecraft:calcite strict
+fill ~113 ~12 ~-132 ~114 ~12 ~-132 minecraft:cobblestone strict
+setblock ~112 ~12 ~-132 minecraft:stone strict
 setblock ~97 ~12 ~-132 minecraft:grass_block strict
-setblock ~100 ~12 ~-132 minecraft:barrel[facing=up,open=false] strict
-fill ~94 ~12 ~-132 ~94 ~18 ~-132 minecraft:quartz_pillar[axis=y] strict
-setblock ~79 ~12 ~-131 minecraft:cobblestone strict
+fill ~86 ~12 ~-132 ~88 ~12 ~-132 minecraft:stone_brick_slab strict
+setblock ~102 ~12 ~-131 minecraft:mossy_cobblestone strict
+setblock ~80 ~12 ~-131 minecraft:mossy_cobblestone strict
+setblock ~104 ~12 ~-131 minecraft:coal_ore strict
+setblock ~114 ~12 ~-131 minecraft:stone strict
+setblock ~103 ~12 ~-131 minecraft:stone strict
+setblock ~112 ~12 ~-131 minecraft:andesite strict
+setblock ~113 ~12 ~-131 minecraft:cobblestone strict
+setblock ~81 ~12 ~-131 minecraft:cobblestone strict
 fill ~92 ~12 ~-131 ~92 ~12 ~-130 minecraft:stone_bricks strict
-fill ~105 ~12 ~-130 ~105 ~18 ~-130 minecraft:quartz_pillar[axis=y] strict
-setblock ~80 ~12 ~-130 minecraft:cobblestone strict
-fill ~115 ~12 ~-130 ~116 ~12 ~-130 minecraft:barrel[facing=up,open=false] strict
+setblock ~105 ~12 ~-130 minecraft:stone strict
+setblock ~112 ~12 ~-130 minecraft:cobblestone strict
+fill ~113 ~12 ~-130 ~114 ~12 ~-130 minecraft:andesite strict
+fill ~102 ~12 ~-130 ~103 ~12 ~-130 minecraft:cobblestone strict
+fill ~108 ~12 ~-130 ~108 ~17 ~-130 minecraft:quartz_pillar[axis=y] strict
+setblock ~101 ~12 ~-130 minecraft:coal_ore strict
+setblock ~104 ~12 ~-130 minecraft:andesite strict
+setblock ~105 ~12 ~-129 minecraft:andesite strict
+fill ~102 ~12 ~-129 ~104 ~12 ~-129 minecraft:mossy_cobblestone strict
+setblock ~97 ~12 ~-129 minecraft:barrel[facing=up,open=false] strict
+setblock ~96 ~12 ~-129 minecraft:spruce_planks strict
+setblock ~98 ~12 ~-129 minecraft:spruce_planks strict
+setblock ~101 ~12 ~-129 minecraft:andesite strict
+fill ~103 ~12 ~-128 ~104 ~12 ~-128 minecraft:cobblestone strict
+fill ~101 ~12 ~-128 ~102 ~12 ~-128 minecraft:mossy_cobblestone strict
 fill ~92 ~12 ~-129 ~92 ~12 ~-127 minecraft:stone_brick_slab strict
+fill ~102 ~12 ~-127 ~103 ~12 ~-127 minecraft:stone strict
 fill ~109 ~12 ~-127 ~110 ~12 ~-127 minecraft:barrel[facing=up,open=false] strict
-fill ~100 ~12 ~-126 ~100 ~14 ~-126 minecraft:quartz_bricks strict
-fill ~98 ~12 ~-126 ~99 ~14 ~-126 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~101 ~12 ~-126 ~102 ~14 ~-126 minecraft:light_blue_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~103 ~12 ~-126 ~103 ~14 ~-126 minecraft:quartz_bricks strict
-fill ~97 ~12 ~-126 ~97 ~14 ~-126 minecraft:quartz_bricks strict
-fill ~104 ~12 ~-125 ~104 ~14 ~-125 minecraft:quartz_bricks strict
-fill ~104 ~12 ~-124 ~104 ~14 ~-124 minecraft:light_blue_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~104 ~12 ~-123 ~104 ~14 ~-123 minecraft:quartz_bricks strict
+setblock ~104 ~12 ~-127 minecraft:cobblestone strict
+fill ~80 ~12 ~-124 ~81 ~12 ~-124 minecraft:barrel[facing=up,open=false] strict
+setblock ~106 ~13 ~-150 minecraft:short_grass strict
 fill ~109 ~13 ~-149 ~109 ~13 ~-146 minecraft:stone_brick_slab strict
-setblock ~105 ~13 ~-146 minecraft:coal_ore strict
-setblock ~104 ~13 ~-146 minecraft:mossy_cobblestone strict
-setblock ~103 ~13 ~-146 minecraft:stone strict
-setblock ~105 ~13 ~-145 minecraft:mossy_cobblestone strict
-fill ~103 ~13 ~-145 ~103 ~13 ~-144 minecraft:mossy_cobblestone strict
-fill ~104 ~13 ~-145 ~104 ~13 ~-144 minecraft:cobblestone strict
-setblock ~105 ~13 ~-144 minecraft:stone strict
-setblock ~109 ~13 ~-134 minecraft:stone_brick_slab strict
-fill ~100 ~13 ~-133 ~101 ~13 ~-133 minecraft:barrel[facing=up,open=false] strict
+setblock ~96 ~13 ~-138 minecraft:andesite strict
+fill ~94 ~13 ~-138 ~95 ~13 ~-138 minecraft:mossy_cobblestone strict
+fill ~96 ~13 ~-137 ~96 ~14 ~-137 minecraft:cobblestone strict
+setblock ~95 ~13 ~-137 minecraft:mossy_cobblestone strict
+setblock ~93 ~13 ~-137 minecraft:andesite strict
+fill ~94 ~13 ~-137 ~94 ~14 ~-137 minecraft:cobblestone strict
+setblock ~96 ~13 ~-136 minecraft:mossy_cobblestone strict
+fill ~93 ~13 ~-136 ~94 ~13 ~-136 minecraft:andesite strict
+setblock ~95 ~13 ~-136 minecraft:stone strict
+setblock ~94 ~13 ~-135 minecraft:stone strict
+setblock ~95 ~13 ~-135 minecraft:cobblestone strict
+setblock ~113 ~13 ~-131 minecraft:mossy_cobblestone strict
 fill ~92 ~13 ~-131 ~92 ~13 ~-130 minecraft:stone_brick_slab strict
-fill ~96 ~13 ~-125 ~96 ~14 ~-123 minecraft:quartz_bricks strict
-setblock ~100 ~14 ~-124 minecraft:sea_lantern strict
-setblock ~115 ~15 ~-134 minecraft:chiseled_quartz_block strict
-fill ~96 ~15 ~-126 ~104 ~15 ~-126 minecraft:chiseled_quartz_block strict
-setblock ~79 ~15 ~-124 minecraft:chiseled_quartz_block strict
-fill ~104 ~15 ~-125 ~104 ~15 ~-123 minecraft:chiseled_quartz_block strict
-fill ~97 ~15 ~-125 ~103 ~15 ~-123 minecraft:smooth_quartz strict
-fill ~96 ~15 ~-125 ~96 ~15 ~-123 minecraft:chiseled_quartz_block strict
-setblock ~106 ~16 ~-134 minecraft:chiseled_quartz_block strict
-fill ~96 ~16 ~-127 ~104 ~16 ~-127 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~105 ~16 ~-127 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~95 ~16 ~-127 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
-fill ~105 ~16 ~-126 ~105 ~16 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~95 ~16 ~-126 ~95 ~16 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~96 ~16 ~-126 ~104 ~16 ~-123 minecraft:smooth_quartz strict
-setblock ~104 ~17 ~-126 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~96 ~17 ~-126 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
-fill ~97 ~17 ~-126 ~103 ~17 ~-126 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~104 ~17 ~-125 ~104 ~17 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~97 ~17 ~-125 ~103 ~17 ~-123 minecraft:quartz_block strict
-fill ~96 ~17 ~-125 ~96 ~17 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~100 ~18 ~-135 minecraft:chiseled_quartz_block strict
-setblock ~97 ~18 ~-125 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
-setblock ~103 ~18 ~-125 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
-fill ~98 ~18 ~-125 ~102 ~18 ~-125 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~103 ~18 ~-124 ~103 ~18 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~97 ~18 ~-124 ~97 ~18 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~98 ~18 ~-124 ~102 ~18 ~-123 minecraft:quartz_block strict
-setblock ~94 ~19 ~-132 minecraft:chiseled_quartz_block strict
-setblock ~105 ~19 ~-130 minecraft:chiseled_quartz_block strict
-setblock ~102 ~19 ~-124 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
-fill ~99 ~19 ~-124 ~101 ~19 ~-124 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~98 ~19 ~-124 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
-setblock ~98 ~19 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~99 ~19 ~-123 ~101 ~19 ~-123 minecraft:quartz_block strict
-setblock ~102 ~19 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~100 ~20 ~-123 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~101 ~20 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~99 ~20 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
+setblock ~104 ~13 ~-130 minecraft:mossy_cobblestone strict
+fill ~102 ~13 ~-130 ~102 ~13 ~-129 minecraft:stone strict
+fill ~103 ~13 ~-130 ~103 ~13 ~-129 minecraft:andesite strict
+fill ~96 ~13 ~-129 ~97 ~13 ~-129 minecraft:barrel[facing=up,open=false] strict
+setblock ~101 ~13 ~-129 minecraft:mossy_cobblestone strict
+setblock ~104 ~13 ~-129 minecraft:cobblestone strict
+setblock ~104 ~13 ~-128 minecraft:stone strict
+setblock ~103 ~13 ~-128 minecraft:cobblestone strict
+setblock ~102 ~13 ~-128 minecraft:andesite strict
+setblock ~103 ~13 ~-127 minecraft:mossy_cobblestone strict
+fill ~95 ~14 ~-138 ~96 ~14 ~-138 minecraft:cobblestone strict
+setblock ~95 ~14 ~-137 minecraft:andesite strict
+fill ~94 ~14 ~-136 ~95 ~14 ~-136 minecraft:cobblestone strict
+setblock ~111 ~15 ~-137 minecraft:chiseled_quartz_block strict
+setblock ~83 ~16 ~-136 minecraft:chiseled_quartz_block strict
+setblock ~117 ~16 ~-134 minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left] strict
+setblock ~95 ~16 ~-133 minecraft:chiseled_quartz_block strict
+setblock ~78 ~16 ~-128 minecraft:chiseled_quartz_block strict
+fill ~117 ~16 ~-133 ~117 ~16 ~-125 minecraft:quartz_stairs[facing=east,half=bottom,shape=straight] strict
+setblock ~117 ~16 ~-124 minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right] strict
+setblock ~104 ~16 ~-123 minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right] strict
+setblock ~114 ~16 ~-123 minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left] strict
+fill ~105 ~16 ~-123 ~113 ~16 ~-123 minecraft:quartz_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~108 ~18 ~-130 minecraft:chiseled_quartz_block strict

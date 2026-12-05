@@ -1,6 +1,6 @@
 # 生成: scripts/build_map_sky.py（直接編集しない）。生成完了後に呼ばれる（開始地点と地点名の登録）
 data modify storage oa:spawn_points dim set value "oa:br_sky"
-data modify storage oa:spawn_points points set value [{x:136.5d,y:91.0d,z:-120.5d},{x:-140.5d,y:83.0d,z:132.5d},{x:152.5d,y:79.0d,z:176.5d},{x:-168.5d,y:80.0d,z:-160.5d},{x:24.5d,y:83.0d,z:36.5d},{x:-16.5d,y:87.0d,z:-116.5d},{x:0.5d,y:83.0d,z:184.5d},{x:-176.5d,y:84.0d,z:-12.5d},{x:164.5d,y:87.0d,z:16.5d},{x:-76.5d,y:83.0d,z:56.5d},{x:104.5d,y:85.0d,z:92.5d},{x:-92.5d,y:87.0d,z:-60.5d},{x:60.5d,y:92.0d,z:-80.5d},{x:-92.5d,y:87.0d,z:-140.5d},{x:-16.5d,y:90.0d,z:108.5d},{x:92.5d,y:81.0d,z:-4.5d},{x:-20.5d,y:83.0d,z:-40.5d},{x:180.5d,y:81.0d,z:-60.5d},{x:-156.5d,y:87.0d,z:-88.5d},{x:-76.5d,y:81.0d,z:148.5d}]
+data modify storage oa:spawn_points points set value [{x:-156.5d,y:87.0d,z:-80.5d},{x:176.5d,y:78.0d,z:132.5d},{x:124.5d,y:91.0d,z:-144.5d},{x:-84.5d,y:81.0d,z:156.5d},{x:44.5d,y:83.0d,z:12.5d},{x:-12.5d,y:89.0d,z:-176.5d},{x:172.5d,y:87.0d,z:0.5d},{x:56.5d,y:85.0d,z:128.5d},{x:-112.5d,y:92.0d,z:16.5d},{x:-52.5d,y:87.0d,z:-80.5d},{x:-104.5d,y:87.0d,z:-152.5d},{x:96.5d,y:91.0d,z:-60.5d},{x:120.5d,y:85.0d,z:68.5d},{x:-148.5d,y:81.0d,z:104.5d},{x:-56.5d,y:82.0d,z:80.5d},{x:-4.5d,y:83.0d,z:180.5d},{x:16.5d,y:87.0d,z:-108.5d},{x:-44.5d,y:83.0d,z:-4.5d},{x:-176.5d,y:84.0d,z:0.5d},{x:8.5d,y:83.0d,z:-44.5d}]
 data modify storage oa:maps layout.sky set value []
 data modify storage oa:maps layout.sky append value {x:0,z:0,name:"空中港"}
 data modify storage oa:maps layout.sky append value {x:-100,z:-100,name:"浮遊都市"}

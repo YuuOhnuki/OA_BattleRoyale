@@ -8,8 +8,8 @@ scoreboard players set #expectedc oa.map2 0
 scoreboard players set #expectedo oa.map2 2
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
-execute positioned ~-187 ~3 ~-75 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~-187 ~2 ~-73 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~-185 ~2 ~-76 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~-183 ~2 ~-76 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
 execute positioned ~-202 ~-36 ~-82 run kill @e[type=minecraft:marker,tag=oa.gim,dx=39,dy=80,dz=39]
 execute positioned ~-202 ~-36 ~-82 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=39,dy=80,dz=39]
 execute positioned ~-202 ~-36 ~-82 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=39,dy=80,dz=39]

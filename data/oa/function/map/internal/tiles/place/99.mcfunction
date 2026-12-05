@@ -123,94 +123,62 @@ fill ~183 ~5 ~196 ~202 ~5 ~199 minecraft:grass_block strict
 fill ~158 ~5 ~200 ~183 ~5 ~202 minecraft:dirt strict
 fill ~184 ~5 ~200 ~202 ~5 ~202 minecraft:grass_block strict
 fill ~158 ~6 ~158 ~179 ~6 ~158 minecraft:grass_block strict
+setblock ~180 ~6 ~158 minecraft:dandelion strict
 fill ~158 ~6 ~159 ~170 ~6 ~159 minecraft:grass_block strict
-setblock ~182 ~6 ~160 minecraft:cobblestone strict
 setblock ~180 ~6 ~160 minecraft:short_grass strict
-setblock ~184 ~6 ~160 minecraft:mossy_cobblestone strict
-setblock ~183 ~6 ~160 minecraft:stone strict
-setblock ~182 ~6 ~161 minecraft:stone strict
-fill ~183 ~6 ~161 ~184 ~6 ~161 minecraft:mossy_cobblestone strict
-setblock ~193 ~6 ~161 minecraft:dandelion strict
 setblock ~200 ~6 ~161 minecraft:poppy strict
-setblock ~197 ~6 ~162 minecraft:short_grass strict
-setblock ~182 ~6 ~162 minecraft:andesite strict
-fill ~180 ~6 ~162 ~180 ~11 ~162 minecraft:oak_log strict
-fill ~183 ~6 ~162 ~184 ~6 ~162 minecraft:cobblestone strict
-setblock ~188 ~6 ~163 minecraft:cornflower strict
-setblock ~200 ~6 ~164 minecraft:cornflower strict
-setblock ~195 ~6 ~164 minecraft:short_grass strict
-setblock ~187 ~6 ~164 minecraft:short_grass strict
-fill ~180 ~6 ~164 ~181 ~6 ~164 minecraft:short_grass strict
-setblock ~201 ~6 ~167 minecraft:short_grass strict
-setblock ~185 ~6 ~168 minecraft:short_grass strict
-setblock ~181 ~6 ~169 minecraft:short_grass strict
-fill ~194 ~6 ~169 ~194 ~12 ~169 minecraft:oak_log strict
-setblock ~182 ~6 ~169 minecraft:cornflower strict
+setblock ~199 ~6 ~161 minecraft:short_grass strict
+setblock ~183 ~6 ~162 minecraft:short_grass strict
+setblock ~185 ~6 ~163 minecraft:short_grass strict
+setblock ~194 ~6 ~165 minecraft:short_grass strict
+fill ~185 ~6 ~165 ~185 ~10 ~165 minecraft:oak_log strict
+setblock ~189 ~6 ~166 minecraft:dandelion strict
 setblock ~191 ~6 ~169 minecraft:short_grass strict
-fill ~187 ~6 ~169 ~187 ~11 ~169 minecraft:oak_log strict
-setblock ~184 ~6 ~170 minecraft:short_grass strict
-setblock ~198 ~6 ~170 minecraft:short_grass strict
+fill ~189 ~6 ~170 ~189 ~10 ~170 minecraft:oak_log strict
+fill ~184 ~6 ~168 ~184 ~6 ~171 minecraft:oak_log[axis=z] strict
+setblock ~192 ~6 ~171 minecraft:short_grass strict
 setblock ~199 ~6 ~171 minecraft:short_grass strict
-setblock ~185 ~6 ~172 minecraft:short_grass strict
-setblock ~181 ~6 ~173 minecraft:spruce_planks strict
+setblock ~197 ~6 ~171 minecraft:short_grass strict
 setblock ~196 ~6 ~173 minecraft:short_grass strict
-setblock ~183 ~6 ~173 minecraft:spruce_planks strict
-setblock ~182 ~6 ~173 minecraft:barrel[facing=up] strict
-setblock ~190 ~6 ~173 minecraft:short_grass strict
-setblock ~201 ~6 ~173 minecraft:dandelion strict
-setblock ~182 ~6 ~174 minecraft:spruce_planks strict
-fill ~193 ~6 ~174 ~193 ~11 ~174 minecraft:oak_log strict
-setblock ~181 ~6 ~174 minecraft:barrel[facing=up] strict
-setblock ~186 ~6 ~175 minecraft:poppy strict
-setblock ~187 ~6 ~175 minecraft:short_grass strict
+setblock ~197 ~6 ~173 minecraft:poppy strict
+setblock ~188 ~6 ~173 minecraft:short_grass strict
 setblock ~200 ~6 ~175 minecraft:dandelion strict
-setblock ~190 ~6 ~175 minecraft:dandelion strict
-setblock ~192 ~6 ~176 minecraft:short_grass strict
-fill ~182 ~6 ~176 ~183 ~6 ~176 minecraft:short_grass strict
+setblock ~190 ~6 ~175 minecraft:cornflower strict
+setblock ~187 ~6 ~175 minecraft:short_grass strict
 setblock ~200 ~6 ~177 minecraft:oxeye_daisy strict
-setblock ~198 ~6 ~177 minecraft:short_grass strict
-setblock ~182 ~6 ~177 minecraft:short_grass strict
-setblock ~186 ~6 ~177 minecraft:short_grass strict
+fill ~193 ~6 ~177 ~193 ~11 ~177 minecraft:oak_log strict
 setblock ~181 ~6 ~178 minecraft:short_grass strict
-setblock ~184 ~6 ~179 minecraft:dandelion strict
-setblock ~194 ~6 ~181 minecraft:short_grass strict
+setblock ~198 ~6 ~178 minecraft:short_grass strict
+setblock ~184 ~6 ~179 minecraft:short_grass strict
 fill ~158 ~6 ~160 ~176 ~6 ~182 minecraft:dirt strict
+setblock ~193 ~6 ~182 minecraft:short_grass strict
+setblock ~184 ~6 ~182 minecraft:short_grass strict
 setblock ~191 ~6 ~182 minecraft:short_grass strict
 fill ~178 ~6 ~159 ~179 ~6 ~183 minecraft:grass_block strict
-setblock ~180 ~6 ~183 minecraft:short_grass strict
-setblock ~187 ~6 ~183 minecraft:mossy_cobblestone strict
 fill ~169 ~6 ~183 ~176 ~6 ~183 minecraft:grass_block strict
-fill ~186 ~6 ~183 ~186 ~6 ~184 minecraft:cobblestone strict
+setblock ~188 ~6 ~183 minecraft:poppy strict
+setblock ~182 ~6 ~183 minecraft:short_grass strict
 setblock ~195 ~6 ~184 minecraft:short_grass strict
-fill ~187 ~6 ~184 ~188 ~6 ~184 minecraft:mossy_cobblestone strict
-setblock ~189 ~6 ~184 minecraft:stone strict
+setblock ~184 ~6 ~184 minecraft:short_grass strict
+setblock ~191 ~6 ~184 minecraft:short_grass strict
 fill ~158 ~6 ~183 ~168 ~6 ~185 minecraft:dirt strict
 fill ~169 ~6 ~184 ~179 ~6 ~185 minecraft:grass_block strict
-fill ~185 ~6 ~184 ~185 ~6 ~185 minecraft:andesite strict
-setblock ~189 ~6 ~185 minecraft:mossy_cobblestone strict
-setblock ~192 ~6 ~185 minecraft:oxeye_daisy strict
-setblock ~187 ~6 ~185 minecraft:cobblestone strict
-setblock ~188 ~6 ~185 minecraft:stone strict
-setblock ~186 ~6 ~185 minecraft:mossy_cobblestone strict
-fill ~188 ~6 ~186 ~189 ~6 ~186 minecraft:cobblestone strict
-fill ~187 ~6 ~186 ~187 ~7 ~186 minecraft:mossy_cobblestone strict
-fill ~185 ~6 ~186 ~186 ~6 ~186 minecraft:andesite strict
+setblock ~187 ~6 ~186 minecraft:short_grass strict
 fill ~168 ~6 ~186 ~177 ~6 ~187 minecraft:grass_block strict
-setblock ~195 ~6 ~187 minecraft:short_grass strict
-setblock ~187 ~6 ~187 minecraft:andesite strict
+setblock ~181 ~6 ~187 minecraft:short_grass strict
+setblock ~190 ~6 ~187 minecraft:short_grass strict
 setblock ~180 ~6 ~188 minecraft:short_grass strict
-setblock ~200 ~6 ~188 minecraft:short_grass strict
 setblock ~199 ~6 ~188 minecraft:poppy strict
 fill ~168 ~6 ~188 ~178 ~6 ~189 minecraft:grass_block strict
-setblock ~191 ~6 ~189 minecraft:poppy strict
+setblock ~193 ~6 ~189 minecraft:short_grass strict
 fill ~158 ~6 ~186 ~167 ~6 ~190 minecraft:dirt strict
+setblock ~202 ~6 ~190 minecraft:short_grass strict
 setblock ~197 ~6 ~190 minecraft:dandelion strict
-setblock ~188 ~6 ~190 minecraft:short_grass strict
 fill ~168 ~6 ~190 ~179 ~6 ~190 minecraft:grass_block strict
+fill ~192 ~6 ~191 ~192 ~12 ~191 minecraft:oak_log strict
 setblock ~198 ~6 ~191 minecraft:short_grass strict
 fill ~167 ~6 ~191 ~179 ~6 ~191 minecraft:grass_block strict
-fill ~192 ~6 ~191 ~192 ~12 ~191 minecraft:oak_log strict
-setblock ~185 ~6 ~192 minecraft:short_grass strict
+setblock ~185 ~6 ~192 minecraft:cornflower strict
 setblock ~195 ~6 ~192 minecraft:short_grass strict
 fill ~167 ~6 ~192 ~180 ~6 ~192 minecraft:grass_block strict
 fill ~158 ~6 ~191 ~166 ~6 ~193 minecraft:dirt strict
@@ -219,24 +187,25 @@ fill ~158 ~6 ~194 ~165 ~6 ~194 minecraft:dirt strict
 fill ~166 ~6 ~194 ~181 ~6 ~194 minecraft:grass_block strict
 fill ~158 ~6 ~195 ~164 ~6 ~195 minecraft:dirt strict
 fill ~165 ~6 ~195 ~181 ~6 ~195 minecraft:grass_block strict
-setblock ~190 ~6 ~195 minecraft:short_grass strict
-setblock ~187 ~6 ~196 minecraft:short_grass strict
+setblock ~182 ~6 ~195 minecraft:short_grass strict
 fill ~158 ~6 ~196 ~163 ~6 ~196 minecraft:dirt strict
 fill ~164 ~6 ~196 ~182 ~6 ~196 minecraft:grass_block strict
 fill ~158 ~6 ~197 ~162 ~6 ~197 minecraft:dirt strict
 fill ~163 ~6 ~197 ~182 ~6 ~197 minecraft:grass_block strict
 fill ~161 ~6 ~198 ~182 ~6 ~198 minecraft:grass_block strict
-fill ~158 ~6 ~198 ~160 ~6 ~198 minecraft:dirt strict
 setblock ~189 ~6 ~198 minecraft:short_grass strict
-setblock ~183 ~6 ~198 minecraft:poppy strict
+setblock ~187 ~6 ~198 minecraft:short_grass strict
+fill ~158 ~6 ~198 ~160 ~6 ~198 minecraft:dirt strict
+setblock ~201 ~6 ~198 minecraft:short_grass strict
 fill ~158 ~6 ~199 ~182 ~6 ~199 minecraft:grass_block strict
-setblock ~186 ~6 ~200 minecraft:short_grass strict
-setblock ~190 ~6 ~200 minecraft:short_grass strict
+setblock ~198 ~6 ~200 minecraft:short_grass strict
+setblock ~185 ~6 ~200 minecraft:short_grass strict
 fill ~158 ~6 ~200 ~183 ~6 ~202 minecraft:grass_block strict
-setblock ~184 ~6 ~202 minecraft:oxeye_daisy strict
+setblock ~193 ~6 ~202 minecraft:oxeye_daisy strict
+setblock ~166 ~7 ~158 minecraft:short_grass strict
+setblock ~168 ~7 ~158 minecraft:short_grass strict
 fill ~158 ~7 ~160 ~176 ~7 ~160 minecraft:gravel strict
 fill ~162 ~7 ~161 ~176 ~7 ~161 minecraft:gravel strict
-setblock ~183 ~7 ~161 minecraft:cobblestone strict
 fill ~158 ~7 ~161 ~161 ~7 ~161 minecraft:grass_block strict
 fill ~165 ~7 ~162 ~176 ~7 ~162 minecraft:gravel strict
 fill ~158 ~7 ~162 ~164 ~7 ~162 minecraft:grass_block strict
@@ -256,7 +225,6 @@ fill ~158 ~7 ~167 ~163 ~7 ~170 minecraft:gravel strict
 setblock ~178 ~7 ~171 minecraft:short_grass strict
 fill ~158 ~7 ~171 ~164 ~7 ~173 minecraft:gravel strict
 fill ~165 ~7 ~171 ~169 ~7 ~173 minecraft:grass_block strict
-fill ~181 ~7 ~173 ~182 ~7 ~173 minecraft:barrel[facing=up] strict
 fill ~170 ~7 ~166 ~176 ~7 ~175 minecraft:gravel strict
 fill ~164 ~7 ~174 ~169 ~7 ~175 minecraft:grass_block strict
 fill ~158 ~7 ~174 ~163 ~7 ~178 minecraft:gravel strict
@@ -265,46 +233,44 @@ fill ~158 ~7 ~179 ~162 ~7 ~181 minecraft:gravel strict
 fill ~163 ~7 ~179 ~168 ~7 ~181 minecraft:grass_block strict
 fill ~169 ~7 ~176 ~176 ~7 ~182 minecraft:gravel strict
 fill ~158 ~7 ~182 ~161 ~7 ~182 minecraft:gravel strict
-fill ~179 ~7 ~182 ~179 ~12 ~182 minecraft:birch_log strict
 fill ~162 ~7 ~182 ~168 ~7 ~183 minecraft:grass_block strict
 fill ~158 ~7 ~183 ~161 ~7 ~183 minecraft:dirt strict
-setblock ~186 ~7 ~184 minecraft:stone strict
-setblock ~187 ~7 ~184 minecraft:cobblestone strict
-setblock ~188 ~7 ~184 minecraft:mossy_cobblestone strict
 setblock ~169 ~7 ~184 minecraft:short_grass strict
-fill ~158 ~7 ~184 ~160 ~7 ~185 minecraft:dirt strict
 fill ~161 ~7 ~184 ~168 ~7 ~185 minecraft:grass_block strict
-fill ~186 ~7 ~185 ~187 ~7 ~185 minecraft:mossy_cobblestone strict
-setblock ~189 ~7 ~185 minecraft:cobblestone strict
-fill ~188 ~7 ~185 ~188 ~7 ~186 minecraft:stone strict
-fill ~160 ~7 ~186 ~167 ~7 ~186 minecraft:grass_block strict
-setblock ~186 ~7 ~186 minecraft:cobblestone strict
-setblock ~175 ~7 ~186 minecraft:short_grass strict
+fill ~158 ~7 ~184 ~160 ~7 ~185 minecraft:dirt strict
 fill ~158 ~7 ~186 ~159 ~7 ~186 minecraft:dirt strict
+fill ~160 ~7 ~186 ~167 ~7 ~186 minecraft:grass_block strict
 fill ~159 ~7 ~187 ~167 ~7 ~187 minecraft:grass_block strict
-setblock ~175 ~7 ~187 minecraft:dandelion strict
 setblock ~158 ~7 ~187 minecraft:dirt strict
+fill ~168 ~7 ~188 ~169 ~7 ~188 minecraft:short_grass strict
 setblock ~171 ~7 ~188 minecraft:dandelion strict
-fill ~175 ~7 ~189 ~175 ~11 ~189 minecraft:dark_oak_log strict
+fill ~175 ~7 ~189 ~175 ~13 ~189 minecraft:dark_oak_log strict
 fill ~158 ~7 ~188 ~167 ~7 ~190 minecraft:grass_block strict
+setblock ~175 ~7 ~191 minecraft:short_grass strict
+setblock ~178 ~7 ~191 minecraft:poppy strict
+setblock ~179 ~7 ~191 minecraft:short_grass strict
 fill ~158 ~7 ~191 ~166 ~7 ~193 minecraft:grass_block strict
-setblock ~178 ~7 ~193 minecraft:short_grass strict
 setblock ~174 ~7 ~193 minecraft:short_grass strict
 setblock ~181 ~7 ~193 minecraft:short_grass strict
 fill ~158 ~7 ~194 ~165 ~7 ~194 minecraft:grass_block strict
-setblock ~166 ~7 ~194 minecraft:short_grass strict
 setblock ~174 ~7 ~194 minecraft:oxeye_daisy strict
 fill ~158 ~7 ~195 ~164 ~7 ~195 minecraft:grass_block strict
-setblock ~181 ~7 ~196 minecraft:cornflower strict
+setblock ~176 ~7 ~195 minecraft:short_grass strict
+setblock ~167 ~7 ~196 minecraft:short_grass strict
 fill ~158 ~7 ~196 ~163 ~7 ~196 minecraft:grass_block strict
+setblock ~181 ~7 ~196 minecraft:cornflower strict
+setblock ~174 ~7 ~196 minecraft:oxeye_daisy strict
 fill ~158 ~7 ~197 ~162 ~7 ~197 minecraft:grass_block strict
+setblock ~169 ~7 ~198 minecraft:dandelion strict
 fill ~158 ~7 ~198 ~160 ~7 ~198 minecraft:grass_block strict
-setblock ~174 ~7 ~198 minecraft:short_grass strict
 setblock ~179 ~7 ~198 minecraft:short_grass strict
-setblock ~163 ~7 ~199 minecraft:short_grass strict
-fill ~158 ~7 ~202 ~159 ~7 ~202 minecraft:short_grass strict
-fill ~158 ~8 ~160 ~175 ~9 ~160 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~174 ~7 ~198 minecraft:short_grass strict
+fill ~173 ~7 ~199 ~174 ~7 ~199 minecraft:short_grass strict
+fill ~167 ~7 ~199 ~167 ~7 ~200 minecraft:short_grass strict
+setblock ~172 ~7 ~201 minecraft:dandelion strict
+setblock ~159 ~7 ~202 minecraft:short_grass strict
 fill ~176 ~8 ~160 ~176 ~9 ~160 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
+fill ~158 ~8 ~160 ~175 ~9 ~160 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~160 ~8 ~164 ~162 ~10 ~165 minecraft:light_gray_concrete strict
 fill ~166 ~8 ~164 ~168 ~10 ~165 minecraft:light_gray_concrete strict
 fill ~172 ~8 ~164 ~174 ~10 ~165 minecraft:light_gray_concrete strict
@@ -315,123 +281,120 @@ fill ~160 ~8 ~176 ~162 ~10 ~177 minecraft:light_gray_concrete strict
 fill ~166 ~8 ~176 ~168 ~10 ~177 minecraft:light_gray_concrete strict
 fill ~172 ~8 ~176 ~174 ~10 ~177 minecraft:light_gray_concrete strict
 fill ~176 ~8 ~161 ~176 ~9 ~181 minecraft:iron_bars[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~158 ~8 ~182 ~160 ~8 ~182 minecraft:iron_bars[east=true,west=true,south=true,north=false,waterlogged=false] strict
-fill ~165 ~8 ~182 ~175 ~9 ~182 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~164 ~8 ~182 ~164 ~9 ~182 minecraft:iron_bars[east=true,west=false,south=false,north=false,waterlogged=false] strict
-fill ~176 ~8 ~182 ~176 ~9 ~182 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
 setblock ~161 ~8 ~182 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
+fill ~158 ~8 ~182 ~160 ~8 ~182 minecraft:iron_bars[east=true,west=true,south=true,north=false,waterlogged=false] strict
+fill ~176 ~8 ~182 ~176 ~9 ~182 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
+fill ~165 ~8 ~182 ~175 ~9 ~182 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~158 ~8 ~183 ~161 ~8 ~183 minecraft:grass_block strict
-setblock ~163 ~8 ~184 minecraft:short_grass strict
 fill ~158 ~8 ~184 ~160 ~8 ~185 minecraft:grass_block strict
 fill ~158 ~8 ~186 ~159 ~8 ~186 minecraft:grass_block strict
-setblock ~162 ~8 ~187 minecraft:short_grass strict
-setblock ~164 ~8 ~187 minecraft:oxeye_daisy strict
 setblock ~158 ~8 ~187 minecraft:grass_block strict
+setblock ~164 ~8 ~187 minecraft:oxeye_daisy strict
+setblock ~166 ~8 ~189 minecraft:short_grass strict
 setblock ~160 ~8 ~189 minecraft:short_grass strict
-setblock ~161 ~8 ~190 minecraft:short_grass strict
-setblock ~162 ~8 ~194 minecraft:short_grass strict
+setblock ~163 ~8 ~193 minecraft:short_grass strict
+fill ~161 ~8 ~194 ~161 ~13 ~194 minecraft:oak_log strict
+setblock ~159 ~8 ~196 minecraft:short_grass strict
 setblock ~161 ~8 ~197 minecraft:cornflower strict
-setblock ~161 ~9 ~182 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false] strict
+fill ~184 ~9 ~163 ~185 ~9 ~163 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~183 ~9 ~164 ~187 ~10 ~164 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~183 ~9 ~165 ~184 ~9 ~165 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~186 ~9 ~165 ~186 ~9 ~167 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~189 ~9 ~168 ~190 ~9 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~187 ~9 ~169 ~189 ~9 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~187 ~9 ~170 ~188 ~10 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~190 ~9 ~170 ~191 ~10 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~187 ~9 ~171 ~191 ~9 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~188 ~9 ~172 ~190 ~11 ~172 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~158 ~9 ~182 ~160 ~9 ~182 minecraft:iron_bars[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~179 ~10 ~160 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~10 ~161 ~180 ~10 ~161 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~10 ~162 ~179 ~11 ~162 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~10 ~163 ~180 ~11 ~163 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~179 ~10 ~164 ~181 ~12 ~164 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~186 ~10 ~167 ~188 ~12 ~167 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~185 ~10 ~168 ~189 ~11 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~188 ~10 ~169 ~189 ~11 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~185 ~10 ~169 ~186 ~11 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~185 ~10 ~170 ~188 ~10 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~186 ~10 ~171 ~188 ~12 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~10 ~172 ~193 ~10 ~172 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~10 ~173 ~195 ~10 ~173 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~191 ~10 ~174 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~194 ~10 ~174 ~195 ~11 ~174 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~191 ~10 ~175 ~195 ~11 ~175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~10 ~176 ~194 ~11 ~176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~10 ~186 ~176 ~12 ~186 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~173 ~10 ~187 ~176 ~10 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~10 ~188 ~178 ~10 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~172 ~10 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~172 ~10 ~189 ~174 ~10 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~176 ~10 ~189 ~178 ~10 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~172 ~10 ~190 ~178 ~10 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~173 ~10 ~191 ~177 ~12 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~10 ~192 ~176 ~12 ~192 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~179 ~11 ~160 ~180 ~12 ~160 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~178 ~11 ~161 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~180 ~11 ~161 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~161 ~11 ~164 minecraft:lightning_rod strict
-setblock ~167 ~11 ~164 minecraft:lightning_rod strict
+setblock ~161 ~9 ~182 minecraft:iron_bars[east=false,west=true,south=false,north=false,waterlogged=false] strict
+fill ~184 ~10 ~163 ~186 ~11 ~163 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~184 ~10 ~165 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~186 ~10 ~165 ~187 ~10 ~165 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~183 ~10 ~166 ~187 ~10 ~166 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~186 ~10 ~167 ~186 ~11 ~167 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~188 ~10 ~168 ~190 ~11 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~187 ~10 ~169 ~191 ~10 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~189 ~10 ~171 ~191 ~10 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~187 ~10 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~193 ~10 ~175 ~194 ~10 ~175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~191 ~10 ~176 ~195 ~11 ~176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~194 ~10 ~177 ~195 ~11 ~177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~191 ~10 ~177 ~192 ~11 ~177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~191 ~10 ~178 ~195 ~11 ~178 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~192 ~10 ~179 ~194 ~12 ~179 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 setblock ~173 ~11 ~164 minecraft:lightning_rod strict
-fill ~193 ~11 ~167 ~195 ~13 ~167 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~11 ~168 ~196 ~12 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~11 ~169 ~193 ~12 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~195 ~11 ~169 ~196 ~12 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~161 ~11 ~170 minecraft:lightning_rod strict
-fill ~192 ~11 ~170 ~196 ~13 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~185 ~11 ~170 ~189 ~11 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~167 ~11 ~170 minecraft:lightning_rod strict
+setblock ~167 ~11 ~164 minecraft:lightning_rod strict
+setblock ~161 ~11 ~164 minecraft:lightning_rod strict
+fill ~183 ~11 ~164 ~187 ~11 ~166 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~188 ~11 ~169 ~191 ~11 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 setblock ~173 ~11 ~170 minecraft:lightning_rod strict
-fill ~193 ~11 ~171 ~195 ~11 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~193 ~13 ~171 ~195 ~13 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~11 ~172 ~194 ~11 ~172 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~191 ~11 ~173 ~195 ~11 ~173 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~191 ~11 ~174 ~192 ~11 ~174 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~161 ~11 ~176 minecraft:lightning_rod strict
-setblock ~167 ~11 ~176 minecraft:lightning_rod strict
+setblock ~167 ~11 ~170 minecraft:lightning_rod strict
+setblock ~161 ~11 ~170 minecraft:lightning_rod strict
+fill ~187 ~11 ~170 ~191 ~11 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~192 ~11 ~175 ~194 ~12 ~175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 setblock ~173 ~11 ~176 minecraft:lightning_rod strict
-fill ~178 ~11 ~180 ~180 ~12 ~180 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~11 ~181 ~181 ~11 ~181 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~13 ~181 ~181 ~13 ~181 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~180 ~11 ~182 ~181 ~11 ~182 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~11 ~183 ~181 ~11 ~183 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~13 ~183 ~181 ~13 ~183 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~11 ~184 ~180 ~12 ~184 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~173 ~11 ~187 ~177 ~11 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~172 ~11 ~188 ~174 ~11 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~176 ~11 ~188 ~178 ~11 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~167 ~11 ~176 minecraft:lightning_rod strict
+setblock ~161 ~11 ~176 minecraft:lightning_rod strict
 fill ~191 ~11 ~189 ~193 ~13 ~189 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~173 ~11 ~190 ~178 ~11 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~190 ~11 ~190 ~191 ~11 ~191 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~193 ~11 ~190 ~194 ~11 ~191 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~190 ~11 ~192 ~194 ~12 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~192 ~11 ~193 ~193 ~11 ~193 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~12 ~161 ~180 ~12 ~163 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~186 ~12 ~168 ~189 ~12 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~185 ~12 ~169 ~189 ~12 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~193 ~12 ~171 ~194 ~12 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~194 ~12 ~172 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~192 ~12 ~172 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~191 ~12 ~173 ~195 ~12 ~175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~194 ~12 ~176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~192 ~12 ~176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~180 ~12 ~181 ~181 ~12 ~183 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~12 ~181 ~178 ~12 ~183 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~12 ~187 ~177 ~12 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~172 ~12 ~188 ~178 ~12 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~184 ~12 ~164 ~186 ~12 ~166 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~188 ~12 ~169 ~190 ~12 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~188 ~12 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~190 ~12 ~171 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~191 ~12 ~176 ~195 ~12 ~178 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~174 ~12 ~186 ~176 ~14 ~186 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~12 ~187 ~177 ~14 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~172 ~12 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~174 ~12 ~188 ~178 ~12 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~176 ~12 ~189 ~177 ~12 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~172 ~12 ~189 ~174 ~13 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~190 ~12 ~190 ~194 ~12 ~190 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~193 ~12 ~191 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~172 ~12 ~190 ~178 ~13 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~12 ~191 ~174 ~12 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~176 ~12 ~191 ~177 ~12 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~190 ~12 ~191 ~191 ~12 ~191 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~193 ~12 ~191 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~162 ~12 ~192 ~162 ~13 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~174 ~12 ~192 ~176 ~13 ~192 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~160 ~12 ~192 ~160 ~13 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~159 ~12 ~193 ~163 ~14 ~193 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~191 ~12 ~193 ~193 ~13 ~193 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~179 ~13 ~161 ~180 ~13 ~163 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~186 ~13 ~168 ~188 ~13 ~168 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~196 ~13 ~168 ~196 ~13 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~13 ~168 ~194 ~13 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~188 ~13 ~169 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~186 ~13 ~170 ~188 ~13 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~192 ~13 ~173 ~194 ~13 ~175 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~13 ~180 ~179 ~13 ~180 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~13 ~182 ~180 ~13 ~182 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~180 ~13 ~184 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~13 ~187 ~176 ~13 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~173 ~13 ~188 ~177 ~13 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~174 ~13 ~191 ~176 ~13 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~162 ~12 ~194 ~163 ~12 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~159 ~12 ~194 ~160 ~12 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~160 ~12 ~196 ~162 ~12 ~196 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~192 ~13 ~176 ~194 ~13 ~176 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~193 ~13 ~177 ~194 ~13 ~177 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~192 ~13 ~178 ~194 ~13 ~178 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~13 ~188 ~178 ~13 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~176 ~13 ~189 ~178 ~13 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~13 ~191 ~177 ~13 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~190 ~13 ~190 ~194 ~13 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~193 ~14 ~168 ~195 ~14 ~170 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~14 ~181 ~180 ~14 ~181 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~178 ~14 ~182 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~180 ~14 ~182 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~178 ~14 ~183 ~180 ~14 ~183 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~162 ~13 ~194 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~159 ~13 ~194 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~159 ~13 ~195 ~163 ~13 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~161 ~13 ~196 ~162 ~13 ~196 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~172 ~14 ~188 ~178 ~14 ~188 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~172 ~14 ~189 ~176 ~14 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~178 ~14 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~177 ~14 ~190 ~178 ~14 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~172 ~14 ~190 ~175 ~14 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~174 ~14 ~191 ~176 ~15 ~191 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
 fill ~191 ~14 ~190 ~193 ~14 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~160 ~14 ~192 ~162 ~14 ~192 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~175 ~14 ~192 ~176 ~14 ~192 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~163 ~14 ~194 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~159 ~14 ~194 ~161 ~14 ~194 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~159 ~14 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~161 ~14 ~195 ~163 ~14 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~162 ~14 ~196 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~160 ~14 ~196 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~174 ~15 ~187 ~176 ~15 ~187 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~15 ~188 ~177 ~15 ~189 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~177 ~15 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~173 ~15 ~190 ~174 ~15 ~190 minecraft:dark_oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~160 ~15 ~193 ~162 ~15 ~195 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict

@@ -89,8 +89,8 @@ setblock ~-87 ~9 ~-167 minecraft:oak_fence[east=false,west=false,south=false,nor
 setblock ~-92 ~9 ~-167 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
 setblock ~-92 ~9 ~-166 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false] strict
 setblock ~-88 ~9 ~-166 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
-setblock ~-88 ~9 ~-165 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false] strict
 setblock ~-93 ~9 ~-165 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
+setblock ~-88 ~9 ~-165 minecraft:oak_fence[east=false,west=false,south=false,north=true,waterlogged=false] strict
 setblock ~-89 ~9 ~-164 minecraft:oak_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
 setblock ~-93 ~9 ~-164 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false] strict
 setblock ~-89 ~9 ~-163 minecraft:oak_fence[east=false,west=false,south=true,north=true,waterlogged=false] strict

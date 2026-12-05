@@ -5,13 +5,15 @@ execute positioned ~38 ~-24 ~78 run kill @e[type=minecraft:marker,tag=br.chest,d
 execute positioned ~38 ~-24 ~78 run kill @e[type=minecraft:marker,tag=br.ore,dx=39,dy=84,dz=39]
 scoreboard players set #stage oa.map2 2
 scoreboard players set #expectedc oa.map2 0
-scoreboard players set #expectedo oa.map2 2
+scoreboard players set #expectedo oa.map2 4
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
-execute positioned ~66 ~6 ~99 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~64 ~5 ~97 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~69 ~6 ~96 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~70 ~5 ~94 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~57 ~6 ~115 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
+execute positioned ~55 ~5 ~116 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
 execute unless score #localc oa.map2 matches 0 run return run function oa:map/internal/job/failed
-execute unless score #localo oa.map2 matches 2 run return run function oa:map/internal/job/failed
+execute unless score #localo oa.map2 matches 4 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2
 scoreboard players operation #ores oa.map2 += #localo oa.map2
 function oa:map/internal/tiles/release/76

@@ -543,8 +543,16 @@ def export(ROOT, key, dim, label, cv, kit, places, HEAD, Y0, TOP, SEED, tiles_di
             fb = cv.get(x + dx, yy, z + dz)
             if any(t in fb for t in ('barrel', 'planks', 'crafting_table', 'bookshelf', 'hay_block', 'composter', 'smoker', 'furnace', 'loom', 'flower_pot', 'cauldron')):
                 cv.put(x + dx, yy, z + dz, 'minecraft:air')
+    # 1.9.311：入ると出られない場所を探し、小さな窪み（水なし40マス以下）は床を上げて埋める。残りは記録して表示する
+    import trapcheck as tc
+    sp = min(cv.spawns, key=lambda s: s[0] * s[0] + s[2] * s[2]) if cv.spawns else (0, 0, 0)
+    t_fill, t_walk, t_groups, t_cells = tc.fill_small(cv, (sp[0], sp[2]), keep=cv.chests + cv.riches)
+    print('traps: filled', t_fill, 'remaining cells', t_cells, t_groups[:5])
     rep, det = kit.check(**(check_kw or {}))
+    det = dict(det) if isinstance(det, dict) else {'check': det}
+    det['traps'] = t_groups
     out_rep = dict(rep); out_rep['places'] = len(places); out_rep['landmarks'] = len(landmarks(kit))
+    out_rep['trap_filled'] = t_fill; out_rep['trap_cells'] = t_cells
     out_rep['gen_seconds'] = round(time.time() - t0, 1) if t0 else None
     os.makedirs(f"{ROOT}/work/renewal", exist_ok=True)
     json.dump({'report': out_rep, 'details': det}, open(f"{ROOT}/work/renewal/check_{key}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)

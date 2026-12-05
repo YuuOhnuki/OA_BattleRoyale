@@ -150,22 +150,48 @@ setblock ~72 ~-32 ~167 minecraft:clay strict
 fill ~77 ~-32 ~167 ~77 ~-32 ~168 minecraft:gravel strict
 fill ~75 ~-32 ~168 ~76 ~-32 ~168 minecraft:clay strict
 fill ~45 ~-31 ~158 ~52 ~-31 ~158 minecraft:stone strict
-fill ~53 ~-31 ~158 ~56 ~-31 ~158 minecraft:deepslate strict
+fill ~53 ~-31 ~158 ~54 ~-31 ~158 minecraft:deepslate strict
+fill ~55 ~-31 ~158 ~56 ~-31 ~158 minecraft:gravel strict
 fill ~45 ~-31 ~159 ~53 ~-31 ~159 minecraft:stone strict
-fill ~54 ~-31 ~159 ~57 ~-31 ~159 minecraft:deepslate strict
-fill ~55 ~-31 ~160 ~59 ~-31 ~160 minecraft:deepslate strict
+fill ~56 ~-31 ~159 ~57 ~-31 ~159 minecraft:stone strict
+fill ~54 ~-31 ~159 ~55 ~-31 ~159 minecraft:deepslate strict
 fill ~45 ~-31 ~160 ~54 ~-31 ~160 minecraft:stone strict
-fill ~45 ~-31 ~161 ~60 ~-31 ~161 minecraft:stone strict
-fill ~45 ~-31 ~162 ~62 ~-31 ~162 minecraft:stone strict
-fill ~45 ~-31 ~163 ~63 ~-31 ~163 minecraft:stone strict
-fill ~45 ~-31 ~164 ~65 ~-31 ~164 minecraft:stone strict
-fill ~45 ~-31 ~165 ~67 ~-31 ~165 minecraft:stone strict
-fill ~45 ~-31 ~166 ~69 ~-31 ~166 minecraft:stone strict
+fill ~55 ~-31 ~160 ~56 ~-31 ~160 minecraft:deepslate strict
+setblock ~58 ~-31 ~160 minecraft:stone strict
+setblock ~59 ~-31 ~160 minecraft:gravel strict
+setblock ~57 ~-31 ~160 minecraft:gravel strict
+setblock ~60 ~-31 ~161 minecraft:stone strict
+fill ~45 ~-31 ~161 ~57 ~-31 ~161 minecraft:stone strict
+fill ~58 ~-31 ~161 ~59 ~-31 ~161 minecraft:gravel strict
+setblock ~62 ~-31 ~162 minecraft:stone strict
+fill ~60 ~-31 ~162 ~61 ~-31 ~162 minecraft:gravel strict
+fill ~45 ~-31 ~162 ~59 ~-31 ~162 minecraft:stone strict
+fill ~61 ~-31 ~163 ~62 ~-31 ~163 minecraft:gravel strict
+setblock ~63 ~-31 ~163 minecraft:stone strict
+fill ~45 ~-31 ~163 ~60 ~-31 ~163 minecraft:stone strict
+setblock ~63 ~-31 ~164 minecraft:gravel strict
+fill ~64 ~-31 ~164 ~65 ~-31 ~164 minecraft:stone strict
+fill ~45 ~-31 ~164 ~62 ~-31 ~164 minecraft:stone strict
+fill ~65 ~-31 ~165 ~67 ~-31 ~165 minecraft:gravel strict
+fill ~45 ~-31 ~165 ~64 ~-31 ~165 minecraft:stone strict
+fill ~68 ~-31 ~166 ~69 ~-31 ~166 minecraft:gravel strict
+fill ~45 ~-31 ~166 ~65 ~-31 ~166 minecraft:stone strict
+setblock ~67 ~-31 ~166 minecraft:stone strict
+setblock ~66 ~-31 ~166 minecraft:gravel strict
 fill ~38 ~-31 ~158 ~44 ~-31 ~167 minecraft:deepslate strict
 fill ~45 ~-31 ~167 ~71 ~-31 ~167 minecraft:stone strict
-fill ~44 ~-31 ~168 ~74 ~-31 ~168 minecraft:stone strict
+fill ~72 ~-31 ~168 ~74 ~-31 ~168 minecraft:gravel strict
+setblock ~70 ~-31 ~168 minecraft:gravel strict
+setblock ~71 ~-31 ~168 minecraft:stone strict
+fill ~44 ~-31 ~168 ~69 ~-31 ~168 minecraft:stone strict
+fill ~44 ~-31 ~169 ~71 ~-31 ~169 minecraft:stone strict
+setblock ~72 ~-31 ~169 minecraft:gravel strict
+fill ~76 ~-31 ~169 ~77 ~-31 ~169 minecraft:gravel strict
+fill ~73 ~-31 ~169 ~75 ~-31 ~169 minecraft:stone strict
 fill ~38 ~-31 ~168 ~43 ~-31 ~170 minecraft:deepslate strict
-fill ~44 ~-31 ~169 ~77 ~-31 ~170 minecraft:stone strict
+setblock ~77 ~-31 ~170 minecraft:stone strict
+fill ~44 ~-31 ~170 ~75 ~-31 ~170 minecraft:stone strict
+setblock ~76 ~-31 ~170 minecraft:gravel strict
 fill ~38 ~-31 ~171 ~42 ~-31 ~171 minecraft:deepslate strict
 fill ~43 ~-31 ~171 ~77 ~-31 ~171 minecraft:stone strict
 fill ~44 ~-31 ~172 ~77 ~-31 ~172 minecraft:stone strict
@@ -200,95 +226,80 @@ fill ~57 ~-31 ~184 ~64 ~-31 ~184 minecraft:stone strict
 fill ~40 ~-31 ~184 ~56 ~-27 ~184 minecraft:deepslate strict
 fill ~65 ~-31 ~184 ~74 ~-27 ~184 minecraft:deepslate strict
 fill ~61 ~-31 ~185 ~62 ~-30 ~185 minecraft:stone strict
-fill ~63 ~-31 ~185 ~75 ~-29 ~185 minecraft:deepslate strict
-fill ~63 ~-27 ~185 ~75 ~-27 ~185 minecraft:deepslate strict
+fill ~63 ~-31 ~185 ~75 ~-27 ~185 minecraft:deepslate strict
 fill ~39 ~-31 ~185 ~60 ~-27 ~185 minecraft:deepslate strict
 fill ~76 ~-31 ~185 ~77 ~-31 ~187 minecraft:stone strict
-fill ~38 ~-31 ~186 ~75 ~-30 ~187 minecraft:deepslate strict
+fill ~38 ~-31 ~186 ~75 ~-27 ~187 minecraft:deepslate strict
 fill ~77 ~-31 ~188 ~77 ~-31 ~189 minecraft:stone strict
 fill ~38 ~-31 ~188 ~76 ~-27 ~189 minecraft:deepslate strict
 fill ~38 ~-31 ~190 ~77 ~-27 ~202 minecraft:deepslate strict
 setblock ~54 ~-30 ~158 minecraft:stone strict
 setblock ~42 ~-30 ~158 minecraft:gravel strict
 fill ~46 ~-30 ~158 ~48 ~-30 ~158 minecraft:gravel strict
-fill ~55 ~-30 ~158 ~56 ~-30 ~158 minecraft:gravel strict
 fill ~50 ~-30 ~158 ~53 ~-30 ~158 minecraft:gravel strict
 fill ~43 ~-30 ~158 ~45 ~-30 ~158 minecraft:stone strict
 setblock ~49 ~-30 ~158 minecraft:stone strict
 fill ~38 ~-30 ~158 ~41 ~-30 ~158 minecraft:deepslate strict
 fill ~48 ~-30 ~159 ~51 ~-30 ~159 minecraft:stone strict
 fill ~54 ~-30 ~159 ~55 ~-30 ~159 minecraft:gravel strict
-fill ~56 ~-30 ~159 ~57 ~-30 ~159 minecraft:stone strict
 setblock ~53 ~-30 ~159 minecraft:stone strict
 fill ~38 ~-30 ~159 ~42 ~-30 ~159 minecraft:deepslate strict
 setblock ~52 ~-30 ~159 minecraft:gravel strict
 fill ~43 ~-30 ~159 ~47 ~-30 ~159 minecraft:gravel strict
 setblock ~44 ~-30 ~160 minecraft:gravel strict
 setblock ~45 ~-30 ~160 minecraft:stone strict
-setblock ~58 ~-30 ~160 minecraft:stone strict
 fill ~52 ~-30 ~160 ~53 ~-30 ~160 minecraft:stone strict
 fill ~46 ~-30 ~160 ~51 ~-30 ~160 minecraft:gravel strict
-setblock ~59 ~-30 ~160 minecraft:gravel strict
-fill ~54 ~-30 ~160 ~57 ~-30 ~160 minecraft:gravel strict
+fill ~54 ~-30 ~160 ~56 ~-30 ~160 minecraft:gravel strict
 fill ~44 ~-30 ~161 ~45 ~-30 ~161 minecraft:gravel strict
-setblock ~60 ~-30 ~161 minecraft:stone strict
 fill ~46 ~-30 ~161 ~47 ~-30 ~161 minecraft:stone strict
-fill ~55 ~-30 ~161 ~59 ~-30 ~161 minecraft:gravel strict
 fill ~48 ~-30 ~161 ~50 ~-30 ~161 minecraft:gravel strict
+fill ~55 ~-30 ~161 ~57 ~-30 ~161 minecraft:gravel strict
 fill ~51 ~-30 ~161 ~54 ~-30 ~161 minecraft:stone strict
 fill ~58 ~-30 ~162 ~59 ~-30 ~162 minecraft:stone strict
-fill ~60 ~-30 ~162 ~61 ~-30 ~162 minecraft:gravel strict
 fill ~49 ~-30 ~162 ~54 ~-30 ~162 minecraft:stone strict
 setblock ~56 ~-30 ~162 minecraft:stone strict
 setblock ~57 ~-30 ~162 minecraft:gravel strict
 setblock ~48 ~-30 ~162 minecraft:gravel strict
-setblock ~62 ~-30 ~162 minecraft:stone strict
 setblock ~55 ~-30 ~162 minecraft:gravel strict
 setblock ~47 ~-30 ~162 minecraft:stone strict
 fill ~45 ~-30 ~162 ~46 ~-30 ~162 minecraft:gravel strict
 fill ~57 ~-30 ~163 ~58 ~-30 ~163 minecraft:stone strict
 fill ~47 ~-30 ~163 ~51 ~-30 ~163 minecraft:stone strict
-fill ~59 ~-30 ~163 ~62 ~-30 ~163 minecraft:gravel strict
 fill ~55 ~-30 ~163 ~56 ~-30 ~163 minecraft:gravel strict
 fill ~53 ~-30 ~163 ~54 ~-30 ~163 minecraft:stone strict
-setblock ~63 ~-30 ~163 minecraft:stone strict
 setblock ~46 ~-30 ~163 minecraft:clay strict
 setblock ~52 ~-30 ~163 minecraft:gravel strict
 fill ~45 ~-30 ~163 ~45 ~-30 ~164 minecraft:stone strict
+fill ~59 ~-30 ~163 ~60 ~-30 ~164 minecraft:gravel strict
 setblock ~61 ~-30 ~164 minecraft:stone strict
 fill ~54 ~-30 ~164 ~55 ~-30 ~164 minecraft:stone strict
+setblock ~62 ~-30 ~164 minecraft:gravel strict
 fill ~56 ~-30 ~164 ~57 ~-30 ~164 minecraft:gravel strict
 setblock ~46 ~-30 ~164 minecraft:gravel strict
 setblock ~53 ~-30 ~164 minecraft:gravel strict
 setblock ~52 ~-30 ~164 minecraft:stone strict
 setblock ~58 ~-30 ~164 minecraft:stone strict
-fill ~64 ~-30 ~164 ~65 ~-30 ~164 minecraft:stone strict
 fill ~49 ~-30 ~164 ~50 ~-30 ~164 minecraft:stone strict
-fill ~59 ~-30 ~164 ~60 ~-30 ~164 minecraft:gravel strict
 setblock ~48 ~-30 ~164 minecraft:gravel strict
 setblock ~51 ~-30 ~164 minecraft:gravel strict
-fill ~62 ~-30 ~164 ~63 ~-30 ~164 minecraft:gravel strict
 setblock ~47 ~-30 ~164 minecraft:stone strict
-fill ~65 ~-30 ~165 ~67 ~-30 ~165 minecraft:gravel strict
 fill ~49 ~-30 ~165 ~51 ~-30 ~165 minecraft:gravel strict
 fill ~52 ~-30 ~165 ~55 ~-30 ~165 minecraft:stone strict
 fill ~46 ~-30 ~165 ~48 ~-30 ~165 minecraft:stone strict
 fill ~56 ~-30 ~165 ~58 ~-30 ~165 minecraft:gravel strict
-fill ~59 ~-30 ~165 ~64 ~-30 ~165 minecraft:stone strict
+fill ~59 ~-30 ~165 ~63 ~-30 ~165 minecraft:stone strict
 setblock ~45 ~-30 ~165 minecraft:gravel strict
-fill ~68 ~-30 ~166 ~69 ~-30 ~166 minecraft:gravel strict
 fill ~58 ~-30 ~166 ~60 ~-30 ~166 minecraft:stone strict
 fill ~56 ~-30 ~166 ~57 ~-30 ~166 minecraft:gravel strict
 fill ~45 ~-30 ~166 ~49 ~-30 ~166 minecraft:stone strict
 setblock ~55 ~-30 ~166 minecraft:stone strict
 fill ~61 ~-30 ~166 ~63 ~-30 ~166 minecraft:gravel strict
-setblock ~67 ~-30 ~166 minecraft:stone strict
 setblock ~54 ~-30 ~166 minecraft:gravel strict
-fill ~65 ~-30 ~166 ~66 ~-30 ~166 minecraft:gravel strict
 fill ~38 ~-30 ~160 ~43 ~-30 ~167 minecraft:deepslate strict
 fill ~44 ~-30 ~162 ~44 ~-30 ~167 minecraft:moss_block strict
 fill ~64 ~-30 ~166 ~64 ~-30 ~167 minecraft:stone strict
-fill ~68 ~-30 ~167 ~71 ~-30 ~167 minecraft:stone strict
+fill ~65 ~-30 ~166 ~65 ~-30 ~167 minecraft:gravel strict
 fill ~47 ~-30 ~167 ~48 ~-30 ~167 minecraft:gravel strict
 fill ~58 ~-30 ~167 ~59 ~-30 ~167 minecraft:gravel strict
 setblock ~66 ~-30 ~167 minecraft:stone strict
@@ -296,37 +307,31 @@ setblock ~46 ~-30 ~167 minecraft:stone strict
 fill ~62 ~-30 ~167 ~63 ~-30 ~167 minecraft:gravel strict
 setblock ~49 ~-30 ~167 minecraft:clay strict
 setblock ~45 ~-30 ~167 minecraft:gravel strict
-setblock ~65 ~-30 ~167 minecraft:gravel strict
 setblock ~67 ~-30 ~167 minecraft:gravel strict
 fill ~54 ~-30 ~167 ~56 ~-30 ~167 minecraft:gravel strict
 fill ~60 ~-30 ~167 ~61 ~-30 ~167 minecraft:stone strict
 setblock ~57 ~-30 ~167 minecraft:stone strict
 fill ~51 ~-30 ~166 ~53 ~-30 ~168 minecraft:stone strict
 fill ~50 ~-30 ~166 ~50 ~-30 ~168 minecraft:gravel strict
+fill ~64 ~-30 ~168 ~65 ~-30 ~168 minecraft:gravel strict
 fill ~56 ~-30 ~168 ~57 ~-30 ~168 minecraft:gravel strict
 setblock ~55 ~-30 ~168 minecraft:stone strict
-fill ~46 ~-30 ~168 ~47 ~-30 ~168 minecraft:clay strict
-setblock ~54 ~-30 ~168 minecraft:gravel strict
-fill ~61 ~-30 ~168 ~62 ~-30 ~168 minecraft:gravel strict
-fill ~72 ~-30 ~168 ~74 ~-30 ~168 minecraft:gravel strict
-setblock ~48 ~-30 ~168 minecraft:gravel strict
-fill ~64 ~-30 ~168 ~65 ~-30 ~168 minecraft:gravel strict
 fill ~58 ~-30 ~168 ~60 ~-30 ~168 minecraft:stone strict
-setblock ~70 ~-30 ~168 minecraft:gravel strict
-setblock ~71 ~-30 ~168 minecraft:stone strict
-fill ~44 ~-30 ~168 ~45 ~-30 ~168 minecraft:stone strict
-setblock ~69 ~-30 ~168 minecraft:stone strict
 setblock ~63 ~-30 ~168 minecraft:stone strict
+fill ~46 ~-30 ~168 ~47 ~-30 ~168 minecraft:clay strict
+setblock ~48 ~-30 ~168 minecraft:gravel strict
+fill ~44 ~-30 ~168 ~45 ~-30 ~168 minecraft:stone strict
+setblock ~54 ~-30 ~168 minecraft:gravel strict
 fill ~66 ~-30 ~168 ~67 ~-30 ~168 minecraft:stone strict
+setblock ~69 ~-30 ~168 minecraft:stone strict
 setblock ~68 ~-30 ~168 minecraft:gravel strict
+fill ~61 ~-30 ~168 ~62 ~-30 ~168 minecraft:gravel strict
 fill ~49 ~-30 ~168 ~49 ~-30 ~169 minecraft:stone strict
 fill ~63 ~-30 ~169 ~64 ~-30 ~169 minecraft:stone strict
 fill ~67 ~-30 ~169 ~69 ~-30 ~169 minecraft:stone strict
 fill ~60 ~-30 ~169 ~62 ~-30 ~169 minecraft:gravel strict
-fill ~73 ~-30 ~169 ~75 ~-30 ~169 minecraft:stone strict
-fill ~76 ~-30 ~169 ~77 ~-30 ~169 minecraft:gravel strict
+fill ~70 ~-30 ~169 ~71 ~-30 ~169 minecraft:gravel strict
 fill ~65 ~-30 ~169 ~66 ~-30 ~169 minecraft:gravel strict
-fill ~70 ~-30 ~169 ~72 ~-30 ~169 minecraft:gravel strict
 fill ~51 ~-30 ~169 ~52 ~-30 ~169 minecraft:gravel strict
 fill ~53 ~-30 ~169 ~59 ~-30 ~169 minecraft:stone strict
 fill ~44 ~-30 ~169 ~48 ~-30 ~169 minecraft:clay strict
@@ -335,15 +340,13 @@ fill ~43 ~-30 ~168 ~43 ~-30 ~170 minecraft:moss_block strict
 fill ~38 ~-30 ~168 ~42 ~-30 ~170 minecraft:deepslate strict
 setblock ~71 ~-30 ~170 minecraft:gravel strict
 setblock ~48 ~-30 ~170 minecraft:stone strict
+setblock ~74 ~-30 ~170 minecraft:stone strict
 setblock ~73 ~-30 ~170 minecraft:gravel strict
-setblock ~76 ~-30 ~170 minecraft:gravel strict
 setblock ~53 ~-30 ~170 minecraft:stone strict
 fill ~57 ~-30 ~170 ~60 ~-30 ~170 minecraft:gravel strict
 setblock ~61 ~-30 ~170 minecraft:stone strict
 fill ~50 ~-30 ~170 ~51 ~-30 ~170 minecraft:stone strict
 setblock ~46 ~-30 ~170 minecraft:clay strict
-setblock ~77 ~-30 ~170 minecraft:stone strict
-fill ~74 ~-30 ~170 ~75 ~-30 ~170 minecraft:stone strict
 fill ~54 ~-30 ~170 ~55 ~-30 ~170 minecraft:gravel strict
 setblock ~72 ~-30 ~170 minecraft:stone strict
 fill ~63 ~-30 ~170 ~70 ~-30 ~170 minecraft:stone strict
@@ -580,57 +583,83 @@ setblock ~77 ~-30 ~186 minecraft:gravel strict
 setblock ~76 ~-30 ~186 minecraft:clay strict
 fill ~76 ~-30 ~187 ~77 ~-30 ~187 minecraft:clay strict
 fill ~77 ~-30 ~188 ~77 ~-30 ~189 minecraft:clay strict
-fill ~38 ~-29 ~158 ~41 ~-29 ~158 minecraft:moss_block strict
-fill ~38 ~-29 ~159 ~42 ~-29 ~159 minecraft:moss_block strict
-fill ~50 ~-29 ~158 ~50 ~-29 ~160 minecraft:mossy_cobblestone strict
+setblock ~43 ~-29 ~158 minecraft:stone strict
+setblock ~45 ~-29 ~158 minecraft:stone strict
+setblock ~44 ~-29 ~158 minecraft:mossy_cobblestone strict
+fill ~38 ~-29 ~158 ~42 ~-29 ~159 minecraft:moss_block strict
+setblock ~50 ~-29 ~160 minecraft:stone strict
+setblock ~52 ~-29 ~161 minecraft:mossy_cobblestone strict
+setblock ~48 ~-29 ~161 minecraft:andesite strict
+setblock ~51 ~-29 ~161 minecraft:stone strict
+fill ~50 ~-29 ~161 ~50 ~-29 ~162 minecraft:andesite strict
+fill ~49 ~-29 ~161 ~49 ~-29 ~162 minecraft:mossy_cobblestone strict
+fill ~51 ~-29 ~162 ~52 ~-29 ~162 minecraft:mossy_cobblestone strict
+fill ~48 ~-29 ~162 ~48 ~-29 ~163 minecraft:stone strict
+fill ~55 ~-29 ~163 ~59 ~-29 ~163 minecraft:mossy_cobblestone strict
+fill ~49 ~-29 ~163 ~51 ~-29 ~163 minecraft:andesite strict
 fill ~38 ~-29 ~160 ~43 ~-29 ~164 minecraft:moss_block strict
 fill ~44 ~-29 ~162 ~44 ~-29 ~164 minecraft:rooted_dirt strict
+setblock ~51 ~-29 ~164 minecraft:mossy_cobblestone strict
+setblock ~50 ~-29 ~164 minecraft:stone strict
 fill ~38 ~-29 ~165 ~44 ~-29 ~166 minecraft:moss_block strict
 setblock ~44 ~-29 ~167 minecraft:rooted_dirt strict
+fill ~55 ~-29 ~168 ~56 ~-12 ~168 minecraft:stone strict
+fill ~61 ~-29 ~169 ~62 ~-12 ~169 minecraft:stone strict
 fill ~38 ~-29 ~167 ~43 ~-29 ~170 minecraft:moss_block strict
+fill ~54 ~-29 ~169 ~56 ~-13 ~170 minecraft:stone strict
+fill ~70 ~-29 ~170 ~74 ~-29 ~170 minecraft:mossy_cobblestone strict
+fill ~61 ~-29 ~170 ~63 ~-12 ~170 minecraft:stone strict
 fill ~38 ~-29 ~171 ~41 ~-29 ~171 minecraft:moss_block strict
+fill ~62 ~-29 ~171 ~62 ~-12 ~171 minecraft:stone strict
 setblock ~42 ~-29 ~171 minecraft:rooted_dirt strict
-fill ~72 ~-29 ~169 ~72 ~-29 ~172 minecraft:mossy_cobblestone strict
-fill ~43 ~-29 ~172 ~43 ~-27 ~172 minecraft:deepslate strict
-fill ~52 ~-29 ~172 ~54 ~-29 ~172 minecraft:mossy_cobblestone strict
+setblock ~47 ~-29 ~172 minecraft:mossy_cobblestone strict
 fill ~38 ~-29 ~172 ~42 ~-29 ~172 minecraft:moss_block strict
-fill ~49 ~-29 ~170 ~49 ~-29 ~174 minecraft:mossy_cobblestone strict
-fill ~65 ~-29 ~174 ~67 ~-29 ~174 minecraft:mossy_cobblestone strict
-fill ~70 ~-29 ~175 ~71 ~-29 ~175 minecraft:mossy_cobblestone strict
+fill ~43 ~-29 ~172 ~43 ~-27 ~172 minecraft:deepslate strict
+fill ~48 ~-29 ~172 ~49 ~-29 ~172 minecraft:andesite strict
+setblock ~50 ~-29 ~173 minecraft:stone strict
+fill ~47 ~-29 ~173 ~49 ~-29 ~173 minecraft:andesite strict
+setblock ~48 ~-29 ~174 minecraft:mossy_cobblestone strict
+setblock ~47 ~-29 ~174 minecraft:andesite strict
+setblock ~49 ~-29 ~174 minecraft:andesite strict
+fill ~62 ~-29 ~174 ~63 ~-13 ~174 minecraft:stone strict
+fill ~54 ~-29 ~175 ~55 ~-15 ~175 minecraft:stone strict
+fill ~61 ~-29 ~175 ~63 ~-14 ~175 minecraft:stone strict
 fill ~38 ~-29 ~173 ~43 ~-29 ~176 minecraft:moss_block strict
-fill ~72 ~-29 ~175 ~72 ~-29 ~176 minecraft:stone strict
-fill ~71 ~-29 ~176 ~71 ~-28 ~177 minecraft:mossy_cobblestone strict
-fill ~70 ~-29 ~176 ~70 ~-29 ~177 minecraft:andesite strict
-setblock ~72 ~-29 ~177 minecraft:andesite strict
-setblock ~61 ~-29 ~177 minecraft:chest[facing=west,type=single,waterlogged=false] strict
-setblock ~62 ~-29 ~177 minecraft:barrel[facing=up,open=false] strict
+fill ~53 ~-29 ~176 ~55 ~-16 ~176 minecraft:stone strict
+fill ~62 ~-29 ~176 ~62 ~-14 ~176 minecraft:stone strict
+fill ~54 ~-29 ~177 ~54 ~-17 ~177 minecraft:stone strict
 fill ~38 ~-29 ~177 ~42 ~-29 ~178 minecraft:moss_block strict
-fill ~54 ~-29 ~178 ~56 ~-19 ~179 minecraft:stone strict
-fill ~54 ~-29 ~180 ~55 ~-21 ~180 minecraft:stone strict
-setblock ~75 ~-29 ~186 minecraft:deepslate_redstone_ore strict
-fill ~38 ~-29 ~186 ~74 ~-29 ~186 minecraft:deepslate strict
-fill ~38 ~-29 ~187 ~75 ~-29 ~187 minecraft:deepslate strict
+fill ~69 ~-29 ~179 ~72 ~-29 ~179 minecraft:mossy_cobblestone strict
+fill ~58 ~-29 ~179 ~60 ~-29 ~179 minecraft:mossy_cobblestone strict
 setblock ~40 ~-28 ~158 minecraft:rooted_dirt strict
 setblock ~39 ~-28 ~158 minecraft:moss_block strict
-setblock ~41 ~-28 ~158 minecraft:moss_block strict
+fill ~41 ~-28 ~158 ~42 ~-28 ~158 minecraft:moss_block strict
 setblock ~38 ~-28 ~158 minecraft:rooted_dirt strict
-fill ~50 ~-28 ~158 ~50 ~-28 ~160 minecraft:mossy_cobblestone_slab strict
 fill ~41 ~-28 ~159 ~42 ~-28 ~160 minecraft:rooted_dirt strict
 fill ~38 ~-28 ~159 ~39 ~-28 ~160 minecraft:rooted_dirt strict
 fill ~40 ~-28 ~159 ~40 ~-28 ~160 minecraft:moss_block strict
 fill ~43 ~-28 ~160 ~43 ~-28 ~161 minecraft:moss_block strict
 fill ~39 ~-28 ~161 ~42 ~-28 ~161 minecraft:rooted_dirt strict
+setblock ~51 ~-28 ~161 minecraft:mossy_cobblestone strict
+fill ~49 ~-28 ~161 ~50 ~-28 ~161 minecraft:stone strict
 setblock ~38 ~-28 ~161 minecraft:moss_block strict
+setblock ~49 ~-28 ~162 minecraft:andesite strict
+setblock ~51 ~-28 ~162 minecraft:andesite strict
 setblock ~40 ~-28 ~162 minecraft:rooted_dirt strict
 fill ~38 ~-28 ~162 ~39 ~-28 ~162 minecraft:moss_block strict
 fill ~41 ~-28 ~162 ~43 ~-28 ~162 minecraft:moss_block strict
+setblock ~50 ~-28 ~162 minecraft:mossy_cobblestone strict
 setblock ~41 ~-28 ~163 minecraft:rooted_dirt strict
-fill ~42 ~-28 ~163 ~43 ~-28 ~163 minecraft:moss_block strict
+setblock ~51 ~-28 ~163 minecraft:mossy_cobblestone strict
+fill ~49 ~-28 ~163 ~50 ~-28 ~163 minecraft:andesite strict
+fill ~55 ~-28 ~163 ~59 ~-28 ~163 minecraft:mossy_cobblestone_slab strict
 fill ~38 ~-28 ~163 ~40 ~-28 ~163 minecraft:moss_block strict
+fill ~42 ~-28 ~163 ~43 ~-28 ~163 minecraft:moss_block strict
+setblock ~43 ~-28 ~164 minecraft:rooted_dirt strict
 setblock ~40 ~-28 ~164 minecraft:rooted_dirt strict
 fill ~41 ~-28 ~164 ~42 ~-28 ~164 minecraft:moss_block strict
 fill ~38 ~-28 ~164 ~39 ~-28 ~164 minecraft:moss_block strict
-setblock ~43 ~-28 ~164 minecraft:rooted_dirt strict
+setblock ~50 ~-28 ~164 minecraft:mossy_cobblestone strict
 fill ~38 ~-28 ~165 ~39 ~-28 ~165 minecraft:rooted_dirt strict
 fill ~40 ~-28 ~165 ~43 ~-28 ~165 minecraft:moss_block strict
 setblock ~42 ~-28 ~166 minecraft:rooted_dirt strict
@@ -640,27 +669,29 @@ fill ~43 ~-28 ~166 ~43 ~-28 ~167 minecraft:moss_block strict
 fill ~41 ~-28 ~167 ~42 ~-28 ~167 minecraft:rooted_dirt strict
 fill ~38 ~-28 ~167 ~40 ~-28 ~167 minecraft:moss_block strict
 fill ~38 ~-28 ~168 ~39 ~-28 ~168 minecraft:rooted_dirt strict
-setblock ~40 ~-28 ~168 minecraft:moss_block strict
 setblock ~41 ~-28 ~168 minecraft:rooted_dirt strict
 setblock ~42 ~-28 ~168 minecraft:moss_block strict
+setblock ~40 ~-28 ~168 minecraft:moss_block strict
+fill ~39 ~-28 ~169 ~41 ~-28 ~169 minecraft:moss_block strict
 setblock ~42 ~-28 ~169 minecraft:rooted_dirt strict
 setblock ~38 ~-28 ~169 minecraft:rooted_dirt strict
-fill ~39 ~-28 ~169 ~41 ~-28 ~169 minecraft:moss_block strict
+fill ~43 ~-28 ~168 ~43 ~-28 ~170 minecraft:mossy_cobblestone strict
 setblock ~38 ~-28 ~170 minecraft:moss_block strict
 fill ~41 ~-28 ~170 ~42 ~-28 ~170 minecraft:moss_block strict
+fill ~70 ~-28 ~170 ~74 ~-28 ~170 minecraft:mossy_cobblestone_slab strict
 fill ~39 ~-28 ~170 ~40 ~-28 ~170 minecraft:rooted_dirt strict
+setblock ~42 ~-28 ~171 minecraft:azalea strict
 fill ~40 ~-28 ~171 ~41 ~-28 ~171 minecraft:rooted_dirt strict
 fill ~38 ~-28 ~171 ~39 ~-28 ~171 minecraft:moss_block strict
 fill ~38 ~-16 ~171 ~39 ~-16 ~171 minecraft:moss_block strict
-fill ~72 ~-28 ~169 ~72 ~-28 ~172 minecraft:mossy_cobblestone_slab strict
-fill ~52 ~-28 ~172 ~54 ~-28 ~172 minecraft:mossy_cobblestone_slab strict
+setblock ~48 ~-28 ~172 minecraft:stone strict
 fill ~39 ~-28 ~172 ~42 ~-28 ~172 minecraft:moss_block strict
 setblock ~38 ~-28 ~172 minecraft:rooted_dirt strict
+setblock ~48 ~-28 ~173 minecraft:mossy_cobblestone strict
+setblock ~47 ~-28 ~173 minecraft:andesite strict
 setblock ~38 ~-28 ~173 minecraft:moss_block strict
 fill ~39 ~-28 ~173 ~40 ~-28 ~173 minecraft:rooted_dirt strict
-fill ~49 ~-28 ~170 ~49 ~-28 ~174 minecraft:mossy_cobblestone_slab strict
 setblock ~40 ~-28 ~174 minecraft:rooted_dirt strict
-fill ~65 ~-28 ~174 ~67 ~-28 ~174 minecraft:mossy_cobblestone_slab strict
 fill ~38 ~-28 ~174 ~39 ~-28 ~174 minecraft:moss_block strict
 fill ~38 ~-28 ~175 ~40 ~-28 ~175 minecraft:rooted_dirt strict
 fill ~41 ~-28 ~173 ~43 ~-28 ~176 minecraft:moss_block strict
@@ -669,38 +700,18 @@ fill ~38 ~-28 ~176 ~39 ~-28 ~176 minecraft:moss_block strict
 setblock ~38 ~-28 ~177 minecraft:moss_block strict
 setblock ~39 ~-28 ~177 minecraft:rooted_dirt strict
 setblock ~38 ~-28 ~178 minecraft:rooted_dirt strict
-setblock ~75 ~-28 ~185 minecraft:deepslate_redstone_ore strict
-fill ~63 ~-28 ~185 ~74 ~-28 ~185 minecraft:deepslate strict
-fill ~38 ~-28 ~186 ~75 ~-27 ~186 minecraft:deepslate strict
-fill ~75 ~-28 ~187 ~75 ~-27 ~187 minecraft:deepslate_redstone_ore strict
-fill ~38 ~-28 ~187 ~74 ~-27 ~187 minecraft:deepslate strict
-fill ~41 ~-27 ~158 ~42 ~-27 ~158 minecraft:moss_block strict
-fill ~38 ~-27 ~158 ~39 ~-27 ~158 minecraft:mossy_cobblestone strict
-fill ~40 ~-27 ~158 ~40 ~-26 ~158 minecraft:stone strict
-setblock ~38 ~-27 ~159 minecraft:mossy_cobblestone strict
-setblock ~42 ~-27 ~159 minecraft:moss_block strict
-fill ~40 ~-27 ~159 ~40 ~-26 ~159 minecraft:moss_block strict
-setblock ~41 ~-27 ~159 minecraft:mossy_cobblestone strict
-setblock ~39 ~-27 ~159 minecraft:stone strict
-setblock ~39 ~-27 ~160 minecraft:moss_block strict
-setblock ~42 ~-27 ~160 minecraft:mossy_cobblestone strict
-setblock ~41 ~-27 ~160 minecraft:moss_block strict
-setblock ~40 ~-27 ~160 minecraft:mossy_cobblestone strict
-setblock ~38 ~-27 ~160 minecraft:stone strict
-setblock ~39 ~-27 ~161 minecraft:mossy_cobblestone strict
-setblock ~42 ~-27 ~161 minecraft:flowering_azalea strict
-fill ~40 ~-27 ~161 ~41 ~-27 ~161 minecraft:moss_block strict
-setblock ~43 ~-27 ~164 minecraft:moss_carpet strict
-fill ~38 ~-27 ~170 ~40 ~-27 ~170 minecraft:mossy_cobblestone strict
-setblock ~39 ~-27 ~173 minecraft:moss_carpet strict
-setblock ~40 ~-27 ~175 minecraft:short_grass strict
-fill ~41 ~-26 ~158 ~41 ~-26 ~159 minecraft:coal_ore strict
-fill ~39 ~-26 ~158 ~39 ~-26 ~159 minecraft:mossy_cobblestone strict
-setblock ~38 ~-26 ~159 minecraft:stone strict
-setblock ~41 ~-26 ~160 minecraft:mossy_cobblestone strict
-fill ~39 ~-26 ~160 ~40 ~-26 ~160 minecraft:moss_block strict
-setblock ~40 ~-26 ~161 minecraft:mossy_cobblestone strict
-fill ~38 ~-26 ~170 ~40 ~-26 ~170 minecraft:mossy_cobblestone_slab strict
+fill ~58 ~-28 ~179 ~60 ~-28 ~179 minecraft:mossy_cobblestone_slab strict
+fill ~69 ~-28 ~179 ~72 ~-28 ~179 minecraft:mossy_cobblestone_slab strict
+setblock ~42 ~-27 ~161 minecraft:moss_block strict
+fill ~40 ~-27 ~161 ~41 ~-27 ~162 minecraft:mossy_cobblestone strict
+setblock ~42 ~-27 ~162 minecraft:stone strict
+setblock ~43 ~-27 ~162 minecraft:mossy_cobblestone strict
+fill ~40 ~-27 ~163 ~42 ~-27 ~163 minecraft:moss_block strict
+fill ~43 ~-27 ~168 ~43 ~-27 ~170 minecraft:mossy_cobblestone_slab strict
+setblock ~41 ~-27 ~174 minecraft:azalea strict
+setblock ~41 ~-26 ~161 minecraft:mossy_cobblestone strict
+setblock ~41 ~-26 ~162 minecraft:moss_block strict
+setblock ~41 ~-26 ~163 minecraft:mossy_cobblestone strict
 fill ~43 ~-26 ~172 ~43 ~-24 ~172 minecraft:stone strict
 fill ~44 ~-26 ~173 ~44 ~-23 ~174 minecraft:stone strict
 fill ~44 ~-26 ~175 ~45 ~-23 ~175 minecraft:stone strict
@@ -719,14 +730,12 @@ fill ~40 ~-26 ~184 ~56 ~-24 ~184 minecraft:stone strict
 fill ~65 ~-26 ~184 ~74 ~-22 ~184 minecraft:stone strict
 fill ~63 ~-26 ~185 ~75 ~-25 ~185 minecraft:stone strict
 fill ~39 ~-26 ~185 ~60 ~-25 ~185 minecraft:stone strict
-fill ~38 ~-26 ~186 ~74 ~-26 ~186 minecraft:stone strict
-setblock ~75 ~-26 ~186 minecraft:redstone_ore strict
-fill ~38 ~-26 ~187 ~75 ~-26 ~187 minecraft:stone strict
+fill ~38 ~-26 ~186 ~75 ~-24 ~187 minecraft:stone strict
 fill ~38 ~-26 ~188 ~76 ~-24 ~189 minecraft:stone strict
 fill ~38 ~-26 ~190 ~77 ~-22 ~202 minecraft:stone strict
 fill ~40 ~-25 ~183 ~55 ~-21 ~183 minecraft:stone strict
-fill ~38 ~-25 ~186 ~75 ~-24 ~187 minecraft:stone strict
 fill ~42 ~-24 ~179 ~50 ~-23 ~179 minecraft:stone strict
+setblock ~38 ~-24 ~180 minecraft:cave_vines[berries=true,age=25] strict
 fill ~41 ~-24 ~181 ~53 ~-21 ~181 minecraft:stone strict
 fill ~41 ~-24 ~182 ~54 ~-21 ~182 minecraft:stone strict
 fill ~39 ~-24 ~185 ~75 ~-20 ~185 minecraft:stone strict
@@ -757,8 +766,8 @@ setblock ~41 ~-21 ~174 minecraft:stone strict
 fill ~44 ~-21 ~174 ~45 ~-21 ~174 minecraft:stone strict
 fill ~42 ~-21 ~174 ~43 ~-21 ~174 minecraft:moss_block strict
 fill ~44 ~-21 ~175 ~46 ~-20 ~175 minecraft:stone strict
-fill ~44 ~-21 ~176 ~47 ~-20 ~176 minecraft:stone strict
 fill ~40 ~-21 ~176 ~40 ~-20 ~176 minecraft:stone strict
+fill ~44 ~-21 ~176 ~47 ~-20 ~176 minecraft:stone strict
 fill ~43 ~-21 ~177 ~48 ~-20 ~177 minecraft:stone strict
 fill ~38 ~-21 ~179 ~41 ~-21 ~179 minecraft:moss_block strict
 fill ~39 ~-21 ~180 ~41 ~-21 ~180 minecraft:moss_block strict
@@ -779,8 +788,8 @@ fill ~43 ~-20 ~178 ~50 ~-20 ~178 minecraft:stone strict
 fill ~40 ~-20 ~178 ~42 ~-20 ~178 minecraft:moss_block strict
 fill ~42 ~-20 ~179 ~52 ~-19 ~179 minecraft:stone strict
 fill ~38 ~-20 ~179 ~38 ~-1 ~180 minecraft:stone strict
+fill ~42 ~-20 ~180 ~53 ~-20 ~180 minecraft:stone strict
 fill ~68 ~-20 ~180 ~72 ~-19 ~180 minecraft:stone strict
-fill ~42 ~-20 ~180 ~55 ~-17 ~180 minecraft:stone strict
 fill ~41 ~-20 ~181 ~54 ~-19 ~181 minecraft:stone strict
 fill ~66 ~-20 ~182 ~74 ~-19 ~182 minecraft:stone strict
 fill ~41 ~-20 ~182 ~55 ~-19 ~182 minecraft:stone strict
@@ -789,7 +798,9 @@ fill ~65 ~-20 ~183 ~74 ~-20 ~183 minecraft:stone strict
 fill ~40 ~-20 ~184 ~58 ~-20 ~184 minecraft:stone strict
 fill ~38 ~-20 ~186 ~76 ~-20 ~187 minecraft:stone strict
 fill ~38 ~-20 ~188 ~77 ~-20 ~202 minecraft:stone strict
-setblock ~41 ~-19 ~161 minecraft:cave_vines[berries=true,age=25] strict
+setblock ~39 ~-19 ~162 minecraft:cave_vines[berries=true,age=25] strict
+setblock ~43 ~-19 ~164 minecraft:cave_vines[berries=true,age=25] strict
+setblock ~39 ~-19 ~164 minecraft:cave_vines[berries=true,age=25] strict
 setblock ~42 ~-19 ~167 minecraft:moss_block strict
 setblock ~42 ~-19 ~168 minecraft:shroomlight strict
 fill ~42 ~-19 ~169 ~43 ~-19 ~169 minecraft:moss_block strict
@@ -802,19 +813,23 @@ fill ~40 ~-19 ~173 ~40 ~-19 ~174 minecraft:moss_block strict
 fill ~44 ~-19 ~174 ~46 ~-19 ~174 minecraft:stone strict
 fill ~44 ~-19 ~175 ~47 ~-18 ~175 minecraft:stone strict
 fill ~40 ~-19 ~175 ~40 ~-19 ~176 minecraft:stone strict
-fill ~44 ~-19 ~176 ~48 ~-18 ~176 minecraft:stone strict
 setblock ~39 ~-19 ~176 minecraft:moss_block strict
+fill ~44 ~-19 ~176 ~48 ~-18 ~176 minecraft:stone strict
 fill ~43 ~-19 ~177 ~49 ~-19 ~177 minecraft:stone strict
 fill ~39 ~-19 ~177 ~39 ~-19 ~178 minecraft:stone strict
-fill ~43 ~-19 ~178 ~51 ~-19 ~178 minecraft:stone strict
 setblock ~38 ~-19 ~178 minecraft:moss_block strict
+fill ~43 ~-19 ~178 ~51 ~-19 ~178 minecraft:stone strict
+fill ~42 ~-19 ~180 ~54 ~-18 ~180 minecraft:stone strict
 fill ~65 ~-19 ~183 ~75 ~-19 ~183 minecraft:stone strict
 fill ~63 ~-19 ~184 ~75 ~-19 ~184 minecraft:stone strict
 fill ~40 ~-19 ~184 ~59 ~-19 ~184 minecraft:stone strict
 fill ~39 ~-19 ~185 ~76 ~-17 ~185 minecraft:stone strict
 fill ~38 ~-19 ~186 ~76 ~-18 ~186 minecraft:stone strict
 fill ~38 ~-19 ~187 ~77 ~-18 ~202 minecraft:stone strict
-fill ~41 ~-18 ~161 ~41 ~-16 ~161 minecraft:cave_vines_plant[berries=true] strict
+setblock ~40 ~-18 ~158 minecraft:cave_vines[berries=true,age=25] strict
+fill ~39 ~-18 ~162 ~39 ~-16 ~162 minecraft:cave_vines_plant[berries=true] strict
+fill ~39 ~-18 ~164 ~39 ~-16 ~164 minecraft:cave_vines_plant[berries=true] strict
+fill ~43 ~-18 ~164 ~43 ~-16 ~164 minecraft:cave_vines_plant[berries=true] strict
 setblock ~42 ~-18 ~166 minecraft:moss_block strict
 fill ~42 ~-18 ~167 ~42 ~-18 ~168 minecraft:stone strict
 setblock ~43 ~-18 ~168 minecraft:moss_block strict
@@ -833,9 +848,8 @@ fill ~38 ~-18 ~176 ~38 ~-18 ~177 minecraft:moss_block strict
 fill ~43 ~-18 ~177 ~50 ~-18 ~177 minecraft:stone strict
 setblock ~39 ~-18 ~177 minecraft:stone strict
 fill ~43 ~-18 ~178 ~52 ~-18 ~178 minecraft:stone strict
-fill ~54 ~-18 ~178 ~56 ~-18 ~178 minecraft:stone strict
 fill ~38 ~-18 ~178 ~39 ~-18 ~178 minecraft:stone strict
-fill ~42 ~-18 ~179 ~56 ~-17 ~179 minecraft:stone strict
+fill ~42 ~-18 ~179 ~53 ~-18 ~179 minecraft:stone strict
 fill ~67 ~-18 ~180 ~73 ~-17 ~180 minecraft:stone strict
 fill ~66 ~-18 ~181 ~74 ~-17 ~181 minecraft:stone strict
 fill ~41 ~-18 ~181 ~55 ~-18 ~182 minecraft:stone strict
@@ -845,6 +859,8 @@ fill ~64 ~-18 ~183 ~75 ~-17 ~183 minecraft:stone strict
 fill ~40 ~-18 ~183 ~57 ~-18 ~183 minecraft:stone strict
 fill ~40 ~-18 ~184 ~60 ~-18 ~184 minecraft:stone strict
 fill ~62 ~-18 ~184 ~76 ~-18 ~184 minecraft:stone strict
+fill ~40 ~-17 ~158 ~40 ~-15 ~158 minecraft:cave_vines_plant[berries=true] strict
+setblock ~44 ~-17 ~160 minecraft:cave_vines[berries=true,age=25] strict
 fill ~41 ~-17 ~163 ~41 ~-17 ~164 minecraft:moss_block strict
 fill ~41 ~-17 ~165 ~42 ~-17 ~165 minecraft:moss_block strict
 setblock ~41 ~-17 ~166 minecraft:moss_block strict
@@ -859,8 +875,8 @@ fill ~40 ~-17 ~172 ~46 ~-17 ~172 minecraft:stone strict
 fill ~39 ~-17 ~172 ~39 ~-17 ~173 minecraft:moss_block strict
 fill ~40 ~-17 ~173 ~41 ~-17 ~173 minecraft:stone strict
 fill ~44 ~-17 ~173 ~46 ~-17 ~173 minecraft:stone strict
-fill ~44 ~-17 ~174 ~47 ~-17 ~174 minecraft:stone strict
 fill ~39 ~-17 ~174 ~41 ~-17 ~174 minecraft:stone strict
+fill ~44 ~-17 ~174 ~47 ~-17 ~174 minecraft:stone strict
 fill ~38 ~-17 ~174 ~38 ~-17 ~175 minecraft:moss_block strict
 fill ~39 ~-17 ~175 ~40 ~-17 ~175 minecraft:stone strict
 fill ~44 ~-17 ~175 ~48 ~-17 ~175 minecraft:stone strict
@@ -868,14 +884,17 @@ fill ~38 ~-17 ~176 ~40 ~-17 ~176 minecraft:stone strict
 fill ~44 ~-17 ~176 ~49 ~-17 ~176 minecraft:stone strict
 fill ~43 ~-17 ~177 ~51 ~-17 ~177 minecraft:stone strict
 fill ~38 ~-17 ~177 ~39 ~-1 ~178 minecraft:stone strict
-fill ~43 ~-17 ~178 ~56 ~-15 ~178 minecraft:stone strict
+fill ~43 ~-17 ~178 ~53 ~-17 ~178 minecraft:stone strict
 fill ~68 ~-17 ~179 ~71 ~-17 ~179 minecraft:stone strict
+fill ~42 ~-17 ~179 ~54 ~-17 ~179 minecraft:stone strict
+fill ~42 ~-17 ~180 ~55 ~-17 ~180 minecraft:stone strict
 fill ~41 ~-17 ~181 ~56 ~-17 ~181 minecraft:stone strict
 fill ~65 ~-17 ~182 ~75 ~-17 ~182 minecraft:stone strict
 fill ~41 ~-17 ~182 ~57 ~-17 ~182 minecraft:stone strict
 fill ~40 ~-17 ~183 ~58 ~-17 ~183 minecraft:stone strict
 fill ~40 ~-17 ~184 ~76 ~-16 ~184 minecraft:stone strict
 fill ~38 ~-17 ~186 ~77 ~-1 ~202 minecraft:stone strict
+fill ~44 ~-16 ~160 ~44 ~-14 ~160 minecraft:cave_vines_plant[berries=true] strict
 fill ~40 ~-16 ~160 ~40 ~-16 ~161 minecraft:moss_block strict
 fill ~40 ~-16 ~162 ~41 ~-16 ~162 minecraft:moss_block strict
 fill ~42 ~-16 ~163 ~42 ~-16 ~164 minecraft:moss_block strict
@@ -899,9 +918,10 @@ fill ~44 ~-16 ~174 ~48 ~-16 ~175 minecraft:stone strict
 setblock ~49 ~-16 ~175 minecraft:glowstone strict
 fill ~38 ~-16 ~175 ~40 ~-1 ~176 minecraft:stone strict
 fill ~44 ~-16 ~176 ~51 ~-16 ~176 minecraft:stone strict
-fill ~43 ~-16 ~177 ~53 ~-16 ~177 minecraft:stone strict
+fill ~43 ~-16 ~177 ~54 ~-16 ~178 minecraft:stone strict
 fill ~67 ~-16 ~179 ~72 ~-16 ~179 minecraft:stone strict
-fill ~42 ~-16 ~179 ~56 ~-16 ~180 minecraft:stone strict
+fill ~42 ~-16 ~179 ~55 ~-16 ~179 minecraft:stone strict
+fill ~42 ~-16 ~180 ~56 ~-16 ~180 minecraft:stone strict
 fill ~66 ~-16 ~180 ~74 ~-16 ~180 minecraft:stone strict
 fill ~65 ~-16 ~181 ~75 ~-16 ~181 minecraft:stone strict
 fill ~41 ~-16 ~181 ~57 ~-16 ~182 minecraft:stone strict
@@ -930,9 +950,10 @@ fill ~44 ~-15 ~173 ~48 ~-15 ~173 minecraft:stone strict
 fill ~38 ~-15 ~173 ~41 ~-1 ~174 minecraft:stone strict
 fill ~44 ~-15 ~174 ~49 ~-15 ~174 minecraft:stone strict
 fill ~44 ~-15 ~175 ~51 ~-15 ~175 minecraft:stone strict
-fill ~44 ~-15 ~176 ~54 ~-15 ~176 minecraft:stone strict
+fill ~44 ~-15 ~176 ~55 ~-15 ~176 minecraft:stone strict
 fill ~43 ~-15 ~177 ~55 ~-15 ~177 minecraft:stone strict
 fill ~68 ~-15 ~178 ~71 ~-15 ~178 minecraft:stone strict
+fill ~43 ~-15 ~178 ~56 ~-15 ~178 minecraft:stone strict
 fill ~66 ~-15 ~179 ~73 ~-15 ~179 minecraft:stone strict
 fill ~42 ~-15 ~179 ~57 ~-15 ~180 minecraft:stone strict
 fill ~65 ~-15 ~180 ~74 ~-15 ~180 minecraft:stone strict
@@ -959,8 +980,8 @@ fill ~38 ~-14 ~171 ~48 ~-14 ~171 minecraft:stone strict
 fill ~38 ~-14 ~172 ~49 ~-14 ~172 minecraft:stone strict
 fill ~44 ~-14 ~173 ~50 ~-14 ~173 minecraft:stone strict
 fill ~44 ~-14 ~174 ~52 ~-14 ~174 minecraft:stone strict
-fill ~44 ~-14 ~175 ~55 ~-14 ~175 minecraft:stone strict
 setblock ~56 ~-14 ~175 minecraft:glowstone strict
+fill ~44 ~-14 ~175 ~55 ~-14 ~175 minecraft:stone strict
 fill ~44 ~-14 ~176 ~57 ~-14 ~176 minecraft:stone strict
 fill ~43 ~-14 ~177 ~58 ~-14 ~178 minecraft:stone strict
 fill ~66 ~-14 ~178 ~72 ~-14 ~178 minecraft:stone strict
@@ -988,7 +1009,8 @@ fill ~38 ~-13 ~171 ~50 ~-13 ~171 minecraft:stone strict
 fill ~38 ~-13 ~172 ~51 ~-13 ~172 minecraft:stone strict
 fill ~44 ~-13 ~173 ~59 ~-13 ~173 minecraft:stone strict
 fill ~44 ~-13 ~174 ~60 ~-13 ~174 minecraft:stone strict
-fill ~44 ~-13 ~175 ~61 ~-13 ~176 minecraft:stone strict
+fill ~44 ~-13 ~175 ~63 ~-13 ~175 minecraft:stone strict
+fill ~44 ~-13 ~176 ~62 ~-13 ~176 minecraft:stone strict
 fill ~43 ~-13 ~177 ~62 ~-13 ~177 minecraft:stone strict
 fill ~64 ~-13 ~177 ~71 ~-13 ~177 minecraft:stone strict
 fill ~43 ~-13 ~178 ~74 ~-13 ~178 minecraft:stone strict
@@ -1007,7 +1029,8 @@ fill ~38 ~-12 ~168 ~48 ~-12 ~168 minecraft:stone strict
 setblock ~49 ~-12 ~168 minecraft:glowstone strict
 setblock ~50 ~-12 ~168 minecraft:stone strict
 fill ~38 ~-12 ~169 ~51 ~-12 ~169 minecraft:stone strict
-fill ~38 ~-12 ~170 ~53 ~-12 ~170 minecraft:stone strict
+fill ~54 ~-12 ~169 ~56 ~-12 ~169 minecraft:stone strict
+fill ~38 ~-12 ~170 ~56 ~-12 ~170 minecraft:stone strict
 fill ~38 ~-12 ~171 ~60 ~-12 ~171 minecraft:stone strict
 fill ~38 ~-12 ~172 ~61 ~-12 ~172 minecraft:stone strict
 fill ~44 ~-12 ~173 ~62 ~-12 ~173 minecraft:stone strict
@@ -1027,9 +1050,8 @@ fill ~38 ~-11 ~166 ~52 ~-11 ~166 minecraft:stone strict
 fill ~38 ~-11 ~167 ~54 ~-11 ~167 minecraft:stone strict
 fill ~38 ~-11 ~168 ~55 ~-11 ~168 minecraft:stone strict
 setblock ~56 ~-11 ~168 minecraft:glowstone strict
-fill ~38 ~-11 ~169 ~60 ~-11 ~169 minecraft:stone strict
-fill ~38 ~-11 ~170 ~62 ~-11 ~170 minecraft:stone strict
-fill ~38 ~-11 ~171 ~63 ~-11 ~171 minecraft:stone strict
+fill ~38 ~-11 ~169 ~62 ~-11 ~169 minecraft:stone strict
+fill ~38 ~-11 ~170 ~63 ~-11 ~171 minecraft:stone strict
 fill ~38 ~-11 ~172 ~64 ~-11 ~172 minecraft:stone strict
 fill ~44 ~-11 ~173 ~65 ~-11 ~173 minecraft:stone strict
 fill ~44 ~-11 ~174 ~67 ~-11 ~174 minecraft:stone strict

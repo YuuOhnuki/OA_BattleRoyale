@@ -261,8 +261,8 @@ setblock ~-97 ~-29 ~88 minecraft:amethyst_cluster[facing=up,waterlogged=false] s
 setblock ~-83 ~-29 ~88 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
 setblock ~-84 ~-29 ~89 minecraft:smooth_quartz strict
 setblock ~-94 ~-29 ~89 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~-85 ~-29 ~90 minecraft:end_stone_brick_slab[type=top,waterlogged=false] strict
 fill ~-102 ~-29 ~90 ~-102 ~-1 ~90 minecraft:ladder[facing=east,waterlogged=false] strict
+setblock ~-85 ~-29 ~90 minecraft:end_stone_brick_slab[type=top,waterlogged=false] strict
 fill ~-84 ~-29 ~90 ~-84 ~-29 ~92 minecraft:end_stone_bricks strict
 setblock ~-84 ~-29 ~93 minecraft:smooth_quartz strict
 fill ~-103 ~-28 ~78 ~-83 ~-2 ~78 minecraft:end_stone strict
@@ -281,8 +281,8 @@ fill ~-122 ~-28 ~85 ~-111 ~-2 ~85 minecraft:end_stone strict
 fill ~-122 ~-28 ~86 ~-110 ~-2 ~86 minecraft:end_stone strict
 fill ~-122 ~-28 ~87 ~-108 ~-2 ~87 minecraft:end_stone strict
 fill ~-122 ~-28 ~88 ~-107 ~-2 ~88 minecraft:end_stone strict
-fill ~-122 ~-28 ~89 ~-105 ~-2 ~89 minecraft:end_stone strict
 setblock ~-84 ~-28 ~89 minecraft:end_stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false] strict
+fill ~-122 ~-28 ~89 ~-105 ~-2 ~89 minecraft:end_stone strict
 setblock ~-84 ~-28 ~90 minecraft:smooth_quartz strict
 fill ~-122 ~-28 ~90 ~-103 ~-2 ~90 minecraft:end_stone strict
 setblock ~-85 ~-28 ~90 minecraft:end_stone_bricks strict
@@ -404,6 +404,7 @@ setblock ~-92 ~-14 ~100 minecraft:smooth_quartz strict
 setblock ~-91 ~-14 ~100 minecraft:dirt strict
 fill ~-122 ~-13 ~96 ~-93 ~-8 ~98 minecraft:end_stone strict
 setblock ~-94 ~-13 ~99 minecraft:smooth_quartz strict
+setblock ~-94 ~-11 ~99 minecraft:smooth_quartz strict
 fill ~-122 ~-13 ~99 ~-95 ~-13 ~99 minecraft:end_stone strict
 fill ~-93 ~-13 ~99 ~-91 ~-13 ~99 minecraft:end_stone_bricks strict
 fill ~-122 ~-13 ~100 ~-93 ~-13 ~100 minecraft:end_stone strict
@@ -411,12 +412,11 @@ fill ~-92 ~-13 ~100 ~-91 ~-13 ~100 minecraft:dirt strict
 fill ~-93 ~-12 ~99 ~-92 ~-12 ~99 minecraft:dirt strict
 fill ~-89 ~-12 ~95 ~-83 ~-11 ~100 minecraft:end_stone strict
 fill ~-122 ~-12 ~99 ~-95 ~-9 ~100 minecraft:end_stone strict
+fill ~-94 ~-12 ~99 ~-94 ~-12 ~100 minecraft:smooth_quartz strict
 setblock ~-90 ~-12 ~100 minecraft:smooth_quartz strict
-setblock ~-94 ~-12 ~100 minecraft:smooth_quartz strict
-setblock ~-94 ~-8 ~100 minecraft:smooth_quartz strict
 fill ~-93 ~-12 ~100 ~-91 ~-12 ~100 minecraft:end_stone_bricks strict
-setblock ~-92 ~-11 ~99 minecraft:smooth_quartz strict
 setblock ~-93 ~-11 ~99 minecraft:dirt strict
+setblock ~-92 ~-11 ~99 minecraft:smooth_quartz strict
 fill ~-94 ~-11 ~100 ~-93 ~-11 ~100 minecraft:dirt strict
 fill ~-92 ~-11 ~100 ~-92 ~-11 ~102 minecraft:end_stone_bricks strict
 fill ~-122 ~-11 ~101 ~-93 ~-11 ~103 minecraft:end_stone strict
@@ -439,6 +439,7 @@ fill ~-92 ~-9 ~104 ~-83 ~-5 ~104 minecraft:end_stone strict
 setblock ~-93 ~-9 ~104 minecraft:smooth_quartz strict
 fill ~-122 ~-9 ~105 ~-83 ~-8 ~117 minecraft:end_stone strict
 fill ~-91 ~-8 ~96 ~-83 ~-8 ~98 minecraft:end_stone strict
+setblock ~-94 ~-8 ~100 minecraft:smooth_quartz strict
 fill ~-94 ~-8 ~101 ~-94 ~-8 ~103 minecraft:end_stone_bricks strict
 fill ~-122 ~-8 ~99 ~-95 ~-8 ~104 minecraft:end_stone strict
 fill ~-93 ~-8 ~104 ~-93 ~-7 ~104 minecraft:end_stone_brick_wall[east=low,west=low,south=low,north=none,up=true,waterlogged=false] strict
@@ -504,13 +505,14 @@ setblock ~-95 ~-2 ~93 minecraft:obsidian strict
 fill ~-98 ~-2 ~93 ~-96 ~-2 ~93 minecraft:end_stone strict
 fill ~-122 ~-2 ~93 ~-101 ~-2 ~93 minecraft:end_stone strict
 setblock ~-84 ~-2 ~93 minecraft:end_stone strict
-fill ~-97 ~-2 ~94 ~-95 ~-2 ~94 minecraft:end_stone strict
 setblock ~-93 ~-2 ~94 minecraft:end_stone strict
-setblock ~-84 ~-2 ~94 minecraft:obsidian strict
+fill ~-122 ~-2 ~94 ~-95 ~-2 ~94 minecraft:end_stone strict
 fill ~-86 ~-2 ~94 ~-85 ~-2 ~94 minecraft:end_stone strict
+setblock ~-84 ~-2 ~94 minecraft:obsidian strict
 setblock ~-87 ~-2 ~94 minecraft:obsidian strict
 fill ~-94 ~-2 ~94 ~-94 ~-2 ~95 minecraft:obsidian strict
 fill ~-91 ~-2 ~95 ~-90 ~-2 ~95 minecraft:obsidian strict
+fill ~-122 ~-2 ~95 ~-98 ~-2 ~95 minecraft:end_stone strict
 setblock ~-86 ~-2 ~95 minecraft:end_stone strict
 setblock ~-89 ~-2 ~95 minecraft:end_stone strict
 fill ~-97 ~-2 ~95 ~-96 ~-2 ~95 minecraft:obsidian strict
@@ -518,21 +520,17 @@ setblock ~-95 ~-2 ~95 minecraft:end_stone strict
 setblock ~-85 ~-2 ~95 minecraft:obsidian strict
 fill ~-88 ~-2 ~95 ~-87 ~-2 ~95 minecraft:obsidian strict
 fill ~-93 ~-2 ~95 ~-92 ~-2 ~95 minecraft:end_stone strict
-fill ~-98 ~-2 ~94 ~-98 ~-2 ~96 minecraft:redstone_ore strict
-fill ~-122 ~-2 ~94 ~-99 ~-2 ~96 minecraft:end_stone strict
 fill ~-84 ~-2 ~95 ~-83 ~-2 ~96 minecraft:end_stone strict
 fill ~-92 ~-2 ~96 ~-91 ~-2 ~96 minecraft:end_stone strict
 fill ~-88 ~-2 ~96 ~-87 ~-2 ~96 minecraft:end_stone strict
 setblock ~-93 ~-2 ~96 minecraft:obsidian strict
 fill ~-86 ~-2 ~96 ~-85 ~-2 ~96 minecraft:obsidian strict
-fill ~-97 ~-2 ~96 ~-94 ~-2 ~96 minecraft:end_stone strict
+fill ~-122 ~-2 ~96 ~-94 ~-2 ~96 minecraft:end_stone strict
 fill ~-90 ~-2 ~96 ~-89 ~-2 ~97 minecraft:obsidian strict
 fill ~-86 ~-2 ~97 ~-83 ~-2 ~97 minecraft:end_stone strict
-fill ~-99 ~-2 ~97 ~-98 ~-2 ~97 minecraft:redstone_ore strict
+fill ~-122 ~-2 ~97 ~-91 ~-2 ~97 minecraft:end_stone strict
 setblock ~-87 ~-2 ~97 minecraft:obsidian strict
-fill ~-122 ~-2 ~97 ~-100 ~-2 ~97 minecraft:end_stone strict
 setblock ~-88 ~-2 ~97 minecraft:end_stone strict
-fill ~-97 ~-2 ~97 ~-91 ~-2 ~97 minecraft:end_stone strict
 fill ~-122 ~-2 ~98 ~-102 ~-2 ~98 minecraft:end_stone strict
 fill ~-93 ~-2 ~98 ~-83 ~-2 ~98 minecraft:end_stone strict
 setblock ~-94 ~-2 ~98 minecraft:end_stone_bricks strict
@@ -608,16 +606,21 @@ fill ~-92 ~-2 ~114 ~-91 ~-2 ~114 minecraft:end_stone strict
 fill ~-95 ~-2 ~115 ~-83 ~-2 ~115 minecraft:end_stone strict
 fill ~-122 ~-2 ~115 ~-97 ~-2 ~115 minecraft:end_stone strict
 setblock ~-96 ~-2 ~115 minecraft:end_stone_bricks strict
-fill ~-122 ~-2 ~116 ~-83 ~-2 ~117 minecraft:end_stone strict
+fill ~-122 ~-2 ~116 ~-90 ~-2 ~116 minecraft:end_stone strict
+setblock ~-89 ~-2 ~116 minecraft:end_stone_bricks strict
+fill ~-88 ~-2 ~116 ~-83 ~-2 ~116 minecraft:end_stone strict
+fill ~-122 ~-2 ~117 ~-98 ~-2 ~117 minecraft:end_stone strict
+fill ~-96 ~-2 ~117 ~-83 ~-2 ~117 minecraft:end_stone strict
+setblock ~-97 ~-2 ~117 minecraft:end_stone_bricks strict
 fill ~-102 ~-1 ~78 ~-101 ~-1 ~78 minecraft:end_stone strict
 fill ~-86 ~-1 ~78 ~-83 ~-1 ~78 minecraft:end_stone strict
 setblock ~-89 ~-1 ~78 minecraft:end_stone_bricks strict
 fill ~-96 ~-1 ~78 ~-95 ~-1 ~78 minecraft:end_stone strict
 setblock ~-103 ~-1 ~78 minecraft:obsidian strict
+setblock ~-119 ~-1 ~78 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
 fill ~-93 ~-1 ~78 ~-90 ~-1 ~78 minecraft:end_stone strict
 setblock ~-87 ~-1 ~78 minecraft:end_stone_bricks strict
 fill ~-100 ~-1 ~78 ~-97 ~-1 ~78 minecraft:obsidian strict
-setblock ~-119 ~-1 ~78 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
 setblock ~-88 ~-1 ~78 minecraft:end_stone strict
 fill ~-94 ~-1 ~78 ~-94 ~-1 ~79 minecraft:end_stone_bricks strict
 setblock ~-92 ~-1 ~79 minecraft:end_stone_bricks strict
@@ -706,8 +709,8 @@ fill ~-122 ~-1 ~94 ~-113 ~-1 ~94 minecraft:end_stone strict
 fill ~-110 ~-1 ~95 ~-110 ~-1 ~96 minecraft:end_stone_bricks strict
 fill ~-109 ~-1 ~95 ~-102 ~-1 ~96 minecraft:end_stone strict
 fill ~-122 ~-1 ~95 ~-111 ~-1 ~96 minecraft:end_stone strict
-setblock ~-86 ~-1 ~97 minecraft:chorus_flower[age=5] strict
 fill ~-122 ~-1 ~97 ~-103 ~-1 ~97 minecraft:end_stone strict
+fill ~-84 ~-1 ~97 ~-83 ~-1 ~97 minecraft:end_stone_bricks strict
 setblock ~-83 ~-1 ~98 minecraft:end_stone strict
 fill ~-122 ~-1 ~98 ~-109 ~-1 ~98 minecraft:end_stone strict
 fill ~-107 ~-1 ~98 ~-106 ~-1 ~98 minecraft:end_stone strict
@@ -719,6 +722,7 @@ fill ~-106 ~-1 ~99 ~-104 ~-1 ~99 minecraft:end_stone strict
 fill ~-122 ~-1 ~99 ~-108 ~-1 ~99 minecraft:end_stone strict
 fill ~-122 ~-1 ~100 ~-105 ~-1 ~100 minecraft:end_stone strict
 fill ~-84 ~-1 ~99 ~-83 ~-1 ~101 minecraft:end_stone strict
+fill ~-104 ~-1 ~101 ~-101 ~-1 ~101 minecraft:purpur_block strict
 fill ~-122 ~-1 ~101 ~-106 ~-1 ~101 minecraft:end_stone strict
 fill ~-122 ~-1 ~102 ~-107 ~-1 ~102 minecraft:end_stone strict
 fill ~-122 ~2 ~102 ~-107 ~2 ~102 minecraft:end_stone strict
@@ -732,37 +736,39 @@ fill ~-122 ~-1 ~106 ~-104 ~1 ~106 minecraft:end_stone strict
 setblock ~-101 ~-1 ~106 minecraft:smooth_quartz strict
 setblock ~-100 ~-1 ~106 minecraft:end_stone_bricks strict
 fill ~-85 ~-1 ~107 ~-83 ~-1 ~107 minecraft:end_stone strict
-fill ~-91 ~-1 ~108 ~-90 ~3 ~108 minecraft:obsidian strict
 setblock ~-83 ~-1 ~108 minecraft:end_stone_bricks strict
 fill ~-85 ~-1 ~108 ~-84 ~-1 ~108 minecraft:end_stone strict
 fill ~-101 ~-1 ~107 ~-100 ~-1 ~109 minecraft:end_stone_bricks strict
 fill ~-102 ~-1 ~107 ~-102 ~-1 ~109 minecraft:dirt strict
 fill ~-122 ~-1 ~107 ~-103 ~-1 ~109 minecraft:end_stone strict
-fill ~-91 ~-1 ~109 ~-91 ~3 ~109 minecraft:obsidian strict
 fill ~-101 ~-1 ~110 ~-100 ~-1 ~110 minecraft:smooth_quartz strict
 fill ~-85 ~-1 ~109 ~-83 ~-1 ~112 minecraft:end_stone strict
 fill ~-122 ~-1 ~110 ~-102 ~-1 ~112 minecraft:end_stone strict
 fill ~-101 ~-1 ~111 ~-101 ~-1 ~112 minecraft:dirt strict
 fill ~-101 ~1 ~111 ~-101 ~1 ~112 minecraft:dirt strict
+fill ~-94 ~-1 ~111 ~-94 ~-1 ~115 minecraft:end_stone_bricks strict
 fill ~-86 ~-1 ~113 ~-83 ~-1 ~115 minecraft:end_stone strict
-fill ~-122 ~-1 ~113 ~-101 ~-1 ~115 minecraft:end_stone strict
-fill ~-122 ~-1 ~116 ~-90 ~-1 ~116 minecraft:end_stone strict
-setblock ~-89 ~-1 ~116 minecraft:end_stone_bricks strict
-fill ~-88 ~-1 ~116 ~-83 ~-1 ~116 minecraft:end_stone strict
-fill ~-88 ~-1 ~117 ~-84 ~-1 ~117 minecraft:end_stone strict
-fill ~-101 ~-1 ~117 ~-89 ~-1 ~117 minecraft:end_stone_bricks strict
-fill ~-122 ~-1 ~117 ~-102 ~0 ~117 minecraft:end_stone strict
+fill ~-87 ~-1 ~116 ~-83 ~-1 ~116 minecraft:end_stone strict
+fill ~-122 ~-1 ~113 ~-101 ~1 ~117 minecraft:end_stone strict
+fill ~-87 ~-1 ~117 ~-84 ~-1 ~117 minecraft:end_stone strict
 setblock ~-83 ~-1 ~117 minecraft:end_stone_bricks strict
 setblock ~-120 ~0 ~79 minecraft:lantern[hanging=false] strict
+fill ~-105 ~0 ~91 ~-104 ~0 ~91 minecraft:end_stone strict
 fill ~-122 ~0 ~92 ~-120 ~1 ~92 minecraft:end_stone strict
+fill ~-106 ~0 ~92 ~-104 ~0 ~92 minecraft:end_stone strict
+setblock ~-106 ~0 ~93 minecraft:redstone_ore strict
 fill ~-122 ~0 ~93 ~-117 ~1 ~93 minecraft:end_stone strict
+setblock ~-104 ~0 ~93 minecraft:redstone_ore strict
+setblock ~-105 ~0 ~93 minecraft:end_stone strict
 fill ~-122 ~0 ~94 ~-116 ~1 ~94 minecraft:end_stone strict
 fill ~-122 ~0 ~95 ~-114 ~1 ~95 minecraft:end_stone strict
 fill ~-122 ~0 ~96 ~-113 ~1 ~96 minecraft:end_stone strict
 fill ~-122 ~0 ~97 ~-111 ~1 ~97 minecraft:end_stone strict
+fill ~-84 ~0 ~97 ~-83 ~0 ~97 minecraft:end_stone_brick_slab strict
 fill ~-122 ~0 ~98 ~-110 ~1 ~98 minecraft:end_stone strict
 fill ~-122 ~0 ~99 ~-109 ~1 ~99 minecraft:end_stone strict
 fill ~-122 ~0 ~100 ~-108 ~1 ~100 minecraft:end_stone strict
+fill ~-104 ~0 ~101 ~-101 ~0 ~101 minecraft:purpur_slab strict
 fill ~-122 ~0 ~101 ~-107 ~1 ~102 minecraft:end_stone strict
 setblock ~-101 ~0 ~106 minecraft:end_stone_brick_wall[east=none,west=none,south=low,north=none,up=true,waterlogged=false] strict
 fill ~-102 ~0 ~107 ~-101 ~0 ~107 minecraft:smooth_quartz strict
@@ -771,17 +777,14 @@ fill ~-122 ~0 ~107 ~-103 ~0 ~111 minecraft:end_stone strict
 fill ~-102 ~0 ~111 ~-101 ~0 ~111 minecraft:smooth_quartz strict
 setblock ~-101 ~0 ~112 minecraft:dirt strict
 fill ~-122 ~0 ~112 ~-102 ~0 ~112 minecraft:end_stone strict
-fill ~-122 ~0 ~113 ~-101 ~0 ~116 minecraft:end_stone strict
-setblock ~-93 ~0 ~116 minecraft:chorus_flower[age=5] strict
+fill ~-94 ~0 ~111 ~-94 ~0 ~115 minecraft:end_stone_brick_slab strict
+fill ~-106 ~1 ~92 ~-105 ~1 ~92 minecraft:obsidian strict
 fill ~-101 ~1 ~106 ~-101 ~2 ~106 minecraft:end_stone_brick_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~-122 ~1 ~107 ~-103 ~1 ~107 minecraft:end_stone strict
 fill ~-103 ~1 ~108 ~-102 ~1 ~108 minecraft:smooth_quartz strict
 fill ~-103 ~1 ~109 ~-102 ~1 ~111 minecraft:end_stone_bricks strict
 fill ~-122 ~1 ~108 ~-104 ~1 ~112 minecraft:end_stone strict
 fill ~-103 ~1 ~112 ~-102 ~1 ~112 minecraft:smooth_quartz strict
-fill ~-122 ~1 ~113 ~-101 ~1 ~113 minecraft:end_stone strict
-fill ~-122 ~1 ~114 ~-102 ~1 ~115 minecraft:end_stone strict
-fill ~-122 ~1 ~116 ~-103 ~1 ~117 minecraft:end_stone strict
 setblock ~-122 ~2 ~92 minecraft:end_stone strict
 setblock ~-121 ~2 ~92 minecraft:end_stone_bricks strict
 setblock ~-120 ~2 ~93 minecraft:end_stone_bricks strict
@@ -794,7 +797,10 @@ setblock ~-113 ~2 ~96 minecraft:end_stone_bricks strict
 fill ~-122 ~2 ~96 ~-114 ~2 ~96 minecraft:end_stone strict
 fill ~-122 ~2 ~97 ~-112 ~2 ~97 minecraft:end_stone strict
 fill ~-122 ~2 ~98 ~-111 ~2 ~98 minecraft:end_stone strict
-fill ~-122 ~2 ~99 ~-110 ~2 ~99 minecraft:end_stone strict
+fill ~-117 ~2 ~99 ~-110 ~2 ~99 minecraft:end_stone strict
+fill ~-122 ~2 ~99 ~-119 ~7 ~99 minecraft:end_stone strict
+fill ~-118 ~2 ~99 ~-118 ~7 ~99 minecraft:end_stone_bricks strict
+fill ~-118 ~9 ~99 ~-118 ~10 ~99 minecraft:end_stone_bricks strict
 fill ~-122 ~2 ~100 ~-109 ~2 ~101 minecraft:end_stone strict
 setblock ~-108 ~2 ~101 minecraft:end_stone_bricks strict
 fill ~-122 ~2 ~103 ~-106 ~2 ~104 minecraft:end_stone strict
@@ -804,8 +810,10 @@ fill ~-105 ~2 ~111 ~-105 ~2 ~112 minecraft:smooth_quartz strict
 fill ~-104 ~2 ~111 ~-102 ~2 ~112 minecraft:end_stone_bricks strict
 fill ~-122 ~2 ~111 ~-106 ~4 ~112 minecraft:end_stone strict
 fill ~-101 ~2 ~111 ~-101 ~2 ~112 minecraft:smooth_quartz strict
+fill ~-122 ~2 ~113 ~-103 ~2 ~113 minecraft:end_stone strict
 setblock ~-102 ~2 ~113 minecraft:end_stone_bricks strict
-fill ~-122 ~2 ~113 ~-103 ~2 ~117 minecraft:end_stone strict
+fill ~-122 ~2 ~114 ~-102 ~2 ~114 minecraft:end_stone strict
+fill ~-122 ~2 ~115 ~-101 ~2 ~117 minecraft:end_stone strict
 fill ~-122 ~3 ~93 ~-121 ~3 ~94 minecraft:end_stone strict
 setblock ~-120 ~3 ~94 minecraft:end_stone_bricks strict
 setblock ~-119 ~3 ~94 minecraft:end_stone strict
@@ -813,12 +821,10 @@ fill ~-122 ~3 ~95 ~-117 ~3 ~95 minecraft:end_stone strict
 fill ~-122 ~3 ~96 ~-115 ~3 ~96 minecraft:end_stone strict
 fill ~-122 ~3 ~97 ~-114 ~3 ~97 minecraft:end_stone strict
 fill ~-122 ~3 ~98 ~-112 ~3 ~98 minecraft:end_stone strict
-fill ~-122 ~3 ~99 ~-111 ~3 ~99 minecraft:end_stone strict
+fill ~-117 ~3 ~99 ~-111 ~3 ~99 minecraft:end_stone strict
 fill ~-122 ~3 ~100 ~-110 ~3 ~100 minecraft:end_stone strict
 fill ~-122 ~3 ~101 ~-109 ~3 ~101 minecraft:end_stone strict
-fill ~-113 ~3 ~102 ~-113 ~11 ~102 minecraft:end_stone_bricks strict
-fill ~-122 ~3 ~102 ~-114 ~7 ~102 minecraft:end_stone strict
-fill ~-112 ~3 ~102 ~-108 ~3 ~102 minecraft:end_stone strict
+fill ~-122 ~3 ~102 ~-108 ~3 ~102 minecraft:end_stone strict
 fill ~-122 ~3 ~103 ~-109 ~4 ~103 minecraft:end_stone strict
 setblock ~-108 ~3 ~103 minecraft:end_stone_bricks strict
 fill ~-122 ~3 ~104 ~-107 ~3 ~104 minecraft:end_stone strict
@@ -827,12 +833,15 @@ fill ~-122 ~3 ~105 ~-106 ~3 ~107 minecraft:end_stone strict
 setblock ~-105 ~3 ~107 minecraft:end_stone_bricks strict
 fill ~-122 ~3 ~108 ~-105 ~3 ~108 minecraft:end_stone strict
 fill ~-122 ~3 ~109 ~-104 ~3 ~110 minecraft:end_stone strict
+setblock ~-105 ~3 ~111 minecraft:smooth_quartz strict
 setblock ~-104 ~3 ~111 minecraft:dirt strict
 setblock ~-103 ~3 ~111 minecraft:smooth_quartz strict
 fill ~-105 ~3 ~112 ~-104 ~3 ~112 minecraft:dirt strict
 fill ~-103 ~3 ~112 ~-103 ~3 ~114 minecraft:end_stone_bricks strict
+fill ~-122 ~3 ~113 ~-104 ~3 ~115 minecraft:end_stone strict
 setblock ~-103 ~3 ~115 minecraft:smooth_quartz strict
-fill ~-122 ~3 ~113 ~-104 ~3 ~117 minecraft:end_stone strict
+setblock ~-102 ~3 ~115 minecraft:end_stone strict
+fill ~-122 ~3 ~116 ~-102 ~3 ~117 minecraft:end_stone strict
 setblock ~-122 ~4 ~94 minecraft:end_stone strict
 fill ~-122 ~4 ~95 ~-119 ~4 ~96 minecraft:end_stone strict
 fill ~-118 ~4 ~96 ~-117 ~4 ~96 minecraft:end_stone_bricks strict
@@ -840,33 +849,29 @@ fill ~-122 ~4 ~97 ~-115 ~4 ~97 minecraft:end_stone strict
 fill ~-122 ~4 ~98 ~-116 ~5 ~98 minecraft:end_stone strict
 setblock ~-115 ~4 ~98 minecraft:end_stone_bricks strict
 setblock ~-114 ~4 ~98 minecraft:end_stone strict
-fill ~-122 ~4 ~99 ~-113 ~4 ~99 minecraft:end_stone strict
+fill ~-117 ~4 ~99 ~-113 ~4 ~99 minecraft:end_stone strict
 fill ~-122 ~4 ~100 ~-112 ~4 ~100 minecraft:end_stone strict
 fill ~-122 ~4 ~101 ~-111 ~4 ~101 minecraft:end_stone strict
-fill ~-112 ~4 ~102 ~-110 ~4 ~102 minecraft:end_stone strict
+fill ~-122 ~4 ~102 ~-110 ~4 ~102 minecraft:end_stone strict
 fill ~-122 ~4 ~104 ~-108 ~4 ~104 minecraft:end_stone strict
 fill ~-122 ~4 ~105 ~-107 ~4 ~107 minecraft:end_stone strict
 setblock ~-106 ~4 ~107 minecraft:end_stone_bricks strict
 fill ~-122 ~4 ~108 ~-106 ~4 ~108 minecraft:end_stone strict
-setblock ~-91 ~4 ~108 minecraft:obsidian strict
 fill ~-122 ~4 ~109 ~-105 ~4 ~110 minecraft:end_stone strict
 setblock ~-104 ~4 ~111 minecraft:smooth_quartz strict
 setblock ~-105 ~4 ~112 minecraft:dirt strict
 fill ~-104 ~4 ~112 ~-104 ~4 ~114 minecraft:end_stone_bricks strict
 fill ~-122 ~4 ~113 ~-105 ~4 ~115 minecraft:end_stone strict
 setblock ~-104 ~4 ~115 minecraft:smooth_quartz strict
-fill ~-122 ~4 ~116 ~-104 ~4 ~116 minecraft:end_stone strict
-setblock ~-104 ~4 ~117 minecraft:end_stone_bricks strict
-fill ~-122 ~4 ~117 ~-105 ~5 ~117 minecraft:end_stone strict
-fill ~-121 ~5 ~95 ~-121 ~6 ~95 minecraft:amethyst_block strict
+fill ~-122 ~4 ~116 ~-103 ~4 ~117 minecraft:end_stone strict
 setblock ~-122 ~5 ~95 minecraft:end_stone strict
 fill ~-122 ~5 ~96 ~-119 ~5 ~96 minecraft:end_stone strict
 fill ~-122 ~5 ~97 ~-117 ~5 ~97 minecraft:end_stone strict
-fill ~-122 ~5 ~99 ~-114 ~5 ~100 minecraft:end_stone strict
+fill ~-117 ~5 ~99 ~-114 ~5 ~99 minecraft:end_stone strict
 setblock ~-113 ~5 ~100 minecraft:end_stone_bricks strict
-fill ~-113 ~8 ~100 ~-113 ~11 ~100 minecraft:end_stone_bricks strict
+fill ~-122 ~5 ~100 ~-114 ~5 ~100 minecraft:end_stone strict
 fill ~-122 ~5 ~101 ~-112 ~5 ~101 minecraft:end_stone strict
-fill ~-112 ~5 ~102 ~-111 ~5 ~102 minecraft:end_stone strict
+fill ~-122 ~5 ~102 ~-111 ~5 ~102 minecraft:end_stone strict
 fill ~-122 ~5 ~103 ~-110 ~5 ~103 minecraft:end_stone strict
 fill ~-122 ~5 ~104 ~-109 ~5 ~104 minecraft:end_stone strict
 setblock ~-109 ~5 ~105 minecraft:end_stone_bricks strict
@@ -877,16 +882,18 @@ fill ~-105 ~5 ~112 ~-104 ~5 ~112 minecraft:smooth_quartz strict
 fill ~-105 ~5 ~113 ~-104 ~5 ~115 minecraft:end_stone_bricks strict
 fill ~-122 ~5 ~109 ~-106 ~5 ~116 minecraft:end_stone strict
 fill ~-105 ~5 ~116 ~-104 ~5 ~116 minecraft:smooth_quartz strict
+setblock ~-104 ~5 ~117 minecraft:end_stone_bricks strict
+fill ~-122 ~5 ~117 ~-105 ~5 ~117 minecraft:end_stone strict
 setblock ~-122 ~6 ~96 minecraft:end_stone strict
 fill ~-122 ~6 ~97 ~-119 ~6 ~97 minecraft:end_stone strict
 fill ~-122 ~6 ~98 ~-118 ~6 ~98 minecraft:end_stone strict
-fill ~-122 ~6 ~99 ~-116 ~6 ~99 minecraft:end_stone strict
+fill ~-117 ~6 ~99 ~-116 ~6 ~99 minecraft:end_stone strict
 fill ~-122 ~6 ~100 ~-115 ~6 ~101 minecraft:end_stone strict
 fill ~-114 ~6 ~101 ~-113 ~6 ~101 minecraft:end_stone_bricks strict
-setblock ~-112 ~6 ~102 minecraft:end_stone strict
+fill ~-122 ~6 ~102 ~-112 ~6 ~102 minecraft:end_stone strict
 setblock ~-111 ~6 ~103 minecraft:end_stone strict
 setblock ~-112 ~6 ~103 minecraft:end_stone_bricks strict
-fill ~-122 ~6 ~103 ~-113 ~7 ~103 minecraft:end_stone strict
+fill ~-122 ~6 ~103 ~-113 ~6 ~103 minecraft:end_stone strict
 fill ~-122 ~6 ~104 ~-112 ~7 ~104 minecraft:end_stone strict
 setblock ~-111 ~6 ~104 minecraft:end_stone_bricks strict
 fill ~-122 ~6 ~106 ~-109 ~6 ~108 minecraft:end_stone strict
@@ -899,43 +906,48 @@ fill ~-106 ~6 ~113 ~-105 ~6 ~113 minecraft:smooth_quartz strict
 fill ~-106 ~6 ~114 ~-105 ~6 ~116 minecraft:end_stone_bricks strict
 fill ~-122 ~6 ~113 ~-107 ~6 ~117 minecraft:end_stone strict
 fill ~-106 ~6 ~117 ~-105 ~6 ~117 minecraft:smooth_quartz strict
-setblock ~-121 ~7 ~95 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~-118 ~7 ~93 minecraft:end_stone strict
 setblock ~-122 ~7 ~97 minecraft:end_stone strict
+fill ~-118 ~7 ~97 ~-118 ~10 ~97 minecraft:end_stone_bricks strict
 fill ~-122 ~7 ~98 ~-120 ~7 ~98 minecraft:end_stone strict
-fill ~-122 ~7 ~99 ~-118 ~7 ~99 minecraft:end_stone strict
+fill ~-118 ~7 ~98 ~-118 ~11 ~98 minecraft:ladder[facing=north,waterlogged=false] strict
 fill ~-122 ~7 ~100 ~-116 ~7 ~101 minecraft:end_stone strict
-fill ~-113 ~7 ~101 ~-113 ~12 ~101 minecraft:ladder[facing=north,waterlogged=false] strict
+fill ~-113 ~7 ~101 ~-112 ~7 ~101 minecraft:end_stone strict
+setblock ~-114 ~7 ~101 minecraft:obsidian strict
 setblock ~-115 ~7 ~101 minecraft:end_stone_bricks strict
+setblock ~-113 ~7 ~102 minecraft:end_stone_bricks strict
+setblock ~-112 ~7 ~102 minecraft:end_stone strict
+fill ~-122 ~7 ~102 ~-114 ~7 ~102 minecraft:end_stone strict
+fill ~-122 ~7 ~103 ~-115 ~7 ~103 minecraft:end_stone strict
+setblock ~-113 ~7 ~103 minecraft:end_stone strict
+fill ~-112 ~7 ~103 ~-112 ~8 ~103 minecraft:obsidian strict
+setblock ~-114 ~7 ~103 minecraft:end_stone_bricks strict
 fill ~-122 ~7 ~105 ~-111 ~7 ~105 minecraft:end_stone strict
-setblock ~-109 ~7 ~107 minecraft:obsidian strict
-setblock ~-108 ~7 ~107 minecraft:end_stone strict
-setblock ~-107 ~7 ~107 minecraft:obsidian strict
-setblock ~-109 ~7 ~108 minecraft:end_stone_bricks strict
-fill ~-108 ~7 ~108 ~-107 ~7 ~108 minecraft:end_stone strict
-fill ~-122 ~7 ~106 ~-110 ~7 ~109 minecraft:end_stone strict
-fill ~-109 ~7 ~109 ~-108 ~7 ~109 minecraft:obsidian strict
+fill ~-122 ~7 ~106 ~-110 ~7 ~107 minecraft:end_stone strict
+fill ~-122 ~7 ~108 ~-109 ~7 ~109 minecraft:end_stone strict
 fill ~-122 ~7 ~110 ~-108 ~7 ~111 minecraft:end_stone strict
 setblock ~-106 ~7 ~114 minecraft:smooth_quartz strict
 fill ~-122 ~7 ~112 ~-107 ~7 ~117 minecraft:end_stone strict
 fill ~-106 ~7 ~115 ~-106 ~7 ~117 minecraft:end_stone_bricks strict
-setblock ~-113 ~8 ~96 minecraft:end_stone strict
+fill ~-119 ~8 ~92 ~-117 ~8 ~94 minecraft:end_stone strict
 setblock ~-122 ~8 ~98 minecraft:end_stone strict
 fill ~-122 ~8 ~99 ~-120 ~8 ~99 minecraft:end_stone strict
+fill ~-118 ~8 ~99 ~-118 ~8 ~100 minecraft:end_stone_bricks strict
 fill ~-122 ~8 ~100 ~-119 ~8 ~100 minecraft:end_stone strict
-setblock ~-118 ~8 ~100 minecraft:end_stone_bricks strict
 fill ~-122 ~8 ~101 ~-117 ~8 ~101 minecraft:end_stone strict
+setblock ~-114 ~8 ~101 minecraft:end_stone strict
 fill ~-122 ~8 ~102 ~-115 ~8 ~102 minecraft:end_stone strict
-fill ~-122 ~8 ~103 ~-114 ~8 ~103 minecraft:end_stone strict
-fill ~-122 ~8 ~104 ~-113 ~8 ~104 minecraft:end_stone strict
+setblock ~-113 ~8 ~102 minecraft:end_stone strict
+setblock ~-114 ~8 ~102 minecraft:obsidian strict
+fill ~-122 ~8 ~103 ~-113 ~8 ~104 minecraft:end_stone strict
 fill ~-122 ~8 ~105 ~-112 ~8 ~106 minecraft:end_stone strict
 fill ~-122 ~8 ~107 ~-111 ~8 ~107 minecraft:end_stone strict
-setblock ~-108 ~8 ~108 minecraft:end_stone strict
 fill ~-122 ~8 ~108 ~-110 ~8 ~109 minecraft:end_stone strict
 fill ~-122 ~8 ~110 ~-109 ~8 ~111 minecraft:end_stone strict
 setblock ~-107 ~8 ~114 minecraft:smooth_quartz strict
 fill ~-122 ~8 ~112 ~-108 ~8 ~117 minecraft:end_stone strict
 fill ~-107 ~8 ~115 ~-107 ~8 ~117 minecraft:end_stone_bricks strict
-fill ~-114 ~9 ~95 ~-112 ~9 ~97 minecraft:end_stone strict
+fill ~-120 ~9 ~91 ~-116 ~9 ~95 minecraft:end_stone strict
 setblock ~-122 ~9 ~99 minecraft:end_stone strict
 fill ~-122 ~9 ~100 ~-120 ~9 ~100 minecraft:end_stone strict
 fill ~-122 ~9 ~101 ~-119 ~9 ~101 minecraft:end_stone strict
@@ -955,7 +967,18 @@ fill ~-122 ~9 ~113 ~-109 ~9 ~114 minecraft:end_stone strict
 fill ~-109 ~9 ~115 ~-108 ~9 ~115 minecraft:smooth_quartz strict
 fill ~-122 ~9 ~115 ~-110 ~9 ~117 minecraft:end_stone strict
 fill ~-109 ~9 ~116 ~-108 ~9 ~117 minecraft:end_stone_bricks strict
-fill ~-115 ~10 ~94 ~-111 ~10 ~98 minecraft:end_stone strict
+fill ~-119 ~10 ~89 ~-117 ~10 ~89 minecraft:end_stone strict
+fill ~-121 ~10 ~90 ~-115 ~10 ~90 minecraft:end_stone strict
+setblock ~-115 ~10 ~91 minecraft:end_stone strict
+setblock ~-121 ~10 ~91 minecraft:end_stone strict
+fill ~-115 ~10 ~92 ~-114 ~10 ~94 minecraft:end_stone strict
+fill ~-122 ~10 ~92 ~-121 ~10 ~94 minecraft:end_stone strict
+fill ~-120 ~10 ~91 ~-116 ~10 ~95 minecraft:end_stone_bricks strict
+setblock ~-115 ~10 ~95 minecraft:end_stone strict
+setblock ~-121 ~10 ~95 minecraft:end_stone strict
+fill ~-121 ~10 ~96 ~-115 ~10 ~96 minecraft:end_stone strict
+setblock ~-117 ~10 ~97 minecraft:end_stone strict
+setblock ~-119 ~10 ~97 minecraft:end_stone strict
 fill ~-122 ~10 ~101 ~-120 ~10 ~102 minecraft:end_stone strict
 setblock ~-119 ~10 ~102 minecraft:end_stone_bricks strict
 fill ~-122 ~10 ~103 ~-117 ~10 ~103 minecraft:end_stone strict
@@ -973,18 +996,7 @@ fill ~-110 ~10 ~116 ~-109 ~10 ~116 minecraft:smooth_quartz strict
 fill ~-122 ~10 ~117 ~-112 ~10 ~117 minecraft:end_stone strict
 setblock ~-111 ~10 ~117 minecraft:smooth_quartz strict
 fill ~-110 ~10 ~117 ~-109 ~10 ~117 minecraft:end_stone_bricks strict
-fill ~-114 ~11 ~92 ~-112 ~11 ~92 minecraft:end_stone strict
-fill ~-116 ~11 ~93 ~-110 ~11 ~93 minecraft:end_stone strict
-setblock ~-116 ~11 ~94 minecraft:end_stone strict
-setblock ~-110 ~11 ~94 minecraft:end_stone strict
-fill ~-110 ~11 ~95 ~-109 ~11 ~97 minecraft:end_stone strict
-fill ~-117 ~11 ~95 ~-116 ~11 ~97 minecraft:end_stone strict
-fill ~-115 ~11 ~94 ~-111 ~11 ~98 minecraft:end_stone_bricks strict
-setblock ~-116 ~11 ~98 minecraft:end_stone strict
-setblock ~-110 ~11 ~98 minecraft:end_stone strict
-fill ~-116 ~11 ~99 ~-110 ~11 ~99 minecraft:end_stone strict
-setblock ~-112 ~11 ~100 minecraft:end_stone strict
-setblock ~-114 ~11 ~100 minecraft:end_stone strict
+setblock ~-119 ~11 ~93 minecraft:chest[facing=east,type=single,waterlogged=false] strict
 fill ~-122 ~11 ~102 ~-121 ~11 ~102 minecraft:end_stone strict
 fill ~-121 ~11 ~103 ~-120 ~11 ~103 minecraft:end_stone strict
 setblock ~-119 ~11 ~103 minecraft:end_stone_bricks strict
@@ -997,8 +1009,12 @@ setblock ~-117 ~11 ~106 minecraft:end_stone_bricks strict
 fill ~-122 ~11 ~106 ~-118 ~11 ~106 minecraft:end_stone strict
 fill ~-122 ~11 ~107 ~-115 ~11 ~107 minecraft:end_stone strict
 fill ~-122 ~11 ~108 ~-114 ~11 ~108 minecraft:end_stone strict
+setblock ~-111 ~11 ~109 minecraft:obsidian strict
 fill ~-122 ~11 ~109 ~-113 ~11 ~110 minecraft:end_stone strict
+fill ~-111 ~11 ~110 ~-110 ~11 ~110 minecraft:coal_ore strict
+setblock ~-112 ~11 ~110 minecraft:end_stone_bricks strict
 fill ~-122 ~11 ~111 ~-112 ~11 ~111 minecraft:end_stone strict
+setblock ~-111 ~11 ~111 minecraft:obsidian strict
 setblock ~-112 ~11 ~112 minecraft:end_stone strict
 setblock ~-116 ~11 ~112 minecraft:end_stone_bricks strict
 fill ~-115 ~11 ~112 ~-114 ~11 ~112 minecraft:end_stone strict
@@ -1025,35 +1041,3 @@ fill ~-122 ~11 ~117 ~-115 ~11 ~117 minecraft:end_stone strict
 setblock ~-113 ~11 ~117 minecraft:end_stone strict
 setblock ~-112 ~11 ~117 minecraft:end_stone_bricks strict
 setblock ~-114 ~11 ~117 minecraft:end_stone_bricks strict
-setblock ~-114 ~12 ~96 minecraft:chest[facing=east,type=single,waterlogged=false] strict
-setblock ~-121 ~12 ~105 minecraft:obsidian strict
-fill ~-122 ~12 ~105 ~-122 ~12 ~106 minecraft:end_stone_bricks strict
-fill ~-121 ~12 ~106 ~-120 ~12 ~106 minecraft:end_stone strict
-setblock ~-117 ~12 ~106 minecraft:chorus_flower[age=5] strict
-fill ~-122 ~12 ~107 ~-121 ~12 ~107 minecraft:end_stone strict
-setblock ~-122 ~12 ~108 minecraft:obsidian strict
-setblock ~-118 ~12 ~112 minecraft:end_stone_bricks strict
-fill ~-117 ~12 ~112 ~-116 ~12 ~112 minecraft:end_stone strict
-setblock ~-117 ~12 ~113 minecraft:obsidian strict
-fill ~-116 ~12 ~113 ~-115 ~12 ~113 minecraft:end_stone strict
-fill ~-118 ~12 ~113 ~-118 ~12 ~114 minecraft:end_stone strict
-fill ~-119 ~12 ~113 ~-119 ~12 ~114 minecraft:obsidian strict
-setblock ~-117 ~12 ~114 minecraft:end_stone_bricks strict
-setblock ~-116 ~12 ~114 minecraft:end_stone strict
-setblock ~-115 ~12 ~114 minecraft:obsidian strict
-fill ~-119 ~12 ~115 ~-116 ~12 ~115 minecraft:end_stone strict
-setblock ~-115 ~12 ~115 minecraft:end_stone_bricks strict
-fill ~-118 ~12 ~116 ~-116 ~12 ~116 minecraft:end_stone strict
-setblock ~-122 ~13 ~105 minecraft:coal_ore strict
-setblock ~-121 ~13 ~105 minecraft:end_stone_bricks strict
-setblock ~-121 ~13 ~106 minecraft:obsidian strict
-setblock ~-122 ~13 ~106 minecraft:end_stone strict
-setblock ~-117 ~13 ~112 minecraft:end_stone strict
-fill ~-118 ~13 ~113 ~-117 ~13 ~113 minecraft:obsidian strict
-setblock ~-115 ~13 ~113 minecraft:end_stone strict
-setblock ~-116 ~13 ~113 minecraft:redstone_ore strict
-fill ~-117 ~13 ~114 ~-115 ~13 ~114 minecraft:end_stone strict
-fill ~-119 ~13 ~114 ~-118 ~13 ~114 minecraft:end_stone_bricks strict
-fill ~-118 ~13 ~115 ~-117 ~13 ~115 minecraft:obsidian strict
-fill ~-116 ~13 ~115 ~-116 ~13 ~116 minecraft:end_stone_bricks strict
-setblock ~-118 ~13 ~116 minecraft:redstone_ore strict

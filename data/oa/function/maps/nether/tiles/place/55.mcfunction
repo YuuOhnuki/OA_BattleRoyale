@@ -319,7 +319,6 @@ fill ~4 ~17 ~14 ~4 ~18 ~14 minecraft:polished_blackstone_bricks strict
 setblock ~4 ~21 ~14 minecraft:polished_blackstone_bricks strict
 fill ~4 ~23 ~14 ~4 ~24 ~14 minecraft:polished_blackstone_bricks strict
 fill ~11 ~5 ~15 ~13 ~30 ~15 minecraft:orange_stained_glass strict
-setblock ~37 ~5 ~15 minecraft:chest[facing=west,type=single,waterlogged=false] strict
 fill ~4 ~5 ~15 ~5 ~8 ~15 minecraft:polished_blackstone_bricks strict
 fill ~4 ~12 ~15 ~5 ~12 ~15 minecraft:polished_blackstone_bricks strict
 fill ~18 ~5 ~15 ~20 ~8 ~15 minecraft:polished_blackstone_bricks strict
@@ -372,13 +371,10 @@ setblock ~0 ~5 ~24 minecraft:waxed_copper_block strict
 setblock ~24 ~5 ~24 minecraft:waxed_copper_block strict
 setblock ~25 ~5 ~25 minecraft:waxed_copper_block strict
 setblock ~-1 ~5 ~25 minecraft:waxed_copper_block strict
-setblock ~36 ~5 ~26 minecraft:barrel[facing=up,open=false] strict
-setblock ~37 ~5 ~26 minecraft:chest[facing=east,type=single,waterlogged=false] strict
+setblock ~37 ~5 ~25 minecraft:chest[facing=west,type=single,waterlogged=false] strict
 fill ~16 ~5 ~29 ~16 ~7 ~29 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~0 ~5 ~35 ~0 ~7 ~35 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~32 ~5 ~35 ~32 ~7 ~35 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
-setblock ~26 ~5 ~36 minecraft:barrel[facing=up,open=false] strict
-setblock ~26 ~5 ~37 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 fill ~21 ~5 ~37 ~23 ~5 ~37 minecraft:warped_planks strict
 setblock ~25 ~6 ~-1 minecraft:waxed_cut_copper strict
 setblock ~-1 ~6 ~-1 minecraft:waxed_cut_copper strict
@@ -605,48 +601,48 @@ fill ~7 ~13 ~6 ~7 ~24 ~6 minecraft:pearlescent_froglight strict
 fill ~18 ~13 ~7 ~18 ~24 ~7 minecraft:pearlescent_froglight strict
 fill ~6 ~13 ~7 ~6 ~14 ~7 minecraft:ochre_froglight strict
 fill ~6 ~25 ~7 ~6 ~26 ~7 minecraft:ochre_froglight strict
-fill ~5 ~13 ~8 ~5 ~14 ~8 minecraft:ochre_froglight strict
-fill ~5 ~25 ~8 ~5 ~26 ~8 minecraft:ochre_froglight strict
+setblock ~10 ~13 ~8 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
 fill ~11 ~13 ~8 ~13 ~13 ~8 minecraft:iron_bars[east=true,west=true,south=true,north=false,waterlogged=false] strict
 setblock ~14 ~13 ~8 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
-setblock ~10 ~13 ~8 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
-setblock ~15 ~13 ~9 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
+fill ~5 ~13 ~8 ~5 ~14 ~8 minecraft:ochre_froglight strict
+fill ~5 ~25 ~8 ~5 ~26 ~8 minecraft:ochre_froglight strict
 fill ~4 ~13 ~9 ~4 ~14 ~9 minecraft:ochre_froglight strict
 fill ~4 ~25 ~9 ~4 ~26 ~9 minecraft:ochre_froglight strict
+setblock ~9 ~13 ~9 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
+setblock ~10 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
+setblock ~14 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
 fill ~5 ~13 ~9 ~5 ~14 ~9 minecraft:orange_stained_glass strict
 fill ~5 ~25 ~9 ~5 ~26 ~9 minecraft:orange_stained_glass strict
-setblock ~10 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
-setblock ~9 ~13 ~9 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
-setblock ~14 ~13 ~9 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
-setblock ~8 ~13 ~10 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
+setblock ~15 ~13 ~9 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
 setblock ~16 ~13 ~10 minecraft:iron_bars[east=false,west=true,south=true,north=false,waterlogged=false] strict
 setblock ~9 ~13 ~10 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
+setblock ~8 ~13 ~10 minecraft:iron_bars[east=true,west=false,south=true,north=false,waterlogged=false] strict
 setblock ~15 ~13 ~10 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
 fill ~20 ~13 ~11 ~20 ~18 ~11 minecraft:pearlescent_froglight strict
 fill ~20 ~21 ~11 ~20 ~24 ~11 minecraft:pearlescent_froglight strict
 fill ~4 ~13 ~10 ~4 ~14 ~12 minecraft:polished_blackstone_bricks strict
-fill ~16 ~13 ~11 ~16 ~13 ~13 minecraft:iron_bars[east=false,west=true,south=true,north=true,waterlogged=false] strict
 fill ~8 ~13 ~11 ~8 ~13 ~13 minecraft:iron_bars[east=true,west=false,south=true,north=true,waterlogged=false] strict
+fill ~16 ~13 ~11 ~16 ~13 ~13 minecraft:iron_bars[east=false,west=true,south=true,north=true,waterlogged=false] strict
 fill ~4 ~13 ~13 ~4 ~18 ~13 minecraft:pearlescent_froglight strict
 fill ~4 ~21 ~13 ~4 ~24 ~13 minecraft:pearlescent_froglight strict
 fill ~20 ~13 ~12 ~20 ~14 ~14 minecraft:polished_blackstone_bricks strict
-setblock ~8 ~13 ~14 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
 setblock ~9 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
-setblock ~15 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
 setblock ~16 ~13 ~14 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
-setblock ~9 ~13 ~15 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
+setblock ~15 ~13 ~14 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
+setblock ~8 ~13 ~14 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
 fill ~19 ~13 ~15 ~19 ~14 ~15 minecraft:orange_stained_glass strict
 fill ~19 ~25 ~15 ~19 ~26 ~15 minecraft:orange_stained_glass strict
 setblock ~10 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
 setblock ~15 ~13 ~15 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
+setblock ~14 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
+setblock ~9 ~13 ~15 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
 fill ~20 ~13 ~15 ~20 ~14 ~15 minecraft:ochre_froglight strict
 fill ~20 ~25 ~15 ~20 ~26 ~15 minecraft:ochre_froglight strict
-setblock ~14 ~13 ~15 minecraft:iron_bars[east=true,west=true,south=true,north=true,waterlogged=false] strict
-setblock ~10 ~13 ~16 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
 fill ~11 ~13 ~16 ~13 ~13 ~16 minecraft:iron_bars[east=true,west=true,south=false,north=true,waterlogged=false] strict
+setblock ~14 ~13 ~16 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
 fill ~19 ~13 ~16 ~19 ~14 ~16 minecraft:ochre_froglight strict
 fill ~19 ~25 ~16 ~19 ~26 ~16 minecraft:ochre_froglight strict
-setblock ~14 ~13 ~16 minecraft:iron_bars[east=false,west=true,south=false,north=true,waterlogged=false] strict
+setblock ~10 ~13 ~16 minecraft:iron_bars[east=true,west=false,south=false,north=true,waterlogged=false] strict
 fill ~18 ~13 ~17 ~18 ~14 ~17 minecraft:ochre_froglight strict
 fill ~18 ~25 ~17 ~18 ~26 ~17 minecraft:ochre_froglight strict
 fill ~6 ~13 ~17 ~6 ~24 ~17 minecraft:pearlescent_froglight strict
@@ -671,9 +667,9 @@ fill ~10 ~13 ~20 ~12 ~14 ~20 minecraft:polished_blackstone_bricks strict
 setblock ~37 ~13 ~37 minecraft:crimson_stairs[facing=south,half=bottom,shape=outer_left] strict
 setblock ~37 ~14 ~-2 minecraft:waxed_cut_copper_stairs[facing=south,half=bottom,shape=straight] strict
 fill ~34 ~14 ~12 ~36 ~14 ~12 minecraft:waxed_copper_block strict
-setblock ~37 ~14 ~12 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight] strict
 setblock ~33 ~14 ~12 minecraft:waxed_cut_copper strict
 fill ~29 ~14 ~12 ~32 ~14 ~12 minecraft:waxed_copper_block strict
+setblock ~37 ~14 ~12 minecraft:waxed_cut_copper_stairs[facing=north,half=bottom,shape=straight] strict
 setblock ~28 ~14 ~12 minecraft:waxed_cut_copper strict
 setblock ~37 ~15 ~-1 minecraft:waxed_cut_copper_stairs[facing=south,half=bottom,shape=straight] strict
 fill ~12 ~15 ~4 ~13 ~15 ~4 minecraft:polished_blackstone_bricks strict

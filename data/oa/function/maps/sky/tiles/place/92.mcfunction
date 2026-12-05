@@ -157,21 +157,16 @@ fill ~-96 ~0 ~163 ~-88 ~0 ~163 minecraft:grass_block strict
 fill ~-87 ~0 ~163 ~-83 ~0 ~163 minecraft:dirt strict
 fill ~-88 ~0 ~164 ~-84 ~0 ~164 minecraft:dirt strict
 fill ~-92 ~0 ~164 ~-89 ~0 ~164 minecraft:grass_block strict
-setblock ~-85 ~1 ~158 minecraft:stone strict
 fill ~-101 ~1 ~158 ~-100 ~1 ~158 minecraft:grass_block strict
 fill ~-105 ~1 ~158 ~-102 ~1 ~158 minecraft:dirt strict
-setblock ~-86 ~1 ~158 minecraft:cobblestone strict
-fill ~-88 ~1 ~158 ~-87 ~1 ~158 minecraft:mossy_cobblestone strict
-fill ~-95 ~1 ~158 ~-94 ~1 ~159 minecraft:hay_block[axis=y] strict
-setblock ~-87 ~1 ~159 minecraft:cobblestone strict
-setblock ~-101 ~1 ~159 minecraft:moss_block strict
-fill ~-104 ~1 ~159 ~-102 ~1 ~159 minecraft:grass_block strict
+setblock ~-84 ~1 ~158 minecraft:spruce_planks strict
+setblock ~-85 ~1 ~158 minecraft:barrel[facing=up,open=false] strict
+setblock ~-86 ~1 ~158 minecraft:spruce_planks strict
 setblock ~-100 ~1 ~159 minecraft:grass_block strict
-setblock ~-86 ~1 ~159 minecraft:redstone_ore strict
-setblock ~-85 ~1 ~159 minecraft:andesite strict
-setblock ~-88 ~1 ~159 minecraft:stone strict
-setblock ~-91 ~1 ~160 minecraft:dandelion strict
-setblock ~-87 ~1 ~160 minecraft:andesite strict
+setblock ~-90 ~1 ~159 minecraft:barrel[facing=up,open=false] strict
+fill ~-104 ~1 ~159 ~-102 ~1 ~159 minecraft:grass_block strict
+setblock ~-101 ~1 ~159 minecraft:moss_block strict
+setblock ~-90 ~1 ~160 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 setblock ~-103 ~1 ~160 minecraft:moss_block strict
 setblock ~-102 ~1 ~160 minecraft:grass_block strict
 fill ~-86 ~1 ~162 ~-84 ~1 ~162 minecraft:grass_block strict
@@ -180,13 +175,8 @@ fill ~-83 ~1 ~162 ~-83 ~1 ~163 minecraft:moss_block strict
 fill ~-87 ~1 ~163 ~-84 ~1 ~163 minecraft:grass_block strict
 fill ~-88 ~1 ~164 ~-86 ~1 ~164 minecraft:grass_block strict
 fill ~-85 ~1 ~164 ~-84 ~1 ~164 minecraft:moss_block strict
-setblock ~-87 ~2 ~158 minecraft:stone strict
-setblock ~-86 ~2 ~158 minecraft:mossy_cobblestone strict
-setblock ~-101 ~2 ~158 minecraft:dandelion strict
 setblock ~-103 ~2 ~158 minecraft:grass_block strict
-setblock ~-88 ~2 ~158 minecraft:andesite strict
 setblock ~-105 ~2 ~158 minecraft:grass_block strict
 setblock ~-104 ~2 ~158 minecraft:moss_block strict
+fill ~-86 ~2 ~158 ~-85 ~2 ~158 minecraft:barrel[facing=up,open=false] strict
 setblock ~-102 ~2 ~158 minecraft:moss_block strict
-setblock ~-95 ~2 ~158 minecraft:hay_block[axis=x] strict
-setblock ~-87 ~2 ~159 minecraft:mossy_cobblestone strict

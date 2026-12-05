@@ -4,22 +4,19 @@ execute if score #state oa.map2 matches 2 run return 0
 execute positioned ~158 ~-36 ~158 run kill @e[type=minecraft:marker,tag=br.chest,dx=44,dy=80,dz=44]
 execute positioned ~158 ~-36 ~158 run kill @e[type=minecraft:marker,tag=br.ore,dx=44,dy=80,dz=44]
 scoreboard players set #stage oa.map2 2
-scoreboard players set #expectedc oa.map2 1
-scoreboard players set #expectedo oa.map2 5
+scoreboard players set #expectedc oa.map2 0
+scoreboard players set #expectedo oa.map2 4
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
-execute positioned ~178 ~4 ~181 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~176 ~4 ~182 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~190 ~1 ~158 if block ~ ~ ~ minecraft:coal_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_1
-execute positioned ~187 ~5 ~183 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
-execute positioned ~187 ~5 ~185 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
-execute positioned ~176 ~1 ~159 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
-execute if score #mode oa.map2 matches 0 positioned ~176 ~1 ~159 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
+execute positioned ~168 ~3 ~177 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
+execute positioned ~169 ~3 ~175 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
+execute positioned ~192 ~3 ~170 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
+execute positioned ~192 ~3 ~171 if block ~ ~ ~ minecraft:redstone_ore align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/ore_3
 execute positioned ~158 ~-36 ~158 run kill @e[type=minecraft:marker,tag=oa.gim,dx=44,dy=80,dz=44]
 execute positioned ~158 ~-36 ~158 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=44,dy=80,dz=44]
 execute positioned ~158 ~-36 ~158 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=44,dy=80,dz=44]
-execute unless score #localc oa.map2 matches 1 run return run function oa:map/internal/job/failed
-execute unless score #localo oa.map2 matches 5 run return run function oa:map/internal/job/failed
+execute unless score #localc oa.map2 matches 0 run return run function oa:map/internal/job/failed
+execute unless score #localo oa.map2 matches 4 run return run function oa:map/internal/job/failed
 scoreboard players operation #chests oa.map2 += #localc oa.map2
 scoreboard players operation #ores oa.map2 += #localo oa.map2
 function oa:maps/end/tiles/release/99

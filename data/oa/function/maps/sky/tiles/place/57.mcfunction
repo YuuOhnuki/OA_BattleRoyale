@@ -165,7 +165,6 @@ setblock ~89 ~-13 ~1 minecraft:dripstone_block strict
 fill ~114 ~-13 ~1 ~117 ~-4 ~2 minecraft:stone strict
 fill ~96 ~-13 ~2 ~96 ~-4 ~2 minecraft:stone strict
 fill ~97 ~-13 ~2 ~97 ~-4 ~2 minecraft:andesite strict
-setblock ~97 ~1 ~2 minecraft:andesite strict
 fill ~117 ~-13 ~3 ~117 ~-4 ~3 minecraft:andesite strict
 fill ~97 ~-13 ~3 ~102 ~-13 ~4 minecraft:stone strict
 fill ~115 ~-13 ~4 ~117 ~-4 ~5 minecraft:stone strict
@@ -220,7 +219,6 @@ fill ~97 ~-12 ~10 ~97 ~-4 ~10 minecraft:andesite strict
 fill ~108 ~-12 ~10 ~116 ~-12 ~10 minecraft:stone strict
 setblock ~96 ~-12 ~11 minecraft:andesite strict
 fill ~110 ~-12 ~11 ~110 ~-4 ~11 minecraft:andesite strict
-setblock ~110 ~1 ~11 minecraft:andesite strict
 fill ~97 ~-12 ~11 ~101 ~-12 ~11 minecraft:stone strict
 fill ~103 ~-12 ~11 ~109 ~-4 ~11 minecraft:stone strict
 fill ~98 ~-12 ~12 ~98 ~-11 ~12 minecraft:stone strict
@@ -269,7 +267,6 @@ fill ~112 ~-11 ~13 ~112 ~-4 ~13 minecraft:stone strict
 fill ~103 ~-11 ~14 ~109 ~-4 ~14 minecraft:stone strict
 fill ~99 ~-11 ~14 ~101 ~-11 ~15 minecraft:stone strict
 setblock ~108 ~-11 ~15 minecraft:stone strict
-setblock ~108 ~1 ~15 minecraft:stone strict
 fill ~106 ~-11 ~15 ~107 ~-4 ~15 minecraft:andesite strict
 fill ~102 ~-11 ~16 ~106 ~-11 ~16 minecraft:stone strict
 fill ~99 ~-11 ~16 ~101 ~-4 ~16 minecraft:andesite strict
@@ -281,7 +278,6 @@ fill ~98 ~-11 ~17 ~98 ~-11 ~18 minecraft:stone strict
 setblock ~106 ~-11 ~19 minecraft:andesite strict
 setblock ~100 ~-11 ~20 minecraft:stone strict
 setblock ~102 ~-11 ~20 minecraft:andesite strict
-setblock ~102 ~1 ~20 minecraft:andesite strict
 setblock ~100 ~-11 ~22 minecraft:dripstone_block strict
 fill ~94 ~-11 ~22 ~95 ~-11 ~22 minecraft:dripstone_block strict
 fill ~92 ~-10 ~-2 ~92 ~-4 ~-2 minecraft:stone strict
@@ -295,7 +291,6 @@ setblock ~87 ~-10 ~2 minecraft:andesite strict
 fill ~90 ~-10 ~3 ~102 ~-4 ~3 minecraft:stone strict
 setblock ~90 ~-10 ~4 minecraft:stone strict
 fill ~91 ~-10 ~4 ~91 ~-4 ~4 minecraft:andesite strict
-setblock ~91 ~1 ~4 minecraft:andesite strict
 fill ~90 ~-10 ~5 ~92 ~-10 ~5 minecraft:stone strict
 fill ~91 ~-10 ~6 ~92 ~-10 ~6 minecraft:stone strict
 fill ~92 ~-10 ~7 ~98 ~-4 ~7 minecraft:stone strict
@@ -357,13 +352,13 @@ fill ~94 ~-9 ~11 ~101 ~-4 ~11 minecraft:stone strict
 fill ~94 ~-9 ~12 ~94 ~-8 ~12 minecraft:stone strict
 fill ~88 ~-9 ~12 ~88 ~-8 ~12 minecraft:stone strict
 fill ~95 ~-9 ~12 ~95 ~-3 ~12 minecraft:andesite strict
-fill ~97 ~-9 ~13 ~97 ~-3 ~13 minecraft:andesite strict
+fill ~97 ~-9 ~13 ~97 ~-4 ~13 minecraft:andesite strict
 fill ~95 ~-9 ~13 ~96 ~-8 ~13 minecraft:stone strict
 fill ~116 ~-9 ~13 ~117 ~-4 ~13 minecraft:andesite strict
 fill ~117 ~-9 ~14 ~117 ~-4 ~14 minecraft:stone strict
 fill ~98 ~-9 ~14 ~101 ~-4 ~14 minecraft:stone strict
 fill ~95 ~-9 ~14 ~95 ~-3 ~14 minecraft:stone strict
-fill ~96 ~-9 ~14 ~97 ~-3 ~14 minecraft:andesite strict
+fill ~96 ~-9 ~14 ~97 ~-4 ~14 minecraft:andesite strict
 fill ~111 ~-9 ~14 ~115 ~-4 ~14 minecraft:stone strict
 setblock ~90 ~-9 ~14 minecraft:andesite strict
 fill ~116 ~-9 ~14 ~116 ~-4 ~14 minecraft:andesite strict
@@ -459,7 +454,7 @@ fill ~88 ~-7 ~12 ~90 ~-4 ~12 minecraft:stone strict
 fill ~92 ~-7 ~12 ~94 ~-3 ~12 minecraft:stone strict
 fill ~90 ~-7 ~13 ~90 ~-4 ~13 minecraft:andesite strict
 fill ~89 ~-7 ~13 ~89 ~-4 ~13 minecraft:stone strict
-fill ~91 ~-7 ~13 ~96 ~-3 ~13 minecraft:stone strict
+fill ~91 ~-7 ~13 ~96 ~-4 ~13 minecraft:stone strict
 fill ~92 ~-7 ~14 ~94 ~-7 ~14 minecraft:andesite strict
 fill ~91 ~-7 ~15 ~92 ~-7 ~15 minecraft:stone strict
 setblock ~90 ~-7 ~15 minecraft:andesite strict
@@ -499,7 +494,7 @@ fill ~89 ~-6 ~14 ~90 ~-4 ~14 minecraft:stone strict
 fill ~91 ~-6 ~14 ~94 ~-3 ~14 minecraft:andesite strict
 fill ~90 ~-6 ~15 ~101 ~-4 ~15 minecraft:stone strict
 fill ~89 ~-6 ~15 ~89 ~-4 ~15 minecraft:andesite strict
-fill ~94 ~-6 ~16 ~98 ~-3 ~16 minecraft:stone strict
+fill ~94 ~-6 ~16 ~98 ~-4 ~16 minecraft:stone strict
 fill ~90 ~-6 ~16 ~92 ~-6 ~16 minecraft:stone strict
 fill ~90 ~-6 ~17 ~91 ~-4 ~17 minecraft:stone strict
 fill ~93 ~-6 ~17 ~93 ~-3 ~17 minecraft:stone strict
@@ -529,12 +524,10 @@ fill ~90 ~-5 ~18 ~95 ~-4 ~18 minecraft:stone strict
 fill ~90 ~-5 ~19 ~90 ~-4 ~19 minecraft:andesite strict
 fill ~91 ~-5 ~21 ~91 ~-4 ~21 minecraft:andesite strict
 fill ~101 ~-5 ~25 ~103 ~-4 ~25 minecraft:andesite strict
-fill ~117 ~-3 ~-2 ~117 ~-1 ~-2 minecraft:stone_bricks strict
-fill ~113 ~-3 ~-2 ~116 ~-1 ~-2 minecraft:sandstone strict
 fill ~83 ~-3 ~-2 ~103 ~-1 ~-1 minecraft:sandstone strict
 fill ~84 ~-3 ~0 ~103 ~-1 ~2 minecraft:sandstone strict
 fill ~104 ~-3 ~-2 ~112 ~-1 ~3 minecraft:stone_bricks strict
-fill ~113 ~-3 ~-1 ~117 ~-1 ~3 minecraft:sandstone strict
+fill ~113 ~-3 ~-2 ~117 ~-1 ~3 minecraft:sandstone strict
 fill ~85 ~-3 ~3 ~103 ~-1 ~3 minecraft:sandstone strict
 fill ~85 ~-3 ~4 ~117 ~-1 ~4 minecraft:sandstone strict
 fill ~86 ~-3 ~5 ~117 ~-1 ~6 minecraft:sandstone strict
@@ -546,23 +539,22 @@ fill ~87 ~-3 ~9 ~92 ~-3 ~9 minecraft:sandstone strict
 fill ~92 ~-3 ~10 ~96 ~-3 ~10 minecraft:stone strict
 fill ~97 ~-3 ~10 ~113 ~-3 ~10 minecraft:sandstone strict
 fill ~115 ~-3 ~10 ~117 ~-3 ~10 minecraft:sandstone strict
-fill ~94 ~-3 ~11 ~96 ~-3 ~11 minecraft:stone strict
+fill ~94 ~-3 ~11 ~95 ~-3 ~11 minecraft:stone strict
 setblock ~92 ~-3 ~11 minecraft:stone strict
 fill ~114 ~-3 ~11 ~117 ~-3 ~11 minecraft:sandstone strict
-fill ~97 ~-3 ~11 ~110 ~-3 ~11 minecraft:sandstone strict
+fill ~104 ~-3 ~11 ~110 ~-3 ~11 minecraft:sandstone strict
 fill ~88 ~-3 ~10 ~91 ~-3 ~12 minecraft:sandstone strict
-fill ~96 ~-3 ~12 ~97 ~-3 ~12 minecraft:stone strict
-fill ~98 ~-3 ~12 ~117 ~-3 ~12 minecraft:sandstone strict
-fill ~98 ~-3 ~13 ~98 ~-3 ~14 minecraft:stone strict
+fill ~91 ~-3 ~13 ~95 ~-3 ~13 minecraft:stone strict
 fill ~89 ~-3 ~13 ~90 ~-3 ~14 minecraft:sandstone strict
-fill ~92 ~-3 ~15 ~98 ~-3 ~15 minecraft:stone strict
-fill ~99 ~-3 ~13 ~117 ~-3 ~16 minecraft:sandstone strict
+fill ~92 ~-3 ~15 ~95 ~-3 ~15 minecraft:stone strict
 fill ~89 ~-3 ~15 ~91 ~-3 ~16 minecraft:sandstone strict
+fill ~94 ~-3 ~16 ~95 ~-3 ~16 minecraft:stone strict
 setblock ~92 ~-3 ~16 minecraft:stone strict
-fill ~95 ~-3 ~17 ~97 ~-3 ~17 minecraft:stone strict
-fill ~98 ~-3 ~17 ~117 ~-3 ~17 minecraft:sandstone strict
+setblock ~95 ~-3 ~17 minecraft:stone strict
 fill ~90 ~-3 ~17 ~92 ~-3 ~17 minecraft:sandstone strict
-fill ~90 ~-3 ~18 ~117 ~-3 ~18 minecraft:sandstone strict
+fill ~96 ~-3 ~11 ~103 ~-1 ~18 minecraft:stone_bricks strict
+fill ~104 ~-3 ~12 ~117 ~-3 ~18 minecraft:sandstone strict
+fill ~90 ~-3 ~18 ~95 ~-3 ~18 minecraft:sandstone strict
 fill ~90 ~-3 ~19 ~114 ~-1 ~19 minecraft:sandstone strict
 fill ~91 ~-3 ~20 ~112 ~-1 ~20 minecraft:sandstone strict
 setblock ~103 ~-3 ~21 minecraft:stone strict
@@ -579,43 +571,44 @@ fill ~94 ~-3 ~24 ~101 ~-3 ~24 minecraft:sandstone strict
 fill ~102 ~-3 ~25 ~103 ~-3 ~25 minecraft:andesite strict
 fill ~95 ~-3 ~25 ~101 ~-3 ~25 minecraft:sandstone strict
 fill ~87 ~-2 ~7 ~117 ~-1 ~9 minecraft:sandstone strict
-fill ~88 ~-2 ~10 ~117 ~-2 ~11 minecraft:sandstone strict
-fill ~94 ~-2 ~12 ~117 ~-2 ~12 minecraft:sandstone strict
-fill ~88 ~-2 ~12 ~92 ~-2 ~12 minecraft:sandstone strict
+fill ~88 ~-2 ~10 ~117 ~-1 ~10 minecraft:sandstone strict
+fill ~88 ~-2 ~11 ~95 ~-2 ~11 minecraft:sandstone strict
+fill ~94 ~-2 ~12 ~95 ~-2 ~12 minecraft:sandstone strict
 setblock ~93 ~-2 ~12 minecraft:stone strict
+fill ~88 ~-2 ~12 ~92 ~-2 ~12 minecraft:sandstone strict
 fill ~93 ~-2 ~13 ~94 ~-2 ~13 minecraft:stone strict
-fill ~95 ~-2 ~13 ~117 ~-2 ~14 minecraft:sandstone strict
+fill ~95 ~-2 ~13 ~95 ~-2 ~14 minecraft:sandstone strict
 fill ~93 ~-2 ~14 ~94 ~-2 ~14 minecraft:andesite strict
 fill ~89 ~-2 ~13 ~92 ~-2 ~15 minecraft:sandstone strict
 fill ~93 ~-2 ~15 ~95 ~-2 ~15 minecraft:stone strict
-fill ~96 ~-2 ~15 ~117 ~-2 ~15 minecraft:sandstone strict
 setblock ~94 ~-2 ~16 minecraft:stone strict
+setblock ~95 ~-2 ~16 minecraft:sandstone strict
 fill ~89 ~-2 ~16 ~93 ~-2 ~16 minecraft:sandstone strict
-fill ~95 ~-2 ~16 ~117 ~-2 ~16 minecraft:sandstone strict
-fill ~90 ~-2 ~17 ~117 ~-1 ~18 minecraft:sandstone strict
+fill ~104 ~-2 ~11 ~117 ~-1 ~18 minecraft:sandstone strict
+fill ~90 ~-2 ~17 ~95 ~-1 ~18 minecraft:sandstone strict
 fill ~91 ~-2 ~21 ~110 ~-1 ~21 minecraft:sandstone strict
 fill ~92 ~-2 ~22 ~109 ~-1 ~22 minecraft:sandstone strict
 fill ~93 ~-2 ~23 ~107 ~-1 ~23 minecraft:sandstone strict
 fill ~94 ~-2 ~24 ~105 ~-1 ~24 minecraft:sandstone strict
 fill ~95 ~-2 ~25 ~103 ~-1 ~25 minecraft:sandstone strict
-fill ~88 ~-1 ~10 ~117 ~-1 ~12 minecraft:sandstone strict
-fill ~89 ~-1 ~13 ~117 ~-1 ~16 minecraft:sandstone strict
+fill ~88 ~-1 ~11 ~95 ~-1 ~12 minecraft:sandstone strict
+fill ~89 ~-1 ~13 ~95 ~-1 ~16 minecraft:sandstone strict
 setblock ~96 ~0 ~-2 minecraft:sand strict
 fill ~78 ~0 ~-2 ~83 ~0 ~-2 minecraft:spruce_planks strict
 fill ~99 ~0 ~-2 ~103 ~0 ~-2 minecraft:sand strict
-setblock ~117 ~0 ~-2 minecraft:spruce_planks strict
-fill ~84 ~0 ~-2 ~95 ~0 ~-2 minecraft:smooth_sandstone strict
-fill ~113 ~0 ~-2 ~116 ~0 ~-2 minecraft:sand strict
 fill ~97 ~0 ~-2 ~98 ~0 ~-2 minecraft:sandstone strict
+fill ~84 ~0 ~-2 ~95 ~0 ~-2 minecraft:smooth_sandstone strict
+fill ~113 ~0 ~-2 ~117 ~0 ~-2 minecraft:sand strict
 fill ~83 ~0 ~-1 ~85 ~0 ~-1 minecraft:sand strict
 setblock ~102 ~0 ~-1 minecraft:sand strict
 fill ~78 ~0 ~-1 ~82 ~0 ~-1 minecraft:stripped_spruce_log strict
 setblock ~103 ~0 ~-1 minecraft:sandstone strict
-fill ~87 ~0 ~-1 ~101 ~0 ~-1 minecraft:smooth_sandstone strict
 setblock ~117 ~0 ~-1 minecraft:sand strict
 fill ~115 ~0 ~-1 ~116 ~0 ~-1 minecraft:sandstone strict
 setblock ~86 ~0 ~-1 minecraft:sandstone strict
 fill ~113 ~0 ~-1 ~114 ~0 ~-1 minecraft:sand strict
+fill ~87 ~0 ~-1 ~101 ~0 ~-1 minecraft:smooth_sandstone strict
+fill ~95 ~0 ~0 ~101 ~0 ~0 minecraft:smooth_sandstone strict
 fill ~116 ~0 ~0 ~117 ~0 ~0 minecraft:sandstone strict
 fill ~90 ~0 ~0 ~92 ~0 ~0 minecraft:sand strict
 fill ~93 ~0 ~0 ~94 ~0 ~0 minecraft:sandstone strict
@@ -623,7 +616,6 @@ setblock ~84 ~0 ~0 minecraft:sandstone strict
 setblock ~102 ~0 ~0 minecraft:sandstone strict
 fill ~85 ~0 ~0 ~87 ~0 ~0 minecraft:sand strict
 fill ~88 ~0 ~0 ~89 ~0 ~0 minecraft:sandstone strict
-fill ~95 ~0 ~0 ~101 ~0 ~0 minecraft:smooth_sandstone strict
 fill ~114 ~0 ~0 ~115 ~0 ~0 minecraft:sand strict
 setblock ~103 ~0 ~0 minecraft:sand strict
 fill ~91 ~0 ~1 ~93 ~0 ~1 minecraft:sandstone strict
@@ -638,17 +630,17 @@ fill ~86 ~0 ~2 ~87 ~0 ~2 minecraft:sand strict
 setblock ~84 ~0 ~2 minecraft:sand strict
 fill ~92 ~0 ~2 ~93 ~0 ~2 minecraft:sandstone strict
 setblock ~95 ~0 ~2 minecraft:sandstone strict
-fill ~115 ~0 ~2 ~116 ~0 ~2 minecraft:smooth_sandstone strict
 setblock ~85 ~0 ~2 minecraft:sandstone strict
 fill ~89 ~0 ~2 ~91 ~0 ~2 minecraft:sand strict
 fill ~96 ~0 ~2 ~103 ~0 ~2 minecraft:sand strict
+fill ~115 ~0 ~2 ~116 ~0 ~2 minecraft:smooth_sandstone strict
 setblock ~94 ~0 ~2 minecraft:sand strict
 setblock ~114 ~0 ~2 minecraft:sand strict
 setblock ~117 ~0 ~2 minecraft:sandstone strict
 fill ~104 ~0 ~-2 ~112 ~0 ~3 minecraft:spruce_planks strict
 setblock ~103 ~0 ~3 minecraft:sandstone strict
-fill ~115 ~0 ~3 ~117 ~0 ~3 minecraft:smooth_sandstone strict
 fill ~87 ~0 ~3 ~99 ~0 ~3 minecraft:sand strict
+fill ~115 ~0 ~3 ~117 ~0 ~3 minecraft:smooth_sandstone strict
 setblock ~86 ~0 ~3 minecraft:sandstone strict
 fill ~113 ~0 ~3 ~114 ~0 ~3 minecraft:sand strict
 setblock ~85 ~0 ~3 minecraft:sand strict
@@ -656,13 +648,12 @@ setblock ~100 ~0 ~3 minecraft:sandstone strict
 fill ~101 ~0 ~3 ~102 ~0 ~3 minecraft:sand strict
 fill ~105 ~0 ~4 ~107 ~0 ~4 minecraft:sand strict
 setblock ~113 ~0 ~4 minecraft:sandstone strict
+fill ~116 ~0 ~4 ~117 ~0 ~4 minecraft:smooth_sandstone strict
 setblock ~104 ~0 ~4 minecraft:sandstone strict
 fill ~94 ~0 ~4 ~95 ~0 ~4 minecraft:sand strict
 setblock ~96 ~0 ~4 minecraft:sandstone strict
-setblock ~108 ~0 ~4 minecraft:stone_bricks strict
 fill ~97 ~0 ~4 ~103 ~0 ~4 minecraft:sand strict
-setblock ~109 ~0 ~4 minecraft:sandstone strict
-fill ~116 ~0 ~4 ~117 ~0 ~4 minecraft:smooth_sandstone strict
+fill ~108 ~0 ~4 ~109 ~0 ~4 minecraft:stone_bricks strict
 setblock ~93 ~0 ~4 minecraft:sandstone strict
 fill ~110 ~0 ~4 ~112 ~0 ~4 minecraft:sand strict
 fill ~85 ~0 ~4 ~90 ~0 ~4 minecraft:sand strict
@@ -711,7 +702,6 @@ fill ~100 ~0 ~7 ~100 ~0 ~8 minecraft:sand strict
 fill ~109 ~0 ~7 ~109 ~0 ~8 minecraft:sandstone strict
 fill ~101 ~0 ~8 ~102 ~0 ~8 minecraft:sandstone strict
 fill ~94 ~0 ~8 ~98 ~0 ~8 minecraft:sand strict
-fill ~92 ~0 ~8 ~93 ~0 ~8 minecraft:sandstone strict
 setblock ~104 ~0 ~8 minecraft:sandstone strict
 fill ~110 ~0 ~8 ~114 ~0 ~8 minecraft:sand strict
 fill ~105 ~0 ~8 ~108 ~0 ~8 minecraft:sand strict
@@ -719,94 +709,81 @@ fill ~115 ~0 ~8 ~117 ~0 ~8 minecraft:sandstone strict
 setblock ~103 ~0 ~8 minecraft:sand strict
 fill ~87 ~0 ~8 ~91 ~0 ~9 minecraft:sand strict
 fill ~99 ~0 ~9 ~113 ~0 ~9 minecraft:sand strict
-fill ~92 ~0 ~9 ~98 ~0 ~9 minecraft:sandstone strict
+fill ~97 ~0 ~9 ~98 ~0 ~9 minecraft:sandstone strict
+fill ~92 ~0 ~8 ~93 ~0 ~10 minecraft:sandstone strict
 fill ~114 ~0 ~9 ~114 ~0 ~10 minecraft:sandstone strict
+fill ~94 ~0 ~9 ~96 ~0 ~10 minecraft:grass_block strict
 setblock ~107 ~0 ~10 minecraft:sandstone strict
 fill ~104 ~0 ~10 ~105 ~0 ~10 minecraft:sandstone strict
-fill ~108 ~0 ~10 ~113 ~0 ~10 minecraft:sand strict
-setblock ~102 ~0 ~10 minecraft:sandstone strict
+fill ~100 ~0 ~10 ~101 ~0 ~10 minecraft:sand strict
 fill ~88 ~0 ~10 ~91 ~0 ~10 minecraft:sand strict
-fill ~97 ~0 ~10 ~101 ~0 ~10 minecraft:sand strict
+setblock ~102 ~0 ~10 minecraft:sandstone strict
 setblock ~106 ~0 ~10 minecraft:sand strict
+fill ~97 ~0 ~10 ~98 ~0 ~10 minecraft:sand strict
+setblock ~99 ~0 ~10 minecraft:stone_bricks strict
 setblock ~103 ~0 ~10 minecraft:sand strict
-fill ~92 ~0 ~10 ~96 ~0 ~10 minecraft:sandstone strict
+fill ~108 ~0 ~10 ~113 ~0 ~10 minecraft:sand strict
 setblock ~105 ~0 ~11 minecraft:sandstone strict
-fill ~103 ~0 ~11 ~104 ~0 ~11 minecraft:sand strict
-fill ~91 ~0 ~11 ~96 ~0 ~11 minecraft:sandstone strict
 fill ~106 ~0 ~11 ~110 ~0 ~11 minecraft:sand strict
 fill ~111 ~0 ~11 ~114 ~0 ~11 minecraft:sandstone strict
-fill ~97 ~0 ~11 ~99 ~0 ~11 minecraft:sand strict
-fill ~100 ~0 ~11 ~102 ~0 ~11 minecraft:sandstone strict
 fill ~115 ~0 ~9 ~117 ~0 ~12 minecraft:sand strict
+fill ~91 ~0 ~11 ~93 ~0 ~12 minecraft:sandstone strict
 fill ~88 ~0 ~11 ~90 ~0 ~12 minecraft:sand strict
+fill ~104 ~0 ~11 ~104 ~0 ~12 minecraft:sand strict
 setblock ~114 ~0 ~12 minecraft:sandstone strict
 fill ~107 ~0 ~12 ~110 ~0 ~12 minecraft:sand strict
 fill ~111 ~0 ~12 ~112 ~0 ~12 minecraft:sandstone strict
 fill ~105 ~0 ~12 ~106 ~0 ~12 minecraft:sandstone strict
 setblock ~113 ~0 ~12 minecraft:sand strict
-fill ~98 ~0 ~12 ~99 ~0 ~12 minecraft:sand strict
-fill ~101 ~0 ~12 ~104 ~0 ~12 minecraft:sand strict
-setblock ~100 ~0 ~12 minecraft:sandstone strict
-fill ~91 ~0 ~12 ~97 ~0 ~12 minecraft:sandstone strict
 fill ~114 ~0 ~13 ~115 ~0 ~13 minecraft:sandstone strict
-fill ~99 ~0 ~13 ~101 ~0 ~13 minecraft:sand strict
 setblock ~104 ~0 ~13 minecraft:sandstone strict
 setblock ~89 ~0 ~13 minecraft:sand strict
 fill ~116 ~0 ~13 ~117 ~0 ~13 minecraft:sand strict
 fill ~105 ~0 ~13 ~108 ~0 ~13 minecraft:sand strict
-fill ~90 ~0 ~13 ~98 ~0 ~13 minecraft:sandstone strict
-fill ~102 ~0 ~13 ~102 ~0 ~14 minecraft:sandstone strict
+fill ~90 ~0 ~13 ~93 ~0 ~13 minecraft:sandstone strict
 fill ~110 ~0 ~13 ~113 ~0 ~14 minecraft:sand strict
 fill ~109 ~0 ~13 ~109 ~0 ~14 minecraft:sandstone strict
-fill ~103 ~0 ~13 ~103 ~0 ~14 minecraft:sand strict
 setblock ~114 ~0 ~14 minecraft:sandstone strict
 fill ~89 ~0 ~14 ~90 ~0 ~14 minecraft:sand strict
 fill ~115 ~0 ~14 ~117 ~0 ~14 minecraft:sand strict
-setblock ~99 ~0 ~14 minecraft:sand strict
 fill ~107 ~0 ~14 ~108 ~0 ~14 minecraft:sand strict
-setblock ~101 ~0 ~14 minecraft:sand strict
 fill ~104 ~0 ~14 ~106 ~0 ~14 minecraft:sandstone strict
-setblock ~100 ~0 ~14 minecraft:sandstone strict
-fill ~91 ~0 ~14 ~98 ~0 ~15 minecraft:sandstone strict
 setblock ~113 ~0 ~15 minecraft:sandstone strict
-fill ~99 ~0 ~15 ~101 ~0 ~15 minecraft:sand strict
 setblock ~117 ~0 ~15 minecraft:sandstone strict
 fill ~108 ~0 ~15 ~112 ~0 ~15 minecraft:sand strict
 setblock ~90 ~0 ~15 minecraft:sand strict
-fill ~102 ~0 ~15 ~104 ~0 ~15 minecraft:sandstone strict
 fill ~106 ~0 ~15 ~107 ~0 ~15 minecraft:sandstone strict
 setblock ~89 ~0 ~15 minecraft:sandstone strict
 setblock ~105 ~0 ~15 minecraft:sand strict
 fill ~114 ~0 ~15 ~116 ~0 ~15 minecraft:sand strict
+fill ~91 ~0 ~14 ~93 ~0 ~16 minecraft:sandstone strict
+fill ~104 ~0 ~15 ~104 ~0 ~16 minecraft:sandstone strict
 fill ~105 ~0 ~16 ~107 ~0 ~16 minecraft:sand strict
-setblock ~104 ~0 ~16 minecraft:sandstone strict
 fill ~89 ~0 ~16 ~90 ~0 ~16 minecraft:sand strict
 fill ~109 ~0 ~16 ~111 ~0 ~16 minecraft:sand strict
 setblock ~108 ~0 ~16 minecraft:sandstone strict
-setblock ~115 ~0 ~16 minecraft:sandstone strict
-fill ~116 ~0 ~16 ~117 ~0 ~16 minecraft:sand strict
 setblock ~112 ~0 ~16 minecraft:sandstone strict
 fill ~113 ~0 ~16 ~114 ~0 ~16 minecraft:sand strict
-fill ~102 ~0 ~16 ~103 ~0 ~16 minecraft:sand strict
-fill ~91 ~0 ~16 ~101 ~0 ~16 minecraft:sandstone strict
-fill ~92 ~0 ~17 ~97 ~0 ~17 minecraft:sandstone strict
+setblock ~115 ~0 ~16 minecraft:sandstone strict
+fill ~116 ~0 ~16 ~117 ~0 ~16 minecraft:sand strict
+fill ~94 ~0 ~11 ~95 ~0 ~17 minecraft:grass_block strict
+fill ~92 ~0 ~17 ~93 ~0 ~17 minecraft:sandstone strict
 fill ~104 ~0 ~17 ~105 ~0 ~17 minecraft:sandstone strict
 fill ~106 ~0 ~17 ~107 ~0 ~17 minecraft:sand strict
 fill ~108 ~0 ~17 ~109 ~0 ~17 minecraft:sandstone strict
 fill ~110 ~0 ~17 ~115 ~0 ~17 minecraft:sand strict
 setblock ~116 ~0 ~17 minecraft:sandstone strict
-fill ~98 ~0 ~17 ~103 ~0 ~17 minecraft:sand strict
 setblock ~117 ~0 ~17 minecraft:sand strict
 setblock ~91 ~0 ~17 minecraft:sand strict
 setblock ~90 ~0 ~17 minecraft:sandstone strict
+fill ~96 ~0 ~11 ~103 ~0 ~18 minecraft:spruce_planks strict
+fill ~92 ~0 ~18 ~95 ~0 ~18 minecraft:sand strict
 fill ~114 ~0 ~18 ~115 ~0 ~18 minecraft:sandstone strict
-fill ~92 ~0 ~18 ~98 ~0 ~18 minecraft:sand strict
-fill ~100 ~0 ~18 ~107 ~0 ~18 minecraft:sand strict
 setblock ~108 ~0 ~18 minecraft:sandstone strict
 fill ~109 ~0 ~18 ~113 ~0 ~18 minecraft:sand strict
 setblock ~90 ~0 ~18 minecraft:sand strict
-setblock ~99 ~0 ~18 minecraft:sandstone strict
 setblock ~116 ~0 ~18 minecraft:sand strict
+fill ~104 ~0 ~18 ~107 ~0 ~18 minecraft:sand strict
 setblock ~91 ~0 ~18 minecraft:sandstone strict
 setblock ~117 ~0 ~18 minecraft:sandstone strict
 fill ~92 ~0 ~19 ~93 ~0 ~19 minecraft:sandstone strict
@@ -859,109 +836,69 @@ setblock ~98 ~0 ~25 minecraft:sandstone strict
 fill ~95 ~0 ~25 ~97 ~0 ~25 minecraft:sand strict
 fill ~101 ~0 ~25 ~103 ~0 ~25 minecraft:sandstone strict
 fill ~99 ~0 ~25 ~100 ~0 ~25 minecraft:sand strict
-fill ~117 ~1 ~-2 ~117 ~3 ~-2 minecraft:stripped_spruce_log strict
-setblock ~117 ~5 ~-2 minecraft:stripped_spruce_log strict
-setblock ~105 ~1 ~-2 minecraft:chest[facing=east,type=single,waterlogged=false] strict
-setblock ~111 ~1 ~-2 minecraft:composter strict
-fill ~97 ~1 ~-2 ~97 ~1 ~-1 minecraft:cobblestone strict
-setblock ~96 ~1 ~-1 minecraft:andesite strict
+setblock ~117 ~1 ~-2 minecraft:stone strict
+setblock ~87 ~1 ~-2 minecraft:spruce_planks strict
+setblock ~86 ~1 ~-2 minecraft:barrel[facing=up,open=false] strict
 setblock ~83 ~1 ~-1 minecraft:stripped_spruce_log strict
-setblock ~98 ~1 ~-1 minecraft:mossy_cobblestone strict
+setblock ~105 ~1 ~-1 minecraft:furnace[facing=east] strict
 fill ~78 ~1 ~-1 ~82 ~1 ~-1 minecraft:spruce_fence[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~107 ~1 ~-1 ~109 ~1 ~0 minecraft:red_carpet strict
-setblock ~98 ~1 ~0 minecraft:andesite strict
-fill ~95 ~1 ~0 ~96 ~1 ~0 minecraft:andesite strict
-setblock ~105 ~1 ~0 minecraft:flower_pot strict
-setblock ~111 ~1 ~0 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false] strict
-setblock ~99 ~1 ~0 minecraft:stone strict
-fill ~97 ~1 ~0 ~97 ~1 ~1 minecraft:stone strict
-fill ~96 ~1 ~1 ~96 ~2 ~1 minecraft:cobblestone strict
-setblock ~98 ~1 ~1 minecraft:cobblestone strict
-fill ~112 ~1 ~-2 ~112 ~1 ~2 minecraft:smooth_sandstone strict
+setblock ~96 ~1 ~0 minecraft:barrel[facing=up,open=false] strict
+setblock ~97 ~1 ~0 minecraft:spruce_planks strict
+setblock ~95 ~1 ~0 minecraft:spruce_planks strict
+setblock ~105 ~1 ~1 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~96 ~1 ~1 minecraft:spruce_planks strict
+setblock ~95 ~1 ~1 minecraft:barrel[facing=up,open=false] strict
 fill ~104 ~1 ~-2 ~104 ~1 ~2 minecraft:smooth_sandstone strict
-setblock ~106 ~1 ~2 minecraft:barrel[facing=up] strict
-setblock ~91 ~1 ~2 minecraft:mossy_cobblestone strict
-setblock ~117 ~1 ~2 minecraft:stone_bricks strict
-setblock ~90 ~1 ~2 minecraft:cobblestone strict
+fill ~112 ~1 ~-2 ~112 ~1 ~2 minecraft:smooth_sandstone strict
+setblock ~106 ~1 ~2 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
 fill ~112 ~1 ~3 ~112 ~3 ~3 minecraft:stripped_spruce_log strict
-fill ~90 ~1 ~3 ~91 ~1 ~3 minecraft:stone strict
+setblock ~89 ~1 ~3 minecraft:spruce_planks strict
+setblock ~91 ~1 ~3 minecraft:spruce_planks strict
 fill ~105 ~1 ~3 ~107 ~1 ~3 minecraft:smooth_sandstone strict
-fill ~109 ~1 ~3 ~111 ~1 ~3 minecraft:smooth_sandstone strict
 fill ~104 ~1 ~3 ~104 ~3 ~3 minecraft:stripped_spruce_log strict
-setblock ~92 ~1 ~3 minecraft:andesite strict
-setblock ~90 ~1 ~4 minecraft:mossy_cobblestone strict
-setblock ~116 ~1 ~6 minecraft:spruce_planks strict
-setblock ~117 ~1 ~6 minecraft:barrel[facing=up,open=false] strict
-setblock ~117 ~1 ~7 minecraft:spruce_planks strict
-setblock ~116 ~1 ~7 minecraft:barrel[facing=up,open=false] strict
+setblock ~90 ~1 ~3 minecraft:barrel[facing=up,open=false] strict
+fill ~110 ~1 ~3 ~111 ~3 ~3 minecraft:smooth_sandstone strict
+fill ~94 ~1 ~4 ~94 ~1 ~7 minecraft:stone_bricks strict
+fill ~114 ~1 ~7 ~114 ~1 ~8 minecraft:cobblestone strict
+setblock ~112 ~1 ~8 minecraft:mossy_cobblestone strict
+setblock ~113 ~1 ~8 minecraft:andesite strict
 setblock ~117 ~1 ~8 minecraft:sandstone strict
-setblock ~111 ~1 ~8 minecraft:andesite strict
-setblock ~100 ~1 ~8 minecraft:andesite strict
-fill ~110 ~1 ~8 ~110 ~1 ~9 minecraft:mossy_cobblestone strict
-setblock ~96 ~1 ~9 minecraft:sand strict
-setblock ~95 ~1 ~9 minecraft:sandstone strict
-setblock ~108 ~1 ~9 minecraft:mossy_cobblestone strict
-setblock ~109 ~1 ~9 minecraft:andesite strict
+setblock ~111 ~1 ~9 minecraft:cobblestone strict
+fill ~114 ~1 ~9 ~115 ~1 ~9 minecraft:stone strict
+setblock ~112 ~1 ~9 minecraft:andesite strict
 setblock ~93 ~1 ~9 minecraft:sandstone strict
-setblock ~94 ~1 ~9 minecraft:sand strict
-fill ~99 ~1 ~9 ~100 ~1 ~9 minecraft:cobblestone strict
-setblock ~101 ~1 ~9 minecraft:andesite strict
-fill ~111 ~1 ~9 ~111 ~1 ~10 minecraft:cobblestone strict
-fill ~112 ~1 ~9 ~112 ~1 ~10 minecraft:mossy_cobblestone strict
-fill ~92 ~1 ~10 ~95 ~1 ~10 minecraft:sand strict
-setblock ~100 ~1 ~10 minecraft:cobblestone strict
-fill ~109 ~1 ~10 ~110 ~2 ~10 minecraft:andesite strict
-setblock ~96 ~1 ~10 minecraft:sandstone strict
-setblock ~108 ~1 ~10 minecraft:stone strict
-setblock ~114 ~1 ~10 minecraft:sand strict
-fill ~111 ~1 ~11 ~112 ~1 ~11 minecraft:cobblestone strict
-setblock ~108 ~1 ~11 minecraft:mossy_cobblestone strict
-setblock ~113 ~1 ~11 minecraft:sand strict
-fill ~92 ~1 ~11 ~96 ~1 ~11 minecraft:sand strict
-setblock ~109 ~1 ~11 minecraft:cobblestone strict
-fill ~94 ~1 ~12 ~97 ~1 ~12 minecraft:sand strict
+fill ~113 ~1 ~9 ~113 ~2 ~9 minecraft:mossy_cobblestone strict
+fill ~112 ~1 ~10 ~113 ~1 ~10 minecraft:stone strict
+setblock ~114 ~1 ~10 minecraft:andesite strict
+fill ~92 ~1 ~10 ~93 ~1 ~11 minecraft:sand strict
+fill ~111 ~1 ~11 ~112 ~1 ~11 minecraft:sand strict
+fill ~96 ~1 ~11 ~96 ~3 ~11 minecraft:stripped_spruce_log strict
+fill ~103 ~1 ~11 ~103 ~3 ~11 minecraft:stripped_spruce_log strict
+fill ~100 ~1 ~11 ~102 ~1 ~11 minecraft:smooth_sandstone strict
+setblock ~113 ~1 ~11 minecraft:cobblestone strict
+fill ~97 ~1 ~11 ~98 ~3 ~11 minecraft:smooth_sandstone strict
 setblock ~92 ~1 ~12 minecraft:sand strict
-fill ~93 ~1 ~12 ~93 ~2 ~12 minecraft:sandstone strict
-fill ~109 ~1 ~12 ~111 ~1 ~12 minecraft:mossy_cobblestone strict
-fill ~93 ~1 ~13 ~94 ~1 ~13 minecraft:sandstone strict
-fill ~95 ~1 ~13 ~98 ~1 ~13 minecraft:sand strict
+fill ~93 ~1 ~12 ~93 ~1 ~13 minecraft:sandstone strict
 fill ~91 ~1 ~13 ~92 ~1 ~13 minecraft:sand strict
-setblock ~96 ~1 ~14 minecraft:sandstone strict
-fill ~97 ~1 ~14 ~98 ~1 ~14 minecraft:sand strict
-fill ~91 ~1 ~14 ~94 ~1 ~14 minecraft:sandstone strict
-setblock ~95 ~1 ~14 minecraft:sand strict
-setblock ~107 ~1 ~15 minecraft:cobblestone strict
-fill ~93 ~1 ~15 ~96 ~1 ~15 minecraft:sandstone strict
-setblock ~97 ~1 ~15 minecraft:sand strict
-setblock ~106 ~1 ~15 minecraft:stone strict
+setblock ~102 ~1 ~13 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+fill ~91 ~1 ~14 ~93 ~1 ~14 minecraft:sandstone strict
+setblock ~102 ~1 ~15 minecraft:barrel[facing=up] strict
+setblock ~97 ~1 ~15 minecraft:barrel[facing=up] strict
+setblock ~93 ~1 ~15 minecraft:sandstone strict
 setblock ~92 ~1 ~15 minecraft:sand strict
-fill ~98 ~1 ~15 ~98 ~1 ~16 minecraft:sandstone strict
-fill ~107 ~1 ~16 ~108 ~1 ~16 minecraft:stone strict
-setblock ~106 ~1 ~16 minecraft:andesite strict
-fill ~95 ~1 ~16 ~97 ~1 ~16 minecraft:sand strict
+setblock ~109 ~1 ~16 minecraft:spruce_planks strict
+setblock ~107 ~1 ~16 minecraft:spruce_planks strict
 fill ~92 ~1 ~16 ~93 ~1 ~16 minecraft:sand strict
-setblock ~94 ~1 ~16 minecraft:sandstone strict
-fill ~94 ~1 ~17 ~97 ~1 ~17 minecraft:sand strict
-setblock ~106 ~1 ~17 minecraft:cobblestone strict
+setblock ~108 ~1 ~16 minecraft:barrel[facing=up,open=false] strict
+fill ~96 ~1 ~12 ~96 ~1 ~17 minecraft:smooth_sandstone strict
+fill ~103 ~1 ~12 ~103 ~1 ~17 minecraft:smooth_sandstone strict
+setblock ~100 ~1 ~17 minecraft:barrel[facing=up] strict
 setblock ~93 ~1 ~17 minecraft:sandstone strict
-setblock ~107 ~1 ~17 minecraft:stone strict
-setblock ~94 ~1 ~18 minecraft:stone strict
-setblock ~101 ~1 ~18 minecraft:stone strict
-setblock ~100 ~1 ~18 minecraft:mossy_cobblestone strict
-setblock ~95 ~1 ~18 minecraft:mossy_cobblestone strict
-setblock ~96 ~1 ~18 minecraft:stone strict
-setblock ~102 ~1 ~18 minecraft:mossy_cobblestone strict
-fill ~94 ~1 ~19 ~95 ~1 ~19 minecraft:stone strict
-setblock ~101 ~1 ~19 minecraft:mossy_cobblestone strict
-setblock ~96 ~1 ~19 minecraft:cobblestone strict
-setblock ~93 ~1 ~19 minecraft:andesite strict
-setblock ~102 ~1 ~19 minecraft:stone strict
-setblock ~97 ~1 ~19 minecraft:mossy_cobblestone strict
-fill ~100 ~1 ~19 ~100 ~1 ~20 minecraft:andesite strict
-setblock ~101 ~1 ~20 minecraft:cobblestone strict
-setblock ~95 ~1 ~20 minecraft:cobblestone strict
-setblock ~96 ~1 ~20 minecraft:stone strict
-setblock ~94 ~1 ~20 minecraft:andesite strict
+setblock ~98 ~1 ~17 minecraft:barrel[facing=up] strict
+fill ~96 ~1 ~18 ~96 ~3 ~18 minecraft:stripped_spruce_log strict
+fill ~103 ~1 ~18 ~103 ~3 ~18 minecraft:stripped_spruce_log strict
+fill ~97 ~1 ~18 ~102 ~1 ~18 minecraft:smooth_sandstone strict
 fill ~102 ~1 ~22 ~104 ~1 ~23 minecraft:sand strict
 setblock ~105 ~1 ~24 minecraft:sand strict
 setblock ~104 ~1 ~24 minecraft:sandstone strict
@@ -971,55 +908,58 @@ setblock ~103 ~1 ~25 minecraft:sandstone strict
 setblock ~102 ~1 ~25 minecraft:sand strict
 fill ~104 ~2 ~-2 ~104 ~3 ~-1 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
 fill ~112 ~2 ~-2 ~112 ~3 ~-1 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-setblock ~97 ~2 ~-1 minecraft:andesite strict
 setblock ~83 ~2 ~-1 minecraft:lantern[hanging=false] strict
-setblock ~98 ~2 ~0 minecraft:cobblestone strict
-setblock ~111 ~2 ~0 minecraft:spruce_pressure_plate strict
 fill ~112 ~2 ~0 ~112 ~3 ~0 minecraft:smooth_sandstone strict
-fill ~96 ~2 ~0 ~97 ~2 ~0 minecraft:mossy_cobblestone strict
 fill ~104 ~2 ~0 ~104 ~3 ~0 minecraft:smooth_sandstone strict
+fill ~95 ~2 ~0 ~96 ~2 ~0 minecraft:barrel[facing=up,open=false] strict
+setblock ~105 ~2 ~1 minecraft:spruce_pressure_plate strict
 fill ~104 ~2 ~1 ~104 ~3 ~1 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-setblock ~97 ~2 ~1 minecraft:mossy_cobblestone strict
 fill ~112 ~2 ~1 ~112 ~3 ~1 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~106 ~2 ~2 minecraft:spruce_pressure_plate strict
 fill ~104 ~2 ~2 ~104 ~3 ~2 minecraft:smooth_sandstone strict
-setblock ~117 ~2 ~2 minecraft:stone_brick_slab strict
 fill ~112 ~2 ~2 ~112 ~3 ~2 minecraft:smooth_sandstone strict
-fill ~110 ~2 ~3 ~110 ~3 ~3 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~106 ~2 ~3 ~106 ~3 ~3 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~92 ~2 ~3 minecraft:mossy_cobblestone strict
-fill ~109 ~2 ~3 ~109 ~3 ~3 minecraft:smooth_sandstone strict
 fill ~107 ~2 ~3 ~107 ~3 ~3 minecraft:smooth_sandstone strict
-fill ~111 ~2 ~3 ~111 ~3 ~3 minecraft:smooth_sandstone strict
 fill ~105 ~2 ~3 ~105 ~3 ~3 minecraft:smooth_sandstone strict
-setblock ~91 ~2 ~3 minecraft:cobblestone strict
-fill ~116 ~2 ~6 ~117 ~2 ~6 minecraft:barrel[facing=up,open=false] strict
-setblock ~110 ~2 ~9 minecraft:cobblestone strict
-setblock ~109 ~2 ~9 minecraft:mossy_cobblestone strict
-fill ~111 ~2 ~9 ~111 ~2 ~10 minecraft:mossy_cobblestone strict
-setblock ~112 ~2 ~10 minecraft:cobblestone strict
-setblock ~108 ~2 ~10 minecraft:cobblestone strict
-setblock ~111 ~2 ~11 minecraft:andesite strict
-setblock ~110 ~2 ~11 minecraft:cobblestone strict
-setblock ~109 ~2 ~11 minecraft:stone strict
-setblock ~94 ~2 ~12 minecraft:spruce_planks strict
-setblock ~92 ~2 ~12 minecraft:spruce_planks strict
-setblock ~92 ~2 ~13 minecraft:barrel[facing=up,open=false] strict
-fill ~93 ~2 ~13 ~94 ~2 ~14 minecraft:sand strict
-fill ~93 ~2 ~15 ~95 ~2 ~15 minecraft:sand strict
-setblock ~94 ~2 ~16 minecraft:sand strict
-setblock ~95 ~2 ~18 minecraft:stone strict
-setblock ~100 ~2 ~19 minecraft:mossy_cobblestone strict
-setblock ~96 ~2 ~19 minecraft:stone strict
-fill ~101 ~2 ~19 ~102 ~2 ~19 minecraft:andesite strict
-setblock ~95 ~2 ~19 minecraft:andesite strict
-setblock ~101 ~2 ~20 minecraft:mossy_cobblestone strict
-setblock ~110 ~3 ~0 minecraft:lantern[hanging=true] strict
+fill ~89 ~2 ~3 ~90 ~2 ~3 minecraft:barrel[facing=up,open=false] strict
+fill ~106 ~2 ~3 ~106 ~3 ~3 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~94 ~2 ~4 ~94 ~2 ~7 minecraft:stone_brick_slab strict
+setblock ~113 ~2 ~8 minecraft:redstone_ore strict
+fill ~112 ~2 ~8 ~112 ~2 ~9 minecraft:andesite strict
+fill ~114 ~2 ~8 ~114 ~2 ~9 minecraft:andesite strict
+setblock ~112 ~2 ~10 minecraft:redstone_ore strict
+fill ~113 ~2 ~10 ~114 ~2 ~10 minecraft:stone strict
+fill ~101 ~2 ~11 ~101 ~3 ~11 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~102 ~2 ~11 ~102 ~3 ~11 minecraft:smooth_sandstone strict
+fill ~100 ~2 ~11 ~100 ~3 ~11 minecraft:smooth_sandstone strict
+fill ~96 ~2 ~12 ~96 ~3 ~12 minecraft:smooth_sandstone strict
+fill ~103 ~2 ~12 ~103 ~3 ~12 minecraft:smooth_sandstone strict
+setblock ~93 ~2 ~12 minecraft:sandstone strict
+fill ~96 ~2 ~13 ~96 ~3 ~13 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~103 ~2 ~13 ~103 ~3 ~13 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~96 ~2 ~14 ~96 ~3 ~14 minecraft:smooth_sandstone strict
+fill ~103 ~2 ~14 ~103 ~3 ~14 minecraft:smooth_sandstone strict
+fill ~93 ~2 ~13 ~93 ~2 ~15 minecraft:sand strict
+fill ~96 ~2 ~15 ~96 ~3 ~16 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~103 ~2 ~15 ~103 ~3 ~16 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~107 ~2 ~16 ~108 ~2 ~16 minecraft:barrel[facing=up,open=false] strict
+fill ~96 ~2 ~17 ~96 ~3 ~17 minecraft:smooth_sandstone strict
+fill ~103 ~2 ~17 ~103 ~3 ~17 minecraft:smooth_sandstone strict
+fill ~100 ~2 ~18 ~101 ~3 ~18 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~102 ~2 ~18 ~102 ~3 ~18 minecraft:smooth_sandstone strict
+fill ~98 ~2 ~18 ~98 ~3 ~18 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~99 ~2 ~18 ~99 ~3 ~18 minecraft:smooth_sandstone strict
+fill ~97 ~2 ~18 ~97 ~3 ~18 minecraft:smooth_sandstone strict
 setblock ~106 ~3 ~0 minecraft:lantern[hanging=true] strict
-setblock ~108 ~3 ~3 minecraft:stripped_spruce_log strict
-fill ~92 ~3 ~12 ~93 ~3 ~12 minecraft:barrel[facing=up,open=false] strict
-setblock ~117 ~4 ~-2 minecraft:smooth_stone strict
+setblock ~110 ~3 ~0 minecraft:lantern[hanging=true] strict
+fill ~108 ~3 ~3 ~109 ~3 ~3 minecraft:stripped_spruce_log strict
+setblock ~99 ~3 ~11 minecraft:stripped_spruce_log strict
+setblock ~101 ~3 ~14 minecraft:lantern[hanging=true] strict
 fill ~104 ~4 ~-2 ~112 ~4 ~3 minecraft:smooth_stone strict
-setblock ~93 ~4 ~12 minecraft:barrel[facing=up,open=false] strict
+fill ~96 ~4 ~11 ~103 ~4 ~18 minecraft:smooth_stone strict
 fill ~112 ~5 ~-2 ~112 ~5 ~2 minecraft:stripped_spruce_log strict
 fill ~104 ~5 ~-2 ~104 ~5 ~2 minecraft:stripped_spruce_log strict
 fill ~104 ~5 ~3 ~112 ~5 ~3 minecraft:stripped_spruce_log strict
+fill ~96 ~5 ~11 ~103 ~5 ~11 minecraft:stripped_spruce_log strict
+fill ~96 ~5 ~12 ~96 ~5 ~17 minecraft:stripped_spruce_log strict
+fill ~103 ~5 ~12 ~103 ~5 ~17 minecraft:stripped_spruce_log strict
+fill ~96 ~5 ~18 ~103 ~5 ~18 minecraft:stripped_spruce_log strict

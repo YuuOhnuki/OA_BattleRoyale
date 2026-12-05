@@ -1,6 +1,6 @@
 # 生成: scripts/build_map_end.py（直接編集しない）。生成完了後に呼ばれる（開始地点と地点名の登録）
 data modify storage oa:spawn_points dim set value "oa:br_end"
-data modify storage oa:spawn_points points set value [{x:-174.5d,y:79.0d,z:156.5d},{x:181.5d,y:86.0d,z:-159.5d},{x:-184.5d,y:78.0d,z:-184.5d},{x:171.5d,y:84.0d,z:181.5d},{x:-14.5d,y:82.0d,z:-44.5d},{x:1.5d,y:81.0d,z:146.5d},{x:176.5d,y:83.0d,z:11.5d},{x:-184.5d,y:85.0d,z:-14.5d},{x:36.5d,y:82.0d,z:-184.5d},{x:-84.5d,y:80.0d,z:56.5d},{x:-74.5d,y:83.0d,z:-144.5d},{x:61.5d,y:84.0d,z:46.5d},{x:96.5d,y:83.0d,z:-79.5d},{x:91.5d,y:82.0d,z:136.5d},{x:-154.5d,y:83.0d,z:-99.5d},{x:-79.5d,y:83.0d,z:181.5d},{x:176.5d,y:82.0d,z:96.5d},{x:181.5d,y:82.0d,z:-74.5d},{x:-164.5d,y:82.0d,z:71.5d},{x:-99.5d,y:79.0d,z:-19.5d}]
+data modify storage oa:spawn_points points set value [{x:146.5d,y:82.0d,z:146.5d},{x:-184.5d,y:78.0d,z:-184.5d},{x:-184.5d,y:79.0d,z:176.5d},{x:151.5d,y:83.0d,z:-184.5d},{x:-44.5d,y:82.0d,z:-14.5d},{x:181.5d,y:84.0d,z:-19.5d},{x:-19.5d,y:81.0d,z:161.5d},{x:-14.5d,y:83.0d,z:-179.5d},{x:-184.5d,y:83.0d,z:31.5d},{x:71.5d,y:83.0d,z:-84.5d},{x:71.5d,y:83.0d,z:41.5d},{x:-139.5d,y:83.0d,z:-79.5d},{x:-104.5d,y:80.0d,z:96.5d},{x:-14.5d,y:81.0d,z:71.5d},{x:66.5d,y:81.0d,z:181.5d},{x:-99.5d,y:83.0d,z:-159.5d},{x:176.5d,y:83.0d,z:66.5d},{x:181.5d,y:83.0d,z:-104.5d},{x:-19.5d,y:86.0d,z:-94.5d},{x:-94.5d,y:82.0d,z:181.5d}]
 data modify storage oa:maps layout.end set value []
 data modify storage oa:maps layout.end append value {x:0,z:0,name:"竜の祭壇"}
 data modify storage oa:maps layout.end append value {x:-124,z:-124,name:"異星の都市"}

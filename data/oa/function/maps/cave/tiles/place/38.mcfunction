@@ -67,11 +67,13 @@ fill ~127 ~-36 ~-71 ~157 ~-29 ~-71 minecraft:deepslate strict
 fill ~119 ~-36 ~-71 ~122 ~-27 ~-71 minecraft:deepslate strict
 fill ~118 ~-36 ~-70 ~123 ~-27 ~-70 minecraft:deepslate strict
 fill ~124 ~-36 ~-70 ~127 ~-29 ~-70 minecraft:calcite strict
-fill ~124 ~-27 ~-70 ~127 ~-19 ~-70 minecraft:calcite strict
+fill ~124 ~-27 ~-70 ~127 ~-27 ~-70 minecraft:calcite strict
+fill ~124 ~-25 ~-70 ~127 ~-19 ~-70 minecraft:calcite strict
 fill ~124 ~-17 ~-70 ~127 ~-1 ~-70 minecraft:calcite strict
 fill ~128 ~-36 ~-70 ~157 ~-29 ~-69 minecraft:deepslate strict
 fill ~125 ~-36 ~-69 ~127 ~-29 ~-69 minecraft:calcite strict
-fill ~125 ~-27 ~-69 ~127 ~-21 ~-69 minecraft:calcite strict
+fill ~125 ~-27 ~-69 ~127 ~-27 ~-69 minecraft:calcite strict
+fill ~125 ~-23 ~-69 ~127 ~-21 ~-69 minecraft:calcite strict
 fill ~125 ~-19 ~-69 ~127 ~-1 ~-69 minecraft:calcite strict
 fill ~118 ~-36 ~-69 ~124 ~-27 ~-69 minecraft:deepslate strict
 fill ~126 ~-36 ~-68 ~128 ~-29 ~-68 minecraft:calcite strict
@@ -102,6 +104,7 @@ fill ~126 ~-29 ~-82 ~153 ~-29 ~-82 minecraft:deepslate strict
 fill ~119 ~-29 ~-82 ~125 ~-29 ~-82 minecraft:calcite strict
 setblock ~118 ~-29 ~-82 minecraft:deepslate strict
 fill ~120 ~-29 ~-81 ~123 ~-29 ~-81 minecraft:calcite strict
+fill ~120 ~-12 ~-81 ~123 ~-12 ~-81 minecraft:calcite strict
 fill ~124 ~-29 ~-81 ~152 ~-29 ~-81 minecraft:deepslate strict
 fill ~118 ~-29 ~-81 ~119 ~-29 ~-81 minecraft:deepslate strict
 fill ~118 ~-29 ~-63 ~157 ~-29 ~-47 minecraft:deepslate strict
@@ -344,8 +347,8 @@ fill ~137 ~-27 ~-74 ~138 ~-27 ~-74 minecraft:smooth_basalt strict
 fill ~133 ~-27 ~-74 ~135 ~-27 ~-74 minecraft:smooth_basalt strict
 setblock ~127 ~-27 ~-74 minecraft:calcite strict
 setblock ~127 ~-14 ~-74 minecraft:calcite strict
+setblock ~150 ~-27 ~-74 minecraft:andesite strict
 setblock ~130 ~-27 ~-74 minecraft:calcite strict
-setblock ~150 ~-27 ~-74 minecraft:redstone_ore strict
 fill ~132 ~-27 ~-74 ~132 ~-27 ~-73 minecraft:calcite strict
 fill ~131 ~-27 ~-74 ~131 ~-27 ~-73 minecraft:smooth_basalt strict
 fill ~148 ~-27 ~-73 ~150 ~-27 ~-73 minecraft:stone strict
@@ -519,7 +522,6 @@ fill ~143 ~-27 ~-55 ~147 ~-27 ~-55 minecraft:andesite strict
 fill ~140 ~-27 ~-55 ~142 ~-27 ~-55 minecraft:stone strict
 fill ~139 ~-27 ~-56 ~139 ~-27 ~-54 minecraft:andesite strict
 setblock ~141 ~-27 ~-54 minecraft:stone strict
-setblock ~141 ~-25 ~-54 minecraft:stone strict
 fill ~144 ~-27 ~-54 ~145 ~-27 ~-54 minecraft:gravel strict
 fill ~142 ~-27 ~-54 ~143 ~-27 ~-54 minecraft:andesite strict
 setblock ~140 ~-27 ~-54 minecraft:gravel strict
@@ -554,113 +556,141 @@ fill ~149 ~-27 ~-49 ~149 ~-27 ~-48 minecraft:andesite strict
 fill ~118 ~-27 ~-49 ~140 ~-27 ~-48 minecraft:deepslate strict
 setblock ~143 ~-27 ~-48 minecraft:stone strict
 setblock ~144 ~-27 ~-48 minecraft:andesite strict
-setblock ~147 ~-27 ~-48 minecraft:andesite strict
 setblock ~146 ~-27 ~-48 minecraft:stone strict
 fill ~141 ~-27 ~-48 ~142 ~-27 ~-48 minecraft:gravel strict
 setblock ~145 ~-27 ~-48 minecraft:gravel strict
 setblock ~148 ~-27 ~-48 minecraft:gravel strict
-setblock ~141 ~-27 ~-47 minecraft:stone strict
-setblock ~144 ~-27 ~-47 minecraft:stone strict
-fill ~142 ~-27 ~-47 ~143 ~-27 ~-47 minecraft:andesite strict
+fill ~147 ~-27 ~-48 ~147 ~-27 ~-47 minecraft:andesite strict
 fill ~148 ~-27 ~-47 ~149 ~-27 ~-47 minecraft:stone strict
-fill ~145 ~-27 ~-47 ~147 ~-27 ~-47 minecraft:andesite strict
+setblock ~143 ~-27 ~-47 minecraft:andesite strict
 fill ~118 ~-27 ~-47 ~139 ~-27 ~-45 minecraft:deepslate strict
-fill ~143 ~-27 ~-46 ~143 ~-27 ~-44 minecraft:stone_bricks strict
 fill ~118 ~-27 ~-44 ~140 ~-27 ~-43 minecraft:deepslate strict
-setblock ~130 ~-26 ~-82 minecraft:amethyst_block strict
+setblock ~145 ~-26 ~-82 minecraft:amethyst_block strict
+setblock ~145 ~-24 ~-82 minecraft:amethyst_block strict
+setblock ~138 ~-26 ~-82 minecraft:smooth_basalt strict
+fill ~132 ~-26 ~-82 ~133 ~-25 ~-82 minecraft:amethyst_block strict
+setblock ~139 ~-26 ~-82 minecraft:tuff strict
 fill ~157 ~-26 ~-82 ~157 ~-1 ~-81 minecraft:stone strict
+fill ~139 ~-26 ~-81 ~140 ~-26 ~-81 minecraft:tuff strict
+fill ~145 ~-26 ~-81 ~146 ~-26 ~-81 minecraft:amethyst_block strict
+setblock ~138 ~-26 ~-81 minecraft:calcite strict
+fill ~127 ~-26 ~-81 ~128 ~-25 ~-81 minecraft:amethyst_block strict
 fill ~156 ~-26 ~-80 ~157 ~-1 ~-80 minecraft:stone strict
+fill ~138 ~-26 ~-80 ~140 ~-26 ~-80 minecraft:tuff strict
+fill ~122 ~-26 ~-80 ~123 ~-26 ~-79 minecraft:amethyst_block strict
 fill ~155 ~-26 ~-79 ~157 ~-1 ~-79 minecraft:stone strict
-fill ~134 ~-26 ~-79 ~134 ~-21 ~-79 minecraft:amethyst_block strict
-fill ~135 ~-26 ~-78 ~135 ~-23 ~-78 minecraft:amethyst_block strict
 fill ~154 ~-26 ~-78 ~157 ~-1 ~-78 minecraft:stone strict
-setblock ~118 ~-26 ~-78 minecraft:tuff strict
-setblock ~118 ~-26 ~-77 minecraft:calcite strict
-setblock ~118 ~-14 ~-77 minecraft:calcite strict
 fill ~152 ~-26 ~-77 ~157 ~-1 ~-77 minecraft:stone strict
 fill ~149 ~-26 ~-77 ~150 ~-24 ~-77 minecraft:stone strict
 fill ~149 ~-26 ~-76 ~157 ~-24 ~-76 minecraft:stone strict
-fill ~150 ~-26 ~-75 ~150 ~-24 ~-75 minecraft:redstone_ore strict
-fill ~130 ~-26 ~-75 ~131 ~-26 ~-74 minecraft:amethyst_block strict
+setblock ~129 ~-26 ~-75 minecraft:tuff strict
+setblock ~131 ~-26 ~-75 minecraft:calcite strict
+fill ~150 ~-26 ~-75 ~157 ~-24 ~-75 minecraft:stone strict
+setblock ~130 ~-26 ~-75 minecraft:smooth_basalt strict
+setblock ~130 ~-26 ~-74 minecraft:tuff strict
 fill ~143 ~-26 ~-74 ~144 ~-24 ~-74 minecraft:stone strict
-fill ~151 ~-26 ~-75 ~157 ~-24 ~-73 minecraft:stone strict
+fill ~136 ~-26 ~-74 ~136 ~-21 ~-74 minecraft:amethyst_block strict
+setblock ~131 ~-26 ~-74 minecraft:smooth_basalt strict
+fill ~151 ~-26 ~-74 ~157 ~-24 ~-73 minecraft:stone strict
+fill ~129 ~-26 ~-74 ~129 ~-26 ~-73 minecraft:calcite strict
+fill ~130 ~-26 ~-73 ~131 ~-26 ~-73 minecraft:tuff strict
 fill ~141 ~-26 ~-73 ~144 ~-24 ~-73 minecraft:stone strict
+fill ~137 ~-26 ~-73 ~137 ~-23 ~-73 minecraft:amethyst_block strict
 fill ~121 ~-26 ~-72 ~121 ~-1 ~-72 minecraft:stone strict
 fill ~141 ~-26 ~-72 ~145 ~-24 ~-72 minecraft:stone strict
+setblock ~146 ~-26 ~-72 minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 fill ~152 ~-26 ~-72 ~157 ~-24 ~-72 minecraft:stone strict
 fill ~119 ~-26 ~-71 ~122 ~-1 ~-71 minecraft:stone strict
 fill ~153 ~-26 ~-71 ~157 ~-24 ~-70 minecraft:stone strict
-fill ~142 ~-26 ~-71 ~146 ~-24 ~-70 minecraft:stone strict
+fill ~124 ~-26 ~-70 ~126 ~-26 ~-70 minecraft:calcite strict
+setblock ~152 ~-26 ~-70 minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 fill ~118 ~-26 ~-70 ~123 ~-1 ~-70 minecraft:stone strict
+setblock ~140 ~-26 ~-70 minecraft:barrel[facing=up,open=false] strict
+fill ~142 ~-26 ~-71 ~146 ~-25 ~-69 minecraft:stone strict
+fill ~134 ~-26 ~-70 ~135 ~-24 ~-69 minecraft:amethyst_block strict
+fill ~127 ~-26 ~-70 ~127 ~-26 ~-69 minecraft:redstone_ore strict
 fill ~154 ~-26 ~-69 ~157 ~-24 ~-69 minecraft:stone strict
-fill ~142 ~-26 ~-69 ~147 ~-24 ~-69 minecraft:stone strict
+fill ~125 ~-26 ~-69 ~126 ~-24 ~-69 minecraft:calcite strict
 fill ~118 ~-26 ~-69 ~124 ~-1 ~-69 minecraft:stone strict
-fill ~143 ~-26 ~-68 ~148 ~-24 ~-68 minecraft:stone strict
+setblock ~140 ~-26 ~-69 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~147 ~-26 ~-69 minecraft:redstone_ore strict
+fill ~147 ~-26 ~-68 ~148 ~-26 ~-68 minecraft:redstone_ore strict
+fill ~147 ~-24 ~-68 ~148 ~-24 ~-68 minecraft:redstone_ore strict
 fill ~118 ~-26 ~-68 ~125 ~-1 ~-67 minecraft:stone strict
-fill ~143 ~-26 ~-67 ~146 ~-24 ~-67 minecraft:stone strict
+fill ~143 ~-26 ~-68 ~146 ~-24 ~-67 minecraft:stone strict
 fill ~155 ~-26 ~-68 ~157 ~-24 ~-66 minecraft:stone strict
 fill ~143 ~-26 ~-66 ~144 ~-24 ~-66 minecraft:stone strict
 fill ~118 ~-26 ~-66 ~126 ~-1 ~-66 minecraft:stone strict
-setblock ~134 ~-26 ~-66 minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 fill ~133 ~-26 ~-66 ~133 ~-23 ~-65 minecraft:stone strict
 fill ~154 ~-26 ~-65 ~157 ~-24 ~-65 minecraft:stone strict
 fill ~118 ~-26 ~-65 ~127 ~-1 ~-65 minecraft:stone strict
-setblock ~141 ~-26 ~-64 minecraft:barrel[facing=up,open=false] strict
+fill ~132 ~-26 ~-64 ~134 ~-22 ~-64 minecraft:stone strict
 fill ~118 ~-26 ~-64 ~129 ~-1 ~-64 minecraft:stone strict
 fill ~153 ~-26 ~-64 ~157 ~-24 ~-64 minecraft:stone strict
-fill ~132 ~-26 ~-64 ~134 ~-22 ~-64 minecraft:stone strict
-setblock ~140 ~-26 ~-64 minecraft:spruce_planks strict
-fill ~118 ~-26 ~-63 ~134 ~-22 ~-63 minecraft:stone strict
+fill ~118 ~-26 ~-63 ~134 ~-26 ~-62 minecraft:stone strict
+fill ~118 ~-23 ~-63 ~134 ~-23 ~-62 minecraft:stone strict
 fill ~152 ~-26 ~-63 ~157 ~-24 ~-62 minecraft:stone strict
+setblock ~135 ~-26 ~-62 minecraft:redstone_ore strict
+setblock ~135 ~-23 ~-62 minecraft:redstone_ore strict
 fill ~150 ~-26 ~-61 ~157 ~-24 ~-61 minecraft:stone strict
-fill ~118 ~-26 ~-62 ~135 ~-23 ~-60 minecraft:stone strict
+fill ~118 ~-26 ~-61 ~135 ~-26 ~-60 minecraft:stone strict
+fill ~118 ~-23 ~-61 ~135 ~-23 ~-60 minecraft:stone strict
 fill ~148 ~-26 ~-60 ~157 ~-24 ~-60 minecraft:stone strict
-setblock ~145 ~-26 ~-60 minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
+fill ~138 ~-26 ~-62 ~138 ~-26 ~-58 minecraft:mossy_cobblestone strict
 fill ~146 ~-26 ~-59 ~157 ~-26 ~-58 minecraft:stone strict
+setblock ~142 ~-26 ~-58 minecraft:spruce_planks strict
+setblock ~143 ~-26 ~-58 minecraft:barrel[facing=up,open=false] strict
+setblock ~144 ~-26 ~-58 minecraft:spruce_planks strict
 fill ~118 ~-26 ~-59 ~136 ~-26 ~-57 minecraft:stone strict
+setblock ~142 ~-26 ~-57 minecraft:barrel[facing=up,open=false] strict
 fill ~147 ~-26 ~-57 ~157 ~-24 ~-56 minecraft:stone strict
 fill ~118 ~-26 ~-56 ~137 ~-26 ~-55 minecraft:stone strict
-fill ~141 ~-26 ~-55 ~142 ~-26 ~-55 minecraft:cobblestone strict
-fill ~140 ~-26 ~-55 ~140 ~-25 ~-55 minecraft:stone strict
 fill ~148 ~-26 ~-55 ~157 ~-24 ~-54 minecraft:stone strict
-setblock ~141 ~-26 ~-54 minecraft:andesite strict
-setblock ~140 ~-26 ~-54 minecraft:cobblestone strict
-setblock ~139 ~-26 ~-54 minecraft:andesite strict
-fill ~142 ~-26 ~-54 ~142 ~-25 ~-53 minecraft:tuff strict
-setblock ~140 ~-26 ~-53 minecraft:stone strict
-setblock ~141 ~-26 ~-53 minecraft:cobblestone strict
 fill ~118 ~-26 ~-54 ~138 ~-25 ~-52 minecraft:stone strict
 fill ~149 ~-26 ~-53 ~157 ~-24 ~-52 minecraft:stone strict
+fill ~146 ~-26 ~-54 ~146 ~-26 ~-50 minecraft:stone_bricks strict
 fill ~118 ~-26 ~-51 ~139 ~-26 ~-50 minecraft:stone strict
-setblock ~147 ~-26 ~-49 minecraft:barrel[facing=up,open=false] strict
-setblock ~146 ~-26 ~-49 minecraft:spruce_planks strict
 fill ~118 ~-26 ~-49 ~140 ~-26 ~-49 minecraft:stone strict
-setblock ~148 ~-26 ~-49 minecraft:spruce_planks strict
-fill ~143 ~-26 ~-49 ~143 ~-26 ~-47 minecraft:stone_bricks strict
-setblock ~149 ~-26 ~-47 minecraft:glow_lichen[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
 fill ~118 ~-26 ~-48 ~138 ~-26 ~-46 minecraft:stone strict
 fill ~118 ~-26 ~-45 ~139 ~-26 ~-45 minecraft:stone strict
-fill ~143 ~-26 ~-46 ~143 ~-26 ~-44 minecraft:stone_brick_slab strict
 fill ~118 ~-26 ~-44 ~137 ~-26 ~-44 minecraft:stone strict
 fill ~150 ~-26 ~-51 ~157 ~-25 ~-43 minecraft:stone strict
 fill ~118 ~-26 ~-43 ~135 ~-26 ~-43 minecraft:stone strict
-fill ~130 ~-25 ~-75 ~131 ~-25 ~-75 minecraft:amethyst_block strict
-setblock ~130 ~-25 ~-74 minecraft:amethyst_block strict
-setblock ~140 ~-25 ~-64 minecraft:coal_block strict
+fill ~145 ~-25 ~-82 ~145 ~-25 ~-81 minecraft:amethyst_block strict
+fill ~122 ~-25 ~-80 ~123 ~-25 ~-80 minecraft:amethyst_block strict
+setblock ~122 ~-25 ~-79 minecraft:amethyst_block strict
+setblock ~122 ~-13 ~-79 minecraft:amethyst_block strict
+setblock ~129 ~-25 ~-74 minecraft:calcite strict
+fill ~127 ~-25 ~-69 ~127 ~-24 ~-69 minecraft:redstone_ore strict
+fill ~147 ~-25 ~-69 ~147 ~-25 ~-68 minecraft:redstone_ore strict
+setblock ~148 ~-25 ~-68 minecraft:stone strict
+fill ~118 ~-25 ~-63 ~134 ~-25 ~-61 minecraft:stone strict
+fill ~135 ~-25 ~-62 ~135 ~-25 ~-61 minecraft:redstone_ore strict
+fill ~118 ~-25 ~-60 ~135 ~-25 ~-60 minecraft:stone strict
 fill ~118 ~-25 ~-59 ~136 ~-23 ~-59 minecraft:stone strict
 fill ~147 ~-25 ~-59 ~157 ~-24 ~-59 minecraft:stone strict
+fill ~138 ~-25 ~-62 ~138 ~-25 ~-58 minecraft:mossy_cobblestone_slab strict
+fill ~142 ~-25 ~-58 ~143 ~-25 ~-58 minecraft:barrel[facing=up,open=false] strict
 fill ~146 ~-25 ~-58 ~157 ~-24 ~-58 minecraft:stone strict
 fill ~118 ~-25 ~-58 ~135 ~-25 ~-56 minecraft:stone strict
 fill ~118 ~-25 ~-55 ~137 ~-25 ~-55 minecraft:stone strict
-setblock ~140 ~-25 ~-54 minecraft:andesite strict
-fill ~146 ~-25 ~-49 ~147 ~-25 ~-49 minecraft:barrel[facing=up,open=false] strict
+fill ~146 ~-25 ~-54 ~146 ~-25 ~-50 minecraft:stone_brick_slab strict
 fill ~118 ~-25 ~-51 ~137 ~-25 ~-47 minecraft:stone strict
-fill ~143 ~-25 ~-49 ~143 ~-25 ~-47 minecraft:stone_brick_slab strict
 fill ~118 ~-25 ~-46 ~138 ~-25 ~-46 minecraft:stone strict
 fill ~118 ~-25 ~-45 ~137 ~-23 ~-45 minecraft:stone strict
 fill ~118 ~-25 ~-44 ~135 ~-25 ~-44 minecraft:stone strict
 fill ~118 ~-25 ~-43 ~134 ~-25 ~-43 minecraft:stone strict
-setblock ~130 ~-24 ~-75 minecraft:amethyst_block strict
+setblock ~132 ~-24 ~-82 minecraft:amethyst_block strict
+setblock ~127 ~-24 ~-81 minecraft:amethyst_block strict
+setblock ~122 ~-24 ~-80 minecraft:amethyst_block strict
+fill ~142 ~-24 ~-71 ~146 ~-24 ~-70 minecraft:stone strict
+fill ~142 ~-24 ~-69 ~147 ~-24 ~-69 minecraft:stone strict
+fill ~118 ~-24 ~-63 ~134 ~-24 ~-63 minecraft:stone strict
+fill ~118 ~-22 ~-63 ~134 ~-22 ~-63 minecraft:stone strict
+fill ~118 ~-24 ~-62 ~135 ~-24 ~-62 minecraft:stone strict
+fill ~118 ~-22 ~-62 ~135 ~-22 ~-62 minecraft:stone strict
+fill ~135 ~-24 ~-61 ~135 ~-24 ~-60 minecraft:redstone_ore strict
+fill ~118 ~-24 ~-61 ~134 ~-24 ~-60 minecraft:stone strict
 fill ~118 ~-24 ~-58 ~135 ~-24 ~-58 minecraft:stone strict
 fill ~118 ~-24 ~-57 ~134 ~-24 ~-57 minecraft:stone strict
 fill ~118 ~-24 ~-56 ~132 ~-22 ~-56 minecraft:stone strict
@@ -678,18 +708,23 @@ fill ~118 ~-24 ~-47 ~138 ~-24 ~-46 minecraft:stone strict
 fill ~118 ~-24 ~-44 ~134 ~-23 ~-44 minecraft:stone strict
 fill ~149 ~-24 ~-46 ~157 ~-24 ~-43 minecraft:stone strict
 fill ~118 ~-24 ~-43 ~130 ~-23 ~-43 minecraft:stone strict
+setblock ~132 ~-23 ~-82 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~145 ~-23 ~-82 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~127 ~-23 ~-81 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~122 ~-23 ~-80 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 fill ~148 ~-23 ~-77 ~150 ~-23 ~-77 minecraft:stone strict
 fill ~148 ~-23 ~-76 ~157 ~-23 ~-76 minecraft:stone strict
 fill ~144 ~-23 ~-76 ~144 ~-23 ~-75 minecraft:stone strict
-setblock ~149 ~-23 ~-75 minecraft:redstone_ore strict
-setblock ~130 ~-23 ~-75 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~149 ~-23 ~-75 ~157 ~-23 ~-75 minecraft:stone strict
 fill ~143 ~-23 ~-74 ~145 ~-23 ~-74 minecraft:stone strict
-fill ~150 ~-23 ~-75 ~157 ~-23 ~-73 minecraft:stone strict
+fill ~150 ~-23 ~-74 ~157 ~-23 ~-73 minecraft:stone strict
 fill ~140 ~-23 ~-73 ~145 ~-23 ~-73 minecraft:stone strict
 fill ~151 ~-23 ~-72 ~157 ~-22 ~-72 minecraft:stone strict
 fill ~141 ~-23 ~-72 ~146 ~-23 ~-72 minecraft:stone strict
 fill ~141 ~-23 ~-71 ~147 ~-23 ~-70 minecraft:stone strict
 fill ~152 ~-23 ~-71 ~157 ~-23 ~-70 minecraft:stone strict
+fill ~134 ~-23 ~-70 ~135 ~-23 ~-70 minecraft:amethyst_block strict
+setblock ~134 ~-23 ~-69 minecraft:amethyst_block strict
 fill ~142 ~-23 ~-69 ~148 ~-23 ~-69 minecraft:stone strict
 setblock ~153 ~-23 ~-69 minecraft:shroomlight strict
 fill ~142 ~-23 ~-68 ~149 ~-23 ~-68 minecraft:stone strict
@@ -729,13 +764,13 @@ fill ~144 ~-22 ~-76 ~157 ~-22 ~-76 minecraft:stone strict
 fill ~148 ~-22 ~-75 ~157 ~-22 ~-75 minecraft:stone strict
 setblock ~147 ~-22 ~-75 minecraft:shroomlight strict
 fill ~121 ~-22 ~-75 ~122 ~-22 ~-75 minecraft:calcite strict
-setblock ~149 ~-22 ~-74 minecraft:redstone_ore strict
-fill ~143 ~-22 ~-74 ~148 ~-22 ~-74 minecraft:stone strict
-fill ~150 ~-22 ~-74 ~157 ~-22 ~-74 minecraft:stone strict
+fill ~143 ~-22 ~-74 ~157 ~-1 ~-74 minecraft:stone strict
 fill ~140 ~-22 ~-73 ~157 ~-22 ~-73 minecraft:stone strict
 fill ~140 ~-22 ~-72 ~149 ~-22 ~-72 minecraft:stone strict
 setblock ~150 ~-22 ~-72 minecraft:shroomlight strict
 fill ~140 ~-22 ~-71 ~157 ~-22 ~-71 minecraft:stone strict
+setblock ~134 ~-22 ~-70 minecraft:amethyst_block strict
+setblock ~134 ~-17 ~-70 minecraft:amethyst_block strict
 fill ~141 ~-22 ~-70 ~157 ~-22 ~-70 minecraft:stone strict
 fill ~142 ~-22 ~-69 ~157 ~-22 ~-69 minecraft:stone strict
 setblock ~141 ~-22 ~-69 minecraft:shroomlight strict
@@ -750,7 +785,6 @@ setblock ~135 ~-22 ~-63 minecraft:shroomlight strict
 fill ~143 ~-22 ~-63 ~146 ~-22 ~-63 minecraft:stone strict
 setblock ~147 ~-22 ~-63 minecraft:shroomlight strict
 fill ~148 ~-22 ~-63 ~157 ~-22 ~-63 minecraft:stone strict
-fill ~118 ~-22 ~-62 ~135 ~-22 ~-62 minecraft:stone strict
 fill ~144 ~-22 ~-62 ~157 ~-22 ~-61 minecraft:stone strict
 fill ~118 ~-22 ~-61 ~133 ~-22 ~-59 minecraft:stone strict
 fill ~145 ~-22 ~-60 ~157 ~-22 ~-58 minecraft:stone strict
@@ -777,11 +811,11 @@ fill ~143 ~-21 ~-76 ~157 ~-19 ~-76 minecraft:stone strict
 fill ~144 ~-21 ~-75 ~157 ~-1 ~-75 minecraft:stone strict
 fill ~122 ~-21 ~-75 ~122 ~-19 ~-75 minecraft:stone strict
 fill ~120 ~-21 ~-75 ~121 ~-21 ~-75 minecraft:calcite strict
-fill ~143 ~-21 ~-74 ~157 ~-1 ~-74 minecraft:stone strict
 fill ~118 ~-21 ~-74 ~123 ~-21 ~-74 minecraft:calcite strict
 fill ~138 ~-21 ~-73 ~157 ~-19 ~-73 minecraft:stone strict
 setblock ~138 ~-21 ~-72 minecraft:shroomlight strict
 fill ~139 ~-21 ~-72 ~157 ~-21 ~-70 minecraft:stone strict
+setblock ~134 ~-21 ~-70 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~134 ~-21 ~-68 minecraft:stone strict
 fill ~140 ~-21 ~-69 ~157 ~-21 ~-67 minecraft:stone strict
 fill ~134 ~-21 ~-67 ~135 ~-21 ~-67 minecraft:stone strict
@@ -823,10 +857,10 @@ fill ~120 ~-21 ~-44 ~157 ~-20 ~-44 minecraft:stone strict
 fill ~119 ~-21 ~-43 ~134 ~-21 ~-43 minecraft:stone strict
 fill ~138 ~-21 ~-43 ~157 ~-21 ~-43 minecraft:stone strict
 fill ~153 ~-20 ~-82 ~156 ~-20 ~-81 minecraft:calcite strict
-setblock ~134 ~-20 ~-79 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~145 ~-20 ~-77 minecraft:calcite strict
 fill ~140 ~-20 ~-75 ~140 ~-18 ~-75 minecraft:stone strict
 fill ~120 ~-20 ~-75 ~120 ~-19 ~-75 minecraft:stone strict
+setblock ~136 ~-20 ~-74 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 fill ~119 ~-20 ~-74 ~124 ~-20 ~-74 minecraft:calcite strict
 fill ~118 ~-20 ~-74 ~118 ~-1 ~-74 minecraft:stone strict
 fill ~118 ~-20 ~-73 ~125 ~-20 ~-73 minecraft:calcite strict
@@ -875,7 +909,6 @@ setblock ~119 ~-19 ~-75 minecraft:calcite strict
 fill ~124 ~-19 ~-74 ~124 ~-17 ~-74 minecraft:stone strict
 fill ~125 ~-19 ~-73 ~125 ~-17 ~-73 minecraft:stone strict
 setblock ~137 ~-19 ~-73 minecraft:calcite strict
-setblock ~135 ~-19 ~-71 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~136 ~-19 ~-71 ~157 ~-19 ~-71 minecraft:stone strict
 fill ~135 ~-19 ~-70 ~157 ~-19 ~-70 minecraft:stone strict
 fill ~128 ~-19 ~-69 ~128 ~-18 ~-69 minecraft:stone strict
@@ -898,7 +931,6 @@ fill ~147 ~-18 ~-78 ~148 ~-18 ~-78 minecraft:stone strict
 fill ~142 ~-18 ~-76 ~157 ~-18 ~-76 minecraft:stone strict
 fill ~121 ~-18 ~-76 ~122 ~-18 ~-76 minecraft:calcite strict
 setblock ~141 ~-18 ~-76 minecraft:calcite strict
-setblock ~120 ~-18 ~-76 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~119 ~-18 ~-75 ~120 ~-17 ~-75 minecraft:stone strict
 fill ~122 ~-18 ~-75 ~123 ~-17 ~-75 minecraft:stone strict
 setblock ~139 ~-18 ~-75 minecraft:calcite strict
@@ -906,8 +938,8 @@ setblock ~138 ~-18 ~-74 minecraft:calcite strict
 fill ~137 ~-18 ~-73 ~157 ~-18 ~-72 minecraft:stone strict
 setblock ~136 ~-18 ~-72 minecraft:calcite strict
 fill ~126 ~-18 ~-72 ~126 ~-16 ~-72 minecraft:stone strict
-setblock ~135 ~-18 ~-71 minecraft:amethyst_block strict
 fill ~124 ~-18 ~-70 ~128 ~-18 ~-70 minecraft:calcite strict
+setblock ~134 ~-18 ~-70 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~136 ~-18 ~-71 ~157 ~-18 ~-69 minecraft:stone strict
 fill ~137 ~-18 ~-68 ~157 ~-18 ~-68 minecraft:stone strict
 setblock ~130 ~-18 ~-68 minecraft:calcite strict
@@ -919,16 +951,15 @@ fill ~151 ~-17 ~-81 ~152 ~-16 ~-81 minecraft:stone strict
 fill ~150 ~-17 ~-80 ~151 ~-17 ~-80 minecraft:stone strict
 setblock ~149 ~-17 ~-80 minecraft:calcite strict
 fill ~148 ~-17 ~-79 ~149 ~-17 ~-79 minecraft:stone strict
-setblock ~145 ~-17 ~-78 minecraft:calcite strict
-setblock ~144 ~-17 ~-78 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~146 ~-17 ~-78 ~148 ~-17 ~-78 minecraft:stone strict
+setblock ~145 ~-17 ~-78 minecraft:calcite strict
 setblock ~143 ~-17 ~-77 minecraft:calcite strict
 fill ~144 ~-17 ~-77 ~150 ~-17 ~-77 minecraft:stone strict
 setblock ~140 ~-17 ~-76 minecraft:calcite strict
 fill ~141 ~-17 ~-76 ~157 ~-17 ~-76 minecraft:stone strict
 setblock ~123 ~-17 ~-76 minecraft:calcite strict
+setblock ~120 ~-17 ~-76 minecraft:calcite strict
 fill ~121 ~-17 ~-76 ~122 ~-17 ~-76 minecraft:stone strict
-setblock ~120 ~-17 ~-76 minecraft:amethyst_block strict
 setblock ~118 ~-17 ~-75 minecraft:calcite strict
 setblock ~124 ~-17 ~-75 minecraft:calcite strict
 fill ~139 ~-17 ~-75 ~140 ~-16 ~-75 minecraft:stone strict
@@ -953,8 +984,8 @@ fill ~149 ~-16 ~-80 ~151 ~-16 ~-80 minecraft:stone strict
 setblock ~148 ~-16 ~-80 minecraft:calcite strict
 fill ~147 ~-16 ~-79 ~149 ~-16 ~-79 minecraft:stone strict
 setblock ~146 ~-16 ~-79 minecraft:calcite strict
+setblock ~144 ~-16 ~-78 minecraft:calcite strict
 fill ~145 ~-16 ~-78 ~148 ~-16 ~-78 minecraft:stone strict
-setblock ~144 ~-16 ~-78 minecraft:amethyst_block strict
 fill ~143 ~-16 ~-77 ~150 ~-16 ~-77 minecraft:stone strict
 setblock ~121 ~-16 ~-77 minecraft:calcite strict
 fill ~141 ~-16 ~-77 ~142 ~-16 ~-77 minecraft:calcite strict
@@ -968,6 +999,7 @@ fill ~124 ~-16 ~-74 ~125 ~-15 ~-74 minecraft:stone strict
 setblock ~137 ~-16 ~-74 minecraft:calcite strict
 fill ~125 ~-16 ~-73 ~126 ~-15 ~-73 minecraft:stone strict
 setblock ~136 ~-16 ~-73 minecraft:calcite strict
+setblock ~128 ~-16 ~-72 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 setblock ~135 ~-16 ~-72 minecraft:calcite strict
 setblock ~127 ~-16 ~-72 minecraft:calcite strict
 setblock ~134 ~-16 ~-71 minecraft:calcite strict
@@ -975,8 +1007,9 @@ setblock ~128 ~-16 ~-71 minecraft:calcite strict
 fill ~135 ~-16 ~-71 ~157 ~-16 ~-71 minecraft:stone strict
 setblock ~128 ~-16 ~-70 minecraft:stone strict
 fill ~134 ~-16 ~-70 ~157 ~-16 ~-70 minecraft:stone strict
-setblock ~133 ~-16 ~-70 minecraft:pearlescent_froglight strict
+setblock ~132 ~-16 ~-70 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 setblock ~129 ~-16 ~-70 minecraft:calcite strict
+setblock ~133 ~-16 ~-70 minecraft:pearlescent_froglight strict
 fill ~133 ~-16 ~-69 ~157 ~-16 ~-69 minecraft:stone strict
 fill ~128 ~-16 ~-69 ~129 ~-16 ~-69 minecraft:stone strict
 fill ~130 ~-16 ~-69 ~132 ~-16 ~-69 minecraft:calcite strict
@@ -994,6 +1027,7 @@ fill ~142 ~-15 ~-78 ~143 ~-15 ~-78 minecraft:calcite strict
 setblock ~119 ~-15 ~-77 minecraft:pearlescent_froglight strict
 setblock ~121 ~-15 ~-77 minecraft:stone strict
 fill ~122 ~-15 ~-77 ~123 ~-15 ~-77 minecraft:calcite strict
+setblock ~118 ~-15 ~-77 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 setblock ~140 ~-15 ~-77 minecraft:pearlescent_froglight strict
 fill ~141 ~-15 ~-77 ~150 ~-15 ~-77 minecraft:stone strict
 setblock ~120 ~-15 ~-77 minecraft:calcite strict
@@ -1008,16 +1042,16 @@ setblock ~126 ~-15 ~-74 minecraft:calcite strict
 setblock ~135 ~-15 ~-73 minecraft:calcite strict
 setblock ~127 ~-15 ~-73 minecraft:calcite strict
 fill ~136 ~-15 ~-73 ~157 ~-15 ~-73 minecraft:stone strict
-setblock ~128 ~-15 ~-72 minecraft:calcite strict
+setblock ~128 ~-15 ~-72 minecraft:budding_amethyst strict
 fill ~126 ~-15 ~-72 ~127 ~-15 ~-72 minecraft:stone strict
 fill ~135 ~-15 ~-72 ~157 ~-15 ~-72 minecraft:stone strict
 fill ~134 ~-15 ~-71 ~157 ~-15 ~-71 minecraft:stone strict
-setblock ~130 ~-15 ~-71 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 setblock ~133 ~-15 ~-71 minecraft:calcite strict
 fill ~127 ~-15 ~-71 ~128 ~-15 ~-71 minecraft:stone strict
+setblock ~132 ~-15 ~-70 minecraft:amethyst_block strict
 fill ~133 ~-15 ~-70 ~157 ~-15 ~-70 minecraft:stone strict
 fill ~128 ~-15 ~-70 ~129 ~-15 ~-70 minecraft:stone strict
-fill ~130 ~-15 ~-70 ~132 ~-15 ~-70 minecraft:calcite strict
+fill ~130 ~-15 ~-70 ~131 ~-15 ~-70 minecraft:calcite strict
 fill ~128 ~-15 ~-69 ~157 ~-15 ~-69 minecraft:stone strict
 setblock ~148 ~-14 ~-82 minecraft:calcite strict
 fill ~149 ~-14 ~-82 ~153 ~-14 ~-82 minecraft:stone strict
@@ -1025,14 +1059,17 @@ fill ~148 ~-14 ~-81 ~152 ~-14 ~-81 minecraft:stone strict
 setblock ~147 ~-14 ~-81 minecraft:calcite strict
 fill ~145 ~-14 ~-80 ~146 ~-14 ~-80 minecraft:calcite strict
 fill ~147 ~-14 ~-80 ~151 ~-14 ~-80 minecraft:stone strict
-fill ~145 ~-14 ~-79 ~149 ~-14 ~-79 minecraft:stone strict
 fill ~143 ~-14 ~-79 ~144 ~-14 ~-79 minecraft:calcite strict
+fill ~145 ~-14 ~-79 ~149 ~-14 ~-79 minecraft:stone strict
+setblock ~122 ~-14 ~-79 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 setblock ~141 ~-14 ~-78 minecraft:calcite strict
 fill ~142 ~-14 ~-78 ~148 ~-14 ~-78 minecraft:stone strict
 fill ~120 ~-14 ~-78 ~123 ~-14 ~-78 minecraft:calcite strict
+setblock ~124 ~-14 ~-78 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~119 ~-14 ~-77 ~123 ~-14 ~-77 minecraft:stone strict
 setblock ~124 ~-14 ~-77 minecraft:calcite strict
 fill ~140 ~-14 ~-77 ~150 ~-14 ~-77 minecraft:stone strict
+setblock ~118 ~-14 ~-77 minecraft:amethyst_block strict
 setblock ~139 ~-14 ~-77 minecraft:calcite strict
 setblock ~138 ~-14 ~-76 minecraft:calcite strict
 fill ~139 ~-14 ~-76 ~157 ~-14 ~-76 minecraft:stone strict
@@ -1041,7 +1078,6 @@ setblock ~125 ~-14 ~-76 minecraft:calcite strict
 fill ~137 ~-14 ~-75 ~140 ~-13 ~-75 minecraft:stone strict
 fill ~122 ~-14 ~-75 ~125 ~-14 ~-75 minecraft:stone strict
 setblock ~126 ~-14 ~-75 minecraft:calcite strict
-setblock ~134 ~-14 ~-74 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~136 ~-14 ~-74 ~139 ~-13 ~-74 minecraft:stone strict
 fill ~124 ~-14 ~-74 ~126 ~-14 ~-74 minecraft:stone strict
 fill ~125 ~-14 ~-73 ~127 ~-14 ~-73 minecraft:stone strict
@@ -1050,25 +1086,23 @@ fill ~135 ~-14 ~-73 ~157 ~-14 ~-72 minecraft:stone strict
 fill ~126 ~-14 ~-72 ~128 ~-14 ~-72 minecraft:stone strict
 fill ~133 ~-14 ~-72 ~134 ~-14 ~-72 minecraft:calcite strict
 setblock ~129 ~-14 ~-72 minecraft:calcite strict
-fill ~131 ~-14 ~-71 ~132 ~-14 ~-71 minecraft:calcite strict
 fill ~127 ~-14 ~-71 ~129 ~-14 ~-71 minecraft:stone strict
-setblock ~130 ~-14 ~-71 minecraft:amethyst_block strict
 fill ~133 ~-14 ~-71 ~157 ~-14 ~-71 minecraft:stone strict
+fill ~130 ~-14 ~-71 ~132 ~-14 ~-71 minecraft:calcite strict
 fill ~128 ~-14 ~-70 ~157 ~-1 ~-69 minecraft:stone strict
-fill ~148 ~-13 ~-82 ~153 ~-13 ~-82 minecraft:stone strict
 fill ~146 ~-13 ~-82 ~147 ~-13 ~-82 minecraft:calcite strict
-setblock ~123 ~-13 ~-82 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
-fill ~144 ~-13 ~-81 ~146 ~-13 ~-81 minecraft:calcite strict
-setblock ~120 ~-13 ~-81 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
+fill ~148 ~-13 ~-82 ~153 ~-13 ~-82 minecraft:stone strict
 fill ~147 ~-13 ~-81 ~152 ~-13 ~-81 minecraft:stone strict
+fill ~144 ~-13 ~-81 ~146 ~-13 ~-81 minecraft:calcite strict
 fill ~143 ~-13 ~-80 ~144 ~-13 ~-80 minecraft:calcite strict
 fill ~145 ~-13 ~-80 ~151 ~-13 ~-80 minecraft:stone strict
-fill ~119 ~-13 ~-79 ~123 ~-13 ~-79 minecraft:calcite strict
 fill ~141 ~-13 ~-79 ~142 ~-13 ~-79 minecraft:calcite strict
+fill ~119 ~-13 ~-79 ~121 ~-13 ~-79 minecraft:calcite strict
+setblock ~123 ~-13 ~-79 minecraft:calcite strict
 fill ~143 ~-13 ~-79 ~149 ~-13 ~-79 minecraft:stone strict
 fill ~118 ~-13 ~-78 ~119 ~-13 ~-78 minecraft:calcite strict
 fill ~141 ~-13 ~-78 ~148 ~-13 ~-78 minecraft:stone strict
-setblock ~124 ~-13 ~-78 minecraft:calcite strict
+setblock ~124 ~-13 ~-78 minecraft:amethyst_block strict
 fill ~120 ~-13 ~-78 ~123 ~-13 ~-78 minecraft:stone strict
 fill ~139 ~-13 ~-78 ~140 ~-13 ~-78 minecraft:calcite strict
 fill ~118 ~-13 ~-77 ~124 ~-13 ~-77 minecraft:stone strict
@@ -1079,11 +1113,12 @@ fill ~138 ~-13 ~-76 ~157 ~-13 ~-76 minecraft:stone strict
 setblock ~126 ~-13 ~-76 minecraft:calcite strict
 setblock ~137 ~-13 ~-76 minecraft:calcite strict
 fill ~122 ~-13 ~-75 ~126 ~-13 ~-75 minecraft:stone strict
+setblock ~134 ~-13 ~-75 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~135 ~-13 ~-75 ~136 ~-13 ~-75 minecraft:calcite strict
 setblock ~127 ~-13 ~-75 minecraft:calcite strict
 setblock ~128 ~-13 ~-74 minecraft:calcite strict
-setblock ~135 ~-13 ~-74 minecraft:calcite strict
-setblock ~134 ~-13 ~-74 minecraft:amethyst_block strict
+fill ~134 ~-13 ~-74 ~135 ~-13 ~-74 minecraft:calcite strict
+setblock ~131 ~-13 ~-74 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~124 ~-13 ~-74 ~127 ~-13 ~-74 minecraft:stone strict
 fill ~125 ~-13 ~-73 ~128 ~-13 ~-73 minecraft:stone strict
 fill ~133 ~-13 ~-73 ~134 ~-13 ~-73 minecraft:calcite strict
@@ -1093,18 +1128,13 @@ fill ~126 ~-13 ~-72 ~129 ~-13 ~-72 minecraft:stone strict
 fill ~133 ~-13 ~-72 ~157 ~-13 ~-72 minecraft:stone strict
 fill ~130 ~-13 ~-72 ~132 ~-13 ~-72 minecraft:calcite strict
 fill ~127 ~-13 ~-71 ~157 ~-1 ~-71 minecraft:stone strict
-fill ~119 ~-12 ~-82 ~122 ~-12 ~-82 minecraft:calcite strict
+fill ~119 ~-12 ~-82 ~123 ~-12 ~-82 minecraft:calcite strict
 fill ~143 ~-12 ~-82 ~145 ~-12 ~-82 minecraft:calcite strict
-setblock ~123 ~-12 ~-82 minecraft:amethyst_block strict
 fill ~146 ~-12 ~-82 ~153 ~-12 ~-82 minecraft:stone strict
 fill ~144 ~-12 ~-81 ~152 ~-12 ~-81 minecraft:stone strict
-setblock ~140 ~-12 ~-81 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~141 ~-12 ~-81 ~143 ~-12 ~-81 minecraft:calcite strict
-setblock ~120 ~-12 ~-81 minecraft:budding_amethyst strict
-fill ~121 ~-12 ~-81 ~123 ~-12 ~-81 minecraft:calcite strict
 fill ~140 ~-12 ~-80 ~142 ~-12 ~-80 minecraft:calcite strict
 fill ~119 ~-12 ~-80 ~123 ~-12 ~-80 minecraft:calcite strict
-setblock ~137 ~-12 ~-80 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~143 ~-12 ~-80 ~151 ~-12 ~-80 minecraft:stone strict
 setblock ~118 ~-12 ~-79 minecraft:calcite strict
 fill ~119 ~-12 ~-79 ~123 ~-12 ~-79 minecraft:stone strict
@@ -1121,15 +1151,16 @@ setblock ~126 ~-12 ~-77 minecraft:pearlescent_froglight strict
 fill ~136 ~-12 ~-77 ~137 ~-12 ~-77 minecraft:calcite strict
 fill ~137 ~-12 ~-76 ~157 ~-12 ~-76 minecraft:stone strict
 fill ~118 ~-12 ~-76 ~126 ~-12 ~-76 minecraft:stone strict
-setblock ~129 ~-12 ~-76 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~135 ~-12 ~-76 ~136 ~-12 ~-76 minecraft:calcite strict
 setblock ~127 ~-12 ~-76 minecraft:calcite strict
+setblock ~134 ~-12 ~-75 minecraft:amethyst_block strict
 fill ~122 ~-12 ~-75 ~127 ~-12 ~-75 minecraft:stone strict
-setblock ~134 ~-12 ~-75 minecraft:calcite strict
 setblock ~128 ~-12 ~-75 minecraft:calcite strict
 fill ~135 ~-12 ~-75 ~140 ~-12 ~-75 minecraft:stone strict
+fill ~132 ~-12 ~-74 ~133 ~-12 ~-74 minecraft:calcite strict
+fill ~129 ~-12 ~-74 ~130 ~-12 ~-74 minecraft:calcite strict
 fill ~124 ~-12 ~-74 ~128 ~-12 ~-74 minecraft:stone strict
-fill ~129 ~-12 ~-74 ~133 ~-12 ~-74 minecraft:calcite strict
+setblock ~131 ~-12 ~-74 minecraft:amethyst_block strict
 fill ~134 ~-12 ~-74 ~139 ~-12 ~-74 minecraft:stone strict
 fill ~133 ~-12 ~-73 ~157 ~-12 ~-73 minecraft:stone strict
 fill ~130 ~-12 ~-73 ~132 ~-12 ~-73 minecraft:calcite strict
@@ -1139,23 +1170,20 @@ fill ~119 ~-11 ~-82 ~123 ~-11 ~-82 minecraft:stone strict
 fill ~124 ~-11 ~-82 ~125 ~-11 ~-82 minecraft:calcite strict
 fill ~139 ~-11 ~-82 ~142 ~-11 ~-82 minecraft:calcite strict
 fill ~143 ~-11 ~-82 ~153 ~-11 ~-82 minecraft:stone strict
-fill ~137 ~-11 ~-82 ~137 ~-11 ~-81 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~118 ~-11 ~-81 ~119 ~-11 ~-81 minecraft:calcite strict
-setblock ~140 ~-11 ~-81 minecraft:budding_amethyst strict
+fill ~138 ~-11 ~-81 ~140 ~-11 ~-81 minecraft:calcite strict
+fill ~141 ~-11 ~-81 ~152 ~-11 ~-81 minecraft:stone strict
 setblock ~124 ~-11 ~-81 minecraft:calcite strict
 fill ~120 ~-11 ~-81 ~123 ~-11 ~-81 minecraft:stone strict
-fill ~141 ~-11 ~-81 ~152 ~-11 ~-81 minecraft:stone strict
-fill ~138 ~-11 ~-81 ~139 ~-11 ~-80 minecraft:calcite strict
 setblock ~118 ~-11 ~-80 minecraft:calcite strict
 fill ~119 ~-11 ~-80 ~123 ~-11 ~-80 minecraft:stone strict
+fill ~137 ~-11 ~-80 ~139 ~-11 ~-80 minecraft:calcite strict
 fill ~124 ~-11 ~-80 ~126 ~-11 ~-80 minecraft:calcite strict
-setblock ~137 ~-11 ~-80 minecraft:amethyst_block strict
 fill ~140 ~-11 ~-80 ~151 ~-11 ~-80 minecraft:stone strict
 fill ~118 ~-11 ~-79 ~125 ~-11 ~-79 minecraft:stone strict
 fill ~136 ~-11 ~-79 ~138 ~-11 ~-79 minecraft:calcite strict
 fill ~139 ~-11 ~-79 ~149 ~-11 ~-79 minecraft:stone strict
 setblock ~126 ~-11 ~-79 minecraft:calcite strict
-setblock ~130 ~-11 ~-78 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~135 ~-11 ~-78 ~136 ~-11 ~-78 minecraft:calcite strict
 setblock ~127 ~-11 ~-78 minecraft:calcite strict
 fill ~137 ~-11 ~-78 ~148 ~-11 ~-78 minecraft:stone strict
@@ -1164,11 +1192,9 @@ fill ~136 ~-11 ~-77 ~150 ~-11 ~-77 minecraft:stone strict
 fill ~134 ~-11 ~-77 ~135 ~-11 ~-77 minecraft:calcite strict
 fill ~127 ~-11 ~-77 ~129 ~-11 ~-77 minecraft:calcite strict
 setblock ~133 ~-11 ~-77 minecraft:pearlescent_froglight strict
-setblock ~129 ~-11 ~-76 minecraft:amethyst_block strict
-setblock ~128 ~-11 ~-76 minecraft:calcite strict
 fill ~135 ~-11 ~-76 ~157 ~-11 ~-76 minecraft:stone strict
+fill ~128 ~-11 ~-76 ~134 ~-11 ~-76 minecraft:calcite strict
 fill ~118 ~-11 ~-76 ~127 ~-11 ~-76 minecraft:stone strict
-fill ~130 ~-11 ~-76 ~134 ~-11 ~-76 minecraft:calcite strict
 fill ~134 ~-11 ~-75 ~140 ~-11 ~-75 minecraft:stone strict
 fill ~122 ~-11 ~-75 ~128 ~-11 ~-75 minecraft:stone strict
 fill ~129 ~-11 ~-75 ~133 ~-11 ~-75 minecraft:calcite strict
@@ -1176,32 +1202,31 @@ fill ~124 ~-11 ~-74 ~139 ~-1 ~-74 minecraft:stone strict
 fill ~125 ~-11 ~-73 ~157 ~-1 ~-73 minecraft:stone strict
 fill ~119 ~-10 ~-82 ~125 ~-10 ~-82 minecraft:stone strict
 fill ~126 ~-10 ~-82 ~127 ~-10 ~-82 minecraft:calcite strict
-setblock ~138 ~-10 ~-82 minecraft:calcite strict
 fill ~139 ~-10 ~-82 ~153 ~-10 ~-82 minecraft:stone strict
-fill ~135 ~-10 ~-82 ~136 ~-10 ~-82 minecraft:calcite strict
-fill ~137 ~-10 ~-82 ~137 ~-10 ~-81 minecraft:amethyst_block strict
+fill ~135 ~-10 ~-82 ~138 ~-10 ~-82 minecraft:calcite strict
+setblock ~133 ~-10 ~-82 minecraft:amethyst_cluster[facing=down,waterlogged=false] strict
 fill ~138 ~-10 ~-81 ~152 ~-10 ~-81 minecraft:stone strict
 fill ~125 ~-10 ~-81 ~128 ~-10 ~-81 minecraft:calcite strict
-fill ~134 ~-10 ~-81 ~136 ~-10 ~-81 minecraft:calcite strict
 fill ~118 ~-10 ~-81 ~124 ~-10 ~-81 minecraft:stone strict
+fill ~134 ~-10 ~-81 ~137 ~-10 ~-81 minecraft:calcite strict
 fill ~127 ~-10 ~-80 ~129 ~-10 ~-80 minecraft:calcite strict
 fill ~133 ~-10 ~-80 ~136 ~-10 ~-80 minecraft:calcite strict
 fill ~137 ~-10 ~-80 ~151 ~-10 ~-80 minecraft:stone strict
 fill ~118 ~-10 ~-80 ~126 ~-10 ~-79 minecraft:stone strict
 fill ~136 ~-10 ~-79 ~149 ~-10 ~-79 minecraft:stone strict
 fill ~127 ~-10 ~-79 ~135 ~-10 ~-79 minecraft:calcite strict
-setblock ~130 ~-10 ~-78 minecraft:amethyst_block strict
+fill ~128 ~-10 ~-78 ~134 ~-10 ~-78 minecraft:calcite strict
 fill ~135 ~-10 ~-78 ~148 ~-10 ~-78 minecraft:stone strict
 fill ~118 ~-10 ~-78 ~127 ~-10 ~-78 minecraft:stone strict
-fill ~128 ~-10 ~-78 ~129 ~-10 ~-78 minecraft:calcite strict
-fill ~131 ~-10 ~-78 ~134 ~-10 ~-78 minecraft:calcite strict
 fill ~133 ~-10 ~-77 ~150 ~-10 ~-77 minecraft:stone strict
 fill ~118 ~-10 ~-77 ~129 ~-10 ~-77 minecraft:stone strict
 fill ~130 ~-10 ~-77 ~132 ~-10 ~-77 minecraft:calcite strict
 fill ~118 ~-10 ~-76 ~157 ~-1 ~-76 minecraft:stone strict
 fill ~122 ~-10 ~-75 ~140 ~-1 ~-75 minecraft:stone strict
-fill ~128 ~-9 ~-82 ~134 ~-9 ~-82 minecraft:calcite strict
+fill ~128 ~-9 ~-82 ~132 ~-9 ~-82 minecraft:calcite strict
+setblock ~134 ~-9 ~-82 minecraft:calcite strict
 fill ~135 ~-9 ~-82 ~153 ~-9 ~-82 minecraft:stone strict
+setblock ~133 ~-9 ~-82 minecraft:amethyst_block strict
 fill ~118 ~-9 ~-82 ~127 ~-9 ~-82 minecraft:stone strict
 fill ~134 ~-9 ~-81 ~152 ~-9 ~-81 minecraft:stone strict
 fill ~118 ~-9 ~-81 ~128 ~-9 ~-81 minecraft:stone strict

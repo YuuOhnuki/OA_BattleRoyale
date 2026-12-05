@@ -61,8 +61,6 @@ fill ~-65 ~8 ~-180 ~-63 ~8 ~-172 minecraft:spruce_planks strict
 fill ~-61 ~8 ~-180 ~-59 ~8 ~-172 minecraft:spruce_planks strict
 fill ~-77 ~8 ~-180 ~-75 ~8 ~-172 minecraft:spruce_planks strict
 fill ~-63 ~9 ~-179 ~-63 ~17 ~-179 minecraft:iron_chain[axis=y] strict
-setblock ~-70 ~9 ~-178 minecraft:barrel[facing=up,open=false] strict
-setblock ~-69 ~9 ~-178 minecraft:chest[facing=east,type=single,waterlogged=false] strict
 fill ~-65 ~9 ~-176 ~-65 ~16 ~-176 minecraft:stripped_spruce_log[axis=y] strict
 fill ~-63 ~9 ~-173 ~-63 ~17 ~-173 minecraft:iron_chain[axis=y] strict
 fill ~-64 ~11 ~-178 ~-64 ~13 ~-174 minecraft:white_wool strict

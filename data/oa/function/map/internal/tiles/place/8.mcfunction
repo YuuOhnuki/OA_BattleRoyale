@@ -23,12 +23,12 @@ fill ~118 ~9 ~-193 ~126 ~22 ~-193 minecraft:stone strict
 fill ~127 ~9 ~-193 ~153 ~11 ~-193 minecraft:dirt strict
 fill ~155 ~9 ~-192 ~157 ~22 ~-192 minecraft:stone strict
 fill ~126 ~9 ~-192 ~154 ~11 ~-192 minecraft:dirt strict
-fill ~118 ~9 ~-192 ~125 ~22 ~-192 minecraft:stone strict
-fill ~118 ~9 ~-191 ~123 ~22 ~-191 minecraft:stone strict
+fill ~118 ~9 ~-192 ~125 ~21 ~-192 minecraft:stone strict
+fill ~118 ~9 ~-191 ~123 ~21 ~-191 minecraft:stone strict
 fill ~124 ~9 ~-191 ~156 ~11 ~-191 minecraft:dirt strict
 fill ~157 ~9 ~-191 ~157 ~22 ~-191 minecraft:stone strict
 fill ~123 ~9 ~-190 ~157 ~11 ~-190 minecraft:dirt strict
-fill ~118 ~9 ~-190 ~122 ~22 ~-190 minecraft:stone strict
+fill ~118 ~9 ~-190 ~122 ~21 ~-190 minecraft:stone strict
 fill ~118 ~9 ~-189 ~121 ~22 ~-189 minecraft:stone strict
 fill ~122 ~9 ~-189 ~157 ~11 ~-189 minecraft:dirt strict
 fill ~118 ~9 ~-188 ~120 ~22 ~-187 minecraft:stone strict
@@ -63,6 +63,10 @@ fill ~118 ~19 ~-197 ~157 ~22 ~-197 minecraft:stone strict
 fill ~125 ~20 ~-202 ~157 ~22 ~-202 minecraft:stone strict
 fill ~121 ~20 ~-200 ~157 ~22 ~-200 minecraft:stone strict
 fill ~120 ~20 ~-199 ~157 ~22 ~-199 minecraft:stone strict
+fill ~118 ~22 ~-192 ~123 ~22 ~-192 minecraft:stone strict
+fill ~124 ~22 ~-192 ~125 ~22 ~-192 minecraft:coal_ore strict
+setblock ~123 ~22 ~-191 minecraft:coal_ore strict
+fill ~118 ~22 ~-191 ~122 ~22 ~-190 minecraft:stone strict
 setblock ~139 ~23 ~-202 minecraft:stone strict
 fill ~125 ~23 ~-202 ~126 ~23 ~-202 minecraft:andesite strict
 setblock ~141 ~23 ~-202 minecraft:stone strict
@@ -186,22 +190,24 @@ setblock ~123 ~23 ~-195 minecraft:andesite strict
 fill ~125 ~23 ~-195 ~126 ~23 ~-195 minecraft:andesite strict
 fill ~150 ~23 ~-195 ~155 ~23 ~-195 minecraft:stone strict
 setblock ~157 ~23 ~-194 minecraft:andesite strict
-fill ~120 ~23 ~-194 ~125 ~23 ~-194 minecraft:stone strict
+fill ~124 ~23 ~-194 ~125 ~23 ~-194 minecraft:stone strict
 fill ~155 ~23 ~-194 ~156 ~23 ~-194 minecraft:stone strict
 fill ~118 ~23 ~-194 ~119 ~23 ~-194 minecraft:andesite strict
 fill ~127 ~23 ~-194 ~128 ~23 ~-194 minecraft:stone strict
 fill ~152 ~23 ~-194 ~154 ~23 ~-194 minecraft:andesite strict
+fill ~120 ~23 ~-194 ~122 ~23 ~-194 minecraft:stone strict
 setblock ~126 ~23 ~-194 minecraft:andesite strict
 setblock ~156 ~23 ~-193 minecraft:andesite strict
-fill ~122 ~23 ~-193 ~123 ~23 ~-193 minecraft:andesite strict
 fill ~124 ~23 ~-193 ~126 ~23 ~-193 minecraft:stone strict
 fill ~118 ~23 ~-193 ~121 ~23 ~-193 minecraft:stone strict
+setblock ~122 ~23 ~-193 minecraft:andesite strict
 fill ~154 ~23 ~-193 ~155 ~23 ~-193 minecraft:stone strict
+fill ~123 ~23 ~-194 ~123 ~23 ~-192 minecraft:coal_ore strict
 fill ~118 ~23 ~-192 ~119 ~23 ~-192 minecraft:andesite strict
 setblock ~124 ~23 ~-192 minecraft:andesite strict
 fill ~155 ~23 ~-192 ~156 ~23 ~-192 minecraft:andesite strict
 setblock ~125 ~23 ~-192 minecraft:stone strict
-fill ~120 ~23 ~-192 ~123 ~23 ~-192 minecraft:stone strict
+fill ~120 ~23 ~-192 ~122 ~23 ~-192 minecraft:stone strict
 fill ~157 ~23 ~-193 ~157 ~23 ~-191 minecraft:stone strict
 fill ~122 ~23 ~-191 ~123 ~23 ~-191 minecraft:stone strict
 fill ~118 ~23 ~-191 ~120 ~23 ~-190 minecraft:stone strict

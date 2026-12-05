@@ -148,18 +148,23 @@ setblock ~-101 ~-18 ~-163 minecraft:stone_bricks strict
 fill ~-85 ~-18 ~-163 ~-83 ~-4 ~-163 minecraft:stone strict
 fill ~-90 ~-18 ~-163 ~-88 ~-18 ~-163 minecraft:stone_bricks strict
 setblock ~-86 ~-18 ~-163 minecraft:stone_bricks strict
-fill ~-112 ~-17 ~-172 ~-112 ~-17 ~-170 minecraft:stone_bricks strict
-setblock ~-120 ~-17 ~-166 minecraft:cobblestone strict
-fill ~-122 ~-17 ~-166 ~-121 ~-17 ~-166 minecraft:stone strict
-setblock ~-122 ~-17 ~-165 minecraft:stone strict
-fill ~-121 ~-17 ~-165 ~-121 ~-16 ~-165 minecraft:cobblestone strict
-setblock ~-120 ~-17 ~-165 minecraft:andesite strict
-fill ~-121 ~-17 ~-164 ~-120 ~-17 ~-164 minecraft:stone strict
-fill ~-102 ~-17 ~-164 ~-98 ~-17 ~-164 minecraft:stone_bricks strict
-setblock ~-122 ~-17 ~-164 minecraft:cobblestone strict
-fill ~-112 ~-16 ~-172 ~-112 ~-16 ~-170 minecraft:stone_brick_slab strict
-setblock ~-120 ~-16 ~-165 minecraft:stone strict
-fill ~-102 ~-16 ~-164 ~-98 ~-16 ~-164 minecraft:stone_brick_slab strict
+setblock ~-105 ~-17 ~-170 minecraft:barrel[facing=up,open=false] strict
+setblock ~-106 ~-17 ~-170 minecraft:spruce_planks strict
+setblock ~-104 ~-17 ~-170 minecraft:spruce_planks strict
+setblock ~-113 ~-17 ~-169 minecraft:spruce_planks strict
+setblock ~-114 ~-17 ~-169 minecraft:barrel[facing=up,open=false] strict
+setblock ~-115 ~-17 ~-169 minecraft:spruce_planks strict
+fill ~-100 ~-17 ~-168 ~-99 ~-4 ~-168 minecraft:stone strict
+setblock ~-115 ~-17 ~-168 minecraft:barrel[facing=up,open=false] strict
+fill ~-100 ~-17 ~-167 ~-98 ~-4 ~-167 minecraft:stone strict
+fill ~-99 ~-17 ~-166 ~-98 ~-4 ~-166 minecraft:stone strict
+setblock ~-107 ~-17 ~-165 minecraft:barrel[facing=up,open=false] strict
+setblock ~-106 ~-17 ~-165 minecraft:spruce_planks strict
+setblock ~-108 ~-17 ~-165 minecraft:spruce_planks strict
+setblock ~-108 ~-17 ~-164 minecraft:barrel[facing=up,open=false] strict
+fill ~-106 ~-16 ~-170 ~-105 ~-16 ~-170 minecraft:barrel[facing=up,open=false] strict
+fill ~-115 ~-16 ~-169 ~-114 ~-16 ~-169 minecraft:barrel[facing=up,open=false] strict
+fill ~-108 ~-16 ~-165 ~-107 ~-16 ~-165 minecraft:barrel[facing=up,open=false] strict
 fill ~-122 ~-3 ~-202 ~-83 ~-3 ~-169 minecraft:stone strict
 fill ~-122 ~-3 ~-168 ~-120 ~-3 ~-168 minecraft:stone strict
 setblock ~-105 ~-3 ~-168 minecraft:glowstone strict

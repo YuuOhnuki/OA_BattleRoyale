@@ -216,7 +216,6 @@ setblock ~96 ~-22 ~89 minecraft:andesite strict
 fill ~105 ~-22 ~89 ~107 ~0 ~89 minecraft:andesite strict
 fill ~108 ~-22 ~89 ~109 ~-22 ~89 minecraft:stone strict
 setblock ~114 ~-22 ~89 minecraft:andesite strict
-setblock ~114 ~6 ~89 minecraft:andesite strict
 fill ~108 ~-22 ~90 ~110 ~-22 ~90 minecraft:stone strict
 fill ~94 ~-22 ~90 ~96 ~-22 ~90 minecraft:stone strict
 setblock ~90 ~-22 ~90 minecraft:andesite strict
@@ -302,8 +301,10 @@ setblock ~93 ~-22 ~116 minecraft:andesite strict
 fill ~115 ~-22 ~117 ~115 ~-21 ~117 minecraft:stone strict
 setblock ~91 ~-22 ~117 minecraft:dripstone_block strict
 fill ~96 ~-22 ~117 ~96 ~-20 ~117 minecraft:stone strict
+setblock ~96 ~5 ~117 minecraft:stone strict
 setblock ~108 ~-22 ~117 minecraft:dripstone_block strict
 fill ~110 ~-21 ~83 ~110 ~-19 ~83 minecraft:stone strict
+setblock ~110 ~6 ~83 minecraft:stone strict
 fill ~100 ~-21 ~83 ~100 ~-20 ~83 minecraft:stone strict
 fill ~113 ~-21 ~84 ~113 ~-19 ~84 minecraft:stone strict
 setblock ~105 ~-21 ~85 minecraft:andesite strict
@@ -354,7 +355,6 @@ setblock ~90 ~-21 ~100 minecraft:andesite strict
 fill ~110 ~-21 ~100 ~112 ~0 ~100 minecraft:stone strict
 fill ~91 ~-21 ~100 ~108 ~-21 ~100 minecraft:stone strict
 fill ~92 ~-21 ~101 ~92 ~0 ~101 minecraft:stone strict
-setblock ~92 ~5 ~101 minecraft:stone strict
 fill ~109 ~-21 ~101 ~115 ~-21 ~101 minecraft:stone strict
 fill ~91 ~-21 ~101 ~91 ~0 ~102 minecraft:andesite strict
 fill ~90 ~-21 ~101 ~90 ~-21 ~102 minecraft:stone strict
@@ -442,12 +442,12 @@ fill ~114 ~-21 ~114 ~115 ~0 ~114 minecraft:andesite strict
 fill ~113 ~-21 ~115 ~117 ~-21 ~115 minecraft:stone strict
 setblock ~90 ~-21 ~115 minecraft:stone strict
 fill ~114 ~-21 ~116 ~114 ~0 ~116 minecraft:stone strict
-setblock ~114 ~6 ~116 minecraft:stone strict
 fill ~115 ~-21 ~116 ~115 ~0 ~116 minecraft:andesite strict
+fill ~115 ~5 ~116 ~115 ~6 ~116 minecraft:andesite strict
 setblock ~93 ~-21 ~116 minecraft:stone strict
-setblock ~93 ~6 ~116 minecraft:stone strict
 setblock ~101 ~-21 ~116 minecraft:andesite strict
 setblock ~116 ~-21 ~116 minecraft:stone strict
+setblock ~116 ~5 ~116 minecraft:stone strict
 fill ~108 ~-21 ~117 ~108 ~-20 ~117 minecraft:stone strict
 fill ~91 ~-21 ~117 ~91 ~-20 ~117 minecraft:stone strict
 setblock ~81 ~-20 ~80 minecraft:dripstone_block strict
@@ -472,7 +472,6 @@ fill ~91 ~-20 ~88 ~97 ~-20 ~88 minecraft:stone strict
 fill ~108 ~-20 ~89 ~114 ~-20 ~89 minecraft:stone strict
 fill ~91 ~-20 ~89 ~91 ~0 ~89 minecraft:andesite strict
 setblock ~115 ~-20 ~90 minecraft:stone strict
-setblock ~115 ~5 ~90 minecraft:stone strict
 fill ~114 ~-20 ~90 ~114 ~0 ~90 minecraft:andesite strict
 fill ~89 ~-20 ~90 ~96 ~-20 ~91 minecraft:stone strict
 setblock ~115 ~-20 ~91 minecraft:andesite strict
@@ -643,7 +642,6 @@ fill ~86 ~-19 ~101 ~90 ~-19 ~101 minecraft:stone strict
 fill ~86 ~-19 ~102 ~87 ~-19 ~102 minecraft:stone strict
 fill ~109 ~-19 ~102 ~116 ~0 ~102 minecraft:stone strict
 fill ~117 ~-19 ~102 ~117 ~0 ~102 minecraft:andesite strict
-setblock ~117 ~5 ~102 minecraft:andesite strict
 fill ~85 ~-19 ~103 ~88 ~0 ~103 minecraft:stone strict
 setblock ~80 ~-19 ~103 minecraft:andesite strict
 fill ~109 ~-19 ~103 ~117 ~0 ~103 minecraft:stone strict
@@ -669,12 +667,10 @@ fill ~87 ~-19 ~113 ~94 ~0 ~113 minecraft:stone strict
 fill ~87 ~-19 ~114 ~91 ~-19 ~114 minecraft:stone strict
 fill ~107 ~-19 ~114 ~107 ~0 ~114 minecraft:stone strict
 fill ~105 ~-19 ~114 ~105 ~0 ~114 minecraft:stone strict
-setblock ~105 ~5 ~114 minecraft:stone strict
 fill ~95 ~-19 ~114 ~103 ~0 ~114 minecraft:stone strict
 fill ~106 ~-19 ~114 ~106 ~0 ~114 minecraft:andesite strict
 setblock ~80 ~-19 ~114 minecraft:dripstone_block strict
 fill ~104 ~-19 ~114 ~104 ~0 ~114 minecraft:andesite strict
-setblock ~104 ~5 ~114 minecraft:andesite strict
 fill ~105 ~-19 ~115 ~117 ~0 ~115 minecraft:stone strict
 fill ~88 ~-19 ~115 ~88 ~0 ~115 minecraft:stone strict
 fill ~98 ~-19 ~115 ~102 ~0 ~115 minecraft:stone strict
@@ -683,13 +679,13 @@ fill ~89 ~-19 ~115 ~89 ~0 ~116 minecraft:andesite strict
 fill ~98 ~-19 ~116 ~99 ~0 ~116 minecraft:stone strict
 fill ~100 ~-19 ~116 ~100 ~0 ~116 minecraft:andesite strict
 fill ~97 ~-19 ~116 ~97 ~0 ~116 minecraft:andesite strict
+setblock ~97 ~6 ~116 minecraft:andesite strict
 fill ~101 ~-19 ~116 ~103 ~0 ~116 minecraft:stone strict
 setblock ~106 ~-19 ~116 minecraft:stone strict
 fill ~90 ~-19 ~116 ~93 ~0 ~116 minecraft:stone strict
 fill ~107 ~-19 ~116 ~107 ~0 ~116 minecraft:andesite strict
 fill ~108 ~-19 ~116 ~112 ~0 ~116 minecraft:stone strict
 fill ~104 ~-19 ~116 ~104 ~0 ~116 minecraft:andesite strict
-setblock ~104 ~5 ~116 minecraft:andesite strict
 fill ~90 ~-19 ~117 ~91 ~-19 ~117 minecraft:stone strict
 fill ~108 ~-19 ~117 ~113 ~-19 ~117 minecraft:stone strict
 fill ~93 ~-19 ~117 ~101 ~0 ~117 minecraft:stone strict
@@ -698,7 +694,6 @@ fill ~92 ~-19 ~117 ~92 ~0 ~117 minecraft:andesite strict
 setblock ~78 ~-18 ~78 minecraft:dripstone_block strict
 setblock ~100 ~-18 ~78 minecraft:dripstone_block strict
 fill ~113 ~-18 ~79 ~113 ~-17 ~79 minecraft:stone strict
-setblock ~113 ~5 ~79 minecraft:stone strict
 setblock ~111 ~-18 ~79 minecraft:andesite strict
 setblock ~88 ~-18 ~79 minecraft:dripstone_block strict
 setblock ~95 ~-18 ~79 minecraft:stone strict
@@ -805,6 +800,7 @@ fill ~107 ~-17 ~81 ~115 ~-17 ~81 minecraft:stone strict
 setblock ~98 ~-17 ~81 minecraft:stone strict
 fill ~83 ~-17 ~81 ~83 ~0 ~81 minecraft:stone strict
 fill ~108 ~-17 ~82 ~108 ~0 ~82 minecraft:andesite strict
+setblock ~108 ~6 ~82 minecraft:andesite strict
 fill ~98 ~-17 ~82 ~107 ~0 ~82 minecraft:stone strict
 setblock ~96 ~-17 ~82 minecraft:stone strict
 fill ~97 ~-17 ~82 ~97 ~0 ~82 minecraft:andesite strict
@@ -1078,143 +1074,140 @@ fill ~79 ~-11 ~92 ~85 ~0 ~92 minecraft:stone strict
 fill ~78 ~-11 ~92 ~78 ~1 ~92 minecraft:andesite strict
 fill ~78 ~-11 ~93 ~82 ~0 ~93 minecraft:stone strict
 fill ~78 ~-11 ~94 ~86 ~0 ~94 minecraft:stone strict
-fill ~83 ~1 ~78 ~99 ~3 ~81 minecraft:dirt strict
-fill ~100 ~1 ~78 ~109 ~3 ~81 minecraft:stone_bricks strict
-fill ~110 ~1 ~78 ~117 ~3 ~81 minecraft:dirt strict
-fill ~78 ~1 ~78 ~82 ~3 ~81 minecraft:cobblestone strict
-fill ~78 ~1 ~82 ~117 ~1 ~87 minecraft:dirt strict
-fill ~81 ~1 ~88 ~117 ~1 ~88 minecraft:dirt strict
+fill ~78 ~1 ~78 ~117 ~3 ~78 minecraft:dirt strict
+fill ~91 ~1 ~79 ~117 ~3 ~86 minecraft:dirt strict
+fill ~81 ~1 ~79 ~90 ~3 ~86 minecraft:stone_bricks strict
+fill ~78 ~1 ~79 ~80 ~3 ~86 minecraft:dirt strict
+fill ~78 ~1 ~87 ~117 ~1 ~87 minecraft:dirt strict
 fill ~78 ~1 ~88 ~79 ~1 ~88 minecraft:dirt strict
 fill ~80 ~1 ~88 ~80 ~1 ~89 minecraft:stone strict
+fill ~81 ~1 ~88 ~117 ~1 ~91 minecraft:dirt strict
 fill ~78 ~1 ~91 ~80 ~1 ~91 minecraft:stone strict
-fill ~81 ~1 ~89 ~87 ~1 ~92 minecraft:dirt strict
 fill ~79 ~1 ~92 ~80 ~1 ~92 minecraft:stone strict
-fill ~80 ~1 ~93 ~87 ~1 ~94 minecraft:dirt strict
+setblock ~81 ~1 ~92 minecraft:dirt strict
+fill ~92 ~1 ~92 ~117 ~3 ~94 minecraft:dirt strict
+fill ~80 ~1 ~93 ~81 ~1 ~94 minecraft:dirt strict
 fill ~78 ~1 ~93 ~79 ~1 ~94 minecraft:stone strict
-fill ~79 ~1 ~95 ~87 ~1 ~95 minecraft:dirt strict
-fill ~98 ~1 ~89 ~117 ~3 ~96 minecraft:dirt strict
-fill ~88 ~1 ~89 ~97 ~3 ~96 minecraft:cobblestone strict
-fill ~78 ~1 ~96 ~87 ~1 ~96 minecraft:dirt strict
-fill ~78 ~1 ~97 ~117 ~3 ~99 minecraft:dirt strict
-fill ~78 ~1 ~100 ~102 ~3 ~108 minecraft:dirt strict
-fill ~112 ~1 ~100 ~117 ~3 ~108 minecraft:dirt strict
-fill ~103 ~1 ~100 ~111 ~3 ~108 minecraft:cobblestone strict
-fill ~78 ~1 ~109 ~117 ~3 ~117 minecraft:dirt strict
-fill ~78 ~2 ~82 ~117 ~3 ~88 minecraft:dirt strict
-fill ~78 ~2 ~89 ~87 ~3 ~96 minecraft:dirt strict
+fill ~79 ~1 ~95 ~81 ~1 ~95 minecraft:dirt strict
+fill ~92 ~1 ~95 ~111 ~3 ~97 minecraft:dirt strict
+fill ~82 ~1 ~92 ~91 ~3 ~99 minecraft:cobblestone strict
+fill ~78 ~1 ~96 ~81 ~1 ~99 minecraft:dirt strict
+fill ~92 ~1 ~98 ~96 ~3 ~99 minecraft:dirt strict
+fill ~112 ~1 ~95 ~117 ~3 ~103 minecraft:cobblestone strict
+fill ~107 ~1 ~98 ~111 ~3 ~103 minecraft:dirt strict
+fill ~97 ~1 ~98 ~106 ~3 ~105 minecraft:stone_bricks strict
+fill ~78 ~1 ~100 ~96 ~3 ~105 minecraft:dirt strict
+fill ~107 ~1 ~104 ~117 ~3 ~105 minecraft:dirt strict
+fill ~78 ~1 ~106 ~117 ~3 ~117 minecraft:dirt strict
+fill ~78 ~2 ~87 ~117 ~3 ~91 minecraft:dirt strict
+fill ~78 ~2 ~92 ~81 ~3 ~99 minecraft:dirt strict
+setblock ~88 ~4 ~78 minecraft:stone_bricks strict
 fill ~90 ~4 ~78 ~94 ~4 ~78 minecraft:grass_block strict
+fill ~109 ~4 ~78 ~112 ~4 ~78 minecraft:grass_block strict
 fill ~115 ~4 ~78 ~117 ~4 ~78 minecraft:moss_block strict
 setblock ~89 ~4 ~78 minecraft:moss_block strict
-fill ~110 ~4 ~78 ~112 ~4 ~78 minecraft:grass_block strict
+fill ~96 ~4 ~78 ~103 ~4 ~78 minecraft:grass_block strict
+fill ~78 ~4 ~78 ~81 ~4 ~78 minecraft:grass_block strict
 setblock ~113 ~4 ~78 minecraft:moss_block strict
-setblock ~114 ~4 ~78 minecraft:grass_block strict
+fill ~83 ~4 ~78 ~87 ~4 ~78 minecraft:grass_block strict
 setblock ~95 ~4 ~78 minecraft:moss_block strict
-fill ~83 ~4 ~78 ~88 ~4 ~78 minecraft:grass_block strict
-fill ~96 ~4 ~78 ~99 ~4 ~78 minecraft:grass_block strict
+setblock ~104 ~4 ~78 minecraft:moss_block strict
+setblock ~114 ~4 ~78 minecraft:grass_block strict
+setblock ~82 ~4 ~78 minecraft:moss_block strict
+fill ~105 ~4 ~78 ~107 ~4 ~78 minecraft:grass_block strict
+fill ~108 ~4 ~78 ~108 ~4 ~79 minecraft:moss_block strict
+setblock ~80 ~4 ~79 minecraft:grass_block strict
 setblock ~110 ~4 ~79 minecraft:moss_block strict
-fill ~92 ~4 ~79 ~99 ~4 ~79 minecraft:grass_block strict
+setblock ~102 ~4 ~79 minecraft:moss_block strict
+fill ~103 ~4 ~79 ~107 ~4 ~79 minecraft:grass_block strict
+setblock ~78 ~4 ~79 minecraft:grass_block strict
+setblock ~109 ~4 ~79 minecraft:grass_block strict
+setblock ~101 ~4 ~79 minecraft:grass_block strict
+setblock ~79 ~4 ~79 minecraft:moss_block strict
 setblock ~91 ~4 ~79 minecraft:moss_block strict
-setblock ~85 ~4 ~79 minecraft:moss_block strict
-fill ~83 ~4 ~79 ~84 ~4 ~79 minecraft:grass_block strict
+setblock ~100 ~4 ~79 minecraft:moss_block strict
+fill ~92 ~4 ~79 ~99 ~4 ~79 minecraft:grass_block strict
 fill ~111 ~4 ~79 ~114 ~4 ~79 minecraft:grass_block strict
-fill ~86 ~4 ~79 ~90 ~4 ~79 minecraft:grass_block strict
 fill ~116 ~4 ~79 ~117 ~4 ~80 minecraft:grass_block strict
 fill ~115 ~4 ~79 ~115 ~4 ~80 minecraft:moss_block strict
-setblock ~86 ~4 ~80 minecraft:moss_block strict
-fill ~87 ~4 ~80 ~94 ~4 ~80 minecraft:grass_block strict
-fill ~110 ~4 ~80 ~112 ~4 ~80 minecraft:grass_block strict
+fill ~96 ~4 ~80 ~105 ~4 ~80 minecraft:grass_block strict
+setblock ~106 ~4 ~80 minecraft:moss_block strict
+fill ~78 ~4 ~80 ~80 ~4 ~80 minecraft:grass_block strict
 setblock ~113 ~4 ~80 minecraft:moss_block strict
+fill ~107 ~4 ~80 ~112 ~4 ~80 minecraft:grass_block strict
 setblock ~114 ~4 ~80 minecraft:grass_block strict
 setblock ~95 ~4 ~80 minecraft:moss_block strict
-fill ~83 ~4 ~80 ~85 ~4 ~80 minecraft:grass_block strict
-fill ~96 ~4 ~80 ~99 ~4 ~80 minecraft:grass_block strict
-fill ~100 ~4 ~78 ~109 ~4 ~81 minecraft:spruce_planks strict
-fill ~78 ~4 ~78 ~82 ~4 ~81 minecraft:oak_planks strict
-fill ~78 ~17 ~78 ~82 ~17 ~81 minecraft:oak_planks strict
-fill ~110 ~4 ~81 ~117 ~4 ~81 minecraft:grass_block strict
+fill ~91 ~4 ~80 ~94 ~4 ~81 minecraft:grass_block strict
+setblock ~80 ~4 ~81 minecraft:grass_block strict
+fill ~102 ~4 ~81 ~104 ~4 ~81 minecraft:grass_block strict
 fill ~95 ~4 ~81 ~96 ~4 ~81 minecraft:moss_block strict
-fill ~91 ~4 ~81 ~94 ~4 ~81 minecraft:grass_block strict
-fill ~97 ~4 ~81 ~99 ~4 ~81 minecraft:grass_block strict
-fill ~83 ~4 ~81 ~88 ~4 ~81 minecraft:grass_block strict
-fill ~89 ~4 ~81 ~90 ~4 ~81 minecraft:moss_block strict
-setblock ~90 ~4 ~82 minecraft:grass_block strict
+fill ~78 ~4 ~81 ~79 ~4 ~81 minecraft:moss_block strict
+setblock ~101 ~4 ~81 minecraft:moss_block strict
+fill ~97 ~4 ~81 ~100 ~4 ~81 minecraft:grass_block strict
+fill ~107 ~4 ~81 ~117 ~4 ~81 minecraft:grass_block strict
+fill ~105 ~4 ~81 ~106 ~4 ~81 minecraft:moss_block strict
 setblock ~116 ~4 ~82 minecraft:grass_block strict
 setblock ~94 ~4 ~82 minecraft:grass_block strict
+fill ~105 ~4 ~82 ~107 ~4 ~82 minecraft:grass_block strict
 fill ~112 ~4 ~82 ~114 ~4 ~82 minecraft:grass_block strict
-fill ~106 ~4 ~82 ~107 ~4 ~82 minecraft:grass_block strict
-fill ~78 ~4 ~82 ~83 ~4 ~82 minecraft:grass_block strict
-setblock ~105 ~4 ~82 minecraft:stone_bricks strict
-setblock ~88 ~4 ~82 minecraft:grass_block strict
 setblock ~91 ~4 ~82 minecraft:moss_block strict
 setblock ~92 ~4 ~82 minecraft:grass_block strict
 fill ~101 ~4 ~82 ~103 ~4 ~82 minecraft:grass_block strict
-setblock ~84 ~4 ~82 minecraft:moss_block strict
 setblock ~93 ~4 ~82 minecraft:moss_block strict
-fill ~86 ~4 ~82 ~87 ~4 ~82 minecraft:moss_block strict
+fill ~78 ~4 ~82 ~80 ~4 ~82 minecraft:grass_block strict
 fill ~109 ~4 ~82 ~110 ~4 ~82 minecraft:grass_block strict
-setblock ~89 ~4 ~82 minecraft:moss_block strict
 setblock ~117 ~4 ~82 minecraft:moss_block strict
 setblock ~100 ~4 ~82 minecraft:moss_block strict
-setblock ~85 ~4 ~82 minecraft:grass_block strict
 setblock ~111 ~4 ~82 minecraft:moss_block strict
 setblock ~108 ~4 ~82 minecraft:moss_block strict
 fill ~96 ~4 ~82 ~99 ~4 ~82 minecraft:grass_block strict
 fill ~95 ~4 ~82 ~95 ~4 ~83 minecraft:moss_block strict
 fill ~115 ~4 ~82 ~115 ~4 ~83 minecraft:moss_block strict
-fill ~81 ~4 ~83 ~87 ~4 ~83 minecraft:grass_block strict
 setblock ~102 ~4 ~83 minecraft:moss_block strict
 setblock ~80 ~4 ~83 minecraft:moss_block strict
 fill ~100 ~4 ~83 ~101 ~4 ~83 minecraft:grass_block strict
 fill ~106 ~4 ~83 ~107 ~4 ~83 minecraft:moss_block strict
+fill ~91 ~4 ~83 ~94 ~4 ~83 minecraft:grass_block strict
 fill ~78 ~4 ~83 ~79 ~4 ~83 minecraft:grass_block strict
 fill ~98 ~4 ~83 ~99 ~4 ~83 minecraft:moss_block strict
-fill ~89 ~4 ~83 ~94 ~4 ~83 minecraft:grass_block strict
 setblock ~103 ~4 ~83 minecraft:grass_block strict
-fill ~96 ~4 ~83 ~97 ~4 ~83 minecraft:grass_block strict
 setblock ~105 ~4 ~83 minecraft:grass_block strict
+fill ~96 ~4 ~83 ~97 ~4 ~83 minecraft:grass_block strict
 fill ~108 ~4 ~83 ~114 ~4 ~83 minecraft:grass_block strict
 fill ~116 ~4 ~83 ~117 ~4 ~84 minecraft:grass_block strict
+setblock ~80 ~4 ~84 minecraft:grass_block strict
 setblock ~110 ~4 ~84 minecraft:moss_block strict
-fill ~80 ~4 ~84 ~81 ~4 ~84 minecraft:grass_block strict
 fill ~78 ~4 ~84 ~79 ~4 ~84 minecraft:moss_block strict
 setblock ~101 ~4 ~84 minecraft:moss_block strict
+fill ~91 ~4 ~84 ~100 ~4 ~84 minecraft:grass_block strict
 fill ~102 ~4 ~84 ~103 ~4 ~84 minecraft:grass_block strict
-fill ~83 ~4 ~84 ~87 ~4 ~84 minecraft:grass_block strict
 fill ~105 ~4 ~84 ~109 ~4 ~84 minecraft:grass_block strict
-fill ~89 ~4 ~84 ~100 ~4 ~84 minecraft:grass_block strict
 fill ~111 ~4 ~84 ~113 ~4 ~84 minecraft:grass_block strict
 fill ~114 ~4 ~84 ~115 ~4 ~84 minecraft:moss_block strict
-setblock ~82 ~4 ~84 minecraft:moss_block strict
 fill ~104 ~4 ~82 ~104 ~4 ~85 minecraft:moss_block strict
-fill ~88 ~4 ~83 ~88 ~4 ~85 minecraft:moss_block strict
-setblock ~84 ~4 ~85 minecraft:moss_block strict
 fill ~112 ~4 ~85 ~113 ~4 ~85 minecraft:moss_block strict
-setblock ~89 ~4 ~85 minecraft:grass_block strict
-fill ~78 ~4 ~85 ~80 ~4 ~85 minecraft:grass_block strict
-fill ~85 ~4 ~85 ~87 ~4 ~85 minecraft:grass_block strict
 fill ~114 ~4 ~85 ~117 ~4 ~85 minecraft:grass_block strict
-setblock ~81 ~4 ~85 minecraft:moss_block strict
-fill ~82 ~4 ~85 ~83 ~4 ~85 minecraft:grass_block strict
 setblock ~92 ~4 ~85 minecraft:grass_block strict
 fill ~105 ~4 ~85 ~111 ~4 ~85 minecraft:grass_block strict
 fill ~93 ~4 ~85 ~94 ~4 ~85 minecraft:moss_block strict
 fill ~101 ~4 ~85 ~103 ~4 ~85 minecraft:grass_block strict
+fill ~81 ~4 ~79 ~90 ~4 ~86 minecraft:spruce_planks strict
+fill ~78 ~4 ~85 ~80 ~4 ~86 minecraft:grass_block strict
+fill ~91 ~4 ~85 ~91 ~4 ~86 minecraft:moss_block strict
 fill ~95 ~4 ~85 ~99 ~4 ~86 minecraft:grass_block strict
-fill ~90 ~4 ~85 ~91 ~4 ~86 minecraft:moss_block strict
 fill ~100 ~4 ~85 ~100 ~4 ~86 minecraft:moss_block strict
 fill ~108 ~4 ~86 ~109 ~4 ~86 minecraft:moss_block strict
 fill ~106 ~4 ~86 ~107 ~4 ~86 minecraft:grass_block strict
-fill ~110 ~4 ~86 ~111 ~4 ~86 minecraft:grass_block strict
 setblock ~94 ~4 ~86 minecraft:moss_block strict
+fill ~110 ~4 ~86 ~111 ~4 ~86 minecraft:grass_block strict
 setblock ~112 ~4 ~86 minecraft:moss_block strict
 fill ~101 ~4 ~86 ~104 ~4 ~86 minecraft:grass_block strict
-fill ~86 ~4 ~86 ~89 ~4 ~86 minecraft:grass_block strict
-fill ~113 ~4 ~86 ~117 ~4 ~86 minecraft:grass_block strict
-fill ~78 ~4 ~86 ~84 ~4 ~86 minecraft:grass_block strict
 fill ~92 ~4 ~86 ~93 ~4 ~86 minecraft:grass_block strict
-setblock ~85 ~4 ~86 minecraft:moss_block strict
+fill ~113 ~4 ~86 ~117 ~4 ~86 minecraft:grass_block strict
 setblock ~105 ~4 ~86 minecraft:moss_block strict
-fill ~84 ~4 ~87 ~91 ~4 ~87 minecraft:grass_block strict
+fill ~84 ~4 ~87 ~85 ~4 ~87 minecraft:grass_block strict
+fill ~88 ~4 ~87 ~91 ~4 ~87 minecraft:grass_block strict
+fill ~86 ~4 ~87 ~87 ~4 ~87 minecraft:stone_bricks strict
 fill ~116 ~4 ~87 ~117 ~4 ~87 minecraft:grass_block strict
 fill ~94 ~4 ~87 ~112 ~4 ~87 minecraft:grass_block strict
 setblock ~115 ~4 ~87 minecraft:moss_block strict
@@ -1223,255 +1216,229 @@ setblock ~113 ~4 ~87 minecraft:moss_block strict
 setblock ~114 ~4 ~87 minecraft:grass_block strict
 fill ~92 ~4 ~87 ~93 ~4 ~87 minecraft:moss_block strict
 setblock ~83 ~4 ~87 minecraft:moss_block strict
+fill ~89 ~4 ~88 ~98 ~4 ~88 minecraft:grass_block strict
+setblock ~117 ~4 ~88 minecraft:dirt_path strict
 fill ~109 ~4 ~88 ~116 ~4 ~88 minecraft:grass_block strict
 setblock ~87 ~4 ~88 minecraft:grass_block strict
 setblock ~99 ~4 ~88 minecraft:moss_block strict
 setblock ~86 ~4 ~88 minecraft:moss_block strict
-setblock ~95 ~4 ~88 minecraft:cobblestone strict
 fill ~100 ~4 ~88 ~101 ~4 ~88 minecraft:grass_block strict
-fill ~81 ~4 ~88 ~85 ~4 ~88 minecraft:grass_block strict
-fill ~78 ~4 ~88 ~79 ~4 ~88 minecraft:grass_block strict
-setblock ~80 ~4 ~88 minecraft:dirt strict
-fill ~96 ~4 ~88 ~98 ~4 ~88 minecraft:grass_block strict
 setblock ~106 ~4 ~88 minecraft:moss_block strict
+fill ~78 ~4 ~88 ~85 ~4 ~88 minecraft:grass_block strict
 setblock ~88 ~4 ~88 minecraft:moss_block strict
-setblock ~117 ~4 ~88 minecraft:dirt_path strict
 fill ~104 ~4 ~88 ~105 ~4 ~88 minecraft:grass_block strict
-fill ~89 ~4 ~88 ~94 ~4 ~88 minecraft:grass_block strict
 setblock ~107 ~4 ~88 minecraft:grass_block strict
 fill ~102 ~4 ~88 ~103 ~4 ~88 minecraft:moss_block strict
 setblock ~108 ~4 ~88 minecraft:moss_block strict
-setblock ~103 ~4 ~89 minecraft:moss_block strict
-setblock ~84 ~4 ~89 minecraft:moss_block strict
 fill ~99 ~4 ~89 ~102 ~4 ~89 minecraft:grass_block strict
 fill ~106 ~4 ~89 ~112 ~4 ~89 minecraft:grass_block strict
 fill ~81 ~4 ~89 ~83 ~4 ~89 minecraft:grass_block strict
-fill ~116 ~4 ~89 ~117 ~4 ~89 minecraft:dirt_path strict
-fill ~85 ~4 ~89 ~87 ~4 ~89 minecraft:grass_block strict
-setblock ~104 ~4 ~89 minecraft:grass_block strict
+fill ~97 ~4 ~89 ~98 ~4 ~89 minecraft:moss_block strict
 setblock ~113 ~4 ~89 minecraft:moss_block strict
-fill ~114 ~4 ~89 ~115 ~4 ~89 minecraft:grass_block strict
+fill ~93 ~4 ~89 ~94 ~4 ~89 minecraft:grass_block strict
 setblock ~105 ~4 ~89 minecraft:moss_block strict
-setblock ~98 ~4 ~89 minecraft:moss_block strict
+setblock ~103 ~4 ~89 minecraft:moss_block strict
+setblock ~95 ~4 ~89 minecraft:moss_block strict
+setblock ~96 ~4 ~89 minecraft:grass_block strict
+setblock ~92 ~4 ~89 minecraft:moss_block strict
+setblock ~84 ~4 ~89 minecraft:moss_block strict
+fill ~116 ~4 ~89 ~117 ~4 ~89 minecraft:dirt_path strict
+fill ~90 ~4 ~89 ~91 ~4 ~89 minecraft:grass_block strict
+fill ~85 ~4 ~89 ~88 ~4 ~89 minecraft:grass_block strict
+setblock ~89 ~4 ~89 minecraft:moss_block strict
+setblock ~104 ~4 ~89 minecraft:grass_block strict
+fill ~114 ~4 ~89 ~115 ~4 ~89 minecraft:grass_block strict
+fill ~78 ~4 ~89 ~80 ~4 ~89 minecraft:dirt strict
+fill ~80 ~4 ~90 ~81 ~4 ~90 minecraft:grass_block strict
 fill ~84 ~4 ~90 ~85 ~4 ~90 minecraft:moss_block strict
-fill ~115 ~4 ~90 ~116 ~4 ~90 minecraft:dirt_path strict
-fill ~98 ~4 ~90 ~99 ~4 ~90 minecraft:grass_block strict
 setblock ~117 ~4 ~90 minecraft:grass_block strict
-setblock ~81 ~4 ~90 minecraft:grass_block strict
 fill ~105 ~4 ~90 ~113 ~4 ~90 minecraft:grass_block strict
 setblock ~114 ~4 ~90 minecraft:moss_block strict
 setblock ~100 ~4 ~90 minecraft:moss_block strict
 setblock ~104 ~4 ~90 minecraft:moss_block strict
-fill ~86 ~4 ~90 ~87 ~4 ~90 minecraft:grass_block strict
+fill ~115 ~4 ~90 ~116 ~4 ~90 minecraft:dirt_path strict
 setblock ~83 ~4 ~90 minecraft:grass_block strict
+fill ~86 ~4 ~90 ~99 ~4 ~90 minecraft:grass_block strict
 setblock ~82 ~4 ~90 minecraft:moss_block strict
 fill ~101 ~4 ~90 ~103 ~4 ~90 minecraft:grass_block strict
-fill ~81 ~4 ~91 ~82 ~4 ~91 minecraft:grass_block strict
 setblock ~110 ~4 ~91 minecraft:moss_block strict
-fill ~84 ~4 ~91 ~87 ~4 ~91 minecraft:grass_block strict
 fill ~99 ~4 ~91 ~109 ~4 ~91 minecraft:grass_block strict
-fill ~116 ~4 ~91 ~117 ~4 ~91 minecraft:grass_block strict
-fill ~111 ~4 ~91 ~113 ~4 ~91 minecraft:grass_block strict
-setblock ~83 ~4 ~91 minecraft:moss_block strict
+fill ~84 ~4 ~91 ~88 ~4 ~91 minecraft:grass_block strict
+fill ~97 ~4 ~91 ~98 ~4 ~91 minecraft:moss_block strict
+fill ~90 ~4 ~91 ~96 ~4 ~91 minecraft:grass_block strict
 fill ~114 ~4 ~91 ~115 ~4 ~91 minecraft:dirt_path strict
-fill ~78 ~4 ~89 ~80 ~4 ~92 minecraft:dirt strict
-fill ~98 ~4 ~91 ~98 ~4 ~92 minecraft:moss_block strict
-fill ~81 ~4 ~92 ~87 ~4 ~92 minecraft:grass_block strict
+fill ~116 ~4 ~91 ~117 ~4 ~91 minecraft:grass_block strict
+setblock ~89 ~4 ~91 minecraft:cobblestone strict
+fill ~111 ~4 ~91 ~113 ~4 ~91 minecraft:grass_block strict
+fill ~80 ~4 ~91 ~82 ~4 ~91 minecraft:grass_block strict
+setblock ~83 ~4 ~91 minecraft:moss_block strict
 fill ~99 ~4 ~92 ~100 ~4 ~92 minecraft:grass_block strict
 fill ~115 ~4 ~92 ~117 ~4 ~92 minecraft:grass_block strict
 fill ~109 ~4 ~92 ~112 ~4 ~92 minecraft:grass_block strict
-setblock ~101 ~4 ~92 minecraft:moss_block strict
 fill ~113 ~4 ~92 ~114 ~4 ~92 minecraft:dirt_path strict
+setblock ~101 ~4 ~92 minecraft:moss_block strict
+fill ~96 ~4 ~92 ~97 ~4 ~92 minecraft:grass_block strict
+setblock ~98 ~4 ~92 minecraft:moss_block strict
 setblock ~108 ~4 ~92 minecraft:moss_block strict
 fill ~102 ~4 ~92 ~107 ~4 ~92 minecraft:grass_block strict
-setblock ~87 ~4 ~93 minecraft:grass_block strict
-fill ~112 ~4 ~93 ~113 ~4 ~93 minecraft:dirt_path strict
+fill ~95 ~4 ~92 ~95 ~4 ~93 minecraft:moss_block strict
+fill ~92 ~4 ~92 ~94 ~4 ~93 minecraft:grass_block strict
+fill ~108 ~4 ~93 ~117 ~4 ~93 minecraft:grass_block strict
 fill ~106 ~4 ~93 ~107 ~4 ~93 minecraft:moss_block strict
-fill ~98 ~4 ~93 ~99 ~4 ~93 minecraft:grass_block strict
-fill ~114 ~4 ~93 ~117 ~4 ~93 minecraft:grass_block strict
-fill ~84 ~4 ~93 ~86 ~4 ~93 minecraft:moss_block strict
-fill ~108 ~4 ~93 ~111 ~4 ~93 minecraft:grass_block strict
 setblock ~100 ~4 ~93 minecraft:moss_block strict
 fill ~101 ~4 ~93 ~105 ~4 ~93 minecraft:grass_block strict
-fill ~80 ~4 ~93 ~83 ~4 ~93 minecraft:grass_block strict
-fill ~78 ~4 ~93 ~79 ~4 ~94 minecraft:dirt strict
+fill ~96 ~4 ~93 ~99 ~4 ~93 minecraft:grass_block strict
+fill ~78 ~4 ~90 ~79 ~4 ~94 minecraft:dirt strict
+fill ~80 ~4 ~92 ~81 ~4 ~94 minecraft:grass_block strict
 setblock ~110 ~4 ~94 minecraft:moss_block strict
-fill ~80 ~4 ~94 ~81 ~4 ~94 minecraft:grass_block strict
 setblock ~106 ~4 ~94 minecraft:moss_block strict
-fill ~111 ~4 ~94 ~112 ~4 ~94 minecraft:dirt_path strict
-fill ~98 ~4 ~94 ~103 ~4 ~94 minecraft:grass_block strict
 fill ~107 ~4 ~94 ~109 ~4 ~94 minecraft:grass_block strict
-setblock ~117 ~4 ~94 minecraft:grass_block strict
 setblock ~116 ~4 ~94 minecraft:moss_block strict
+fill ~93 ~4 ~94 ~103 ~4 ~94 minecraft:grass_block strict
 setblock ~113 ~4 ~94 minecraft:moss_block strict
-fill ~83 ~4 ~94 ~87 ~4 ~94 minecraft:grass_block strict
+setblock ~117 ~4 ~94 minecraft:cobblestone strict
 setblock ~104 ~4 ~94 minecraft:moss_block strict
 setblock ~105 ~4 ~94 minecraft:grass_block strict
+fill ~111 ~4 ~94 ~112 ~4 ~94 minecraft:grass_block strict
 fill ~114 ~4 ~94 ~115 ~4 ~94 minecraft:grass_block strict
-setblock ~82 ~4 ~94 minecraft:moss_block strict
-fill ~84 ~4 ~95 ~87 ~4 ~95 minecraft:grass_block strict
-fill ~108 ~4 ~95 ~109 ~4 ~95 minecraft:grass_block strict
-fill ~112 ~4 ~95 ~117 ~4 ~95 minecraft:grass_block strict
+fill ~92 ~4 ~94 ~92 ~4 ~95 minecraft:moss_block strict
+setblock ~93 ~4 ~95 minecraft:grass_block strict
+setblock ~94 ~4 ~95 minecraft:moss_block strict
 fill ~98 ~4 ~95 ~106 ~4 ~95 minecraft:grass_block strict
-fill ~79 ~4 ~95 ~82 ~4 ~95 minecraft:grass_block strict
+setblock ~95 ~4 ~95 minecraft:grass_block strict
 setblock ~78 ~4 ~95 minecraft:dirt strict
-fill ~110 ~4 ~95 ~111 ~4 ~95 minecraft:dirt_path strict
+fill ~108 ~4 ~95 ~111 ~4 ~95 minecraft:grass_block strict
+fill ~79 ~4 ~95 ~81 ~4 ~95 minecraft:grass_block strict
 setblock ~107 ~4 ~95 minecraft:moss_block strict
-setblock ~83 ~4 ~95 minecraft:moss_block strict
-fill ~88 ~4 ~89 ~97 ~4 ~96 minecraft:oak_planks strict
+fill ~96 ~4 ~95 ~97 ~4 ~95 minecraft:moss_block strict
+setblock ~110 ~4 ~96 minecraft:moss_block strict
+fill ~80 ~4 ~96 ~81 ~4 ~96 minecraft:grass_block strict
 setblock ~78 ~4 ~96 minecraft:grass_block strict
 fill ~98 ~4 ~96 ~104 ~4 ~96 minecraft:grass_block strict
-fill ~80 ~4 ~96 ~84 ~4 ~96 minecraft:grass_block strict
 setblock ~79 ~4 ~96 minecraft:moss_block strict
-setblock ~116 ~4 ~96 minecraft:moss_block strict
-fill ~111 ~4 ~96 ~115 ~4 ~96 minecraft:grass_block strict
+setblock ~108 ~4 ~96 minecraft:moss_block strict
+setblock ~97 ~4 ~96 minecraft:moss_block strict
+fill ~92 ~4 ~96 ~96 ~4 ~96 minecraft:grass_block strict
 setblock ~107 ~4 ~96 minecraft:grass_block strict
-fill ~86 ~4 ~96 ~87 ~4 ~96 minecraft:grass_block strict
-setblock ~85 ~4 ~96 minecraft:moss_block strict
+setblock ~111 ~4 ~96 minecraft:grass_block strict
 fill ~105 ~4 ~96 ~106 ~4 ~96 minecraft:moss_block strict
-fill ~108 ~4 ~96 ~110 ~4 ~96 minecraft:dirt_path strict
-fill ~117 ~4 ~96 ~117 ~4 ~97 minecraft:grass_block strict
-fill ~99 ~4 ~97 ~106 ~4 ~97 minecraft:grass_block strict
-fill ~115 ~4 ~97 ~116 ~4 ~97 minecraft:moss_block strict
-fill ~110 ~4 ~97 ~114 ~4 ~97 minecraft:grass_block strict
-fill ~96 ~4 ~97 ~97 ~4 ~97 minecraft:grass_block strict
-setblock ~91 ~4 ~97 minecraft:grass_block strict
+fill ~109 ~4 ~96 ~109 ~4 ~97 minecraft:dirt_path strict
+fill ~99 ~4 ~97 ~103 ~4 ~97 minecraft:grass_block strict
+setblock ~104 ~4 ~97 minecraft:stone_bricks strict
+fill ~110 ~4 ~97 ~111 ~4 ~97 minecraft:grass_block strict
 setblock ~94 ~4 ~97 minecraft:grass_block strict
-fill ~78 ~4 ~97 ~88 ~4 ~97 minecraft:grass_block strict
-fill ~107 ~4 ~97 ~109 ~4 ~97 minecraft:dirt_path strict
 setblock ~95 ~4 ~97 minecraft:moss_block strict
-setblock ~93 ~4 ~97 minecraft:cobblestone strict
-setblock ~92 ~4 ~97 minecraft:moss_block strict
+fill ~92 ~4 ~97 ~93 ~4 ~97 minecraft:moss_block strict
+fill ~96 ~4 ~97 ~97 ~4 ~97 minecraft:grass_block strict
 setblock ~98 ~4 ~97 minecraft:moss_block strict
-fill ~89 ~4 ~97 ~90 ~4 ~97 minecraft:moss_block strict
-fill ~106 ~4 ~98 ~107 ~4 ~98 minecraft:moss_block strict
-fill ~84 ~4 ~98 ~89 ~4 ~98 minecraft:grass_block strict
-fill ~91 ~4 ~98 ~93 ~4 ~98 minecraft:grass_block strict
-setblock ~90 ~4 ~98 minecraft:moss_block strict
-fill ~116 ~4 ~98 ~117 ~4 ~98 minecraft:grass_block strict
-fill ~97 ~4 ~98 ~105 ~4 ~98 minecraft:grass_block strict
-fill ~78 ~4 ~98 ~82 ~4 ~98 minecraft:grass_block strict
-fill ~114 ~4 ~98 ~115 ~4 ~98 minecraft:moss_block strict
+fill ~105 ~4 ~97 ~106 ~4 ~97 minecraft:grass_block strict
+setblock ~108 ~4 ~97 minecraft:grass_block strict
+fill ~78 ~4 ~97 ~81 ~4 ~98 minecraft:grass_block strict
+fill ~107 ~4 ~97 ~107 ~4 ~98 minecraft:moss_block strict
+fill ~108 ~4 ~98 ~111 ~4 ~98 minecraft:grass_block strict
 fill ~94 ~4 ~98 ~96 ~4 ~98 minecraft:moss_block strict
-fill ~108 ~4 ~98 ~113 ~4 ~98 minecraft:grass_block strict
-setblock ~83 ~4 ~98 minecraft:moss_block strict
-fill ~84 ~4 ~99 ~85 ~4 ~99 minecraft:grass_block strict
-setblock ~110 ~4 ~99 minecraft:moss_block strict
-setblock ~86 ~4 ~99 minecraft:moss_block strict
-fill ~87 ~4 ~99 ~91 ~4 ~99 minecraft:grass_block strict
-fill ~104 ~4 ~99 ~109 ~4 ~99 minecraft:grass_block strict
-fill ~82 ~4 ~99 ~83 ~4 ~99 minecraft:moss_block strict
-fill ~111 ~4 ~99 ~117 ~4 ~99 minecraft:grass_block strict
+fill ~92 ~4 ~98 ~93 ~4 ~98 minecraft:grass_block strict
+fill ~82 ~4 ~92 ~91 ~4 ~99 minecraft:dark_oak_planks strict
 setblock ~92 ~4 ~99 minecraft:moss_block strict
-setblock ~103 ~4 ~99 minecraft:moss_block strict
-fill ~93 ~4 ~99 ~102 ~4 ~99 minecraft:grass_block strict
+fill ~93 ~4 ~99 ~96 ~4 ~99 minecraft:grass_block strict
+fill ~110 ~4 ~99 ~110 ~4 ~100 minecraft:moss_block strict
 fill ~80 ~4 ~99 ~81 ~4 ~100 minecraft:grass_block strict
 fill ~78 ~4 ~99 ~78 ~4 ~100 minecraft:grass_block strict
+fill ~107 ~4 ~99 ~109 ~4 ~100 minecraft:grass_block strict
 fill ~79 ~4 ~99 ~79 ~4 ~100 minecraft:moss_block strict
-fill ~112 ~4 ~100 ~113 ~4 ~100 minecraft:moss_block strict
-fill ~115 ~4 ~100 ~116 ~4 ~100 minecraft:moss_block strict
-fill ~87 ~4 ~100 ~93 ~4 ~100 minecraft:grass_block strict
-fill ~100 ~4 ~100 ~102 ~4 ~100 minecraft:grass_block strict
-setblock ~117 ~4 ~100 minecraft:grass_block strict
+fill ~111 ~4 ~99 ~111 ~4 ~100 minecraft:grass_block strict
+fill ~89 ~4 ~100 ~93 ~4 ~100 minecraft:grass_block strict
+fill ~95 ~4 ~100 ~96 ~4 ~100 minecraft:grass_block strict
+fill ~87 ~4 ~100 ~88 ~4 ~100 minecraft:cobblestone strict
 setblock ~94 ~4 ~100 minecraft:moss_block strict
-fill ~98 ~4 ~100 ~99 ~4 ~100 minecraft:moss_block strict
-setblock ~114 ~4 ~100 minecraft:grass_block strict
-fill ~95 ~4 ~100 ~97 ~4 ~100 minecraft:grass_block strict
 fill ~83 ~4 ~100 ~84 ~4 ~100 minecraft:grass_block strict
 setblock ~82 ~4 ~100 minecraft:moss_block strict
 fill ~85 ~4 ~100 ~86 ~4 ~100 minecraft:moss_block strict
+fill ~109 ~4 ~101 ~111 ~4 ~101 minecraft:grass_block strict
 fill ~88 ~4 ~101 ~89 ~4 ~101 minecraft:moss_block strict
 fill ~90 ~4 ~101 ~94 ~4 ~101 minecraft:grass_block strict
-fill ~112 ~4 ~101 ~117 ~4 ~101 minecraft:grass_block strict
 fill ~78 ~4 ~101 ~80 ~4 ~101 minecraft:grass_block strict
+fill ~107 ~4 ~101 ~108 ~4 ~101 minecraft:moss_block strict
 fill ~82 ~4 ~101 ~87 ~4 ~101 minecraft:grass_block strict
-setblock ~97 ~4 ~101 minecraft:moss_block strict
 setblock ~81 ~4 ~101 minecraft:moss_block strict
-fill ~98 ~4 ~101 ~102 ~4 ~101 minecraft:grass_block strict
 setblock ~95 ~4 ~101 minecraft:moss_block strict
 setblock ~96 ~4 ~101 minecraft:grass_block strict
-setblock ~102 ~4 ~102 minecraft:moss_block strict
+fill ~95 ~4 ~102 ~96 ~4 ~102 minecraft:grass_block strict
 fill ~84 ~4 ~102 ~87 ~4 ~102 minecraft:grass_block strict
 setblock ~83 ~4 ~102 minecraft:moss_block strict
-setblock ~112 ~4 ~102 minecraft:grass_block strict
+fill ~107 ~4 ~102 ~111 ~4 ~102 minecraft:grass_block strict
 setblock ~88 ~4 ~102 minecraft:moss_block strict
 fill ~78 ~4 ~102 ~82 ~4 ~102 minecraft:grass_block strict
-fill ~95 ~4 ~102 ~101 ~4 ~102 minecraft:grass_block strict
-setblock ~113 ~4 ~102 minecraft:moss_block strict
-fill ~114 ~4 ~102 ~115 ~4 ~102 minecraft:grass_block strict
 fill ~92 ~4 ~102 ~94 ~4 ~102 minecraft:moss_block strict
-fill ~116 ~4 ~102 ~117 ~4 ~102 minecraft:moss_block strict
 fill ~89 ~4 ~102 ~91 ~4 ~102 minecraft:grass_block strict
-fill ~112 ~4 ~103 ~115 ~4 ~103 minecraft:grass_block strict
+fill ~112 ~4 ~95 ~117 ~4 ~103 minecraft:oak_planks strict
+fill ~112 ~17 ~95 ~117 ~17 ~103 minecraft:oak_planks strict
+fill ~109 ~4 ~103 ~111 ~4 ~103 minecraft:grass_block strict
 setblock ~86 ~4 ~103 minecraft:moss_block strict
 fill ~87 ~4 ~103 ~88 ~4 ~103 minecraft:grass_block strict
 fill ~90 ~4 ~103 ~95 ~4 ~103 minecraft:grass_block strict
 fill ~78 ~4 ~103 ~85 ~4 ~103 minecraft:grass_block strict
-setblock ~117 ~4 ~103 minecraft:grass_block strict
-setblock ~116 ~4 ~103 minecraft:moss_block strict
-fill ~98 ~4 ~103 ~102 ~4 ~103 minecraft:grass_block strict
-fill ~96 ~4 ~103 ~97 ~4 ~103 minecraft:moss_block strict
+setblock ~107 ~4 ~103 minecraft:grass_block strict
+setblock ~96 ~4 ~103 minecraft:moss_block strict
+setblock ~108 ~4 ~103 minecraft:moss_block strict
 fill ~89 ~4 ~103 ~89 ~4 ~104 minecraft:moss_block strict
-fill ~81 ~4 ~104 ~83 ~4 ~104 minecraft:grass_block strict
-fill ~112 ~4 ~104 ~114 ~4 ~104 minecraft:grass_block strict
-setblock ~99 ~4 ~104 minecraft:grass_block strict
-setblock ~79 ~4 ~104 minecraft:grass_block strict
-setblock ~100 ~4 ~104 minecraft:dirt_path strict
 setblock ~84 ~4 ~104 minecraft:moss_block strict
+fill ~81 ~4 ~104 ~83 ~4 ~104 minecraft:grass_block strict
+fill ~90 ~4 ~104 ~93 ~4 ~104 minecraft:grass_block strict
+setblock ~79 ~4 ~104 minecraft:grass_block strict
 setblock ~78 ~4 ~104 minecraft:moss_block strict
-setblock ~101 ~4 ~104 minecraft:grass_block strict
+fill ~110 ~4 ~104 ~114 ~4 ~104 minecraft:grass_block strict
 fill ~116 ~4 ~104 ~117 ~4 ~104 minecraft:grass_block strict
 fill ~85 ~4 ~104 ~88 ~4 ~104 minecraft:grass_block strict
-fill ~94 ~4 ~104 ~95 ~4 ~104 minecraft:moss_block strict
-setblock ~98 ~4 ~104 minecraft:moss_block strict
-fill ~90 ~4 ~104 ~93 ~4 ~104 minecraft:grass_block strict
 setblock ~115 ~4 ~104 minecraft:moss_block strict
-setblock ~102 ~4 ~104 minecraft:cobblestone strict
-fill ~96 ~4 ~104 ~97 ~4 ~104 minecraft:grass_block strict
+fill ~94 ~4 ~104 ~95 ~4 ~104 minecraft:moss_block strict
+setblock ~96 ~4 ~104 minecraft:grass_block strict
+fill ~97 ~4 ~98 ~106 ~4 ~105 minecraft:cherry_planks strict
+fill ~109 ~4 ~104 ~109 ~4 ~105 minecraft:dirt_path strict
 fill ~80 ~4 ~104 ~80 ~4 ~105 minecraft:moss_block strict
+fill ~107 ~4 ~104 ~108 ~4 ~105 minecraft:grass_block strict
 fill ~81 ~4 ~105 ~87 ~4 ~105 minecraft:grass_block strict
-fill ~89 ~4 ~105 ~98 ~4 ~105 minecraft:grass_block strict
+fill ~112 ~4 ~105 ~114 ~4 ~105 minecraft:grass_block strict
+fill ~115 ~4 ~105 ~116 ~4 ~105 minecraft:moss_block strict
 fill ~78 ~4 ~105 ~79 ~4 ~105 minecraft:grass_block strict
 setblock ~117 ~4 ~105 minecraft:grass_block strict
-fill ~101 ~4 ~105 ~102 ~4 ~105 minecraft:grass_block strict
-setblock ~116 ~4 ~105 minecraft:moss_block strict
 setblock ~88 ~4 ~105 minecraft:moss_block strict
-fill ~99 ~4 ~105 ~100 ~4 ~105 minecraft:dirt_path strict
-fill ~114 ~4 ~105 ~115 ~4 ~105 minecraft:dirt_path strict
-fill ~112 ~4 ~105 ~113 ~4 ~106 minecraft:grass_block strict
+fill ~89 ~4 ~105 ~96 ~4 ~105 minecraft:grass_block strict
+setblock ~110 ~4 ~105 minecraft:grass_block strict
+fill ~111 ~4 ~105 ~111 ~4 ~106 minecraft:moss_block strict
 setblock ~84 ~4 ~106 minecraft:moss_block strict
 fill ~78 ~4 ~106 ~83 ~4 ~106 minecraft:grass_block strict
-setblock ~100 ~4 ~106 minecraft:grass_block strict
+fill ~102 ~4 ~106 ~103 ~4 ~106 minecraft:stone_bricks strict
+fill ~112 ~4 ~106 ~117 ~4 ~106 minecraft:dirt_path strict
 setblock ~101 ~4 ~106 minecraft:moss_block strict
-fill ~114 ~4 ~106 ~117 ~4 ~106 minecraft:dirt_path strict
-fill ~95 ~4 ~106 ~97 ~4 ~106 minecraft:grass_block strict
-fill ~98 ~4 ~106 ~99 ~4 ~106 minecraft:dirt_path strict
+fill ~104 ~4 ~106 ~106 ~4 ~106 minecraft:grass_block strict
+fill ~108 ~4 ~106 ~110 ~4 ~106 minecraft:grass_block strict
+setblock ~107 ~4 ~106 minecraft:moss_block strict
 fill ~85 ~4 ~106 ~93 ~4 ~106 minecraft:grass_block strict
-setblock ~102 ~4 ~106 minecraft:grass_block strict
+fill ~95 ~4 ~106 ~100 ~4 ~106 minecraft:grass_block strict
 fill ~94 ~4 ~106 ~94 ~4 ~107 minecraft:moss_block strict
-fill ~112 ~4 ~107 ~114 ~4 ~107 minecraft:grass_block strict
-fill ~95 ~4 ~107 ~96 ~4 ~107 minecraft:grass_block strict
 setblock ~99 ~4 ~107 minecraft:moss_block strict
-fill ~100 ~4 ~107 ~102 ~4 ~107 minecraft:grass_block strict
 fill ~115 ~4 ~107 ~117 ~4 ~107 minecraft:dirt_path strict
+fill ~100 ~4 ~107 ~114 ~4 ~107 minecraft:grass_block strict
 fill ~78 ~4 ~107 ~80 ~4 ~107 minecraft:grass_block strict
 setblock ~81 ~4 ~107 minecraft:moss_block strict
-fill ~97 ~4 ~107 ~98 ~4 ~107 minecraft:dirt_path strict
+fill ~95 ~4 ~107 ~98 ~4 ~107 minecraft:grass_block strict
 fill ~82 ~4 ~107 ~93 ~4 ~107 minecraft:grass_block strict
-fill ~103 ~4 ~100 ~111 ~4 ~108 minecraft:oak_planks strict
-fill ~103 ~17 ~100 ~111 ~17 ~108 minecraft:oak_planks strict
+fill ~106 ~4 ~108 ~108 ~4 ~108 minecraft:dirt_path strict
 setblock ~102 ~4 ~108 minecraft:moss_block strict
 setblock ~93 ~4 ~108 minecraft:moss_block strict
-fill ~112 ~4 ~108 ~117 ~4 ~108 minecraft:grass_block strict
+fill ~95 ~4 ~108 ~97 ~4 ~108 minecraft:dirt_path strict
+fill ~103 ~4 ~108 ~105 ~4 ~108 minecraft:grass_block strict
 fill ~78 ~4 ~108 ~81 ~4 ~108 minecraft:grass_block strict
 fill ~99 ~4 ~108 ~101 ~4 ~108 minecraft:grass_block strict
 setblock ~94 ~4 ~108 minecraft:grass_block strict
 fill ~86 ~4 ~108 ~92 ~4 ~108 minecraft:grass_block strict
+fill ~109 ~4 ~108 ~117 ~4 ~108 minecraft:grass_block strict
 fill ~83 ~4 ~108 ~84 ~4 ~108 minecraft:grass_block strict
 setblock ~82 ~4 ~108 minecraft:moss_block strict
-fill ~95 ~4 ~108 ~97 ~4 ~108 minecraft:dirt_path strict
 setblock ~98 ~4 ~108 minecraft:moss_block strict
 fill ~85 ~4 ~108 ~85 ~4 ~109 minecraft:moss_block strict
+fill ~103 ~4 ~109 ~106 ~4 ~109 minecraft:grass_block strict
 setblock ~80 ~4 ~109 minecraft:moss_block strict
 setblock ~99 ~4 ~109 minecraft:moss_block strict
 fill ~109 ~4 ~109 ~112 ~4 ~109 minecraft:moss_block strict
@@ -1481,20 +1448,20 @@ fill ~78 ~4 ~109 ~79 ~4 ~109 minecraft:grass_block strict
 fill ~97 ~4 ~109 ~98 ~4 ~109 minecraft:grass_block strict
 setblock ~90 ~4 ~109 minecraft:moss_block strict
 fill ~91 ~4 ~109 ~93 ~4 ~109 minecraft:grass_block strict
-setblock ~100 ~4 ~109 minecraft:grass_block strict
-setblock ~117 ~4 ~109 minecraft:moss_block strict
-fill ~101 ~4 ~109 ~102 ~4 ~109 minecraft:moss_block strict
-fill ~86 ~4 ~109 ~89 ~4 ~109 minecraft:grass_block strict
-fill ~103 ~4 ~109 ~108 ~4 ~109 minecraft:grass_block strict
 fill ~94 ~4 ~109 ~96 ~4 ~109 minecraft:dirt_path strict
+setblock ~100 ~4 ~109 minecraft:grass_block strict
+fill ~101 ~4 ~109 ~102 ~4 ~109 minecraft:moss_block strict
+setblock ~117 ~4 ~109 minecraft:moss_block strict
+fill ~86 ~4 ~109 ~89 ~4 ~109 minecraft:grass_block strict
+fill ~107 ~4 ~109 ~108 ~4 ~109 minecraft:dirt_path strict
+setblock ~106 ~4 ~110 minecraft:grass_block strict
+fill ~107 ~4 ~110 ~109 ~4 ~110 minecraft:dirt_path strict
 fill ~110 ~4 ~110 ~117 ~4 ~110 minecraft:grass_block strict
-fill ~93 ~4 ~110 ~94 ~4 ~110 minecraft:dirt_path strict
-fill ~106 ~4 ~110 ~108 ~4 ~110 minecraft:grass_block strict
-setblock ~109 ~4 ~110 minecraft:moss_block strict
 fill ~85 ~4 ~110 ~87 ~4 ~110 minecraft:grass_block strict
 setblock ~101 ~4 ~110 minecraft:moss_block strict
 setblock ~88 ~4 ~110 minecraft:moss_block strict
 fill ~78 ~4 ~110 ~82 ~4 ~110 minecraft:grass_block strict
+fill ~93 ~4 ~110 ~94 ~4 ~110 minecraft:dirt_path strict
 fill ~97 ~4 ~110 ~100 ~4 ~110 minecraft:grass_block strict
 fill ~102 ~4 ~110 ~103 ~4 ~110 minecraft:grass_block strict
 fill ~89 ~4 ~110 ~92 ~4 ~110 minecraft:grass_block strict
@@ -1502,59 +1469,60 @@ fill ~104 ~4 ~110 ~105 ~4 ~110 minecraft:moss_block strict
 setblock ~96 ~4 ~110 minecraft:moss_block strict
 fill ~83 ~4 ~110 ~84 ~4 ~110 minecraft:moss_block strict
 fill ~95 ~4 ~110 ~95 ~4 ~111 minecraft:grass_block strict
+fill ~116 ~4 ~111 ~117 ~4 ~111 minecraft:grass_block strict
 setblock ~80 ~4 ~111 minecraft:moss_block strict
 fill ~99 ~4 ~111 ~103 ~4 ~111 minecraft:grass_block strict
 fill ~88 ~4 ~111 ~91 ~4 ~111 minecraft:grass_block strict
 setblock ~87 ~4 ~111 minecraft:moss_block strict
 fill ~78 ~4 ~111 ~79 ~4 ~111 minecraft:grass_block strict
 fill ~81 ~4 ~111 ~86 ~4 ~111 minecraft:grass_block strict
-setblock ~112 ~4 ~111 minecraft:moss_block strict
-fill ~96 ~4 ~111 ~98 ~4 ~111 minecraft:moss_block strict
+fill ~108 ~4 ~111 ~110 ~4 ~111 minecraft:dirt_path strict
+fill ~92 ~4 ~111 ~93 ~4 ~111 minecraft:dirt_path strict
 setblock ~94 ~4 ~111 minecraft:moss_block strict
+fill ~96 ~4 ~111 ~98 ~4 ~111 minecraft:moss_block strict
+setblock ~112 ~4 ~111 minecraft:moss_block strict
 setblock ~113 ~4 ~111 minecraft:grass_block strict
-fill ~116 ~4 ~111 ~117 ~4 ~111 minecraft:grass_block strict
 fill ~114 ~4 ~111 ~115 ~4 ~111 minecraft:moss_block strict
 setblock ~104 ~4 ~111 minecraft:moss_block strict
 setblock ~111 ~4 ~111 minecraft:grass_block strict
 fill ~105 ~4 ~111 ~107 ~4 ~111 minecraft:grass_block strict
-fill ~108 ~4 ~111 ~110 ~4 ~111 minecraft:dirt_path strict
-fill ~92 ~4 ~111 ~93 ~4 ~111 minecraft:dirt_path strict
 fill ~112 ~4 ~112 ~114 ~4 ~112 minecraft:grass_block strict
 setblock ~84 ~4 ~112 minecraft:moss_block strict
 fill ~78 ~4 ~112 ~83 ~4 ~112 minecraft:grass_block strict
 setblock ~86 ~4 ~112 minecraft:moss_block strict
+fill ~91 ~4 ~112 ~92 ~4 ~112 minecraft:dirt_path strict
 fill ~93 ~4 ~112 ~100 ~4 ~112 minecraft:grass_block strict
 setblock ~116 ~4 ~112 minecraft:grass_block strict
-fill ~109 ~4 ~112 ~111 ~4 ~112 minecraft:dirt_path strict
 fill ~87 ~4 ~112 ~90 ~4 ~112 minecraft:grass_block strict
 fill ~104 ~4 ~112 ~108 ~4 ~112 minecraft:grass_block strict
 setblock ~101 ~4 ~112 minecraft:moss_block strict
 setblock ~115 ~4 ~112 minecraft:moss_block strict
 setblock ~117 ~4 ~112 minecraft:moss_block strict
 setblock ~85 ~4 ~112 minecraft:grass_block strict
-fill ~91 ~4 ~112 ~92 ~4 ~112 minecraft:dirt_path strict
+fill ~109 ~4 ~112 ~111 ~4 ~112 minecraft:dirt_path strict
 setblock ~103 ~4 ~112 minecraft:moss_block strict
 setblock ~102 ~4 ~112 minecraft:grass_block strict
 fill ~88 ~4 ~113 ~89 ~4 ~113 minecraft:grass_block strict
 setblock ~86 ~4 ~113 minecraft:grass_block strict
+fill ~90 ~4 ~113 ~91 ~4 ~113 minecraft:dirt_path strict
 setblock ~106 ~4 ~113 minecraft:moss_block strict
 setblock ~87 ~4 ~113 minecraft:moss_block strict
-fill ~112 ~4 ~113 ~117 ~4 ~113 minecraft:grass_block strict
+fill ~110 ~4 ~113 ~111 ~4 ~113 minecraft:dirt_path strict
 fill ~96 ~4 ~113 ~98 ~4 ~113 minecraft:grass_block strict
 fill ~107 ~4 ~113 ~109 ~4 ~113 minecraft:grass_block strict
+fill ~112 ~4 ~113 ~117 ~4 ~113 minecraft:grass_block strict
 fill ~78 ~4 ~113 ~85 ~4 ~113 minecraft:coarse_dirt strict
 fill ~103 ~4 ~113 ~105 ~4 ~113 minecraft:grass_block strict
-fill ~90 ~4 ~113 ~91 ~4 ~113 minecraft:dirt_path strict
 setblock ~95 ~4 ~113 minecraft:moss_block strict
-fill ~110 ~4 ~113 ~111 ~4 ~113 minecraft:dirt_path strict
 fill ~92 ~4 ~113 ~94 ~4 ~113 minecraft:grass_block strict
-fill ~102 ~4 ~113 ~102 ~4 ~114 minecraft:moss_block strict
 fill ~99 ~4 ~113 ~99 ~4 ~114 minecraft:moss_block strict
 fill ~100 ~4 ~113 ~101 ~4 ~114 minecraft:grass_block strict
-fill ~89 ~4 ~114 ~90 ~4 ~114 minecraft:dirt_path strict
+fill ~102 ~4 ~113 ~102 ~4 ~114 minecraft:moss_block strict
 setblock ~94 ~4 ~114 minecraft:moss_block strict
 setblock ~103 ~4 ~114 minecraft:grass_block strict
 fill ~105 ~4 ~114 ~107 ~4 ~114 minecraft:grass_block strict
+fill ~110 ~4 ~114 ~112 ~4 ~114 minecraft:dirt_path strict
+fill ~89 ~4 ~114 ~90 ~4 ~114 minecraft:dirt_path strict
 fill ~108 ~4 ~114 ~109 ~4 ~114 minecraft:moss_block strict
 setblock ~93 ~4 ~114 minecraft:grass_block strict
 setblock ~97 ~4 ~114 minecraft:moss_block strict
@@ -1565,30 +1533,29 @@ fill ~113 ~4 ~114 ~116 ~4 ~114 minecraft:grass_block strict
 fill ~91 ~4 ~114 ~92 ~4 ~114 minecraft:moss_block strict
 setblock ~117 ~4 ~114 minecraft:moss_block strict
 setblock ~104 ~4 ~114 minecraft:moss_block strict
-fill ~110 ~4 ~114 ~112 ~4 ~114 minecraft:dirt_path strict
 setblock ~87 ~4 ~115 minecraft:moss_block strict
+fill ~111 ~4 ~115 ~113 ~4 ~115 minecraft:dirt_path strict
 fill ~106 ~4 ~115 ~110 ~4 ~115 minecraft:grass_block strict
 fill ~90 ~4 ~115 ~91 ~4 ~115 minecraft:grass_block strict
 fill ~114 ~4 ~115 ~117 ~4 ~115 minecraft:grass_block strict
-fill ~88 ~4 ~115 ~89 ~4 ~115 minecraft:dirt_path strict
 fill ~94 ~4 ~115 ~102 ~4 ~115 minecraft:grass_block strict
 fill ~103 ~4 ~115 ~105 ~4 ~115 minecraft:moss_block strict
 fill ~92 ~4 ~115 ~93 ~4 ~115 minecraft:moss_block strict
 fill ~85 ~4 ~115 ~86 ~4 ~115 minecraft:grass_block strict
-fill ~111 ~4 ~115 ~113 ~4 ~115 minecraft:dirt_path strict
+fill ~88 ~4 ~115 ~89 ~4 ~115 minecraft:dirt_path strict
 setblock ~106 ~4 ~116 minecraft:moss_block strict
 setblock ~89 ~4 ~116 minecraft:grass_block strict
 setblock ~86 ~4 ~116 minecraft:moss_block strict
 fill ~99 ~4 ~116 ~100 ~4 ~116 minecraft:moss_block strict
-fill ~112 ~4 ~116 ~114 ~4 ~116 minecraft:dirt_path strict
 fill ~91 ~4 ~116 ~98 ~4 ~116 minecraft:grass_block strict
-fill ~87 ~4 ~116 ~88 ~4 ~116 minecraft:dirt_path strict
 setblock ~90 ~4 ~116 minecraft:moss_block strict
-setblock ~115 ~4 ~116 minecraft:moss_block strict
 fill ~116 ~4 ~116 ~117 ~4 ~116 minecraft:grass_block strict
+setblock ~115 ~4 ~116 minecraft:moss_block strict
 setblock ~104 ~4 ~116 minecraft:moss_block strict
 setblock ~105 ~4 ~116 minecraft:grass_block strict
+fill ~112 ~4 ~116 ~114 ~4 ~116 minecraft:dirt_path strict
 fill ~107 ~4 ~116 ~110 ~4 ~116 minecraft:grass_block strict
+fill ~87 ~4 ~116 ~88 ~4 ~116 minecraft:dirt_path strict
 fill ~101 ~4 ~116 ~103 ~4 ~116 minecraft:grass_block strict
 fill ~78 ~4 ~114 ~84 ~4 ~117 minecraft:farmland[moisture=7] strict
 fill ~85 ~4 ~116 ~85 ~4 ~117 minecraft:grass_block strict
@@ -1596,585 +1563,522 @@ fill ~111 ~4 ~116 ~111 ~4 ~117 minecraft:moss_block strict
 fill ~115 ~4 ~117 ~116 ~4 ~117 minecraft:grass_block strict
 setblock ~93 ~4 ~117 minecraft:grass_block strict
 fill ~96 ~4 ~117 ~106 ~4 ~117 minecraft:grass_block strict
-fill ~86 ~4 ~117 ~87 ~4 ~117 minecraft:dirt_path strict
 fill ~88 ~4 ~117 ~91 ~4 ~117 minecraft:grass_block strict
+fill ~113 ~4 ~117 ~114 ~4 ~117 minecraft:dirt_path strict
 setblock ~112 ~4 ~117 minecraft:grass_block strict
 setblock ~117 ~4 ~117 minecraft:moss_block strict
 fill ~108 ~4 ~117 ~110 ~4 ~117 minecraft:grass_block strict
 fill ~94 ~4 ~117 ~95 ~4 ~117 minecraft:moss_block strict
+fill ~86 ~4 ~117 ~87 ~4 ~117 minecraft:dirt_path strict
 setblock ~107 ~4 ~117 minecraft:moss_block strict
 setblock ~92 ~4 ~117 minecraft:moss_block strict
-fill ~113 ~4 ~117 ~114 ~4 ~117 minecraft:dirt_path strict
-fill ~103 ~5 ~78 ~106 ~5 ~78 minecraft:red_carpet strict
-setblock ~114 ~5 ~78 minecraft:mossy_cobblestone strict
-fill ~78 ~5 ~78 ~79 ~5 ~78 minecraft:red_carpet strict
-fill ~78 ~9 ~78 ~79 ~9 ~78 minecraft:red_carpet strict
-fill ~78 ~13 ~78 ~79 ~13 ~78 minecraft:red_carpet strict
-setblock ~115 ~5 ~78 minecraft:coal_ore strict
-setblock ~101 ~5 ~79 minecraft:crafting_table strict
-fill ~114 ~5 ~79 ~114 ~6 ~79 minecraft:andesite strict
-setblock ~115 ~5 ~79 minecraft:mossy_cobblestone strict
-setblock ~116 ~5 ~79 minecraft:stone strict
-fill ~82 ~5 ~78 ~82 ~7 ~80 minecraft:white_terracotta strict
-fill ~82 ~9 ~78 ~82 ~11 ~80 minecraft:white_terracotta strict
-fill ~82 ~13 ~78 ~82 ~15 ~80 minecraft:white_terracotta strict
-fill ~109 ~5 ~78 ~109 ~5 ~80 minecraft:smooth_sandstone strict
-fill ~109 ~10 ~78 ~109 ~10 ~80 minecraft:smooth_sandstone strict
-fill ~100 ~5 ~78 ~100 ~5 ~80 minecraft:smooth_sandstone strict
-fill ~100 ~10 ~78 ~100 ~10 ~80 minecraft:smooth_sandstone strict
-setblock ~117 ~5 ~80 minecraft:cobblestone strict
-setblock ~114 ~5 ~80 minecraft:mossy_cobblestone strict
-setblock ~107 ~5 ~80 minecraft:flower_pot strict
-setblock ~80 ~5 ~80 minecraft:oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~113 ~5 ~80 minecraft:andesite strict
-fill ~115 ~5 ~80 ~116 ~5 ~80 minecraft:stone strict
-fill ~78 ~5 ~80 ~79 ~5 ~80 minecraft:oak_planks strict
-setblock ~86 ~5 ~81 minecraft:spruce_planks strict
-fill ~109 ~5 ~81 ~109 ~7 ~81 minecraft:stripped_spruce_log strict
-fill ~100 ~5 ~81 ~100 ~7 ~81 minecraft:stripped_spruce_log strict
-fill ~115 ~5 ~81 ~116 ~5 ~81 minecraft:andesite strict
-setblock ~114 ~5 ~81 minecraft:stone strict
-setblock ~88 ~5 ~81 minecraft:spruce_planks strict
-fill ~106 ~5 ~81 ~108 ~7 ~81 minecraft:smooth_sandstone strict
-fill ~82 ~5 ~81 ~82 ~7 ~81 minecraft:stripped_oak_log strict
-fill ~82 ~9 ~81 ~82 ~11 ~81 minecraft:stripped_oak_log strict
-fill ~82 ~13 ~81 ~82 ~15 ~81 minecraft:stripped_oak_log strict
-fill ~101 ~5 ~81 ~104 ~5 ~81 minecraft:smooth_sandstone strict
-fill ~78 ~5 ~81 ~81 ~7 ~81 minecraft:white_terracotta strict
-fill ~78 ~9 ~81 ~81 ~11 ~81 minecraft:white_terracotta strict
-fill ~78 ~13 ~81 ~81 ~15 ~81 minecraft:white_terracotta strict
-setblock ~87 ~5 ~81 minecraft:barrel[facing=up,open=false] strict
-setblock ~87 ~5 ~82 minecraft:spruce_planks strict
-setblock ~115 ~5 ~82 minecraft:coal_ore strict
-setblock ~86 ~5 ~82 minecraft:barrel[facing=up,open=false] strict
-setblock ~93 ~5 ~84 minecraft:spruce_planks strict
-setblock ~94 ~5 ~84 minecraft:barrel[facing=up,open=false] strict
-setblock ~95 ~5 ~84 minecraft:spruce_planks strict
+fill ~98 ~5 ~78 ~100 ~5 ~78 minecraft:stone_bricks strict
+fill ~94 ~5 ~78 ~95 ~5 ~79 minecraft:hay_block[axis=y] strict
+fill ~90 ~5 ~79 ~90 ~7 ~79 minecraft:stripped_spruce_log strict
+fill ~81 ~5 ~79 ~81 ~7 ~79 minecraft:stripped_spruce_log strict
+fill ~89 ~5 ~79 ~89 ~6 ~79 minecraft:smooth_sandstone strict
+fill ~82 ~5 ~79 ~87 ~5 ~79 minecraft:smooth_sandstone strict
+setblock ~86 ~5 ~80 minecraft:flower_pot strict
+setblock ~85 ~5 ~80 minecraft:furnace[facing=south] strict
+setblock ~84 ~5 ~80 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~104 ~5 ~81 minecraft:chest[facing=north,type=single,waterlogged=false] strict
+setblock ~109 ~5 ~81 minecraft:andesite strict
+fill ~108 ~5 ~81 ~108 ~5 ~82 minecraft:cobblestone strict
+setblock ~117 ~5 ~82 minecraft:stone strict
+fill ~109 ~5 ~82 ~110 ~5 ~82 minecraft:mossy_cobblestone strict
+setblock ~111 ~5 ~82 minecraft:andesite strict
+setblock ~89 ~5 ~82 minecraft:flower_pot strict
+fill ~98 ~5 ~82 ~99 ~5 ~82 minecraft:cobblestone strict
+setblock ~104 ~5 ~82 minecraft:barrel[facing=up,open=false] strict
+setblock ~97 ~5 ~82 minecraft:stone strict
+fill ~84 ~5 ~82 ~87 ~5 ~83 minecraft:red_carpet strict
+setblock ~108 ~5 ~83 minecraft:mossy_cobblestone strict
+setblock ~98 ~5 ~83 minecraft:andesite strict
+setblock ~99 ~5 ~83 minecraft:mossy_cobblestone strict
+setblock ~107 ~5 ~83 minecraft:stone strict
+setblock ~97 ~5 ~83 minecraft:mossy_cobblestone strict
+setblock ~89 ~5 ~83 minecraft:furnace[facing=west] strict
+setblock ~109 ~5 ~83 minecraft:cobblestone strict
+setblock ~116 ~5 ~83 minecraft:short_grass strict
+fill ~114 ~5 ~79 ~114 ~5 ~84 minecraft:stone_bricks strict
+fill ~110 ~5 ~83 ~110 ~5 ~84 minecraft:andesite strict
+fill ~107 ~5 ~84 ~108 ~5 ~84 minecraft:mossy_cobblestone strict
+fill ~97 ~5 ~84 ~99 ~5 ~84 minecraft:andesite strict
+setblock ~109 ~5 ~84 minecraft:stone strict
+fill ~90 ~5 ~80 ~90 ~5 ~85 minecraft:smooth_sandstone strict
+fill ~90 ~10 ~80 ~90 ~10 ~85 minecraft:smooth_sandstone strict
+fill ~81 ~5 ~80 ~81 ~5 ~85 minecraft:smooth_sandstone strict
+fill ~81 ~10 ~80 ~81 ~10 ~85 minecraft:smooth_sandstone strict
 setblock ~78 ~5 ~85 minecraft:poppy strict
-fill ~99 ~5 ~85 ~102 ~5 ~85 minecraft:oak_log[axis=x] strict
-fill ~114 ~5 ~85 ~117 ~5 ~85 minecraft:stone_bricks strict
-fill ~97 ~5 ~86 ~97 ~9 ~86 minecraft:oak_log strict
-fill ~109 ~5 ~85 ~109 ~5 ~87 minecraft:stone_bricks strict
-setblock ~115 ~5 ~87 minecraft:stone strict
-fill ~114 ~5 ~88 ~115 ~5 ~88 minecraft:andesite strict
-fill ~80 ~5 ~88 ~80 ~5 ~89 minecraft:grass_block strict
-fill ~116 ~5 ~88 ~116 ~5 ~89 minecraft:stone strict
-setblock ~115 ~5 ~89 minecraft:cobblestone strict
+setblock ~108 ~5 ~85 minecraft:stone strict
+fill ~90 ~5 ~86 ~90 ~7 ~86 minecraft:stripped_spruce_log strict
+fill ~81 ~5 ~86 ~81 ~7 ~86 minecraft:stripped_spruce_log strict
+fill ~82 ~5 ~86 ~85 ~5 ~86 minecraft:smooth_sandstone strict
+fill ~88 ~5 ~86 ~89 ~7 ~86 minecraft:smooth_sandstone strict
+setblock ~101 ~5 ~88 minecraft:stone strict
+setblock ~102 ~5 ~88 minecraft:andesite strict
+setblock ~103 ~5 ~88 minecraft:stone strict
+fill ~78 ~5 ~88 ~78 ~11 ~88 minecraft:cherry_log strict
+fill ~96 ~5 ~87 ~96 ~5 ~89 minecraft:stone_bricks strict
+setblock ~80 ~5 ~89 minecraft:grass_block strict
+setblock ~102 ~5 ~89 minecraft:cobblestone strict
 setblock ~78 ~5 ~89 minecraft:grass_block strict
-setblock ~113 ~5 ~89 minecraft:mossy_cobblestone strict
-fill ~88 ~5 ~89 ~88 ~7 ~89 minecraft:stripped_oak_log strict
-fill ~88 ~9 ~89 ~88 ~11 ~89 minecraft:stripped_oak_log strict
+setblock ~109 ~5 ~89 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~110 ~5 ~89 minecraft:barrel[facing=up,open=false] strict
 setblock ~79 ~5 ~89 minecraft:moss_block strict
-setblock ~100 ~5 ~89 minecraft:dandelion strict
-fill ~97 ~5 ~89 ~97 ~7 ~89 minecraft:stripped_oak_log strict
-fill ~97 ~9 ~89 ~97 ~11 ~89 minecraft:stripped_oak_log strict
-fill ~89 ~5 ~89 ~94 ~6 ~89 minecraft:white_terracotta strict
-fill ~96 ~5 ~89 ~96 ~6 ~89 minecraft:white_terracotta strict
-fill ~106 ~5 ~85 ~106 ~5 ~90 minecraft:oak_log[axis=z] strict
-fill ~102 ~5 ~89 ~103 ~5 ~90 minecraft:hay_block[axis=y] strict
-fill ~114 ~5 ~89 ~114 ~5 ~90 minecraft:andesite strict
-setblock ~90 ~5 ~90 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~80 ~5 ~90 minecraft:redstone_ore strict
-fill ~109 ~5 ~90 ~110 ~5 ~90 minecraft:andesite strict
-setblock ~116 ~5 ~90 minecraft:cobblestone strict
+setblock ~101 ~5 ~89 minecraft:andesite strict
+setblock ~103 ~5 ~89 minecraft:andesite strict
+setblock ~101 ~5 ~90 minecraft:stone strict
+setblock ~113 ~5 ~90 minecraft:cornflower strict
 fill ~78 ~5 ~90 ~79 ~5 ~90 minecraft:grass_block strict
-setblock ~111 ~5 ~90 minecraft:mossy_cobblestone strict
-fill ~81 ~5 ~90 ~82 ~5 ~90 minecraft:mossy_cobblestone strict
-fill ~91 ~5 ~90 ~93 ~5 ~90 minecraft:oak_planks strict
-setblock ~111 ~5 ~91 minecraft:andesite strict
-setblock ~78 ~5 ~91 minecraft:grass_block strict
+setblock ~106 ~5 ~90 minecraft:poppy strict
+fill ~102 ~5 ~90 ~103 ~5 ~90 minecraft:mossy_cobblestone strict
 setblock ~79 ~5 ~91 minecraft:moss_block strict
-fill ~80 ~5 ~91 ~80 ~6 ~91 minecraft:mossy_cobblestone strict
-setblock ~110 ~5 ~91 minecraft:cobblestone strict
-fill ~81 ~5 ~91 ~82 ~5 ~91 minecraft:stone strict
-setblock ~96 ~5 ~91 minecraft:crafting_table strict
-fill ~109 ~5 ~91 ~109 ~5 ~92 minecraft:mossy_cobblestone strict
+setblock ~78 ~5 ~91 minecraft:grass_block strict
+setblock ~108 ~5 ~92 minecraft:cobblestone strict
 setblock ~79 ~5 ~92 minecraft:grass_block strict
+fill ~91 ~5 ~92 ~91 ~7 ~92 minecraft:stripped_dark_oak_log strict
+fill ~91 ~9 ~92 ~91 ~11 ~92 minecraft:stripped_dark_oak_log strict
 setblock ~78 ~5 ~92 minecraft:moss_block strict
-setblock ~111 ~5 ~92 minecraft:mossy_cobblestone strict
-setblock ~110 ~5 ~92 minecraft:stone strict
-setblock ~80 ~5 ~92 minecraft:stone strict
-fill ~89 ~5 ~92 ~89 ~6 ~92 minecraft:bookshelf strict
-setblock ~82 ~5 ~92 minecraft:redstone_ore strict
-setblock ~81 ~5 ~92 minecraft:andesite strict
-fill ~91 ~5 ~92 ~94 ~5 ~93 minecraft:red_carpet strict
-fill ~91 ~9 ~92 ~94 ~9 ~93 minecraft:red_carpet strict
+fill ~83 ~5 ~92 ~88 ~6 ~92 minecraft:stone_bricks strict
+fill ~82 ~5 ~92 ~82 ~7 ~92 minecraft:stripped_dark_oak_log strict
+fill ~82 ~9 ~92 ~82 ~11 ~92 minecraft:stripped_dark_oak_log strict
+fill ~106 ~5 ~92 ~107 ~5 ~92 minecraft:stone strict
+fill ~90 ~5 ~92 ~90 ~6 ~92 minecraft:stone_bricks strict
+setblock ~106 ~5 ~93 minecraft:mossy_cobblestone strict
+fill ~107 ~5 ~93 ~108 ~5 ~93 minecraft:andesite strict
+setblock ~84 ~5 ~93 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~85 ~5 ~93 ~87 ~5 ~93 minecraft:dark_oak_planks strict
 fill ~78 ~5 ~93 ~79 ~5 ~94 minecraft:grass_block strict
-setblock ~96 ~5 ~94 minecraft:furnace[facing=west] strict
-fill ~97 ~5 ~90 ~97 ~5 ~95 minecraft:white_terracotta strict
-fill ~97 ~9 ~90 ~97 ~9 ~95 minecraft:white_terracotta strict
-fill ~97 ~14 ~90 ~97 ~14 ~95 minecraft:white_terracotta strict
-fill ~88 ~5 ~90 ~88 ~5 ~95 minecraft:white_terracotta strict
-fill ~88 ~9 ~90 ~88 ~9 ~95 minecraft:white_terracotta strict
-fill ~88 ~14 ~90 ~88 ~14 ~95 minecraft:white_terracotta strict
-setblock ~115 ~5 ~95 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+fill ~98 ~5 ~94 ~98 ~10 ~94 minecraft:birch_log strict
+fill ~107 ~5 ~94 ~108 ~5 ~94 minecraft:mossy_cobblestone strict
+setblock ~106 ~5 ~94 minecraft:stone strict
+fill ~113 ~5 ~95 ~116 ~7 ~95 minecraft:white_terracotta strict
+fill ~113 ~10 ~95 ~116 ~11 ~95 minecraft:white_terracotta strict
+fill ~113 ~14 ~95 ~116 ~15 ~95 minecraft:white_terracotta strict
 setblock ~78 ~5 ~95 minecraft:grass_block strict
-setblock ~116 ~5 ~95 minecraft:barrel[facing=up,open=false] strict
-setblock ~101 ~5 ~95 minecraft:spruce_planks strict
-setblock ~90 ~5 ~95 minecraft:barrel[facing=up] strict
-setblock ~95 ~5 ~95 minecraft:chest[facing=north,type=single,waterlogged=false] strict
-setblock ~102 ~5 ~95 minecraft:barrel[facing=up,open=false] strict
-setblock ~103 ~5 ~95 minecraft:spruce_planks strict
-fill ~106 ~5 ~95 ~109 ~5 ~95 minecraft:stone_bricks strict
-fill ~89 ~5 ~96 ~92 ~5 ~96 minecraft:white_terracotta strict
-setblock ~79 ~5 ~96 minecraft:spruce_planks strict
-setblock ~101 ~5 ~96 minecraft:barrel[facing=up,open=false] strict
-fill ~88 ~5 ~96 ~88 ~7 ~96 minecraft:stripped_oak_log strict
-fill ~88 ~9 ~96 ~88 ~11 ~96 minecraft:stripped_oak_log strict
-setblock ~81 ~5 ~96 minecraft:spruce_planks strict
-setblock ~80 ~5 ~96 minecraft:barrel[facing=up,open=false] strict
-fill ~94 ~5 ~96 ~96 ~7 ~96 minecraft:white_terracotta strict
-setblock ~102 ~5 ~96 minecraft:spruce_planks strict
-fill ~97 ~5 ~96 ~97 ~7 ~96 minecraft:stripped_oak_log strict
-fill ~97 ~9 ~96 ~97 ~11 ~96 minecraft:stripped_oak_log strict
-fill ~83 ~5 ~99 ~83 ~11 ~99 minecraft:cherry_log strict
-setblock ~81 ~5 ~99 minecraft:short_grass strict
-fill ~104 ~5 ~100 ~110 ~5 ~100 minecraft:white_terracotta strict
-fill ~104 ~9 ~100 ~110 ~9 ~100 minecraft:white_terracotta strict
-fill ~104 ~13 ~100 ~110 ~13 ~100 minecraft:white_terracotta strict
-fill ~111 ~5 ~100 ~111 ~7 ~100 minecraft:stripped_oak_log strict
-fill ~111 ~9 ~100 ~111 ~11 ~100 minecraft:stripped_oak_log strict
-fill ~111 ~13 ~100 ~111 ~15 ~100 minecraft:stripped_oak_log strict
-fill ~103 ~5 ~100 ~103 ~7 ~100 minecraft:stripped_oak_log strict
-fill ~103 ~9 ~100 ~103 ~11 ~100 minecraft:stripped_oak_log strict
-fill ~103 ~13 ~100 ~103 ~15 ~100 minecraft:stripped_oak_log strict
-setblock ~106 ~5 ~101 minecraft:crafting_table strict
-setblock ~94 ~5 ~101 minecraft:mossy_cobblestone strict
-setblock ~84 ~5 ~101 minecraft:andesite strict
-setblock ~93 ~5 ~101 minecraft:cobblestone strict
-setblock ~94 ~5 ~102 minecraft:cobblestone strict
-setblock ~89 ~5 ~102 minecraft:cornflower strict
-setblock ~85 ~5 ~102 minecraft:stone strict
-setblock ~83 ~5 ~102 minecraft:cobblestone strict
-setblock ~84 ~5 ~102 minecraft:mossy_cobblestone strict
-setblock ~104 ~5 ~102 minecraft:barrel[facing=up] strict
-setblock ~110 ~5 ~102 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~93 ~5 ~102 ~93 ~6 ~102 minecraft:mossy_cobblestone strict
-setblock ~92 ~5 ~102 minecraft:andesite strict
-fill ~103 ~5 ~101 ~103 ~5 ~103 minecraft:white_terracotta strict
+setblock ~107 ~5 ~95 minecraft:stone strict
+fill ~112 ~5 ~95 ~112 ~7 ~95 minecraft:stripped_oak_log strict
+fill ~112 ~9 ~95 ~112 ~11 ~95 minecraft:stripped_oak_log strict
+fill ~112 ~13 ~95 ~112 ~15 ~95 minecraft:stripped_oak_log strict
+setblock ~90 ~5 ~95 minecraft:composter strict
+fill ~85 ~5 ~95 ~88 ~5 ~96 minecraft:red_carpet strict
+fill ~85 ~9 ~95 ~88 ~9 ~96 minecraft:red_carpet strict
+setblock ~114 ~5 ~96 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false] strict
+setblock ~114 ~9 ~96 minecraft:spruce_fence[east=false,west=false,south=false,north=true,waterlogged=false] strict
+setblock ~83 ~5 ~96 minecraft:composter strict
+setblock ~115 ~5 ~96 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~78 ~5 ~96 minecraft:stone_bricks strict
+setblock ~90 ~5 ~97 minecraft:composter strict
+fill ~82 ~5 ~93 ~82 ~5 ~98 minecraft:stone_bricks strict
+fill ~82 ~9 ~93 ~82 ~9 ~98 minecraft:stone_bricks strict
+fill ~82 ~14 ~93 ~82 ~14 ~98 minecraft:stone_bricks strict
+fill ~91 ~5 ~93 ~91 ~5 ~98 minecraft:stone_bricks strict
+fill ~91 ~9 ~93 ~91 ~9 ~98 minecraft:stone_bricks strict
+fill ~91 ~14 ~93 ~91 ~14 ~98 minecraft:stone_bricks strict
+setblock ~85 ~5 ~98 minecraft:composter strict
+fill ~105 ~5 ~98 ~105 ~6 ~98 minecraft:white_concrete strict
+fill ~106 ~5 ~98 ~106 ~7 ~98 minecraft:stripped_cherry_log strict
+fill ~97 ~5 ~98 ~97 ~7 ~98 minecraft:stripped_cherry_log strict
+fill ~98 ~5 ~98 ~103 ~5 ~98 minecraft:white_concrete strict
+fill ~91 ~5 ~99 ~91 ~7 ~99 minecraft:stripped_dark_oak_log strict
+fill ~91 ~9 ~99 ~91 ~11 ~99 minecraft:stripped_dark_oak_log strict
+fill ~89 ~5 ~99 ~90 ~7 ~99 minecraft:stone_bricks strict
+fill ~89 ~10 ~99 ~90 ~11 ~99 minecraft:stone_bricks strict
+fill ~83 ~5 ~99 ~86 ~5 ~99 minecraft:stone_bricks strict
+fill ~82 ~5 ~99 ~82 ~7 ~99 minecraft:stripped_dark_oak_log strict
+fill ~82 ~9 ~99 ~82 ~11 ~99 minecraft:stripped_dark_oak_log strict
+setblock ~102 ~5 ~99 minecraft:crafting_table strict
+fill ~115 ~5 ~98 ~117 ~5 ~100 minecraft:red_carpet strict
+fill ~115 ~9 ~98 ~117 ~9 ~100 minecraft:red_carpet strict
+fill ~115 ~13 ~98 ~117 ~13 ~100 minecraft:red_carpet strict
+fill ~113 ~5 ~98 ~113 ~5 ~100 minecraft:oak_planks strict
+setblock ~105 ~5 ~100 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~98 ~5 ~100 minecraft:furnace[facing=east] strict
+setblock ~105 ~5 ~101 minecraft:furnace[facing=west] strict
+setblock ~113 ~5 ~101 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~109 ~5 ~101 minecraft:poppy strict
+fill ~112 ~5 ~96 ~112 ~7 ~102 minecraft:white_terracotta strict
+fill ~112 ~9 ~96 ~112 ~11 ~102 minecraft:white_terracotta strict
+fill ~112 ~13 ~96 ~112 ~15 ~102 minecraft:white_terracotta strict
+fill ~100 ~5 ~101 ~103 ~5 ~102 minecraft:red_carpet strict
+fill ~116 ~5 ~102 ~116 ~6 ~102 minecraft:bookshelf strict
+setblock ~117 ~5 ~102 minecraft:composter strict
 fill ~78 ~5 ~102 ~78 ~5 ~103 minecraft:hay_block[axis=y] strict
-setblock ~94 ~5 ~103 minecraft:stone strict
-fill ~84 ~5 ~103 ~85 ~5 ~103 minecraft:redstone_ore strict
-setblock ~117 ~5 ~103 minecraft:mossy_cobblestone strict
-setblock ~92 ~5 ~103 minecraft:mossy_cobblestone strict
-setblock ~93 ~5 ~103 minecraft:cobblestone strict
-setblock ~116 ~5 ~103 minecraft:andesite strict
-setblock ~117 ~5 ~104 minecraft:cobblestone strict
-fill ~106 ~5 ~103 ~108 ~5 ~105 minecraft:red_carpet strict
-fill ~106 ~9 ~103 ~108 ~9 ~105 minecraft:red_carpet strict
-fill ~106 ~13 ~103 ~108 ~13 ~105 minecraft:red_carpet strict
-fill ~110 ~5 ~103 ~110 ~5 ~105 minecraft:oak_planks strict
-fill ~95 ~5 ~105 ~95 ~9 ~105 minecraft:oak_log strict
-fill ~97 ~5 ~105 ~98 ~5 ~106 minecraft:hay_block[axis=y] strict
-setblock ~78 ~5 ~106 minecraft:spruce_planks strict
-setblock ~79 ~5 ~106 minecraft:barrel[facing=up,open=false] strict
-setblock ~80 ~5 ~106 minecraft:spruce_planks strict
-fill ~111 ~5 ~101 ~111 ~7 ~107 minecraft:white_terracotta strict
-fill ~111 ~9 ~101 ~111 ~11 ~107 minecraft:white_terracotta strict
-fill ~111 ~13 ~101 ~111 ~15 ~107 minecraft:white_terracotta strict
-fill ~103 ~5 ~105 ~103 ~5 ~107 minecraft:white_terracotta strict
-setblock ~86 ~5 ~107 minecraft:spruce_planks strict
-fill ~107 ~5 ~107 ~107 ~6 ~107 minecraft:bookshelf strict
-setblock ~78 ~5 ~107 minecraft:barrel[facing=up,open=false] strict
-fill ~92 ~5 ~107 ~92 ~9 ~107 minecraft:cherry_log strict
-setblock ~108 ~5 ~107 minecraft:composter strict
-setblock ~88 ~5 ~107 minecraft:spruce_planks strict
-setblock ~87 ~5 ~107 minecraft:barrel[facing=up,open=false] strict
-fill ~98 ~5 ~108 ~98 ~10 ~108 minecraft:cherry_log strict
-fill ~103 ~5 ~108 ~103 ~7 ~108 minecraft:stripped_oak_log strict
-fill ~103 ~9 ~108 ~103 ~11 ~108 minecraft:stripped_oak_log strict
-fill ~103 ~13 ~108 ~103 ~15 ~108 minecraft:stripped_oak_log strict
-fill ~111 ~5 ~108 ~111 ~7 ~108 minecraft:stripped_oak_log strict
-fill ~111 ~9 ~108 ~111 ~11 ~108 minecraft:stripped_oak_log strict
-fill ~111 ~13 ~108 ~111 ~15 ~108 minecraft:stripped_oak_log strict
-fill ~104 ~5 ~108 ~110 ~5 ~108 minecraft:white_terracotta strict
-fill ~104 ~9 ~108 ~110 ~9 ~108 minecraft:white_terracotta strict
-fill ~104 ~13 ~108 ~110 ~13 ~108 minecraft:white_terracotta strict
-setblock ~90 ~5 ~108 minecraft:short_grass strict
-fill ~83 ~5 ~108 ~83 ~9 ~108 minecraft:oak_log strict
-setblock ~81 ~5 ~110 minecraft:spruce_planks strict
+fill ~113 ~5 ~103 ~117 ~7 ~103 minecraft:white_terracotta strict
+fill ~113 ~9 ~103 ~117 ~9 ~103 minecraft:white_terracotta strict
+fill ~113 ~13 ~103 ~117 ~13 ~103 minecraft:white_terracotta strict
+setblock ~90 ~5 ~103 minecraft:cobblestone strict
+setblock ~98 ~5 ~103 minecraft:barrel[facing=up] strict
+fill ~91 ~5 ~103 ~92 ~5 ~103 minecraft:andesite strict
+fill ~112 ~5 ~103 ~112 ~7 ~103 minecraft:stripped_oak_log strict
+fill ~112 ~9 ~103 ~112 ~11 ~103 minecraft:stripped_oak_log strict
+fill ~112 ~13 ~103 ~112 ~15 ~103 minecraft:stripped_oak_log strict
+fill ~97 ~5 ~99 ~97 ~5 ~104 minecraft:white_concrete strict
+fill ~97 ~10 ~99 ~97 ~10 ~104 minecraft:white_concrete strict
+fill ~106 ~5 ~99 ~106 ~5 ~104 minecraft:white_concrete strict
+fill ~106 ~10 ~99 ~106 ~10 ~104 minecraft:white_concrete strict
+setblock ~92 ~5 ~104 minecraft:cobblestone strict
+setblock ~91 ~5 ~104 minecraft:stone strict
+fill ~85 ~5 ~103 ~85 ~5 ~105 minecraft:stone_bricks strict
+fill ~90 ~5 ~104 ~90 ~5 ~105 minecraft:coal_ore strict
+fill ~98 ~5 ~105 ~101 ~5 ~105 minecraft:white_concrete strict
+fill ~104 ~5 ~105 ~105 ~7 ~105 minecraft:white_concrete strict
+setblock ~83 ~5 ~105 minecraft:cornflower strict
+setblock ~91 ~5 ~105 minecraft:andesite strict
+fill ~106 ~5 ~105 ~106 ~7 ~105 minecraft:stripped_cherry_log strict
+fill ~97 ~5 ~105 ~97 ~7 ~105 minecraft:stripped_cherry_log strict
+fill ~78 ~5 ~106 ~79 ~5 ~106 minecraft:cobblestone strict
+fill ~78 ~5 ~107 ~79 ~5 ~107 minecraft:stone strict
+fill ~78 ~5 ~108 ~79 ~5 ~108 minecraft:cobblestone strict
+fill ~111 ~5 ~108 ~112 ~5 ~109 minecraft:hay_block[axis=y] strict
+setblock ~102 ~5 ~109 minecraft:barrel[facing=up,open=false] strict
+setblock ~101 ~5 ~109 minecraft:spruce_planks strict
+setblock ~103 ~5 ~109 minecraft:spruce_planks strict
+setblock ~98 ~5 ~109 minecraft:barrel[facing=up,open=false] strict
 setblock ~97 ~5 ~110 minecraft:dandelion strict
-setblock ~82 ~5 ~110 minecraft:barrel[facing=up,open=false] strict
-setblock ~83 ~5 ~110 minecraft:spruce_planks strict
+setblock ~101 ~5 ~110 minecraft:barrel[facing=up,open=false] strict
+setblock ~117 ~5 ~110 minecraft:short_grass strict
+setblock ~98 ~5 ~110 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~102 ~5 ~110 minecraft:spruce_planks strict
 fill ~115 ~5 ~107 ~115 ~5 ~111 minecraft:stone_bricks strict
 setblock ~90 ~5 ~111 minecraft:spruce_planks strict
 setblock ~89 ~5 ~111 minecraft:barrel[facing=up,open=false] strict
 setblock ~88 ~5 ~111 minecraft:spruce_planks strict
+setblock ~78 ~5 ~111 minecraft:oak_log[axis=x] strict
 setblock ~88 ~5 ~112 minecraft:barrel[facing=up,open=false] strict
-fill ~99 ~5 ~113 ~100 ~5 ~114 minecraft:hay_block[axis=y] strict
-setblock ~113 ~5 ~114 minecraft:cobblestone strict
-setblock ~114 ~5 ~114 minecraft:stone strict
-setblock ~115 ~5 ~114 minecraft:andesite strict
-setblock ~105 ~5 ~115 minecraft:andesite strict
-setblock ~92 ~5 ~115 minecraft:mossy_cobblestone strict
-setblock ~103 ~5 ~115 minecraft:stone strict
-setblock ~104 ~5 ~115 minecraft:redstone_ore strict
-setblock ~116 ~5 ~115 minecraft:andesite strict
-fill ~113 ~5 ~115 ~115 ~5 ~115 minecraft:stone strict
-setblock ~115 ~5 ~116 minecraft:stone strict
-setblock ~91 ~5 ~116 minecraft:mossy_cobblestone strict
-setblock ~113 ~5 ~116 minecraft:stone strict
-setblock ~92 ~5 ~116 minecraft:stone strict
-setblock ~114 ~5 ~116 minecraft:andesite strict
-setblock ~105 ~5 ~116 minecraft:redstone_ore strict
+setblock ~111 ~5 ~113 minecraft:barrel[facing=up,open=false] strict
+setblock ~112 ~5 ~113 minecraft:spruce_planks strict
+setblock ~107 ~5 ~113 minecraft:stone strict
+setblock ~106 ~5 ~113 minecraft:andesite strict
+setblock ~110 ~5 ~113 minecraft:spruce_planks strict
+setblock ~105 ~5 ~113 minecraft:mossy_cobblestone strict
+setblock ~105 ~5 ~114 minecraft:andesite strict
+setblock ~103 ~5 ~114 minecraft:short_grass strict
+setblock ~110 ~5 ~114 minecraft:barrel[facing=up,open=false] strict
+setblock ~97 ~5 ~114 minecraft:andesite strict
+setblock ~117 ~5 ~114 minecraft:cobblestone strict
+setblock ~111 ~5 ~114 minecraft:spruce_planks strict
+fill ~106 ~5 ~114 ~107 ~5 ~114 minecraft:stone strict
+setblock ~116 ~5 ~114 minecraft:stone strict
+setblock ~105 ~5 ~115 minecraft:cobblestone strict
+setblock ~96 ~5 ~115 minecraft:cobblestone strict
+setblock ~98 ~5 ~115 minecraft:cobblestone strict
+fill ~115 ~5 ~115 ~116 ~5 ~115 minecraft:cobblestone strict
+setblock ~97 ~5 ~115 minecraft:mossy_cobblestone strict
+setblock ~117 ~5 ~115 minecraft:andesite strict
+setblock ~107 ~5 ~115 minecraft:mossy_cobblestone strict
+setblock ~106 ~5 ~115 minecraft:redstone_ore strict
+fill ~91 ~5 ~116 ~91 ~11 ~116 minecraft:oak_log strict
+setblock ~95 ~5 ~116 minecraft:cobblestone strict
+setblock ~117 ~5 ~116 minecraft:mossy_cobblestone strict
+fill ~96 ~5 ~116 ~97 ~5 ~116 minecraft:stone strict
+fill ~98 ~5 ~116 ~98 ~6 ~116 minecraft:mossy_cobblestone strict
 fill ~78 ~5 ~114 ~84 ~5 ~117 minecraft:carrots[age=7] strict
-fill ~93 ~5 ~116 ~93 ~5 ~117 minecraft:mossy_cobblestone strict
-fill ~92 ~5 ~117 ~92 ~6 ~117 minecraft:cobblestone strict
-fill ~90 ~5 ~117 ~91 ~5 ~117 minecraft:andesite strict
-fill ~97 ~5 ~117 ~100 ~5 ~117 minecraft:oak_log[axis=x] strict
-fill ~100 ~6 ~78 ~100 ~7 ~78 minecraft:smooth_sandstone strict
-setblock ~100 ~12 ~78 minecraft:smooth_sandstone strict
-fill ~109 ~6 ~78 ~109 ~7 ~78 minecraft:smooth_sandstone strict
-setblock ~109 ~12 ~78 minecraft:smooth_sandstone strict
-setblock ~115 ~6 ~79 minecraft:stone strict
-setblock ~116 ~6 ~79 minecraft:mossy_cobblestone strict
-fill ~109 ~6 ~79 ~109 ~7 ~79 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~100 ~6 ~79 ~100 ~7 ~79 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~115 ~6 ~80 ~116 ~6 ~80 minecraft:andesite strict
-setblock ~114 ~6 ~80 minecraft:stone strict
-fill ~109 ~6 ~80 ~109 ~7 ~80 minecraft:smooth_sandstone strict
-setblock ~79 ~6 ~80 minecraft:oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~100 ~6 ~80 ~100 ~7 ~80 minecraft:smooth_sandstone strict
-setblock ~78 ~6 ~80 minecraft:oak_planks strict
-setblock ~114 ~6 ~81 minecraft:mossy_cobblestone strict
-fill ~101 ~6 ~81 ~101 ~7 ~81 minecraft:smooth_sandstone strict
-fill ~86 ~6 ~81 ~87 ~6 ~81 minecraft:barrel[facing=up,open=false] strict
-fill ~104 ~6 ~81 ~104 ~7 ~81 minecraft:smooth_sandstone strict
-fill ~102 ~6 ~81 ~103 ~7 ~81 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~115 ~6 ~81 ~116 ~6 ~81 minecraft:cobblestone strict
-fill ~93 ~6 ~84 ~94 ~6 ~84 minecraft:barrel[facing=up,open=false] strict
-fill ~114 ~6 ~85 ~117 ~6 ~85 minecraft:stone_brick_slab strict
-setblock ~102 ~6 ~85 minecraft:moss_carpet strict
-fill ~109 ~6 ~85 ~109 ~6 ~87 minecraft:stone_brick_slab strict
-setblock ~115 ~6 ~88 minecraft:andesite strict
-setblock ~102 ~6 ~89 minecraft:hay_block[axis=x] strict
-fill ~115 ~6 ~89 ~115 ~6 ~90 minecraft:cobblestone strict
-fill ~116 ~6 ~89 ~116 ~6 ~90 minecraft:coal_ore strict
-fill ~92 ~6 ~90 ~93 ~6 ~90 minecraft:oak_planks strict
-setblock ~91 ~6 ~90 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~110 ~6 ~90 minecraft:cobblestone strict
-setblock ~111 ~6 ~91 minecraft:cobblestone strict
-fill ~81 ~6 ~91 ~82 ~6 ~91 minecraft:andesite strict
-fill ~109 ~6 ~91 ~110 ~6 ~91 minecraft:mossy_cobblestone strict
-setblock ~81 ~6 ~92 minecraft:cobblestone strict
-setblock ~110 ~6 ~92 minecraft:andesite strict
-setblock ~109 ~6 ~92 minecraft:cobblestone strict
-fill ~97 ~6 ~90 ~97 ~7 ~93 minecraft:white_terracotta strict
-fill ~97 ~10 ~90 ~97 ~11 ~93 minecraft:white_terracotta strict
-fill ~88 ~6 ~90 ~88 ~7 ~93 minecraft:white_terracotta strict
-fill ~88 ~10 ~90 ~88 ~11 ~93 minecraft:white_terracotta strict
-fill ~97 ~6 ~94 ~97 ~7 ~94 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~97 ~10 ~94 ~97 ~11 ~94 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~88 ~6 ~94 ~88 ~7 ~94 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~88 ~10 ~94 ~88 ~11 ~94 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~101 ~6 ~95 ~102 ~6 ~95 minecraft:barrel[facing=up,open=false] strict
-fill ~97 ~6 ~95 ~97 ~7 ~95 minecraft:white_terracotta strict
-fill ~97 ~10 ~95 ~97 ~11 ~95 minecraft:white_terracotta strict
-fill ~106 ~6 ~95 ~109 ~6 ~95 minecraft:stone_brick_slab strict
-fill ~88 ~6 ~95 ~88 ~7 ~95 minecraft:white_terracotta strict
-fill ~88 ~10 ~95 ~88 ~11 ~95 minecraft:white_terracotta strict
-fill ~79 ~6 ~96 ~80 ~6 ~96 minecraft:barrel[facing=up,open=false] strict
-fill ~89 ~6 ~96 ~89 ~7 ~96 minecraft:white_terracotta strict
-fill ~89 ~10 ~96 ~89 ~11 ~96 minecraft:white_terracotta strict
-fill ~90 ~6 ~96 ~91 ~7 ~96 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~90 ~10 ~96 ~91 ~11 ~96 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~92 ~6 ~96 ~92 ~7 ~96 minecraft:white_terracotta strict
-fill ~92 ~10 ~96 ~92 ~11 ~96 minecraft:white_terracotta strict
-fill ~107 ~6 ~100 ~110 ~7 ~100 minecraft:white_terracotta strict
-fill ~107 ~10 ~100 ~110 ~11 ~100 minecraft:white_terracotta strict
-fill ~107 ~14 ~100 ~110 ~15 ~100 minecraft:white_terracotta strict
-fill ~104 ~6 ~100 ~104 ~7 ~100 minecraft:white_terracotta strict
-fill ~104 ~10 ~100 ~104 ~11 ~100 minecraft:white_terracotta strict
-fill ~104 ~14 ~100 ~104 ~15 ~100 minecraft:white_terracotta strict
-fill ~105 ~6 ~100 ~106 ~7 ~100 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~105 ~10 ~100 ~106 ~11 ~100 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~105 ~14 ~100 ~106 ~15 ~100 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~103 ~6 ~101 ~103 ~7 ~101 minecraft:white_terracotta strict
-fill ~103 ~10 ~101 ~103 ~11 ~101 minecraft:white_terracotta strict
-fill ~103 ~14 ~101 ~103 ~15 ~101 minecraft:white_terracotta strict
-setblock ~92 ~6 ~102 minecraft:coal_ore strict
-fill ~103 ~6 ~102 ~103 ~7 ~102 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-setblock ~94 ~6 ~102 minecraft:coal_ore strict
-fill ~103 ~6 ~103 ~103 ~7 ~103 minecraft:white_terracotta strict
-setblock ~117 ~6 ~103 minecraft:stone strict
-fill ~93 ~6 ~103 ~94 ~6 ~103 minecraft:andesite strict
-setblock ~110 ~6 ~103 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~110 ~6 ~104 ~110 ~6 ~105 minecraft:oak_planks strict
-fill ~103 ~6 ~105 ~103 ~7 ~105 minecraft:white_terracotta strict
-setblock ~97 ~6 ~105 minecraft:hay_block[axis=x] strict
-fill ~103 ~6 ~106 ~103 ~7 ~106 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~78 ~6 ~106 ~79 ~6 ~106 minecraft:barrel[facing=up,open=false] strict
-fill ~103 ~6 ~107 ~103 ~7 ~107 minecraft:white_terracotta strict
-fill ~103 ~10 ~107 ~103 ~11 ~107 minecraft:white_terracotta strict
-fill ~103 ~14 ~107 ~103 ~15 ~107 minecraft:white_terracotta strict
-fill ~86 ~6 ~107 ~87 ~6 ~107 minecraft:barrel[facing=up,open=false] strict
-fill ~107 ~6 ~108 ~110 ~7 ~108 minecraft:white_terracotta strict
-fill ~107 ~10 ~108 ~110 ~11 ~108 minecraft:white_terracotta strict
-fill ~107 ~14 ~108 ~110 ~15 ~108 minecraft:white_terracotta strict
-fill ~104 ~6 ~108 ~104 ~7 ~108 minecraft:white_terracotta strict
-fill ~104 ~10 ~108 ~104 ~11 ~108 minecraft:white_terracotta strict
-fill ~104 ~14 ~108 ~104 ~15 ~108 minecraft:white_terracotta strict
-fill ~105 ~6 ~108 ~106 ~7 ~108 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~105 ~10 ~108 ~106 ~11 ~108 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~105 ~14 ~108 ~106 ~15 ~108 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~81 ~6 ~110 ~82 ~6 ~110 minecraft:barrel[facing=up,open=false] strict
+fill ~97 ~5 ~117 ~98 ~5 ~117 minecraft:mossy_cobblestone strict
+setblock ~102 ~5 ~117 minecraft:cornflower strict
+fill ~116 ~5 ~117 ~117 ~5 ~117 minecraft:andesite strict
+setblock ~94 ~6 ~78 minecraft:hay_block[axis=x] strict
+fill ~98 ~6 ~78 ~100 ~6 ~78 minecraft:stone_brick_slab strict
+fill ~82 ~6 ~79 ~82 ~7 ~79 minecraft:smooth_sandstone strict
+fill ~83 ~6 ~79 ~84 ~7 ~79 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~85 ~6 ~79 ~87 ~6 ~79 minecraft:smooth_sandstone strict
+fill ~90 ~6 ~80 ~90 ~7 ~80 minecraft:smooth_sandstone strict
+fill ~81 ~6 ~80 ~81 ~7 ~80 minecraft:smooth_sandstone strict
+fill ~81 ~6 ~81 ~81 ~7 ~82 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~90 ~6 ~81 ~90 ~7 ~82 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~109 ~6 ~82 minecraft:stone strict
+setblock ~109 ~6 ~83 minecraft:mossy_cobblestone strict
+fill ~98 ~6 ~83 ~99 ~6 ~83 minecraft:mossy_cobblestone strict
+fill ~90 ~6 ~83 ~90 ~7 ~83 minecraft:smooth_sandstone strict
+fill ~81 ~6 ~83 ~81 ~7 ~83 minecraft:smooth_sandstone strict
+fill ~114 ~6 ~79 ~114 ~6 ~84 minecraft:stone_brick_slab strict
+fill ~108 ~6 ~83 ~108 ~6 ~84 minecraft:cobblestone strict
+setblock ~110 ~6 ~84 minecraft:cobblestone strict
+fill ~90 ~6 ~84 ~90 ~7 ~84 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~97 ~6 ~84 ~98 ~6 ~84 minecraft:mossy_cobblestone strict
+fill ~81 ~6 ~84 ~81 ~7 ~84 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~109 ~6 ~84 minecraft:andesite strict
+setblock ~99 ~6 ~84 minecraft:stone strict
+fill ~90 ~6 ~85 ~90 ~7 ~85 minecraft:smooth_sandstone strict
+fill ~81 ~6 ~85 ~81 ~7 ~85 minecraft:smooth_sandstone strict
+fill ~85 ~6 ~86 ~85 ~7 ~86 minecraft:smooth_sandstone strict
+fill ~82 ~6 ~86 ~82 ~7 ~86 minecraft:smooth_sandstone strict
+fill ~83 ~6 ~86 ~84 ~7 ~86 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~96 ~6 ~87 ~96 ~6 ~89 minecraft:stone_brick_slab strict
+fill ~102 ~6 ~88 ~102 ~6 ~89 minecraft:stone strict
+setblock ~101 ~6 ~89 minecraft:cobblestone strict
+setblock ~106 ~6 ~92 minecraft:cobblestone strict
+setblock ~108 ~6 ~93 minecraft:mossy_cobblestone strict
+fill ~86 ~6 ~93 ~87 ~6 ~93 minecraft:dark_oak_planks strict
+setblock ~85 ~6 ~93 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
+setblock ~106 ~6 ~93 minecraft:andesite strict
+setblock ~107 ~6 ~93 minecraft:cobblestone strict
+setblock ~107 ~6 ~94 minecraft:andesite strict
+fill ~78 ~6 ~92 ~78 ~6 ~95 minecraft:stone_bricks strict
+fill ~82 ~6 ~93 ~82 ~7 ~96 minecraft:stone_bricks strict
+fill ~82 ~10 ~93 ~82 ~11 ~96 minecraft:stone_bricks strict
+fill ~91 ~6 ~93 ~91 ~7 ~96 minecraft:stone_bricks strict
+fill ~91 ~10 ~93 ~91 ~11 ~96 minecraft:stone_bricks strict
+setblock ~78 ~6 ~96 minecraft:stone_brick_slab strict
+setblock ~114 ~6 ~96 minecraft:spruce_pressure_plate strict
+setblock ~114 ~10 ~96 minecraft:spruce_pressure_plate strict
+fill ~82 ~6 ~97 ~82 ~7 ~97 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~82 ~10 ~97 ~82 ~11 ~97 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~91 ~6 ~97 ~91 ~7 ~97 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~91 ~10 ~97 ~91 ~11 ~97 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~82 ~6 ~98 ~82 ~7 ~98 minecraft:stone_bricks strict
+fill ~82 ~10 ~98 ~82 ~11 ~98 minecraft:stone_bricks strict
+fill ~98 ~6 ~98 ~98 ~7 ~98 minecraft:white_concrete strict
+fill ~91 ~6 ~98 ~91 ~7 ~98 minecraft:stone_bricks strict
+fill ~91 ~10 ~98 ~91 ~11 ~98 minecraft:stone_bricks strict
+fill ~101 ~6 ~98 ~103 ~6 ~98 minecraft:white_concrete strict
+fill ~99 ~6 ~98 ~100 ~7 ~98 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~113 ~6 ~98 ~113 ~6 ~99 minecraft:oak_planks strict
+fill ~97 ~6 ~99 ~97 ~7 ~99 minecraft:white_concrete strict
+fill ~83 ~6 ~99 ~83 ~7 ~99 minecraft:stone_bricks strict
+fill ~83 ~10 ~99 ~83 ~11 ~99 minecraft:stone_bricks strict
+fill ~106 ~6 ~99 ~106 ~7 ~99 minecraft:white_concrete strict
+fill ~84 ~6 ~99 ~85 ~7 ~99 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~84 ~10 ~99 ~85 ~11 ~99 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~86 ~6 ~99 ~86 ~7 ~99 minecraft:stone_bricks strict
+fill ~86 ~10 ~99 ~86 ~11 ~99 minecraft:stone_bricks strict
+setblock ~113 ~6 ~100 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~106 ~6 ~100 ~106 ~7 ~101 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~97 ~6 ~100 ~97 ~7 ~101 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~106 ~6 ~102 ~106 ~7 ~102 minecraft:white_concrete strict
+fill ~97 ~6 ~102 ~97 ~7 ~102 minecraft:white_concrete strict
+fill ~106 ~6 ~103 ~106 ~7 ~103 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~97 ~6 ~103 ~97 ~7 ~103 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~97 ~6 ~104 ~97 ~7 ~104 minecraft:white_concrete strict
+fill ~106 ~6 ~104 ~106 ~7 ~104 minecraft:white_concrete strict
+fill ~85 ~6 ~103 ~85 ~6 ~105 minecraft:stone_brick_slab strict
+fill ~91 ~6 ~104 ~91 ~6 ~105 minecraft:andesite strict
+fill ~101 ~6 ~105 ~101 ~7 ~105 minecraft:white_concrete strict
+fill ~98 ~6 ~105 ~98 ~7 ~105 minecraft:white_concrete strict
+fill ~99 ~6 ~105 ~100 ~7 ~105 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~79 ~6 ~106 minecraft:mossy_cobblestone strict
+setblock ~78 ~6 ~106 minecraft:cobblestone strict
+setblock ~78 ~6 ~107 minecraft:mossy_cobblestone strict
+setblock ~111 ~6 ~108 minecraft:hay_block[axis=x] strict
+setblock ~78 ~6 ~108 minecraft:cobblestone strict
+fill ~101 ~6 ~109 ~102 ~6 ~109 minecraft:barrel[facing=up,open=false] strict
 fill ~115 ~6 ~107 ~115 ~6 ~111 minecraft:stone_brick_slab strict
+setblock ~78 ~6 ~111 minecraft:moss_carpet strict
 fill ~88 ~6 ~111 ~89 ~6 ~111 minecraft:barrel[facing=up,open=false] strict
-setblock ~99 ~6 ~113 minecraft:hay_block[axis=x] strict
-setblock ~114 ~6 ~114 minecraft:andesite strict
-setblock ~113 ~6 ~115 minecraft:stone strict
-setblock ~114 ~6 ~115 minecraft:mossy_cobblestone strict
-setblock ~100 ~6 ~117 minecraft:moss_carpet strict
-setblock ~93 ~6 ~117 minecraft:redstone_ore strict
-setblock ~106 ~7 ~78 minecraft:lantern[hanging=true] strict
-setblock ~102 ~7 ~78 minecraft:lantern[hanging=true] strict
-setblock ~78 ~7 ~80 minecraft:oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~105 ~7 ~81 minecraft:stripped_spruce_log strict
-fill ~89 ~7 ~89 ~96 ~7 ~89 minecraft:white_terracotta strict
-fill ~89 ~9 ~89 ~96 ~11 ~89 minecraft:white_terracotta strict
-setblock ~93 ~7 ~90 minecraft:oak_planks strict
-setblock ~92 ~7 ~90 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~94 ~7 ~93 minecraft:lantern[hanging=true] strict
-setblock ~94 ~11 ~93 minecraft:lantern[hanging=true] strict
-setblock ~90 ~7 ~93 minecraft:lantern[hanging=true] strict
-setblock ~90 ~11 ~93 minecraft:lantern[hanging=true] strict
-setblock ~93 ~7 ~96 minecraft:stripped_oak_log strict
-setblock ~107 ~7 ~102 minecraft:lantern[hanging=true] strict
-setblock ~107 ~11 ~102 minecraft:lantern[hanging=true] strict
-setblock ~107 ~15 ~102 minecraft:lantern[hanging=true] strict
-setblock ~110 ~7 ~104 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~103 ~7 ~104 minecraft:stripped_oak_log strict
-setblock ~110 ~7 ~105 minecraft:oak_planks strict
-setblock ~107 ~7 ~106 minecraft:lantern[hanging=true] strict
-setblock ~107 ~11 ~106 minecraft:lantern[hanging=true] strict
-setblock ~107 ~15 ~106 minecraft:lantern[hanging=true] strict
-fill ~78 ~8 ~78 ~81 ~8 ~79 minecraft:oak_planks strict
-fill ~109 ~8 ~78 ~109 ~8 ~80 minecraft:stripped_spruce_log strict
-fill ~100 ~8 ~78 ~100 ~8 ~80 minecraft:stripped_spruce_log strict
-fill ~101 ~8 ~78 ~108 ~8 ~80 minecraft:spruce_planks strict
-fill ~82 ~8 ~78 ~82 ~8 ~80 minecraft:stripped_oak_log strict
-fill ~82 ~12 ~78 ~82 ~12 ~80 minecraft:stripped_oak_log strict
-fill ~82 ~16 ~78 ~82 ~16 ~80 minecraft:stripped_oak_log strict
-setblock ~81 ~8 ~80 minecraft:oak_planks strict
-fill ~100 ~8 ~81 ~109 ~8 ~81 minecraft:stripped_spruce_log strict
-fill ~78 ~8 ~81 ~82 ~8 ~81 minecraft:stripped_oak_log strict
-fill ~78 ~12 ~81 ~82 ~12 ~81 minecraft:stripped_oak_log strict
-fill ~78 ~16 ~81 ~82 ~16 ~81 minecraft:stripped_oak_log strict
-fill ~97 ~8 ~84 ~97 ~9 ~85 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~88 ~8 ~89 ~97 ~8 ~89 minecraft:stripped_oak_log strict
-fill ~88 ~12 ~89 ~97 ~12 ~89 minecraft:stripped_oak_log strict
-fill ~94 ~8 ~90 ~96 ~8 ~90 minecraft:oak_planks strict
-setblock ~89 ~8 ~90 minecraft:oak_planks strict
-setblock ~93 ~8 ~90 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~88 ~8 ~90 ~88 ~8 ~95 minecraft:stripped_oak_log strict
-fill ~88 ~12 ~90 ~88 ~12 ~95 minecraft:stripped_oak_log strict
-fill ~97 ~8 ~90 ~97 ~8 ~95 minecraft:stripped_oak_log strict
-fill ~97 ~12 ~90 ~97 ~12 ~95 minecraft:stripped_oak_log strict
-fill ~89 ~8 ~91 ~96 ~8 ~95 minecraft:oak_planks strict
-fill ~88 ~8 ~96 ~97 ~8 ~96 minecraft:stripped_oak_log strict
-fill ~88 ~12 ~96 ~97 ~12 ~96 minecraft:stripped_oak_log strict
-fill ~103 ~8 ~100 ~111 ~8 ~100 minecraft:stripped_oak_log strict
-fill ~103 ~12 ~100 ~111 ~12 ~100 minecraft:stripped_oak_log strict
-fill ~103 ~16 ~100 ~111 ~16 ~100 minecraft:stripped_oak_log strict
-fill ~104 ~8 ~101 ~110 ~8 ~101 minecraft:oak_planks strict
-fill ~104 ~12 ~101 ~110 ~12 ~101 minecraft:oak_planks strict
-fill ~96 ~8 ~103 ~96 ~10 ~103 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~104 ~8 ~102 ~109 ~8 ~105 minecraft:oak_planks strict
-fill ~91 ~8 ~105 ~92 ~9 ~105 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~93 ~8 ~105 ~94 ~9 ~105 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~110 ~8 ~105 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~93 ~8 ~106 ~95 ~9 ~106 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~8 ~106 ~92 ~8 ~106 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~10 ~106 ~92 ~10 ~106 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~111 ~8 ~101 ~111 ~8 ~107 minecraft:stripped_oak_log strict
-fill ~111 ~12 ~101 ~111 ~12 ~107 minecraft:stripped_oak_log strict
-fill ~111 ~16 ~101 ~111 ~16 ~107 minecraft:stripped_oak_log strict
-fill ~103 ~8 ~101 ~103 ~8 ~107 minecraft:stripped_oak_log strict
-fill ~103 ~12 ~101 ~103 ~12 ~107 minecraft:stripped_oak_log strict
-fill ~104 ~8 ~106 ~110 ~8 ~107 minecraft:oak_planks strict
-fill ~104 ~12 ~106 ~110 ~12 ~107 minecraft:oak_planks strict
-fill ~82 ~8 ~106 ~84 ~9 ~107 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~93 ~8 ~107 ~93 ~9 ~107 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~94 ~8 ~107 ~95 ~9 ~107 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~8 ~107 ~91 ~9 ~107 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~8 ~108 ~94 ~9 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~84 ~8 ~108 ~84 ~9 ~108 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~82 ~8 ~108 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~103 ~8 ~108 ~111 ~8 ~108 minecraft:stripped_oak_log strict
-fill ~103 ~12 ~108 ~111 ~12 ~108 minecraft:stripped_oak_log strict
-fill ~103 ~16 ~108 ~111 ~16 ~108 minecraft:stripped_oak_log strict
-fill ~91 ~8 ~109 ~91 ~9 ~109 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~93 ~8 ~109 ~93 ~9 ~109 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~78 ~9 ~79 ~80 ~9 ~79 minecraft:oak_planks strict
-fill ~100 ~9 ~78 ~100 ~9 ~81 minecraft:smooth_sandstone strict
-fill ~109 ~9 ~78 ~109 ~9 ~81 minecraft:smooth_sandstone strict
-fill ~99 ~9 ~82 ~110 ~9 ~82 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~89 ~9 ~93 minecraft:crafting_table strict
-setblock ~93 ~9 ~95 minecraft:crafting_table strict
-setblock ~95 ~9 ~95 minecraft:spruce_fence[east=false,west=false,south=true,north=false,waterlogged=false] strict
-setblock ~90 ~9 ~95 minecraft:crafting_table strict
-fill ~89 ~9 ~96 ~96 ~9 ~96 minecraft:white_terracotta strict
-setblock ~105 ~9 ~101 minecraft:crafting_table strict
-setblock ~106 ~9 ~101 minecraft:flower_pot strict
-fill ~109 ~9 ~102 ~109 ~9 ~104 minecraft:oak_planks strict
-setblock ~109 ~9 ~105 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~90 ~9 ~106 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~92 ~9 ~106 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~103 ~9 ~101 ~103 ~9 ~107 minecraft:white_terracotta strict
-fill ~103 ~13 ~101 ~103 ~13 ~107 minecraft:white_terracotta strict
-setblock ~106 ~9 ~107 minecraft:furnace[facing=north] strict
-fill ~100 ~9 ~107 ~100 ~11 ~107 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~108 ~9 ~107 minecraft:crafting_table strict
-setblock ~97 ~9 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~99 ~9 ~108 ~100 ~11 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~96 ~9 ~109 ~100 ~11 ~109 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~99 ~9 ~110 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~97 ~9 ~110 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~78 ~10 ~79 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~79 ~10 ~79 ~80 ~10 ~79 minecraft:oak_planks strict
-fill ~99 ~10 ~81 ~110 ~10 ~81 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~97 ~10 ~84 ~97 ~10 ~86 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~95 ~10 ~95 minecraft:spruce_pressure_plate strict
-fill ~95 ~10 ~96 ~96 ~11 ~96 minecraft:white_terracotta strict
-fill ~93 ~10 ~96 ~94 ~11 ~96 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~84 ~10 ~97 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~83 ~10 ~98 ~85 ~12 ~98 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~81 ~10 ~99 ~82 ~11 ~99 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~84 ~10 ~99 ~85 ~11 ~99 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~103 ~10 ~102 ~103 ~11 ~103 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~103 ~14 ~102 ~103 ~15 ~103 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~109 ~10 ~102 ~109 ~10 ~103 minecraft:oak_planks strict
-fill ~103 ~10 ~104 ~103 ~11 ~104 minecraft:white_terracotta strict
-fill ~103 ~14 ~104 ~103 ~15 ~104 minecraft:white_terracotta strict
-setblock ~109 ~10 ~104 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~92 ~10 ~105 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~93 ~10 ~105 ~93 ~10 ~106 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~103 ~10 ~105 ~103 ~11 ~106 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~103 ~14 ~105 ~103 ~15 ~106 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~83 ~10 ~106 ~84 ~10 ~106 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~95 ~10 ~105 ~95 ~10 ~107 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~10 ~107 ~93 ~10 ~107 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~82 ~10 ~107 ~84 ~11 ~108 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~96 ~10 ~108 ~97 ~11 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~90 ~10 ~108 ~92 ~10 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~94 ~10 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~91 ~10 ~109 ~92 ~10 ~109 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~97 ~10 ~110 ~99 ~11 ~110 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~100 ~11 ~78 ~100 ~11 ~79 minecraft:smooth_sandstone strict
-fill ~109 ~11 ~78 ~109 ~11 ~79 minecraft:smooth_sandstone strict
-setblock ~79 ~11 ~79 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~80 ~11 ~79 minecraft:oak_planks strict
-fill ~99 ~11 ~80 ~110 ~11 ~80 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~83 ~11 ~97 ~84 ~12 ~97 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~81 ~11 ~100 ~81 ~12 ~100 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~109 ~11 ~102 minecraft:oak_planks strict
-setblock ~109 ~11 ~103 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~94 ~11 ~105 ~95 ~11 ~106 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~91 ~11 ~106 ~93 ~11 ~106 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~91 ~11 ~107 ~92 ~11 ~108 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~78 ~12 ~78 ~81 ~12 ~78 minecraft:oak_planks strict
-setblock ~80 ~12 ~79 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~99 ~12 ~79 ~110 ~12 ~79 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~81 ~12 ~79 minecraft:oak_planks strict
-fill ~78 ~12 ~80 ~81 ~12 ~80 minecraft:oak_planks strict
-fill ~89 ~12 ~90 ~96 ~12 ~95 minecraft:oak_planks strict
-fill ~81 ~12 ~99 ~85 ~12 ~99 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~109 ~12 ~102 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~102 ~12 ~104 ~102 ~15 ~104 minecraft:white_wool strict
-fill ~102 ~19 ~104 ~102 ~22 ~104 minecraft:white_wool strict
-fill ~110 ~12 ~102 ~110 ~12 ~105 minecraft:oak_planks strict
-fill ~104 ~12 ~102 ~108 ~12 ~105 minecraft:oak_planks strict
-fill ~97 ~12 ~108 ~99 ~12 ~109 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~99 ~13 ~78 ~110 ~13 ~78 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~81 ~13 ~78 minecraft:barrel[facing=up] strict
-fill ~87 ~13 ~88 ~98 ~13 ~88 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~97 ~13 ~89 ~97 ~13 ~96 minecraft:white_terracotta strict
-fill ~88 ~13 ~89 ~88 ~13 ~96 minecraft:white_terracotta strict
-fill ~87 ~13 ~97 ~98 ~13 ~97 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~83 ~13 ~98 ~84 ~13 ~98 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-fill ~82 ~13 ~99 ~84 ~13 ~99 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
-setblock ~108 ~13 ~101 minecraft:crafting_table strict
-setblock ~104 ~13 ~102 minecraft:flower_pot strict
-setblock ~104 ~13 ~103 minecraft:barrel[facing=up] strict
-setblock ~104 ~13 ~106 minecraft:chest[facing=east,type=single,waterlogged=false] strict
-setblock ~109 ~13 ~107 minecraft:composter strict
-fill ~87 ~14 ~89 ~98 ~14 ~89 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~87 ~14 ~96 ~98 ~14 ~96 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~87 ~15 ~90 ~98 ~15 ~90 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~97 ~15 ~91 ~97 ~15 ~94 minecraft:white_terracotta strict
-fill ~88 ~15 ~91 ~88 ~15 ~94 minecraft:white_terracotta strict
-fill ~87 ~15 ~95 ~98 ~15 ~95 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~78 ~16 ~78 ~81 ~16 ~80 minecraft:oak_planks strict
-fill ~87 ~16 ~91 ~98 ~16 ~91 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~97 ~16 ~92 ~97 ~16 ~93 minecraft:white_terracotta strict
-fill ~88 ~16 ~92 ~88 ~16 ~93 minecraft:white_terracotta strict
-fill ~87 ~16 ~94 ~98 ~16 ~94 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~103 ~16 ~101 ~103 ~16 ~103 minecraft:stripped_oak_log strict
-fill ~102 ~16 ~104 ~103 ~16 ~104 minecraft:stripped_oak_log strict
-fill ~104 ~16 ~101 ~110 ~16 ~107 minecraft:oak_planks strict
-fill ~103 ~16 ~105 ~103 ~16 ~107 minecraft:stripped_oak_log strict
-fill ~83 ~17 ~78 ~83 ~17 ~81 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~83 ~17 ~82 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left] strict
-fill ~78 ~17 ~82 ~82 ~17 ~82 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~87 ~17 ~92 ~98 ~17 ~92 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~87 ~17 ~93 ~98 ~17 ~93 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~103 ~17 ~99 ~111 ~17 ~99 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~102 ~17 ~99 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
-setblock ~112 ~17 ~99 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
-fill ~102 ~17 ~100 ~102 ~17 ~108 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~112 ~17 ~100 ~112 ~17 ~108 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~112 ~17 ~109 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
-fill ~103 ~17 ~109 ~111 ~17 ~109 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~102 ~17 ~109 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
-fill ~82 ~18 ~78 ~82 ~18 ~80 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~78 ~18 ~78 ~81 ~18 ~80 minecraft:dark_oak_planks strict
-fill ~78 ~18 ~81 ~81 ~18 ~81 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~82 ~18 ~81 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left] strict
-setblock ~103 ~18 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
-fill ~104 ~18 ~100 ~110 ~18 ~100 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~111 ~18 ~100 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~102 ~18 ~104 minecraft:stripped_oak_log strict
-fill ~111 ~18 ~101 ~111 ~18 ~107 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~103 ~18 ~101 ~103 ~18 ~107 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~104 ~18 ~101 ~110 ~18 ~107 minecraft:dark_oak_planks strict
-setblock ~111 ~18 ~108 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
-fill ~104 ~18 ~108 ~110 ~18 ~108 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~103 ~18 ~108 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
-fill ~81 ~19 ~78 ~81 ~19 ~79 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~78 ~19 ~78 ~80 ~19 ~79 minecraft:dark_oak_planks strict
-fill ~78 ~19 ~80 ~80 ~19 ~80 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~81 ~19 ~80 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left] strict
-setblock ~110 ~19 ~101 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~104 ~19 ~101 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
-fill ~105 ~19 ~101 ~109 ~19 ~101 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~110 ~19 ~102 ~110 ~19 ~106 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~105 ~19 ~102 ~109 ~19 ~106 minecraft:dark_oak_planks strict
-fill ~104 ~19 ~102 ~104 ~19 ~106 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~105 ~19 ~107 ~109 ~19 ~107 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~104 ~19 ~107 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
-setblock ~110 ~19 ~107 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
-fill ~78 ~20 ~78 ~79 ~20 ~78 minecraft:dark_oak_planks strict
-setblock ~80 ~20 ~78 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~80 ~20 ~79 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left] strict
-fill ~78 ~20 ~79 ~79 ~20 ~79 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~105 ~20 ~102 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
-setblock ~109 ~20 ~102 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
-fill ~106 ~20 ~102 ~108 ~20 ~102 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~105 ~20 ~103 ~105 ~20 ~105 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
-fill ~109 ~20 ~103 ~109 ~20 ~105 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-fill ~106 ~20 ~103 ~108 ~20 ~105 minecraft:dark_oak_planks strict
-setblock ~109 ~20 ~106 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
-fill ~106 ~20 ~106 ~108 ~20 ~106 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~105 ~20 ~106 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
-setblock ~78 ~21 ~78 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~79 ~21 ~78 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left] strict
-setblock ~106 ~21 ~103 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
-setblock ~107 ~21 ~103 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~108 ~21 ~103 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
-setblock ~106 ~21 ~104 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
-setblock ~107 ~21 ~104 minecraft:dark_oak_planks strict
-setblock ~108 ~21 ~104 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
-setblock ~106 ~21 ~105 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
-setblock ~107 ~21 ~105 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
-setblock ~108 ~21 ~105 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
-setblock ~107 ~22 ~104 minecraft:dark_oak_slab strict
+fill ~110 ~6 ~113 ~111 ~6 ~113 minecraft:barrel[facing=up,open=false] strict
+setblock ~105 ~6 ~114 minecraft:redstone_ore strict
+fill ~106 ~6 ~114 ~107 ~6 ~114 minecraft:cobblestone strict
+setblock ~97 ~6 ~115 minecraft:cobblestone strict
+setblock ~116 ~6 ~115 minecraft:stone strict
+setblock ~116 ~6 ~116 minecraft:mossy_cobblestone strict
+fill ~117 ~6 ~115 ~117 ~6 ~117 minecraft:cobblestone strict
+setblock ~96 ~6 ~117 minecraft:andesite strict
+setblock ~98 ~6 ~117 minecraft:andesite strict
+setblock ~97 ~6 ~117 minecraft:mossy_cobblestone strict
+setblock ~116 ~6 ~117 minecraft:andesite strict
+fill ~85 ~7 ~79 ~89 ~7 ~79 minecraft:smooth_sandstone strict
+setblock ~83 ~7 ~83 minecraft:lantern[hanging=true] strict
+setblock ~87 ~7 ~83 minecraft:lantern[hanging=true] strict
+fill ~86 ~7 ~86 ~87 ~7 ~86 minecraft:stripped_spruce_log strict
+fill ~83 ~7 ~92 ~90 ~7 ~92 minecraft:stone_bricks strict
+fill ~83 ~9 ~92 ~90 ~11 ~92 minecraft:stone_bricks strict
+setblock ~83 ~7 ~93 minecraft:lantern[hanging=true] strict
+setblock ~87 ~7 ~93 minecraft:dark_oak_planks strict
+setblock ~86 ~7 ~93 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~78 ~7 ~92 ~78 ~7 ~95 minecraft:stone_brick_slab strict
+setblock ~117 ~7 ~95 minecraft:stripped_oak_log strict
+setblock ~88 ~7 ~96 minecraft:lantern[hanging=true] strict
+setblock ~88 ~11 ~96 minecraft:lantern[hanging=true] strict
+setblock ~84 ~7 ~96 minecraft:lantern[hanging=true] strict
+setblock ~84 ~11 ~96 minecraft:lantern[hanging=true] strict
+setblock ~116 ~7 ~97 minecraft:lantern[hanging=true] strict
+setblock ~116 ~11 ~97 minecraft:lantern[hanging=true] strict
+setblock ~116 ~15 ~97 minecraft:lantern[hanging=true] strict
+fill ~101 ~7 ~98 ~105 ~7 ~98 minecraft:white_concrete strict
+setblock ~113 ~7 ~98 minecraft:oak_planks strict
+fill ~87 ~7 ~99 ~88 ~7 ~99 minecraft:stripped_dark_oak_log strict
+setblock ~113 ~7 ~99 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~116 ~7 ~101 minecraft:lantern[hanging=true] strict
+setblock ~116 ~11 ~101 minecraft:lantern[hanging=true] strict
+setblock ~116 ~15 ~101 minecraft:lantern[hanging=true] strict
+setblock ~113 ~7 ~102 minecraft:lantern[hanging=true] strict
+setblock ~103 ~7 ~102 minecraft:lantern[hanging=true] strict
+setblock ~99 ~7 ~102 minecraft:lantern[hanging=true] strict
+fill ~102 ~7 ~105 ~103 ~7 ~105 minecraft:stripped_cherry_log strict
+fill ~81 ~8 ~79 ~90 ~8 ~79 minecraft:stripped_spruce_log strict
+fill ~82 ~8 ~80 ~89 ~8 ~85 minecraft:spruce_planks strict
+fill ~81 ~8 ~80 ~81 ~8 ~85 minecraft:stripped_spruce_log strict
+fill ~90 ~8 ~80 ~90 ~8 ~85 minecraft:stripped_spruce_log strict
+fill ~81 ~8 ~86 ~90 ~8 ~86 minecraft:stripped_spruce_log strict
+fill ~82 ~8 ~92 ~91 ~8 ~92 minecraft:stripped_dark_oak_log strict
+fill ~82 ~12 ~92 ~91 ~12 ~92 minecraft:stripped_dark_oak_log strict
+fill ~88 ~8 ~93 ~90 ~8 ~93 minecraft:dark_oak_planks strict
+setblock ~83 ~8 ~93 minecraft:dark_oak_planks strict
+setblock ~87 ~8 ~93 minecraft:oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~112 ~8 ~95 ~117 ~8 ~95 minecraft:stripped_oak_log strict
+fill ~112 ~12 ~95 ~117 ~12 ~95 minecraft:stripped_oak_log strict
+fill ~112 ~16 ~95 ~117 ~16 ~95 minecraft:stripped_oak_log strict
+fill ~113 ~8 ~96 ~117 ~8 ~97 minecraft:oak_planks strict
+fill ~113 ~12 ~96 ~117 ~12 ~97 minecraft:oak_planks strict
+fill ~91 ~8 ~93 ~91 ~8 ~98 minecraft:stripped_dark_oak_log strict
+fill ~91 ~12 ~93 ~91 ~12 ~98 minecraft:stripped_dark_oak_log strict
+fill ~82 ~8 ~93 ~82 ~8 ~98 minecraft:stripped_dark_oak_log strict
+fill ~82 ~12 ~93 ~82 ~12 ~98 minecraft:stripped_dark_oak_log strict
+fill ~83 ~8 ~94 ~90 ~8 ~98 minecraft:dark_oak_planks strict
+setblock ~113 ~8 ~98 minecraft:oak_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~97 ~8 ~98 ~106 ~8 ~98 minecraft:stripped_cherry_log strict
+fill ~82 ~8 ~99 ~91 ~8 ~99 minecraft:stripped_dark_oak_log strict
+fill ~82 ~12 ~99 ~91 ~12 ~99 minecraft:stripped_dark_oak_log strict
+fill ~114 ~8 ~98 ~117 ~8 ~101 minecraft:oak_planks strict
+fill ~112 ~8 ~96 ~112 ~8 ~102 minecraft:stripped_oak_log strict
+fill ~112 ~12 ~96 ~112 ~12 ~102 minecraft:stripped_oak_log strict
+fill ~112 ~16 ~96 ~112 ~16 ~102 minecraft:stripped_oak_log strict
+fill ~113 ~8 ~102 ~117 ~8 ~102 minecraft:oak_planks strict
+fill ~113 ~12 ~102 ~117 ~12 ~102 minecraft:oak_planks strict
+fill ~112 ~8 ~103 ~117 ~8 ~103 minecraft:stripped_oak_log strict
+fill ~112 ~12 ~103 ~117 ~12 ~103 minecraft:stripped_oak_log strict
+fill ~112 ~16 ~103 ~117 ~16 ~103 minecraft:stripped_oak_log strict
+fill ~106 ~8 ~99 ~106 ~8 ~104 minecraft:stripped_cherry_log strict
+fill ~98 ~8 ~99 ~105 ~8 ~104 minecraft:cherry_planks strict
+fill ~97 ~8 ~99 ~97 ~8 ~104 minecraft:stripped_cherry_log strict
+fill ~97 ~8 ~105 ~106 ~8 ~105 minecraft:stripped_cherry_log strict
+fill ~80 ~9 ~78 ~91 ~9 ~78 minecraft:brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~90 ~9 ~79 ~90 ~9 ~86 minecraft:smooth_sandstone strict
+fill ~81 ~9 ~79 ~81 ~9 ~86 minecraft:smooth_sandstone strict
+fill ~80 ~9 ~87 ~91 ~9 ~87 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~97 ~9 ~92 ~99 ~11 ~92 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~96 ~9 ~93 ~100 ~9 ~93 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~99 ~9 ~94 ~100 ~9 ~94 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~90 ~9 ~94 minecraft:spruce_fence[east=true,west=false,south=false,north=false,waterlogged=false] strict
+setblock ~96 ~9 ~94 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~113 ~9 ~95 ~117 ~9 ~95 minecraft:white_terracotta strict
+fill ~113 ~13 ~95 ~117 ~13 ~95 minecraft:white_terracotta strict
+setblock ~83 ~9 ~95 minecraft:crafting_table strict
+fill ~96 ~9 ~95 ~100 ~10 ~95 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~116 ~9 ~96 minecraft:crafting_table strict
+setblock ~83 ~9 ~96 minecraft:spruce_fence[east=false,west=true,south=false,north=true,waterlogged=false] strict
+fill ~96 ~9 ~97 ~107 ~9 ~97 minecraft:cherry_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~114 ~9 ~98 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~86 ~9 ~98 minecraft:composter strict
+setblock ~90 ~9 ~98 minecraft:chest[facing=north,type=single,waterlogged=false] strict
+fill ~83 ~9 ~99 ~90 ~9 ~99 minecraft:stone_bricks strict
+fill ~114 ~9 ~99 ~114 ~9 ~101 minecraft:oak_planks strict
+fill ~97 ~9 ~98 ~97 ~9 ~105 minecraft:white_concrete strict
+fill ~106 ~9 ~98 ~106 ~9 ~105 minecraft:white_concrete strict
+fill ~96 ~9 ~106 ~107 ~9 ~106 minecraft:cherry_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~80 ~10 ~79 ~91 ~10 ~79 minecraft:brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~80 ~10 ~86 ~91 ~10 ~86 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~78 ~10 ~86 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~78 ~10 ~89 ~80 ~12 ~89 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~78 ~10 ~90 ~79 ~12 ~90 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~96 ~10 ~93 ~97 ~10 ~94 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~99 ~10 ~93 ~100 ~10 ~94 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~90 ~10 ~94 minecraft:spruce_pressure_plate strict
+fill ~117 ~10 ~95 ~117 ~11 ~95 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~117 ~14 ~95 ~117 ~15 ~95 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~83 ~10 ~96 minecraft:spruce_pressure_plate strict
+fill ~96 ~10 ~98 ~107 ~10 ~98 minecraft:cherry_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~114 ~10 ~99 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~87 ~10 ~99 ~88 ~11 ~99 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~114 ~10 ~100 ~114 ~10 ~101 minecraft:oak_planks strict
+fill ~117 ~10 ~103 ~117 ~11 ~103 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~117 ~14 ~103 ~117 ~15 ~103 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~113 ~10 ~103 ~116 ~11 ~103 minecraft:white_terracotta strict
+fill ~113 ~14 ~103 ~116 ~15 ~103 minecraft:white_terracotta strict
+fill ~96 ~10 ~105 ~107 ~10 ~105 minecraft:cherry_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~90 ~10 ~114 ~92 ~12 ~114 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~90 ~10 ~115 ~93 ~10 ~115 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~89 ~10 ~116 ~90 ~11 ~116 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~92 ~10 ~116 ~93 ~10 ~116 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~91 ~10 ~117 ~93 ~10 ~117 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~80 ~11 ~80 ~91 ~11 ~80 minecraft:brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~90 ~11 ~81 ~90 ~11 ~84 minecraft:smooth_sandstone strict
+fill ~81 ~11 ~81 ~81 ~11 ~84 minecraft:smooth_sandstone strict
+fill ~80 ~11 ~85 ~91 ~11 ~85 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~78 ~11 ~86 ~78 ~11 ~87 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~96 ~11 ~93 ~100 ~11 ~95 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~114 ~11 ~97 minecraft:lantern[hanging=true] strict
+fill ~96 ~11 ~99 ~107 ~11 ~99 minecraft:cherry_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~114 ~11 ~100 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~114 ~11 ~101 minecraft:oak_planks strict
+fill ~106 ~11 ~100 ~106 ~11 ~103 minecraft:white_concrete strict
+fill ~97 ~11 ~100 ~97 ~11 ~103 minecraft:white_concrete strict
+fill ~96 ~11 ~104 ~107 ~11 ~104 minecraft:cherry_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~89 ~11 ~115 ~93 ~11 ~115 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~92 ~11 ~116 ~93 ~11 ~117 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~80 ~12 ~81 ~91 ~12 ~81 minecraft:brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~90 ~12 ~82 ~90 ~12 ~83 minecraft:smooth_sandstone strict
+fill ~81 ~12 ~82 ~81 ~12 ~83 minecraft:smooth_sandstone strict
+fill ~80 ~12 ~84 ~91 ~12 ~84 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~78 ~12 ~86 ~78 ~12 ~88 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~97 ~12 ~93 ~99 ~12 ~95 minecraft:birch_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~83 ~12 ~93 ~90 ~12 ~98 minecraft:dark_oak_planks strict
+fill ~96 ~12 ~100 ~107 ~12 ~100 minecraft:cherry_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~115 ~12 ~98 ~117 ~12 ~101 minecraft:oak_planks strict
+fill ~113 ~12 ~98 ~113 ~12 ~101 minecraft:oak_planks strict
+setblock ~114 ~12 ~101 minecraft:oak_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~97 ~12 ~101 ~97 ~12 ~102 minecraft:white_concrete strict
+fill ~106 ~12 ~101 ~106 ~12 ~102 minecraft:white_concrete strict
+fill ~96 ~12 ~103 ~107 ~12 ~103 minecraft:cherry_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~89 ~12 ~115 ~93 ~12 ~116 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~91 ~12 ~117 ~92 ~12 ~117 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~80 ~13 ~82 ~91 ~13 ~82 minecraft:brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~80 ~13 ~83 ~91 ~13 ~83 minecraft:brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~78 ~13 ~87 ~78 ~13 ~88 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~78 ~13 ~89 ~79 ~13 ~89 minecraft:cherry_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~81 ~13 ~91 ~92 ~13 ~91 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~117 ~13 ~96 minecraft:flower_pot strict
+fill ~82 ~13 ~92 ~82 ~13 ~99 minecraft:stone_bricks strict
+fill ~91 ~13 ~92 ~91 ~13 ~99 minecraft:stone_bricks strict
+fill ~81 ~13 ~100 ~92 ~13 ~100 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~96 ~13 ~101 ~107 ~13 ~101 minecraft:cherry_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~96 ~13 ~102 ~107 ~13 ~102 minecraft:cherry_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~90 ~13 ~115 ~92 ~13 ~116 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+setblock ~92 ~13 ~117 minecraft:oak_leaves[persistent=true,distance=1,waterlogged=false] strict
+fill ~81 ~14 ~92 ~92 ~14 ~92 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~81 ~14 ~99 ~92 ~14 ~99 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~81 ~15 ~93 ~92 ~15 ~93 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~82 ~15 ~94 ~82 ~15 ~97 minecraft:stone_bricks strict
+fill ~91 ~15 ~94 ~91 ~15 ~97 minecraft:stone_bricks strict
+fill ~81 ~15 ~98 ~92 ~15 ~98 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~81 ~16 ~94 ~92 ~16 ~94 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~82 ~16 ~95 ~82 ~16 ~96 minecraft:stone_bricks strict
+fill ~91 ~16 ~95 ~91 ~16 ~96 minecraft:stone_bricks strict
+fill ~81 ~16 ~97 ~92 ~16 ~97 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~113 ~16 ~96 ~117 ~16 ~102 minecraft:oak_planks strict
+fill ~112 ~17 ~94 ~117 ~17 ~94 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~111 ~17 ~94 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~81 ~17 ~95 ~92 ~17 ~95 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~81 ~17 ~96 ~92 ~17 ~96 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~111 ~17 ~95 ~111 ~17 ~103 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~112 ~17 ~104 ~117 ~17 ~104 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~111 ~17 ~104 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~112 ~18 ~95 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~113 ~18 ~95 ~117 ~18 ~95 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~113 ~18 ~96 ~117 ~18 ~102 minecraft:dark_oak_planks strict
+fill ~112 ~18 ~96 ~112 ~18 ~102 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~113 ~18 ~103 ~117 ~18 ~103 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~112 ~18 ~103 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
+fill ~114 ~19 ~96 ~117 ~19 ~96 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~113 ~19 ~96 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~113 ~19 ~97 ~113 ~19 ~101 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~114 ~19 ~97 ~117 ~19 ~101 minecraft:dark_oak_planks strict
+setblock ~113 ~19 ~102 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
+fill ~114 ~19 ~102 ~117 ~19 ~102 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~114 ~20 ~97 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~115 ~20 ~97 ~117 ~20 ~97 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~114 ~20 ~98 ~114 ~20 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~115 ~20 ~98 ~117 ~20 ~100 minecraft:dark_oak_planks strict
+fill ~115 ~20 ~101 ~117 ~20 ~101 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~114 ~20 ~101 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~117 ~21 ~98 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left] strict
+setblock ~116 ~21 ~98 minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~115 ~21 ~98 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right] strict
+setblock ~116 ~21 ~99 minecraft:dark_oak_planks strict
+setblock ~115 ~21 ~99 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight] strict
+setblock ~117 ~21 ~99 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight] strict
+setblock ~117 ~21 ~100 minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right] strict
+setblock ~116 ~21 ~100 minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~115 ~21 ~100 minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~116 ~22 ~99 minecraft:dark_oak_slab strict

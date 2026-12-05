@@ -5,28 +5,23 @@ fill ~158 ~-22 ~38 ~202 ~-5 ~77 minecraft:air strict
 fill ~158 ~-4 ~38 ~202 ~0 ~77 minecraft:air strict
 fill ~158 ~-40 ~38 ~202 ~-40 ~77 minecraft:bedrock strict
 fill ~158 ~-39 ~38 ~202 ~-37 ~77 minecraft:deepslate strict
-fill ~167 ~-36 ~38 ~175 ~-29 ~43 minecraft:cobblestone strict
-fill ~176 ~-36 ~38 ~202 ~-31 ~43 minecraft:deepslate strict
-fill ~158 ~-36 ~38 ~166 ~-31 ~43 minecraft:deepslate strict
-fill ~158 ~-36 ~44 ~202 ~-31 ~73 minecraft:deepslate strict
+fill ~158 ~-36 ~38 ~202 ~-31 ~73 minecraft:deepslate strict
 fill ~158 ~-36 ~74 ~158 ~-28 ~74 minecraft:ladder[facing=west,waterlogged=false] strict
 fill ~160 ~-36 ~74 ~202 ~-31 ~74 minecraft:deepslate strict
 fill ~159 ~-36 ~74 ~159 ~-30 ~74 minecraft:stone strict
 fill ~158 ~-36 ~75 ~202 ~-31 ~77 minecraft:deepslate strict
+fill ~161 ~-30 ~38 ~181 ~-30 ~38 minecraft:deepslate strict
 fill ~158 ~-30 ~38 ~160 ~-30 ~38 minecraft:stone strict
 fill ~158 ~-15 ~38 ~160 ~-15 ~38 minecraft:stone strict
-fill ~176 ~-30 ~38 ~181 ~-30 ~38 minecraft:deepslate strict
-fill ~161 ~-30 ~38 ~166 ~-30 ~38 minecraft:deepslate strict
 fill ~182 ~-30 ~38 ~190 ~-30 ~38 minecraft:stone strict
 fill ~181 ~-30 ~39 ~190 ~-30 ~39 minecraft:stone strict
-fill ~176 ~-30 ~39 ~180 ~-30 ~39 minecraft:deepslate strict
+fill ~162 ~-30 ~39 ~180 ~-30 ~39 minecraft:deepslate strict
 fill ~191 ~-30 ~38 ~202 ~-27 ~42 minecraft:deepslate strict
 fill ~180 ~-30 ~40 ~190 ~-30 ~42 minecraft:stone strict
-fill ~162 ~-30 ~39 ~166 ~-30 ~43 minecraft:deepslate strict
 fill ~158 ~-30 ~39 ~161 ~-30 ~43 minecraft:stone strict
-fill ~176 ~-30 ~40 ~179 ~-30 ~43 minecraft:deepslate strict
-fill ~180 ~-30 ~43 ~189 ~-30 ~44 minecraft:stone strict
+fill ~162 ~-30 ~40 ~179 ~-30 ~43 minecraft:deepslate strict
 fill ~190 ~-30 ~43 ~202 ~-27 ~44 minecraft:deepslate strict
+fill ~180 ~-30 ~43 ~189 ~-30 ~44 minecraft:stone strict
 fill ~158 ~-30 ~44 ~160 ~-30 ~44 minecraft:stone strict
 fill ~158 ~-15 ~44 ~160 ~-15 ~44 minecraft:stone strict
 fill ~161 ~-30 ~44 ~179 ~-30 ~44 minecraft:deepslate strict
@@ -87,16 +82,15 @@ setblock ~190 ~-29 ~38 minecraft:coarse_dirt strict
 setblock ~182 ~-29 ~38 minecraft:gravel strict
 setblock ~186 ~-29 ~38 minecraft:coarse_dirt strict
 setblock ~159 ~-29 ~38 minecraft:coarse_dirt strict
-fill ~176 ~-29 ~38 ~181 ~-29 ~38 minecraft:stone strict
 setblock ~158 ~-29 ~38 minecraft:gravel strict
 fill ~187 ~-29 ~38 ~189 ~-29 ~38 minecraft:gravel strict
+fill ~160 ~-29 ~38 ~181 ~-29 ~38 minecraft:stone strict
 setblock ~183 ~-29 ~38 minecraft:coarse_dirt strict
-fill ~160 ~-29 ~38 ~166 ~-29 ~38 minecraft:stone strict
 fill ~189 ~-29 ~39 ~190 ~-29 ~39 minecraft:coarse_dirt strict
 fill ~158 ~-29 ~39 ~160 ~-29 ~39 minecraft:stone strict
+fill ~162 ~-29 ~39 ~180 ~-29 ~39 minecraft:stone strict
 setblock ~188 ~-29 ~39 minecraft:stone strict
 setblock ~161 ~-29 ~39 minecraft:gravel strict
-fill ~176 ~-29 ~39 ~180 ~-29 ~39 minecraft:stone strict
 fill ~185 ~-29 ~39 ~187 ~-29 ~39 minecraft:coarse_dirt strict
 fill ~181 ~-29 ~39 ~183 ~-29 ~39 minecraft:coarse_dirt strict
 fill ~184 ~-29 ~39 ~184 ~-29 ~40 minecraft:gravel strict
@@ -109,11 +103,11 @@ fill ~185 ~-29 ~40 ~187 ~-29 ~40 minecraft:stone strict
 setblock ~190 ~-29 ~40 minecraft:stone strict
 setblock ~183 ~-29 ~40 minecraft:coarse_dirt strict
 fill ~181 ~-29 ~40 ~182 ~-29 ~40 minecraft:gravel strict
-fill ~176 ~-29 ~40 ~179 ~-29 ~41 minecraft:stone strict
+fill ~162 ~-29 ~40 ~179 ~-29 ~41 minecraft:stone strict
 fill ~159 ~-29 ~41 ~161 ~-29 ~41 minecraft:gravel strict
 setblock ~190 ~-29 ~41 minecraft:coarse_dirt strict
-fill ~183 ~-29 ~41 ~184 ~-29 ~41 minecraft:coarse_dirt strict
 setblock ~187 ~-29 ~41 minecraft:stone strict
+fill ~183 ~-29 ~41 ~184 ~-29 ~41 minecraft:coarse_dirt strict
 fill ~180 ~-29 ~41 ~182 ~-29 ~41 minecraft:gravel strict
 setblock ~189 ~-29 ~41 minecraft:gravel strict
 setblock ~188 ~-29 ~41 minecraft:coarse_dirt strict
@@ -123,21 +117,20 @@ fill ~189 ~-29 ~42 ~190 ~-29 ~42 minecraft:coarse_dirt strict
 setblock ~182 ~-29 ~42 minecraft:gravel strict
 setblock ~160 ~-29 ~42 minecraft:gravel strict
 setblock ~159 ~-29 ~42 minecraft:coarse_dirt strict
-fill ~185 ~-29 ~42 ~185 ~-28 ~42 minecraft:stone strict
+fill ~162 ~-29 ~42 ~180 ~-29 ~42 minecraft:stone strict
+setblock ~185 ~-29 ~42 minecraft:stone strict
 setblock ~183 ~-29 ~42 minecraft:stone strict
 setblock ~186 ~-29 ~42 minecraft:gravel strict
 setblock ~181 ~-29 ~42 minecraft:coarse_dirt strict
 setblock ~161 ~-29 ~42 minecraft:coarse_dirt strict
 setblock ~187 ~-29 ~42 minecraft:coarse_dirt strict
-fill ~176 ~-29 ~42 ~180 ~-29 ~42 minecraft:stone strict
-fill ~184 ~-29 ~42 ~184 ~-28 ~42 minecraft:gravel strict
+setblock ~184 ~-29 ~42 minecraft:gravel strict
 setblock ~188 ~-29 ~42 minecraft:gravel strict
-fill ~162 ~-29 ~39 ~166 ~-29 ~43 minecraft:stone strict
+fill ~162 ~-29 ~43 ~179 ~-29 ~43 minecraft:stone strict
 fill ~159 ~-29 ~43 ~160 ~-29 ~43 minecraft:coarse_dirt strict
 setblock ~158 ~-29 ~43 minecraft:gravel strict
 fill ~180 ~-29 ~43 ~184 ~-29 ~43 minecraft:gravel strict
 setblock ~161 ~-29 ~43 minecraft:gravel strict
-fill ~176 ~-29 ~43 ~179 ~-29 ~43 minecraft:stone strict
 setblock ~189 ~-29 ~43 minecraft:gravel strict
 setblock ~188 ~-29 ~43 minecraft:coarse_dirt strict
 fill ~186 ~-29 ~43 ~187 ~-29 ~44 minecraft:gravel strict
@@ -321,69 +314,89 @@ setblock ~172 ~-29 ~77 minecraft:coarse_dirt strict
 fill ~158 ~-29 ~77 ~167 ~-29 ~77 minecraft:stone strict
 setblock ~162 ~-28 ~38 minecraft:gravel strict
 fill ~179 ~-28 ~38 ~181 ~-28 ~38 minecraft:gravel strict
+fill ~171 ~-28 ~38 ~174 ~-28 ~38 minecraft:gravel strict
+fill ~165 ~-28 ~38 ~167 ~-28 ~38 minecraft:gravel strict
+fill ~168 ~-28 ~38 ~170 ~-28 ~38 minecraft:coarse_dirt strict
 setblock ~161 ~-28 ~38 minecraft:coarse_dirt strict
 fill ~163 ~-28 ~38 ~164 ~-28 ~38 minecraft:coarse_dirt strict
-fill ~165 ~-28 ~38 ~166 ~-28 ~38 minecraft:gravel strict
 fill ~176 ~-28 ~38 ~178 ~-28 ~38 minecraft:stone strict
+fill ~175 ~-28 ~38 ~175 ~-28 ~39 minecraft:coarse_dirt strict
+setblock ~158 ~-28 ~39 minecraft:barrel[facing=up,open=false] strict
+setblock ~174 ~-28 ~39 minecraft:stone strict
+setblock ~168 ~-28 ~39 minecraft:stone strict
+setblock ~167 ~-28 ~39 minecraft:coarse_dirt strict
 fill ~164 ~-28 ~39 ~165 ~-28 ~39 minecraft:gravel strict
 setblock ~163 ~-28 ~39 minecraft:stone strict
-setblock ~184 ~-28 ~39 minecraft:cobblestone strict
 setblock ~180 ~-28 ~39 minecraft:coarse_dirt strict
 setblock ~179 ~-28 ~39 minecraft:stone strict
 setblock ~178 ~-28 ~39 minecraft:coarse_dirt strict
 setblock ~166 ~-28 ~39 minecraft:stone strict
-setblock ~186 ~-28 ~39 minecraft:stone strict
-fill ~159 ~-28 ~39 ~159 ~-17 ~39 minecraft:stripped_spruce_log[axis=y] strict
-setblock ~185 ~-28 ~39 minecraft:gravel strict
+fill ~171 ~-28 ~39 ~173 ~-28 ~39 minecraft:gravel strict
 setblock ~162 ~-28 ~39 minecraft:coarse_dirt strict
+setblock ~170 ~-28 ~39 minecraft:stone strict
+fill ~169 ~-28 ~39 ~169 ~-28 ~40 minecraft:coarse_dirt strict
 fill ~176 ~-28 ~39 ~177 ~-28 ~40 minecraft:gravel strict
-fill ~183 ~-28 ~40 ~184 ~-28 ~40 minecraft:stone strict
-fill ~163 ~-28 ~40 ~166 ~-28 ~40 minecraft:gravel strict
+setblock ~185 ~-28 ~40 minecraft:spruce_planks strict
 setblock ~162 ~-28 ~40 minecraft:stone strict
+setblock ~158 ~-28 ~40 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 setblock ~178 ~-28 ~40 minecraft:stone strict
+setblock ~170 ~-28 ~40 minecraft:gravel strict
+setblock ~171 ~-28 ~40 minecraft:coarse_dirt strict
 setblock ~179 ~-28 ~40 minecraft:gravel strict
-setblock ~185 ~-28 ~40 minecraft:cobblestone strict
-fill ~186 ~-28 ~40 ~186 ~-28 ~41 minecraft:gravel strict
-setblock ~166 ~-28 ~41 minecraft:coarse_dirt strict
-fill ~184 ~-28 ~41 ~185 ~-28 ~41 minecraft:stone strict
+fill ~174 ~-28 ~40 ~175 ~-28 ~40 minecraft:coarse_dirt strict
+setblock ~186 ~-28 ~40 minecraft:barrel[facing=up,open=false] strict
+setblock ~187 ~-28 ~40 minecraft:spruce_planks strict
+fill ~163 ~-28 ~40 ~168 ~-28 ~40 minecraft:gravel strict
+fill ~172 ~-28 ~40 ~173 ~-28 ~40 minecraft:gravel strict
+setblock ~169 ~-28 ~41 minecraft:stone strict
+fill ~170 ~-28 ~41 ~172 ~-28 ~41 minecraft:gravel strict
+fill ~173 ~-28 ~41 ~174 ~-28 ~41 minecraft:stone strict
 fill ~162 ~-28 ~41 ~164 ~-28 ~41 minecraft:stone strict
+setblock ~168 ~-28 ~41 minecraft:gravel strict
+setblock ~175 ~-28 ~41 minecraft:gravel strict
 fill ~178 ~-28 ~41 ~179 ~-28 ~41 minecraft:gravel strict
 setblock ~165 ~-28 ~41 minecraft:gravel strict
+fill ~166 ~-28 ~41 ~167 ~-28 ~41 minecraft:coarse_dirt strict
 setblock ~177 ~-28 ~41 minecraft:stone strict
-fill ~187 ~-28 ~40 ~187 ~-28 ~42 minecraft:stone strict
-fill ~183 ~-28 ~41 ~183 ~-28 ~42 minecraft:cobblestone strict
 fill ~176 ~-28 ~41 ~176 ~-28 ~42 minecraft:coarse_dirt strict
-setblock ~186 ~-28 ~42 minecraft:cobblestone strict
+fill ~170 ~-28 ~42 ~172 ~-28 ~42 minecraft:coarse_dirt strict
+setblock ~169 ~-28 ~42 minecraft:gravel strict
+setblock ~168 ~-28 ~42 minecraft:coarse_dirt strict
 setblock ~177 ~-28 ~42 minecraft:gravel strict
+fill ~165 ~-28 ~42 ~167 ~-28 ~42 minecraft:gravel strict
 setblock ~162 ~-28 ~42 minecraft:coarse_dirt strict
-setblock ~163 ~-28 ~42 minecraft:gravel strict
 fill ~178 ~-28 ~42 ~179 ~-28 ~42 minecraft:coarse_dirt strict
-fill ~159 ~-28 ~42 ~159 ~-17 ~42 minecraft:stripped_spruce_log[axis=y] strict
+setblock ~173 ~-28 ~42 minecraft:stone strict
+fill ~174 ~-28 ~42 ~175 ~-28 ~42 minecraft:gravel strict
 setblock ~164 ~-28 ~42 minecraft:coarse_dirt strict
-fill ~165 ~-28 ~42 ~166 ~-28 ~42 minecraft:gravel strict
-fill ~167 ~-28 ~38 ~175 ~-28 ~43 minecraft:spruce_planks strict
+setblock ~163 ~-28 ~42 minecraft:gravel strict
+setblock ~168 ~-28 ~43 minecraft:stone strict
+fill ~169 ~-28 ~43 ~170 ~-28 ~43 minecraft:gravel strict
 setblock ~179 ~-28 ~43 minecraft:coarse_dirt strict
 fill ~162 ~-28 ~43 ~164 ~-28 ~43 minecraft:gravel strict
-fill ~184 ~-28 ~43 ~186 ~-28 ~43 minecraft:cobblestone strict
+setblock ~167 ~-28 ~43 minecraft:gravel strict
+setblock ~172 ~-28 ~43 minecraft:stone strict
+setblock ~171 ~-28 ~43 minecraft:coarse_dirt strict
 fill ~165 ~-28 ~43 ~166 ~-28 ~43 minecraft:coarse_dirt strict
 setblock ~178 ~-28 ~43 minecraft:gravel strict
-fill ~176 ~-28 ~43 ~177 ~-28 ~43 minecraft:coarse_dirt strict
+fill ~173 ~-28 ~43 ~177 ~-28 ~43 minecraft:coarse_dirt strict
 fill ~163 ~-28 ~44 ~165 ~-28 ~44 minecraft:gravel strict
 setblock ~161 ~-28 ~44 minecraft:stone strict
-setblock ~169 ~-28 ~44 minecraft:cobblestone strict
 fill ~170 ~-28 ~44 ~173 ~-28 ~44 minecraft:coarse_dirt strict
 setblock ~176 ~-28 ~44 minecraft:gravel strict
 fill ~166 ~-28 ~44 ~167 ~-28 ~44 minecraft:stone strict
 fill ~177 ~-28 ~44 ~178 ~-28 ~44 minecraft:coarse_dirt strict
+fill ~168 ~-28 ~44 ~169 ~-28 ~44 minecraft:gravel strict
 setblock ~175 ~-28 ~44 minecraft:coarse_dirt strict
-setblock ~168 ~-28 ~44 minecraft:gravel strict
 setblock ~179 ~-28 ~44 minecraft:stone strict
 setblock ~174 ~-28 ~44 minecraft:gravel strict
 setblock ~162 ~-28 ~44 minecraft:coarse_dirt strict
+setblock ~184 ~-28 ~45 minecraft:chest[facing=west,type=single,waterlogged=false] strict
 fill ~164 ~-28 ~45 ~171 ~-28 ~45 minecraft:gravel strict
 fill ~162 ~-28 ~45 ~163 ~-28 ~45 minecraft:stone strict
 fill ~160 ~-28 ~45 ~161 ~-28 ~45 minecraft:gravel strict
 fill ~175 ~-28 ~45 ~176 ~-28 ~45 minecraft:gravel strict
+setblock ~185 ~-28 ~45 minecraft:barrel[facing=up,open=false] strict
 setblock ~174 ~-28 ~45 minecraft:coarse_dirt strict
 fill ~178 ~-28 ~45 ~179 ~-28 ~45 minecraft:coarse_dirt strict
 setblock ~173 ~-28 ~45 minecraft:stone strict
@@ -403,7 +416,7 @@ fill ~165 ~-28 ~46 ~166 ~-28 ~46 minecraft:coarse_dirt strict
 setblock ~179 ~-28 ~46 minecraft:stone strict
 setblock ~178 ~-28 ~46 minecraft:gravel strict
 fill ~163 ~-28 ~46 ~164 ~-28 ~46 minecraft:gravel strict
-setblock ~162 ~-28 ~47 minecraft:gravel strict
+fill ~162 ~-28 ~47 ~162 ~-27 ~47 minecraft:gravel strict
 setblock ~169 ~-28 ~47 minecraft:coarse_dirt strict
 setblock ~160 ~-28 ~47 minecraft:gravel strict
 fill ~174 ~-28 ~47 ~175 ~-28 ~47 minecraft:stone strict
@@ -430,7 +443,6 @@ setblock ~171 ~-28 ~48 minecraft:gravel strict
 fill ~175 ~-28 ~48 ~177 ~-28 ~48 minecraft:coarse_dirt strict
 setblock ~178 ~-28 ~48 minecraft:gravel strict
 fill ~166 ~-28 ~48 ~168 ~-28 ~48 minecraft:coarse_dirt strict
-fill ~179 ~-28 ~48 ~180 ~-28 ~49 minecraft:stone strict
 setblock ~173 ~-28 ~49 minecraft:coarse_dirt strict
 setblock ~164 ~-28 ~49 minecraft:gravel strict
 fill ~174 ~-28 ~49 ~175 ~-28 ~49 minecraft:stone strict
@@ -444,22 +456,21 @@ fill ~177 ~-28 ~49 ~178 ~-28 ~49 minecraft:gravel strict
 setblock ~158 ~-28 ~49 minecraft:stone strict
 setblock ~171 ~-28 ~49 minecraft:stone strict
 fill ~172 ~-28 ~49 ~172 ~-28 ~50 minecraft:gravel strict
+setblock ~176 ~-28 ~50 minecraft:gravel strict
+setblock ~158 ~-28 ~50 minecraft:coarse_dirt strict
 setblock ~168 ~-28 ~50 minecraft:coarse_dirt strict
+setblock ~163 ~-28 ~50 minecraft:stone strict
+fill ~177 ~-28 ~50 ~178 ~-28 ~50 minecraft:coarse_dirt strict
 setblock ~170 ~-28 ~50 minecraft:gravel strict
 setblock ~171 ~-28 ~50 minecraft:coarse_dirt strict
 fill ~165 ~-28 ~50 ~167 ~-28 ~50 minecraft:gravel strict
+setblock ~161 ~-28 ~50 minecraft:gravel strict
+fill ~174 ~-28 ~50 ~175 ~-28 ~50 minecraft:coarse_dirt strict
 setblock ~173 ~-28 ~50 minecraft:stone strict
+setblock ~169 ~-28 ~50 minecraft:stone strict
+setblock ~159 ~-28 ~50 minecraft:stone strict
 setblock ~164 ~-28 ~50 minecraft:coarse_dirt strict
 setblock ~162 ~-28 ~50 minecraft:coarse_dirt strict
-setblock ~158 ~-28 ~50 minecraft:coarse_dirt strict
-fill ~174 ~-28 ~50 ~175 ~-28 ~50 minecraft:coarse_dirt strict
-setblock ~169 ~-28 ~50 minecraft:stone strict
-setblock ~176 ~-28 ~50 minecraft:gravel strict
-fill ~177 ~-28 ~50 ~178 ~-28 ~50 minecraft:coarse_dirt strict
-setblock ~163 ~-28 ~50 minecraft:stone strict
-setblock ~161 ~-28 ~50 minecraft:gravel strict
-fill ~179 ~-28 ~50 ~179 ~-18 ~50 minecraft:stone strict
-setblock ~159 ~-28 ~50 minecraft:stone strict
 fill ~160 ~-28 ~50 ~160 ~-28 ~51 minecraft:coarse_dirt strict
 fill ~163 ~-28 ~51 ~165 ~-28 ~51 minecraft:gravel strict
 setblock ~170 ~-28 ~51 minecraft:stone strict
@@ -474,6 +485,7 @@ fill ~161 ~-28 ~51 ~162 ~-28 ~51 minecraft:stone strict
 fill ~174 ~-28 ~51 ~176 ~-28 ~51 minecraft:coarse_dirt strict
 fill ~158 ~-28 ~51 ~159 ~-28 ~52 minecraft:gravel strict
 setblock ~174 ~-28 ~52 minecraft:gravel strict
+fill ~179 ~-28 ~52 ~179 ~-19 ~52 minecraft:stripped_spruce_log[axis=y] strict
 setblock ~175 ~-28 ~52 minecraft:stone strict
 setblock ~170 ~-28 ~52 minecraft:coarse_dirt strict
 setblock ~169 ~-28 ~52 minecraft:gravel strict
@@ -482,15 +494,13 @@ setblock ~162 ~-28 ~52 minecraft:stone strict
 fill ~165 ~-28 ~52 ~168 ~-28 ~52 minecraft:coarse_dirt strict
 setblock ~161 ~-28 ~52 minecraft:coarse_dirt strict
 setblock ~160 ~-28 ~52 minecraft:stone strict
-fill ~173 ~-28 ~52 ~173 ~-16 ~52 minecraft:stone strict
+setblock ~173 ~-28 ~52 minecraft:stone strict
 setblock ~172 ~-28 ~52 minecraft:gravel strict
 setblock ~171 ~-28 ~52 minecraft:stone strict
 fill ~163 ~-28 ~52 ~164 ~-28 ~52 minecraft:gravel strict
 fill ~178 ~-28 ~52 ~178 ~-28 ~53 minecraft:gravel strict
-fill ~181 ~-28 ~53 ~181 ~-22 ~53 minecraft:stripped_spruce_log[axis=y] strict
 setblock ~158 ~-28 ~53 minecraft:coarse_dirt strict
 fill ~169 ~-28 ~53 ~173 ~-28 ~53 minecraft:coarse_dirt strict
-fill ~185 ~-28 ~53 ~185 ~-22 ~53 minecraft:stripped_spruce_log[axis=y] strict
 fill ~161 ~-28 ~53 ~162 ~-28 ~53 minecraft:gravel strict
 setblock ~168 ~-28 ~53 minecraft:gravel strict
 fill ~174 ~-28 ~53 ~176 ~-28 ~53 minecraft:gravel strict
@@ -524,9 +534,12 @@ setblock ~163 ~-28 ~55 minecraft:coarse_dirt strict
 fill ~165 ~-28 ~55 ~166 ~-28 ~55 minecraft:coarse_dirt strict
 setblock ~158 ~-28 ~55 minecraft:stone strict
 setblock ~167 ~-28 ~56 minecraft:coarse_dirt strict
+setblock ~183 ~-28 ~56 minecraft:spruce_planks strict
 setblock ~166 ~-28 ~56 minecraft:gravel strict
 setblock ~165 ~-28 ~56 minecraft:stone strict
+setblock ~182 ~-28 ~56 minecraft:barrel[facing=up,open=false] strict
 fill ~174 ~-28 ~56 ~177 ~-28 ~56 minecraft:gravel strict
+setblock ~181 ~-28 ~56 minecraft:spruce_planks strict
 fill ~171 ~-28 ~56 ~173 ~-28 ~56 minecraft:coarse_dirt strict
 fill ~162 ~-28 ~56 ~163 ~-28 ~56 minecraft:gravel strict
 fill ~159 ~-28 ~56 ~161 ~-28 ~56 minecraft:coarse_dirt strict
@@ -535,6 +548,7 @@ fill ~168 ~-28 ~56 ~170 ~-28 ~56 minecraft:gravel strict
 setblock ~174 ~-28 ~57 minecraft:stone strict
 fill ~175 ~-28 ~57 ~176 ~-28 ~57 minecraft:coarse_dirt strict
 setblock ~161 ~-28 ~57 minecraft:stone strict
+setblock ~181 ~-28 ~57 minecraft:barrel[facing=up,open=false] strict
 setblock ~160 ~-28 ~57 minecraft:gravel strict
 setblock ~159 ~-28 ~57 minecraft:coarse_dirt strict
 fill ~164 ~-28 ~57 ~168 ~-28 ~57 minecraft:coarse_dirt strict
@@ -573,10 +587,8 @@ fill ~170 ~-28 ~60 ~172 ~-28 ~60 minecraft:gravel strict
 setblock ~159 ~-28 ~60 minecraft:coarse_dirt strict
 setblock ~179 ~-28 ~60 minecraft:coarse_dirt strict
 setblock ~173 ~-28 ~60 minecraft:stone strict
-setblock ~182 ~-28 ~60 minecraft:barrel[facing=up,open=false] strict
 fill ~176 ~-28 ~60 ~178 ~-28 ~60 minecraft:gravel strict
 setblock ~175 ~-28 ~60 minecraft:coarse_dirt strict
-setblock ~181 ~-28 ~60 minecraft:spruce_planks strict
 setblock ~168 ~-28 ~60 minecraft:gravel strict
 setblock ~166 ~-28 ~60 minecraft:stone strict
 setblock ~165 ~-28 ~60 minecraft:gravel strict
@@ -648,17 +660,13 @@ fill ~183 ~-28 ~65 ~183 ~-28 ~66 minecraft:gravel strict
 fill ~176 ~-28 ~66 ~180 ~-28 ~66 minecraft:coarse_dirt strict
 setblock ~166 ~-28 ~66 minecraft:gravel strict
 setblock ~162 ~-28 ~66 minecraft:stone strict
-setblock ~170 ~-28 ~66 minecraft:spruce_planks strict
-setblock ~168 ~-28 ~66 minecraft:spruce_planks strict
 fill ~158 ~-28 ~66 ~161 ~-28 ~66 minecraft:gravel strict
 setblock ~165 ~-28 ~66 minecraft:coarse_dirt strict
 setblock ~182 ~-28 ~66 minecraft:stone strict
 setblock ~181 ~-28 ~66 minecraft:gravel strict
 fill ~174 ~-28 ~66 ~175 ~-28 ~66 minecraft:gravel strict
-setblock ~169 ~-28 ~66 minecraft:barrel[facing=up,open=false] strict
 setblock ~163 ~-28 ~66 minecraft:gravel strict
 fill ~175 ~-28 ~67 ~176 ~-28 ~67 minecraft:coarse_dirt strict
-setblock ~168 ~-28 ~67 minecraft:barrel[facing=up,open=false] strict
 setblock ~180 ~-28 ~67 minecraft:stone strict
 setblock ~179 ~-28 ~67 minecraft:coarse_dirt strict
 fill ~159 ~-28 ~67 ~160 ~-28 ~67 minecraft:coarse_dirt strict
@@ -676,6 +684,7 @@ setblock ~182 ~-28 ~68 minecraft:stone strict
 setblock ~175 ~-28 ~68 minecraft:gravel strict
 fill ~176 ~-28 ~68 ~179 ~-28 ~68 minecraft:coarse_dirt strict
 fill ~160 ~-28 ~68 ~163 ~-28 ~68 minecraft:gravel strict
+fill ~167 ~-28 ~69 ~167 ~-18 ~69 minecraft:stripped_spruce_log[axis=y] strict
 setblock ~158 ~-28 ~69 minecraft:coarse_dirt strict
 fill ~160 ~-28 ~69 ~161 ~-28 ~69 minecraft:gravel strict
 fill ~182 ~-28 ~69 ~183 ~-28 ~69 minecraft:stone strict
@@ -698,7 +707,7 @@ setblock ~177 ~-28 ~70 minecraft:stone strict
 setblock ~183 ~-28 ~70 minecraft:coarse_dirt strict
 fill ~181 ~-28 ~70 ~182 ~-28 ~70 minecraft:gravel strict
 fill ~163 ~-28 ~70 ~164 ~-28 ~70 minecraft:gravel strict
-fill ~184 ~-28 ~59 ~202 ~-27 ~71 minecraft:deepslate strict
+fill ~184 ~-28 ~59 ~202 ~-28 ~71 minecraft:deepslate strict
 setblock ~160 ~-28 ~71 minecraft:gravel strict
 setblock ~176 ~-28 ~71 minecraft:stone strict
 setblock ~158 ~-28 ~71 minecraft:gravel strict
@@ -725,7 +734,10 @@ fill ~178 ~-28 ~73 ~180 ~-28 ~73 minecraft:gravel strict
 setblock ~159 ~-28 ~73 minecraft:stone strict
 fill ~164 ~-28 ~72 ~164 ~-28 ~74 minecraft:gravel strict
 fill ~159 ~-28 ~74 ~160 ~-28 ~74 minecraft:stone strict
+fill ~166 ~-28 ~74 ~166 ~-19 ~74 minecraft:stripped_spruce_log[axis=y] strict
 fill ~161 ~-28 ~74 ~163 ~-28 ~74 minecraft:coarse_dirt strict
+setblock ~170 ~-28 ~74 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~171 ~-28 ~74 minecraft:barrel[facing=up,open=false] strict
 fill ~160 ~-28 ~75 ~164 ~-28 ~75 minecraft:gravel strict
 fill ~158 ~-28 ~75 ~158 ~-28 ~76 minecraft:gravel strict
 fill ~159 ~-28 ~75 ~159 ~-28 ~76 minecraft:coarse_dirt strict
@@ -739,125 +751,132 @@ setblock ~163 ~-28 ~77 minecraft:stone strict
 fill ~158 ~-28 ~77 ~161 ~-28 ~77 minecraft:coarse_dirt strict
 setblock ~165 ~-28 ~77 minecraft:gravel strict
 setblock ~164 ~-28 ~77 minecraft:coarse_dirt strict
-setblock ~174 ~-27 ~39 minecraft:flower_pot strict
-setblock ~186 ~-27 ~39 minecraft:gravel strict
-fill ~170 ~-27 ~40 ~172 ~-27 ~40 minecraft:red_carpet strict
-setblock ~185 ~-27 ~40 minecraft:stone strict
-fill ~183 ~-27 ~40 ~184 ~-27 ~40 minecraft:gravel strict
-setblock ~168 ~-27 ~40 minecraft:composter strict
-fill ~187 ~-27 ~40 ~187 ~-27 ~41 minecraft:gravel strict
-fill ~186 ~-27 ~40 ~186 ~-27 ~41 minecraft:cobblestone strict
-setblock ~168 ~-27 ~41 minecraft:furnace[facing=east] strict
-setblock ~174 ~-27 ~41 minecraft:barrel[facing=up] strict
-setblock ~185 ~-27 ~41 minecraft:gravel strict
-setblock ~183 ~-27 ~41 minecraft:gravel strict
-fill ~167 ~-27 ~38 ~167 ~-27 ~42 minecraft:spruce_planks strict
-fill ~167 ~-21 ~38 ~167 ~-21 ~42 minecraft:spruce_planks strict
-fill ~175 ~-27 ~38 ~175 ~-27 ~42 minecraft:spruce_planks strict
-fill ~175 ~-21 ~38 ~175 ~-21 ~42 minecraft:spruce_planks strict
-fill ~184 ~-27 ~41 ~184 ~-27 ~42 minecraft:stone strict
-setblock ~173 ~-27 ~42 minecraft:chest[facing=north,type=single,waterlogged=false] strict
-setblock ~187 ~-27 ~42 minecraft:cobblestone strict
-setblock ~185 ~-27 ~42 minecraft:cobblestone strict
-setblock ~186 ~-27 ~42 minecraft:stone strict
-fill ~167 ~-27 ~43 ~167 ~-24 ~43 minecraft:stripped_spruce_log strict
-fill ~170 ~-27 ~43 ~174 ~-27 ~43 minecraft:spruce_planks strict
-fill ~168 ~-27 ~43 ~168 ~-26 ~43 minecraft:spruce_planks strict
-fill ~175 ~-27 ~43 ~175 ~-24 ~43 minecraft:stripped_spruce_log strict
-setblock ~185 ~-27 ~43 minecraft:gravel strict
-setblock ~186 ~-27 ~43 minecraft:cobblestone strict
-fill ~162 ~-27 ~47 ~162 ~-16 ~47 minecraft:stripped_spruce_log[axis=y] strict
-setblock ~170 ~-27 ~47 minecraft:spruce_planks strict
-setblock ~168 ~-27 ~47 minecraft:spruce_planks strict
-fill ~158 ~-27 ~47 ~158 ~-16 ~47 minecraft:stripped_spruce_log[axis=y] strict
-setblock ~169 ~-27 ~47 minecraft:barrel[facing=up,open=false] strict
-fill ~179 ~-27 ~48 ~180 ~-18 ~48 minecraft:stone strict
-setblock ~165 ~-27 ~48 minecraft:chest[facing=east,type=single,waterlogged=false] strict
-setblock ~164 ~-27 ~48 minecraft:barrel[facing=up,open=false] strict
-fill ~178 ~-27 ~49 ~180 ~-18 ~49 minecraft:stone strict
-fill ~172 ~-27 ~53 ~174 ~-16 ~54 minecraft:stone strict
-fill ~165 ~-27 ~56 ~165 ~-16 ~56 minecraft:stripped_spruce_log[axis=y] strict
-fill ~161 ~-27 ~56 ~161 ~-16 ~56 minecraft:stripped_spruce_log[axis=y] strict
-fill ~176 ~-27 ~57 ~176 ~-17 ~57 minecraft:stripped_spruce_log[axis=y] strict
-fill ~172 ~-27 ~57 ~172 ~-17 ~57 minecraft:stripped_spruce_log[axis=y] strict
-setblock ~161 ~-27 ~59 minecraft:gravel strict
-setblock ~159 ~-27 ~59 minecraft:coal_ore strict
-setblock ~160 ~-27 ~59 minecraft:stone strict
-setblock ~160 ~-27 ~60 minecraft:gravel strict
-setblock ~161 ~-27 ~60 minecraft:cobblestone strict
-setblock ~181 ~-27 ~60 minecraft:coal_block strict
-fill ~159 ~-27 ~60 ~159 ~-27 ~61 minecraft:cobblestone strict
-setblock ~161 ~-27 ~61 minecraft:gravel strict
-setblock ~160 ~-27 ~61 minecraft:stone strict
-fill ~170 ~-27 ~63 ~170 ~-17 ~63 minecraft:stripped_spruce_log[axis=y] strict
-fill ~174 ~-27 ~63 ~174 ~-17 ~63 minecraft:stripped_spruce_log[axis=y] strict
-fill ~160 ~-27 ~64 ~160 ~-17 ~64 minecraft:stripped_spruce_log[axis=y] strict
-fill ~164 ~-27 ~64 ~164 ~-17 ~64 minecraft:stripped_spruce_log[axis=y] strict
-fill ~168 ~-27 ~66 ~169 ~-27 ~66 minecraft:barrel[facing=up,open=false] strict
-setblock ~178 ~-27 ~67 minecraft:gravel strict
-fill ~177 ~-27 ~67 ~177 ~-27 ~68 minecraft:cobblestone strict
-setblock ~176 ~-27 ~68 minecraft:gravel strict
-setblock ~164 ~-27 ~68 minecraft:spruce_planks strict
-setblock ~162 ~-27 ~68 minecraft:spruce_planks strict
-setblock ~178 ~-27 ~68 minecraft:stone strict
-setblock ~163 ~-27 ~68 minecraft:barrel[facing=up,open=false] strict
-setblock ~158 ~-27 ~69 minecraft:spruce_planks strict
-fill ~176 ~-27 ~69 ~178 ~-27 ~69 minecraft:gravel strict
+setblock ~171 ~-27 ~38 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~172 ~-27 ~38 minecraft:barrel[facing=up,open=false] strict
+fill ~179 ~-27 ~39 ~179 ~-17 ~39 minecraft:stripped_spruce_log[axis=y] strict
+fill ~168 ~-27 ~39 ~168 ~-16 ~39 minecraft:stripped_spruce_log[axis=y] strict
+fill ~175 ~-27 ~39 ~175 ~-17 ~39 minecraft:stripped_spruce_log[axis=y] strict
+fill ~164 ~-27 ~39 ~164 ~-16 ~39 minecraft:stripped_spruce_log[axis=y] strict
+fill ~185 ~-27 ~40 ~186 ~-27 ~40 minecraft:barrel[facing=up,open=false] strict
+setblock ~177 ~-27 ~43 minecraft:barrel[facing=up,open=false] strict
+setblock ~176 ~-27 ~43 minecraft:spruce_planks strict
+setblock ~178 ~-27 ~43 minecraft:spruce_planks strict
+fill ~163 ~-27 ~44 ~163 ~-16 ~44 minecraft:stripped_spruce_log[axis=y] strict
+setblock ~176 ~-27 ~44 minecraft:barrel[facing=up,open=false] strict
+fill ~167 ~-27 ~44 ~167 ~-16 ~44 minecraft:stripped_spruce_log[axis=y] strict
+setblock ~161 ~-27 ~47 minecraft:cobblestone strict
+setblock ~163 ~-27 ~47 minecraft:stone strict
+fill ~171 ~-27 ~48 ~171 ~-17 ~48 minecraft:stripped_spruce_log[axis=y] strict
+fill ~175 ~-27 ~48 ~175 ~-17 ~48 minecraft:stripped_spruce_log[axis=y] strict
+fill ~161 ~-27 ~48 ~162 ~-27 ~48 minecraft:stone strict
+setblock ~163 ~-27 ~48 minecraft:gravel strict
+setblock ~163 ~-27 ~49 minecraft:coal_ore strict
+setblock ~162 ~-27 ~49 minecraft:gravel strict
+setblock ~161 ~-27 ~49 minecraft:coal_ore strict
+setblock ~166 ~-27 ~51 minecraft:chest[facing=east,type=single,waterlogged=false] strict
+setblock ~165 ~-27 ~51 minecraft:barrel[facing=up,open=false] strict
+fill ~175 ~-27 ~52 ~175 ~-19 ~52 minecraft:stripped_spruce_log[axis=y] strict
+fill ~181 ~-27 ~56 ~182 ~-27 ~56 minecraft:barrel[facing=up,open=false] strict
+fill ~167 ~-27 ~56 ~167 ~-16 ~56 minecraft:stripped_spruce_log[axis=y] strict
+setblock ~175 ~-27 ~56 minecraft:barrel[facing=up,open=false] strict
+setblock ~174 ~-27 ~56 minecraft:spruce_planks strict
+fill ~163 ~-27 ~56 ~163 ~-16 ~56 minecraft:stripped_spruce_log[axis=y] strict
+fill ~178 ~-27 ~59 ~178 ~-18 ~59 minecraft:stripped_spruce_log[axis=y] strict
+fill ~174 ~-27 ~59 ~174 ~-18 ~59 minecraft:stripped_spruce_log[axis=y] strict
+fill ~160 ~-27 ~60 ~160 ~-16 ~60 minecraft:stripped_spruce_log[axis=y] strict
+fill ~167 ~-27 ~61 ~168 ~-27 ~61 minecraft:gravel strict
+fill ~166 ~-27 ~62 ~166 ~-26 ~62 minecraft:gravel strict
+setblock ~165 ~-27 ~62 minecraft:stone strict
+fill ~168 ~-27 ~62 ~168 ~-26 ~62 minecraft:cobblestone strict
+fill ~167 ~-27 ~62 ~167 ~-27 ~63 minecraft:stone strict
+setblock ~161 ~-27 ~63 minecraft:barrel[facing=up,open=false] strict
+setblock ~162 ~-27 ~63 minecraft:spruce_planks strict
+setblock ~160 ~-27 ~63 minecraft:spruce_planks strict
+fill ~168 ~-27 ~63 ~169 ~-27 ~63 minecraft:cobblestone strict
+fill ~166 ~-27 ~63 ~166 ~-26 ~63 minecraft:cobblestone strict
+fill ~176 ~-27 ~63 ~177 ~-18 ~63 minecraft:stone strict
+setblock ~165 ~-27 ~63 minecraft:gravel strict
+setblock ~165 ~-27 ~64 minecraft:cobblestone strict
+setblock ~166 ~-27 ~64 minecraft:stone strict
+fill ~167 ~-27 ~64 ~169 ~-27 ~64 minecraft:cobblestone strict
+fill ~176 ~-27 ~64 ~178 ~-19 ~64 minecraft:stone strict
+fill ~166 ~-27 ~65 ~167 ~-27 ~65 minecraft:cobblestone strict
+fill ~176 ~-27 ~65 ~177 ~-18 ~65 minecraft:stone strict
+setblock ~168 ~-27 ~65 minecraft:stone strict
+fill ~184 ~-27 ~59 ~202 ~-27 ~67 minecraft:deepslate strict
+fill ~184 ~-27 ~68 ~184 ~-27 ~69 minecraft:deepslate_redstone_ore strict
+fill ~185 ~-27 ~68 ~202 ~-27 ~69 minecraft:deepslate strict
+fill ~163 ~-27 ~69 ~163 ~-18 ~69 minecraft:stripped_spruce_log[axis=y] strict
+fill ~160 ~-27 ~70 ~160 ~-16 ~70 minecraft:stripped_spruce_log[axis=y] strict
+fill ~177 ~-27 ~70 ~177 ~-22 ~70 minecraft:stripped_spruce_log[axis=y] strict
+fill ~181 ~-27 ~70 ~181 ~-22 ~70 minecraft:stripped_spruce_log[axis=y] strict
+fill ~184 ~-27 ~70 ~202 ~-27 ~71 minecraft:deepslate strict
 setblock ~183 ~-27 ~71 minecraft:gravel strict
-fill ~167 ~-26 ~38 ~167 ~-24 ~39 minecraft:spruce_planks strict
-fill ~175 ~-26 ~38 ~175 ~-24 ~39 minecraft:spruce_planks strict
-fill ~175 ~-26 ~40 ~175 ~-24 ~41 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~167 ~-26 ~40 ~167 ~-24 ~41 minecraft:glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~191 ~-26 ~38 ~202 ~-26 ~42 minecraft:stone strict
-fill ~167 ~-26 ~42 ~167 ~-24 ~42 minecraft:spruce_planks strict
-fill ~175 ~-26 ~42 ~175 ~-24 ~42 minecraft:spruce_planks strict
-fill ~174 ~-26 ~43 ~174 ~-24 ~43 minecraft:spruce_planks strict
-fill ~170 ~-26 ~43 ~171 ~-26 ~43 minecraft:spruce_planks strict
-fill ~172 ~-26 ~43 ~173 ~-24 ~43 minecraft:glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~190 ~-26 ~43 ~202 ~-26 ~44 minecraft:stone strict
-fill ~168 ~-26 ~47 ~169 ~-26 ~47 minecraft:barrel[facing=up,open=false] strict
+fill ~162 ~-27 ~74 ~162 ~-19 ~74 minecraft:stripped_spruce_log[axis=y] strict
+setblock ~164 ~-27 ~77 minecraft:spruce_planks strict
+setblock ~165 ~-27 ~77 minecraft:barrel[facing=up,open=false] strict
+fill ~191 ~-26 ~38 ~202 ~-26 ~39 minecraft:stone strict
+fill ~191 ~-23 ~38 ~202 ~-23 ~39 minecraft:stone strict
+setblock ~191 ~-26 ~40 minecraft:coal_ore strict
+fill ~192 ~-26 ~40 ~202 ~-26 ~40 minecraft:stone strict
+fill ~191 ~-26 ~41 ~202 ~-26 ~41 minecraft:stone strict
+setblock ~191 ~-26 ~42 minecraft:coal_ore strict
+fill ~192 ~-26 ~42 ~202 ~-26 ~42 minecraft:stone strict
+fill ~176 ~-26 ~43 ~177 ~-26 ~43 minecraft:barrel[facing=up,open=false] strict
+fill ~190 ~-26 ~43 ~202 ~-25 ~44 minecraft:stone strict
+setblock ~162 ~-26 ~47 minecraft:cobblestone strict
 fill ~189 ~-26 ~45 ~202 ~-25 ~48 minecraft:stone strict
+fill ~162 ~-26 ~48 ~163 ~-26 ~48 minecraft:cobblestone strict
 fill ~188 ~-26 ~49 ~202 ~-25 ~52 minecraft:stone strict
 fill ~187 ~-26 ~53 ~202 ~-24 ~54 minecraft:stone strict
 fill ~186 ~-26 ~55 ~202 ~-24 ~56 minecraft:stone strict
+setblock ~174 ~-26 ~56 minecraft:coal_block strict
 fill ~185 ~-26 ~57 ~202 ~-24 ~58 minecraft:stone strict
-setblock ~159 ~-26 ~60 minecraft:coal_ore strict
-setblock ~160 ~-26 ~60 minecraft:cobblestone strict
-setblock ~177 ~-26 ~67 minecraft:stone strict
-fill ~162 ~-26 ~68 ~163 ~-26 ~68 minecraft:barrel[facing=up,open=false] strict
-setblock ~177 ~-26 ~68 minecraft:gravel strict
-fill ~184 ~-26 ~59 ~202 ~-25 ~71 minecraft:stone strict
+fill ~160 ~-26 ~63 ~161 ~-26 ~63 minecraft:barrel[facing=up,open=false] strict
+fill ~167 ~-26 ~61 ~167 ~-26 ~64 minecraft:stone strict
+fill ~168 ~-26 ~63 ~168 ~-26 ~64 minecraft:gravel strict
+setblock ~166 ~-26 ~64 minecraft:gravel strict
+fill ~184 ~-26 ~59 ~202 ~-26 ~67 minecraft:stone strict
+fill ~184 ~-26 ~68 ~184 ~-26 ~70 minecraft:redstone_ore strict
+fill ~185 ~-26 ~68 ~202 ~-26 ~70 minecraft:stone strict
 fill ~174 ~-26 ~71 ~174 ~-25 ~71 minecraft:stone strict
+fill ~184 ~-26 ~71 ~202 ~-26 ~71 minecraft:stone strict
 fill ~173 ~-26 ~72 ~175 ~-25 ~72 minecraft:stone strict
 fill ~183 ~-26 ~72 ~202 ~-23 ~72 minecraft:stone strict
 fill ~173 ~-26 ~73 ~177 ~-25 ~73 minecraft:stone strict
 fill ~182 ~-26 ~73 ~202 ~-24 ~73 minecraft:stone strict
 fill ~173 ~-26 ~74 ~202 ~-26 ~75 minecraft:stone strict
 fill ~174 ~-26 ~76 ~202 ~-26 ~77 minecraft:stone strict
-fill ~191 ~-25 ~38 ~202 ~-24 ~41 minecraft:stone strict
-fill ~168 ~-25 ~43 ~171 ~-24 ~43 minecraft:spruce_planks strict
-fill ~190 ~-25 ~42 ~202 ~-24 ~44 minecraft:stone strict
+setblock ~164 ~-26 ~77 minecraft:coal_block strict
+fill ~191 ~-25 ~38 ~202 ~-25 ~40 minecraft:stone strict
+setblock ~191 ~-25 ~41 minecraft:coal_ore strict
+fill ~192 ~-25 ~41 ~202 ~-25 ~41 minecraft:stone strict
+fill ~191 ~-25 ~42 ~202 ~-25 ~42 minecraft:stone strict
+setblock ~190 ~-25 ~42 minecraft:coal_ore strict
+fill ~184 ~-25 ~59 ~202 ~-25 ~66 minecraft:stone strict
+setblock ~184 ~-25 ~67 minecraft:redstone_ore strict
+fill ~185 ~-25 ~67 ~202 ~-25 ~67 minecraft:stone strict
+fill ~184 ~-25 ~68 ~202 ~-25 ~71 minecraft:stone strict
 fill ~173 ~-25 ~74 ~202 ~-25 ~76 minecraft:stone strict
 fill ~174 ~-25 ~77 ~202 ~-23 ~77 minecraft:stone strict
-setblock ~173 ~-24 ~40 minecraft:lantern[hanging=true] strict
-setblock ~169 ~-24 ~40 minecraft:lantern[hanging=true] strict
+fill ~191 ~-24 ~38 ~202 ~-24 ~41 minecraft:stone strict
+fill ~190 ~-24 ~42 ~202 ~-24 ~44 minecraft:stone strict
 fill ~189 ~-24 ~45 ~202 ~-24 ~47 minecraft:stone strict
 fill ~188 ~-24 ~48 ~202 ~-24 ~52 minecraft:stone strict
 fill ~184 ~-24 ~59 ~202 ~-24 ~62 minecraft:stone strict
 fill ~183 ~-24 ~63 ~202 ~-24 ~63 minecraft:stone strict
 fill ~183 ~-20 ~63 ~202 ~-20 ~63 minecraft:stone strict
-fill ~184 ~-24 ~64 ~202 ~-24 ~71 minecraft:stone strict
+fill ~184 ~-24 ~64 ~202 ~-24 ~65 minecraft:stone strict
+setblock ~184 ~-24 ~66 minecraft:redstone_ore strict
+fill ~185 ~-24 ~66 ~202 ~-24 ~66 minecraft:stone strict
+fill ~184 ~-24 ~67 ~202 ~-24 ~71 minecraft:stone strict
+fill ~184 ~-22 ~67 ~202 ~-22 ~71 minecraft:stone strict
 fill ~173 ~-24 ~71 ~174 ~-24 ~71 minecraft:stone strict
 fill ~172 ~-24 ~72 ~176 ~-23 ~72 minecraft:stone strict
 fill ~172 ~-24 ~73 ~177 ~-24 ~73 minecraft:stone strict
 fill ~172 ~-24 ~74 ~202 ~-24 ~74 minecraft:stone strict
 fill ~173 ~-24 ~75 ~202 ~-24 ~76 minecraft:stone strict
-fill ~191 ~-23 ~38 ~202 ~-23 ~39 minecraft:stone strict
-fill ~175 ~-23 ~38 ~175 ~-23 ~42 minecraft:stripped_spruce_log strict
-fill ~167 ~-23 ~38 ~167 ~-23 ~42 minecraft:stripped_spruce_log strict
-fill ~168 ~-23 ~38 ~174 ~-23 ~42 minecraft:spruce_planks strict
 fill ~190 ~-23 ~40 ~202 ~-23 ~43 minecraft:stone strict
-fill ~167 ~-23 ~43 ~175 ~-23 ~43 minecraft:stripped_spruce_log strict
 fill ~189 ~-23 ~44 ~202 ~-23 ~46 minecraft:stone strict
 fill ~188 ~-23 ~47 ~202 ~-23 ~51 minecraft:stone strict
 fill ~187 ~-23 ~52 ~202 ~-23 ~53 minecraft:stone strict
@@ -872,17 +891,13 @@ fill ~181 ~-23 ~73 ~202 ~-23 ~73 minecraft:stone strict
 fill ~172 ~-23 ~74 ~202 ~-23 ~75 minecraft:stone strict
 fill ~173 ~-23 ~76 ~202 ~-23 ~76 minecraft:stone strict
 fill ~190 ~-22 ~38 ~202 ~-22 ~42 minecraft:stone strict
-fill ~167 ~-22 ~38 ~167 ~-22 ~43 minecraft:spruce_planks strict
-fill ~175 ~-22 ~38 ~175 ~-22 ~43 minecraft:spruce_planks strict
-fill ~166 ~-22 ~44 ~176 ~-22 ~44 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
 fill ~189 ~-22 ~43 ~202 ~-22 ~45 minecraft:stone strict
 fill ~188 ~-22 ~46 ~202 ~-22 ~49 minecraft:stone strict
 fill ~187 ~-22 ~50 ~202 ~-22 ~53 minecraft:stone strict
-setblock ~183 ~-22 ~53 minecraft:lantern[hanging=true] strict
 fill ~184 ~-22 ~58 ~202 ~-22 ~59 minecraft:stone strict
 fill ~183 ~-22 ~60 ~202 ~-22 ~66 minecraft:stone strict
+setblock ~179 ~-22 ~70 minecraft:lantern[hanging=true] strict
 fill ~173 ~-22 ~70 ~174 ~-22 ~70 minecraft:stone strict
-fill ~184 ~-22 ~67 ~202 ~-22 ~71 minecraft:stone strict
 fill ~172 ~-22 ~71 ~176 ~-22 ~71 minecraft:stone strict
 fill ~172 ~-22 ~72 ~177 ~-22 ~72 minecraft:stone strict
 fill ~182 ~-22 ~72 ~202 ~-21 ~72 minecraft:stone strict
@@ -892,10 +907,8 @@ fill ~189 ~-21 ~38 ~202 ~-21 ~41 minecraft:stone strict
 fill ~190 ~-21 ~42 ~202 ~-21 ~42 minecraft:stone strict
 setblock ~189 ~-21 ~42 minecraft:glowstone strict
 fill ~189 ~-21 ~43 ~202 ~-21 ~43 minecraft:stone strict
-fill ~166 ~-21 ~43 ~176 ~-21 ~43 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
 fill ~188 ~-21 ~44 ~202 ~-21 ~47 minecraft:stone strict
 fill ~187 ~-21 ~48 ~202 ~-21 ~51 minecraft:stone strict
-fill ~181 ~-21 ~53 ~185 ~-21 ~53 minecraft:spruce_planks strict
 fill ~186 ~-21 ~52 ~202 ~-21 ~54 minecraft:stone strict
 fill ~185 ~-21 ~55 ~202 ~-21 ~56 minecraft:stone strict
 fill ~184 ~-21 ~57 ~202 ~-21 ~57 minecraft:stone strict
@@ -903,15 +916,12 @@ fill ~183 ~-21 ~58 ~202 ~-21 ~59 minecraft:stone strict
 fill ~182 ~-21 ~60 ~202 ~-21 ~61 minecraft:stone strict
 setblock ~174 ~-21 ~69 minecraft:stone strict
 setblock ~175 ~-21 ~70 minecraft:glowstone strict
+fill ~177 ~-21 ~70 ~181 ~-21 ~70 minecraft:spruce_planks strict
 fill ~172 ~-21 ~70 ~174 ~-21 ~70 minecraft:stone strict
 fill ~183 ~-21 ~62 ~202 ~-21 ~71 minecraft:stone strict
 fill ~171 ~-21 ~71 ~177 ~-21 ~71 minecraft:stone strict
 fill ~171 ~-21 ~72 ~178 ~-21 ~72 minecraft:stone strict
 fill ~171 ~-21 ~73 ~202 ~-21 ~77 minecraft:stone strict
-fill ~166 ~-20 ~38 ~176 ~-20 ~38 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~167 ~-20 ~39 ~167 ~-20 ~41 minecraft:spruce_planks strict
-fill ~175 ~-20 ~39 ~175 ~-20 ~41 minecraft:spruce_planks strict
-fill ~166 ~-20 ~42 ~176 ~-20 ~42 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
 fill ~188 ~-20 ~38 ~202 ~-20 ~43 minecraft:stone strict
 fill ~187 ~-20 ~44 ~202 ~-20 ~48 minecraft:stone strict
 fill ~186 ~-20 ~49 ~202 ~-20 ~52 minecraft:stone strict
@@ -932,13 +942,10 @@ fill ~170 ~-20 ~71 ~178 ~-20 ~71 minecraft:stone strict
 fill ~182 ~-20 ~71 ~202 ~-20 ~71 minecraft:stone strict
 fill ~170 ~-20 ~72 ~202 ~-20 ~76 minecraft:stone strict
 fill ~169 ~-20 ~77 ~202 ~-19 ~77 minecraft:stone strict
-fill ~166 ~-19 ~39 ~176 ~-19 ~39 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~167 ~-19 ~40 minecraft:spruce_planks strict
-setblock ~175 ~-19 ~40 minecraft:spruce_planks strict
-fill ~166 ~-19 ~41 ~176 ~-19 ~41 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight] strict
 fill ~187 ~-19 ~38 ~202 ~-19 ~42 minecraft:stone strict
 fill ~186 ~-19 ~43 ~202 ~-19 ~48 minecraft:stone strict
 fill ~185 ~-19 ~49 ~202 ~-19 ~52 minecraft:stone strict
+setblock ~177 ~-19 ~52 minecraft:lantern[hanging=true] strict
 fill ~184 ~-19 ~53 ~202 ~-19 ~54 minecraft:stone strict
 fill ~183 ~-19 ~55 ~202 ~-19 ~56 minecraft:stone strict
 fill ~182 ~-19 ~57 ~202 ~-19 ~57 minecraft:stone strict
@@ -950,13 +957,14 @@ fill ~172 ~-19 ~68 ~176 ~-19 ~68 minecraft:stone strict
 fill ~171 ~-19 ~69 ~202 ~-19 ~69 minecraft:stone strict
 fill ~170 ~-19 ~70 ~202 ~-19 ~71 minecraft:stone strict
 fill ~169 ~-19 ~72 ~202 ~-19 ~74 minecraft:stone strict
+setblock ~164 ~-19 ~74 minecraft:lantern[hanging=true] strict
 fill ~168 ~-19 ~75 ~202 ~-19 ~76 minecraft:stone strict
 setblock ~167 ~-19 ~77 minecraft:stone strict
 setblock ~168 ~-19 ~77 minecraft:glowstone strict
 fill ~184 ~-18 ~38 ~202 ~-18 ~38 minecraft:stone strict
-fill ~166 ~-18 ~40 ~176 ~-18 ~40 minecraft:spruce_slab strict
 fill ~185 ~-18 ~39 ~202 ~-18 ~43 minecraft:stone strict
 fill ~184 ~-18 ~44 ~202 ~-18 ~50 minecraft:stone strict
+fill ~175 ~-18 ~52 ~179 ~-18 ~52 minecraft:spruce_planks strict
 fill ~183 ~-18 ~51 ~202 ~-18 ~53 minecraft:stone strict
 fill ~182 ~-18 ~54 ~202 ~-18 ~54 minecraft:stone strict
 fill ~181 ~-18 ~55 ~202 ~-18 ~55 minecraft:stone strict
@@ -965,81 +973,83 @@ setblock ~182 ~-18 ~56 minecraft:glowstone strict
 fill ~180 ~-18 ~56 ~181 ~-18 ~56 minecraft:stone strict
 fill ~180 ~-18 ~57 ~202 ~-18 ~57 minecraft:stone strict
 fill ~179 ~-18 ~58 ~202 ~-18 ~59 minecraft:stone strict
+setblock ~176 ~-18 ~59 minecraft:lantern[hanging=true] strict
 fill ~180 ~-18 ~60 ~202 ~-18 ~62 minecraft:stone strict
-fill ~179 ~-18 ~63 ~202 ~-18 ~65 minecraft:stone strict
+fill ~179 ~-18 ~63 ~202 ~-18 ~63 minecraft:stone strict
+fill ~176 ~-18 ~64 ~202 ~-18 ~64 minecraft:stone strict
+fill ~179 ~-18 ~65 ~202 ~-18 ~65 minecraft:stone strict
 fill ~178 ~-18 ~66 ~202 ~-18 ~66 minecraft:stone strict
 setblock ~173 ~-18 ~66 minecraft:stone strict
 fill ~171 ~-18 ~67 ~202 ~-18 ~67 minecraft:stone strict
 fill ~170 ~-18 ~68 ~202 ~-18 ~68 minecraft:stone strict
+setblock ~165 ~-18 ~69 minecraft:lantern[hanging=true] strict
 fill ~169 ~-18 ~69 ~202 ~-18 ~71 minecraft:stone strict
 fill ~168 ~-18 ~72 ~202 ~-18 ~73 minecraft:stone strict
+fill ~162 ~-18 ~74 ~166 ~-18 ~74 minecraft:spruce_planks strict
 fill ~167 ~-18 ~74 ~202 ~-18 ~75 minecraft:stone strict
 fill ~166 ~-18 ~76 ~202 ~-18 ~77 minecraft:stone strict
+setblock ~177 ~-17 ~39 minecraft:lantern[hanging=true] strict
 fill ~182 ~-17 ~38 ~202 ~-17 ~41 minecraft:stone strict
 setblock ~182 ~-17 ~42 minecraft:glowstone strict
 fill ~183 ~-17 ~42 ~202 ~-17 ~42 minecraft:stone strict
 fill ~182 ~-17 ~43 ~202 ~-17 ~43 minecraft:stone strict
-fill ~181 ~-17 ~44 ~202 ~-17 ~47 minecraft:stone strict
-fill ~179 ~-17 ~48 ~202 ~-17 ~48 minecraft:stone strict
+fill ~181 ~-17 ~44 ~202 ~-17 ~48 minecraft:stone strict
+setblock ~173 ~-17 ~48 minecraft:lantern[hanging=true] strict
+setblock ~181 ~-17 ~49 minecraft:stone strict
 setblock ~182 ~-17 ~49 minecraft:glowstone strict
-fill ~178 ~-17 ~49 ~181 ~-17 ~49 minecraft:stone strict
 fill ~183 ~-17 ~49 ~202 ~-17 ~49 minecraft:stone strict
-fill ~179 ~-17 ~50 ~202 ~-17 ~50 minecraft:stone strict
-fill ~180 ~-17 ~51 ~202 ~-17 ~51 minecraft:stone strict
+fill ~180 ~-17 ~50 ~202 ~-17 ~51 minecraft:stone strict
 fill ~179 ~-17 ~52 ~202 ~-17 ~53 minecraft:stone strict
 fill ~178 ~-17 ~54 ~202 ~-17 ~57 minecraft:stone strict
-setblock ~174 ~-17 ~57 minecraft:lantern[hanging=true] strict
+fill ~174 ~-17 ~59 ~178 ~-17 ~59 minecraft:spruce_planks strict
 fill ~179 ~-17 ~58 ~202 ~-17 ~60 minecraft:stone strict
-fill ~178 ~-17 ~61 ~202 ~-17 ~63 minecraft:stone strict
-setblock ~172 ~-17 ~63 minecraft:lantern[hanging=true] strict
-fill ~177 ~-17 ~64 ~202 ~-17 ~64 minecraft:stone strict
-setblock ~162 ~-17 ~64 minecraft:lantern[hanging=true] strict
+fill ~178 ~-17 ~61 ~202 ~-17 ~62 minecraft:stone strict
+fill ~176 ~-17 ~63 ~202 ~-17 ~65 minecraft:stone strict
 fill ~171 ~-17 ~65 ~172 ~-17 ~65 minecraft:stone strict
-fill ~176 ~-17 ~65 ~202 ~-17 ~65 minecraft:stone strict
 fill ~170 ~-17 ~66 ~202 ~-17 ~66 minecraft:stone strict
 fill ~169 ~-17 ~67 ~202 ~-17 ~67 minecraft:stone strict
 fill ~168 ~-17 ~68 ~202 ~-17 ~69 minecraft:stone strict
-setblock ~167 ~-17 ~70 minecraft:stone strict
+fill ~163 ~-17 ~69 ~167 ~-17 ~69 minecraft:spruce_planks strict
 fill ~169 ~-17 ~70 ~202 ~-17 ~70 minecraft:stone strict
 setblock ~168 ~-17 ~70 minecraft:glowstone strict
+setblock ~167 ~-17 ~70 minecraft:stone strict
 fill ~167 ~-17 ~71 ~202 ~-17 ~72 minecraft:stone strict
 fill ~166 ~-17 ~73 ~202 ~-17 ~73 minecraft:stone strict
 fill ~165 ~-17 ~74 ~202 ~-17 ~76 minecraft:stone strict
 fill ~162 ~-17 ~77 ~202 ~-16 ~77 minecraft:stone strict
 fill ~181 ~-16 ~38 ~202 ~-16 ~39 minecraft:stone strict
-fill ~158 ~-16 ~39 ~159 ~-16 ~39 minecraft:spruce_planks strict
-fill ~158 ~-16 ~42 ~159 ~-16 ~42 minecraft:spruce_planks strict
+setblock ~166 ~-16 ~39 minecraft:lantern[hanging=true] strict
+fill ~175 ~-16 ~39 ~179 ~-16 ~39 minecraft:spruce_planks strict
+setblock ~165 ~-16 ~44 minecraft:lantern[hanging=true] strict
 fill ~180 ~-16 ~40 ~202 ~-16 ~46 minecraft:stone strict
-setblock ~160 ~-16 ~47 minecraft:lantern[hanging=true] strict
-fill ~179 ~-16 ~47 ~202 ~-16 ~48 minecraft:stone strict
-fill ~178 ~-16 ~49 ~202 ~-16 ~49 minecraft:stone strict
-fill ~179 ~-16 ~50 ~202 ~-16 ~52 minecraft:stone strict
+fill ~171 ~-16 ~48 ~175 ~-16 ~48 minecraft:spruce_planks strict
+fill ~179 ~-16 ~47 ~202 ~-16 ~52 minecraft:stone strict
 fill ~178 ~-16 ~53 ~202 ~-16 ~54 minecraft:stone strict
-setblock ~163 ~-16 ~56 minecraft:lantern[hanging=true] strict
-fill ~172 ~-16 ~57 ~176 ~-16 ~57 minecraft:spruce_planks strict
+setblock ~165 ~-16 ~56 minecraft:lantern[hanging=true] strict
 fill ~177 ~-16 ~55 ~202 ~-16 ~59 minecraft:stone strict
+setblock ~158 ~-16 ~60 minecraft:lantern[hanging=true] strict
 fill ~176 ~-16 ~60 ~202 ~-16 ~63 minecraft:stone strict
 setblock ~175 ~-16 ~63 minecraft:glowstone strict
-fill ~170 ~-16 ~63 ~174 ~-16 ~63 minecraft:spruce_planks strict
-fill ~160 ~-16 ~64 ~164 ~-16 ~64 minecraft:spruce_planks strict
 fill ~173 ~-16 ~64 ~202 ~-16 ~64 minecraft:stone strict
 fill ~169 ~-16 ~65 ~202 ~-16 ~65 minecraft:stone strict
 fill ~167 ~-16 ~66 ~202 ~-16 ~66 minecraft:stone strict
 fill ~166 ~-16 ~67 ~202 ~-16 ~68 minecraft:stone strict
+setblock ~158 ~-16 ~70 minecraft:lantern[hanging=true] strict
 fill ~165 ~-16 ~69 ~202 ~-16 ~74 minecraft:stone strict
 fill ~163 ~-16 ~75 ~202 ~-16 ~75 minecraft:stone strict
 fill ~160 ~-16 ~76 ~202 ~-16 ~76 minecraft:stone strict
 fill ~158 ~-16 ~77 ~160 ~-16 ~77 minecraft:stone strict
 setblock ~161 ~-16 ~77 minecraft:glowstone strict
+fill ~164 ~-15 ~39 ~168 ~-15 ~39 minecraft:spruce_planks strict
 fill ~158 ~-15 ~39 ~161 ~-15 ~41 minecraft:stone strict
 fill ~176 ~-15 ~38 ~202 ~-15 ~42 minecraft:stone strict
 fill ~158 ~-15 ~42 ~160 ~-15 ~42 minecraft:stone strict
 setblock ~161 ~-15 ~42 minecraft:glowstone strict
 fill ~158 ~-15 ~43 ~161 ~-15 ~43 minecraft:stone strict
 fill ~175 ~-15 ~43 ~202 ~-15 ~44 minecraft:stone strict
+fill ~163 ~-15 ~44 ~167 ~-15 ~44 minecraft:spruce_planks strict
 fill ~174 ~-15 ~45 ~202 ~-15 ~45 minecraft:stone strict
 fill ~173 ~-15 ~46 ~202 ~-15 ~46 minecraft:stone strict
-fill ~158 ~-15 ~47 ~162 ~-15 ~47 minecraft:spruce_planks strict
 fill ~172 ~-15 ~47 ~202 ~-15 ~48 minecraft:stone strict
 fill ~176 ~-15 ~49 ~202 ~-15 ~49 minecraft:stone strict
 setblock ~175 ~-15 ~49 minecraft:glowstone strict
@@ -1048,16 +1058,18 @@ fill ~171 ~-15 ~50 ~202 ~-15 ~50 minecraft:stone strict
 fill ~170 ~-15 ~51 ~202 ~-15 ~55 minecraft:stone strict
 fill ~176 ~-15 ~56 ~202 ~-15 ~56 minecraft:stone strict
 setblock ~175 ~-15 ~56 minecraft:glowstone strict
+fill ~163 ~-15 ~56 ~167 ~-15 ~56 minecraft:spruce_planks strict
 fill ~170 ~-15 ~56 ~174 ~-15 ~56 minecraft:stone strict
-fill ~161 ~-15 ~56 ~165 ~-15 ~56 minecraft:spruce_planks strict
 fill ~170 ~-15 ~57 ~202 ~-15 ~58 minecraft:stone strict
 fill ~169 ~-15 ~59 ~202 ~-15 ~59 minecraft:stone strict
+fill ~158 ~-15 ~60 ~160 ~-15 ~60 minecraft:spruce_planks strict
 fill ~166 ~-15 ~60 ~202 ~-15 ~60 minecraft:stone strict
 fill ~164 ~-15 ~61 ~202 ~-15 ~61 minecraft:stone strict
 fill ~163 ~-15 ~62 ~202 ~-15 ~62 minecraft:stone strict
 fill ~163 ~-15 ~63 ~167 ~-15 ~63 minecraft:stone strict
 fill ~169 ~-15 ~63 ~202 ~-15 ~63 minecraft:stone strict
 setblock ~168 ~-15 ~63 minecraft:glowstone strict
+fill ~158 ~-15 ~70 ~160 ~-15 ~70 minecraft:spruce_planks strict
 fill ~163 ~-15 ~64 ~202 ~-15 ~71 minecraft:stone strict
 fill ~160 ~-15 ~72 ~202 ~-15 ~72 minecraft:stone strict
 fill ~158 ~-15 ~73 ~202 ~-15 ~77 minecraft:stone strict
@@ -1074,9 +1086,11 @@ setblock ~161 ~-14 ~49 minecraft:glowstone strict
 fill ~169 ~-14 ~49 ~202 ~-14 ~49 minecraft:stone strict
 setblock ~168 ~-14 ~49 minecraft:glowstone strict
 fill ~158 ~-14 ~50 ~202 ~-14 ~55 minecraft:stone strict
+fill ~158 ~-14 ~56 ~160 ~-14 ~56 minecraft:stone strict
+fill ~162 ~-14 ~56 ~167 ~-14 ~56 minecraft:stone strict
+setblock ~161 ~-14 ~56 minecraft:glowstone strict
 fill ~169 ~-14 ~56 ~202 ~-14 ~56 minecraft:stone strict
 setblock ~168 ~-14 ~56 minecraft:glowstone strict
-fill ~158 ~-14 ~56 ~167 ~-14 ~56 minecraft:stone strict
 fill ~158 ~-14 ~57 ~202 ~-14 ~62 minecraft:stone strict
 fill ~158 ~-14 ~63 ~160 ~-14 ~63 minecraft:stone strict
 fill ~162 ~-14 ~63 ~202 ~-14 ~63 minecraft:stone strict

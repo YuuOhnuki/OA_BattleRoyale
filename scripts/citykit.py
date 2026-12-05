@@ -508,7 +508,7 @@ def roof_hip(kit, f, w, d, y, P, overhang=1):
 
 def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', kind='house', interior='house', chests=1, rich=False,
              back_door=None, win_step=3, cat='building', margin=1, deco=True, furn=None, roof_access=False, open_ground=False, edge=8,
-             found_depth=8, reserve=True):
+             found_depth=8, reserve=True, side_doors=True):
     """汎用の建物。壁は y+1〜、床は y（各階 y+k*fh）。正面中央に扉（ローカル z=d-1）。
     窓は各階の 2..fh-2 段目に2マス以上の高さで、角・扉・階段・間仕切りの列を避けて置く。
     階段は奥の壁沿い（ローカル z=1,2）に折り返しで置き、上の段の頭上を空ける。成功すれば Frame を返す。"""
@@ -537,38 +537,50 @@ def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', 
             for lz in (0, d - 1): f.put(lx, yy, lz, P.band)
         for lz in range(d):
             for lx in (0, w - 1): f.put(lx, yy, lz, P.band)
-    # 階段（折り返し、ローカル z=1 と 2 の列、x=2..）
+    # 階段（折り返し、x=2..）。1.9.311：内装が広い建物（幅12以上・奥行き11以上）は2マス幅（行き z=1,2・帰り z=3,4）、ほかは1マス幅（z=1・z=2）
     stair_cells = set(); run = fh
     sx = 2
     has_stairs = (floors > 1 or roof_access) and w >= run + 5 and d >= 6
+    wide_st = has_stairs and w >= 12 and d >= 11
+    RA, RB = ((1, 2), (3, 4)) if wide_st else ((1,), (2,))
     nruns = floors - 1 + (1 if roof_access else 0)
+    stair_marks = []
     if has_stairs:
         for k in range(nruns):
             yb = k * fh
-            row = 1 if k % 2 == 0 else 2
+            rows, other = (RA, RB) if k % 2 == 0 else (RB, RA)
             asc = 1 if k % 2 == 0 else -1
             cols = list(range(sx, sx + run)) if asc == 1 else list(range(sx + run - 1, sx - 1, -1))
             fc = 'east' if asc == 1 else 'west'
-            # 段 i は高さ yb+1+i（最後の段は上の階の床の高さ）。上の段の頭上は上の階の床に穴を空ける
-            for i, cx in enumerate(cols):
-                if i < run - 1: f.put(cx, yb + fh, row, 'minecraft:air')
-            for i, cx in enumerate(cols):
-                f.put(cx, yb + 1 + i, row, P.stair + f'[facing={fc},half=bottom,shape=straight]')
-                if i > 0: f.box(cx, yb + 1, row, cx, yb + i, row, P.floor)
-                f.box(cx, yb + 2 + i, row, cx, yb + 3 + i, row, 'minecraft:air')
-                for h in (1, 2): kit.need_clear.add(f.at(cx, yb + 1 + i + h, row))
-                stair_cells.add((cx, row))
-            land = cols[-1] + asc
-            kit.clear_need(*f.at(land, yb + fh + 1, row))
-            start = cols[0] - asc
-            kit.clear_need(*f.at(start, yb + 1, row))
-            stair_cells |= {(land, row), (start, row), (land, 3 - row), (start, 3 - row)}
-            for cx in range(sx - 1, sx + run + 1): stair_cells.add((cx, 3 - row))
+            for row in rows:
+                # 段 i は高さ yb+1+i（最後の段は上の階の床の高さ）。上の段の頭上は上の階の床に穴を空ける
+                for i, cx in enumerate(cols):
+                    if i < run - 1: f.put(cx, yb + fh, row, 'minecraft:air')
+                for i, cx in enumerate(cols):
+                    f.put(cx, yb + 1 + i, row, P.stair + f'[facing={fc},half=bottom,shape=straight]')
+                    if i > 0: f.box(cx, yb + 1, row, cx, yb + i, row, P.floor)
+                    f.box(cx, yb + 2 + i, row, cx, yb + 3 + i, row, 'minecraft:air')
+                    for h in (1, 2): kit.need_clear.add(f.at(cx, yb + 1 + i + h, row))
+                    stair_cells.add((cx, row))
+                land = cols[-1] + asc
+                kit.clear_need(*f.at(land, yb + fh + 1, row))
+                start = cols[0] - asc
+                kit.clear_need(*f.at(start, yb + 1, row))
+                for r_ in rows + other: stair_cells |= {(land, r_), (start, r_)}
+            for cx in range(sx - 1, sx + run + 1):
+                for r_ in other: stair_cells.add((cx, r_))
+            stair_marks.append((cols[0] - asc, yb, rows[0]))
     # 扉
     dx = w // 2
-    door_cols = {dx}
-    kit.door(f, dx, 1, d - 1, 'south', P.door)
-    f.put(dx, 3, d - 1, P.band) if fh > 3 else None
+    # 扉
+    dx = w // 2
+    # 1.9.311：正面の入口は幅に応じて1〜3マス（幅9以上は2マス、15以上は3マス）
+    ew = 1 if w < 9 else 2 if w < 15 else 3
+    front = [dx + i - (ew - 1) // 2 for i in range(ew)]
+    door_cols = set(front)
+    for c in front:
+        kit.door(f, c, 1, d - 1, 'south', P.door)
+        f.put(c, 3, d - 1, P.band) if fh > 3 else None
     if open_ground:
         for a in range(1, w - 1, 1):
             pass
@@ -577,7 +589,23 @@ def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', 
         bxl = w - 3 if (w - 3, 1) not in stair_cells and (w - 3, 2) not in stair_cells else 2
         if (bxl, 1) not in stair_cells:
             kit.door(f, bxl, 1, 0, 'north', P.door); door_cols.add(('b', bxl))
+            if w >= 13 and (bxl - 1, 1) not in stair_cells and bxl - 1 >= 2:   # 広い建物の裏口は2マス
+                kit.door(f, bxl - 1, 1, 0, 'north', P.door); door_cols.add(('b', bxl - 1))
         else: bd = False
+    # 1.9.311：横の入口（幅・奥行き9以上は片側、どちらか13以上なら両側。奥行き13以上は2マス）。階段の列は避ける
+    side = []
+    if side_doors and w >= 9 and d >= 9:
+        sides = (0, w - 1) if (w >= 13 or d >= 13) else ((w - 1,) if has_stairs else (0,))
+        lzc = d // 2 + (1 if has_stairs else 0)
+        sw = 2 if d >= 13 else 1
+        for lx_ in sides:
+            inner = 1 if lx_ == 0 else w - 2
+            zs_ = [lzc + i for i in range(sw)]
+            if any((inner, z_) in stair_cells or z_ >= d - 2 or z_ <= 2 for z_ in zs_): continue
+            for z_ in zs_:
+                kit.door(f, lx_, 1, z_, 'west' if lx_ == 0 else 'east', P.door)
+                f.put(lx_, 3, z_, P.band) if fh > 3 else None
+                side.append((lx_, z_))
     # 窓
     def wall_windows(axis, lz_or_lx, length, skip):
         for k in range(floors):
@@ -590,15 +618,17 @@ def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', 
                 for yy in rows:
                     if axis == 'x': kit.window(f, a, yy, lz_or_lx, 'x', P.glass)
                     else: kit.window(f, lz_or_lx, yy, a, 'z', P.glass)
-    def skip_front(k): return {dx - 1, dx, dx + 1} if k == 0 else set()
+    def skip_front(k): return set(range(min(front) - 1, max(front) + 2)) if k == 0 else set()
     def skip_back(k):
         s = set()
-        if k == 0 and bd: s |= {bxl - 1, bxl, bxl + 1}
+        if k == 0 and bd: s |= {bxl - 2, bxl - 1, bxl, bxl + 1}
         if has_stairs: s |= set(range(sx - 1, sx + run + 1))
         return s
     def skip_side(k):
         s = set()
-        if has_stairs: s |= {1, 2, 3}
+        if has_stairs: s |= ({1, 2, 3, 4, 5} if wide_st else {1, 2, 3})
+        if k == 0:
+            for (_, z_) in side: s |= {z_ - 1, z_, z_ + 1}
         return s
     wall_windows('x', d - 1, w, skip_front)
     wall_windows('x', 0, w, skip_back)
@@ -631,7 +661,8 @@ def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', 
             for lz in range(1, d - 1):
                 if not (lx in (1, w - 2) or lz in (1, d - 2)): continue
                 if (lx, lz) in stair_cells: continue
-                if lz == d - 2 and abs(lx - dx) <= 1: continue
+                if lz == d - 2 and min(front) - 1 <= lx <= max(front) + 1: continue
+                if any(abs(lz - z_) <= 1 and abs(lx - (1 if sx_ == 0 else w - 2)) == 0 for (sx_, z_) in side): continue
                 if bd and lz == 1 and abs(lx - bxl) <= 1: continue
                 face = 'south' if lz == 1 else 'north' if lz == d - 2 else 'east' if lx == 1 else 'west'
                 cand.append((k, lx, lz, face))
@@ -641,12 +672,21 @@ def building(kit, x0, z0, w, d, r, y, P, floors=1, fh=4, roof='gable', name='', 
         x, yy, z = f.at(lx, k * fh + 1, lz)
         if kit.chest(x, yy, z, f.dir(face), rich=rich and placed == 0): placed += 1
     # 玄関前の踏み段と通路
-    fxw, fyw, fzw = f.at(dx, 0, d)
-    kit.need_floor.add((fxw, fyw, fzw))
-    f.put(dx, 0, d, P.found); f.box(dx, 1, d, dx, 3, d, 'minecraft:air')
-    kit.no_chest.add((fxw, fzw))
+    for c in front:
+        fxw, fyw, fzw = f.at(c, 0, d)
+        kit.need_floor.add((fxw, fyw, fzw))
+        f.put(c, 0, d, P.found); f.box(c, 1, d, c, 3, d, 'minecraft:air')
+        kit.no_chest.add((fxw, fzw))
     if bd:
-        f.put(bxl, 0, -1, P.found); f.box(bxl, 1, -1, bxl, 3, -1, 'minecraft:air')
+        for c in [b_ for (t_, b_) in [dc for dc in door_cols if isinstance(dc, tuple)]]:
+            f.put(c, 0, -1, P.found); f.box(c, 1, -1, c, 3, -1, 'minecraft:air')
+    for (lx_, z_) in side:
+        ox = -1 if lx_ == 0 else w
+        f.put(ox, 0, z_, P.found); f.box(ox, 1, z_, ox, 3, z_, 'minecraft:air')
+    # 1.9.311：階段の上り口の天井に明かり（階段の場所をわかりやすく）
+    for (lx_, yb_, row_) in stair_marks:
+        if 0 < lx_ < w - 1 and f.get(lx_, yb_ + fh - 1, row_) == 'minecraft:air' and f.get(lx_, yb_ + fh, row_) != 'minecraft:air' and fh >= 4:
+            f.put(lx_, yb_ + fh - 1, row_, P.light)
     return f
 
 
@@ -686,7 +726,7 @@ def light_and_furnish(kit, f, w, d, floors, fh, P, stair_cells, door_cols, bd, i
         for (lx, lz, face) in slots:
             if used >= limit: break
             if (lx, lz) in stair_cells: continue
-            if k == 0 and lz == d - 2 and abs(lx - dx) <= 1: continue
+            if k == 0 and lz == d - 2 and any(abs(lx - c) <= 1 for c in door_cols if isinstance(c, int)): continue
             if k == 0 and bd and lz == 1 and abs(lx - (w - 3)) <= 1: continue
             if k == 0 and bd and lz == 1 and abs(lx - 2) <= 1: continue
             if f.get(lx, yb + 1, lz) != 'minecraft:air' or f.get(lx, yb, lz) == 'minecraft:air': continue

@@ -6,438 +6,532 @@ fill ~-2 ~16 ~-162 ~37 ~35 ~-123 minecraft:air strict
 fill ~-2 ~36 ~-162 ~37 ~55 ~-123 minecraft:air strict
 fill ~-2 ~56 ~-162 ~37 ~70 ~-123 minecraft:air strict
 fill ~-2 ~-24 ~-162 ~37 ~-17 ~-123 minecraft:basalt strict
-fill ~-2 ~-16 ~-162 ~37 ~-5 ~-123 minecraft:netherrack strict
-fill ~-2 ~-4 ~-162 ~37 ~2 ~-138 minecraft:netherrack strict
-fill ~-2 ~-4 ~-137 ~22 ~2 ~-129 minecraft:netherrack strict
-fill ~23 ~-4 ~-137 ~31 ~3 ~-129 minecraft:blackstone strict
-fill ~32 ~-4 ~-137 ~37 ~3 ~-129 minecraft:netherrack strict
-fill ~-2 ~-4 ~-128 ~37 ~3 ~-123 minecraft:netherrack strict
+fill ~-2 ~-16 ~-162 ~37 ~-6 ~-123 minecraft:netherrack strict
+fill ~-2 ~-5 ~-162 ~37 ~2 ~-157 minecraft:netherrack strict
+fill ~15 ~-5 ~-156 ~23 ~2 ~-148 minecraft:blackstone strict
+fill ~-2 ~-5 ~-156 ~14 ~3 ~-148 minecraft:netherrack strict
+fill ~24 ~-5 ~-156 ~37 ~2 ~-148 minecraft:netherrack strict
+fill ~-2 ~-5 ~-147 ~37 ~2 ~-146 minecraft:netherrack strict
+fill ~-2 ~-5 ~-145 ~6 ~2 ~-137 minecraft:blackstone strict
+fill ~7 ~-5 ~-145 ~37 ~-5 ~-137 minecraft:netherrack strict
+fill ~-2 ~-5 ~-136 ~37 ~-5 ~-123 minecraft:netherrack strict
+fill ~7 ~-4 ~-145 ~37 ~3 ~-141 minecraft:netherrack strict
+fill ~7 ~-4 ~-140 ~24 ~3 ~-137 minecraft:netherrack strict
+fill ~32 ~-4 ~-140 ~37 ~3 ~-133 minecraft:netherrack strict
+fill ~25 ~-4 ~-140 ~31 ~3 ~-133 minecraft:blackstone strict
+fill ~-2 ~-4 ~-136 ~24 ~2 ~-133 minecraft:netherrack strict
+fill ~-2 ~-4 ~-132 ~37 ~3 ~-128 minecraft:netherrack strict
+fill ~18 ~-4 ~-127 ~26 ~3 ~-123 minecraft:blackstone strict
+fill ~-2 ~-4 ~-127 ~17 ~3 ~-123 minecraft:netherrack strict
+fill ~27 ~-4 ~-127 ~37 ~3 ~-123 minecraft:netherrack strict
 fill ~0 ~3 ~-162 ~37 ~3 ~-161 minecraft:netherrack strict
 fill ~-2 ~3 ~-162 ~-2 ~3 ~-161 minecraft:polished_blackstone strict
 fill ~-1 ~3 ~-162 ~-1 ~3 ~-161 minecraft:polished_blackstone_bricks strict
 fill ~-1 ~3 ~-160 ~37 ~3 ~-159 minecraft:netherrack strict
 fill ~-2 ~3 ~-160 ~-2 ~3 ~-159 minecraft:polished_blackstone_bricks strict
-fill ~-2 ~3 ~-158 ~37 ~3 ~-147 minecraft:netherrack strict
-fill ~20 ~3 ~-146 ~37 ~3 ~-145 minecraft:netherrack strict
-fill ~-2 ~3 ~-146 ~18 ~3 ~-145 minecraft:netherrack strict
-fill ~19 ~3 ~-146 ~19 ~3 ~-145 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-144 ~37 ~3 ~-143 minecraft:netherrack strict
-fill ~-2 ~3 ~-142 ~17 ~3 ~-142 minecraft:netherrack strict
-fill ~16 ~3 ~-141 ~17 ~3 ~-141 minecraft:netherrack strict
-fill ~11 ~3 ~-141 ~15 ~3 ~-141 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-141 ~10 ~3 ~-141 minecraft:netherrack strict
-fill ~18 ~3 ~-142 ~18 ~3 ~-140 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-140 ~9 ~3 ~-140 minecraft:netherrack strict
-fill ~10 ~3 ~-140 ~16 ~3 ~-140 minecraft:polished_blackstone strict
-setblock ~17 ~3 ~-140 minecraft:netherrack strict
-fill ~19 ~3 ~-142 ~37 ~3 ~-138 minecraft:netherrack strict
-fill ~-2 ~3 ~-139 ~8 ~3 ~-135 minecraft:netherrack strict
-fill ~9 ~3 ~-139 ~18 ~3 ~-135 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-134 ~9 ~3 ~-134 minecraft:netherrack strict
-fill ~10 ~3 ~-134 ~18 ~3 ~-134 minecraft:polished_blackstone strict
-fill ~11 ~3 ~-133 ~18 ~3 ~-133 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-133 ~10 ~3 ~-133 minecraft:netherrack strict
-fill ~19 ~3 ~-137 ~22 ~3 ~-131 minecraft:netherrack strict
-fill ~-2 ~3 ~-132 ~12 ~3 ~-131 minecraft:netherrack strict
-fill ~13 ~3 ~-132 ~18 ~3 ~-131 minecraft:polished_blackstone strict
-fill ~-2 ~3 ~-130 ~22 ~3 ~-129 minecraft:netherrack strict
-setblock ~20 ~4 ~-158 minecraft:barrel[facing=up,open=false] strict
-setblock ~19 ~4 ~-158 minecraft:spruce_planks strict
-setblock ~21 ~4 ~-158 minecraft:spruce_planks strict
-setblock ~19 ~4 ~-157 minecraft:barrel[facing=up,open=false] strict
-fill ~12 ~4 ~-157 ~16 ~6 ~-157 minecraft:bricks strict
-fill ~25 ~4 ~-162 ~37 ~4 ~-156 minecraft:netherrack strict
-setblock ~2 ~4 ~-156 minecraft:gilded_blackstone strict
-setblock ~0 ~4 ~-156 minecraft:gilded_blackstone strict
-fill ~1 ~4 ~-156 ~1 ~4 ~-155 minecraft:netherrack strict
-setblock ~-1 ~4 ~-155 minecraft:basalt strict
-setblock ~14 ~4 ~-155 minecraft:magma_block strict
-setblock ~2 ~4 ~-155 minecraft:blackstone strict
-setblock ~0 ~4 ~-155 minecraft:blackstone strict
-fill ~8 ~4 ~-155 ~8 ~5 ~-155 minecraft:iron_block strict
-setblock ~3 ~4 ~-155 minecraft:basalt strict
-fill ~12 ~4 ~-156 ~12 ~6 ~-154 minecraft:bricks strict
-fill ~16 ~4 ~-156 ~16 ~6 ~-154 minecraft:bricks strict
-setblock ~3 ~4 ~-154 minecraft:blackstone strict
-setblock ~2 ~4 ~-154 minecraft:netherrack strict
-setblock ~-1 ~4 ~-154 minecraft:netherrack strict
-fill ~0 ~4 ~-154 ~1 ~5 ~-154 minecraft:basalt strict
-fill ~24 ~4 ~-155 ~37 ~4 ~-153 minecraft:netherrack strict
-fill ~8 ~4 ~-154 ~8 ~4 ~-153 minecraft:polished_blackstone_bricks strict
-setblock ~3 ~4 ~-153 minecraft:netherrack strict
-setblock ~-1 ~4 ~-153 minecraft:blackstone strict
-setblock ~1 ~4 ~-153 minecraft:gilded_blackstone strict
-setblock ~2 ~4 ~-153 minecraft:basalt strict
-fill ~0 ~4 ~-153 ~0 ~5 ~-153 minecraft:basalt strict
-fill ~12 ~4 ~-153 ~16 ~6 ~-153 minecraft:bricks strict
-fill ~8 ~4 ~-152 ~8 ~5 ~-152 minecraft:iron_block strict
-fill ~1 ~4 ~-152 ~2 ~4 ~-152 minecraft:blackstone strict
-setblock ~0 ~4 ~-152 minecraft:netherrack strict
-fill ~23 ~4 ~-152 ~37 ~4 ~-151 minecraft:netherrack strict
-setblock ~8 ~4 ~-151 minecraft:polished_blackstone_bricks strict
-fill ~22 ~4 ~-150 ~37 ~4 ~-150 minecraft:netherrack strict
-fill ~15 ~4 ~-149 ~19 ~6 ~-149 minecraft:bricks strict
-fill ~21 ~4 ~-149 ~37 ~4 ~-148 minecraft:netherrack strict
-setblock ~11 ~4 ~-147 minecraft:barrel[facing=up,open=false] strict
-setblock ~10 ~4 ~-147 minecraft:spruce_planks strict
-setblock ~12 ~4 ~-147 minecraft:spruce_planks strict
-setblock ~17 ~4 ~-147 minecraft:magma_block strict
-fill ~19 ~4 ~-148 ~19 ~6 ~-146 minecraft:bricks strict
-fill ~15 ~4 ~-148 ~15 ~6 ~-146 minecraft:bricks strict
-setblock ~10 ~4 ~-146 minecraft:barrel[facing=up,open=false] strict
-fill ~20 ~4 ~-147 ~37 ~4 ~-145 minecraft:netherrack strict
-fill ~15 ~4 ~-145 ~19 ~6 ~-145 minecraft:bricks strict
-fill ~-2 ~4 ~-145 ~2 ~6 ~-145 minecraft:bricks strict
+fill ~-2 ~3 ~-158 ~24 ~3 ~-158 minecraft:netherrack strict
+fill ~21 ~3 ~-157 ~24 ~3 ~-157 minecraft:netherrack strict
+fill ~-2 ~3 ~-157 ~19 ~3 ~-157 minecraft:netherrack strict
+setblock ~20 ~3 ~-157 minecraft:blackstone strict
+fill ~25 ~3 ~-158 ~25 ~3 ~-156 minecraft:blackstone strict
+setblock ~24 ~3 ~-156 minecraft:netherrack strict
+fill ~15 ~3 ~-156 ~23 ~3 ~-148 minecraft:nether_bricks strict
+fill ~24 ~3 ~-155 ~25 ~3 ~-148 minecraft:blackstone strict
+fill ~-2 ~3 ~-147 ~19 ~3 ~-147 minecraft:netherrack strict
+fill ~20 ~3 ~-147 ~25 ~3 ~-147 minecraft:blackstone strict
+fill ~26 ~3 ~-158 ~37 ~3 ~-146 minecraft:netherrack strict
+setblock ~4 ~3 ~-146 minecraft:blackstone strict
+fill ~5 ~3 ~-146 ~18 ~3 ~-146 minecraft:netherrack strict
+fill ~19 ~3 ~-146 ~25 ~3 ~-146 minecraft:blackstone strict
+fill ~-2 ~3 ~-146 ~3 ~3 ~-146 minecraft:netherrack strict
+fill ~-2 ~3 ~-145 ~6 ~3 ~-137 minecraft:polished_blackstone strict
+fill ~-2 ~8 ~-145 ~6 ~8 ~-137 minecraft:polished_blackstone strict
+fill ~-2 ~3 ~-136 ~1 ~3 ~-136 minecraft:netherrack strict
+fill ~2 ~3 ~-136 ~3 ~3 ~-136 minecraft:blackstone strict
+fill ~4 ~3 ~-136 ~24 ~3 ~-136 minecraft:netherrack strict
+fill ~-2 ~3 ~-135 ~24 ~3 ~-133 minecraft:netherrack strict
+setblock ~5 ~4 ~-162 minecraft:magma_block strict
+fill ~20 ~4 ~-162 ~20 ~6 ~-162 minecraft:bricks strict
+fill ~16 ~4 ~-162 ~16 ~6 ~-162 minecraft:bricks strict
+fill ~3 ~4 ~-162 ~3 ~6 ~-161 minecraft:bricks strict
+fill ~7 ~4 ~-162 ~7 ~6 ~-161 minecraft:bricks strict
+fill ~16 ~4 ~-161 ~20 ~6 ~-161 minecraft:bricks strict
+fill ~25 ~4 ~-162 ~37 ~4 ~-160 minecraft:netherrack strict
+fill ~3 ~4 ~-160 ~7 ~6 ~-160 minecraft:bricks strict
+fill ~27 ~4 ~-159 ~37 ~4 ~-157 minecraft:netherrack strict
+fill ~8 ~4 ~-157 ~8 ~5 ~-157 minecraft:iron_block strict
+fill ~23 ~4 ~-156 ~23 ~6 ~-156 minecraft:red_nether_bricks strict
+fill ~23 ~8 ~-156 ~23 ~10 ~-156 minecraft:red_nether_bricks strict
+fill ~23 ~12 ~-156 ~23 ~14 ~-156 minecraft:red_nether_bricks strict
+fill ~15 ~4 ~-156 ~15 ~6 ~-156 minecraft:red_nether_bricks strict
+fill ~15 ~8 ~-156 ~15 ~10 ~-156 minecraft:red_nether_bricks strict
+fill ~15 ~12 ~-156 ~15 ~14 ~-156 minecraft:red_nether_bricks strict
+fill ~26 ~4 ~-156 ~37 ~4 ~-156 minecraft:netherrack strict
+fill ~21 ~4 ~-156 ~22 ~6 ~-156 minecraft:nether_bricks strict
+fill ~16 ~4 ~-156 ~19 ~6 ~-156 minecraft:nether_bricks strict
+fill ~16 ~9 ~-156 ~19 ~10 ~-156 minecraft:nether_bricks strict
+fill ~16 ~13 ~-156 ~19 ~14 ~-156 minecraft:nether_bricks strict
+fill ~8 ~4 ~-156 ~8 ~4 ~-155 minecraft:polished_blackstone_bricks strict
+fill ~23 ~4 ~-155 ~23 ~6 ~-154 minecraft:nether_bricks strict
+fill ~15 ~4 ~-155 ~15 ~6 ~-154 minecraft:nether_bricks strict
+fill ~15 ~12 ~-155 ~15 ~14 ~-154 minecraft:nether_bricks strict
+fill ~8 ~4 ~-154 ~8 ~5 ~-154 minecraft:iron_block strict
+fill ~3 ~4 ~-154 ~4 ~4 ~-154 minecraft:basalt strict
+fill ~2 ~4 ~-154 ~2 ~4 ~-153 minecraft:netherrack strict
+fill ~3 ~4 ~-153 ~5 ~4 ~-153 minecraft:basalt strict
+setblock ~1 ~4 ~-153 minecraft:blackstone strict
+setblock ~5 ~4 ~-152 minecraft:blackstone strict
+setblock ~1 ~4 ~-152 minecraft:basalt strict
+fill ~2 ~4 ~-152 ~3 ~4 ~-152 minecraft:blackstone strict
+setblock ~4 ~4 ~-152 minecraft:basalt strict
+fill ~15 ~4 ~-153 ~16 ~4 ~-151 minecraft:nether_bricks strict
+fill ~15 ~12 ~-153 ~16 ~12 ~-151 minecraft:nether_bricks strict
+setblock ~3 ~4 ~-151 minecraft:blackstone strict
+fill ~4 ~4 ~-151 ~4 ~5 ~-151 minecraft:gilded_blackstone strict
+setblock ~5 ~4 ~-151 minecraft:basalt strict
+fill ~1 ~4 ~-151 ~2 ~4 ~-151 minecraft:netherrack strict
+setblock ~3 ~4 ~-150 minecraft:gilded_blackstone strict
+setblock ~2 ~4 ~-150 minecraft:blackstone strict
+setblock ~16 ~4 ~-150 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~16 ~12 ~-150 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~23 ~4 ~-151 ~23 ~4 ~-149 minecraft:nether_bricks strict
+fill ~15 ~4 ~-150 ~15 ~4 ~-149 minecraft:nether_bricks strict
+fill ~15 ~12 ~-150 ~15 ~12 ~-149 minecraft:nether_bricks strict
+fill ~11 ~4 ~-149 ~11 ~5 ~-149 minecraft:iron_block strict
+setblock ~20 ~4 ~-149 minecraft:chest[facing=north,type=single,waterlogged=false] strict
+fill ~16 ~4 ~-148 ~22 ~6 ~-148 minecraft:nether_bricks strict
+fill ~16 ~8 ~-148 ~22 ~8 ~-148 minecraft:nether_bricks strict
+fill ~16 ~12 ~-148 ~22 ~12 ~-148 minecraft:nether_bricks strict
+fill ~23 ~4 ~-148 ~23 ~6 ~-148 minecraft:red_nether_bricks strict
+fill ~23 ~8 ~-148 ~23 ~10 ~-148 minecraft:red_nether_bricks strict
+fill ~23 ~12 ~-148 ~23 ~14 ~-148 minecraft:red_nether_bricks strict
+fill ~15 ~4 ~-148 ~15 ~6 ~-148 minecraft:red_nether_bricks strict
+fill ~15 ~8 ~-148 ~15 ~10 ~-148 minecraft:red_nether_bricks strict
+fill ~15 ~12 ~-148 ~15 ~14 ~-148 minecraft:red_nether_bricks strict
+fill ~11 ~4 ~-148 ~11 ~4 ~-147 minecraft:polished_blackstone_bricks strict
+fill ~11 ~4 ~-146 ~11 ~5 ~-146 minecraft:iron_block strict
+fill ~27 ~4 ~-155 ~37 ~4 ~-145 minecraft:netherrack strict
+fill ~-2 ~4 ~-145 ~3 ~4 ~-145 minecraft:polished_blackstone_bricks strict
+setblock ~25 ~4 ~-145 minecraft:netherrack strict
+fill ~5 ~4 ~-145 ~5 ~5 ~-145 minecraft:polished_blackstone_bricks strict
+fill ~6 ~4 ~-145 ~6 ~7 ~-145 minecraft:polished_basalt strict
+fill ~11 ~4 ~-145 ~11 ~4 ~-144 minecraft:polished_blackstone_bricks strict
 fill ~18 ~4 ~-144 ~37 ~4 ~-143 minecraft:netherrack strict
-setblock ~0 ~4 ~-143 minecraft:magma_block strict
-fill ~-2 ~4 ~-144 ~-2 ~6 ~-142 minecraft:bricks strict
-fill ~2 ~4 ~-144 ~2 ~6 ~-142 minecraft:bricks strict
-fill ~-2 ~4 ~-141 ~2 ~6 ~-141 minecraft:bricks strict
-fill ~11 ~4 ~-141 ~15 ~6 ~-141 minecraft:waxed_copper_block strict
-fill ~11 ~8 ~-141 ~15 ~10 ~-141 minecraft:waxed_copper_block strict
-fill ~19 ~4 ~-142 ~37 ~4 ~-140 minecraft:netherrack strict
-fill ~15 ~4 ~-140 ~16 ~6 ~-140 minecraft:waxed_copper_block strict
-fill ~15 ~8 ~-140 ~16 ~10 ~-140 minecraft:waxed_copper_block strict
-fill ~10 ~4 ~-140 ~11 ~6 ~-140 minecraft:waxed_copper_block strict
-fill ~10 ~8 ~-140 ~11 ~10 ~-140 minecraft:waxed_copper_block strict
-fill ~9 ~4 ~-139 ~10 ~6 ~-139 minecraft:waxed_copper_block strict
-fill ~9 ~8 ~-139 ~10 ~10 ~-139 minecraft:waxed_copper_block strict
-fill ~16 ~4 ~-139 ~17 ~6 ~-139 minecraft:waxed_copper_block strict
-fill ~16 ~8 ~-139 ~17 ~10 ~-139 minecraft:waxed_copper_block strict
-fill ~30 ~4 ~-139 ~33 ~4 ~-138 minecraft:blackstone strict
-fill ~19 ~4 ~-139 ~29 ~4 ~-138 minecraft:netherrack strict
-setblock ~4 ~4 ~-137 minecraft:blackstone strict
-fill ~2 ~4 ~-137 ~3 ~4 ~-137 minecraft:gilded_blackstone strict
-fill ~9 ~4 ~-138 ~9 ~6 ~-136 minecraft:waxed_copper_block strict
-fill ~9 ~8 ~-138 ~9 ~10 ~-136 minecraft:waxed_copper_block strict
-fill ~17 ~4 ~-138 ~17 ~6 ~-136 minecraft:waxed_copper_block strict
-fill ~17 ~8 ~-138 ~17 ~10 ~-136 minecraft:waxed_copper_block strict
-fill ~4 ~4 ~-136 ~5 ~4 ~-136 minecraft:blackstone strict
-fill ~3 ~4 ~-136 ~3 ~5 ~-136 minecraft:netherrack strict
-setblock ~1 ~4 ~-136 minecraft:gilded_blackstone strict
-fill ~2 ~4 ~-136 ~2 ~4 ~-135 minecraft:basalt strict
-fill ~5 ~4 ~-135 ~5 ~5 ~-135 minecraft:blackstone strict
-fill ~3 ~4 ~-135 ~3 ~5 ~-135 minecraft:blackstone strict
-fill ~9 ~4 ~-135 ~10 ~6 ~-135 minecraft:waxed_copper_block strict
-fill ~9 ~8 ~-135 ~10 ~10 ~-135 minecraft:waxed_copper_block strict
-fill ~16 ~4 ~-135 ~17 ~6 ~-135 minecraft:waxed_copper_block strict
-fill ~16 ~8 ~-135 ~17 ~10 ~-135 minecraft:waxed_copper_block strict
-setblock ~4 ~4 ~-135 minecraft:basalt strict
-fill ~0 ~4 ~-135 ~1 ~4 ~-135 minecraft:netherrack strict
-fill ~19 ~4 ~-137 ~22 ~4 ~-134 minecraft:netherrack strict
-setblock ~1 ~4 ~-134 minecraft:netherrack strict
-setblock ~4 ~4 ~-134 minecraft:netherrack strict
-fill ~15 ~4 ~-134 ~16 ~6 ~-134 minecraft:waxed_copper_block strict
-fill ~15 ~8 ~-134 ~16 ~10 ~-134 minecraft:waxed_copper_block strict
-fill ~2 ~4 ~-134 ~3 ~4 ~-134 minecraft:gilded_blackstone strict
-fill ~10 ~4 ~-134 ~11 ~6 ~-134 minecraft:waxed_copper_block strict
-fill ~10 ~8 ~-134 ~11 ~10 ~-134 minecraft:waxed_copper_block strict
-fill ~5 ~4 ~-134 ~5 ~4 ~-133 minecraft:gilded_blackstone strict
-fill ~14 ~4 ~-133 ~15 ~5 ~-133 minecraft:waxed_copper_block strict
-setblock ~22 ~4 ~-133 minecraft:blackstone strict
-fill ~19 ~4 ~-133 ~21 ~4 ~-133 minecraft:netherrack strict
-setblock ~1 ~4 ~-133 minecraft:blackstone strict
-fill ~11 ~4 ~-133 ~12 ~5 ~-133 minecraft:waxed_copper_block strict
-fill ~2 ~4 ~-133 ~4 ~4 ~-133 minecraft:basalt strict
-fill ~19 ~4 ~-132 ~22 ~4 ~-131 minecraft:netherrack strict
-fill ~32 ~4 ~-137 ~33 ~4 ~-129 minecraft:blackstone strict
-fill ~23 ~4 ~-137 ~31 ~4 ~-129 minecraft:nether_bricks strict
-fill ~12 ~4 ~-130 ~22 ~4 ~-129 minecraft:netherrack strict
-setblock ~-2 ~4 ~-128 minecraft:blackstone strict
-fill ~-1 ~4 ~-128 ~0 ~4 ~-128 minecraft:gilded_blackstone strict
-fill ~34 ~4 ~-139 ~37 ~4 ~-127 minecraft:netherrack strict
-fill ~28 ~4 ~-128 ~33 ~4 ~-127 minecraft:blackstone strict
-fill ~12 ~4 ~-128 ~27 ~4 ~-127 minecraft:netherrack strict
-setblock ~-2 ~4 ~-127 minecraft:gilded_blackstone strict
-setblock ~-1 ~4 ~-127 minecraft:blackstone strict
-setblock ~0 ~4 ~-127 minecraft:basalt strict
-fill ~1 ~4 ~-127 ~1 ~4 ~-126 minecraft:netherrack strict
-setblock ~0 ~4 ~-126 minecraft:blackstone strict
-setblock ~2 ~4 ~-126 minecraft:basalt strict
-setblock ~-2 ~4 ~-126 minecraft:netherrack strict
-setblock ~1 ~4 ~-125 minecraft:basalt strict
-setblock ~0 ~4 ~-125 minecraft:gilded_blackstone strict
-setblock ~-2 ~4 ~-125 minecraft:gilded_blackstone strict
-fill ~-1 ~4 ~-126 ~-1 ~4 ~-124 minecraft:basalt strict
-setblock ~0 ~4 ~-124 minecraft:netherrack strict
-setblock ~5 ~4 ~-124 minecraft:basalt[axis=y] strict
-setblock ~-2 ~4 ~-124 minecraft:netherrack strict
-fill ~11 ~4 ~-126 ~37 ~4 ~-123 minecraft:netherrack strict
-fill ~5 ~4 ~-123 ~6 ~4 ~-123 minecraft:basalt[axis=y] strict
-setblock ~27 ~5 ~-159 minecraft:gilded_blackstone strict
-fill ~25 ~5 ~-159 ~26 ~5 ~-159 minecraft:netherrack strict
-fill ~26 ~5 ~-158 ~27 ~5 ~-158 minecraft:netherrack strict
-fill ~19 ~5 ~-158 ~20 ~5 ~-158 minecraft:barrel[facing=up,open=false] strict
-setblock ~25 ~5 ~-158 minecraft:gilded_blackstone strict
-setblock ~26 ~5 ~-157 minecraft:redstone_ore strict
-setblock ~27 ~5 ~-157 minecraft:basalt strict
-setblock ~25 ~5 ~-157 minecraft:basalt strict
+setblock ~-2 ~4 ~-143 minecraft:barrel[facing=up] strict
+fill ~18 ~4 ~-142 ~29 ~4 ~-142 minecraft:netherrack strict
+setblock ~-2 ~4 ~-142 minecraft:cauldron strict
+fill ~30 ~4 ~-142 ~33 ~4 ~-141 minecraft:blackstone strict
+fill ~19 ~4 ~-141 ~29 ~4 ~-141 minecraft:netherrack strict
+fill ~16 ~4 ~-141 ~17 ~4 ~-141 minecraft:basalt strict
+fill ~18 ~4 ~-141 ~18 ~4 ~-140 minecraft:blackstone strict
+setblock ~17 ~4 ~-140 minecraft:basalt strict
+setblock ~16 ~4 ~-140 minecraft:blackstone strict
+fill ~19 ~4 ~-140 ~24 ~4 ~-140 minecraft:netherrack strict
+fill ~16 ~4 ~-139 ~17 ~4 ~-139 minecraft:basalt strict
+setblock ~5 ~4 ~-139 minecraft:anvil[facing=west] strict
+setblock ~-2 ~4 ~-139 minecraft:hopper strict
+fill ~18 ~4 ~-139 ~24 ~4 ~-139 minecraft:netherrack strict
+fill ~6 ~4 ~-144 ~6 ~4 ~-138 minecraft:polished_blackstone_bricks strict
+fill ~17 ~4 ~-138 ~24 ~4 ~-137 minecraft:netherrack strict
+fill ~-2 ~4 ~-137 ~1 ~4 ~-137 minecraft:polished_blackstone_bricks strict
+fill ~4 ~4 ~-137 ~5 ~6 ~-137 minecraft:polished_blackstone_bricks strict
+fill ~6 ~4 ~-137 ~6 ~7 ~-137 minecraft:polished_basalt strict
+fill ~16 ~4 ~-136 ~24 ~4 ~-136 minecraft:netherrack strict
+fill ~15 ~4 ~-135 ~24 ~4 ~-135 minecraft:netherrack strict
+fill ~32 ~4 ~-140 ~33 ~4 ~-133 minecraft:blackstone strict
+fill ~25 ~4 ~-140 ~31 ~4 ~-133 minecraft:crimson_planks strict
+fill ~25 ~10 ~-140 ~31 ~10 ~-133 minecraft:crimson_planks strict
+fill ~14 ~4 ~-134 ~24 ~4 ~-133 minecraft:netherrack strict
+fill ~13 ~4 ~-132 ~28 ~4 ~-132 minecraft:netherrack strict
+fill ~29 ~4 ~-132 ~33 ~4 ~-132 minecraft:blackstone strict
+fill ~6 ~4 ~-132 ~10 ~6 ~-132 minecraft:bricks strict
+fill ~34 ~4 ~-142 ~37 ~4 ~-131 minecraft:netherrack strict
+fill ~13 ~4 ~-131 ~30 ~4 ~-131 minecraft:netherrack strict
+fill ~31 ~4 ~-131 ~33 ~4 ~-131 minecraft:blackstone strict
+fill ~12 ~4 ~-130 ~37 ~4 ~-130 minecraft:netherrack strict
+setblock ~8 ~4 ~-130 minecraft:magma_block strict
+fill ~6 ~4 ~-131 ~6 ~6 ~-129 minecraft:bricks strict
+fill ~10 ~4 ~-131 ~10 ~6 ~-129 minecraft:bricks strict
+fill ~12 ~4 ~-129 ~27 ~4 ~-129 minecraft:netherrack strict
+fill ~21 ~4 ~-128 ~22 ~4 ~-128 minecraft:blackstone strict
+fill ~6 ~4 ~-128 ~10 ~6 ~-128 minecraft:bricks strict
+fill ~-2 ~4 ~-128 ~-1 ~4 ~-128 minecraft:polished_blackstone_bricks strict
+fill ~12 ~4 ~-128 ~20 ~4 ~-128 minecraft:netherrack strict
+fill ~0 ~4 ~-128 ~0 ~5 ~-128 minecraft:iron_block strict
+fill ~23 ~4 ~-128 ~27 ~4 ~-128 minecraft:netherrack strict
+fill ~1 ~4 ~-128 ~2 ~4 ~-128 minecraft:polished_blackstone_bricks strict
+fill ~28 ~4 ~-129 ~28 ~4 ~-127 minecraft:blackstone strict
+fill ~12 ~4 ~-127 ~17 ~4 ~-127 minecraft:netherrack strict
+setblock ~27 ~4 ~-127 minecraft:netherrack strict
+fill ~27 ~4 ~-126 ~28 ~4 ~-124 minecraft:blackstone strict
+fill ~29 ~4 ~-129 ~37 ~4 ~-123 minecraft:netherrack strict
+fill ~18 ~4 ~-127 ~26 ~4 ~-123 minecraft:nether_bricks strict
+fill ~11 ~4 ~-126 ~17 ~4 ~-123 minecraft:netherrack strict
+setblock ~28 ~4 ~-123 minecraft:blackstone strict
+setblock ~27 ~4 ~-123 minecraft:netherrack strict
+setblock ~29 ~5 ~-162 minecraft:gilded_blackstone strict
+fill ~27 ~5 ~-161 ~28 ~5 ~-161 minecraft:basalt strict
+setblock ~30 ~5 ~-161 minecraft:gilded_blackstone strict
+setblock ~28 ~5 ~-160 minecraft:gilded_blackstone strict
+setblock ~30 ~5 ~-160 minecraft:blackstone strict
+setblock ~31 ~5 ~-160 minecraft:gilded_blackstone strict
+setblock ~27 ~5 ~-160 minecraft:blackstone strict
+fill ~29 ~5 ~-161 ~29 ~5 ~-159 minecraft:netherrack strict
+setblock ~28 ~5 ~-159 minecraft:blackstone strict
+fill ~30 ~5 ~-159 ~30 ~6 ~-159 minecraft:gilded_blackstone strict
+setblock ~27 ~5 ~-159 minecraft:netherrack strict
+setblock ~30 ~5 ~-158 minecraft:coal_ore strict
+setblock ~29 ~5 ~-158 minecraft:basalt strict
 fill ~33 ~5 ~-162 ~37 ~5 ~-156 minecraft:netherrack strict
-setblock ~1 ~5 ~-155 minecraft:netherrack strict
-setblock ~2 ~5 ~-155 minecraft:gilded_blackstone strict
-setblock ~0 ~5 ~-155 minecraft:basalt strict
-setblock ~-1 ~5 ~-155 minecraft:netherrack strict
-setblock ~3 ~5 ~-154 minecraft:gilded_blackstone strict
-setblock ~2 ~5 ~-154 minecraft:blackstone strict
-fill ~8 ~5 ~-154 ~8 ~5 ~-153 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
-fill ~27 ~5 ~-153 ~27 ~6 ~-153 minecraft:iron_block strict
+fill ~8 ~5 ~-156 ~8 ~5 ~-155 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
+fill ~32 ~5 ~-155 ~37 ~5 ~-154 minecraft:netherrack strict
+fill ~27 ~5 ~-154 ~31 ~5 ~-154 minecraft:polished_blackstone strict
+fill ~27 ~5 ~-153 ~32 ~5 ~-153 minecraft:polished_blackstone strict
 setblock ~2 ~5 ~-153 minecraft:gilded_blackstone strict
-setblock ~28 ~5 ~-153 minecraft:polished_blackstone_bricks strict
-fill ~24 ~5 ~-153 ~24 ~6 ~-153 minecraft:iron_block strict
-fill ~25 ~5 ~-153 ~26 ~5 ~-153 minecraft:polished_blackstone_bricks strict
-setblock ~1 ~5 ~-153 minecraft:blackstone strict
-fill ~32 ~5 ~-155 ~37 ~5 ~-152 minecraft:netherrack strict
-setblock ~8 ~5 ~-151 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
-fill ~31 ~5 ~-151 ~37 ~5 ~-148 minecraft:netherrack strict
-fill ~10 ~5 ~-147 ~11 ~5 ~-147 minecraft:barrel[facing=up,open=false] strict
-fill ~28 ~5 ~-145 ~28 ~5 ~-143 minecraft:cracked_nether_bricks strict
-fill ~30 ~5 ~-147 ~37 ~5 ~-142 minecraft:netherrack strict
-fill ~2 ~5 ~-137 ~3 ~5 ~-137 minecraft:blackstone strict
-fill ~24 ~5 ~-137 ~30 ~5 ~-137 minecraft:nether_bricks strict
-fill ~24 ~9 ~-137 ~30 ~9 ~-137 minecraft:nether_bricks strict
-fill ~24 ~13 ~-137 ~30 ~13 ~-137 minecraft:nether_bricks strict
-fill ~31 ~5 ~-137 ~31 ~7 ~-137 minecraft:red_nether_bricks strict
-fill ~31 ~9 ~-137 ~31 ~11 ~-137 minecraft:red_nether_bricks strict
-fill ~31 ~13 ~-137 ~31 ~15 ~-137 minecraft:red_nether_bricks strict
-fill ~23 ~5 ~-137 ~23 ~7 ~-137 minecraft:red_nether_bricks strict
-fill ~23 ~9 ~-137 ~23 ~11 ~-137 minecraft:red_nether_bricks strict
-fill ~23 ~13 ~-137 ~23 ~15 ~-137 minecraft:red_nether_bricks strict
-fill ~4 ~5 ~-137 ~4 ~5 ~-136 minecraft:basalt strict
-setblock ~2 ~5 ~-136 minecraft:blackstone strict
-fill ~31 ~5 ~-136 ~31 ~5 ~-135 minecraft:nether_bricks strict
-fill ~31 ~13 ~-136 ~31 ~13 ~-135 minecraft:nether_bricks strict
-fill ~1 ~5 ~-135 ~2 ~5 ~-135 minecraft:basalt strict
-setblock ~4 ~5 ~-135 minecraft:gilded_blackstone strict
-setblock ~30 ~5 ~-135 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~30 ~13 ~-135 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~23 ~5 ~-136 ~23 ~5 ~-134 minecraft:nether_bricks strict
-setblock ~3 ~5 ~-134 minecraft:gilded_blackstone strict
-fill ~4 ~5 ~-134 ~5 ~5 ~-134 minecraft:blackstone strict
-setblock ~1 ~5 ~-134 minecraft:blackstone strict
-setblock ~2 ~5 ~-134 minecraft:basalt strict
-setblock ~2 ~5 ~-133 minecraft:blackstone strict
-setblock ~3 ~5 ~-133 minecraft:basalt strict
-fill ~30 ~5 ~-134 ~31 ~5 ~-132 minecraft:nether_bricks strict
-fill ~30 ~13 ~-134 ~31 ~13 ~-132 minecraft:nether_bricks strict
-fill ~23 ~5 ~-132 ~23 ~5 ~-130 minecraft:nether_bricks strict
-fill ~31 ~5 ~-131 ~31 ~7 ~-130 minecraft:nether_bricks strict
-fill ~31 ~13 ~-131 ~31 ~15 ~-130 minecraft:nether_bricks strict
-fill ~24 ~5 ~-129 ~30 ~5 ~-129 minecraft:nether_bricks strict
-fill ~24 ~9 ~-129 ~30 ~9 ~-129 minecraft:nether_bricks strict
-fill ~24 ~13 ~-129 ~30 ~13 ~-129 minecraft:nether_bricks strict
-fill ~31 ~5 ~-129 ~31 ~7 ~-129 minecraft:red_nether_bricks strict
-fill ~31 ~9 ~-129 ~31 ~11 ~-129 minecraft:red_nether_bricks strict
-fill ~31 ~13 ~-129 ~31 ~15 ~-129 minecraft:red_nether_bricks strict
-fill ~23 ~5 ~-129 ~23 ~7 ~-129 minecraft:red_nether_bricks strict
-fill ~23 ~9 ~-129 ~23 ~11 ~-129 minecraft:red_nether_bricks strict
-fill ~23 ~13 ~-129 ~23 ~15 ~-129 minecraft:red_nether_bricks strict
-setblock ~-2 ~5 ~-127 minecraft:blackstone strict
-fill ~-1 ~5 ~-127 ~0 ~5 ~-127 minecraft:gilded_blackstone strict
-setblock ~-1 ~5 ~-126 minecraft:basalt strict
-setblock ~1 ~5 ~-126 minecraft:netherrack strict
-fill ~36 ~5 ~-141 ~37 ~5 ~-125 minecraft:netherrack strict
-fill ~0 ~5 ~-126 ~0 ~5 ~-125 minecraft:gilded_blackstone strict
-fill ~-2 ~5 ~-126 ~-2 ~5 ~-125 minecraft:gilded_blackstone strict
-setblock ~15 ~5 ~-125 minecraft:netherrack strict
-setblock ~31 ~5 ~-125 minecraft:blackstone strict
-setblock ~16 ~5 ~-125 minecraft:basalt strict
-setblock ~-1 ~5 ~-125 minecraft:blackstone strict
-setblock ~17 ~5 ~-125 minecraft:gilded_blackstone strict
-setblock ~1 ~5 ~-125 minecraft:blackstone strict
-setblock ~30 ~5 ~-125 minecraft:barrel[facing=up,open=false] strict
-setblock ~-1 ~5 ~-124 minecraft:gilded_blackstone strict
-fill ~15 ~5 ~-124 ~18 ~5 ~-124 minecraft:basalt strict
-fill ~27 ~5 ~-124 ~37 ~5 ~-124 minecraft:netherrack strict
-fill ~14 ~5 ~-124 ~14 ~5 ~-123 minecraft:blackstone strict
-setblock ~18 ~5 ~-123 minecraft:netherrack strict
-setblock ~17 ~5 ~-123 minecraft:blackstone strict
-fill ~15 ~5 ~-123 ~16 ~5 ~-123 minecraft:netherrack strict
-fill ~28 ~5 ~-123 ~37 ~5 ~-123 minecraft:netherrack strict
-fill ~34 ~6 ~-161 ~35 ~8 ~-160 minecraft:basalt[axis=y] strict
+setblock ~3 ~5 ~-153 minecraft:netherrack strict
+fill ~33 ~5 ~-153 ~37 ~5 ~-153 minecraft:netherrack strict
+setblock ~4 ~5 ~-153 minecraft:basalt strict
+fill ~15 ~5 ~-153 ~16 ~5 ~-152 minecraft:nether_bricks strict
+fill ~15 ~13 ~-153 ~16 ~13 ~-152 minecraft:nether_bricks strict
+fill ~34 ~5 ~-152 ~37 ~5 ~-152 minecraft:netherrack strict
+setblock ~4 ~5 ~-152 minecraft:blackstone strict
+fill ~27 ~5 ~-152 ~33 ~5 ~-152 minecraft:polished_blackstone strict
+fill ~2 ~5 ~-152 ~3 ~5 ~-152 minecraft:gilded_blackstone strict
+setblock ~3 ~5 ~-151 minecraft:netherrack strict
+fill ~23 ~5 ~-151 ~23 ~6 ~-151 minecraft:nether_bricks strict
+setblock ~16 ~5 ~-151 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~16 ~13 ~-151 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~2 ~5 ~-151 minecraft:basalt strict
+fill ~23 ~5 ~-150 ~23 ~6 ~-150 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~27 ~5 ~-151 ~34 ~5 ~-149 minecraft:polished_blackstone strict
+fill ~35 ~5 ~-151 ~37 ~5 ~-149 minecraft:netherrack strict
+fill ~15 ~5 ~-151 ~15 ~5 ~-149 minecraft:nether_bricks strict
+fill ~15 ~13 ~-151 ~15 ~13 ~-149 minecraft:nether_bricks strict
+fill ~23 ~5 ~-149 ~23 ~6 ~-149 minecraft:nether_bricks strict
+fill ~23 ~9 ~-149 ~23 ~10 ~-149 minecraft:nether_bricks strict
+fill ~23 ~13 ~-149 ~23 ~14 ~-149 minecraft:nether_bricks strict
+fill ~34 ~5 ~-148 ~37 ~5 ~-148 minecraft:netherrack strict
+fill ~27 ~5 ~-148 ~33 ~5 ~-148 minecraft:polished_blackstone strict
+fill ~11 ~5 ~-148 ~11 ~5 ~-147 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
+fill ~33 ~5 ~-147 ~37 ~5 ~-147 minecraft:netherrack strict
+fill ~27 ~5 ~-147 ~32 ~5 ~-147 minecraft:polished_blackstone strict
+setblock ~31 ~5 ~-146 minecraft:polished_blackstone strict
+setblock ~30 ~5 ~-146 minecraft:netherrack strict
+fill ~32 ~5 ~-146 ~37 ~5 ~-146 minecraft:netherrack strict
+fill ~27 ~5 ~-146 ~29 ~5 ~-145 minecraft:polished_blackstone strict
+fill ~1 ~5 ~-145 ~3 ~5 ~-145 minecraft:polished_blackstone_bricks strict
+fill ~-2 ~5 ~-145 ~-2 ~7 ~-145 minecraft:polished_blackstone_bricks strict
+fill ~-1 ~5 ~-145 ~0 ~7 ~-145 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~11 ~5 ~-145 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
+fill ~30 ~5 ~-145 ~37 ~5 ~-144 minecraft:netherrack strict
+fill ~6 ~5 ~-144 ~6 ~7 ~-144 minecraft:polished_blackstone_bricks strict
+setblock ~11 ~5 ~-144 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
+fill ~6 ~5 ~-143 ~6 ~7 ~-143 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~17 ~5 ~-141 minecraft:basalt strict
+fill ~6 ~5 ~-142 ~6 ~7 ~-140 minecraft:polished_blackstone_bricks strict
+fill ~25 ~5 ~-140 ~25 ~8 ~-140 minecraft:crimson_stem strict
+fill ~31 ~5 ~-140 ~31 ~8 ~-140 minecraft:crimson_stem strict
+setblock ~17 ~5 ~-140 minecraft:blackstone strict
+fill ~26 ~5 ~-140 ~30 ~5 ~-140 minecraft:blackstone strict
+fill ~6 ~5 ~-139 ~6 ~7 ~-139 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~16 ~5 ~-139 minecraft:netherrack strict
+setblock ~27 ~5 ~-139 minecraft:grindstone[face=floor,facing=south] strict
+fill ~31 ~5 ~-139 ~31 ~7 ~-138 minecraft:blackstone strict
+fill ~6 ~5 ~-138 ~6 ~7 ~-138 minecraft:polished_blackstone_bricks strict
+fill ~-2 ~5 ~-137 ~-2 ~7 ~-137 minecraft:polished_blackstone_bricks strict
+fill ~-1 ~5 ~-137 ~0 ~7 ~-137 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~1 ~5 ~-137 ~1 ~6 ~-137 minecraft:polished_blackstone_bricks strict
+setblock ~26 ~5 ~-137 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false] strict
+fill ~18 ~5 ~-135 ~19 ~7 ~-135 minecraft:basalt[axis=y] strict
+setblock ~26 ~5 ~-135 minecraft:spruce_fence[east=false,west=true,south=false,north=false,waterlogged=false] strict
+fill ~25 ~5 ~-139 ~25 ~5 ~-134 minecraft:blackstone strict
+fill ~31 ~5 ~-136 ~31 ~5 ~-134 minecraft:blackstone strict
+fill ~18 ~5 ~-134 ~18 ~8 ~-134 minecraft:basalt[axis=y] strict
+fill ~25 ~5 ~-133 ~25 ~8 ~-133 minecraft:crimson_stem strict
+fill ~26 ~5 ~-133 ~30 ~5 ~-133 minecraft:blackstone strict
+fill ~31 ~5 ~-133 ~31 ~8 ~-133 minecraft:crimson_stem strict
+fill ~36 ~5 ~-143 ~37 ~5 ~-129 minecraft:netherrack strict
+fill ~-2 ~5 ~-128 ~-1 ~5 ~-128 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
+setblock ~1 ~5 ~-128 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
+setblock ~2 ~5 ~-128 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false] strict
+fill ~23 ~5 ~-127 ~25 ~5 ~-127 minecraft:nether_bricks strict
+fill ~18 ~5 ~-127 ~18 ~8 ~-127 minecraft:red_nether_bricks strict
+fill ~26 ~5 ~-127 ~26 ~8 ~-127 minecraft:red_nether_bricks strict
+fill ~19 ~5 ~-127 ~20 ~7 ~-127 minecraft:nether_bricks strict
+setblock ~24 ~5 ~-126 minecraft:cauldron strict
+fill ~11 ~5 ~-125 ~12 ~7 ~-125 minecraft:basalt[axis=y] strict
+fill ~12 ~5 ~-124 ~12 ~7 ~-124 minecraft:basalt[axis=y] strict
+setblock ~25 ~5 ~-124 minecraft:cauldron strict
+fill ~31 ~5 ~-128 ~37 ~5 ~-123 minecraft:netherrack strict
+fill ~18 ~5 ~-126 ~18 ~5 ~-123 minecraft:nether_bricks strict
+fill ~18 ~11 ~-126 ~18 ~11 ~-123 minecraft:nether_bricks strict
+fill ~26 ~5 ~-126 ~26 ~5 ~-123 minecraft:nether_bricks strict
+fill ~26 ~11 ~-126 ~26 ~11 ~-123 minecraft:nether_bricks strict
+setblock ~19 ~5 ~-123 minecraft:barrel[facing=up] strict
+setblock ~29 ~6 ~-161 minecraft:gilded_blackstone strict
+setblock ~30 ~6 ~-161 minecraft:blackstone strict
+fill ~28 ~6 ~-161 ~28 ~6 ~-160 minecraft:blackstone strict
+setblock ~29 ~6 ~-160 minecraft:coal_ore strict
+setblock ~30 ~6 ~-160 minecraft:basalt strict
 fill ~36 ~6 ~-162 ~37 ~6 ~-159 minecraft:netherrack strict
-setblock ~25 ~6 ~-158 minecraft:redstone_ore strict
-setblock ~26 ~6 ~-158 minecraft:basalt strict
-fill ~25 ~6 ~-153 ~26 ~6 ~-153 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
-setblock ~28 ~6 ~-153 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false] strict
-setblock ~35 ~6 ~-151 minecraft:spruce_planks strict
-setblock ~33 ~6 ~-151 minecraft:spruce_planks strict
-setblock ~34 ~6 ~-151 minecraft:barrel[facing=up,open=false] strict
-setblock ~33 ~6 ~-150 minecraft:barrel[facing=up,open=false] strict
-setblock ~32 ~6 ~-144 minecraft:barrel[facing=up,open=false] strict
-setblock ~33 ~6 ~-144 minecraft:blackstone strict
-fill ~28 ~6 ~-145 ~28 ~6 ~-143 minecraft:nether_brick_slab strict
-fill ~24 ~6 ~-137 ~24 ~7 ~-137 minecraft:nether_bricks strict
-fill ~24 ~10 ~-137 ~24 ~11 ~-137 minecraft:nether_bricks strict
-fill ~24 ~14 ~-137 ~24 ~15 ~-137 minecraft:nether_bricks strict
-fill ~27 ~6 ~-137 ~30 ~7 ~-137 minecraft:nether_bricks strict
-fill ~27 ~10 ~-137 ~30 ~11 ~-137 minecraft:nether_bricks strict
-fill ~27 ~14 ~-137 ~30 ~15 ~-137 minecraft:nether_bricks strict
-fill ~25 ~6 ~-137 ~26 ~7 ~-137 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~25 ~10 ~-137 ~26 ~11 ~-137 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~25 ~14 ~-137 ~26 ~15 ~-137 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~23 ~6 ~-136 ~23 ~7 ~-136 minecraft:nether_bricks strict
-fill ~23 ~10 ~-136 ~23 ~11 ~-136 minecraft:nether_bricks strict
-fill ~23 ~14 ~-136 ~23 ~15 ~-136 minecraft:nether_bricks strict
-fill ~23 ~6 ~-135 ~23 ~7 ~-135 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~31 ~6 ~-136 ~31 ~6 ~-134 minecraft:nether_bricks strict
-fill ~31 ~14 ~-136 ~31 ~14 ~-134 minecraft:nether_bricks strict
-fill ~23 ~6 ~-134 ~23 ~7 ~-134 minecraft:nether_bricks strict
-setblock ~30 ~6 ~-134 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~30 ~14 ~-134 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~11 ~6 ~-133 ~15 ~6 ~-133 minecraft:waxed_copper_block strict
-fill ~11 ~8 ~-133 ~15 ~10 ~-133 minecraft:waxed_copper_block strict
-fill ~30 ~6 ~-133 ~31 ~6 ~-132 minecraft:nether_bricks strict
-fill ~30 ~14 ~-133 ~31 ~14 ~-132 minecraft:nether_bricks strict
-fill ~23 ~6 ~-132 ~23 ~7 ~-132 minecraft:nether_bricks strict
-fill ~23 ~6 ~-131 ~23 ~7 ~-131 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~23 ~6 ~-130 ~23 ~7 ~-130 minecraft:nether_bricks strict
-fill ~23 ~10 ~-130 ~23 ~11 ~-130 minecraft:nether_bricks strict
-fill ~23 ~14 ~-130 ~23 ~15 ~-130 minecraft:nether_bricks strict
-fill ~24 ~6 ~-129 ~24 ~7 ~-129 minecraft:nether_bricks strict
-fill ~24 ~10 ~-129 ~24 ~11 ~-129 minecraft:nether_bricks strict
-fill ~24 ~14 ~-129 ~24 ~15 ~-129 minecraft:nether_bricks strict
-fill ~27 ~6 ~-129 ~30 ~7 ~-129 minecraft:nether_bricks strict
-fill ~27 ~10 ~-129 ~30 ~11 ~-129 minecraft:nether_bricks strict
-fill ~27 ~14 ~-129 ~30 ~15 ~-129 minecraft:nether_bricks strict
-fill ~25 ~6 ~-129 ~26 ~7 ~-129 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~25 ~10 ~-129 ~26 ~11 ~-129 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~25 ~14 ~-129 ~26 ~15 ~-129 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~36 ~6 ~-127 ~37 ~6 ~-127 minecraft:blackstone strict
-setblock ~36 ~6 ~-126 minecraft:blackstone strict
-setblock ~37 ~6 ~-126 minecraft:magma_block strict
-setblock ~31 ~6 ~-125 minecraft:magma_block strict
-fill ~36 ~6 ~-125 ~37 ~6 ~-125 minecraft:blackstone strict
-setblock ~18 ~6 ~-124 minecraft:gilded_blackstone strict
-setblock ~15 ~6 ~-124 minecraft:basalt strict
-fill ~16 ~6 ~-124 ~17 ~6 ~-124 minecraft:blackstone strict
-setblock ~14 ~6 ~-123 minecraft:netherrack strict
-setblock ~15 ~6 ~-123 minecraft:gilded_blackstone strict
-fill ~16 ~6 ~-123 ~17 ~6 ~-123 minecraft:basalt strict
-fill ~13 ~7 ~-156 ~15 ~11 ~-156 minecraft:bricks strict
-fill ~13 ~16 ~-156 ~15 ~21 ~-156 minecraft:bricks strict
-fill ~15 ~7 ~-155 ~15 ~11 ~-155 minecraft:bricks strict
-fill ~15 ~16 ~-155 ~15 ~21 ~-155 minecraft:bricks strict
-fill ~13 ~7 ~-155 ~13 ~11 ~-155 minecraft:bricks strict
-fill ~13 ~16 ~-155 ~13 ~21 ~-155 minecraft:bricks strict
-fill ~13 ~7 ~-154 ~15 ~11 ~-154 minecraft:bricks strict
-fill ~13 ~16 ~-154 ~15 ~21 ~-154 minecraft:bricks strict
-fill ~33 ~7 ~-151 ~34 ~7 ~-151 minecraft:barrel[facing=up,open=false] strict
-fill ~16 ~7 ~-148 ~18 ~11 ~-148 minecraft:bricks strict
-fill ~16 ~16 ~-148 ~18 ~23 ~-148 minecraft:bricks strict
-fill ~16 ~7 ~-147 ~16 ~11 ~-147 minecraft:bricks strict
-fill ~16 ~16 ~-147 ~16 ~23 ~-147 minecraft:bricks strict
-fill ~18 ~7 ~-147 ~18 ~11 ~-147 minecraft:bricks strict
-fill ~18 ~16 ~-147 ~18 ~23 ~-147 minecraft:bricks strict
-fill ~16 ~7 ~-146 ~18 ~11 ~-146 minecraft:bricks strict
-fill ~16 ~16 ~-146 ~18 ~23 ~-146 minecraft:bricks strict
-fill ~-1 ~7 ~-144 ~1 ~11 ~-144 minecraft:bricks strict
-fill ~-1 ~16 ~-144 ~1 ~18 ~-144 minecraft:bricks strict
-setblock ~33 ~7 ~-144 minecraft:magma_block strict
-fill ~1 ~7 ~-143 ~1 ~11 ~-143 minecraft:bricks strict
-fill ~1 ~16 ~-143 ~1 ~18 ~-143 minecraft:bricks strict
-fill ~-1 ~7 ~-143 ~-1 ~11 ~-143 minecraft:bricks strict
-fill ~-1 ~16 ~-143 ~-1 ~18 ~-143 minecraft:bricks strict
-fill ~-1 ~7 ~-142 ~1 ~11 ~-142 minecraft:bricks strict
-fill ~-1 ~16 ~-142 ~1 ~18 ~-142 minecraft:bricks strict
-fill ~11 ~7 ~-141 ~15 ~7 ~-141 minecraft:polished_blackstone_bricks strict
-fill ~11 ~11 ~-141 ~15 ~11 ~-141 minecraft:polished_blackstone_bricks strict
-fill ~15 ~7 ~-140 ~16 ~7 ~-140 minecraft:polished_blackstone_bricks strict
-fill ~15 ~11 ~-140 ~16 ~11 ~-140 minecraft:polished_blackstone_bricks strict
-fill ~10 ~7 ~-140 ~11 ~7 ~-140 minecraft:polished_blackstone_bricks strict
-fill ~10 ~11 ~-140 ~11 ~11 ~-140 minecraft:polished_blackstone_bricks strict
-fill ~16 ~7 ~-139 ~17 ~7 ~-139 minecraft:polished_blackstone_bricks strict
-fill ~16 ~11 ~-139 ~17 ~11 ~-139 minecraft:polished_blackstone_bricks strict
-fill ~9 ~7 ~-139 ~10 ~7 ~-139 minecraft:polished_blackstone_bricks strict
-fill ~9 ~11 ~-139 ~10 ~11 ~-139 minecraft:polished_blackstone_bricks strict
-fill ~17 ~7 ~-138 ~17 ~7 ~-136 minecraft:polished_blackstone_bricks strict
-fill ~17 ~11 ~-138 ~17 ~11 ~-136 minecraft:polished_blackstone_bricks strict
-fill ~9 ~7 ~-138 ~9 ~7 ~-136 minecraft:polished_blackstone_bricks strict
-fill ~9 ~11 ~-138 ~9 ~11 ~-136 minecraft:polished_blackstone_bricks strict
-fill ~9 ~7 ~-135 ~10 ~7 ~-135 minecraft:polished_blackstone_bricks strict
-fill ~9 ~11 ~-135 ~10 ~11 ~-135 minecraft:polished_blackstone_bricks strict
-setblock ~27 ~7 ~-135 minecraft:lantern[hanging=true] strict
-setblock ~27 ~11 ~-135 minecraft:lantern[hanging=true] strict
-setblock ~27 ~15 ~-135 minecraft:lantern[hanging=true] strict
-fill ~16 ~7 ~-135 ~17 ~7 ~-135 minecraft:polished_blackstone_bricks strict
-fill ~16 ~11 ~-135 ~17 ~11 ~-135 minecraft:polished_blackstone_bricks strict
-fill ~15 ~7 ~-134 ~16 ~7 ~-134 minecraft:polished_blackstone_bricks strict
-fill ~15 ~11 ~-134 ~16 ~11 ~-134 minecraft:polished_blackstone_bricks strict
-fill ~10 ~7 ~-134 ~11 ~7 ~-134 minecraft:polished_blackstone_bricks strict
-fill ~10 ~11 ~-134 ~11 ~11 ~-134 minecraft:polished_blackstone_bricks strict
-fill ~31 ~7 ~-136 ~31 ~7 ~-133 minecraft:nether_bricks strict
-fill ~31 ~15 ~-136 ~31 ~15 ~-133 minecraft:nether_bricks strict
-fill ~11 ~7 ~-133 ~15 ~7 ~-133 minecraft:polished_blackstone_bricks strict
-fill ~11 ~11 ~-133 ~15 ~11 ~-133 minecraft:polished_blackstone_bricks strict
-setblock ~30 ~7 ~-133 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~30 ~15 ~-133 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-setblock ~23 ~7 ~-133 minecraft:red_nether_bricks strict
-fill ~30 ~7 ~-132 ~31 ~7 ~-132 minecraft:nether_bricks strict
-fill ~30 ~15 ~-132 ~31 ~15 ~-132 minecraft:nether_bricks strict
-setblock ~27 ~7 ~-131 minecraft:lantern[hanging=true] strict
-setblock ~27 ~11 ~-131 minecraft:lantern[hanging=true] strict
-setblock ~27 ~15 ~-131 minecraft:lantern[hanging=true] strict
-fill ~23 ~8 ~-137 ~31 ~8 ~-137 minecraft:red_nether_bricks strict
-fill ~23 ~12 ~-137 ~31 ~12 ~-137 minecraft:red_nether_bricks strict
-fill ~23 ~17 ~-137 ~31 ~17 ~-137 minecraft:red_nether_bricks strict
-fill ~24 ~8 ~-136 ~30 ~8 ~-136 minecraft:nether_bricks strict
-fill ~24 ~12 ~-136 ~30 ~12 ~-136 minecraft:nether_bricks strict
-fill ~24 ~8 ~-135 ~29 ~8 ~-132 minecraft:nether_bricks strict
-setblock ~30 ~8 ~-132 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
-fill ~31 ~8 ~-136 ~31 ~8 ~-130 minecraft:red_nether_bricks strict
-fill ~31 ~12 ~-136 ~31 ~12 ~-130 minecraft:red_nether_bricks strict
-fill ~31 ~17 ~-136 ~31 ~17 ~-130 minecraft:red_nether_bricks strict
-fill ~23 ~8 ~-136 ~23 ~8 ~-130 minecraft:red_nether_bricks strict
-fill ~23 ~12 ~-136 ~23 ~12 ~-130 minecraft:red_nether_bricks strict
-fill ~23 ~17 ~-136 ~23 ~17 ~-130 minecraft:red_nether_bricks strict
-fill ~24 ~8 ~-131 ~30 ~8 ~-130 minecraft:nether_bricks strict
-fill ~24 ~12 ~-131 ~30 ~12 ~-130 minecraft:nether_bricks strict
-fill ~23 ~8 ~-129 ~31 ~8 ~-129 minecraft:red_nether_bricks strict
-fill ~23 ~12 ~-129 ~31 ~12 ~-129 minecraft:red_nether_bricks strict
-fill ~23 ~17 ~-129 ~31 ~17 ~-129 minecraft:red_nether_bricks strict
-setblock ~34 ~9 ~-161 minecraft:basalt[axis=y] strict
-fill ~34 ~9 ~-160 ~35 ~9 ~-160 minecraft:basalt[axis=y] strict
-fill ~29 ~9 ~-135 ~29 ~9 ~-133 minecraft:nether_bricks strict
-setblock ~29 ~9 ~-132 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~31 ~9 ~-136 ~31 ~11 ~-130 minecraft:nether_bricks strict
-fill ~23 ~9 ~-136 ~23 ~9 ~-130 minecraft:nether_bricks strict
-fill ~23 ~13 ~-136 ~23 ~13 ~-130 minecraft:nether_bricks strict
-fill ~34 ~10 ~-161 ~34 ~10 ~-160 minecraft:basalt[axis=y] strict
-fill ~23 ~10 ~-135 ~23 ~11 ~-134 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~23 ~14 ~-135 ~23 ~15 ~-134 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~29 ~10 ~-135 ~29 ~10 ~-134 minecraft:nether_bricks strict
-setblock ~29 ~10 ~-133 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~23 ~10 ~-133 ~23 ~11 ~-133 minecraft:nether_bricks strict
-fill ~23 ~14 ~-133 ~23 ~15 ~-133 minecraft:nether_bricks strict
-fill ~23 ~10 ~-132 ~23 ~11 ~-131 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-fill ~23 ~14 ~-132 ~23 ~15 ~-131 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
-setblock ~13 ~11 ~-137 minecraft:shroomlight strict
-setblock ~29 ~11 ~-135 minecraft:nether_bricks strict
-setblock ~29 ~11 ~-134 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~13 ~12 ~-156 ~15 ~15 ~-156 minecraft:red_nether_bricks strict
-fill ~13 ~12 ~-155 ~13 ~15 ~-155 minecraft:red_nether_bricks strict
-fill ~15 ~12 ~-155 ~15 ~15 ~-155 minecraft:red_nether_bricks strict
-fill ~13 ~12 ~-154 ~15 ~15 ~-154 minecraft:red_nether_bricks strict
-fill ~16 ~12 ~-148 ~18 ~15 ~-148 minecraft:red_nether_bricks strict
-fill ~16 ~24 ~-148 ~18 ~24 ~-148 minecraft:red_nether_bricks strict
-fill ~16 ~12 ~-147 ~16 ~15 ~-147 minecraft:red_nether_bricks strict
-setblock ~16 ~24 ~-147 minecraft:red_nether_bricks strict
-fill ~18 ~12 ~-147 ~18 ~15 ~-147 minecraft:red_nether_bricks strict
-setblock ~18 ~24 ~-147 minecraft:red_nether_bricks strict
-fill ~16 ~12 ~-146 ~18 ~15 ~-146 minecraft:red_nether_bricks strict
-fill ~16 ~24 ~-146 ~18 ~24 ~-146 minecraft:red_nether_bricks strict
-fill ~-1 ~12 ~-144 ~1 ~15 ~-144 minecraft:red_nether_bricks strict
-fill ~1 ~12 ~-143 ~1 ~15 ~-143 minecraft:red_nether_bricks strict
-fill ~-1 ~12 ~-143 ~-1 ~15 ~-143 minecraft:red_nether_bricks strict
-fill ~-1 ~12 ~-142 ~1 ~15 ~-142 minecraft:red_nether_bricks strict
-fill ~11 ~12 ~-141 ~15 ~12 ~-141 minecraft:waxed_cut_copper strict
-fill ~10 ~12 ~-140 ~16 ~12 ~-140 minecraft:waxed_cut_copper strict
-fill ~9 ~12 ~-139 ~17 ~12 ~-135 minecraft:waxed_cut_copper strict
-setblock ~29 ~12 ~-135 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
-fill ~10 ~12 ~-134 ~16 ~12 ~-134 minecraft:waxed_cut_copper strict
-fill ~11 ~12 ~-133 ~15 ~12 ~-133 minecraft:waxed_cut_copper strict
-fill ~24 ~12 ~-135 ~28 ~12 ~-132 minecraft:nether_bricks strict
-fill ~30 ~12 ~-135 ~30 ~12 ~-132 minecraft:nether_bricks strict
-fill ~23 ~16 ~-137 ~31 ~16 ~-136 minecraft:nether_bricks strict
-fill ~31 ~16 ~-135 ~31 ~16 ~-133 minecraft:nether_bricks strict
-fill ~23 ~16 ~-135 ~29 ~16 ~-133 minecraft:nether_bricks strict
-fill ~23 ~16 ~-132 ~31 ~16 ~-129 minecraft:nether_bricks strict
+fill ~28 ~6 ~-159 ~29 ~6 ~-159 minecraft:blackstone strict
+setblock ~20 ~6 ~-156 minecraft:red_nether_bricks strict
+setblock ~19 ~6 ~-154 minecraft:lantern[hanging=true] strict
+setblock ~19 ~10 ~-154 minecraft:lantern[hanging=true] strict
+setblock ~19 ~14 ~-154 minecraft:lantern[hanging=true] strict
+fill ~30 ~6 ~-153 ~32 ~8 ~-153 minecraft:waxed_exposed_copper strict
+fill ~30 ~10 ~-153 ~32 ~12 ~-153 minecraft:waxed_exposed_copper strict
+fill ~30 ~14 ~-153 ~32 ~16 ~-153 minecraft:waxed_exposed_copper strict
+fill ~15 ~6 ~-153 ~16 ~6 ~-153 minecraft:nether_bricks strict
+fill ~15 ~14 ~-153 ~16 ~14 ~-153 minecraft:nether_bricks strict
+fill ~23 ~6 ~-153 ~23 ~6 ~-152 minecraft:red_nether_bricks strict
+fill ~29 ~6 ~-152 ~29 ~8 ~-152 minecraft:waxed_exposed_copper strict
+fill ~29 ~10 ~-152 ~29 ~12 ~-152 minecraft:waxed_exposed_copper strict
+fill ~29 ~14 ~-152 ~29 ~16 ~-152 minecraft:waxed_exposed_copper strict
+fill ~33 ~6 ~-152 ~33 ~8 ~-152 minecraft:waxed_exposed_copper strict
+fill ~33 ~10 ~-152 ~33 ~12 ~-152 minecraft:waxed_exposed_copper strict
+fill ~33 ~14 ~-152 ~33 ~16 ~-152 minecraft:waxed_exposed_copper strict
+setblock ~16 ~6 ~-152 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~16 ~14 ~-152 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~19 ~6 ~-150 minecraft:lantern[hanging=true] strict
+setblock ~19 ~10 ~-150 minecraft:lantern[hanging=true] strict
+setblock ~19 ~14 ~-150 minecraft:lantern[hanging=true] strict
+fill ~15 ~6 ~-152 ~15 ~6 ~-149 minecraft:nether_bricks strict
+fill ~15 ~14 ~-152 ~15 ~14 ~-149 minecraft:nether_bricks strict
+fill ~34 ~6 ~-151 ~34 ~8 ~-149 minecraft:waxed_exposed_copper strict
+fill ~34 ~10 ~-151 ~34 ~12 ~-149 minecraft:waxed_exposed_copper strict
+fill ~34 ~14 ~-151 ~34 ~16 ~-149 minecraft:waxed_exposed_copper strict
+fill ~28 ~6 ~-151 ~28 ~8 ~-149 minecraft:waxed_exposed_copper strict
+fill ~28 ~10 ~-151 ~28 ~12 ~-149 minecraft:waxed_exposed_copper strict
+fill ~28 ~14 ~-151 ~28 ~16 ~-149 minecraft:waxed_exposed_copper strict
+setblock ~16 ~6 ~-149 minecraft:lantern[hanging=true] strict
+setblock ~16 ~14 ~-149 minecraft:lantern[hanging=true] strict
+fill ~29 ~6 ~-148 ~29 ~8 ~-148 minecraft:waxed_exposed_copper strict
+fill ~29 ~10 ~-148 ~29 ~12 ~-148 minecraft:waxed_exposed_copper strict
+fill ~29 ~14 ~-148 ~29 ~16 ~-148 minecraft:waxed_exposed_copper strict
+fill ~33 ~6 ~-148 ~33 ~8 ~-148 minecraft:waxed_exposed_copper strict
+fill ~33 ~10 ~-148 ~33 ~12 ~-148 minecraft:waxed_exposed_copper strict
+fill ~33 ~14 ~-148 ~33 ~16 ~-148 minecraft:waxed_exposed_copper strict
+fill ~30 ~6 ~-147 ~30 ~7 ~-147 minecraft:waxed_exposed_copper strict
+fill ~32 ~6 ~-147 ~32 ~7 ~-147 minecraft:waxed_exposed_copper strict
+fill ~1 ~6 ~-145 ~5 ~7 ~-145 minecraft:polished_blackstone_bricks strict
+fill ~27 ~6 ~-140 ~28 ~8 ~-140 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~29 ~6 ~-140 ~30 ~8 ~-140 minecraft:blackstone strict
+fill ~26 ~6 ~-140 ~26 ~8 ~-140 minecraft:blackstone strict
+fill ~25 ~6 ~-139 ~25 ~8 ~-139 minecraft:blackstone strict
+fill ~25 ~6 ~-138 ~25 ~8 ~-138 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~25 ~6 ~-137 ~25 ~8 ~-137 minecraft:blackstone strict
+fill ~2 ~6 ~-137 ~3 ~6 ~-137 minecraft:chiseled_polished_blackstone strict
+setblock ~26 ~6 ~-137 minecraft:spruce_pressure_plate strict
+fill ~31 ~6 ~-136 ~31 ~7 ~-136 minecraft:blackstone strict
+fill ~25 ~6 ~-136 ~25 ~8 ~-135 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~31 ~6 ~-135 ~31 ~8 ~-135 minecraft:orange_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+setblock ~26 ~6 ~-135 minecraft:spruce_pressure_plate strict
+fill ~25 ~6 ~-134 ~25 ~8 ~-134 minecraft:blackstone strict
+fill ~31 ~6 ~-134 ~31 ~8 ~-134 minecraft:blackstone strict
+fill ~27 ~6 ~-133 ~28 ~8 ~-133 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~29 ~6 ~-133 ~30 ~8 ~-133 minecraft:blackstone strict
+fill ~26 ~6 ~-133 ~26 ~8 ~-133 minecraft:blackstone strict
+fill ~25 ~6 ~-127 ~25 ~8 ~-127 minecraft:nether_bricks strict
+fill ~23 ~6 ~-127 ~23 ~7 ~-127 minecraft:nether_bricks strict
+fill ~24 ~6 ~-127 ~24 ~8 ~-127 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~18 ~6 ~-126 ~18 ~8 ~-125 minecraft:nether_bricks strict
+fill ~26 ~6 ~-126 ~26 ~8 ~-125 minecraft:nether_bricks strict
+fill ~31 ~6 ~-125 ~33 ~6 ~-125 minecraft:blackstone strict
+setblock ~31 ~6 ~-124 minecraft:blackstone strict
+setblock ~33 ~6 ~-124 minecraft:blackstone strict
+setblock ~32 ~6 ~-124 minecraft:magma_block strict
+fill ~18 ~6 ~-124 ~18 ~8 ~-123 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~26 ~6 ~-124 ~26 ~8 ~-123 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~31 ~6 ~-123 ~33 ~6 ~-123 minecraft:blackstone strict
+setblock ~37 ~6 ~-123 minecraft:redstone_ore strict
+fill ~17 ~7 ~-162 ~19 ~11 ~-162 minecraft:bricks strict
+fill ~17 ~16 ~-162 ~19 ~21 ~-162 minecraft:bricks strict
+fill ~6 ~7 ~-162 ~6 ~11 ~-162 minecraft:bricks strict
+fill ~6 ~16 ~-162 ~6 ~21 ~-162 minecraft:bricks strict
+fill ~4 ~7 ~-162 ~4 ~11 ~-162 minecraft:bricks strict
+fill ~4 ~16 ~-162 ~4 ~21 ~-162 minecraft:bricks strict
+fill ~4 ~7 ~-161 ~6 ~11 ~-161 minecraft:bricks strict
+fill ~4 ~16 ~-161 ~6 ~21 ~-161 minecraft:bricks strict
+setblock ~36 ~7 ~-159 minecraft:barrel[facing=up,open=false] strict
+setblock ~37 ~7 ~-159 minecraft:blackstone strict
+fill ~15 ~7 ~-156 ~23 ~7 ~-156 minecraft:red_nether_bricks strict
+fill ~15 ~11 ~-156 ~23 ~11 ~-156 minecraft:red_nether_bricks strict
+fill ~15 ~16 ~-156 ~23 ~16 ~-156 minecraft:red_nether_bricks strict
+fill ~16 ~7 ~-155 ~22 ~7 ~-154 minecraft:nether_bricks strict
+fill ~16 ~11 ~-155 ~22 ~11 ~-154 minecraft:nether_bricks strict
+setblock ~16 ~7 ~-153 minecraft:nether_brick_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~17 ~7 ~-153 ~22 ~7 ~-150 minecraft:nether_bricks strict
+fill ~23 ~7 ~-155 ~23 ~7 ~-149 minecraft:red_nether_bricks strict
+fill ~23 ~11 ~-155 ~23 ~11 ~-149 minecraft:red_nether_bricks strict
+fill ~23 ~16 ~-155 ~23 ~16 ~-149 minecraft:red_nether_bricks strict
+fill ~15 ~7 ~-155 ~15 ~7 ~-149 minecraft:red_nether_bricks strict
+fill ~15 ~11 ~-155 ~15 ~11 ~-149 minecraft:red_nether_bricks strict
+fill ~15 ~16 ~-155 ~15 ~16 ~-149 minecraft:red_nether_bricks strict
+fill ~16 ~7 ~-149 ~22 ~7 ~-149 minecraft:nether_bricks strict
+fill ~16 ~11 ~-149 ~22 ~11 ~-149 minecraft:nether_bricks strict
+fill ~15 ~7 ~-148 ~23 ~7 ~-148 minecraft:red_nether_bricks strict
+fill ~15 ~11 ~-148 ~23 ~11 ~-148 minecraft:red_nether_bricks strict
+fill ~15 ~16 ~-148 ~23 ~16 ~-148 minecraft:red_nether_bricks strict
+setblock ~-1 ~7 ~-141 minecraft:shroomlight strict
+setblock ~3 ~7 ~-141 minecraft:shroomlight strict
+setblock ~31 ~7 ~-137 minecraft:stripped_crimson_stem strict
+fill ~1 ~7 ~-137 ~5 ~7 ~-137 minecraft:polished_blackstone_bricks strict
+fill ~7 ~7 ~-131 ~9 ~11 ~-131 minecraft:bricks strict
+fill ~7 ~16 ~-131 ~9 ~23 ~-131 minecraft:bricks strict
+fill ~7 ~7 ~-130 ~7 ~11 ~-130 minecraft:bricks strict
+fill ~7 ~16 ~-130 ~7 ~23 ~-130 minecraft:bricks strict
+fill ~9 ~7 ~-130 ~9 ~11 ~-130 minecraft:bricks strict
+fill ~9 ~16 ~-130 ~9 ~23 ~-130 minecraft:bricks strict
+fill ~7 ~7 ~-129 ~9 ~11 ~-129 minecraft:bricks strict
+fill ~7 ~16 ~-129 ~9 ~23 ~-129 minecraft:bricks strict
+fill ~21 ~7 ~-127 ~22 ~7 ~-127 minecraft:red_nether_bricks strict
+setblock ~37 ~8 ~-159 minecraft:magma_block strict
+fill ~16 ~8 ~-156 ~22 ~8 ~-156 minecraft:nether_bricks strict
+fill ~16 ~12 ~-156 ~22 ~12 ~-156 minecraft:nether_bricks strict
+setblock ~17 ~8 ~-153 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~17 ~8 ~-152 ~17 ~8 ~-150 minecraft:nether_bricks strict
+fill ~23 ~8 ~-155 ~23 ~8 ~-149 minecraft:nether_bricks strict
+fill ~23 ~12 ~-155 ~23 ~12 ~-149 minecraft:nether_bricks strict
+fill ~15 ~8 ~-155 ~15 ~10 ~-149 minecraft:nether_bricks strict
+fill ~30 ~8 ~-147 ~32 ~8 ~-147 minecraft:waxed_exposed_copper strict
+fill ~30 ~10 ~-147 ~32 ~12 ~-147 minecraft:waxed_exposed_copper strict
+fill ~30 ~14 ~-147 ~32 ~16 ~-147 minecraft:waxed_exposed_copper strict
+fill ~31 ~8 ~-139 ~31 ~8 ~-136 minecraft:blackstone strict
+setblock ~28 ~8 ~-135 minecraft:lantern[hanging=true] strict
+setblock ~19 ~8 ~-135 minecraft:basalt[axis=y] strict
+fill ~19 ~8 ~-127 ~23 ~8 ~-127 minecraft:nether_bricks strict
+setblock ~20 ~8 ~-124 minecraft:lantern[hanging=true] strict
+setblock ~24 ~8 ~-124 minecraft:lantern[hanging=true] strict
+fill ~20 ~9 ~-156 ~21 ~10 ~-156 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~20 ~13 ~-156 ~21 ~14 ~-156 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~22 ~9 ~-156 ~22 ~10 ~-156 minecraft:nether_bricks strict
+fill ~22 ~13 ~-156 ~22 ~14 ~-156 minecraft:nether_bricks strict
+fill ~23 ~9 ~-155 ~23 ~10 ~-155 minecraft:nether_bricks strict
+fill ~23 ~13 ~-155 ~23 ~14 ~-155 minecraft:nether_bricks strict
+fill ~23 ~9 ~-154 ~23 ~10 ~-153 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~23 ~13 ~-154 ~23 ~14 ~-153 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~30 ~9 ~-153 ~32 ~9 ~-153 minecraft:polished_blackstone_bricks strict
+fill ~30 ~13 ~-153 ~32 ~13 ~-153 minecraft:polished_blackstone_bricks strict
+fill ~30 ~17 ~-153 ~32 ~17 ~-153 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~9 ~-152 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~13 ~-152 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~17 ~-152 minecraft:polished_blackstone_bricks strict
+setblock ~33 ~9 ~-152 minecraft:polished_blackstone_bricks strict
+setblock ~33 ~13 ~-152 minecraft:polished_blackstone_bricks strict
+setblock ~33 ~17 ~-152 minecraft:polished_blackstone_bricks strict
+fill ~23 ~9 ~-152 ~23 ~10 ~-152 minecraft:nether_bricks strict
+fill ~23 ~13 ~-152 ~23 ~14 ~-152 minecraft:nether_bricks strict
+setblock ~17 ~9 ~-152 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~17 ~9 ~-151 ~17 ~9 ~-150 minecraft:nether_bricks strict
+fill ~23 ~9 ~-151 ~23 ~10 ~-150 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~23 ~13 ~-151 ~23 ~14 ~-150 minecraft:red_stained_glass_pane[east=false,west=false,south=true,north=true,waterlogged=false] strict
+fill ~34 ~9 ~-151 ~34 ~9 ~-149 minecraft:polished_blackstone_bricks strict
+fill ~34 ~13 ~-151 ~34 ~13 ~-149 minecraft:polished_blackstone_bricks strict
+fill ~34 ~17 ~-151 ~34 ~17 ~-149 minecraft:polished_blackstone_bricks strict
+fill ~28 ~9 ~-151 ~28 ~9 ~-149 minecraft:polished_blackstone_bricks strict
+fill ~28 ~13 ~-151 ~28 ~13 ~-149 minecraft:polished_blackstone_bricks strict
+fill ~28 ~17 ~-151 ~28 ~17 ~-149 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~9 ~-148 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~13 ~-148 minecraft:polished_blackstone_bricks strict
+setblock ~29 ~17 ~-148 minecraft:polished_blackstone_bricks strict
+fill ~20 ~9 ~-148 ~21 ~10 ~-148 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~20 ~13 ~-148 ~21 ~14 ~-148 minecraft:red_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+setblock ~33 ~9 ~-148 minecraft:polished_blackstone_bricks strict
+setblock ~33 ~13 ~-148 minecraft:polished_blackstone_bricks strict
+setblock ~33 ~17 ~-148 minecraft:polished_blackstone_bricks strict
+fill ~16 ~9 ~-148 ~19 ~10 ~-148 minecraft:nether_bricks strict
+fill ~16 ~13 ~-148 ~19 ~14 ~-148 minecraft:nether_bricks strict
+fill ~22 ~9 ~-148 ~22 ~10 ~-148 minecraft:nether_bricks strict
+fill ~22 ~13 ~-148 ~22 ~14 ~-148 minecraft:nether_bricks strict
+fill ~30 ~9 ~-147 ~32 ~9 ~-147 minecraft:polished_blackstone_bricks strict
+fill ~30 ~13 ~-147 ~32 ~13 ~-147 minecraft:polished_blackstone_bricks strict
+fill ~30 ~17 ~-147 ~32 ~17 ~-147 minecraft:polished_blackstone_bricks strict
+fill ~-2 ~9 ~-145 ~6 ~9 ~-145 minecraft:chiseled_polished_blackstone strict
+fill ~25 ~9 ~-140 ~31 ~9 ~-140 minecraft:stripped_crimson_stem strict
+fill ~6 ~9 ~-144 ~6 ~9 ~-138 minecraft:chiseled_polished_blackstone strict
+fill ~-2 ~9 ~-137 ~6 ~9 ~-137 minecraft:chiseled_polished_blackstone strict
+fill ~25 ~9 ~-139 ~25 ~9 ~-134 minecraft:stripped_crimson_stem strict
+fill ~26 ~9 ~-139 ~30 ~9 ~-134 minecraft:crimson_planks strict
+fill ~26 ~11 ~-139 ~30 ~11 ~-134 minecraft:crimson_planks strict
+fill ~31 ~9 ~-139 ~31 ~9 ~-134 minecraft:stripped_crimson_stem strict
+fill ~25 ~9 ~-133 ~31 ~9 ~-133 minecraft:stripped_crimson_stem strict
+fill ~18 ~9 ~-127 ~26 ~9 ~-127 minecraft:red_nether_bricks strict
+fill ~18 ~9 ~-126 ~18 ~9 ~-123 minecraft:red_nether_bricks strict
+fill ~26 ~9 ~-126 ~26 ~9 ~-123 minecraft:red_nether_bricks strict
+fill ~19 ~9 ~-126 ~25 ~9 ~-123 minecraft:nether_bricks strict
+setblock ~17 ~10 ~-154 minecraft:lantern[hanging=true] strict
+setblock ~17 ~10 ~-151 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~17 ~10 ~-150 minecraft:nether_bricks strict
+setblock ~32 ~10 ~-141 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left] strict
+fill ~25 ~10 ~-141 ~31 ~10 ~-141 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~24 ~10 ~-141 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~32 ~10 ~-140 ~32 ~10 ~-133 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight] strict
+fill ~24 ~10 ~-140 ~24 ~10 ~-133 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~25 ~10 ~-132 ~31 ~10 ~-132 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~32 ~10 ~-132 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right] strict
+setblock ~24 ~10 ~-132 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left] strict
+fill ~17 ~10 ~-128 ~27 ~10 ~-128 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~18 ~10 ~-127 ~18 ~10 ~-123 minecraft:nether_bricks strict
+fill ~26 ~10 ~-127 ~26 ~10 ~-123 minecraft:nether_bricks strict
+fill ~18 ~11 ~-153 ~22 ~11 ~-150 minecraft:nether_bricks strict
+fill ~16 ~11 ~-153 ~16 ~11 ~-150 minecraft:nether_bricks strict
+setblock ~17 ~11 ~-150 minecraft:nether_brick_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~26 ~11 ~-140 ~30 ~11 ~-140 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~25 ~11 ~-140 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right] strict
+setblock ~31 ~11 ~-140 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left] strict
+fill ~25 ~11 ~-139 ~25 ~11 ~-134 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~31 ~11 ~-139 ~31 ~11 ~-134 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight] strict
+fill ~26 ~11 ~-133 ~30 ~11 ~-133 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~25 ~11 ~-133 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~31 ~11 ~-133 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right] strict
+fill ~17 ~11 ~-127 ~27 ~11 ~-127 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~4 ~12 ~-162 ~4 ~15 ~-162 minecraft:red_nether_bricks strict
+fill ~17 ~12 ~-162 ~19 ~15 ~-162 minecraft:red_nether_bricks strict
+fill ~6 ~12 ~-162 ~6 ~15 ~-162 minecraft:red_nether_bricks strict
+fill ~4 ~12 ~-161 ~6 ~15 ~-161 minecraft:red_nether_bricks strict
+fill ~27 ~12 ~-139 ~29 ~12 ~-139 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~30 ~12 ~-139 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left] strict
+setblock ~26 ~12 ~-139 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right] strict
+fill ~27 ~12 ~-138 ~29 ~12 ~-135 minecraft:crimson_planks strict
+fill ~26 ~12 ~-138 ~26 ~12 ~-135 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~30 ~12 ~-138 ~30 ~12 ~-135 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight] strict
+fill ~27 ~12 ~-134 ~29 ~12 ~-134 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~26 ~12 ~-134 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~30 ~12 ~-134 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right] strict
+fill ~7 ~12 ~-131 ~9 ~15 ~-131 minecraft:red_nether_bricks strict
+fill ~7 ~24 ~-131 ~9 ~24 ~-131 minecraft:red_nether_bricks strict
+fill ~7 ~12 ~-130 ~7 ~15 ~-130 minecraft:red_nether_bricks strict
+setblock ~7 ~24 ~-130 minecraft:red_nether_bricks strict
+fill ~9 ~12 ~-130 ~9 ~15 ~-130 minecraft:red_nether_bricks strict
+setblock ~9 ~24 ~-130 minecraft:red_nether_bricks strict
+fill ~7 ~12 ~-129 ~9 ~15 ~-129 minecraft:red_nether_bricks strict
+fill ~7 ~24 ~-129 ~9 ~24 ~-129 minecraft:red_nether_bricks strict
+fill ~17 ~12 ~-126 ~27 ~12 ~-126 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight] strict
+fill ~18 ~12 ~-125 ~18 ~12 ~-123 minecraft:nether_bricks strict
+fill ~26 ~12 ~-125 ~26 ~12 ~-123 minecraft:nether_bricks strict
+setblock ~28 ~13 ~-138 minecraft:crimson_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~27 ~13 ~-138 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_right] strict
+setblock ~29 ~13 ~-138 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_left] strict
+fill ~29 ~13 ~-137 ~29 ~13 ~-136 minecraft:crimson_stairs[facing=west,half=bottom,shape=straight] strict
+fill ~27 ~13 ~-137 ~27 ~13 ~-136 minecraft:crimson_stairs[facing=east,half=bottom,shape=straight] strict
+fill ~28 ~13 ~-137 ~28 ~13 ~-136 minecraft:crimson_planks strict
+setblock ~27 ~13 ~-135 minecraft:crimson_stairs[facing=east,half=bottom,shape=outer_left] strict
+setblock ~28 ~13 ~-135 minecraft:crimson_stairs[facing=north,half=bottom,shape=straight] strict
+setblock ~29 ~13 ~-135 minecraft:crimson_stairs[facing=west,half=bottom,shape=outer_right] strict
+fill ~17 ~13 ~-125 ~27 ~13 ~-125 minecraft:blackstone_stairs[facing=south,half=bottom,shape=straight] strict
+setblock ~18 ~13 ~-124 minecraft:nether_bricks strict
+setblock ~26 ~13 ~-124 minecraft:nether_bricks strict
+fill ~17 ~13 ~-123 ~27 ~13 ~-123 minecraft:blackstone_stairs[facing=north,half=bottom,shape=straight] strict
+fill ~28 ~14 ~-137 ~28 ~14 ~-136 minecraft:crimson_slab strict
+fill ~17 ~14 ~-124 ~27 ~14 ~-124 minecraft:blackstone_slab strict
+fill ~15 ~15 ~-156 ~23 ~15 ~-153 minecraft:nether_bricks strict
+fill ~15 ~15 ~-152 ~15 ~15 ~-150 minecraft:nether_bricks strict
+fill ~17 ~15 ~-152 ~23 ~15 ~-150 minecraft:nether_bricks strict
+fill ~15 ~15 ~-149 ~23 ~15 ~-148 minecraft:nether_bricks strict
+setblock ~31 ~17 ~-150 minecraft:shroomlight strict
+fill ~30 ~18 ~-153 ~32 ~18 ~-153 minecraft:waxed_cut_copper strict
+fill ~29 ~18 ~-152 ~33 ~18 ~-152 minecraft:waxed_cut_copper strict
+fill ~28 ~18 ~-151 ~34 ~18 ~-149 minecraft:waxed_cut_copper strict
+fill ~29 ~18 ~-148 ~33 ~18 ~-148 minecraft:waxed_cut_copper strict
+fill ~30 ~18 ~-147 ~32 ~18 ~-147 minecraft:waxed_cut_copper strict

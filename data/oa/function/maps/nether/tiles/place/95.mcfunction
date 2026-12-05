@@ -427,32 +427,28 @@ fill ~33 ~5 ~160 ~33 ~5 ~161 minecraft:soul_sand strict
 fill ~13 ~5 ~160 ~13 ~5 ~161 minecraft:soul_sand strict
 fill ~4 ~5 ~161 ~5 ~5 ~161 minecraft:soul_soil strict
 setblock ~11 ~5 ~161 minecraft:soul_sand strict
+fill ~2 ~5 ~161 ~3 ~5 ~161 minecraft:soul_sand strict
+fill ~6 ~5 ~161 ~9 ~5 ~161 minecraft:soul_sand strict
+fill ~24 ~5 ~161 ~28 ~5 ~161 minecraft:soul_sand strict
 setblock ~29 ~5 ~161 minecraft:soul_soil strict
-setblock ~32 ~5 ~161 minecraft:soul_soil strict
 setblock ~10 ~5 ~161 minecraft:soul_soil strict
+setblock ~32 ~5 ~161 minecraft:soul_soil strict
 setblock ~0 ~5 ~161 minecraft:polished_blackstone strict
 setblock ~-1 ~5 ~161 minecraft:gilded_blackstone strict
-setblock ~12 ~5 ~161 minecraft:soul_soil strict
-fill ~6 ~5 ~161 ~9 ~5 ~161 minecraft:soul_sand strict
 fill ~14 ~5 ~161 ~15 ~5 ~161 minecraft:soul_soil strict
-fill ~16 ~5 ~161 ~18 ~5 ~161 minecraft:blackstone strict
-fill ~2 ~5 ~161 ~3 ~5 ~161 minecraft:soul_sand strict
-fill ~24 ~5 ~161 ~28 ~5 ~161 minecraft:soul_sand strict
+setblock ~12 ~5 ~161 minecraft:soul_soil strict
 fill ~30 ~5 ~161 ~31 ~5 ~162 minecraft:soul_sand strict
 fill ~-2 ~5 ~161 ~-2 ~5 ~162 minecraft:polished_blackstone strict
 fill ~5 ~5 ~162 ~7 ~5 ~162 minecraft:soul_sand strict
-setblock ~18 ~5 ~162 minecraft:blackstone strict
+fill ~32 ~5 ~162 ~33 ~5 ~162 minecraft:soul_soil strict
 setblock ~1 ~5 ~162 minecraft:polished_blackstone strict
 fill ~8 ~5 ~162 ~9 ~5 ~162 minecraft:soul_soil strict
-fill ~32 ~5 ~162 ~33 ~5 ~162 minecraft:soul_soil strict
-setblock ~16 ~5 ~162 minecraft:blackstone strict
 setblock ~3 ~5 ~162 minecraft:soul_sand strict
 setblock ~14 ~5 ~162 minecraft:soul_soil strict
 fill ~-1 ~5 ~162 ~0 ~5 ~162 minecraft:gilded_blackstone strict
 fill ~24 ~5 ~162 ~29 ~5 ~162 minecraft:soul_soil strict
 fill ~10 ~5 ~162 ~13 ~5 ~162 minecraft:soul_sand strict
 setblock ~2 ~5 ~162 minecraft:soul_soil strict
-setblock ~17 ~5 ~162 minecraft:magma_block strict
 fill ~4 ~5 ~162 ~4 ~5 ~163 minecraft:soul_soil strict
 fill ~34 ~5 ~162 ~34 ~5 ~163 minecraft:soul_sand strict
 fill ~-2 ~5 ~163 ~2 ~5 ~163 minecraft:polished_blackstone strict
@@ -462,7 +458,6 @@ fill ~29 ~5 ~163 ~32 ~5 ~163 minecraft:soul_sand strict
 fill ~5 ~5 ~163 ~6 ~5 ~163 minecraft:soul_sand strict
 fill ~11 ~5 ~163 ~13 ~5 ~163 minecraft:soul_soil strict
 setblock ~33 ~5 ~163 minecraft:soul_soil strict
-fill ~16 ~5 ~163 ~18 ~5 ~163 minecraft:blackstone strict
 setblock ~3 ~5 ~163 minecraft:polished_blackstone_bricks strict
 fill ~9 ~5 ~163 ~10 ~5 ~163 minecraft:soul_sand strict
 setblock ~28 ~5 ~163 minecraft:soul_soil strict
@@ -510,80 +505,72 @@ setblock ~32 ~5 ~166 minecraft:soul_sand strict
 fill ~31 ~5 ~166 ~31 ~5 ~167 minecraft:soul_soil strict
 fill ~36 ~5 ~166 ~37 ~5 ~167 minecraft:netherrack strict
 fill ~30 ~5 ~166 ~30 ~5 ~167 minecraft:soul_sand strict
+setblock ~10 ~5 ~167 minecraft:soul_sand strict
 setblock ~8 ~5 ~167 minecraft:soul_sand strict
+setblock ~-2 ~5 ~167 minecraft:soul_sand strict
+setblock ~9 ~5 ~167 minecraft:soul_soil strict
 setblock ~29 ~5 ~167 minecraft:soul_soil strict
 setblock ~12 ~5 ~167 minecraft:soul_sand strict
-setblock ~-2 ~5 ~167 minecraft:soul_sand strict
 setblock ~11 ~5 ~167 minecraft:soul_soil strict
-setblock ~17 ~5 ~167 minecraft:soul_soil strict
 fill ~24 ~5 ~167 ~27 ~5 ~167 minecraft:soul_soil strict
 setblock ~28 ~5 ~167 minecraft:soul_sand strict
 fill ~6 ~5 ~167 ~7 ~5 ~167 minecraft:soul_soil strict
-setblock ~10 ~5 ~167 minecraft:soul_sand strict
-setblock ~16 ~5 ~167 minecraft:blackstone strict
-setblock ~9 ~5 ~167 minecraft:soul_soil strict
-fill ~18 ~5 ~167 ~18 ~5 ~168 minecraft:basalt strict
 fill ~32 ~5 ~167 ~33 ~5 ~168 minecraft:soul_sand strict
 fill ~34 ~5 ~167 ~35 ~5 ~168 minecraft:soul_soil strict
 setblock ~23 ~5 ~168 minecraft:soul_soil strict
-fill ~16 ~5 ~168 ~17 ~5 ~168 minecraft:blackstone strict
-fill ~10 ~5 ~168 ~12 ~5 ~168 minecraft:soul_soil strict
-setblock ~19 ~5 ~168 minecraft:soul_soil strict
-setblock ~8 ~5 ~168 minecraft:soul_soil strict
-fill ~6 ~5 ~168 ~7 ~5 ~168 minecraft:soul_sand strict
+fill ~27 ~5 ~168 ~29 ~5 ~168 minecraft:soul_sand strict
 setblock ~9 ~5 ~168 minecraft:soul_sand strict
+fill ~10 ~5 ~168 ~12 ~5 ~168 minecraft:soul_soil strict
+setblock ~36 ~5 ~168 minecraft:soul_sand strict
 setblock ~-2 ~5 ~168 minecraft:soul_soil strict
 setblock ~24 ~5 ~168 minecraft:soul_sand strict
-fill ~25 ~5 ~168 ~26 ~5 ~168 minecraft:soul_soil strict
-fill ~27 ~5 ~168 ~29 ~5 ~168 minecraft:soul_sand strict
-setblock ~36 ~5 ~168 minecraft:soul_sand strict
+setblock ~8 ~5 ~168 minecraft:soul_soil strict
 fill ~30 ~5 ~168 ~31 ~5 ~168 minecraft:soul_soil strict
+fill ~6 ~5 ~168 ~7 ~5 ~168 minecraft:soul_sand strict
+setblock ~13 ~5 ~168 minecraft:basalt strict
+fill ~25 ~5 ~168 ~26 ~5 ~168 minecraft:soul_soil strict
 fill ~-1 ~5 ~167 ~-1 ~5 ~169 minecraft:polished_blackstone_bricks strict
-fill ~0 ~5 ~167 ~4 ~5 ~169 minecraft:polished_blackstone strict
 fill ~5 ~5 ~167 ~5 ~5 ~169 minecraft:polished_blackstone_bricks strict
-fill ~15 ~5 ~168 ~15 ~5 ~169 minecraft:soul_soil strict
+fill ~0 ~5 ~167 ~4 ~5 ~169 minecraft:polished_blackstone strict
 fill ~37 ~5 ~168 ~37 ~5 ~169 minecraft:netherrack strict
-setblock ~16 ~5 ~169 minecraft:basalt strict
-setblock ~33 ~5 ~169 minecraft:soul_soil strict
-fill ~31 ~5 ~169 ~32 ~5 ~169 minecraft:soul_sand strict
-setblock ~-2 ~5 ~169 minecraft:soul_sand strict
-setblock ~12 ~5 ~169 minecraft:soul_soil strict
 setblock ~30 ~5 ~169 minecraft:soul_soil strict
-fill ~21 ~5 ~169 ~23 ~5 ~169 minecraft:soul_soil strict
-setblock ~17 ~5 ~169 minecraft:soul_soil strict
-fill ~18 ~5 ~169 ~19 ~6 ~169 minecraft:blackstone strict
 fill ~8 ~5 ~169 ~11 ~5 ~169 minecraft:soul_sand strict
+setblock ~-2 ~5 ~169 minecraft:soul_sand strict
+fill ~21 ~5 ~169 ~23 ~5 ~169 minecraft:soul_soil strict
 setblock ~29 ~5 ~169 minecraft:soul_sand strict
 fill ~26 ~5 ~169 ~28 ~5 ~169 minecraft:soul_soil strict
+fill ~13 ~5 ~169 ~14 ~5 ~169 minecraft:netherrack strict
+setblock ~33 ~5 ~169 minecraft:soul_soil strict
+fill ~31 ~5 ~169 ~32 ~5 ~169 minecraft:soul_sand strict
+fill ~12 ~5 ~169 ~12 ~5 ~170 minecraft:blackstone strict
+fill ~7 ~5 ~169 ~7 ~5 ~170 minecraft:soul_soil strict
 fill ~34 ~5 ~169 ~36 ~5 ~170 minecraft:soul_sand strict
 fill ~24 ~5 ~169 ~25 ~5 ~170 minecraft:soul_sand strict
 fill ~6 ~5 ~169 ~6 ~5 ~170 minecraft:soul_sand strict
-fill ~7 ~5 ~169 ~7 ~5 ~170 minecraft:soul_soil strict
 fill ~8 ~5 ~170 ~10 ~5 ~170 minecraft:soul_sand strict
 fill ~-2 ~5 ~170 ~-1 ~5 ~170 minecraft:soul_soil strict
 fill ~27 ~5 ~170 ~30 ~5 ~170 minecraft:soul_sand strict
+setblock ~13 ~5 ~170 minecraft:netherrack strict
 setblock ~23 ~5 ~170 minecraft:soul_soil strict
 fill ~2 ~5 ~170 ~3 ~5 ~170 minecraft:gilded_blackstone strict
+setblock ~11 ~5 ~170 minecraft:soul_soil strict
+fill ~16 ~5 ~170 ~18 ~5 ~170 minecraft:soul_soil strict
 setblock ~22 ~5 ~170 minecraft:soul_sand strict
 setblock ~0 ~5 ~170 minecraft:soul_sand strict
-setblock ~19 ~5 ~170 minecraft:blackstone strict
-setblock ~18 ~5 ~170 minecraft:soul_soil strict
 setblock ~26 ~5 ~170 minecraft:soul_soil strict
-fill ~11 ~5 ~170 ~12 ~5 ~170 minecraft:soul_soil strict
-fill ~37 ~5 ~170 ~37 ~6 ~170 minecraft:soul_soil strict
+setblock ~37 ~5 ~170 minecraft:soul_soil strict
 setblock ~1 ~5 ~170 minecraft:soul_soil strict
-setblock ~17 ~5 ~170 minecraft:blackstone strict
 fill ~31 ~5 ~170 ~33 ~5 ~171 minecraft:soul_soil strict
-fill ~15 ~5 ~170 ~16 ~5 ~171 minecraft:basalt strict
 fill ~20 ~5 ~170 ~21 ~5 ~171 minecraft:soul_soil strict
+fill ~19 ~5 ~170 ~19 ~5 ~171 minecraft:soul_sand strict
 fill ~35 ~5 ~171 ~36 ~5 ~171 minecraft:soul_soil strict
 fill ~26 ~5 ~171 ~27 ~5 ~171 minecraft:soul_soil strict
 fill ~17 ~5 ~171 ~18 ~5 ~171 minecraft:soul_soil strict
 setblock ~29 ~5 ~171 minecraft:soul_soil strict
 setblock ~34 ~5 ~171 minecraft:soul_sand strict
 fill ~22 ~5 ~171 ~25 ~5 ~171 minecraft:soul_sand strict
+fill ~15 ~5 ~171 ~16 ~5 ~171 minecraft:soul_sand strict
 fill ~13 ~5 ~171 ~14 ~5 ~171 minecraft:soul_soil strict
-setblock ~19 ~5 ~171 minecraft:soul_sand strict
 setblock ~30 ~5 ~171 minecraft:soul_sand strict
 fill ~37 ~5 ~171 ~37 ~5 ~172 minecraft:soul_sand strict
 fill ~2 ~5 ~171 ~2 ~5 ~172 minecraft:polished_blackstone strict
@@ -598,6 +585,7 @@ fill ~17 ~5 ~172 ~17 ~5 ~173 minecraft:soul_sand strict
 fill ~20 ~5 ~172 ~20 ~5 ~173 minecraft:soul_sand strict
 fill ~18 ~5 ~172 ~19 ~5 ~173 minecraft:soul_soil strict
 fill ~21 ~5 ~172 ~21 ~5 ~173 minecraft:soul_soil strict
+fill ~-2 ~5 ~173 ~-2 ~6 ~173 minecraft:iron_block strict
 setblock ~13 ~5 ~173 minecraft:soul_soil strict
 setblock ~27 ~5 ~173 minecraft:soul_sand strict
 fill ~14 ~5 ~173 ~15 ~5 ~173 minecraft:soul_sand strict
@@ -613,32 +601,31 @@ fill ~22 ~5 ~172 ~22 ~5 ~174 minecraft:soul_sand strict
 setblock ~37 ~5 ~174 minecraft:soul_sand strict
 setblock ~26 ~5 ~174 minecraft:soul_soil strict
 fill ~29 ~5 ~174 ~32 ~5 ~174 minecraft:soul_soil strict
-fill ~35 ~5 ~174 ~36 ~5 ~174 minecraft:soul_soil strict
 fill ~33 ~5 ~174 ~34 ~5 ~174 minecraft:soul_sand strict
 fill ~20 ~5 ~174 ~21 ~5 ~174 minecraft:soul_soil strict
+fill ~35 ~5 ~174 ~36 ~5 ~174 minecraft:soul_soil strict
 setblock ~25 ~5 ~174 minecraft:soul_sand strict
 fill ~23 ~5 ~174 ~24 ~5 ~174 minecraft:soul_soil strict
 fill ~13 ~5 ~174 ~14 ~5 ~174 minecraft:soul_sand strict
 setblock ~15 ~5 ~174 minecraft:soul_soil strict
 fill ~16 ~5 ~174 ~19 ~5 ~174 minecraft:soul_sand strict
 fill ~27 ~5 ~174 ~28 ~5 ~174 minecraft:soul_sand strict
+fill ~-2 ~5 ~174 ~-2 ~5 ~175 minecraft:polished_blackstone_bricks strict
 setblock ~17 ~5 ~175 minecraft:soul_sand strict
 fill ~32 ~5 ~175 ~33 ~5 ~175 minecraft:soul_soil strict
 fill ~30 ~5 ~175 ~31 ~5 ~175 minecraft:soul_sand strict
 setblock ~20 ~5 ~175 minecraft:soul_sand strict
 setblock ~36 ~5 ~175 minecraft:soul_sand strict
 setblock ~34 ~5 ~175 minecraft:soul_sand strict
-fill ~14 ~5 ~175 ~15 ~5 ~175 minecraft:soul_sand strict
-setblock ~12 ~5 ~175 minecraft:basalt strict
 fill ~18 ~5 ~175 ~19 ~5 ~175 minecraft:soul_soil strict
 setblock ~21 ~5 ~175 minecraft:soul_soil strict
 fill ~22 ~5 ~175 ~26 ~5 ~175 minecraft:soul_sand strict
 fill ~27 ~5 ~175 ~29 ~5 ~175 minecraft:soul_soil strict
 setblock ~35 ~5 ~175 minecraft:soul_soil strict
 setblock ~37 ~5 ~175 minecraft:soul_soil strict
-setblock ~13 ~5 ~175 minecraft:netherrack strict
 setblock ~16 ~5 ~175 minecraft:soul_soil strict
-fill ~11 ~5 ~175 ~11 ~6 ~176 minecraft:blackstone strict
+fill ~13 ~5 ~175 ~15 ~5 ~175 minecraft:soul_sand strict
+fill ~-2 ~5 ~176 ~-2 ~6 ~176 minecraft:iron_block strict
 fill ~22 ~5 ~176 ~24 ~5 ~176 minecraft:soul_soil strict
 fill ~29 ~5 ~176 ~32 ~5 ~176 minecraft:soul_soil strict
 setblock ~33 ~5 ~176 minecraft:soul_sand strict
@@ -646,7 +633,6 @@ fill ~26 ~5 ~176 ~27 ~5 ~176 minecraft:soul_soil strict
 setblock ~21 ~5 ~176 minecraft:soul_sand strict
 fill ~17 ~5 ~176 ~18 ~5 ~176 minecraft:soul_soil strict
 setblock ~25 ~5 ~176 minecraft:soul_sand strict
-fill ~12 ~5 ~176 ~13 ~6 ~176 minecraft:netherrack strict
 setblock ~28 ~5 ~176 minecraft:soul_sand strict
 fill ~34 ~5 ~176 ~37 ~5 ~176 minecraft:soul_soil strict
 fill ~14 ~5 ~176 ~15 ~5 ~176 minecraft:soul_soil strict
@@ -654,25 +640,23 @@ setblock ~16 ~5 ~176 minecraft:soul_sand strict
 setblock ~20 ~5 ~176 minecraft:soul_soil strict
 setblock ~19 ~5 ~176 minecraft:soul_sand strict
 fill ~32 ~5 ~177 ~33 ~5 ~177 minecraft:soul_soil strict
+setblock ~-2 ~5 ~177 minecraft:polished_blackstone_bricks strict
 setblock ~15 ~5 ~177 minecraft:soul_sand strict
-fill ~-1 ~5 ~177 ~0 ~8 ~177 minecraft:basalt[axis=y] strict
 setblock ~23 ~5 ~177 minecraft:soul_sand strict
 setblock ~14 ~5 ~177 minecraft:soul_soil strict
 fill ~34 ~5 ~177 ~36 ~5 ~177 minecraft:soul_sand strict
 setblock ~37 ~5 ~177 minecraft:soul_soil strict
-fill ~12 ~5 ~177 ~13 ~5 ~177 minecraft:basalt strict
-fill ~19 ~5 ~177 ~22 ~5 ~177 minecraft:soul_soil strict
-setblock ~18 ~5 ~177 minecraft:soul_sand strict
-setblock ~26 ~5 ~177 minecraft:soul_sand strict
 setblock ~31 ~5 ~177 minecraft:soul_sand strict
+setblock ~26 ~5 ~177 minecraft:soul_sand strict
+setblock ~18 ~5 ~177 minecraft:soul_sand strict
 fill ~24 ~5 ~177 ~25 ~5 ~177 minecraft:soul_soil strict
 fill ~27 ~5 ~177 ~30 ~5 ~177 minecraft:soul_soil strict
 fill ~16 ~5 ~177 ~17 ~5 ~177 minecraft:soul_soil strict
-setblock ~11 ~5 ~177 minecraft:netherrack strict
+fill ~19 ~5 ~177 ~22 ~5 ~177 minecraft:soul_soil strict
+fill ~13 ~5 ~176 ~13 ~5 ~178 minecraft:soul_sand strict
 setblock ~37 ~5 ~178 minecraft:soul_sand strict
 setblock ~26 ~5 ~178 minecraft:soul_soil strict
 fill ~35 ~5 ~178 ~36 ~5 ~178 minecraft:soul_soil strict
-fill ~-1 ~5 ~178 ~-1 ~8 ~178 minecraft:basalt[axis=y] strict
 setblock ~27 ~5 ~178 minecraft:soul_sand strict
 setblock ~25 ~5 ~178 minecraft:soul_sand strict
 fill ~17 ~5 ~178 ~20 ~5 ~178 minecraft:soul_soil strict
@@ -683,7 +667,6 @@ setblock ~24 ~5 ~178 minecraft:soul_soil strict
 fill ~29 ~5 ~178 ~30 ~5 ~178 minecraft:soul_sand strict
 fill ~32 ~5 ~178 ~34 ~5 ~178 minecraft:soul_sand strict
 setblock ~31 ~5 ~178 minecraft:soul_soil strict
-setblock ~13 ~5 ~178 minecraft:soul_sand strict
 fill ~28 ~5 ~178 ~28 ~5 ~179 minecraft:soul_soil strict
 fill ~26 ~5 ~179 ~27 ~5 ~179 minecraft:soul_sand strict
 setblock ~30 ~5 ~179 minecraft:soul_soil strict
@@ -722,27 +705,32 @@ fill ~16 ~5 ~181 ~20 ~5 ~181 minecraft:soul_sand strict
 fill ~37 ~5 ~179 ~37 ~5 ~182 minecraft:soul_soil strict
 fill ~17 ~5 ~182 ~18 ~5 ~182 minecraft:soul_sand strict
 fill ~22 ~5 ~182 ~23 ~5 ~182 minecraft:soul_sand strict
+setblock ~0 ~5 ~182 minecraft:blackstone strict
 fill ~30 ~5 ~182 ~34 ~5 ~182 minecraft:soul_soil strict
 fill ~25 ~5 ~182 ~26 ~5 ~182 minecraft:soul_sand strict
 fill ~28 ~5 ~182 ~29 ~5 ~182 minecraft:soul_sand strict
-setblock ~24 ~5 ~182 minecraft:soul_soil strict
 fill ~14 ~5 ~182 ~16 ~5 ~182 minecraft:soul_soil strict
-fill ~35 ~5 ~182 ~36 ~5 ~182 minecraft:soul_sand strict
+fill ~1 ~5 ~182 ~2 ~5 ~182 minecraft:netherrack strict
+setblock ~24 ~5 ~182 minecraft:soul_soil strict
 setblock ~27 ~5 ~182 minecraft:soul_soil strict
+fill ~35 ~5 ~182 ~36 ~5 ~182 minecraft:soul_sand strict
 fill ~19 ~5 ~182 ~21 ~5 ~183 minecraft:soul_soil strict
+setblock ~23 ~5 ~183 minecraft:soul_soil strict
 fill ~26 ~5 ~183 ~29 ~5 ~183 minecraft:soul_sand strict
 fill ~35 ~5 ~183 ~37 ~5 ~183 minecraft:soul_soil strict
 setblock ~34 ~5 ~183 minecraft:soul_sand strict
+setblock ~2 ~5 ~183 minecraft:netherrack strict
 fill ~8 ~5 ~183 ~8 ~7 ~183 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
+fill ~0 ~5 ~183 ~1 ~5 ~183 minecraft:blackstone strict
 setblock ~24 ~5 ~183 minecraft:soul_sand strict
 fill ~30 ~5 ~183 ~31 ~5 ~183 minecraft:soul_soil strict
 fill ~14 ~5 ~183 ~18 ~5 ~183 minecraft:soul_sand strict
 setblock ~33 ~5 ~183 minecraft:soul_soil strict
 setblock ~22 ~5 ~183 minecraft:soul_sand strict
 setblock ~25 ~5 ~183 minecraft:soul_soil strict
-setblock ~23 ~5 ~183 minecraft:soul_soil strict
 setblock ~32 ~5 ~183 minecraft:soul_sand strict
 fill ~26 ~5 ~184 ~29 ~5 ~184 minecraft:soul_soil strict
+fill ~0 ~5 ~184 ~2 ~5 ~184 minecraft:netherrack strict
 fill ~15 ~5 ~184 ~19 ~5 ~184 minecraft:soul_soil strict
 fill ~20 ~5 ~184 ~25 ~5 ~184 minecraft:soul_sand strict
 setblock ~30 ~5 ~184 minecraft:soul_sand strict
@@ -779,7 +767,6 @@ setblock ~28 ~5 ~187 minecraft:soul_sand strict
 fill ~16 ~5 ~187 ~21 ~5 ~187 minecraft:soul_sand strict
 fill ~34 ~5 ~187 ~35 ~5 ~187 minecraft:soul_soil strict
 setblock ~24 ~5 ~187 minecraft:soul_soil strict
-fill ~3 ~5 ~187 ~3 ~6 ~187 minecraft:iron_block strict
 fill ~29 ~5 ~187 ~30 ~5 ~187 minecraft:soul_soil strict
 setblock ~23 ~5 ~188 minecraft:soul_soil strict
 setblock ~29 ~5 ~188 minecraft:soul_sand strict
@@ -795,7 +782,6 @@ fill ~30 ~5 ~188 ~32 ~5 ~188 minecraft:soul_soil strict
 fill ~35 ~5 ~188 ~36 ~5 ~188 minecraft:soul_sand strict
 fill ~19 ~5 ~188 ~21 ~5 ~188 minecraft:soul_soil strict
 setblock ~28 ~5 ~188 minecraft:soul_soil strict
-fill ~3 ~5 ~188 ~3 ~5 ~189 minecraft:polished_blackstone_bricks strict
 setblock ~17 ~5 ~189 minecraft:soul_sand strict
 setblock ~20 ~5 ~189 minecraft:soul_sand strict
 fill ~26 ~5 ~189 ~29 ~5 ~189 minecraft:soul_soil strict
@@ -805,19 +791,18 @@ fill ~34 ~5 ~189 ~37 ~5 ~189 minecraft:soul_soil strict
 fill ~32 ~5 ~189 ~33 ~5 ~189 minecraft:soul_sand strict
 setblock ~31 ~5 ~189 minecraft:soul_soil strict
 setblock ~16 ~5 ~189 minecraft:soul_soil strict
+fill ~0 ~5 ~189 ~2 ~5 ~189 minecraft:cracked_nether_bricks strict
 fill ~22 ~5 ~189 ~25 ~5 ~189 minecraft:soul_sand strict
 setblock ~30 ~5 ~189 minecraft:soul_sand strict
 fill ~23 ~5 ~190 ~24 ~5 ~190 minecraft:soul_sand strict
 setblock ~22 ~5 ~190 minecraft:soul_soil strict
 fill ~34 ~5 ~190 ~37 ~5 ~190 minecraft:soul_sand strict
+fill ~29 ~5 ~190 ~32 ~5 ~190 minecraft:soul_sand strict
 fill ~27 ~5 ~190 ~28 ~5 ~190 minecraft:soul_soil strict
 fill ~18 ~5 ~190 ~21 ~5 ~190 minecraft:soul_sand strict
-fill ~29 ~5 ~190 ~32 ~5 ~190 minecraft:soul_sand strict
 setblock ~33 ~5 ~190 minecraft:soul_soil strict
 setblock ~25 ~5 ~190 minecraft:soul_soil strict
-fill ~3 ~5 ~190 ~3 ~6 ~190 minecraft:iron_block strict
 setblock ~26 ~5 ~190 minecraft:soul_sand strict
-fill ~10 ~5 ~189 ~10 ~5 ~191 minecraft:cracked_nether_bricks strict
 fill ~17 ~5 ~190 ~17 ~5 ~191 minecraft:soul_soil strict
 setblock ~37 ~5 ~191 minecraft:soul_sand strict
 fill ~21 ~5 ~191 ~23 ~5 ~191 minecraft:soul_soil strict
@@ -826,9 +811,8 @@ fill ~35 ~5 ~191 ~36 ~5 ~191 minecraft:soul_soil strict
 setblock ~27 ~5 ~191 minecraft:soul_sand strict
 fill ~24 ~5 ~191 ~25 ~5 ~191 minecraft:soul_sand strict
 setblock ~18 ~5 ~191 minecraft:soul_sand strict
-setblock ~3 ~5 ~191 minecraft:polished_blackstone_bricks strict
-fill ~28 ~5 ~191 ~31 ~5 ~191 minecraft:soul_soil strict
 fill ~32 ~5 ~191 ~34 ~5 ~191 minecraft:soul_sand strict
+fill ~28 ~5 ~191 ~31 ~5 ~191 minecraft:soul_soil strict
 fill ~19 ~5 ~191 ~19 ~5 ~192 minecraft:soul_soil strict
 fill ~20 ~5 ~191 ~20 ~5 ~192 minecraft:soul_sand strict
 fill ~17 ~5 ~192 ~18 ~5 ~192 minecraft:soul_sand strict
@@ -917,100 +901,87 @@ setblock ~27 ~5 ~202 minecraft:soul_sand strict
 setblock ~28 ~5 ~202 minecraft:soul_soil strict
 fill ~31 ~5 ~202 ~32 ~5 ~202 minecraft:soul_sand strict
 fill ~22 ~5 ~202 ~24 ~5 ~202 minecraft:soul_sand strict
-setblock ~6 ~6 ~158 minecraft:spruce_planks strict
+fill ~27 ~6 ~158 ~28 ~6 ~158 minecraft:polished_blackstone_bricks strict
+setblock ~16 ~6 ~158 minecraft:blackstone strict
 setblock ~34 ~6 ~158 minecraft:soul_sand strict
 fill ~36 ~6 ~158 ~37 ~6 ~158 minecraft:soul_sand strict
 fill ~1 ~6 ~158 ~1 ~8 ~158 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
+fill ~30 ~6 ~158 ~31 ~6 ~158 minecraft:polished_blackstone_bricks strict
 setblock ~35 ~6 ~158 minecraft:soul_soil strict
-setblock ~8 ~6 ~158 minecraft:spruce_planks strict
-setblock ~7 ~6 ~158 minecraft:barrel[facing=up,open=false] strict
-fill ~28 ~6 ~158 ~28 ~6 ~159 minecraft:blackstone strict
-fill ~30 ~6 ~158 ~30 ~6 ~159 minecraft:blackstone strict
-fill ~22 ~6 ~158 ~24 ~6 ~159 minecraft:polished_basalt[axis=x] strict
-fill ~29 ~6 ~158 ~29 ~6 ~159 minecraft:netherrack strict
-setblock ~6 ~6 ~159 minecraft:barrel[facing=up,open=false] strict
+fill ~26 ~6 ~158 ~26 ~7 ~158 minecraft:iron_block strict
+fill ~29 ~6 ~158 ~29 ~7 ~158 minecraft:iron_block strict
+fill ~13 ~6 ~158 ~13 ~6 ~159 minecraft:soul_soil strict
+fill ~14 ~6 ~158 ~14 ~6 ~159 minecraft:basalt strict
+fill ~15 ~6 ~158 ~15 ~6 ~159 minecraft:soul_soil strict
 setblock ~36 ~6 ~159 minecraft:soul_sand strict
-setblock ~7 ~6 ~159 minecraft:spruce_planks strict
 setblock ~37 ~6 ~159 minecraft:soul_soil strict
 fill ~34 ~6 ~159 ~35 ~6 ~159 minecraft:soul_soil strict
+setblock ~3 ~6 ~159 minecraft:chest[facing=north,type=single,waterlogged=false] strict
 fill ~34 ~6 ~160 ~37 ~6 ~160 minecraft:soul_soil strict
+setblock ~3 ~6 ~160 minecraft:barrel[facing=up,open=false] strict
+setblock ~14 ~6 ~160 minecraft:blackstone strict
 fill ~36 ~6 ~161 ~37 ~6 ~161 minecraft:soul_soil strict
 setblock ~34 ~6 ~161 minecraft:soul_soil strict
 setblock ~35 ~6 ~161 minecraft:soul_sand strict
+setblock ~25 ~6 ~162 minecraft:blackstone strict
+setblock ~26 ~6 ~162 minecraft:basalt strict
 fill ~35 ~6 ~162 ~37 ~6 ~162 minecraft:soul_soil strict
-setblock ~37 ~6 ~163 minecraft:soul_soil strict
-fill ~12 ~6 ~163 ~12 ~8 ~163 minecraft:basalt[axis=y] strict
+setblock ~24 ~6 ~163 minecraft:netherrack strict
 setblock ~36 ~6 ~163 minecraft:soul_sand strict
+setblock ~37 ~6 ~163 minecraft:soul_soil strict
+fill ~25 ~6 ~163 ~26 ~6 ~163 minecraft:basalt strict
 fill ~35 ~6 ~163 ~35 ~6 ~164 minecraft:soul_soil strict
-fill ~13 ~6 ~164 ~13 ~9 ~164 minecraft:basalt[axis=y] strict
-fill ~26 ~6 ~164 ~27 ~11 ~164 minecraft:basalt[axis=y] strict
 fill ~36 ~6 ~164 ~37 ~6 ~164 minecraft:soul_sand strict
-fill ~27 ~6 ~165 ~27 ~11 ~165 minecraft:basalt[axis=y] strict
+setblock ~23 ~6 ~164 minecraft:netherrack strict
+fill ~24 ~6 ~164 ~27 ~6 ~164 minecraft:basalt strict
+fill ~8 ~6 ~165 ~11 ~6 ~165 minecraft:bone_block[axis=x] strict
+setblock ~27 ~6 ~165 minecraft:basalt strict
+fill ~24 ~6 ~165 ~25 ~6 ~165 minecraft:basalt strict
+setblock ~26 ~6 ~165 minecraft:blackstone strict
 fill ~35 ~6 ~165 ~36 ~6 ~165 minecraft:soul_sand strict
 fill ~37 ~6 ~165 ~37 ~6 ~166 minecraft:soul_soil strict
+setblock ~24 ~6 ~166 minecraft:blackstone strict
 setblock ~36 ~6 ~166 minecraft:soul_sand strict
+setblock ~31 ~6 ~166 minecraft:barrel[facing=up,open=false] strict
+setblock ~32 ~6 ~166 minecraft:blackstone strict
+setblock ~26 ~6 ~166 minecraft:netherrack strict
 fill ~36 ~6 ~167 ~37 ~6 ~167 minecraft:soul_sand strict
-fill ~16 ~6 ~167 ~17 ~6 ~167 minecraft:basalt strict
 fill ~2 ~6 ~167 ~2 ~8 ~167 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
-fill ~18 ~6 ~167 ~18 ~6 ~168 minecraft:blackstone strict
 setblock ~37 ~6 ~168 minecraft:soul_soil strict
-setblock ~15 ~6 ~168 minecraft:blackstone strict
-fill ~16 ~6 ~168 ~17 ~6 ~168 minecraft:soul_soil strict
-fill ~30 ~6 ~168 ~32 ~6 ~169 minecraft:polished_basalt[axis=x] strict
+setblock ~12 ~6 ~169 minecraft:blackstone strict
 setblock ~37 ~6 ~169 minecraft:soul_sand strict
-setblock ~17 ~6 ~169 minecraft:basalt strict
-setblock ~16 ~6 ~169 minecraft:blackstone strict
-setblock ~15 ~6 ~169 minecraft:soul_soil strict
-setblock ~15 ~6 ~170 minecraft:basalt strict
-fill ~17 ~6 ~170 ~18 ~6 ~170 minecraft:blackstone strict
-setblock ~16 ~6 ~170 minecraft:soul_soil strict
-setblock ~36 ~6 ~170 minecraft:blackstone strict
-fill ~36 ~6 ~171 ~37 ~7 ~171 minecraft:soul_soil strict
-setblock ~18 ~6 ~171 minecraft:soul_soil strict
-setblock ~35 ~6 ~171 minecraft:basalt strict
-fill ~35 ~6 ~172 ~36 ~6 ~172 minecraft:soul_soil strict
-fill ~37 ~6 ~172 ~37 ~6 ~173 minecraft:basalt strict
-setblock ~35 ~6 ~173 minecraft:soul_soil strict
-setblock ~36 ~6 ~173 minecraft:blackstone strict
-fill ~36 ~6 ~174 ~37 ~6 ~174 minecraft:basalt strict
-setblock ~27 ~6 ~175 minecraft:spruce_planks strict
-setblock ~28 ~6 ~175 minecraft:barrel[facing=up,open=false] strict
-setblock ~29 ~6 ~175 minecraft:spruce_planks strict
-setblock ~27 ~6 ~176 minecraft:barrel[facing=up,open=false] strict
-setblock ~13 ~6 ~177 minecraft:blackstone strict
-setblock ~12 ~6 ~177 minecraft:basalt strict
-fill ~22 ~6 ~179 ~23 ~6 ~179 minecraft:polished_blackstone_bricks strict
-setblock ~25 ~6 ~179 minecraft:polished_blackstone_bricks strict
-fill ~24 ~6 ~179 ~24 ~7 ~179 minecraft:iron_block strict
-fill ~21 ~6 ~179 ~21 ~7 ~179 minecraft:iron_block strict
-fill ~30 ~6 ~180 ~31 ~6 ~181 minecraft:blackstone strict
-fill ~29 ~6 ~180 ~29 ~6 ~181 minecraft:basalt strict
-fill ~30 ~6 ~182 ~31 ~6 ~182 minecraft:basalt strict
-setblock ~29 ~6 ~182 minecraft:soul_soil strict
-fill ~16 ~6 ~185 ~18 ~6 ~185 minecraft:cracked_nether_bricks strict
-fill ~31 ~6 ~186 ~34 ~6 ~186 minecraft:bone_block[axis=x] strict
-fill ~24 ~6 ~187 ~25 ~6 ~187 minecraft:coal_ore strict
-fill ~25 ~6 ~188 ~25 ~7 ~188 minecraft:basalt strict
-setblock ~24 ~6 ~188 minecraft:blackstone strict
-fill ~26 ~6 ~187 ~26 ~6 ~189 minecraft:blackstone strict
-fill ~3 ~6 ~188 ~3 ~6 ~189 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
-fill ~24 ~6 ~189 ~25 ~6 ~189 minecraft:soul_soil strict
-fill ~30 ~6 ~189 ~32 ~6 ~189 minecraft:blackstone strict
-fill ~18 ~6 ~190 ~19 ~6 ~190 minecraft:basalt strict
-setblock ~31 ~6 ~190 minecraft:magma_block strict
-setblock ~30 ~6 ~190 minecraft:blackstone strict
-setblock ~32 ~6 ~190 minecraft:blackstone strict
-setblock ~17 ~6 ~190 minecraft:blackstone strict
-fill ~10 ~6 ~189 ~10 ~6 ~191 minecraft:nether_brick_slab strict
-fill ~35 ~6 ~191 ~36 ~10 ~191 minecraft:basalt[axis=y] strict
-setblock ~19 ~6 ~191 minecraft:basalt strict
-fill ~17 ~6 ~191 ~18 ~6 ~191 minecraft:netherrack strict
-setblock ~3 ~6 ~191 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
-fill ~30 ~6 ~191 ~32 ~6 ~191 minecraft:blackstone strict
-setblock ~18 ~6 ~192 minecraft:basalt strict
-fill ~36 ~6 ~192 ~36 ~9 ~192 minecraft:basalt[axis=y] strict
-setblock ~19 ~6 ~192 minecraft:netherrack strict
-setblock ~17 ~6 ~192 minecraft:blackstone strict
+fill ~26 ~6 ~169 ~26 ~7 ~169 minecraft:soul_soil strict
+setblock ~25 ~6 ~169 minecraft:basalt strict
+setblock ~27 ~6 ~169 minecraft:blackstone strict
+fill ~24 ~6 ~170 ~25 ~6 ~170 minecraft:soul_soil strict
+setblock ~28 ~6 ~170 minecraft:blackstone strict
+fill ~27 ~6 ~170 ~27 ~6 ~171 minecraft:soul_soil strict
+setblock ~18 ~6 ~171 minecraft:blackstone strict
+setblock ~25 ~6 ~171 minecraft:soul_soil strict
+setblock ~17 ~6 ~171 minecraft:barrel[facing=up,open=false] strict
+fill ~26 ~6 ~170 ~26 ~6 ~172 minecraft:basalt strict
+fill ~30 ~6 ~171 ~32 ~6 ~172 minecraft:stripped_crimson_stem[axis=x] strict
+fill ~-2 ~6 ~174 ~-2 ~6 ~175 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=low,north=low,up=false,waterlogged=false] strict
+fill ~30 ~6 ~175 ~31 ~6 ~175 minecraft:soul_soil strict
+setblock ~29 ~6 ~175 minecraft:coal_ore strict
+setblock ~30 ~6 ~176 minecraft:soul_soil strict
+setblock ~31 ~6 ~176 minecraft:blackstone strict
+setblock ~32 ~6 ~176 minecraft:coal_ore strict
+setblock ~29 ~6 ~176 minecraft:blackstone strict
+fill ~19 ~6 ~174 ~19 ~6 ~177 minecraft:cracked_nether_bricks strict
+fill ~13 ~6 ~176 ~15 ~6 ~177 minecraft:waxed_cut_copper strict
+setblock ~29 ~6 ~177 minecraft:basalt strict
+setblock ~30 ~6 ~177 minecraft:blackstone strict
+setblock ~-2 ~6 ~177 minecraft:polished_blackstone_brick_wall[east=none,west=none,south=none,north=low,up=true,waterlogged=false] strict
+setblock ~31 ~6 ~177 minecraft:soul_soil strict
+fill ~15 ~6 ~183 ~16 ~10 ~184 minecraft:basalt[axis=y] strict
+setblock ~1 ~6 ~184 minecraft:blackstone strict
+setblock ~31 ~6 ~187 minecraft:barrel[facing=up,open=false] strict
+setblock ~32 ~6 ~187 minecraft:spruce_planks strict
+setblock ~30 ~6 ~187 minecraft:spruce_planks strict
+setblock ~30 ~6 ~188 minecraft:barrel[facing=up,open=false] strict
+setblock ~31 ~6 ~188 minecraft:spruce_planks strict
+fill ~0 ~6 ~189 ~2 ~6 ~189 minecraft:nether_brick_slab strict
 setblock ~37 ~6 ~194 minecraft:soul_soil strict
 fill ~36 ~6 ~195 ~37 ~6 ~195 minecraft:soul_sand strict
 fill ~37 ~6 ~196 ~37 ~6 ~197 minecraft:soul_soil strict
@@ -1026,36 +997,37 @@ setblock ~35 ~6 ~202 minecraft:soul_soil strict
 setblock ~34 ~6 ~202 minecraft:soul_sand strict
 setblock ~37 ~6 ~202 minecraft:soul_soil strict
 setblock ~36 ~6 ~202 minecraft:soul_sand strict
-setblock ~28 ~7 ~158 minecraft:blackstone strict
-setblock ~29 ~7 ~158 minecraft:basalt strict
-fill ~6 ~7 ~158 ~7 ~7 ~158 minecraft:barrel[facing=up,open=false] strict
-fill ~22 ~7 ~158 ~23 ~7 ~159 minecraft:polished_basalt[axis=x] strict
-setblock ~29 ~7 ~159 minecraft:blackstone strict
-fill ~34 ~7 ~161 ~35 ~7 ~162 minecraft:soul_soil strict
-fill ~36 ~7 ~161 ~36 ~7 ~162 minecraft:blackstone strict
-fill ~35 ~7 ~163 ~36 ~7 ~163 minecraft:basalt strict
-setblock ~34 ~7 ~163 minecraft:blackstone strict
-fill ~30 ~7 ~168 ~31 ~7 ~169 minecraft:polished_basalt[axis=x] strict
-setblock ~36 ~7 ~170 minecraft:basalt strict
-setblock ~36 ~7 ~172 minecraft:basalt strict
-setblock ~37 ~7 ~172 minecraft:soul_soil strict
-fill ~36 ~7 ~173 ~37 ~7 ~173 minecraft:basalt strict
-setblock ~37 ~7 ~174 minecraft:blackstone strict
-fill ~27 ~7 ~175 ~28 ~7 ~175 minecraft:barrel[facing=up,open=false] strict
-fill ~22 ~7 ~179 ~23 ~7 ~179 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
-setblock ~25 ~7 ~179 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false] strict
-setblock ~30 ~7 ~180 minecraft:basalt strict
-setblock ~30 ~7 ~181 minecraft:soul_soil strict
-setblock ~31 ~7 ~181 minecraft:basalt strict
-setblock ~30 ~7 ~182 minecraft:basalt strict
-fill ~16 ~7 ~185 ~18 ~7 ~185 minecraft:nether_brick_slab strict
-setblock ~32 ~7 ~186 minecraft:bone_block[axis=y] strict
-setblock ~18 ~7 ~191 minecraft:blackstone strict
-setblock ~35 ~8 ~162 minecraft:soul_soil strict
-setblock ~34 ~8 ~162 minecraft:blackstone strict
-setblock ~35 ~8 ~163 minecraft:basalt strict
+fill ~14 ~7 ~158 ~15 ~7 ~158 minecraft:blackstone strict
+setblock ~30 ~7 ~158 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
+setblock ~31 ~7 ~158 minecraft:polished_blackstone_brick_wall[east=none,west=low,south=none,north=none,up=true,waterlogged=false] strict
+fill ~27 ~7 ~158 ~28 ~7 ~158 minecraft:polished_blackstone_brick_wall[east=low,west=low,south=none,north=none,up=false,waterlogged=false] strict
+setblock ~13 ~7 ~158 minecraft:basalt strict
+setblock ~15 ~7 ~159 minecraft:basalt strict
+setblock ~14 ~7 ~159 minecraft:blackstone strict
+setblock ~13 ~7 ~159 minecraft:soul_soil strict
+setblock ~24 ~7 ~163 minecraft:basalt strict
+setblock ~26 ~7 ~164 minecraft:blackstone strict
+fill ~23 ~7 ~164 ~24 ~7 ~164 minecraft:basalt strict
+fill ~25 ~7 ~163 ~25 ~7 ~165 minecraft:netherrack strict
+setblock ~9 ~7 ~165 minecraft:bone_block[axis=y] strict
+setblock ~26 ~7 ~165 minecraft:basalt strict
+setblock ~24 ~7 ~165 minecraft:basalt strict
+setblock ~32 ~7 ~166 minecraft:magma_block strict
+setblock ~25 ~7 ~170 minecraft:blackstone strict
+setblock ~26 ~7 ~170 minecraft:basalt strict
+setblock ~27 ~7 ~170 minecraft:blackstone strict
+setblock ~18 ~7 ~171 minecraft:magma_block strict
+setblock ~26 ~7 ~171 minecraft:soul_soil strict
+fill ~30 ~7 ~171 ~31 ~7 ~172 minecraft:stripped_crimson_stem[axis=x] strict
+setblock ~30 ~7 ~175 minecraft:basalt strict
+fill ~29 ~7 ~176 ~31 ~7 ~176 minecraft:blackstone strict
+fill ~19 ~7 ~174 ~19 ~7 ~177 minecraft:nether_brick_slab strict
+fill ~13 ~7 ~176 ~14 ~7 ~177 minecraft:waxed_cut_copper strict
+setblock ~29 ~7 ~177 minecraft:soul_soil strict
+fill ~30 ~7 ~187 ~31 ~7 ~187 minecraft:barrel[facing=up,open=false] strict
 setblock ~8 ~8 ~183 minecraft:lantern[hanging=false] strict
 setblock ~1 ~9 ~158 minecraft:lantern[hanging=false] strict
 setblock ~2 ~9 ~167 minecraft:lantern[hanging=false] strict
-fill ~-1 ~9 ~177 ~-1 ~9 ~178 minecraft:basalt[axis=y] strict
-fill ~27 ~12 ~164 ~27 ~12 ~165 minecraft:basalt[axis=y] strict
+setblock ~16 ~11 ~183 minecraft:basalt[axis=y] strict
+fill ~15 ~11 ~184 ~16 ~11 ~184 minecraft:basalt[axis=y] strict
+setblock ~15 ~12 ~184 minecraft:basalt[axis=y] strict

@@ -226,6 +226,14 @@ for (x, z) in zip(*np.nonzero(ISLE)):
     FL[x, z] = WL + 1; cv.g[x, z, Y0 + 1 - Y0:WL + 2 - Y0] = STONE; cv.g[x, z, WL + 1 - Y0] = cv.P('minecraft:moss_block')
     cv.g[x, z, WL + 2 - Y0:int(CE[x, z]) - Y0] = AIR
 WATERM &= ~ISLE
+# 1.9.311：水から上がれるように、水際2マスの床は水面と同じ高さ（床の上面＝水面）、その外の1マスは水面+1
+dw = ndi.distance_transform_edt(~WATERM)
+NSHORE = 0
+for ring, top_ in ((((dw > 0) & (dw <= 2.0)), WL), (((dw > 2.0) & (dw <= 3.0)), WL + 1)):
+    for (x, z) in zip(*np.nonzero(ring & OPEN & (FL > top_))):
+        f0 = int(FL[x, z]); mat = cv.g[x, z, f0 - Y0]
+        cv.g[x, z, top_ + 1 - Y0:int(CE[x, z]) - Y0] = AIR; cv.g[x, z, top_ - Y0] = mat; FL[x, z] = top_; NSHORE += 1
+print('lake shore lowered', NSHORE)
 
 rwm = np.random.default_rng(SEED + 310)
 # 1.9.309：立体の洞窟（ワーム）。トンネルの床の2点を結び、途中で上か下へ最大10ブロックうねって、ほかのトンネルの上・下を通る。
@@ -242,11 +250,13 @@ def sphere(r):
         R = int(math.ceil(r)); SPH[r] = [(dx, dy, dz) for dx in range(-R, R + 1) for dy in range(-R, R + 1) for dz in range(-R, R + 1) if dx * dx + dy * dy * 1.3 + dz * dz <= r * r]
     return SPH[r]
 WORM = np.zeros((N, N), bool)
+CARVED = np.zeros(cv.g.shape, bool)   # 1.9.311：ワームが掘ったマス（出られない区間を埋め戻す）
 def worm(a, b, ya, yb, r, bump):
     L = math.hypot(b[0] - a[0], b[1] - a[1]); n = int(L)
     if n < 20: return 0
     bump = max(-0.38 * L / math.pi, min(0.38 * L / math.pi, bump))
     hx, hz = a; carved = 0; ph = rwm.random() * 6.3
+    RV = int(r / math.sqrt(1.3))
     for k in range(n + 1):
         t = k / n
         # 目的地へ向かいながら左右にうねる
@@ -261,10 +271,11 @@ def worm(a, b, ya, yb, r, bump):
             if not (-PLAY_HALF + 7 < x < PLAY_HALF - 7 and -PLAY_HALF + 7 < z < PLAY_HALF - 7) or not (Y0 + 2 <= y <= -4): continue
             xo, zo = x + OFF, z + OFF
             if NOLAKE[xo, zo]: continue
-            if OPEN[xo, zo] and FL[xo, zo] - 3 <= y <= FL[xo, zo]: continue
+            # 空洞の床の下をくぐるときは床（床とその下3マス）を残す。管の底が床に近い所（両端）は床までつなげる（1.9.311。以前は端も床の下で止まり、3段上がれずに出られなかった）
+            if OPEN[xo, zo] and FL[xo, zo] - 3 <= y <= FL[xo, zo] and iy - RV < FL[xo, zo] - 2: continue
             v = cv.g[xo, zo, y - Y0]
             if not ROCKA[v]: continue
-            cv.g[xo, zo, y - Y0] = AIR; carved += 1; WORM[xo, zo] = True
+            cv.g[xo, zo, y - Y0] = AIR; carved += 1; WORM[xo, zo] = True; CARVED[xo, zo, y - Y0] = True
         if k % 9 == 4:   # 明かり：天井に光るブロックを埋める
             yc = iy + int(math.ceil(r)) + 1
             if Y0 + 2 <= yc <= -4 and ROCKA[cv.g[ix + OFF, iz + OFF, yc - Y0]] and cv.g[ix + OFF, iz + OFF, yc - 1 - Y0] == AIR:
@@ -507,6 +518,93 @@ for (x, z) in CLIFF:
             kit.put(x, -17, z, 'minecraft:stone_brick_wall')
 print('city ramps', ramps, 'lifts', lifts)
 place(cx, cz + 10, '地底都市', 'large'); place(cx, TZ0 - 20, '都市の上の段', 'medium')
+# 1.9.311：古い地下水路。下の街の北の崖（上の段の壁）から北へまっすぐ進み、途中で東へ直角に曲がって地底鉄道の駅へ。崖の西寄りにも入口（2本目）
+def aq_cliff(x):
+    zs = [c[1] for c in CLIFF if c[0] == x]
+    return max(zs) if zs else None
+def aq_foot_ok(x, zc):
+    for o in range(-4, 5):
+        if not OPEN[x + o + OFF, zc + 1 + OFF] or TERR[x + o + OFF, zc + 1 + OFF]: return False
+        for k in (1, 2, 3):
+            y = G.h(x + o, zc + k)
+            if not all(passable(cv.get(x + o, y + h, zc + k)) for h in (1, 2)): return False
+        if not passable(cv.get(x + o, G.h(x + o, zc + 1) + 1, zc)) and cv.get(x + o, G.h(x + o, zc + 1) + 1, zc) not in ('minecraft:stone', 'minecraft:deepslate', 'minecraft:stone_bricks', 'minecraft:stone_brick_wall'): return False
+    return True
+def aq_pick(x0, span):
+    for d in sorted(range(-span, span + 1), key=abs):
+        x = x0 + d; zc = aq_cliff(x)
+        if zc is not None and aq_foot_ok(x, zc): return x, zc
+    return None
+AQ = []
+e1 = aq_pick(cx, 10)
+if e1: AQ.append(e1)
+e2 = aq_pick(cx - 20, 6) if e1 else None
+if e2 and abs(e2[0] - e1[0]) >= 12: AQ.append(e2)
+AQ_BR = ['minecraft:stone_bricks', 'minecraft:mossy_stone_bricks', 'minecraft:cracked_stone_bricks', 'minecraft:mossy_cobblestone']
+def aq_brick(): r = rng.random(); return AQ_BR[0] if r < 0.45 else AQ_BR[1] if r < 0.75 else AQ_BR[2] if r < 0.93 else AQ_BR[3]
+AQ_LEN = 0
+if AQ:
+    st9 = AREAS[9]
+    F = min(G.h(x, zc + 1) for x, zc in AQ)
+    ZT = min(st9['c'][1], min(zc for _, zc in AQ) - 12)
+    xw = min(x for x, _ in AQ)
+    # 駅の入口：z=ZT を東へ進み、最初に駅の空洞に入る x
+    xe = None
+    for x in range(xw, st9['c'][0]):
+        if OPEN[x + OFF, ZT + OFF] and AREA[x + OFF, ZT + OFF] == 9: xe = x; break
+    if xe is not None:
+        ft = int(FL[xe + OFF, ZT + OFF]); rise = max(0, ft - F)
+        lvl = {}; cells = {}   # 中心線 (x, z) → 床の高さ、向き
+        for x, zc in AQ:
+            for z in range(zc + 1, ZT - 1, -1): cells[(x, z)] = 'z'; lvl[(x, z)] = F
+        for x in range(xw - 0, xe):
+            cells[(x, ZT)] = 'x'; lvl[(x, ZT)] = F + max(0, min(rise, x - (xe - rise - 1)))
+        AIRC = {}; CH = set(); FLOORC = {}
+        for (x, z), ax in cells.items():
+            f = lvl[(x, z)]
+            for o in range(-3, 4):
+                p = (x + o, z) if ax == 'z' else (x, z + o)
+                FLOORC[p] = min(FLOORC.get(p, 99), f)
+                AIRC[p] = max(AIRC.get(p, -99), f + (5 if abs(o) <= 2 else 4))
+                stairs_end = ax == 'x' and x >= xe - rise - 3
+                entry_end = ax == 'z' and z >= max(zc_ for xx, zc_ in AQ if xx == x) - 1
+                if abs(o) <= 1 and not stairs_end and not entry_end and f == F: CH.add(p)
+        # 床と空間
+        for (x, z), f in FLOORC.items():
+            for y in range(f + 1, AIRC[(x, z)] + 1): cv.put(x, y, z, 'minecraft:air')
+            if (x, z) in CH:
+                cv.put(x, f, z, 'minecraft:water'); cv.put(x, f - 1, z, aq_brick())
+            else:
+                cv.put(x, f, z, aq_brick())
+                if cv.get(x, f - 1, z) == 'minecraft:air': cv.put(x, f - 1, z, aq_brick())
+            kit.claimed[x + OFF, z + OFF] = True
+        # 駅の手前の上り（東向きの階段）
+        for x in range(xe - rise, xe):
+            f = lvl[(x, ZT)]
+            for o in range(-3, 4): cv.put(x, f, ZT + o, 'minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]')
+        # 壁と天井（岩だった所だけ古いレンガに。もとから空洞の所は開けたまま）
+        for (x, z), f in FLOORC.items():
+            top = AIRC[(x, z)]
+            for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                q = (x + dx, z + dz)
+                if q in FLOORC: continue
+                for y in range(f, top + 2):
+                    if not passable(cv.get(q[0], y, q[1])) and 'water' not in cv.get(q[0], y, q[1]): cv.put(q[0], y, q[1], aq_brick())
+            if not passable(cv.get(x, top + 1, z)): cv.put(x, top + 1, z, aq_brick())
+        # 明かり：中心線の8マスごとに天井からランタン、壁の苔
+        n_ = 0
+        for (x, z), ax in sorted(cells.items()):
+            n_ += 1
+            if n_ % 8 == 0:
+                for o in (-2, 2):
+                    p = (x + o, z) if ax == 'z' else (x, z + o)
+                    if p in AIRC and cv.get(p[0], AIRC[p], p[1]) == 'minecraft:air' and not passable(cv.get(p[0], AIRC[p] + 1, p[1])):
+                        cv.put(p[0], AIRC[p], p[1], 'minecraft:lantern[hanging=true,waterlogged=false]')
+        for x, zc in AQ:   # 入口のアーチ（崖の面）
+            for o in (-4, 4): kit.col(x + o, zc + 1, F, F + 5, 'minecraft:chiseled_stone_bricks', lock=False) if passable(cv.get(x + o, F + 1, zc + 1)) is False else None
+        AQ_LEN = len(cells)
+        place(AQ[0][0], (AQ[0][1] + ZT) // 2, '古い地下水路', 'small')
+print('aqueduct entrances', len(AQ), 'cells', AQ_LEN)
 
 # ====================================================================== 北東：紫水晶の晶洞
 ac = AREAS[3]['c']
@@ -570,7 +668,7 @@ for zs in (mc[1] - 44, mc[1] + 44):
 # 坂（中ほど：西から東へ下る）
 zr = mc[1]
 yb = G.h(mc[0] - 14, zr)
-for i in range(0, 2 * (yb - GY) + 2):
+for i in range(0, 2 * (yb - GY) + 40):   # 1.9.311：坑道（x=mc+8〜12）まで続ける（以前は2マス手前で止まり、深層岩の壁が残っていた）
     x = mc[0] - 14 + i; y = yb - i // 2
     if y < GY: y = GY
     for dz in (-1, 0, 1):
@@ -585,7 +683,7 @@ place(mc[0], mc[1], '廃坑', 'large'); place(mc[0] + 10, mc[1], '下の坑道',
 landM = OPEN & ~WATERM & LAKE
 isleM = ISLE.copy()
 shoreM = landM & ~ISLE
-TOPL = lambda x, z: (int(FL[x + OFF, z + OFF]) + 1) if cv.inb(x, z) and OPEN[x + OFF, z + OFF] and not WATERM[x + OFF, z + OFF] else None
+TOPL = lambda x, z: max(int(FL[x + OFF, z + OFF]) + 1, WL + 2) if cv.inb(x, z) and OPEN[x + OFF, z + OFF] and not WATERM[x + OFF, z + OFF] else None
 nbr = 0
 kit.claimed[WATERM] = False
 for k in range(8):
@@ -745,7 +843,7 @@ def well(x, z):
     level_site(kit, G, x - 2, z - 2, x + 2, z + 2, y, 'minecraft:stone', 'minecraft:cobblestone', 1)
     for a in range(-1, 2):
         for b in range(-1, 2):
-            if (a, b) == (0, 0): kit.col(x, z, y - 3, y - 1, 'minecraft:water'); kit.put(x, y, z, 'minecraft:water')
+            if (a, b) == (0, 0): kit.col(x, z, y - 3, y, 'minecraft:water'); kit.put(x, y + 1, z, 'minecraft:water')   # 1.9.311：水面を縁と同じ高さに（落ちても上がれる）
             else: kit.put(x + a, y + 1, z + b, 'minecraft:cobblestone_wall' if False else 'minecraft:mossy_cobblestone')
     for (a, b) in ((-1, -1), (1, 1)): kit.col(x + a, z + b, y + 2, y + 3, 'minecraft:spruce_fence'); kit.post(x + a, y + 2, z + b); kit.post(x + a, y + 3, z + b)
     for a in range(-1, 2):
@@ -926,6 +1024,17 @@ def finale_files():
         px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)) + 1, int(round(pz)) + 1
         PL.append(f"particle minecraft:end_rod ~{px} ~6 ~{pz} 0.2 5 0.2 0.01 18 force @a[tag=br.playing,distance=..160]")
     open(f"{D}/finale_pillars.mcfunction", 'w', encoding='utf8').write('\n'.join(PL) + '\n')
+# 1.9.311：入ると出られないワームの区間は埋め戻す（ワームが掘った空気のうち、出られない場所につながるもの）
+import trapcheck as tc
+for _r in range(3):
+    trap, groups, _w = tc.find_traps(cv.g, cv.pal, (0, 0))
+    seeds = [c for comp in groups if not any('water' in cv.pal[cv.g[q]] for q in comp) and sum(CARVED[q] for q in comp) * 2 >= len(comp) for c in comp]
+    if not seeds: break
+    refill = 0
+    for (x, z, y) in seeds:   # 出られないマスと、その上のワームの空気を埋める
+        while y < cv.g.shape[2] and cv.g[x, z, y] == AIR and (CARVED[x, z, y] or (x, z, y) in trap):
+            cv.g[x, z, y] = DEEP if y + Y0 < -26 else STONE; refill += 1; y += 1
+    print('worm refill', refill)
 rep = mb.export(ROOT, 'cave', 'oa:br_cave', '地下会場', cv, kit, PLACES, HEAD, Y0, TOP, SEED, f"{ROOT}/data/oa/function/maps/cave/tiles", 'oa:maps/cave/tiles',
                 supply_skip=(), png=None, t0=T0, check_kw=dict(spawns_min=16, border_continuous=False, start=(0, 0)))
 finale_files()

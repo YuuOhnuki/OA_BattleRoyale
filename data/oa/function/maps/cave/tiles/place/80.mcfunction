@@ -144,33 +144,32 @@ setblock ~-189 ~-31 ~122 minecraft:sculk strict
 setblock ~-172 ~-31 ~123 minecraft:deepslate strict
 setblock ~-181 ~-31 ~123 minecraft:cobbled_deepslate strict
 setblock ~-167 ~-31 ~123 minecraft:sculk strict
-setblock ~-176 ~-31 ~123 minecraft:sculk strict
 fill ~-169 ~-31 ~123 ~-168 ~-31 ~123 minecraft:deepslate strict
-setblock ~-178 ~-31 ~123 minecraft:sculk strict
 fill ~-180 ~-31 ~123 ~-179 ~-31 ~123 minecraft:deepslate strict
 setblock ~-171 ~-31 ~123 minecraft:sculk strict
+fill ~-178 ~-31 ~123 ~-176 ~-31 ~123 minecraft:sculk strict
 setblock ~-175 ~-31 ~123 minecraft:cobbled_deepslate strict
+setblock ~-163 ~-31 ~123 minecraft:deepslate strict
 fill ~-165 ~-31 ~123 ~-164 ~-31 ~123 minecraft:sculk strict
+setblock ~-186 ~-31 ~123 minecraft:chest[facing=north,type=single,waterlogged=false] strict
 fill ~-174 ~-31 ~123 ~-173 ~-31 ~123 minecraft:sculk strict
 setblock ~-170 ~-31 ~123 minecraft:cobbled_deepslate strict
 fill ~-183 ~-31 ~123 ~-182 ~-31 ~123 minecraft:sculk strict
 setblock ~-166 ~-31 ~123 minecraft:deepslate strict
 fill ~-202 ~-31 ~123 ~-189 ~-31 ~123 minecraft:deepslate strict
-setblock ~-177 ~-31 ~123 minecraft:deepslate strict
-fill ~-163 ~-31 ~123 ~-163 ~-31 ~124 minecraft:deepslate strict
 setblock ~-173 ~-31 ~124 minecraft:sculk strict
-fill ~-178 ~-31 ~124 ~-174 ~-31 ~124 minecraft:deepslate strict
+setblock ~-186 ~-31 ~124 minecraft:barrel[facing=up,open=false] strict
+fill ~-182 ~-31 ~124 ~-179 ~-31 ~124 minecraft:sculk strict
 setblock ~-190 ~-31 ~124 minecraft:cobbled_deepslate strict
+setblock ~-175 ~-31 ~124 minecraft:sculk strict
+fill ~-178 ~-31 ~124 ~-176 ~-31 ~124 minecraft:deepslate strict
 setblock ~-170 ~-31 ~124 minecraft:deepslate strict
-setblock ~-179 ~-31 ~124 minecraft:sculk strict
-setblock ~-164 ~-31 ~124 minecraft:sculk strict
+setblock ~-174 ~-31 ~124 minecraft:deepslate strict
+fill ~-166 ~-31 ~124 ~-163 ~-31 ~124 minecraft:deepslate strict
+fill ~-172 ~-31 ~124 ~-171 ~-31 ~124 minecraft:cobbled_deepslate strict
 setblock ~-189 ~-31 ~124 minecraft:deepslate strict
 setblock ~-189 ~-21 ~124 minecraft:deepslate strict
-fill ~-172 ~-31 ~124 ~-171 ~-31 ~124 minecraft:cobbled_deepslate strict
-setblock ~-180 ~-31 ~124 minecraft:deepslate strict
-fill ~-166 ~-31 ~124 ~-165 ~-31 ~124 minecraft:deepslate strict
 fill ~-202 ~-31 ~124 ~-191 ~-27 ~124 minecraft:deepslate strict
-fill ~-182 ~-31 ~124 ~-181 ~-31 ~124 minecraft:sculk strict
 fill ~-169 ~-31 ~124 ~-167 ~-31 ~124 minecraft:sculk strict
 fill ~-175 ~-31 ~125 ~-174 ~-31 ~125 minecraft:deepslate strict
 setblock ~-166 ~-31 ~125 minecraft:sculk strict
@@ -178,17 +177,16 @@ setblock ~-179 ~-31 ~125 minecraft:cobbled_deepslate strict
 setblock ~-178 ~-31 ~125 minecraft:deepslate strict
 setblock ~-165 ~-31 ~125 minecraft:cobbled_deepslate strict
 setblock ~-189 ~-31 ~125 minecraft:cobbled_deepslate strict
-setblock ~-182 ~-31 ~125 minecraft:sculk strict
 setblock ~-177 ~-31 ~125 minecraft:sculk strict
 setblock ~-176 ~-31 ~125 minecraft:cobbled_deepslate strict
 setblock ~-173 ~-31 ~125 minecraft:cobbled_deepslate strict
 fill ~-172 ~-31 ~125 ~-171 ~-31 ~125 minecraft:sculk strict
-fill ~-181 ~-31 ~125 ~-180 ~-31 ~125 minecraft:deepslate strict
 fill ~-170 ~-31 ~125 ~-169 ~-31 ~125 minecraft:deepslate strict
 setblock ~-168 ~-31 ~125 minecraft:sculk strict
 setblock ~-167 ~-31 ~125 minecraft:deepslate strict
 fill ~-202 ~-31 ~125 ~-190 ~-27 ~125 minecraft:deepslate strict
 fill ~-164 ~-31 ~125 ~-163 ~-31 ~125 minecraft:deepslate strict
+fill ~-182 ~-31 ~125 ~-180 ~-31 ~125 minecraft:deepslate strict
 fill ~-177 ~-31 ~126 ~-175 ~-31 ~126 minecraft:sculk strict
 fill ~-169 ~-31 ~126 ~-168 ~-31 ~126 minecraft:deepslate strict
 setblock ~-167 ~-31 ~126 minecraft:cobbled_deepslate strict
@@ -203,18 +201,17 @@ setblock ~-171 ~-31 ~126 minecraft:deepslate strict
 setblock ~-178 ~-31 ~126 minecraft:cobbled_deepslate strict
 fill ~-202 ~-31 ~126 ~-187 ~-27 ~126 minecraft:deepslate strict
 setblock ~-166 ~-31 ~126 minecraft:deepslate strict
-fill ~-173 ~-31 ~127 ~-171 ~-31 ~127 minecraft:sculk strict
 fill ~-176 ~-31 ~127 ~-175 ~-31 ~127 minecraft:sculk strict
+fill ~-171 ~-31 ~127 ~-170 ~-31 ~127 minecraft:deepslate strict
 fill ~-165 ~-31 ~127 ~-163 ~-31 ~127 minecraft:deepslate strict
 fill ~-165 ~-10 ~127 ~-163 ~-10 ~127 minecraft:deepslate strict
-setblock ~-170 ~-31 ~127 minecraft:deepslate strict
 fill ~-178 ~-31 ~127 ~-177 ~-31 ~127 minecraft:cobbled_deepslate strict
 setblock ~-174 ~-31 ~127 minecraft:deepslate strict
 fill ~-169 ~-31 ~127 ~-166 ~-31 ~127 minecraft:sculk strict
 setblock ~-181 ~-31 ~127 minecraft:sculk strict
 setblock ~-180 ~-31 ~127 minecraft:deepslate strict
+fill ~-173 ~-31 ~127 ~-172 ~-31 ~127 minecraft:sculk strict
 setblock ~-179 ~-31 ~127 minecraft:sculk strict
-fill ~-166 ~-31 ~128 ~-165 ~-31 ~128 minecraft:sculk strict
 setblock ~-178 ~-31 ~128 minecraft:sculk strict
 fill ~-180 ~-31 ~128 ~-179 ~-31 ~128 minecraft:deepslate strict
 fill ~-175 ~-31 ~128 ~-174 ~-31 ~128 minecraft:sculk strict
@@ -223,28 +220,27 @@ setblock ~-177 ~-31 ~128 minecraft:cobbled_deepslate strict
 fill ~-164 ~-31 ~128 ~-163 ~-31 ~128 minecraft:deepslate strict
 setblock ~-171 ~-31 ~128 minecraft:deepslate strict
 fill ~-202 ~-31 ~128 ~-183 ~-27 ~128 minecraft:deepslate strict
-setblock ~-167 ~-31 ~128 minecraft:deepslate strict
 setblock ~-170 ~-31 ~128 minecraft:cobbled_deepslate strict
 setblock ~-173 ~-31 ~128 minecraft:deepslate strict
 setblock ~-176 ~-31 ~128 minecraft:deepslate strict
+fill ~-166 ~-31 ~128 ~-165 ~-31 ~129 minecraft:sculk strict
 fill ~-169 ~-31 ~128 ~-168 ~-31 ~129 minecraft:sculk strict
+fill ~-167 ~-31 ~128 ~-167 ~-31 ~129 minecraft:deepslate strict
 fill ~-173 ~-31 ~129 ~-172 ~-31 ~129 minecraft:cobbled_deepslate strict
 setblock ~-164 ~-31 ~129 minecraft:cobbled_deepslate strict
 setblock ~-177 ~-31 ~129 minecraft:sculk strict
 setblock ~-170 ~-31 ~129 minecraft:deepslate strict
-setblock ~-165 ~-31 ~129 minecraft:sculk strict
 setblock ~-171 ~-31 ~129 minecraft:sculk strict
 fill ~-202 ~-31 ~129 ~-181 ~-27 ~129 minecraft:deepslate strict
 fill ~-176 ~-31 ~129 ~-174 ~-31 ~129 minecraft:deepslate strict
 fill ~-180 ~-31 ~129 ~-179 ~-31 ~129 minecraft:sculk strict
-fill ~-167 ~-31 ~129 ~-166 ~-31 ~129 minecraft:deepslate strict
 setblock ~-178 ~-31 ~129 minecraft:cobbled_deepslate strict
-fill ~-163 ~-31 ~129 ~-163 ~-31 ~130 minecraft:sculk strict
+setblock ~-163 ~-31 ~129 minecraft:sculk strict
 fill ~-178 ~-31 ~130 ~-174 ~-31 ~130 minecraft:sculk strict
 setblock ~-172 ~-31 ~130 minecraft:sculk strict
 fill ~-166 ~-31 ~130 ~-165 ~-31 ~130 minecraft:cobbled_deepslate strict
-setblock ~-164 ~-31 ~130 minecraft:deepslate strict
 setblock ~-173 ~-31 ~130 minecraft:deepslate strict
+fill ~-164 ~-31 ~130 ~-163 ~-31 ~130 minecraft:deepslate strict
 fill ~-167 ~-31 ~130 ~-167 ~-31 ~131 minecraft:sculk strict
 fill ~-171 ~-31 ~130 ~-170 ~-31 ~131 minecraft:deepslate strict
 fill ~-169 ~-31 ~130 ~-168 ~-31 ~131 minecraft:cobbled_deepslate strict
@@ -269,9 +265,9 @@ fill ~-176 ~-31 ~132 ~-176 ~-31 ~133 minecraft:sculk strict
 setblock ~-165 ~-31 ~133 minecraft:sculk strict
 setblock ~-169 ~-31 ~133 minecraft:cobbled_deepslate strict
 setblock ~-170 ~-31 ~133 minecraft:sculk strict
-fill ~-168 ~-31 ~133 ~-167 ~-31 ~133 minecraft:sculk strict
 setblock ~-171 ~-31 ~133 minecraft:deepslate strict
-setblock ~-166 ~-31 ~133 minecraft:deepslate strict
+setblock ~-168 ~-31 ~133 minecraft:sculk strict
+fill ~-167 ~-31 ~133 ~-166 ~-31 ~133 minecraft:deepslate strict
 fill ~-173 ~-31 ~133 ~-172 ~-31 ~133 minecraft:sculk strict
 fill ~-164 ~-31 ~133 ~-163 ~-31 ~133 minecraft:deepslate strict
 setblock ~-172 ~-31 ~134 minecraft:deepslate strict
@@ -297,8 +293,6 @@ setblock ~-172 ~-31 ~136 minecraft:cobbled_deepslate strict
 fill ~-165 ~-31 ~136 ~-164 ~-31 ~136 minecraft:sculk strict
 fill ~-163 ~-31 ~135 ~-163 ~-31 ~137 minecraft:cobbled_deepslate strict
 fill ~-173 ~-31 ~137 ~-170 ~-31 ~137 minecraft:deepslate strict
-fill ~-175 ~-31 ~137 ~-175 ~-19 ~137 minecraft:deepslate strict
-setblock ~-175 ~-17 ~137 minecraft:deepslate strict
 fill ~-168 ~-31 ~137 ~-167 ~-31 ~137 minecraft:deepslate strict
 setblock ~-169 ~-31 ~137 minecraft:cobbled_deepslate strict
 setblock ~-174 ~-31 ~137 minecraft:sculk strict
@@ -313,7 +307,8 @@ fill ~-174 ~-31 ~138 ~-173 ~-31 ~138 minecraft:sculk strict
 setblock ~-167 ~-31 ~138 minecraft:deepslate strict
 fill ~-164 ~-31 ~138 ~-163 ~-31 ~138 minecraft:deepslate strict
 fill ~-202 ~-31 ~130 ~-179 ~-31 ~139 minecraft:deepslate strict
-fill ~-176 ~-31 ~138 ~-175 ~-31 ~139 minecraft:deepslate strict
+setblock ~-175 ~-31 ~139 minecraft:deepslate strict
+setblock ~-175 ~-15 ~139 minecraft:deepslate strict
 setblock ~-169 ~-31 ~139 minecraft:sculk strict
 setblock ~-168 ~-31 ~139 minecraft:deepslate strict
 setblock ~-174 ~-31 ~139 minecraft:cobbled_deepslate strict
@@ -396,6 +391,7 @@ setblock ~-166 ~-31 ~148 minecraft:sculk strict
 setblock ~-175 ~-31 ~148 minecraft:sculk strict
 setblock ~-177 ~-31 ~148 minecraft:sculk strict
 fill ~-171 ~-31 ~148 ~-169 ~-31 ~148 minecraft:deepslate strict
+fill ~-171 ~-13 ~148 ~-169 ~-13 ~148 minecraft:deepslate strict
 setblock ~-172 ~-31 ~148 minecraft:sculk strict
 fill ~-165 ~-31 ~148 ~-163 ~-31 ~148 minecraft:deepslate strict
 setblock ~-168 ~-31 ~148 minecraft:sculk strict
@@ -424,27 +420,54 @@ fill ~-202 ~-31 ~156 ~-164 ~-31 ~156 minecraft:deepslate strict
 fill ~-165 ~-31 ~157 ~-163 ~-31 ~157 minecraft:deepslate strict
 fill ~-202 ~-31 ~157 ~-167 ~-31 ~157 minecraft:deepslate strict
 setblock ~-166 ~-31 ~157 minecraft:cobbled_deepslate strict
+setblock ~-179 ~-30 ~118 minecraft:deepslate strict
 fill ~-202 ~-30 ~118 ~-192 ~-27 ~118 minecraft:deepslate strict
-fill ~-182 ~-30 ~118 ~-179 ~-30 ~118 minecraft:cracked_deepslate_bricks strict
+setblock ~-180 ~-30 ~118 minecraft:cobbled_deepslate strict
+setblock ~-168 ~-30 ~119 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
 fill ~-202 ~-30 ~119 ~-193 ~-27 ~122 minecraft:deepslate strict
-fill ~-179 ~-30 ~122 ~-178 ~-14 ~122 minecraft:deepslate strict
+fill ~-178 ~-30 ~122 ~-177 ~-15 ~122 minecraft:deepslate strict
+fill ~-171 ~-30 ~122 ~-169 ~-15 ~123 minecraft:deepslate strict
+fill ~-171 ~-13 ~122 ~-169 ~-13 ~123 minecraft:deepslate strict
 fill ~-202 ~-30 ~123 ~-192 ~-27 ~123 minecraft:deepslate strict
-fill ~-179 ~-30 ~123 ~-177 ~-15 ~123 minecraft:deepslate strict
-fill ~-179 ~-30 ~124 ~-178 ~-15 ~124 minecraft:deepslate strict
-setblock ~-168 ~-30 ~126 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
-setblock ~-174 ~-30 ~128 minecraft:sculk_vein[down=true,up=false,north=false,south=false,east=false,west=false,waterlogged=false] strict
+fill ~-178 ~-30 ~123 ~-176 ~-15 ~123 minecraft:deepslate strict
+fill ~-171 ~-30 ~124 ~-170 ~-15 ~124 minecraft:deepslate strict
+fill ~-171 ~-13 ~124 ~-170 ~-13 ~124 minecraft:deepslate strict
+fill ~-177 ~-30 ~124 ~-177 ~-15 ~124 minecraft:deepslate strict
+fill ~-181 ~-30 ~122 ~-181 ~-30 ~127 minecraft:cracked_deepslate_bricks strict
+fill ~-177 ~-30 ~128 ~-173 ~-30 ~128 minecraft:cracked_deepslate_bricks strict
 fill ~-202 ~-30 ~130 ~-180 ~-27 ~130 minecraft:deepslate strict
-fill ~-176 ~-30 ~138 ~-174 ~-21 ~138 minecraft:deepslate strict
-fill ~-176 ~-19 ~138 ~-174 ~-17 ~138 minecraft:deepslate strict
+fill ~-176 ~-30 ~131 ~-175 ~-20 ~131 minecraft:deepslate strict
+fill ~-176 ~-18 ~131 ~-175 ~-17 ~131 minecraft:deepslate strict
+fill ~-176 ~-30 ~132 ~-174 ~-20 ~132 minecraft:deepslate strict
+fill ~-176 ~-18 ~132 ~-174 ~-17 ~132 minecraft:deepslate strict
+fill ~-169 ~-30 ~133 ~-166 ~-30 ~133 minecraft:cracked_deepslate_bricks strict
+fill ~-175 ~-30 ~133 ~-175 ~-19 ~133 minecraft:deepslate strict
+setblock ~-175 ~-17 ~133 minecraft:deepslate strict
+fill ~-173 ~-30 ~136 ~-172 ~-15 ~136 minecraft:deepslate strict
+fill ~-173 ~-13 ~136 ~-172 ~-13 ~136 minecraft:deepslate strict
+fill ~-173 ~-30 ~137 ~-171 ~-15 ~137 minecraft:deepslate strict
+fill ~-173 ~-13 ~137 ~-171 ~-13 ~137 minecraft:deepslate strict
+fill ~-172 ~-30 ~138 ~-172 ~-14 ~138 minecraft:deepslate strict
 fill ~-202 ~-30 ~131 ~-179 ~-27 ~139 minecraft:deepslate strict
-fill ~-176 ~-30 ~139 ~-175 ~-21 ~139 minecraft:deepslate strict
-fill ~-176 ~-19 ~139 ~-175 ~-17 ~139 minecraft:deepslate strict
-setblock ~-172 ~-30 ~140 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false] strict
-fill ~-170 ~-30 ~146 ~-169 ~-14 ~146 minecraft:deepslate strict
-fill ~-170 ~-30 ~147 ~-168 ~-14 ~147 minecraft:deepslate strict
-fill ~-169 ~-30 ~148 ~-168 ~-14 ~148 minecraft:deepslate strict
+setblock ~-174 ~-30 ~141 minecraft:tuff strict
+setblock ~-176 ~-30 ~141 minecraft:tuff strict
+setblock ~-175 ~-30 ~141 minecraft:redstone_ore strict
+fill ~-175 ~-30 ~142 ~-174 ~-30 ~143 minecraft:deepslate strict
+fill ~-176 ~-30 ~142 ~-176 ~-30 ~143 minecraft:cobbled_deepslate strict
+setblock ~-175 ~-30 ~147 minecraft:deepslate strict
+setblock ~-173 ~-30 ~147 minecraft:tuff strict
+setblock ~-170 ~-30 ~147 minecraft:chest[facing=east,type=single,waterlogged=false] strict
+setblock ~-174 ~-30 ~147 minecraft:cobbled_deepslate strict
+fill ~-166 ~-30 ~147 ~-166 ~-13 ~147 minecraft:deepslate strict
+setblock ~-171 ~-30 ~147 minecraft:barrel[facing=up,open=false] strict
+setblock ~-173 ~-30 ~148 minecraft:coal_ore strict
+fill ~-167 ~-30 ~148 ~-165 ~-13 ~148 minecraft:deepslate strict
+fill ~-175 ~-30 ~148 ~-174 ~-30 ~148 minecraft:tuff strict
 fill ~-170 ~-30 ~149 ~-169 ~-30 ~149 minecraft:deepslate strict
 fill ~-170 ~-12 ~149 ~-169 ~-12 ~149 minecraft:deepslate strict
+fill ~-167 ~-30 ~149 ~-166 ~-14 ~149 minecraft:deepslate strict
+setblock ~-174 ~-30 ~149 minecraft:tuff strict
+setblock ~-175 ~-30 ~149 minecraft:coal_ore strict
 fill ~-202 ~-30 ~140 ~-178 ~-27 ~150 minecraft:deepslate strict
 fill ~-168 ~-30 ~150 ~-166 ~-30 ~150 minecraft:deepslate strict
 setblock ~-169 ~-30 ~150 minecraft:sculk strict
@@ -505,13 +528,19 @@ setblock ~-166 ~-30 ~156 minecraft:deepslate strict
 fill ~-171 ~-30 ~156 ~-170 ~-30 ~156 minecraft:cobbled_deepslate strict
 fill ~-169 ~-30 ~156 ~-169 ~-30 ~157 minecraft:sculk strict
 fill ~-168 ~-30 ~156 ~-168 ~-30 ~157 minecraft:deepslate strict
-fill ~-163 ~-30 ~156 ~-163 ~-16 ~157 minecraft:deepslate strict
 fill ~-202 ~-30 ~157 ~-170 ~-27 ~157 minecraft:deepslate strict
-fill ~-182 ~-29 ~118 ~-179 ~-29 ~118 minecraft:deepslate_brick_slab strict
+fill ~-181 ~-29 ~122 ~-181 ~-29 ~127 minecraft:deepslate_brick_slab strict
+fill ~-177 ~-29 ~128 ~-173 ~-29 ~128 minecraft:deepslate_brick_slab strict
+fill ~-169 ~-29 ~133 ~-166 ~-29 ~133 minecraft:deepslate_brick_slab strict
+setblock ~-176 ~-29 ~141 minecraft:cobbled_deepslate strict
+setblock ~-174 ~-29 ~141 minecraft:deepslate strict
+setblock ~-175 ~-29 ~142 minecraft:redstone_ore strict
+setblock ~-176 ~-29 ~142 minecraft:deepslate strict
+setblock ~-176 ~-29 ~143 minecraft:tuff strict
 fill ~-202 ~-29 ~151 ~-177 ~-27 ~152 minecraft:deepslate strict
-fill ~-166 ~-29 ~152 ~-166 ~-29 ~154 minecraft:cracked_deepslate_bricks strict
+fill ~-174 ~-29 ~152 ~-172 ~-29 ~152 minecraft:cracked_deepslate_bricks strict
 fill ~-202 ~-29 ~153 ~-176 ~-27 ~154 minecraft:deepslate strict
-fill ~-166 ~-28 ~152 ~-166 ~-28 ~154 minecraft:deepslate_brick_slab strict
+fill ~-174 ~-28 ~152 ~-172 ~-28 ~152 minecraft:deepslate_brick_slab strict
 fill ~-202 ~-26 ~118 ~-195 ~-1 ~118 minecraft:stone strict
 fill ~-194 ~-26 ~118 ~-192 ~-25 ~118 minecraft:deepslate strict
 fill ~-194 ~-23 ~118 ~-192 ~-1 ~118 minecraft:deepslate strict
@@ -660,10 +689,8 @@ setblock ~-184 ~-20 ~126 minecraft:deepslate strict
 setblock ~-182 ~-20 ~127 minecraft:deepslate strict
 setblock ~-179 ~-20 ~129 minecraft:deepslate strict
 setblock ~-178 ~-20 ~130 minecraft:deepslate strict
-fill ~-177 ~-20 ~133 ~-177 ~-20 ~137 minecraft:deepslate strict
-fill ~-177 ~-20 ~138 ~-174 ~-20 ~138 minecraft:deepslate strict
 fill ~-178 ~-20 ~131 ~-178 ~-20 ~139 minecraft:stone strict
-fill ~-177 ~-20 ~139 ~-175 ~-20 ~139 minecraft:deepslate strict
+fill ~-177 ~-20 ~133 ~-177 ~-20 ~139 minecraft:deepslate strict
 fill ~-180 ~-20 ~140 ~-177 ~-20 ~142 minecraft:deepslate strict
 fill ~-177 ~-20 ~143 ~-177 ~-20 ~150 minecraft:stone strict
 fill ~-180 ~-20 ~143 ~-178 ~-20 ~150 minecraft:deepslate strict
@@ -694,8 +721,9 @@ setblock ~-180 ~-19 ~128 minecraft:deepslate strict
 fill ~-180 ~-19 ~129 ~-179 ~-19 ~129 minecraft:stone strict
 setblock ~-178 ~-19 ~129 minecraft:deepslate strict
 fill ~-179 ~-19 ~130 ~-178 ~-18 ~130 minecraft:stone strict
-fill ~-177 ~-19 ~131 ~-177 ~-19 ~132 minecraft:deepslate strict
+fill ~-177 ~-19 ~131 ~-175 ~-19 ~131 minecraft:deepslate strict
 fill ~-178 ~-19 ~131 ~-178 ~-19 ~132 minecraft:stone strict
+fill ~-177 ~-19 ~132 ~-174 ~-19 ~132 minecraft:deepslate strict
 fill ~-178 ~-19 ~133 ~-177 ~-19 ~139 minecraft:stone strict
 fill ~-177 ~-19 ~140 ~-177 ~-19 ~149 minecraft:stone strict
 fill ~-176 ~-19 ~147 ~-176 ~-19 ~149 minecraft:deepslate strict
@@ -725,8 +753,8 @@ setblock ~-179 ~-18 ~128 minecraft:deepslate strict
 fill ~-182 ~-18 ~128 ~-180 ~-18 ~128 minecraft:stone strict
 fill ~-180 ~-18 ~129 ~-178 ~-17 ~129 minecraft:stone strict
 setblock ~-177 ~-18 ~130 minecraft:deepslate strict
-fill ~-176 ~-18 ~133 ~-176 ~-18 ~136 minecraft:deepslate strict
-fill ~-176 ~-18 ~137 ~-175 ~-18 ~137 minecraft:deepslate strict
+fill ~-176 ~-18 ~133 ~-175 ~-18 ~133 minecraft:deepslate strict
+fill ~-176 ~-18 ~134 ~-176 ~-18 ~137 minecraft:deepslate strict
 fill ~-178 ~-18 ~131 ~-177 ~-18 ~139 minecraft:stone strict
 fill ~-177 ~-18 ~140 ~-177 ~-18 ~146 minecraft:stone strict
 fill ~-176 ~-18 ~144 ~-176 ~-18 ~146 minecraft:deepslate strict
@@ -737,8 +765,8 @@ setblock ~-171 ~-18 ~155 minecraft:deepslate strict
 fill ~-173 ~-18 ~155 ~-172 ~-18 ~155 minecraft:stone strict
 setblock ~-169 ~-18 ~156 minecraft:deepslate strict
 fill ~-171 ~-18 ~156 ~-170 ~-18 ~156 minecraft:stone strict
-fill ~-169 ~-18 ~157 ~-168 ~-18 ~157 minecraft:stone strict
 setblock ~-167 ~-18 ~157 minecraft:deepslate strict
+fill ~-169 ~-18 ~157 ~-168 ~-18 ~157 minecraft:stone strict
 fill ~-191 ~-17 ~118 ~-187 ~-17 ~118 minecraft:stone strict
 fill ~-186 ~-17 ~118 ~-186 ~-17 ~119 minecraft:deepslate strict
 setblock ~-187 ~-17 ~119 minecraft:stone strict
@@ -760,11 +788,12 @@ fill ~-180 ~-17 ~127 ~-179 ~-17 ~127 minecraft:deepslate strict
 fill ~-178 ~-17 ~128 ~-177 ~-17 ~128 minecraft:deepslate strict
 fill ~-182 ~-17 ~128 ~-179 ~-17 ~128 minecraft:stone strict
 setblock ~-177 ~-17 ~129 minecraft:deepslate strict
+setblock ~-176 ~-17 ~130 minecraft:deepslate strict
 fill ~-179 ~-17 ~130 ~-177 ~-17 ~130 minecraft:stone strict
-fill ~-176 ~-17 ~130 ~-176 ~-17 ~132 minecraft:deepslate strict
 fill ~-178 ~-17 ~131 ~-177 ~-17 ~132 minecraft:stone strict
 fill ~-178 ~-17 ~133 ~-176 ~-17 ~137 minecraft:stone strict
 fill ~-178 ~-17 ~138 ~-177 ~-17 ~139 minecraft:stone strict
+fill ~-176 ~-17 ~138 ~-176 ~-17 ~139 minecraft:deepslate strict
 fill ~-177 ~-17 ~140 ~-177 ~-17 ~143 minecraft:stone strict
 fill ~-176 ~-17 ~141 ~-176 ~-17 ~143 minecraft:deepslate strict
 fill ~-177 ~-17 ~144 ~-176 ~-17 ~149 minecraft:stone strict
@@ -780,8 +809,8 @@ fill ~-175 ~-17 ~154 ~-173 ~-17 ~154 minecraft:stone strict
 fill ~-173 ~-17 ~155 ~-171 ~-17 ~155 minecraft:stone strict
 setblock ~-170 ~-17 ~155 minecraft:deepslate strict
 fill ~-171 ~-17 ~156 ~-169 ~-16 ~156 minecraft:stone strict
-fill ~-169 ~-17 ~157 ~-167 ~-17 ~157 minecraft:stone strict
 setblock ~-166 ~-17 ~157 minecraft:deepslate strict
+fill ~-169 ~-17 ~157 ~-167 ~-17 ~157 minecraft:stone strict
 fill ~-185 ~-16 ~118 ~-184 ~-16 ~118 minecraft:deepslate strict
 fill ~-191 ~-16 ~118 ~-186 ~-16 ~118 minecraft:stone strict
 fill ~-192 ~-16 ~119 ~-186 ~-16 ~119 minecraft:stone strict
@@ -800,12 +829,11 @@ fill ~-182 ~-16 ~128 ~-177 ~-16 ~128 minecraft:stone strict
 fill ~-176 ~-16 ~128 ~-176 ~-16 ~129 minecraft:deepslate strict
 fill ~-180 ~-16 ~129 ~-177 ~-16 ~129 minecraft:stone strict
 fill ~-179 ~-16 ~130 ~-176 ~-16 ~130 minecraft:stone strict
-fill ~-175 ~-16 ~130 ~-175 ~-16 ~132 minecraft:deepslate strict
+fill ~-175 ~-16 ~130 ~-175 ~-16 ~131 minecraft:deepslate strict
+fill ~-175 ~-16 ~132 ~-174 ~-16 ~132 minecraft:deepslate strict
 setblock ~-175 ~-16 ~133 minecraft:verdant_froglight strict
-fill ~-175 ~-16 ~134 ~-175 ~-16 ~137 minecraft:deepslate strict
-fill ~-175 ~-16 ~138 ~-174 ~-16 ~138 minecraft:deepslate strict
+fill ~-175 ~-16 ~134 ~-175 ~-16 ~138 minecraft:deepslate strict
 fill ~-178 ~-16 ~131 ~-176 ~-16 ~139 minecraft:stone strict
-fill ~-175 ~-16 ~139 ~-175 ~-15 ~139 minecraft:deepslate strict
 setblock ~-177 ~-16 ~140 minecraft:stone strict
 setblock ~-176 ~-16 ~140 minecraft:deepslate strict
 fill ~-175 ~-16 ~144 ~-175 ~-16 ~146 minecraft:deepslate strict
@@ -845,15 +873,14 @@ fill ~-180 ~-15 ~129 ~-176 ~-15 ~129 minecraft:stone strict
 fill ~-179 ~-15 ~130 ~-175 ~-15 ~130 minecraft:stone strict
 fill ~-174 ~-15 ~130 ~-174 ~-15 ~135 minecraft:deepslate strict
 fill ~-178 ~-15 ~131 ~-175 ~-15 ~138 minecraft:stone strict
-setblock ~-174 ~-15 ~138 minecraft:deepslate strict
 fill ~-178 ~-15 ~139 ~-176 ~-15 ~139 minecraft:stone strict
 setblock ~-175 ~-15 ~140 minecraft:verdant_froglight strict
 fill ~-177 ~-15 ~140 ~-176 ~-15 ~143 minecraft:stone strict
 fill ~-175 ~-15 ~141 ~-175 ~-15 ~143 minecraft:deepslate strict
 fill ~-177 ~-15 ~144 ~-175 ~-15 ~148 minecraft:stone strict
 fill ~-174 ~-15 ~146 ~-174 ~-15 ~148 minecraft:deepslate strict
-setblock ~-173 ~-15 ~149 minecraft:deepslate strict
 fill ~-177 ~-15 ~149 ~-174 ~-15 ~149 minecraft:stone strict
+setblock ~-173 ~-15 ~149 minecraft:deepslate strict
 fill ~-176 ~-15 ~151 ~-174 ~-15 ~152 minecraft:stone strict
 setblock ~-173 ~-15 ~152 minecraft:deepslate strict
 setblock ~-172 ~-15 ~153 minecraft:deepslate strict
@@ -862,22 +889,21 @@ fill ~-175 ~-15 ~154 ~-171 ~-15 ~154 minecraft:stone strict
 setblock ~-170 ~-15 ~154 minecraft:deepslate strict
 setblock ~-168 ~-15 ~155 minecraft:deepslate strict
 fill ~-173 ~-15 ~155 ~-169 ~-15 ~155 minecraft:stone strict
-setblock ~-163 ~-15 ~156 minecraft:deepslate strict
-setblock ~-163 ~-13 ~156 minecraft:deepslate strict
 setblock ~-167 ~-15 ~156 minecraft:deepslate strict
 fill ~-171 ~-15 ~156 ~-168 ~-15 ~156 minecraft:stone strict
+setblock ~-164 ~-15 ~157 minecraft:deepslate strict
 fill ~-169 ~-15 ~157 ~-165 ~-15 ~157 minecraft:stone strict
-fill ~-164 ~-15 ~157 ~-163 ~-15 ~157 minecraft:deepslate strict
 fill ~-182 ~-14 ~118 ~-175 ~-14 ~118 minecraft:deepslate strict
 fill ~-191 ~-14 ~118 ~-183 ~-14 ~118 minecraft:stone strict
 setblock ~-183 ~-14 ~119 minecraft:deepslate strict
 setblock ~-175 ~-14 ~119 minecraft:verdant_froglight strict
 setblock ~-176 ~-14 ~119 minecraft:deepslate strict
+fill ~-176 ~-14 ~120 ~-172 ~-14 ~121 minecraft:deepslate strict
 fill ~-192 ~-14 ~119 ~-184 ~-14 ~122 minecraft:stone strict
-fill ~-176 ~-14 ~120 ~-172 ~-14 ~122 minecraft:deepslate strict
+fill ~-178 ~-14 ~122 ~-169 ~-14 ~123 minecraft:deepslate strict
 fill ~-191 ~-14 ~123 ~-184 ~-14 ~123 minecraft:stone strict
 setblock ~-183 ~-14 ~123 minecraft:deepslate strict
-fill ~-179 ~-14 ~123 ~-172 ~-14 ~124 minecraft:deepslate strict
+fill ~-178 ~-14 ~124 ~-170 ~-14 ~124 minecraft:deepslate strict
 fill ~-182 ~-14 ~124 ~-181 ~-14 ~124 minecraft:deepslate strict
 setblock ~-175 ~-14 ~125 minecraft:stone strict
 fill ~-180 ~-14 ~125 ~-176 ~-14 ~125 minecraft:deepslate strict
@@ -893,7 +919,9 @@ fill ~-179 ~-14 ~130 ~-174 ~-14 ~130 minecraft:stone strict
 fill ~-173 ~-14 ~131 ~-172 ~-14 ~133 minecraft:deepslate strict
 fill ~-178 ~-14 ~131 ~-174 ~-14 ~135 minecraft:stone strict
 fill ~-173 ~-14 ~134 ~-173 ~-14 ~135 minecraft:deepslate strict
-fill ~-174 ~-14 ~136 ~-174 ~-14 ~138 minecraft:deepslate strict
+fill ~-174 ~-14 ~136 ~-172 ~-14 ~136 minecraft:deepslate strict
+fill ~-174 ~-14 ~137 ~-171 ~-14 ~137 minecraft:deepslate strict
+setblock ~-174 ~-14 ~138 minecraft:deepslate strict
 fill ~-178 ~-14 ~136 ~-175 ~-14 ~139 minecraft:stone strict
 fill ~-174 ~-14 ~142 ~-174 ~-14 ~144 minecraft:deepslate strict
 fill ~-177 ~-14 ~140 ~-175 ~-14 ~145 minecraft:stone strict
@@ -912,10 +940,10 @@ fill ~-172 ~-14 ~152 ~-171 ~-14 ~152 minecraft:deepslate strict
 fill ~-171 ~-14 ~153 ~-170 ~-14 ~153 minecraft:deepslate strict
 fill ~-175 ~-14 ~153 ~-172 ~-14 ~153 minecraft:stone strict
 setblock ~-169 ~-14 ~154 minecraft:deepslate strict
-fill ~-175 ~-14 ~154 ~-170 ~-14 ~154 minecraft:stone strict
 setblock ~-168 ~-14 ~154 minecraft:verdant_froglight strict
+fill ~-175 ~-14 ~154 ~-170 ~-14 ~154 minecraft:stone strict
 fill ~-173 ~-14 ~155 ~-168 ~-14 ~155 minecraft:stone strict
-fill ~-166 ~-14 ~156 ~-163 ~-14 ~156 minecraft:deepslate strict
+fill ~-166 ~-14 ~156 ~-164 ~-14 ~156 minecraft:deepslate strict
 fill ~-171 ~-14 ~156 ~-167 ~-14 ~156 minecraft:stone strict
 setblock ~-163 ~-14 ~157 minecraft:deepslate strict
 fill ~-169 ~-14 ~157 ~-164 ~-14 ~157 minecraft:stone strict
@@ -924,9 +952,10 @@ fill ~-174 ~-13 ~118 ~-172 ~-13 ~118 minecraft:deepslate strict
 fill ~-176 ~-13 ~119 ~-173 ~-13 ~119 minecraft:stone strict
 fill ~-172 ~-13 ~119 ~-171 ~-13 ~119 minecraft:deepslate strict
 fill ~-181 ~-13 ~119 ~-177 ~-13 ~119 minecraft:deepslate strict
-fill ~-192 ~-13 ~119 ~-183 ~-13 ~119 minecraft:stone strict
 setblock ~-182 ~-13 ~119 minecraft:verdant_froglight strict
+fill ~-192 ~-13 ~119 ~-183 ~-13 ~119 minecraft:stone strict
 fill ~-183 ~-13 ~120 ~-177 ~-13 ~120 minecraft:deepslate strict
+fill ~-171 ~-13 ~120 ~-171 ~-13 ~121 minecraft:deepslate strict
 fill ~-179 ~-13 ~121 ~-177 ~-13 ~121 minecraft:deepslate strict
 fill ~-183 ~-13 ~121 ~-182 ~-13 ~121 minecraft:deepslate strict
 fill ~-176 ~-13 ~120 ~-172 ~-13 ~122 minecraft:stone strict
@@ -940,7 +969,7 @@ fill ~-180 ~-13 ~124 ~-179 ~-13 ~124 minecraft:deepslate strict
 fill ~-190 ~-13 ~124 ~-181 ~-13 ~124 minecraft:stone strict
 fill ~-189 ~-13 ~125 ~-172 ~-13 ~125 minecraft:stone strict
 fill ~-186 ~-13 ~126 ~-172 ~-13 ~126 minecraft:stone strict
-fill ~-171 ~-13 ~120 ~-171 ~-13 ~127 minecraft:deepslate strict
+fill ~-171 ~-13 ~125 ~-171 ~-13 ~127 minecraft:deepslate strict
 fill ~-184 ~-13 ~127 ~-172 ~-13 ~127 minecraft:stone strict
 fill ~-182 ~-13 ~128 ~-173 ~-13 ~128 minecraft:stone strict
 fill ~-180 ~-13 ~129 ~-173 ~-13 ~129 minecraft:stone strict
@@ -951,9 +980,8 @@ fill ~-178 ~-13 ~131 ~-172 ~-13 ~133 minecraft:stone strict
 fill ~-172 ~-13 ~134 ~-170 ~-13 ~134 minecraft:deepslate strict
 fill ~-178 ~-13 ~134 ~-173 ~-13 ~135 minecraft:stone strict
 fill ~-172 ~-13 ~135 ~-171 ~-13 ~135 minecraft:deepslate strict
-fill ~-173 ~-13 ~136 ~-172 ~-13 ~137 minecraft:deepslate strict
 fill ~-178 ~-13 ~136 ~-174 ~-13 ~138 minecraft:stone strict
-setblock ~-173 ~-13 ~138 minecraft:deepslate strict
+fill ~-173 ~-13 ~138 ~-172 ~-13 ~138 minecraft:deepslate strict
 fill ~-178 ~-13 ~139 ~-175 ~-13 ~139 minecraft:stone strict
 fill ~-174 ~-13 ~139 ~-173 ~-13 ~141 minecraft:deepslate strict
 fill ~-177 ~-13 ~140 ~-175 ~-13 ~141 minecraft:stone strict
@@ -961,12 +989,11 @@ setblock ~-173 ~-13 ~142 minecraft:deepslate strict
 fill ~-177 ~-13 ~142 ~-174 ~-13 ~144 minecraft:stone strict
 fill ~-173 ~-13 ~143 ~-172 ~-13 ~144 minecraft:deepslate strict
 fill ~-172 ~-13 ~145 ~-171 ~-13 ~145 minecraft:deepslate strict
-fill ~-172 ~-13 ~146 ~-169 ~-13 ~146 minecraft:deepslate strict
+fill ~-172 ~-13 ~146 ~-170 ~-13 ~146 minecraft:deepslate strict
 fill ~-177 ~-13 ~145 ~-173 ~-13 ~147 minecraft:stone strict
-fill ~-172 ~-13 ~147 ~-168 ~-13 ~147 minecraft:deepslate strict
+fill ~-172 ~-13 ~147 ~-169 ~-13 ~147 minecraft:deepslate strict
 fill ~-177 ~-13 ~148 ~-172 ~-13 ~148 minecraft:stone strict
-fill ~-171 ~-13 ~148 ~-168 ~-13 ~148 minecraft:deepslate strict
-setblock ~-168 ~-13 ~149 minecraft:deepslate strict
+fill ~-168 ~-13 ~149 ~-166 ~-13 ~149 minecraft:deepslate strict
 fill ~-177 ~-13 ~149 ~-171 ~-13 ~149 minecraft:stone strict
 fill ~-172 ~-13 ~150 ~-171 ~-13 ~150 minecraft:deepslate strict
 fill ~-177 ~-13 ~150 ~-173 ~-13 ~150 minecraft:stone strict
@@ -980,6 +1007,7 @@ fill ~-167 ~-13 ~154 ~-166 ~-13 ~154 minecraft:deepslate strict
 fill ~-173 ~-13 ~155 ~-167 ~-13 ~155 minecraft:stone strict
 fill ~-166 ~-13 ~155 ~-165 ~-13 ~155 minecraft:deepslate strict
 fill ~-171 ~-13 ~156 ~-164 ~-13 ~156 minecraft:stone strict
+setblock ~-163 ~-13 ~156 minecraft:deepslate strict
 fill ~-169 ~-13 ~157 ~-163 ~-1 ~157 minecraft:stone strict
 fill ~-191 ~-12 ~118 ~-172 ~-12 ~118 minecraft:stone strict
 setblock ~-170 ~-12 ~119 minecraft:deepslate strict

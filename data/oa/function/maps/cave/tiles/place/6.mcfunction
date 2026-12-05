@@ -100,29 +100,27 @@ fill ~55 ~-28 ~-163 ~56 ~-27 ~-163 minecraft:stone strict
 fill ~57 ~-28 ~-163 ~77 ~-27 ~-163 minecraft:deepslate strict
 setblock ~38 ~-28 ~-163 minecraft:stone strict
 fill ~53 ~-28 ~-163 ~54 ~-28 ~-163 minecraft:polished_andesite strict
-fill ~38 ~-27 ~-171 ~39 ~-27 ~-171 minecraft:stone_bricks strict
-setblock ~47 ~-27 ~-168 minecraft:spruce_planks strict
-setblock ~48 ~-27 ~-168 minecraft:barrel[facing=up,open=false] strict
-setblock ~49 ~-27 ~-168 minecraft:spruce_planks strict
-setblock ~42 ~-27 ~-167 minecraft:barrel[facing=up,open=false] strict
-setblock ~41 ~-27 ~-167 minecraft:chest[facing=west,type=single,waterlogged=false] strict
-setblock ~38 ~-27 ~-165 minecraft:spruce_planks strict
-fill ~42 ~-27 ~-163 ~43 ~-27 ~-163 minecraft:andesite strict
-setblock ~44 ~-27 ~-163 minecraft:stone strict
+setblock ~41 ~-27 ~-168 minecraft:spruce_planks strict
+setblock ~42 ~-27 ~-168 minecraft:barrel[facing=up,open=false] strict
+setblock ~50 ~-27 ~-166 minecraft:spruce_planks strict
+setblock ~49 ~-27 ~-166 minecraft:barrel[facing=up,open=false] strict
+setblock ~48 ~-27 ~-166 minecraft:spruce_planks strict
+setblock ~48 ~-27 ~-165 minecraft:barrel[facing=up,open=false] strict
+fill ~40 ~-27 ~-163 ~41 ~-27 ~-163 minecraft:stone strict
+setblock ~42 ~-27 ~-163 minecraft:andesite strict
 fill ~38 ~-26 ~-202 ~77 ~-22 ~-176 minecraft:stone strict
 fill ~40 ~-26 ~-175 ~77 ~-23 ~-175 minecraft:stone strict
 fill ~43 ~-26 ~-174 ~77 ~-24 ~-174 minecraft:stone strict
 fill ~47 ~-26 ~-173 ~77 ~-23 ~-173 minecraft:stone strict
 fill ~50 ~-26 ~-172 ~77 ~-23 ~-172 minecraft:stone strict
 fill ~51 ~-26 ~-171 ~77 ~-22 ~-171 minecraft:stone strict
-fill ~38 ~-26 ~-171 ~39 ~-26 ~-171 minecraft:stone_brick_slab strict
 fill ~52 ~-26 ~-170 ~77 ~-22 ~-170 minecraft:stone strict
 fill ~53 ~-26 ~-169 ~77 ~-23 ~-169 minecraft:stone strict
-fill ~47 ~-26 ~-168 ~48 ~-26 ~-168 minecraft:barrel[facing=up,open=false] strict
+setblock ~41 ~-26 ~-168 minecraft:coal_block strict
 fill ~54 ~-26 ~-168 ~77 ~-23 ~-167 minecraft:stone strict
 fill ~55 ~-26 ~-166 ~77 ~-23 ~-166 minecraft:stone strict
+fill ~48 ~-26 ~-166 ~49 ~-26 ~-166 minecraft:barrel[facing=up,open=false] strict
 fill ~56 ~-26 ~-165 ~77 ~-23 ~-164 minecraft:stone strict
-fill ~43 ~-26 ~-163 ~44 ~-26 ~-163 minecraft:andesite strict
 fill ~57 ~-26 ~-163 ~77 ~-22 ~-163 minecraft:stone strict
 fill ~42 ~-23 ~-174 ~77 ~-22 ~-174 minecraft:stone strict
 fill ~39 ~-22 ~-175 ~77 ~-22 ~-175 minecraft:stone strict

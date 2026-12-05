@@ -105,3 +105,5 @@ setblock ~-167 ~-1 ~-163 minecraft:andesite strict
 fill ~-165 ~-1 ~-163 ~-164 ~-1 ~-163 minecraft:stone strict
 fill ~-172 ~-1 ~-163 ~-170 ~-1 ~-163 minecraft:andesite strict
 setblock ~-163 ~0 ~-166 minecraft:stone_brick_wall[east=low,west=none,south=none,north=none,up=true,waterlogged=false] strict
+setblock ~-170 ~0 ~-165 minecraft:chest[facing=west,type=single,waterlogged=false] strict
+setblock ~-169 ~0 ~-165 minecraft:barrel[facing=up,open=false] strict

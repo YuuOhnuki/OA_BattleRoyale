@@ -8,8 +8,8 @@ scoreboard players set #expectedc oa.map2 1
 scoreboard players set #expectedo oa.map2 0
 scoreboard players set #localc oa.map2 0
 scoreboard players set #localo oa.map2 0
-execute positioned ~176 ~1 ~-57 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
-execute if score #mode oa.map2 matches 0 positioned ~176 ~1 ~-57 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
+execute positioned ~178 ~1 ~-54 if block ~ ~ ~ minecraft:chest align xyz positioned ~0.5 ~0.5 ~0.5 summon minecraft:marker run function oa:map/internal/register/chest
+execute if score #mode oa.map2 matches 0 positioned ~178 ~1 ~-54 if block ~ ~ ~ minecraft:chest run loot replace block ~ ~ ~ container.0 27 loot oa:br/chest_basic
 execute positioned ~158 ~-36 ~-82 run kill @e[type=minecraft:marker,tag=oa.gim,dx=44,dy=72,dz=39]
 execute positioned ~158 ~-36 ~-82 run kill @e[type=minecraft:block_display,tag=oa.mdeco,dx=44,dy=72,dz=39]
 execute positioned ~158 ~-36 ~-82 run kill @e[type=minecraft:block_display,tag=oa.isle,dx=44,dy=72,dz=39]

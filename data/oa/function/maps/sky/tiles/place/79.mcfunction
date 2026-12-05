@@ -42,10 +42,10 @@ setblock ~158 ~4 ~114 minecraft:grass_block strict
 fill ~158 ~4 ~115 ~159 ~4 ~115 minecraft:grass_block strict
 setblock ~158 ~4 ~116 minecraft:moss_block strict
 fill ~159 ~4 ~116 ~160 ~4 ~116 minecraft:grass_block strict
-fill ~158 ~4 ~117 ~159 ~4 ~117 minecraft:dirt_path strict
+setblock ~161 ~4 ~117 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false] strict
 setblock ~160 ~4 ~117 minecraft:oak_planks strict
 setblock ~162 ~4 ~117 minecraft:oak_fence[east=false,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~161 ~4 ~117 minecraft:oak_fence[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~158 ~5 ~113 minecraft:spruce_planks strict
+fill ~158 ~4 ~117 ~159 ~4 ~117 minecraft:dirt_path strict
 setblock ~160 ~5 ~116 minecraft:stripped_oak_log strict
+setblock ~158 ~5 ~116 minecraft:spruce_planks strict
 setblock ~160 ~6 ~116 minecraft:lantern[hanging=false] strict

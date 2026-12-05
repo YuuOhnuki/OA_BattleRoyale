@@ -203,15 +203,11 @@ fill ~-48 ~3 ~-8 ~-47 ~3 ~-8 minecraft:stone strict
 setblock ~-49 ~3 ~-8 minecraft:andesite strict
 fill ~-50 ~3 ~-7 ~-47 ~3 ~-7 minecraft:stone strict
 setblock ~-46 ~3 ~-7 minecraft:andesite strict
-setblock ~-44 ~3 ~-6 minecraft:andesite strict
-setblock ~-45 ~3 ~-6 minecraft:cobblestone strict
 setblock ~-46 ~3 ~-6 minecraft:grass_block strict
 fill ~-51 ~3 ~-6 ~-47 ~3 ~-5 minecraft:stone strict
-setblock ~-46 ~3 ~-5 minecraft:cobblestone strict
-fill ~-45 ~3 ~-5 ~-44 ~3 ~-5 minecraft:mossy_cobblestone strict
-setblock ~-45 ~3 ~-4 minecraft:cobblestone strict
+setblock ~-46 ~3 ~-5 minecraft:andesite strict
+setblock ~-46 ~3 ~-4 minecraft:grass_block strict
 fill ~-52 ~3 ~-4 ~-47 ~3 ~-4 minecraft:stone strict
-setblock ~-46 ~3 ~-4 minecraft:mossy_cobblestone strict
 fill ~-52 ~3 ~-3 ~-45 ~3 ~-3 minecraft:stone strict
 setblock ~-48 ~4 ~-7 minecraft:grass_block strict
 setblock ~-49 ~4 ~-7 minecraft:andesite strict
@@ -228,3 +224,11 @@ setblock ~-49 ~4 ~-3 minecraft:andesite strict
 fill ~-52 ~4 ~-3 ~-51 ~4 ~-3 minecraft:stone strict
 setblock ~-47 ~4 ~-3 minecraft:andesite strict
 setblock ~-50 ~4 ~-3 minecraft:grass_block strict
+setblock ~-48 ~5 ~-6 minecraft:mossy_cobblestone strict
+setblock ~-47 ~5 ~-6 minecraft:stone strict
+setblock ~-46 ~5 ~-5 minecraft:stone strict
+fill ~-48 ~5 ~-5 ~-47 ~5 ~-5 minecraft:andesite strict
+setblock ~-46 ~5 ~-4 minecraft:andesite strict
+setblock ~-47 ~5 ~-4 minecraft:cobblestone strict
+setblock ~-48 ~5 ~-4 minecraft:stone strict
+setblock ~-47 ~6 ~-5 minecraft:mossy_cobblestone strict

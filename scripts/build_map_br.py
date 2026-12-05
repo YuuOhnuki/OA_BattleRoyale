@@ -170,32 +170,49 @@ def span_road(pts, width=5, walk=1, lamps=18):
         else: segs.append((wet, cur)); cur = [cur[-1], c]
         wet = w_
     segs.append((wet, cur))
+    # 1.9.311：道を先に作り、橋の両端はその道の高さに合わせる（以前は橋のあとに道が自分の高さで端を上書きして段差になった）
     for wet, sg in segs:
-        if len(sg) < 2: continue
-        if not wet:
+        if len(sg) >= 2 and not wet:
             road(kit, G, [sg[0], sg[-1]] if len(sg) == 2 else sg[::max(1, len(sg) // 6)] + [sg[-1]], width, walk, lamps=lamps, mark=ROADMASK)
-        else:
+    for wet, sg in segs:
+        if len(sg) >= 2 and wet:
             road_bridge(sg, width + 2 * walk)
 
 BRIDGES_DONE = []
 def road_bridge(sg, width):
-    """道路橋：両岸の高さを結ぶ平らな橋板、石の欄干（塀の線）、橋脚。"""
-    ya = G.h(*sg[0]); yb = G.h(*sg[-1]); y = max(ya, yb, 3)
+    """道路橋：両岸の高さを結ぶ橋板（1.9.311：真ん中は水面+3、両端へ2マスに1段ずつ下りて岸の道の高さにつなぐ。段には階段）、石の欄干（塀の線）、橋脚。
+    以前は両岸の高い方に合わせた平らな板で、低い岸の側に3段の段差が残って渡れなかった。"""
+    n = len(sg)
+    ya = G.h(*sg[0]); yb = G.h(*sg[-1]); top = max(ya, yb, WL + 3)
+    hy = [max(min(top, ya + (i + 1) // 2, yb + (n - i) // 2), WL + 1 if WATER[sg[i][0] + OFF, sg[i][1] + OFF] else -99) for i in range(n)]
+    hy[0] = ya; hy[-1] = yb
+    for i in range(1, n - 1): hy[i] = max(hy[i], min(hy[i - 1], hy[i + 1]))
     hw = width // 2
     major_x = abs(sg[-1][0] - sg[0][0]) >= abs(sg[-1][1] - sg[0][1])
-    deck = set()
+    sgn = (1 if sg[-1][0] > sg[0][0] else -1) if major_x else (1 if sg[-1][1] > sg[0][1] else -1)
+    up_f = ('east' if sgn > 0 else 'west') if major_x else ('south' if sgn > 0 else 'north')
+    dn_f = {'east': 'west', 'west': 'east', 'south': 'north', 'north': 'south'}[up_f]
+    deck = {}
     for i, (x, z) in enumerate(sg):
         for o in range(-hw, hw + 1):
             c = (x, z + o) if major_x else (x + o, z)
-            deck.add(c)
-    for (x, z) in deck:
-        kit.put(x, y, z, 'minecraft:stone_bricks' if (x, z) not in set(sg) else 'minecraft:gray_concrete')
+            if c not in deck or hy[i] > hy[deck[c]]: deck[c] = i
+    sgset = set(sg)
+    for (x, z), i in deck.items():
+        y = hy[i]
+        stair = None
+        if 0 < i < n - 1 and hy[i] > hy[i - 1] and hy[i] > hy[min(n - 1, i + 1)] - 1 and hy[i] - hy[i - 1] == 1: stair = up_f
+        if 0 < i < n - 1 and hy[i] > hy[i + 1] and hy[i] - hy[i + 1] == 1 and hy[i - 1] >= hy[i]: stair = dn_f
+        b = 'minecraft:stone_bricks' if (x, z) not in sgset else 'minecraft:gray_concrete'
+        kit.put(x, y, z, b if not stair else f'minecraft:stone_brick_stairs[facing={stair},half=bottom,shape=straight,waterlogged=false]')
+        if not WATER[x + OFF, z + OFF]:
+            for yy in range(y - 1, y - 6, -1):
+                if passable(cv.get(x, yy, z)) or 'water' in cv.get(x, yy, z): kit.put(x, yy, z, 'minecraft:stone_bricks')
+                else: break
         kit.col(x, z, y + 1, y + 5, 'minecraft:air'); kit.claimed[x + OFF, z + OFF] = True; ROADMASK[x + OFF, z + OFF] = True
         G.H[x + OFF, z + OFF] = y
-    for (x, z) in deck:
-        if (x, z) in set(sg): continue
-        o = (z - [c for c in sg if c[0] == x][0][1]) if major_x and any(c[0] == x for c in sg) else 0
     for i, (x, z) in enumerate(sg):
+        y = hy[i]
         for o in (-hw - 1, hw + 1):
             c = (x, z + o) if major_x else (x + o, z)
             if c in deck: continue
@@ -209,9 +226,10 @@ def road_bridge(sg, width):
                 for yy in range(y - 1, -6, -1):
                     if cv.get(c[0], yy, c[1]) in ('minecraft:water', 'minecraft:air') or yy == y - 1: kit.put(c[0], yy, c[1], 'minecraft:stone_bricks' if yy < y - 1 else 'minecraft:stone_brick_slab[type=top]')
                     else: break
-    for c in sg: kit.clear_need(c[0], y + 1, c[1])
-    BRIDGES_DONE.append((sg[0], sg[-1], y))
-    kit.bridges.append(dict(a=sg[0], b=sg[-1], ya=ya, yb=yb, length=len(sg), width=width, style='road', intrusion=0, bad=None if abs(ya - yb) <= 2 else [('段差', ya, yb)]))
+    for c in sg: kit.clear_need(c[0], hy[deck[c]] + 1, c[1])
+    BRIDGES_DONE.append((sg[0], sg[-1], top))
+    steps = max(abs(hy[i + 1] - hy[i]) for i in range(n - 1)) if n > 1 else 0
+    kit.bridges.append(dict(a=sg[0], b=sg[-1], ya=ya, yb=yb, length=n, width=width, style='road', intrusion=0, bad=None if steps <= 1 else [('段差', steps)]))
 
 span_road([(-66, 0), (-110, 2), (-150, 0), (-186, 0)])                 # 西：農村へ
 span_road([(-66, 62), (-96, 78), (-130, 76), (-186, 76)])              # 南西：住宅街へ
@@ -368,7 +386,7 @@ place(0, -30, '中央広場', 'medium')
 # 北東の街区（27..61, -55..-5）：ショッピングモール（地下駐車場）
 P_MALL = Pal(wall='minecraft:white_concrete', pillar='minecraft:light_gray_concrete', band='minecraft:cyan_terracotta', floor='minecraft:polished_diorite', flat='minecraft:light_gray_concrete',
              glass='minecraft:light_blue_stained_glass_pane', door='iron', stair='minecraft:quartz_stairs', light='minecraft:sea_lantern')
-MALL = place_building(28, -54, 33, 46, 0, P_MALL, y=4, floors=2, fh=5, roof='terrace', roof_access=True, name='ショッピングモール', kind='mall', interior='none', chests=0, win_step=4, edge=0, margin=0, back_door=True)
+MALL = place_building(28, -54, 33, 46, 0, P_MALL, y=4, floors=2, fh=5, roof='terrace', roof_access=True, name='ショッピングモール', kind='mall', interior='none', chests=0, win_step=4, edge=0, margin=0, back_door=True, side_doors=False)
 if MALL:
     f = MALL
     # 中の店：両側に店。間仕切りは外壁の窓のない列（z=9,17,25,33）だけに付ける。入口は3マス
@@ -420,13 +438,13 @@ if MALL:
     # 階段：ローカル x=28..24（上から下へ西向きに下る）、z=42,43
     for lz in (42, 43):
         for i in range(6):
-            lx = 28 - i; ytop = 4 - i     # 段の上面の高さ（立つ高さ ytop+1）
-            f.box(lx, -6, lz, lx, 3 - i, lz, 'minecraft:stone')
-            f.put(lx, 3 - i - 0, lz, 'minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]') if False else None
-            # ローカルの y は f.y0(=4) からの相対
-            f.put(lx, -1 - i, lz, 'minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]')
-            f.box(lx, -i, lz, lx, 1, lz, 'minecraft:air')
-            for h in (1, 2): kit.need_clear.add(f.at(lx, -1 - i + h, lz))
+            # 1.9.311：ローカルの y は f.y0(=4) からの相対。段 i の階段はローカル -i（1階の床と同じ高さから、駐車場の床の1つ上まで6段）。
+            # 以前は1段低く（-1-i）置き、詰めた石（ローカル 3-i まで）が階段の上に残って、頭がつかえて1階へ上がれなかった
+            lx = 28 - i
+            f.box(lx, -6, lz, lx, -i - 1, lz, 'minecraft:stone')
+            f.put(lx, -i, lz, 'minecraft:quartz_stairs[facing=east,half=bottom,shape=straight]')
+            f.box(lx, -i + 1, lz, lx, 4, lz, 'minecraft:air')
+            for h in (1, 2): kit.need_clear.add(f.at(lx, -i + h, lz))
         f.box(23, -6, lz, 23, -7, lz, 'minecraft:smooth_stone')
     kit.chest(xa + 2, PY + 1, zb - 2, 'north'); kit.chest(xb - 3, PY + 1, za + 1, 'south', rich=True)
     place(44, -30, 'ショッピングモール', 'medium')
@@ -518,6 +536,12 @@ for x in list(range(104, 112)) + list(range(169, 177)):
         if G.h(x, z) < DAM_Y:
             kit.col(x, z, G.h(x, z) + 1, DAM_Y, 'minecraft:stone'); G.H[x + OFF, z + OFF] = DAM_Y
         kit.col(x, z, G.h(x, z) + 1, G.h(x, z) + 6, 'minecraft:air', lock=False)
+# 1.9.311：貯水池から上がれるように、堤の内側（北面）にはしごを3本。堤の上の手すりははしごの所だけ空ける
+for x in (122, 140, 158):
+    zl = DAM_Z[0] - 2
+    for yy in range(13, DAM_Y + 1):
+        kit.put(x, yy, zl, 'minecraft:ladder[facing=north,waterlogged=%s]' % ('true' if yy <= 20 else 'false'), lock=False)
+    kit.put(x, DAM_Y + 1, DAM_Z[0] - 1, 'minecraft:air', lock=False)
 # 放水口（滝）：堤の下流側の上から水を落とす（水源は一番上の列だけ）
 for x in range(138, 143):
     kit.put(x, DAM_Y - 3, DAM_Z[1] + 1, 'minecraft:water')

@@ -85,6 +85,10 @@ setblock ~-127 ~-18 ~-163 minecraft:polished_andesite strict
 fill ~-126 ~-18 ~-163 ~-123 ~-18 ~-163 minecraft:stone_bricks strict
 fill ~-136 ~-18 ~-163 ~-135 ~-18 ~-163 minecraft:polished_andesite strict
 fill ~-142 ~-18 ~-163 ~-140 ~-18 ~-163 minecraft:stone_bricks strict
+setblock ~-126 ~-17 ~-163 minecraft:stone strict
+setblock ~-127 ~-17 ~-163 minecraft:andesite strict
+setblock ~-128 ~-17 ~-163 minecraft:stone strict
+setblock ~-127 ~-16 ~-163 minecraft:stone strict
 fill ~-162 ~-3 ~-202 ~-123 ~-3 ~-169 minecraft:stone strict
 setblock ~-126 ~-3 ~-168 minecraft:glowstone strict
 fill ~-132 ~-3 ~-168 ~-127 ~-3 ~-168 minecraft:stone strict

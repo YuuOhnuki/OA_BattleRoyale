@@ -223,9 +223,10 @@ setblock ~153 ~2 ~-165 minecraft:end_stone_bricks strict
 fill ~127 ~2 ~-165 ~132 ~2 ~-165 minecraft:end_stone strict
 fill ~133 ~2 ~-165 ~133 ~2 ~-164 minecraft:end_stone_bricks strict
 setblock ~157 ~2 ~-164 minecraft:end_stone strict
+fill ~118 ~2 ~-164 ~128 ~2 ~-164 minecraft:end_stone strict
 fill ~134 ~2 ~-164 ~155 ~2 ~-164 minecraft:end_stone strict
-fill ~118 ~2 ~-164 ~132 ~2 ~-164 minecraft:end_stone strict
 setblock ~156 ~2 ~-164 minecraft:end_stone_bricks strict
+fill ~129 ~2 ~-164 ~132 ~2 ~-164 minecraft:redstone_ore strict
 fill ~140 ~2 ~-163 ~144 ~2 ~-163 minecraft:end_stone strict
 fill ~146 ~2 ~-163 ~157 ~2 ~-163 minecraft:end_stone strict
 setblock ~145 ~2 ~-163 minecraft:end_stone_bricks strict
@@ -246,18 +247,24 @@ fill ~118 ~3 ~-194 ~119 ~3 ~-194 minecraft:end_stone strict
 setblock ~123 ~3 ~-193 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-193 ~122 ~3 ~-193 minecraft:end_stone strict
 setblock ~120 ~3 ~-192 minecraft:end_stone_bricks strict
-setblock ~136 ~3 ~-192 minecraft:chorus_flower[age=5] strict
 fill ~121 ~3 ~-192 ~124 ~3 ~-192 minecraft:end_stone strict
 fill ~118 ~3 ~-192 ~119 ~3 ~-192 minecraft:end_stone strict
-setblock ~124 ~3 ~-191 minecraft:end_stone strict
+setblock ~153 ~3 ~-191 minecraft:end_stone strict
 setblock ~123 ~3 ~-191 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-191 ~122 ~3 ~-191 minecraft:end_stone strict
+setblock ~152 ~3 ~-191 minecraft:obsidian strict
+setblock ~151 ~3 ~-191 minecraft:end_stone strict
+setblock ~124 ~3 ~-191 minecraft:end_stone strict
 fill ~125 ~3 ~-191 ~125 ~3 ~-190 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-190 ~124 ~3 ~-190 minecraft:end_stone strict
+fill ~128 ~3 ~-190 ~128 ~6 ~-190 minecraft:obsidian strict
 setblock ~126 ~3 ~-190 minecraft:end_stone strict
+fill ~150 ~3 ~-190 ~153 ~3 ~-190 minecraft:end_stone strict
+fill ~128 ~3 ~-189 ~129 ~6 ~-189 minecraft:obsidian strict
+fill ~151 ~3 ~-189 ~153 ~3 ~-189 minecraft:end_stone strict
+fill ~124 ~3 ~-189 ~125 ~3 ~-189 minecraft:end_stone_bricks strict
 fill ~126 ~3 ~-189 ~127 ~3 ~-189 minecraft:end_stone strict
 fill ~118 ~3 ~-189 ~123 ~3 ~-189 minecraft:end_stone strict
-fill ~124 ~3 ~-189 ~125 ~3 ~-189 minecraft:end_stone_bricks strict
 fill ~124 ~3 ~-188 ~128 ~3 ~-188 minecraft:end_stone strict
 setblock ~123 ~3 ~-188 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-188 ~122 ~3 ~-188 minecraft:end_stone strict
@@ -272,6 +279,7 @@ fill ~118 ~3 ~-186 ~119 ~3 ~-186 minecraft:end_stone strict
 fill ~118 ~3 ~-185 ~126 ~3 ~-185 minecraft:end_stone strict
 fill ~128 ~3 ~-185 ~134 ~3 ~-185 minecraft:end_stone strict
 setblock ~127 ~3 ~-185 minecraft:end_stone_bricks strict
+fill ~145 ~3 ~-185 ~146 ~3 ~-185 minecraft:amethyst_block strict
 setblock ~143 ~3 ~-185 minecraft:end_stone_bricks strict
 fill ~140 ~3 ~-185 ~142 ~3 ~-185 minecraft:end_stone strict
 setblock ~135 ~3 ~-185 minecraft:end_stone_bricks strict
@@ -279,38 +287,38 @@ fill ~136 ~3 ~-185 ~138 ~3 ~-185 minecraft:end_stone strict
 fill ~139 ~3 ~-185 ~139 ~3 ~-184 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-184 ~138 ~3 ~-184 minecraft:end_stone strict
 fill ~140 ~3 ~-184 ~143 ~3 ~-184 minecraft:end_stone strict
+setblock ~145 ~3 ~-184 minecraft:amethyst_block strict
 setblock ~144 ~3 ~-184 minecraft:end_stone_bricks strict
-fill ~157 ~3 ~-184 ~157 ~4 ~-183 minecraft:amethyst_block strict
 fill ~131 ~3 ~-183 ~132 ~3 ~-183 minecraft:end_stone_bricks strict
 fill ~133 ~3 ~-183 ~144 ~3 ~-183 minecraft:end_stone strict
 fill ~118 ~3 ~-183 ~130 ~3 ~-183 minecraft:end_stone strict
 setblock ~141 ~3 ~-182 minecraft:end_stone_bricks strict
 fill ~118 ~3 ~-182 ~133 ~3 ~-182 minecraft:end_stone strict
 fill ~142 ~3 ~-182 ~143 ~3 ~-182 minecraft:end_stone strict
+fill ~154 ~3 ~-182 ~155 ~3 ~-182 minecraft:amethyst_block strict
 setblock ~145 ~3 ~-182 minecraft:end_stone strict
 fill ~135 ~3 ~-182 ~140 ~3 ~-182 minecraft:end_stone strict
 setblock ~134 ~3 ~-182 minecraft:end_stone_bricks strict
 setblock ~144 ~3 ~-182 minecraft:end_stone_bricks strict
 fill ~141 ~3 ~-181 ~145 ~3 ~-181 minecraft:end_stone strict
+setblock ~154 ~3 ~-181 minecraft:amethyst_block strict
 fill ~139 ~3 ~-181 ~140 ~3 ~-181 minecraft:end_stone_bricks strict
 fill ~129 ~3 ~-181 ~138 ~3 ~-181 minecraft:end_stone strict
 fill ~118 ~3 ~-181 ~127 ~3 ~-181 minecraft:end_stone strict
 setblock ~128 ~3 ~-181 minecraft:end_stone_bricks strict
 fill ~132 ~3 ~-180 ~143 ~3 ~-180 minecraft:end_stone strict
 setblock ~145 ~3 ~-180 minecraft:end_stone strict
-fill ~148 ~3 ~-180 ~149 ~3 ~-180 minecraft:amethyst_block strict
 fill ~118 ~3 ~-180 ~130 ~3 ~-180 minecraft:end_stone strict
+fill ~148 ~3 ~-180 ~149 ~3 ~-180 minecraft:amethyst_block strict
 setblock ~131 ~3 ~-180 minecraft:end_stone_bricks strict
 setblock ~144 ~3 ~-180 minecraft:end_stone_bricks strict
 fill ~134 ~3 ~-179 ~135 ~3 ~-179 minecraft:end_stone strict
 setblock ~136 ~3 ~-179 minecraft:end_stone_bricks strict
 fill ~137 ~3 ~-179 ~144 ~3 ~-179 minecraft:end_stone strict
-setblock ~148 ~3 ~-179 minecraft:amethyst_block strict
 setblock ~133 ~3 ~-179 minecraft:end_stone_bricks strict
+setblock ~148 ~3 ~-179 minecraft:amethyst_block strict
 fill ~118 ~3 ~-179 ~132 ~3 ~-179 minecraft:end_stone strict
-fill ~154 ~3 ~-179 ~155 ~6 ~-179 minecraft:amethyst_block strict
 fill ~119 ~3 ~-178 ~142 ~3 ~-178 minecraft:end_stone strict
-fill ~154 ~3 ~-178 ~154 ~5 ~-178 minecraft:amethyst_block strict
 setblock ~118 ~3 ~-178 minecraft:end_stone_bricks strict
 setblock ~127 ~3 ~-177 minecraft:end_stone_bricks strict
 fill ~128 ~3 ~-177 ~139 ~3 ~-177 minecraft:end_stone strict
@@ -319,123 +327,126 @@ fill ~123 ~3 ~-176 ~125 ~3 ~-176 minecraft:end_stone strict
 fill ~118 ~3 ~-176 ~121 ~3 ~-176 minecraft:end_stone strict
 setblock ~122 ~3 ~-176 minecraft:end_stone_bricks strict
 setblock ~118 ~3 ~-175 minecraft:end_stone strict
-fill ~156 ~3 ~-173 ~157 ~3 ~-173 minecraft:amethyst_block strict
-fill ~137 ~3 ~-173 ~138 ~3 ~-173 minecraft:amethyst_block strict
+fill ~120 ~3 ~-173 ~121 ~3 ~-173 minecraft:amethyst_block strict
+setblock ~120 ~3 ~-172 minecraft:amethyst_block strict
+fill ~137 ~3 ~-172 ~137 ~4 ~-172 minecraft:amethyst_block strict
 fill ~143 ~3 ~-172 ~144 ~3 ~-172 minecraft:amethyst_block strict
-fill ~128 ~3 ~-172 ~129 ~3 ~-172 minecraft:amethyst_block strict
-setblock ~156 ~3 ~-172 minecraft:amethyst_block strict
-setblock ~137 ~3 ~-172 minecraft:amethyst_block strict
-setblock ~153 ~3 ~-171 minecraft:chorus_flower[age=5] strict
-setblock ~128 ~3 ~-171 minecraft:amethyst_block strict
+fill ~149 ~3 ~-175 ~149 ~3 ~-171 minecraft:end_stone_bricks strict
 setblock ~143 ~3 ~-171 minecraft:amethyst_block strict
-fill ~120 ~3 ~-170 ~121 ~3 ~-170 minecraft:amethyst_block strict
-setblock ~120 ~3 ~-169 minecraft:amethyst_block strict
-fill ~149 ~3 ~-168 ~150 ~7 ~-168 minecraft:amethyst_block strict
-fill ~136 ~3 ~-167 ~137 ~6 ~-167 minecraft:amethyst_block strict
-fill ~131 ~3 ~-167 ~132 ~4 ~-167 minecraft:amethyst_block strict
-fill ~149 ~3 ~-167 ~149 ~5 ~-167 minecraft:amethyst_block strict
-fill ~154 ~3 ~-167 ~155 ~5 ~-167 minecraft:amethyst_block strict
-setblock ~131 ~3 ~-166 minecraft:amethyst_block strict
-fill ~154 ~3 ~-166 ~154 ~4 ~-166 minecraft:amethyst_block strict
-fill ~136 ~3 ~-166 ~136 ~5 ~-166 minecraft:amethyst_block strict
+fill ~155 ~3 ~-171 ~156 ~3 ~-171 minecraft:amethyst_block strict
+setblock ~155 ~3 ~-170 minecraft:amethyst_block strict
+fill ~130 ~3 ~-169 ~131 ~4 ~-169 minecraft:amethyst_block strict
+setblock ~130 ~3 ~-168 minecraft:amethyst_block strict
+fill ~121 ~3 ~-167 ~122 ~3 ~-167 minecraft:amethyst_block strict
+setblock ~121 ~3 ~-166 minecraft:amethyst_block strict
+fill ~136 ~3 ~-165 ~137 ~6 ~-165 minecraft:amethyst_block strict
+fill ~136 ~3 ~-164 ~136 ~4 ~-164 minecraft:amethyst_block strict
 fill ~146 ~3 ~-163 ~147 ~3 ~-163 minecraft:amethyst_block strict
-fill ~128 ~3 ~-163 ~128 ~4 ~-163 minecraft:amethyst_block strict
-fill ~139 ~4 ~-186 ~140 ~4 ~-186 minecraft:amethyst_block strict
-setblock ~139 ~4 ~-185 minecraft:amethyst_block strict
-fill ~128 ~4 ~-185 ~129 ~6 ~-185 minecraft:amethyst_block strict
-fill ~128 ~4 ~-184 ~128 ~5 ~-184 minecraft:amethyst_block strict
-fill ~133 ~4 ~-182 ~134 ~4 ~-182 minecraft:amethyst_block strict
-setblock ~133 ~4 ~-181 minecraft:amethyst_block strict
+fill ~118 ~4 ~-192 ~121 ~4 ~-192 minecraft:purpur_block strict
+setblock ~151 ~4 ~-191 minecraft:end_stone_bricks strict
+fill ~152 ~4 ~-191 ~152 ~4 ~-190 minecraft:end_stone strict
+setblock ~153 ~4 ~-190 minecraft:end_stone_bricks strict
+setblock ~152 ~4 ~-189 minecraft:end_stone_bricks strict
+fill ~145 ~4 ~-186 ~146 ~4 ~-186 minecraft:amethyst_block strict
+fill ~119 ~4 ~-186 ~120 ~4 ~-186 minecraft:amethyst_block strict
+fill ~127 ~4 ~-185 ~128 ~6 ~-185 minecraft:amethyst_block strict
+setblock ~119 ~4 ~-185 minecraft:amethyst_block strict
+fill ~136 ~4 ~-184 ~137 ~4 ~-184 minecraft:amethyst_block strict
+fill ~127 ~4 ~-184 ~127 ~5 ~-184 minecraft:amethyst_block strict
+setblock ~136 ~4 ~-183 minecraft:amethyst_block strict
+fill ~153 ~4 ~-182 ~154 ~4 ~-182 minecraft:amethyst_block strict
 fill ~120 ~4 ~-181 ~121 ~6 ~-181 minecraft:amethyst_block strict
-fill ~141 ~4 ~-181 ~142 ~7 ~-181 minecraft:amethyst_block strict
 fill ~148 ~4 ~-181 ~149 ~5 ~-181 minecraft:amethyst_block strict
 fill ~120 ~4 ~-180 ~120 ~5 ~-180 minecraft:amethyst_block strict
 setblock ~148 ~4 ~-180 minecraft:amethyst_block strict
-fill ~141 ~4 ~-180 ~141 ~5 ~-180 minecraft:amethyst_block strict
+fill ~140 ~4 ~-179 ~141 ~7 ~-179 minecraft:amethyst_block strict
+fill ~140 ~4 ~-178 ~140 ~6 ~-178 minecraft:amethyst_block strict
+fill ~140 ~9 ~-178 ~140 ~11 ~-178 minecraft:amethyst_block strict
+fill ~135 ~4 ~-178 ~136 ~4 ~-178 minecraft:amethyst_block strict
+setblock ~135 ~4 ~-177 minecraft:amethyst_block strict
 fill ~128 ~4 ~-177 ~129 ~7 ~-177 minecraft:amethyst_block strict
 fill ~128 ~4 ~-176 ~128 ~6 ~-176 minecraft:amethyst_block strict
-fill ~155 ~4 ~-174 ~156 ~7 ~-174 minecraft:amethyst_block strict
-fill ~137 ~4 ~-174 ~138 ~6 ~-174 minecraft:amethyst_block strict
+fill ~119 ~4 ~-174 ~120 ~4 ~-174 minecraft:amethyst_block strict
 fill ~143 ~4 ~-173 ~144 ~6 ~-173 minecraft:amethyst_block strict
-fill ~137 ~4 ~-173 ~137 ~5 ~-173 minecraft:amethyst_block strict
-fill ~155 ~4 ~-173 ~155 ~5 ~-173 minecraft:amethyst_block strict
-fill ~127 ~4 ~-172 ~128 ~6 ~-172 minecraft:amethyst_block strict
 setblock ~143 ~4 ~-172 minecraft:amethyst_block strict
-setblock ~127 ~4 ~-171 minecraft:amethyst_block strict
-setblock ~127 ~7 ~-171 minecraft:amethyst_block strict
-fill ~119 ~4 ~-170 ~120 ~6 ~-170 minecraft:amethyst_block strict
-fill ~119 ~4 ~-169 ~119 ~5 ~-169 minecraft:amethyst_block strict
+fill ~155 ~4 ~-172 ~156 ~7 ~-172 minecraft:amethyst_block strict
+fill ~149 ~4 ~-175 ~149 ~4 ~-171 minecraft:end_stone_brick_slab strict
+fill ~155 ~4 ~-171 ~155 ~5 ~-171 minecraft:amethyst_block strict
+fill ~121 ~4 ~-168 ~122 ~7 ~-168 minecraft:amethyst_block strict
+fill ~121 ~4 ~-167 ~121 ~5 ~-167 minecraft:amethyst_block strict
 fill ~145 ~4 ~-164 ~146 ~4 ~-164 minecraft:amethyst_block strict
 fill ~156 ~4 ~-163 ~157 ~4 ~-163 minecraft:amethyst_block strict
-fill ~138 ~5 ~-186 ~139 ~5 ~-186 minecraft:amethyst_block strict
-fill ~157 ~5 ~-184 ~157 ~6 ~-184 minecraft:amethyst_block strict
-fill ~132 ~5 ~-183 ~133 ~7 ~-183 minecraft:amethyst_block strict
-setblock ~132 ~5 ~-182 minecraft:amethyst_block strict
-fill ~131 ~5 ~-167 ~131 ~6 ~-167 minecraft:purple_stained_glass strict
+fill ~151 ~4 ~-163 ~152 ~6 ~-163 minecraft:amethyst_block strict
+fill ~118 ~5 ~-192 ~121 ~5 ~-192 minecraft:purpur_slab strict
+fill ~119 ~5 ~-187 ~120 ~7 ~-187 minecraft:amethyst_block strict
+setblock ~119 ~5 ~-186 minecraft:amethyst_block strict
+fill ~145 ~5 ~-186 ~145 ~6 ~-186 minecraft:purple_stained_glass strict
+fill ~136 ~5 ~-185 ~137 ~5 ~-185 minecraft:amethyst_block strict
+fill ~153 ~5 ~-182 ~153 ~6 ~-182 minecraft:purple_stained_glass strict
+fill ~134 ~5 ~-179 ~135 ~5 ~-179 minecraft:amethyst_block strict
+setblock ~119 ~5 ~-174 minecraft:amethyst_block strict
+setblock ~137 ~5 ~-172 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~130 ~5 ~-169 minecraft:amethyst_block strict
 setblock ~145 ~5 ~-164 minecraft:amethyst_block strict
-setblock ~128 ~5 ~-163 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~156 ~5 ~-163 minecraft:amethyst_block strict
-fill ~138 ~6 ~-186 ~138 ~7 ~-186 minecraft:purple_stained_glass strict
+setblock ~136 ~6 ~-185 minecraft:amethyst_block strict
 fill ~148 ~6 ~-181 ~148 ~7 ~-181 minecraft:amethyst_block strict
-setblock ~154 ~6 ~-167 minecraft:amethyst_block strict
+fill ~134 ~6 ~-179 ~134 ~7 ~-179 minecraft:purple_stained_glass strict
+fill ~119 ~6 ~-174 ~119 ~7 ~-174 minecraft:purple_stained_glass strict
+setblock ~130 ~6 ~-169 minecraft:purple_stained_glass strict
 fill ~145 ~6 ~-164 ~145 ~7 ~-164 minecraft:purple_stained_glass strict
 fill ~156 ~6 ~-163 ~156 ~7 ~-163 minecraft:purple_stained_glass strict
-setblock ~128 ~7 ~-185 minecraft:amethyst_block strict
-fill ~157 ~7 ~-183 ~157 ~8 ~-183 minecraft:purple_stained_glass strict
+setblock ~129 ~7 ~-189 minecraft:obsidian strict
+setblock ~145 ~7 ~-186 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~136 ~7 ~-185 ~136 ~8 ~-185 minecraft:purple_stained_glass strict
+fill ~127 ~7 ~-185 ~127 ~8 ~-185 minecraft:amethyst_block strict
+setblock ~153 ~7 ~-181 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~120 ~7 ~-181 minecraft:amethyst_block strict
-fill ~155 ~7 ~-179 ~156 ~7 ~-179 minecraft:amethyst_block strict
-fill ~138 ~7 ~-174 ~139 ~7 ~-174 minecraft:amethyst_block strict
 setblock ~143 ~7 ~-173 minecraft:amethyst_block strict
-fill ~119 ~7 ~-169 ~120 ~7 ~-169 minecraft:amethyst_block strict
-setblock ~132 ~7 ~-167 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~154 ~7 ~-167 ~154 ~8 ~-167 minecraft:purple_stained_glass strict
-fill ~137 ~7 ~-167 ~137 ~9 ~-167 minecraft:amethyst_block strict
-setblock ~138 ~8 ~-185 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~128 ~8 ~-185 ~128 ~9 ~-185 minecraft:purple_stained_glass strict
-setblock ~132 ~8 ~-183 minecraft:amethyst_block strict
+setblock ~130 ~7 ~-168 minecraft:purple_stained_glass strict
+fill ~137 ~7 ~-165 ~137 ~8 ~-165 minecraft:amethyst_block strict
+fill ~152 ~7 ~-163 ~153 ~7 ~-163 minecraft:amethyst_block strict
+setblock ~119 ~8 ~-187 minecraft:amethyst_block strict
 fill ~148 ~8 ~-182 ~148 ~9 ~-182 minecraft:purple_stained_glass strict
 setblock ~121 ~8 ~-181 minecraft:amethyst_block strict
-fill ~142 ~8 ~-180 ~142 ~9 ~-180 minecraft:amethyst_block strict
-fill ~155 ~8 ~-179 ~155 ~10 ~-179 minecraft:amethyst_block strict
+setblock ~134 ~8 ~-179 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~140 ~8 ~-178 ~141 ~8 ~-178 minecraft:amethyst_block strict
 fill ~129 ~8 ~-177 ~130 ~8 ~-177 minecraft:amethyst_block strict
-fill ~154 ~8 ~-175 ~154 ~11 ~-175 minecraft:amethyst_block strict
-fill ~138 ~8 ~-175 ~138 ~10 ~-175 minecraft:amethyst_block strict
+setblock ~118 ~8 ~-175 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~143 ~8 ~-174 minecraft:amethyst_block strict
-setblock ~126 ~8 ~-171 minecraft:amethyst_block strict
-fill ~118 ~8 ~-169 ~118 ~10 ~-169 minecraft:amethyst_block strict
-fill ~149 ~8 ~-168 ~149 ~10 ~-168 minecraft:amethyst_block strict
+fill ~155 ~8 ~-173 ~155 ~10 ~-173 minecraft:amethyst_block strict
+fill ~121 ~8 ~-169 ~121 ~10 ~-169 minecraft:amethyst_block strict
+setblock ~130 ~8 ~-168 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~144 ~8 ~-165 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~152 ~8 ~-164 ~152 ~10 ~-164 minecraft:amethyst_block strict
 setblock ~156 ~8 ~-164 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~131 ~9 ~-184 minecraft:amethyst_block strict
-setblock ~157 ~9 ~-183 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~129 ~8 ~-163 minecraft:purple_stained_glass strict
+setblock ~119 ~9 ~-188 minecraft:amethyst_block strict
+setblock ~136 ~9 ~-186 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~127 ~9 ~-185 ~127 ~10 ~-185 minecraft:purple_stained_glass strict
 fill ~121 ~9 ~-181 ~121 ~10 ~-181 minecraft:purple_stained_glass strict
 fill ~129 ~9 ~-177 ~129 ~11 ~-177 minecraft:amethyst_block strict
 fill ~143 ~9 ~-174 ~143 ~10 ~-174 minecraft:purple_stained_glass strict
-fill ~126 ~9 ~-171 ~126 ~10 ~-171 minecraft:purple_stained_glass strict
-setblock ~154 ~9 ~-167 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~128 ~10 ~-185 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~131 ~10 ~-184 ~131 ~11 ~-184 minecraft:purple_stained_glass strict
+fill ~137 ~9 ~-165 ~137 ~10 ~-165 minecraft:purple_stained_glass strict
+setblock ~129 ~9 ~-163 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~119 ~10 ~-188 ~119 ~11 ~-188 minecraft:purple_stained_glass strict
 setblock ~148 ~10 ~-182 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~142 ~10 ~-180 ~142 ~11 ~-180 minecraft:purple_stained_glass strict
-setblock ~137 ~10 ~-167 minecraft:purple_stained_glass strict
+setblock ~127 ~11 ~-185 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~121 ~11 ~-181 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~156 ~11 ~-179 minecraft:amethyst_block strict
-setblock ~139 ~11 ~-175 minecraft:purple_stained_glass strict
 setblock ~143 ~11 ~-174 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~126 ~11 ~-170 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~149 ~11 ~-168 ~149 ~12 ~-168 minecraft:purple_stained_glass strict
-setblock ~118 ~11 ~-168 minecraft:amethyst_block strict
-setblock ~138 ~11 ~-167 minecraft:purple_stained_glass strict
-setblock ~131 ~12 ~-184 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~143 ~12 ~-179 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-fill ~156 ~12 ~-179 ~156 ~13 ~-179 minecraft:purple_stained_glass strict
+setblock ~155 ~11 ~-173 minecraft:purple_stained_glass strict
+setblock ~121 ~11 ~-169 minecraft:purple_stained_glass strict
+setblock ~138 ~11 ~-165 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~153 ~11 ~-164 minecraft:amethyst_block strict
+setblock ~119 ~12 ~-188 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~130 ~12 ~-177 minecraft:amethyst_block strict
-fill ~153 ~12 ~-176 ~153 ~13 ~-176 minecraft:purple_stained_glass strict
-setblock ~139 ~12 ~-176 minecraft:purple_stained_glass strict
-setblock ~138 ~12 ~-167 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+fill ~140 ~12 ~-177 ~140 ~13 ~-177 minecraft:purple_stained_glass strict
+setblock ~155 ~12 ~-174 minecraft:purple_stained_glass strict
+setblock ~121 ~12 ~-170 minecraft:purple_stained_glass strict
+fill ~153 ~12 ~-165 ~153 ~13 ~-165 minecraft:purple_stained_glass strict
 fill ~130 ~13 ~-177 ~130 ~14 ~-177 minecraft:purple_stained_glass strict
-setblock ~139 ~13 ~-176 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~149 ~13 ~-168 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~156 ~14 ~-179 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
-setblock ~153 ~14 ~-176 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~155 ~13 ~-174 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~121 ~13 ~-170 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~140 ~14 ~-177 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
+setblock ~153 ~14 ~-165 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict
 setblock ~130 ~15 ~-177 minecraft:amethyst_cluster[facing=up,waterlogged=false] strict

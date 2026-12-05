@@ -105,40 +105,40 @@ fill ~70 ~4 ~-43 ~74 ~4 ~-43 minecraft:polished_blackstone strict
 fill ~41 ~5 ~-82 ~45 ~7 ~-82 minecraft:waxed_copper_block strict
 fill ~41 ~9 ~-82 ~45 ~11 ~-82 minecraft:waxed_copper_block strict
 fill ~41 ~13 ~-82 ~45 ~15 ~-82 minecraft:waxed_copper_block strict
+setblock ~43 ~5 ~-81 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 fill ~55 ~5 ~-81 ~59 ~7 ~-81 minecraft:iron_block strict
 fill ~55 ~9 ~-81 ~59 ~11 ~-81 minecraft:iron_block strict
 fill ~55 ~13 ~-81 ~59 ~14 ~-81 minecraft:iron_block strict
+fill ~65 ~5 ~-81 ~65 ~6 ~-81 minecraft:blast_furnace[facing=south,lit=true] strict
 fill ~40 ~5 ~-81 ~40 ~7 ~-81 minecraft:waxed_copper_block strict
 fill ~40 ~9 ~-81 ~40 ~11 ~-81 minecraft:waxed_copper_block strict
 fill ~40 ~13 ~-81 ~40 ~15 ~-81 minecraft:waxed_copper_block strict
 fill ~46 ~5 ~-81 ~46 ~7 ~-81 minecraft:waxed_copper_block strict
 fill ~46 ~9 ~-81 ~46 ~11 ~-81 minecraft:waxed_copper_block strict
 fill ~46 ~13 ~-81 ~46 ~15 ~-81 minecraft:waxed_copper_block strict
-setblock ~43 ~5 ~-81 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~66 ~5 ~-81 minecraft:iron_block strict
+setblock ~65 ~5 ~-80 minecraft:smoker[facing=south,lit=false] strict
 fill ~69 ~5 ~-80 ~69 ~7 ~-80 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
-fill ~59 ~5 ~-80 ~60 ~7 ~-80 minecraft:iron_block strict
-fill ~59 ~9 ~-80 ~60 ~11 ~-80 minecraft:iron_block strict
-fill ~59 ~13 ~-80 ~60 ~14 ~-80 minecraft:iron_block strict
-setblock ~57 ~5 ~-80 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 fill ~54 ~5 ~-80 ~55 ~7 ~-80 minecraft:iron_block strict
 fill ~54 ~9 ~-80 ~55 ~11 ~-80 minecraft:iron_block strict
 fill ~54 ~13 ~-80 ~55 ~14 ~-80 minecraft:iron_block strict
+fill ~66 ~5 ~-80 ~66 ~6 ~-80 minecraft:waxed_copper_block strict
+setblock ~57 ~5 ~-80 minecraft:chest[facing=south,type=single,waterlogged=false] strict
 fill ~47 ~5 ~-80 ~47 ~7 ~-80 minecraft:waxed_copper_block strict
 fill ~47 ~9 ~-80 ~47 ~11 ~-80 minecraft:waxed_copper_block strict
 fill ~47 ~13 ~-80 ~47 ~15 ~-80 minecraft:waxed_copper_block strict
 fill ~39 ~5 ~-80 ~39 ~7 ~-80 minecraft:waxed_copper_block strict
 fill ~39 ~9 ~-80 ~39 ~11 ~-80 minecraft:waxed_copper_block strict
 fill ~39 ~13 ~-80 ~39 ~15 ~-80 minecraft:waxed_copper_block strict
-fill ~60 ~5 ~-79 ~61 ~7 ~-79 minecraft:iron_block strict
-fill ~60 ~9 ~-79 ~61 ~11 ~-79 minecraft:iron_block strict
-fill ~60 ~13 ~-79 ~61 ~14 ~-79 minecraft:iron_block strict
-fill ~66 ~5 ~-79 ~66 ~6 ~-79 minecraft:blast_furnace[facing=south,lit=true] strict
-setblock ~67 ~5 ~-79 minecraft:iron_block strict
+fill ~59 ~5 ~-80 ~60 ~7 ~-80 minecraft:iron_block strict
+fill ~59 ~9 ~-80 ~60 ~11 ~-80 minecraft:iron_block strict
+fill ~59 ~13 ~-80 ~60 ~14 ~-80 minecraft:iron_block strict
 fill ~53 ~5 ~-79 ~54 ~7 ~-79 minecraft:iron_block strict
 fill ~53 ~9 ~-79 ~54 ~11 ~-79 minecraft:iron_block strict
 fill ~53 ~13 ~-79 ~54 ~14 ~-79 minecraft:iron_block strict
-setblock ~66 ~5 ~-78 minecraft:smoker[facing=south,lit=false] strict
-fill ~67 ~5 ~-78 ~67 ~6 ~-78 minecraft:waxed_copper_block strict
+fill ~60 ~5 ~-79 ~61 ~7 ~-79 minecraft:iron_block strict
+fill ~60 ~9 ~-79 ~61 ~11 ~-79 minecraft:iron_block strict
+fill ~60 ~13 ~-79 ~61 ~14 ~-79 minecraft:iron_block strict
 fill ~53 ~5 ~-78 ~53 ~7 ~-76 minecraft:iron_block strict
 fill ~53 ~9 ~-78 ~53 ~11 ~-76 minecraft:iron_block strict
 fill ~53 ~13 ~-78 ~53 ~14 ~-76 minecraft:iron_block strict
@@ -151,27 +151,28 @@ fill ~38 ~13 ~-79 ~38 ~15 ~-75 minecraft:waxed_copper_block strict
 fill ~48 ~5 ~-79 ~48 ~7 ~-75 minecraft:waxed_copper_block strict
 fill ~48 ~9 ~-79 ~48 ~11 ~-75 minecraft:waxed_copper_block strict
 fill ~48 ~13 ~-79 ~48 ~15 ~-75 minecraft:waxed_copper_block strict
-fill ~60 ~5 ~-75 ~61 ~7 ~-75 minecraft:iron_block strict
-fill ~60 ~9 ~-75 ~61 ~11 ~-75 minecraft:iron_block strict
-fill ~60 ~13 ~-75 ~61 ~14 ~-75 minecraft:iron_block strict
 fill ~53 ~5 ~-75 ~54 ~7 ~-75 minecraft:iron_block strict
 fill ~53 ~9 ~-75 ~54 ~11 ~-75 minecraft:iron_block strict
 fill ~53 ~13 ~-75 ~54 ~14 ~-75 minecraft:iron_block strict
-setblock ~66 ~5 ~-74 minecraft:barrel[facing=up,open=false] strict
-fill ~59 ~5 ~-74 ~60 ~7 ~-74 minecraft:iron_block strict
-fill ~59 ~9 ~-74 ~60 ~11 ~-74 minecraft:iron_block strict
-fill ~59 ~13 ~-74 ~60 ~14 ~-74 minecraft:iron_block strict
+fill ~60 ~5 ~-75 ~61 ~7 ~-75 minecraft:iron_block strict
+fill ~60 ~9 ~-75 ~61 ~11 ~-75 minecraft:iron_block strict
+fill ~60 ~13 ~-75 ~61 ~14 ~-75 minecraft:iron_block strict
 fill ~54 ~5 ~-74 ~55 ~7 ~-74 minecraft:iron_block strict
 fill ~54 ~9 ~-74 ~55 ~11 ~-74 minecraft:iron_block strict
 fill ~54 ~13 ~-74 ~55 ~14 ~-74 minecraft:iron_block strict
+setblock ~66 ~5 ~-74 minecraft:barrel[facing=up,open=false] strict
+setblock ~67 ~5 ~-74 minecraft:spruce_planks strict
+setblock ~65 ~5 ~-74 minecraft:spruce_planks strict
 fill ~47 ~5 ~-74 ~47 ~7 ~-74 minecraft:waxed_copper_block strict
 fill ~47 ~9 ~-74 ~47 ~11 ~-74 minecraft:waxed_copper_block strict
 fill ~47 ~13 ~-74 ~47 ~15 ~-74 minecraft:waxed_copper_block strict
-setblock ~67 ~5 ~-74 minecraft:spruce_planks strict
 fill ~39 ~5 ~-74 ~39 ~7 ~-74 minecraft:waxed_copper_block strict
 fill ~39 ~9 ~-74 ~39 ~11 ~-74 minecraft:waxed_copper_block strict
 fill ~39 ~13 ~-74 ~39 ~15 ~-74 minecraft:waxed_copper_block strict
-setblock ~65 ~5 ~-74 minecraft:spruce_planks strict
+fill ~59 ~5 ~-74 ~60 ~7 ~-74 minecraft:iron_block strict
+fill ~59 ~9 ~-74 ~60 ~11 ~-74 minecraft:iron_block strict
+fill ~59 ~13 ~-74 ~60 ~14 ~-74 minecraft:iron_block strict
+fill ~58 ~5 ~-73 ~59 ~6 ~-73 minecraft:iron_block strict
 fill ~40 ~5 ~-73 ~40 ~7 ~-73 minecraft:waxed_copper_block strict
 fill ~40 ~9 ~-73 ~40 ~11 ~-73 minecraft:waxed_copper_block strict
 fill ~40 ~13 ~-73 ~40 ~15 ~-73 minecraft:waxed_copper_block strict
@@ -179,43 +180,44 @@ fill ~46 ~5 ~-73 ~46 ~7 ~-73 minecraft:waxed_copper_block strict
 fill ~46 ~9 ~-73 ~46 ~11 ~-73 minecraft:waxed_copper_block strict
 fill ~46 ~13 ~-73 ~46 ~15 ~-73 minecraft:waxed_copper_block strict
 fill ~55 ~5 ~-73 ~56 ~6 ~-73 minecraft:iron_block strict
-fill ~58 ~5 ~-73 ~59 ~6 ~-73 minecraft:iron_block strict
 fill ~44 ~5 ~-72 ~45 ~6 ~-72 minecraft:waxed_copper_block strict
 fill ~41 ~5 ~-72 ~42 ~6 ~-72 minecraft:waxed_copper_block strict
 fill ~57 ~5 ~-67 ~59 ~5 ~-67 minecraft:warped_planks strict
-fill ~65 ~5 ~-67 ~67 ~5 ~-67 minecraft:crimson_planks strict
-fill ~43 ~5 ~-67 ~45 ~5 ~-67 minecraft:crimson_planks strict
+fill ~44 ~5 ~-67 ~46 ~5 ~-67 minecraft:warped_planks strict
 setblock ~54 ~5 ~-67 minecraft:spruce_planks strict
 setblock ~52 ~5 ~-67 minecraft:spruce_planks strict
+fill ~65 ~5 ~-67 ~67 ~5 ~-67 minecraft:crimson_planks strict
 setblock ~53 ~5 ~-67 minecraft:barrel[facing=up,open=false] strict
 setblock ~52 ~5 ~-66 minecraft:barrel[facing=up,open=false] strict
+fill ~44 ~5 ~-66 ~45 ~5 ~-66 minecraft:warped_planks strict
 fill ~75 ~5 ~-64 ~75 ~7 ~-64 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~47 ~5 ~-62 ~47 ~6 ~-62 minecraft:tuff_bricks strict
 fill ~48 ~5 ~-62 ~48 ~8 ~-62 minecraft:polished_tuff strict
 fill ~39 ~5 ~-62 ~45 ~5 ~-62 minecraft:tuff_bricks strict
 fill ~53 ~5 ~-62 ~57 ~5 ~-62 minecraft:polished_blackstone_bricks strict
 fill ~38 ~5 ~-62 ~38 ~8 ~-62 minecraft:polished_tuff strict
-fill ~42 ~5 ~-61 ~43 ~5 ~-61 minecraft:brewing_stand strict
-setblock ~44 ~5 ~-61 minecraft:enchanting_table strict
 fill ~61 ~5 ~-61 ~66 ~5 ~-61 minecraft:waxed_copper_block strict
-setblock ~40 ~5 ~-61 minecraft:chest[facing=south,type=single,waterlogged=false] strict
-setblock ~47 ~5 ~-60 minecraft:enchanting_table strict
-fill ~53 ~5 ~-59 ~53 ~6 ~-59 minecraft:blast_furnace[facing=south,lit=true] strict
+setblock ~44 ~5 ~-61 minecraft:enchanting_table strict
+setblock ~41 ~5 ~-61 minecraft:chest[facing=south,type=single,waterlogged=false] strict
+setblock ~42 ~5 ~-61 minecraft:lectern[facing=south] strict
 setblock ~54 ~5 ~-59 minecraft:iron_block strict
-fill ~62 ~5 ~-58 ~66 ~7 ~-58 minecraft:bricks strict
-setblock ~53 ~5 ~-58 minecraft:smoker[facing=south,lit=false] strict
+fill ~53 ~5 ~-59 ~53 ~6 ~-59 minecraft:blast_furnace[facing=south,lit=true] strict
+setblock ~47 ~5 ~-59 minecraft:lectern[facing=west] strict
 setblock ~59 ~5 ~-58 minecraft:spruce_planks strict
 setblock ~57 ~5 ~-58 minecraft:spruce_planks strict
+setblock ~39 ~5 ~-58 minecraft:brewing_stand strict
+setblock ~53 ~5 ~-58 minecraft:smoker[facing=south,lit=false] strict
 setblock ~58 ~5 ~-58 minecraft:barrel[facing=up,open=false] strict
+fill ~62 ~5 ~-58 ~66 ~7 ~-58 minecraft:bricks strict
 fill ~54 ~5 ~-58 ~54 ~6 ~-58 minecraft:waxed_copper_block strict
 fill ~38 ~5 ~-61 ~38 ~5 ~-57 minecraft:tuff_bricks strict
 fill ~38 ~11 ~-61 ~38 ~11 ~-57 minecraft:tuff_bricks strict
 fill ~48 ~5 ~-61 ~48 ~5 ~-57 minecraft:tuff_bricks strict
 fill ~48 ~11 ~-61 ~48 ~11 ~-57 minecraft:tuff_bricks strict
-setblock ~57 ~5 ~-57 minecraft:barrel[facing=up,open=false] strict
 setblock ~58 ~5 ~-57 minecraft:spruce_planks strict
-fill ~44 ~5 ~-56 ~47 ~5 ~-56 minecraft:tuff_bricks strict
+setblock ~57 ~5 ~-57 minecraft:barrel[facing=up,open=false] strict
 fill ~48 ~5 ~-56 ~48 ~8 ~-56 minecraft:polished_tuff strict
+fill ~45 ~5 ~-56 ~47 ~5 ~-56 minecraft:tuff_bricks strict
 setblock ~64 ~5 ~-56 minecraft:magma_block strict
 fill ~39 ~5 ~-56 ~42 ~5 ~-56 minecraft:tuff_bricks strict
 fill ~38 ~5 ~-56 ~38 ~8 ~-56 minecraft:polished_tuff strict
@@ -227,18 +229,18 @@ setblock ~53 ~5 ~-53 minecraft:warped_planks strict
 fill ~48 ~5 ~-51 ~48 ~7 ~-51 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~64 ~5 ~-45 ~64 ~7 ~-45 minecraft:polished_blackstone_wall[east=none,west=none,south=none,north=none,up=true,waterlogged=false] strict
 fill ~58 ~5 ~-43 ~62 ~5 ~-43 minecraft:iron_block strict
-setblock ~67 ~6 ~-79 minecraft:hopper[facing=down,enabled=true] strict
+setblock ~66 ~6 ~-81 minecraft:hopper[facing=down,enabled=true] strict
 fill ~65 ~6 ~-74 ~66 ~6 ~-74 minecraft:barrel[facing=up,open=false] strict
-fill ~52 ~6 ~-67 ~53 ~6 ~-67 minecraft:barrel[facing=up,open=false] strict
-fill ~65 ~6 ~-67 ~66 ~6 ~-67 minecraft:crimson_planks strict
 fill ~57 ~6 ~-67 ~58 ~6 ~-67 minecraft:warped_planks strict
-fill ~43 ~6 ~-67 ~44 ~6 ~-67 minecraft:crimson_planks strict
-fill ~43 ~6 ~-62 ~44 ~8 ~-62 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~65 ~6 ~-67 ~66 ~6 ~-67 minecraft:crimson_planks strict
+fill ~44 ~6 ~-67 ~45 ~6 ~-67 minecraft:warped_planks strict
+fill ~52 ~6 ~-67 ~53 ~6 ~-67 minecraft:barrel[facing=up,open=false] strict
+fill ~44 ~6 ~-62 ~45 ~6 ~-62 minecraft:tuff_bricks strict
 fill ~39 ~6 ~-62 ~39 ~8 ~-62 minecraft:tuff_bricks strict
+fill ~43 ~6 ~-62 ~43 ~8 ~-62 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~53 ~6 ~-62 ~57 ~6 ~-62 minecraft:polished_blackstone_brick_slab strict
-fill ~40 ~6 ~-62 ~41 ~8 ~-62 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-setblock ~45 ~6 ~-62 minecraft:tuff_bricks strict
 fill ~42 ~6 ~-62 ~42 ~8 ~-62 minecraft:tuff_bricks strict
+fill ~40 ~6 ~-62 ~41 ~8 ~-62 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 setblock ~65 ~6 ~-61 minecraft:waxed_cut_copper strict
 fill ~38 ~6 ~-61 ~38 ~8 ~-61 minecraft:tuff_bricks strict
 fill ~48 ~6 ~-61 ~48 ~8 ~-61 minecraft:tuff_bricks strict
@@ -254,12 +256,12 @@ fill ~48 ~6 ~-58 ~48 ~8 ~-57 minecraft:tuff_bricks strict
 fill ~47 ~6 ~-56 ~47 ~8 ~-56 minecraft:tuff_bricks strict
 fill ~39 ~6 ~-56 ~39 ~8 ~-56 minecraft:tuff_bricks strict
 fill ~46 ~6 ~-56 ~46 ~8 ~-56 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
-fill ~40 ~6 ~-56 ~41 ~8 ~-56 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
+fill ~45 ~6 ~-56 ~45 ~7 ~-56 minecraft:tuff_bricks strict
 fill ~42 ~6 ~-56 ~42 ~7 ~-56 minecraft:tuff_bricks strict
-fill ~44 ~6 ~-56 ~45 ~7 ~-56 minecraft:tuff_bricks strict
+fill ~40 ~6 ~-56 ~41 ~8 ~-56 minecraft:orange_stained_glass_pane[east=true,west=true,south=false,north=false,waterlogged=false] strict
 fill ~53 ~6 ~-54 ~54 ~6 ~-54 minecraft:warped_planks strict
-setblock ~58 ~6 ~-43 minecraft:waxed_cut_copper strict
 fill ~59 ~6 ~-43 ~61 ~6 ~-43 minecraft:iron_block strict
+setblock ~58 ~6 ~-43 minecraft:waxed_cut_copper strict
 setblock ~62 ~6 ~-43 minecraft:waxed_cut_copper strict
 fill ~55 ~7 ~-73 ~59 ~7 ~-73 minecraft:iron_block strict
 fill ~55 ~9 ~-73 ~59 ~11 ~-73 minecraft:iron_block strict
@@ -267,8 +269,8 @@ fill ~55 ~13 ~-73 ~59 ~14 ~-73 minecraft:iron_block strict
 fill ~41 ~7 ~-72 ~45 ~7 ~-72 minecraft:waxed_copper_block strict
 fill ~41 ~9 ~-72 ~45 ~11 ~-72 minecraft:waxed_copper_block strict
 fill ~41 ~13 ~-72 ~45 ~15 ~-72 minecraft:waxed_copper_block strict
-fill ~45 ~7 ~-62 ~47 ~8 ~-62 minecraft:tuff_bricks strict
-setblock ~43 ~7 ~-56 minecraft:chiseled_tuff strict
+fill ~44 ~7 ~-62 ~47 ~8 ~-62 minecraft:tuff_bricks strict
+fill ~43 ~7 ~-56 ~44 ~7 ~-56 minecraft:chiseled_tuff strict
 fill ~41 ~8 ~-82 ~45 ~8 ~-82 minecraft:polished_blackstone_bricks strict
 fill ~41 ~12 ~-82 ~45 ~12 ~-82 minecraft:polished_blackstone_bricks strict
 fill ~41 ~16 ~-82 ~45 ~16 ~-82 minecraft:polished_blackstone_bricks strict
@@ -335,11 +337,11 @@ setblock ~44 ~8 ~-59 minecraft:lantern[hanging=true] strict
 setblock ~40 ~8 ~-59 minecraft:lantern[hanging=true] strict
 fill ~63 ~8 ~-57 ~65 ~11 ~-57 minecraft:bricks strict
 fill ~63 ~16 ~-57 ~65 ~23 ~-57 minecraft:bricks strict
-fill ~65 ~8 ~-56 ~65 ~11 ~-56 minecraft:bricks strict
-fill ~65 ~16 ~-56 ~65 ~23 ~-56 minecraft:bricks strict
+fill ~42 ~8 ~-56 ~45 ~8 ~-56 minecraft:tuff_bricks strict
 fill ~63 ~8 ~-56 ~63 ~11 ~-56 minecraft:bricks strict
 fill ~63 ~16 ~-56 ~63 ~23 ~-56 minecraft:bricks strict
-fill ~42 ~8 ~-56 ~45 ~8 ~-56 minecraft:tuff_bricks strict
+fill ~65 ~8 ~-56 ~65 ~11 ~-56 minecraft:bricks strict
+fill ~65 ~16 ~-56 ~65 ~23 ~-56 minecraft:bricks strict
 fill ~63 ~8 ~-55 ~65 ~11 ~-55 minecraft:bricks strict
 fill ~63 ~16 ~-55 ~65 ~23 ~-55 minecraft:bricks strict
 setblock ~48 ~8 ~-51 minecraft:lantern[hanging=false] strict
