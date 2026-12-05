@@ -298,6 +298,8 @@ if kit.reserve(RC[0] - 15, RC[1] - 15, RC[0] + 15, RC[1] + 15, 'reactor', '巨�
             if d < 8.6: kit.put(cx + dx, y + HT, cz + dz, 'minecraft:polished_blackstone' if d > 3.5 else 'minecraft:orange_stained_glass')
             if d < 3.5: kit.put(cx + dx, y, cz + dz, 'minecraft:magma_block')
     LAVA[cx - 3 + OFF:cx + 4 + OFF, cz - 3 + OFF:cz + 4 + OFF] = True
+    # 1.9.308：塔の外壁の4面に「OA」（壁に埋め込む。出っ張らない）。床にも入口側にロゴ
+    mb.oa_logo_ring(kit, cx, cz, 9, 4, y + HT - 4, wall_ok=lambda b: 'blackstone' in b or 'glass' in b)
     # 2階の環状の回廊（y+8）。手すりは内側の縁
     for dx in range(-8, 9):
         for dz in range(-8, 9):

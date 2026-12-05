@@ -148,7 +148,10 @@ def _rects2d(layer):
     return out
 
 
-def fill_lines(sub, x1, z1, y0, pal, keep=None):
+NO_STRICT = ('minecraft:water', 'minecraft:lava')
+def fill_lines(sub, x1, z1, y0, pal, keep=None, strict=False):
+    """1.9.308：strict=True なら fill/setblock に strict を付ける（隣のブロックの更新・形の更新をしない。速い）。
+    状態は生成スクリプトが決めている（葉は persistent、柵・板ガラスはつながりを計算済み）。水・溶岩は流れるよう strict にしない。"""
     """sub[x,z,y]（id）→ fill/setblock の行（原点からの相対 ~）。keep(name)→False のブロックは書かない。"""
     if keep is not None:
         sub = sub.copy()
@@ -169,16 +172,17 @@ def fill_lines(sub, x1, z1, y0, pal, keep=None):
         runs.append((s, p))
         for s, p in runs:
             X1, X2, Z1, Z2, Y1, Y2 = x1 + xa, x1 + xb, z1 + za, z1 + zb, y0 + s, y0 + p
-            if X1 == X2 and Z1 == Z2 and Y1 == Y2: lines.append(f"setblock ~{X1} ~{Y1} ~{Z1} {pal[v]}")
-            else: lines.append(f"fill ~{X1} ~{Y1} ~{Z1} ~{X2} ~{Y2} ~{Z2} {pal[v]}")
+            st = ' strict' if strict and pal[v].split('[')[0] not in NO_STRICT else ''
+            if X1 == X2 and Z1 == Z2 and Y1 == Y2: lines.append(f"setblock ~{X1} ~{Y1} ~{Z1} {pal[v]}{st}")
+            else: lines.append(f"fill ~{X1} ~{Y1} ~{Z1} ~{X2} ~{Y2} ~{Z2} {pal[v]}{st}")
     return lines
 
 
-def clear_lines(x1, z1, x2, z2, y0, y1):
+def clear_lines(x1, z1, x2, z2, y0, y1, strict=False):
     area = (x2 - x1 + 1) * (z2 - z1 + 1); h = max(1, MAXVOL // area); out = []
     y = y0
     while y <= y1:
-        out.append(f"fill ~{x1} ~{y} ~{z1} ~{x2} ~{min(y1, y + h - 1)} ~{z2} minecraft:air"); y += h
+        out.append(f"fill ~{x1} ~{y} ~{z1} ~{x2} ~{min(y1, y + h - 1)} ~{z2} minecraft:air" + (' strict' if strict else '')); y += h
     return out
 
 
@@ -196,22 +200,46 @@ def write_framework(root):
     T = f"{root}/data/oa/function/map/internal/tiles"; D = f"{root}/data/oa/function/map/internal/delete"
     for d in ('preload', 'wait', 'release'): os.makedirs(f"{T}/{d}", exist_ok=True)
     for d in ('preload', 'wait', 'apply', 'clear_arena'): os.makedirs(f"{D}/{d}", exist_ok=True)
+    PTS = [chunk_points(r) for r in RECTS]
     for n, r in enumerate(RECTS):
-        x1, z1, x2, z2 = r; pts = chunk_points(r)
+        x1, z1, x2, z2 = r; pts = PTS[n]
+        # 1.9.308：次の区画のチャンクを先に読み込む（今の区画を置いている間に読み込みが進む）。
+        # 元から forceload されていたか（#h<区画>_<番号>）は、前の区画と共有するチャンクは前の区画の値を引き継ぎ、新しいチャンクだけ調べる。
+        # 解放は「次の区画で使わない、かつ元から forceload されていなかった」チャンクだけ（#rel_all=1 のときは次の区画の分も含めて全部）。
         pre = ['execute if score #mode oa.map2 matches 2 run return run function oa:map/internal/job/skip_water']
-        pre += [f"execute store success score #had{i} oa.map2 run forceload query ~{x} ~{z}" for i, (x, z) in enumerate(pts)]
-        pre += [f"forceload add ~{x1} ~{z1} ~{x2} ~{z2}", 'data modify storage oa_map2:job holding set value 1b',
-                'schedule function oa:map/internal/job/wait 1t replace']
+        if n == 0:
+            pre += [f"execute store success score #h0_{i} oa.map2 run forceload query ~{x} ~{z}" for i, (x, z) in enumerate(pts)]
+            pre += [f"forceload add ~{x1} ~{z1} ~{x2} ~{z2}"]
+        if n + 1 < len(RECTS):
+            nx1, nz1, nx2, nz2 = RECTS[n + 1]
+            for k, c in enumerate(PTS[n + 1]):
+                if c in pts: pre.append(f"scoreboard players operation #h{n + 1}_{k} oa.map2 = #h{n}_{pts.index(c)} oa.map2")
+                else: pre.append(f"execute store success score #h{n + 1}_{k} oa.map2 run forceload query ~{c[0]} ~{c[1]}")
+            pre.append(f"forceload add ~{nx1} ~{nz1} ~{nx2} ~{nz2}")
+        # 1区画目以外は前の区画の preload が先に読み込みを始めている。念のため今の区画も加える（すでに forceload なら何もしない）
+        if n > 0: pre.append(f"forceload add ~{x1} ~{z1} ~{x2} ~{z2}")
+        pre += ['data modify storage oa_map2:job holding set value 1b', 'function oa:map/internal/job/wait']
         wait = ['scoreboard players set #ready oa.map2 1'] + [f"execute unless loaded ~{x} ~0 ~{z} run scoreboard players set #ready oa.map2 0" for (x, z) in pts]
-        wait += ['execute if score #ready oa.map2 matches 0 run return run schedule function oa:map/internal/job/wait 2t replace',
+        wait += ['execute if score #ready oa.map2 matches 0 run return run schedule function oa:map/internal/job/wait 1t replace',
                  f"function oa:map/internal/tiles/apply/{n}"]
-        rel = [f"execute if score #had{i} oa.map2 matches 0 run forceload remove ~{x} ~{z}" for i, (x, z) in enumerate(pts)]
+        nxt = PTS[n + 1] if n + 1 < len(RECTS) else []
+        rel = []
+        for i_, c in enumerate(pts):
+            if c in nxt: rel.append(f"execute if score #rel_all oa.map2 matches 1 if score #h{n}_{i_} oa.map2 matches 0 run forceload remove ~{c[0]} ~{c[1]}")
+            else: rel.append(f"execute if score #h{n}_{i_} oa.map2 matches 0 run forceload remove ~{c[0]} ~{c[1]}")
+        for k, c in enumerate(nxt):
+            if c not in pts: rel.append(f"execute if score #rel_all oa.map2 matches 1 if score #h{n + 1}_{k} oa.map2 matches 0 run forceload remove ~{c[0]} ~{c[1]}")
         rel += ['data modify storage oa_map2:job holding set value 0b']
         Path(f"{T}/preload/{n}.mcfunction").write_text('\n'.join(pre) + '\n', encoding='utf-8')
         Path(f"{T}/wait/{n}.mcfunction").write_text('\n'.join(wait) + '\n', encoding='utf-8')
         Path(f"{T}/release/{n}.mcfunction").write_text('\n'.join(rel) + '\n', encoding='utf-8')
+        # 削除は従来どおり1区画ずつ（独自の印 #had<番号> と delete/release）
+        opre = [f"execute store success score #had{i} oa.map2 run forceload query ~{x} ~{z}" for i, (x, z) in enumerate(pts)] + [f"forceload add ~{x1} ~{z1} ~{x2} ~{z2}", 'data modify storage oa_map2:job holding set value 1b']
+        orel = [f"execute if score #had{i} oa.map2 matches 0 run forceload remove ~{x} ~{z}" for i, (x, z) in enumerate(pts)] + ['data modify storage oa_map2:job holding set value 0b']
+        os.makedirs(f"{D}/release", exist_ok=True)
+        Path(f"{D}/release/{n}.mcfunction").write_text('\n'.join(orel) + '\n', encoding='utf-8')
         # 削除
-        dpre = ['scoreboard players set #delete_wait oa.map2 0'] + pre[1:-1] + ['schedule function oa:map/internal/delete/wait 1t replace']
+        dpre = ['scoreboard players set #delete_wait oa.map2 0'] + opre + ['schedule function oa:map/internal/delete/wait 1t replace']
         dwait = ['scoreboard players add #delete_wait oa.map2 1'] + wait[:-2] + [
             'execute if score #ready oa.map2 matches 0 if score #delete_wait oa.map2 matches 300.. run return run function oa:map/internal/delete/failed',
             'execute if score #ready oa.map2 matches 0 run return run schedule function oa:map/internal/delete/wait 2t replace',
@@ -224,7 +252,7 @@ def write_framework(root):
         for tag in ('br.chest', 'br.ore', 'br.matchloot', 'br.supply_wait', 'br.supply_crate', 'oa.gim', 'oa.mdeco', 'oa.isle'):
             clr.append(f"execute positioned ~{x1} 0 ~{z1} run kill @e[tag={tag},dx={x2 - x1},dy=160,dz={z2 - z1}]")
         app = ['# 生成: scripts/mapkit.py（直接編集しない）', 'scoreboard players set #stage oa.map2 3',
-               f"function oa:map/internal/delete/clear_arena/{n}", f"function oa:map/internal/tiles/release/{n}", 'function oa:map/internal/delete/advance']
+               f"function oa:map/internal/delete/clear_arena/{n}", f"function oa:map/internal/delete/release/{n}", 'function oa:map/internal/delete/advance']
         Path(f"{D}/preload/{n}.mcfunction").write_text('\n'.join(dpre) + '\n', encoding='utf-8')
         Path(f"{D}/wait/{n}.mcfunction").write_text('\n'.join(dwait) + '\n', encoding='utf-8')
         Path(f"{D}/clear_arena/{n}.mcfunction").write_text('\n'.join(clr) + '\n', encoding='utf-8')
@@ -250,8 +278,9 @@ def write_tiles(root, out, ns, cv, chest_table='oa:br/chest_basic', rich_table='
     for n, r in enumerate(RECTS):
         x1, z1, x2, z2 = r
         sub = cv.g[x1 + OFF:x2 + OFF + 1, z1 + OFF:z2 + OFF + 1, :]
-        lines = [head, 'scoreboard players set #stage oa.map2 1'] + clear_lines(x1, z1, x2, z2, cv.y0, cv.top)
-        lines += fill_lines(sub, x1, z1, cv.y0, cv.pal, keep=lambda b: 'water' not in b.split('[')[0] or 'waterlogged' in b)
+        # 1.9.308：消去と地形・建物は strict（更新なし）。水は最後に、流れるよう strict なしで置く
+        lines = [head, 'scoreboard players set #stage oa.map2 1'] + clear_lines(x1, z1, x2, z2, cv.y0, cv.top, strict=True)
+        lines += fill_lines(sub, x1, z1, cv.y0, cv.pal, keep=lambda b: 'water' not in b.split('[')[0] or 'waterlogged' in b, strict=True)
         lines += fill_lines(sub, x1, z1, cv.y0, cv.pal, keep=lambda b: b.split('[')[0] == 'minecraft:water')
         total += len(lines)
         Path(f"{out}/place/{n}.mcfunction").write_text('\n'.join(lines) + '\n', encoding='utf-8')

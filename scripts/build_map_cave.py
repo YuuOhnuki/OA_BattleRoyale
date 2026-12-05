@@ -296,6 +296,8 @@ for k in range(12):
     x, z = pol(8, 30 * k); x, z = int(round(x)), int(round(z))
     c = int(CE[x + OFF, z + OFF]); kit.put(x, c, z, LAMP); pts.append((x, c, z, 'minecraft:deepslate'))
 LAMPS['D'] = pts
+# 1.9.308：広場の床の中央に「OA」のロゴ（床と同じ高さ。ランプは残す）
+mb.oa_logo_floor(kit, 0, 0, TF, back='minecraft:polished_blackstone', rim='minecraft:polished_deepslate')
 for k in range(8):   # 天井まで届く石柱（3×3）
     px, pz = pol(15, 22.5 + 45 * k); px, pz = int(round(px)), int(round(pz))
     for a in range(3):

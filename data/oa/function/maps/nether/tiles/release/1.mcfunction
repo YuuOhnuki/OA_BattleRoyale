@@ -1,13 +1,22 @@
-execute if score #had0 oa.map2 matches 0 run forceload remove ~-162 ~-202
-execute if score #had1 oa.map2 matches 0 run forceload remove ~-162 ~-192
-execute if score #had2 oa.map2 matches 0 run forceload remove ~-162 ~-176
-execute if score #had3 oa.map2 matches 0 run forceload remove ~-160 ~-202
-execute if score #had4 oa.map2 matches 0 run forceload remove ~-160 ~-192
-execute if score #had5 oa.map2 matches 0 run forceload remove ~-160 ~-176
-execute if score #had6 oa.map2 matches 0 run forceload remove ~-144 ~-202
-execute if score #had7 oa.map2 matches 0 run forceload remove ~-144 ~-192
-execute if score #had8 oa.map2 matches 0 run forceload remove ~-144 ~-176
-execute if score #had9 oa.map2 matches 0 run forceload remove ~-128 ~-202
-execute if score #had10 oa.map2 matches 0 run forceload remove ~-128 ~-192
-execute if score #had11 oa.map2 matches 0 run forceload remove ~-128 ~-176
+execute if score #h1_0 oa.map2 matches 0 run forceload remove ~-162 ~-202
+execute if score #h1_1 oa.map2 matches 0 run forceload remove ~-162 ~-192
+execute if score #h1_2 oa.map2 matches 0 run forceload remove ~-162 ~-176
+execute if score #h1_3 oa.map2 matches 0 run forceload remove ~-160 ~-202
+execute if score #h1_4 oa.map2 matches 0 run forceload remove ~-160 ~-192
+execute if score #h1_5 oa.map2 matches 0 run forceload remove ~-160 ~-176
+execute if score #h1_6 oa.map2 matches 0 run forceload remove ~-144 ~-202
+execute if score #h1_7 oa.map2 matches 0 run forceload remove ~-144 ~-192
+execute if score #h1_8 oa.map2 matches 0 run forceload remove ~-144 ~-176
+execute if score #h1_9 oa.map2 matches 0 run forceload remove ~-128 ~-202
+execute if score #h1_10 oa.map2 matches 0 run forceload remove ~-128 ~-192
+execute if score #h1_11 oa.map2 matches 0 run forceload remove ~-128 ~-176
+execute if score #rel_all oa.map2 matches 1 if score #h2_0 oa.map2 matches 0 run forceload remove ~-122 ~-202
+execute if score #rel_all oa.map2 matches 1 if score #h2_1 oa.map2 matches 0 run forceload remove ~-122 ~-192
+execute if score #rel_all oa.map2 matches 1 if score #h2_2 oa.map2 matches 0 run forceload remove ~-122 ~-176
+execute if score #rel_all oa.map2 matches 1 if score #h2_3 oa.map2 matches 0 run forceload remove ~-112 ~-202
+execute if score #rel_all oa.map2 matches 1 if score #h2_4 oa.map2 matches 0 run forceload remove ~-112 ~-192
+execute if score #rel_all oa.map2 matches 1 if score #h2_5 oa.map2 matches 0 run forceload remove ~-112 ~-176
+execute if score #rel_all oa.map2 matches 1 if score #h2_6 oa.map2 matches 0 run forceload remove ~-96 ~-202
+execute if score #rel_all oa.map2 matches 1 if score #h2_7 oa.map2 matches 0 run forceload remove ~-96 ~-192
+execute if score #rel_all oa.map2 matches 1 if score #h2_8 oa.map2 matches 0 run forceload remove ~-96 ~-176
 data modify storage oa_map2:job holding set value 0b

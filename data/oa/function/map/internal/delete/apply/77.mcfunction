@@ -1,5 +1,5 @@
 # 生成: scripts/mapkit.py（直接編集しない）
 scoreboard players set #stage oa.map2 3
 function oa:map/internal/delete/clear_arena/77
-function oa:map/internal/tiles/release/77
+function oa:map/internal/delete/release/77
 function oa:map/internal/delete/advance

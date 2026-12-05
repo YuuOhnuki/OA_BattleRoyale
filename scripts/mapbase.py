@@ -532,6 +532,17 @@ def near_chest(cv, p, r=40):
 def export(ROOT, key, dim, label, cv, kit, places, HEAD, Y0, TOP, SEED, tiles_dir, ns, supply_skip=(), png=None, extra=None, t0=None, check_kw=None, framework=False):
     """検査 → 失敗なら終了コード1（区画の関数は書かない）→ 区画・開始地点・補給の場所名・記録を書く。"""
     kit.connect()
+    # 1.9.308：チェストの前に置かれた家具（樽・木箱の山・板）を片付ける（内装の乱数で前をふさぐことがあった）
+    FRONT = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
+    for (x, y, z) in cv.chests + cv.riches:
+        b = cv.get(x, y, z)
+        if 'chest' not in b: continue
+        f = b.split('facing=')[1].split(',')[0].rstrip(']') if 'facing=' in b else 'north'
+        dx, dz = FRONT.get(f, (0, -1))
+        for yy in (y, y + 1):
+            fb = cv.get(x + dx, yy, z + dz)
+            if any(t in fb for t in ('barrel', 'planks', 'crafting_table', 'bookshelf', 'hay_block', 'composter', 'smoker', 'furnace', 'loom', 'flower_pot', 'cauldron')):
+                cv.put(x + dx, yy, z + dz, 'minecraft:air')
     rep, det = kit.check(**(check_kw or {}))
     out_rep = dict(rep); out_rep['places'] = len(places); out_rep['landmarks'] = len(landmarks(kit))
     out_rep['gen_seconds'] = round(time.time() - t0, 1) if t0 else None
@@ -556,3 +567,75 @@ def export(ROOT, key, dim, label, cv, kit, places, HEAD, Y0, TOP, SEED, tiles_di
     out_rep['lines'] = lines
     print(json.dumps(out_rep, ensure_ascii=False))
     return out_rep
+
+
+# ------------------------------------------------------------------ 1.9.308：中央の「OA」ロゴとビーコン
+OA_FONT = {
+    'O': ['.###.', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
+    'A': ['.###.', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
+}
+OA_GLYPHS = (('O', 1), ('A', 8))   # 文字と左端の列（左右に1列の余白、O と A の間は2列）
+OA_W, OA_H = 14, 9                  # 余白込みの大きさ（ピクセル）
+
+
+def oa_pixels():
+    """ロゴの (列, 行, 文字の番号)。行0が上（北／上端）。"""
+    out = []
+    for k, (ch, c0) in enumerate(OA_GLYPHS):
+        for r, row in enumerate(OA_FONT[ch]):
+            for c, v in enumerate(row):
+                if v == '#': out.append((c0 + c, r + 1, k))
+    return out
+
+
+def oa_logo_floor(kit, cx, cz, y, scale=2, letters=('minecraft:ochre_froglight', 'minecraft:pearlescent_froglight'),
+                  back='minecraft:black_concrete', rim='minecraft:white_concrete', beacon=False):
+    """床に「OA」を埋め込む（床と同じ高さ。段差を作らない）。北が上、東へ向かって読む。
+    置き換えるのは y が固い床で、上が通れるマスだけ（建物・柵・木の下は飛ばす。チェスト・液体は触らない）。
+    beacon=True なら O と A の間の中心にビーコン（床と同じ高さ）と、その下に鉄ブロック3×3（プラグインが壊す・開くのを止める）。"""
+    cv = kit.cv
+    x0 = cx - OA_W * scale // 2; z0 = cz - OA_H * scale // 2
+    on = {}
+    for (c, r, k) in oa_pixels():
+        for a in range(scale):
+            for b in range(scale): on[(x0 + c * scale + a, z0 + r * scale + b)] = letters[k]
+    n = 0
+    for x in range(x0 - 1, x0 + OA_W * scale + 1):
+        for z in range(z0 - 1, z0 + OA_H * scale + 1):
+            if not cv.inb(x, z): continue
+            edge = x in (x0 - 1, x0 + OA_W * scale) or z in (z0 - 1, z0 + OA_H * scale)
+            b = rim if edge else on.get((x, z), back)
+            cur = cv.get(x, y, z)
+            if not cv.solid(x, y, z) or any(t in cur for t in ('chest', 'barrel', 'water', 'lava', 'ore')): continue
+            if not passable(cv.get(x, y + 1, z)): continue
+            cv.put(x, y, z, b); n += 1
+    if beacon:
+        bx, bz = cx, cz
+        for dx in (-1, 0, 1):
+            for dz in (-1, 0, 1): cv.put(bx + dx, y - 1, bz + dz, 'minecraft:iron_block')
+        cv.put(bx, y, bz, 'minecraft:beacon')
+        for yy in range(y + 1, cv.top + 1):   # 光の柱が通るよう、上を空ける
+            if not passable(cv.get(bx, yy, bz)): cv.put(bx, yy, bz, 'minecraft:air')
+    kit.covers['oa_logo'] += 1
+    print('oa logo at', (cx, y, cz), 'cells', n, 'beacon' if beacon else '')
+    return n
+
+
+def oa_logo_ring(kit, cx, cz, r_out, r_in, ytop, letters=('minecraft:ochre_froglight', 'minecraft:pearlescent_froglight'), vscale=2, wall_ok=None):
+    """円筒の外壁（中心 cx,cz、半径 r_in..r_out）の4面に「OA」を縦に埋め込む（壁と同じ面。出っ張らない）。上端の行が ytop。"""
+    cv = kit.cv; n = 0
+    for (nx, nz) in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+        rx, rz = nz, -nx   # 外から見て右
+        for (c, r, k) in oa_pixels():
+            off = c - OA_W // 2   # 整数（四捨五入の偶数丸めで2列が同じマスに重なっていた）
+            for v in range(vscale):
+                yy = ytop - (r - 1) * vscale - v
+                for depth in range(r_out, r_in - 1, -1):
+                    x = int(round(cx + rx * off + nx * depth)); z = int(round(cz + rz * off + nz * depth))
+                    b = cv.get(x, yy, z)
+                    if b == 'minecraft:air': continue
+                    if wall_ok is None or wall_ok(b): cv.put(x, yy, z, letters[k]); n += 1
+                    break
+    kit.covers['oa_logo'] += 1
+    print('oa logo ring at', (cx, cz), 'cells', n)
+    return n

@@ -1,4 +1,17 @@
-# 引き継ぎメモ（1.9.307 時点）
+# 引き継ぎメモ（1.9.308 時点）
+
+## 1.9.308
+
+- 区画の先読み：`mapkit.write_framework` の preload/N は次の区画の forceload を足し、元の状態を `#h<N>_<k>` に持つ（前の区画と共有するチャンクは値を写す）。release/N は次の区画で使わないチャンクだけ外す。`#rel_all=1`（`map/pause`・`job/cancel_paused`）なら先読みの分も外す。削除（`map/internal/delete`）は従来どおり `#had<k>` と `delete/release/N`。
+- `mapkit.fill_lines(..., strict=True)` と `clear_lines(..., strict=True)`：水・溶岩以外に `strict`。状態は生成側が決めている前提（葉は persistent、柵・板ガラスは接続を計算済み）。新しく「置いたあとの更新で形が決まる」ブロックを使うなら注意。
+- 開封の印 `br.opened`：0=未開封・1=通常の開封・2=特別の開封。再補充は `/= 2`。プラグインは `>= 1` を開封済み。
+- 補給の `ground_ok`：`~ ~-2..-6 ~` に `#oa:spawn_clear`（空気など）があれば不可。
+- `map/rebuild_all` → `internal/rebuild_all/{next,start,wait,fail,done}`、`oa:maps rebuild_all {queue,done,back}`。
+- ロゴ：`mapbase.oa_logo_floor(kit, cx, cz, y, beacon=…)`（床だけ置き換え。上が通れないマス・チェスト・液体は飛ばす）、`oa_logo_ring`（円筒の4面）。ビーコンの下の鉄3×3はプラグイン `MapInteractions.protectBeacon` が守る。
+- 天空島の到達の検査の起点は、中心にいちばん近い開始地点（中心が旅客ターミナルの壁になることがある）。
+- 落とし穴：`round()` は偶数丸め（-4.5→-4、-3.5→-4）。ピクセルを並べるときは整数のずれを使う（ネザーのロゴで2列が重なった）。
+- ブタの大行進：隊列はすべて2列×6行（`ParadeGeometry.offset(mode,…)` は mode を無視）。向きの決定は `m.turn` に達したときだけ（60tick以上あける）。爆発は parade（偶数tick）の中の `tick%10==0||tick%10==6`。以前の `tick%5==0` は偶数tickとの組み合わせで実際は10tickごとだった（周期を2つ重ねる落とし穴）。
+- `mapbase.export` はチェストの前の家具（樽・板・作業台など）を片付けてから検査する。
 
 ## 1.9.307
 

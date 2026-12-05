@@ -1,13 +1,17 @@
 execute if score #mode oa.map2 matches 2 run return run function oa:map/internal/job/skip_water
-execute store success score #had0 oa.map2 run forceload query ~-202 ~38
-execute store success score #had1 oa.map2 run forceload query ~-202 ~48
-execute store success score #had2 oa.map2 run forceload query ~-202 ~64
-execute store success score #had3 oa.map2 run forceload query ~-192 ~38
-execute store success score #had4 oa.map2 run forceload query ~-192 ~48
-execute store success score #had5 oa.map2 run forceload query ~-192 ~64
-execute store success score #had6 oa.map2 run forceload query ~-176 ~38
-execute store success score #had7 oa.map2 run forceload query ~-176 ~48
-execute store success score #had8 oa.map2 run forceload query ~-176 ~64
+execute store success score #h61_0 oa.map2 run forceload query ~-162 ~38
+execute store success score #h61_1 oa.map2 run forceload query ~-162 ~48
+execute store success score #h61_2 oa.map2 run forceload query ~-162 ~64
+execute store success score #h61_3 oa.map2 run forceload query ~-160 ~38
+execute store success score #h61_4 oa.map2 run forceload query ~-160 ~48
+execute store success score #h61_5 oa.map2 run forceload query ~-160 ~64
+execute store success score #h61_6 oa.map2 run forceload query ~-144 ~38
+execute store success score #h61_7 oa.map2 run forceload query ~-144 ~48
+execute store success score #h61_8 oa.map2 run forceload query ~-144 ~64
+execute store success score #h61_9 oa.map2 run forceload query ~-128 ~38
+execute store success score #h61_10 oa.map2 run forceload query ~-128 ~48
+execute store success score #h61_11 oa.map2 run forceload query ~-128 ~64
+forceload add ~-162 ~38 ~-123 ~77
 forceload add ~-202 ~38 ~-163 ~77
 data modify storage oa_map2:job holding set value 1b
-schedule function oa:map/internal/job/wait 1t replace
+function oa:map/internal/job/wait

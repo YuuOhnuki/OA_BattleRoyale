@@ -16,9 +16,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 0
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players add #rsx br.tmp 118
+scoreboard players add #rsx br.tmp 100
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players add #rsz br.tmp 108
+scoreboard players add #rsz br.tmp 100
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -29,9 +29,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 1
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players remove #rsx br.tmp 120
+scoreboard players remove #rsx br.tmp 102
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players add #rsz br.tmp 116
+scoreboard players add #rsz br.tmp 100
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -42,9 +42,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 2
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players add #rsx br.tmp 120
+scoreboard players add #rsx br.tmp 100
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players remove #rsz br.tmp 112
+scoreboard players remove #rsz br.tmp 102
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -55,9 +55,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 3
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players remove #rsx br.tmp 118
+scoreboard players remove #rsx br.tmp 102
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players remove #rsz br.tmp 116
+scoreboard players remove #rsz br.tmp 102
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -68,9 +68,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 4
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players remove #rsx br.tmp 2
+scoreboard players add #rsx br.tmp 78
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players add #rsz br.tmp 116
+scoreboard players add #rsz br.tmp 176
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -81,9 +81,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 5
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players remove #rsx br.tmp 4
+scoreboard players add #rsx br.tmp 166
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players remove #rsz br.tmp 176
+scoreboard players remove #rsz br.tmp 0
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -94,9 +94,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 6
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players remove #rsx br.tmp 176
+scoreboard players remove #rsx br.tmp 166
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players remove #rsz br.tmp 2
+scoreboard players remove #rsz br.tmp 0
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -107,9 +107,9 @@ execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #r
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players set #rbi br.tmp 7
 execute if score #rdx br.tmp < #rbest br.tmp run scoreboard players operation #rbest br.tmp = #rdx br.tmp
 scoreboard players operation #rsx br.tmp = #rx br.tmp
-scoreboard players add #rsx br.tmp 178
+scoreboard players remove #rsx br.tmp 0
 scoreboard players operation #rsz br.tmp = #rz br.tmp
-scoreboard players add #rsz br.tmp 4
+scoreboard players remove #rsz br.tmp 166
 scoreboard players operation #rdx br.tmp = #rsx br.tmp
 scoreboard players operation #rdx br.tmp *= #rsx br.tmp
 scoreboard players operation #rdz br.tmp = #rsz br.tmp
@@ -197,15 +197,15 @@ execute if score #rbi br.tmp matches 5 if score #rdir br.tmp matches 5 run data 
 execute if score #rbi br.tmp matches 5 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "大型飛行船の南西"
 execute if score #rbi br.tmp matches 5 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "大型飛行船の西"
 execute if score #rbi br.tmp matches 5 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "大型飛行船の北西"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 0 run data modify storage oa:supply region set value "庭園の島のあたり"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 1 run data modify storage oa:supply region set value "庭園の島の北"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 2 run data modify storage oa:supply region set value "庭園の島の北東"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 3 run data modify storage oa:supply region set value "庭園の島の東"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 4 run data modify storage oa:supply region set value "庭園の島の南東"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 5 run data modify storage oa:supply region set value "庭園の島の南"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "庭園の島の南西"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "庭園の島の西"
-execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "庭園の島の北西"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 0 run data modify storage oa:supply region set value "灯台の島のあたり"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 1 run data modify storage oa:supply region set value "灯台の島の北"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 2 run data modify storage oa:supply region set value "灯台の島の北東"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 3 run data modify storage oa:supply region set value "灯台の島の東"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 4 run data modify storage oa:supply region set value "灯台の島の南東"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 5 run data modify storage oa:supply region set value "灯台の島の南"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "灯台の島の南西"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "灯台の島の西"
+execute if score #rbi br.tmp matches 6 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "灯台の島の北西"
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 0 run data modify storage oa:supply region set value "鍛冶場の島のあたり"
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 1 run data modify storage oa:supply region set value "鍛冶場の島の北"
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 2 run data modify storage oa:supply region set value "鍛冶場の島の北東"
@@ -215,12 +215,12 @@ execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 5 run data 
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "鍛冶場の島の南西"
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "鍛冶場の島の西"
 execute if score #rbi br.tmp matches 7 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "鍛冶場の島の北西"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 0 run data modify storage oa:supply region set value "灯台の島のあたり"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 1 run data modify storage oa:supply region set value "灯台の島の北"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 2 run data modify storage oa:supply region set value "灯台の島の北東"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 3 run data modify storage oa:supply region set value "灯台の島の東"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 4 run data modify storage oa:supply region set value "灯台の島の南東"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 5 run data modify storage oa:supply region set value "灯台の島の南"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "灯台の島の南西"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "灯台の島の西"
-execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "灯台の島の北西"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 0 run data modify storage oa:supply region set value "庭園の島のあたり"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 1 run data modify storage oa:supply region set value "庭園の島の北"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 2 run data modify storage oa:supply region set value "庭園の島の北東"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 3 run data modify storage oa:supply region set value "庭園の島の東"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 4 run data modify storage oa:supply region set value "庭園の島の南東"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 5 run data modify storage oa:supply region set value "庭園の島の南"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 6 run data modify storage oa:supply region set value "庭園の島の南西"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 7 run data modify storage oa:supply region set value "庭園の島の西"
+execute if score #rbi br.tmp matches 8 if score #rdir br.tmp matches 8 run data modify storage oa:supply region set value "庭園の島の北西"

@@ -12,7 +12,7 @@ _weapon_data=json.loads((Path(__file__).resolve().parents[2]/'oa_battleroyale_pl
 
 r = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 out = r / 'data/oa/function/admin'
-danger = {3, 4, 7, 13, 14, 47, 48, 56, 57, 58} | {base + n for base in [60, 80, 100] for n in [1, 2, 3, 9, 10]}
+danger = {3, 4, 7, 13, 14, 18, 47, 48, 56, 57, 58} | {base + n for base in [60, 80, 100] for n in [1, 2, 3, 9, 10]}
 
 # (label, code) or (label, '/command')
 groups = [
@@ -25,6 +25,7 @@ for name, base in [('地上', 60), ('ネザー', 80), ('地下（古代都市）
     order = [11, 0, 7, 8, 1, 2, 4, 5, 6, 9, 10, 3]          # よく使う順
     groups.append(('会場：' + name, [(labels[i], base + i) for i in order]))
 groups += [
+    ('会場：すべて', [('全マップを再生成', 18)]),
     ('ロビー／練習場', [('ロビー中央へ移動', 32), ('表示・端末を置き直す', 46), ('ロビーを再建', 14), ('練習場を生成', 58), ('現在地にロビー作成', 4)]),
     ('記録／実績', [('記録・実績メニュー', '/oamenu records'), ('自分の戦績', '/stats'), ('全員分の削除', '/oamenu wipe')]),
     ('サーバー更新', [('更新メニュー', '/oamenu updates'), ('版数を表示', '/function oa:version')]),

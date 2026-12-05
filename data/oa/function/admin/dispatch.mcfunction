@@ -13,6 +13,7 @@ execute if score @s oa.admin matches 10 run function oa:give/stick
 execute if score @s oa.admin matches 11 run function oa:map/pause
 execute if score @s oa.admin matches 12 run function oa:map/resume
 execute if score @s oa.admin matches 13 if score #state br.state matches 0 run function oa:map/rebuild
+execute if score @s oa.admin matches 18 if score #state br.state matches 0 run function oa:map/rebuild_all
 execute if score @s oa.admin matches 14 run function oa:lobby/upgrade
 execute if score @s oa.admin matches 16 run function oa:admin/book
 execute if score @s oa.admin matches 17 run function oa:give/buffs

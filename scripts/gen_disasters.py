@@ -36,7 +36,7 @@ DISASTERS = [
          desc='全員が光り、居場所が丸見え'),
     dict(k=10, key='tornado', name='竜巻', color='white', danger=4, sec=30, weight=7, maps=[0, 1], move=True,
          desc='吸い寄せられて打ち上げられる'),
-    dict(k=11, key='pig_parade', name='ブタの大行進', color='light_purple', danger=3, sec=15, weight=7, maps=[0, 1, 2, 3, 4], mobs=True,
+    dict(k=11, key='pig_parade', name='ブタの大行進', color='light_purple', danger=3, sec=20, weight=7, maps=[0, 1, 2, 3, 4], mobs=True,
          desc='ブタが爆発しながら走り回る'),
     dict(k=12, key='tower_barrage', name='塔の砲撃', color='dark_purple', danger=4, sec=45, weight=8, maps=[4],
          desc='紫の線が出たら横へ動くか物陰へ'),

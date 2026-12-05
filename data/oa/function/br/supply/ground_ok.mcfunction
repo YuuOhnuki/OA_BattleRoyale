@@ -12,6 +12,12 @@ execute if block ~2 ~-1 ~ #oa:spawn_clear if block ~2 ~-2 ~ #oa:spawn_clear run 
 execute if block ~-2 ~-1 ~ #oa:spawn_clear if block ~-2 ~-2 ~ #oa:spawn_clear run return 0
 execute if block ~ ~-1 ~2 #oa:spawn_clear if block ~ ~-2 ~2 #oa:spawn_clear run return 0
 execute if block ~ ~-1 ~-2 #oa:spawn_clear if block ~ ~-2 ~-2 #oa:spawn_clear run return 0
+# 1.9.308：建物の屋根・橋・2段の床の上でない：足元から下2〜6段に通れる所（部屋・通路・空）があれば不可（自然の地面は下まで詰まっている）
+execute if block ~ ~-2 ~ #oa:spawn_clear run return 0
+execute if block ~ ~-3 ~ #oa:spawn_clear run return 0
+execute if block ~ ~-4 ~ #oa:spawn_clear run return 0
+execute if block ~ ~-5 ~ #oa:spawn_clear run return 0
+execute if block ~ ~-6 ~ #oa:spawn_clear run return 0
 # 1.9.167: 洞窟は天井から吊り下ろすので、上に8ブロックの空きが要る
 execute if score #map oa.mapid matches 2 unless block ~ ~3 ~ #oa:spawn_clear run return 0
 execute if score #map oa.mapid matches 2 unless block ~ ~5 ~ #oa:spawn_clear run return 0

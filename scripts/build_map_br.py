@@ -354,12 +354,15 @@ for x in range(-5, 6):
         if 4 <= d <= 5.3: kit.put(x, 5, z, 'minecraft:stone_brick_wall')
         elif d < 4: kit.put(x, 4, z, 'minecraft:water'); kit.put(x, 3, z, 'minecraft:stone_bricks')
 kit.box(-1, 5, -31, 1, 6, -29, 'minecraft:quartz_pillar'); kit.put(0, 7, -30, 'minecraft:sea_lantern')
-for (x, z, L, ax) in ((-14, -50, 7, 'x'), (8, -50, 7, 'x'), (-14, -10, 7, 'x'), (8, -10, 7, 'x'), (-15, -40, 6, 'z'), (14, -40, 6, 'z'), (-15, -24, 6, 'z'), (14, -24, 6, 'z')):
+for (x, z, L, ax) in ((-14, -10, 7, 'x'), (8, -10, 7, 'x'), (-15, -40, 6, 'z'), (14, -40, 6, 'z'), (-15, -24, 6, 'z'), (14, -24, 6, 'z')):
     mb.low_wall(kit, G, x, z, L, ax, 'minecraft:stone_bricks', 'minecraft:moss_block', 'planter')
     for i in range(L):
         cx, cz = (x + i, z) if ax == 'x' else (x, z + i)
         if i % 3 == 1: kit.put(cx, 6, cz, 'minecraft:azalea')
-for (x, z) in ((-10, -45), (10, -45), (-10, -15), (10, -15)): mb.tree(kit, G, x, z, 'birch', 6)
+for (x, z) in ((-10, -15), (10, -15)): mb.tree(kit, G, x, z, 'birch', 6)
+# 1.9.308：広場の北半分に「OA」のロゴ（床と同じ高さ）と、O と A の間にビーコン（光の柱で中央がわかる）
+mb.oa_logo_floor(kit, 0, -45, 4, beacon=True)
+kit.claimed[-16 + OFF:16 + OFF, -56 + OFF:-35 + OFF] = True
 place(0, -30, '中央広場', 'medium')
 
 # 北東の街区（27..61, -55..-5）：ショッピングモール（地下駐車場）

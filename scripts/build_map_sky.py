@@ -50,33 +50,41 @@ def isle(name, cx, cz, r, top, size, biome='grass', lobes=None):
     m &= (np.abs(X) <= PLAY_HALF - 10) & (np.abs(Z) <= PLAY_HALF - 10)
     d = np.clip(dd / np.maximum(rr, 1), 0, 1)
     t = np.full(X.shape, top)
-    depth = (5 + (r * 0.55) * (1 - d) ** 0.8 + 4 * nA).astype(int)
+    depth = np.minimum(5 + (r * 0.42) * (1 - d) ** 0.8 + 4 * nA, top - Y0 - 4).astype(int)
+    # 1.9.308：大きな島・中くらいの島は外側に1〜2段の段丘（歩いて上れる1段ずつ。中央は平ら）
+    if size != 'small':
+        k2 = smooth(9, SEED + 7 + len(ISLES))
+        t = t + ((d > 0.55) & (k2 > 0.60)).astype(int) + ((d > 0.7) & (k2 > 0.74)).astype(int)
     LAND[m] = True; H[m] = t[m]; B[m] = (t - depth)[m]
     I = dict(name=name, c=(cx, cz), r=r, top=top, size=size, biome=biome, mask=m)
     ISLES.append(I)
     return I
 
-L_PORT = isle('空中港', 0, 0, 40, 2, 'large', 'stone')
-L_CITY = isle('浮遊都市', -118, -108, 40, 6, 'large', 'grass')
-L_TEMP = isle('空の神殿', 120, -116, 34, 10, 'large', 'quartz')
-L_FARM = isle('雲の農園', -120, 112, 38, 0, 'large', 'grass')
-L_MILL = isle('風車の高原', 118, 116, 36, 4, 'large', 'grass')
-M_LIGHT = isle('灯台の島', -178, -4, 15, 3, 'medium', 'stone')
-M_SMITH = isle('鍛冶場の島', 176, 2, 16, 6, 'medium', 'stone')
-M_GARD = isle('庭園の島', 4, 176, 18, 2, 'medium', 'grass')
-M_BALL = isle('気球の発着場', -14, -178, 16, 8, 'medium', 'grass')
-M_RUIN = isle('遺跡の島', 70, -56, 15, 6, 'medium', 'stone')
-M_SNOW = isle('雪の島', -64, 58, 15, 8, 'medium', 'snow')
-M_SAND = isle('砂の島', 64, 62, 15, 0, 'medium', 'sand')
-M_ROCK = isle('見張りの岩', -66, -52, 13, 10, 'medium', 'stone')
-# 小さな島（隙間に）
+# 1.9.308：島の面積を約2.5倍（半径1.58倍）にし、島と島の間を狭くした（大きな島どうし・まわりの島との隙間はおよそ15〜35）
+L_PORT = isle('空中港', 0, 0, 56, 2, 'large', 'stone')
+L_CITY = isle('浮遊都市', -100, -100, 58, 6, 'large', 'grass')
+L_TEMP = isle('空の神殿', 102, -100, 52, 10, 'large', 'quartz')
+L_FARM = isle('雲の農園', -100, 102, 56, 0, 'large', 'grass')
+L_MILL = isle('風車の高原', 102, 102, 54, 4, 'large', 'grass')
+M_RUIN = isle('遺跡の島', 0, -106, 24, 6, 'medium', 'stone')
+M_SAND = isle('砂の島', 106, 0, 24, 0, 'medium', 'sand')
+M_SNOW = isle('雪の島', 0, 106, 24, 8, 'medium', 'snow')
+M_ROCK = isle('見張りの岩', -106, 0, 21, 10, 'medium', 'stone')
+M_BALL = isle('気球の発着場', 0, -166, 22, 8, 'medium', 'grass')
+M_SMITH = isle('鍛冶場の島', 166, 0, 22, 6, 'medium', 'stone')
+M_GARD = isle('庭園の島', 0, 166, 22, 2, 'medium', 'grass')
+M_LIGHT = isle('灯台の島', -166, 0, 22, 3, 'medium', 'stone')
+# 小さな島（隙間に。半径11〜14、近くの島との隙間6〜20）
 SMALL_NAMES = ['見張り小屋', '物置の島', '祠の島', '小さな飛行船', '花の島', '井戸の島', '古い塔', '鐘の島', '休憩所', '岩の小島', '風見の島', '補給所', '釣り場', '苔の島', '星見台', '旗の島', '木の島', '灯の小島']
+AIRSHIP_SPOTS = [(-78, -176, 27), (166, -168, 13), (-168, 168, 14)]   # 飛行船を置く場所（小さな島を置かない）
 sm = 0
-for t in range(4000):
+for t in range(20000):
     if sm >= len(SMALL_NAMES): break
-    x, z = int(rng.integers(-180, 181)), int(rng.integers(-180, 181)); r = int(rng.integers(7, 10))
-    if any(math.hypot(x - I['c'][0], z - I['c'][1]) < I['r'] + r + 13 for I in ISLES): continue
-    if any(math.hypot(x - I['c'][0], z - I['c'][1]) > I['r'] + r + 46 for I in ISLES) and not any(math.hypot(x - I['c'][0], z - I['c'][1]) < I['r'] + r + 46 for I in ISLES): continue
+    x, z = int(rng.integers(-178, 179)), int(rng.integers(-178, 179)); r = int(rng.integers(11, 15))
+    if max(abs(x), abs(z)) + r > PLAY_HALF - 12: continue
+    gaps = [math.hypot(x - I['c'][0], z - I['c'][1]) - I['r'] * 1.12 - r * 1.12 for I in ISLES]
+    if min(gaps) < 6 or min(gaps) > 20: continue
+    if any(math.hypot(x - a, z - b) < r + R + 8 for a, b, R in AIRSHIP_SPOTS): continue
     if SMALL_NAMES[sm] == '小さな飛行船':
         sm += 1; continue
     isle(SMALL_NAMES[sm], x, z, r, int(rng.integers(-4, 9)), 'small', ['grass', 'stone', 'grass', 'snow', 'grass'][sm % 5]); sm += 1
@@ -95,7 +103,10 @@ for (xi, zi) in zip(*np.nonzero(LAND)):
     cv.g[xi, zi, bt - Y0:h - 3 - Y0] = cv.P('minecraft:stone' if rn[xi, zi] < 0.8 else 'minecraft:andesite')
     cv.g[xi, zi, max(bt, h - 3) - Y0:h - Y0] = cv.P(SUB[b])
     tb = TOPB[b]; cv.g[xi, zi, h - Y0] = cv.P(tb[int(rn[xi, zi] * 3) % 3] if rn[xi, zi] < 0.9 else tb[0])
-    if bt - 1 >= Y0 and rn[xi, zi] < 0.05: cv.g[xi, zi, bt - 1 - Y0] = cv.P('minecraft:stone')   # 下の小さなつらら
+    if rn[xi, zi] < 0.10:   # 1.9.308：島の裏のつらら（長さ1〜4）
+        L_ = 1 + int(rn[xi, zi] * 40) % 4
+        for k in range(1, L_ + 1):
+            if bt - k >= Y0 + 1: cv.g[xi, zi, bt - k - Y0] = cv.P('minecraft:stone' if k < L_ else ('minecraft:andesite' if rn[xi, zi] < 0.05 else 'minecraft:dripstone_block'))
 
 class SkyG:
     def __init__(self): self.cv = cv; self.H = H
@@ -210,9 +221,9 @@ def airship(name, cx, cz, L, W, yd, axis='x', size='large', hull='minecraft:spru
         kit.claimed[x + OFF, z + OFF] = True
     return I
 
-S_BIG = airship('大型飛行船', 2, -116, 54, 9, 8, 'x', 'large')
-S_SMALL = airship('小さな飛行船', 168, -92, 26, 5, 4, 'z', 'small', sail='minecraft:light_blue_wool')
-S_SMALL2 = airship('交易の飛行船', -170, 80, 28, 5, 2, 'z', 'small', hull='minecraft:oak_planks', sail='minecraft:yellow_wool')
+S_BIG = airship('大型飛行船', -78, -176, 54, 9, 8, 'x', 'large')
+S_SMALL = airship('小さな飛行船', 166, -168, 26, 5, 4, 'x', 'small', sail='minecraft:light_blue_wool')
+S_SMALL2 = airship('交易の飛行船', -168, 168, 28, 5, 2, 'z', 'small', hull='minecraft:oak_planks', sail='minecraft:yellow_wool')
 EDGE = ndi.distance_transform_edt(LAND)
 
 # 船室（大型飛行船の甲板の中央：building は甲板の上に建つ）
@@ -241,7 +252,7 @@ def try_bridge(i, j):
     I, J = ISLES[i], ISLES[j]
     st = STYLES[(i * 3 + j) % len(STYLES)]
     if 'ship' in (I['biome'], J['biome']): st = 'rope'
-    w = 5 if I['size'] == 'large' and J['size'] == 'large' else 3
+    w = 5 if I['size'] == 'large' and J['size'] == 'large' and 'ship' not in (I['biome'], J['biome']) else 3   # 1.9.308：飛行船の甲板は狭いので3
     mA = I['mask'] & ~SHIPBUSY if I['biome'] == 'ship' else I['mask']; mB = J['mask'] & ~SHIPBUSY if J['biome'] == 'ship' else J['mask']
     if bridge_plan_ok(mA, mB, I, J, w) is False: return False
     r_ = ck.bridge_between(kit, mA, mB, I['c'], J['c'], topf, w, st, max_slope=0.34)
@@ -278,25 +289,92 @@ print('bridges', len(built), 'groups', len(roots), 'deg<2', [ISLES[i]['name'] fo
 if len(roots) > 1: kit.errors.append('islands_disconnected') if hasattr(kit, 'errors') else None
 
 # ====================================================================== 島ごとの中身
+# 1.9.308：池（草の島。深さ2、まわりに砂と草花）と畑（雲の農園・風車の高原。小麦の列と水路）。建物より先に場所を取る
+def pond(I, rad):
+    cx, cz = I['c']
+    for t in range(120):
+        a = rng.random() * 2 * math.pi; rr = (I['r'] - rad - 8) * math.sqrt(rng.random())
+        x, z = int(cx + rr * math.cos(a)), int(cz + rr * math.sin(a))
+        if not flat_ok(x - rad - 2, z - rad - 2, x + rad + 2, z + rad + 2, 4) or kit.claimed[x - rad - 2 + OFF:x + rad + 3 + OFF, z - rad - 2 + OFF:z + rad + 3 + OFF].any(): continue
+        y = site_y(x - rad, z - rad, x + rad, z + rad)
+        for dx in range(-rad - 2, rad + 3):
+            for dz in range(-rad - 2, rad + 3):
+                d = math.hypot(dx, dz)
+                if d > rad + 1.6: continue
+                X_, Z_ = x + dx, z + dz
+                kit.col(X_, Z_, y + 1, y + 6, 'minecraft:air', lock=False)
+                if d <= rad:
+                    kit.put(X_, y - 2, Z_, 'minecraft:clay' if d > rad - 1 else 'minecraft:sand')
+                    kit.put(X_, y - 1, Z_, 'minecraft:water'); kit.put(X_, y, Z_, 'minecraft:water')
+                    if rng.random() < 0.06 and d < rad - 1: kit.put(X_, y + 1, Z_, 'minecraft:lily_pad')
+                else:
+                    kit.put(X_, y, Z_, 'minecraft:sand' if rng.random() < 0.6 else 'minecraft:grass_block')
+                H[X_ + OFF, Z_ + OFF] = y
+        kit.claimed[x - rad - 1 + OFF:x + rad + 2 + OFF, z - rad - 1 + OFF:z + rad + 2 + OFF] = True
+        kit.covers['pond'] += 1
+        return True
+    return False
+def field(I, w=11, d=9):
+    cx, cz = I['c']
+    for t in range(120):
+        a = rng.random() * 2 * math.pi; rr = (I['r'] - 14) * math.sqrt(rng.random())
+        x0, z0 = int(cx + rr * math.cos(a)) - w // 2, int(cz + rr * math.sin(a)) - d // 2
+        if not flat_ok(x0 - 1, z0 - 1, x0 + w, z0 + d, 3) or kit.claimed[x0 - 1 + OFF:x0 + w + 1 + OFF, z0 - 1 + OFF:z0 + d + 1 + OFF].any(): continue
+        y = site_y(x0, z0, x0 + w - 1, z0 + d - 1)
+        level_site(kit, G, x0 - 1, z0 - 1, x0 + w, z0 + d, y, 'minecraft:dirt', 'minecraft:grass_block', 0)
+        crop = ['minecraft:wheat[age=7]', 'minecraft:carrots[age=7]', 'minecraft:potatoes[age=7]', 'minecraft:beetroots[age=3]'][int(rng.integers(0, 4))]
+        for dx in range(w):
+            for dz in range(d):
+                X_, Z_ = x0 + dx, z0 + dz
+                if dz == d // 2: kit.put(X_, y, Z_, 'minecraft:water')   # 水路
+                else:
+                    kit.put(X_, y, Z_, 'minecraft:farmland[moisture=7]'); kit.put(X_, y + 1, Z_, crop, lock=False)
+        for dx in range(-1, w + 1):   # まわりは低い垣根ではなく、草の通り道（柵で囲まない）
+            for dz in (-1, d):
+                kit.put(x0 + dx, y, z0 + dz, 'minecraft:coarse_dirt')
+        kit.claimed[x0 - 1 + OFF:x0 + w + 1 + OFF, z0 - 1 + OFF:z0 + d + 1 + OFF] = True
+        kit.covers['field'] += 1
+        return True
+    return False
+for I in ISLES:
+    if I['biome'] == 'grass' and I['size'] == 'large': pond(I, 5)
+    elif I['biome'] == 'grass' and I['size'] == 'medium': pond(I, 3)
+for _ in range(4): field(L_FARM)
+for _ in range(2): field(L_MILL)
 # 空中港：発着場の建物・管制塔・倉庫・桟橋
 place(0, 0, '空中港', 'large')
-try_build(L_PORT, 22, 13, P_PORT, rad=10, floors=2, fh=5, roof='flat', name='旅客ターミナル', kind='terminal', interior='shop', chests=nch(2), rich=True)
+# 1.9.308：空中港の中心に広場（「OA」のロゴとビーコン）。建物はこの外へ
+YC = site_y(-17, -12, 16, 11)
+level_site(kit, G, -17, -12, 16, 11, YC, 'minecraft:stone', 'minecraft:polished_andesite', 2)
+mb.oa_logo_floor(kit, 0, 0, YC, back='minecraft:gray_concrete', beacon=True)
+kit.claimed[-18 + OFF:18 + OFF, -13 + OFF:13 + OFF] = True
+try_build(L_PORT, 22, 13, P_PORT, rad=30, floors=2, fh=5, roof='flat', name='旅客ターミナル', kind='terminal', interior='shop', chests=nch(2), rich=True)
 try_build(L_PORT, 9, 9, P_PORT, rad=26, floors=4, fh=4, roof='terrace', roof_access=True, name='管制塔', kind='control_tower', interior='office', chests=nch(2))
-for i in range(3): try_build(L_PORT, 14, 10, P_STONE, rad=28, floors=1, fh=6, roof='gable', name='貨物倉庫', kind='cargo', interior='factory', chests=nch(1))
-for i in range(2): try_build(L_PORT, 9, 7, P_HOUSE[i], rad=30, floors=1, fh=4, roof='hip', name='整備小屋', kind='hangar_hut', interior='factory', chests=nch(1))
+for i in range(5): try_build(L_PORT, 14, 10, P_STONE, rad=44, floors=1, fh=6, roof='gable', name='貨物倉庫', kind='cargo', interior='factory', chests=nch(1))
+for i in range(4): try_build(L_PORT, 9, 7, P_HOUSE[i], rad=46, floors=1, fh=4, roof='hip', name='整備小屋', kind='hangar_hut', interior='factory', chests=nch(1))
+try_build(L_PORT, 12, 9, P_PORT, rad=40, floors=2, fh=4, roof='flat', roof_access=True, name='待合所', kind='terminal_annex', interior='shop', chests=nch(1))
 # 浮遊都市：家と店と広場
-for i in range(14):
+for i in range(24):
     w, d, fl, rf = [(10, 8, 2, 'gable'), (11, 9, 2, 'hip'), (9, 8, 1, 'gable'), (12, 10, 3, 'flat'), (10, 9, 2, 'gable'), (11, 8, 2, 'hip')][i % 6]
     try_build(L_CITY, w, d, P_HOUSE[i % len(P_HOUSE)], floors=fl, roof=rf, roof_access=(rf == 'flat' and fl == 3), name=['家', '店', '家', '宿屋', '家', 'パン屋'][i % 6], kind='sky_house',
               interior=['house', 'shop', 'house', 'office', 'house', 'shop'][i % 6], chests=nch(1))
 place(L_CITY['c'][0], L_CITY['c'][1], '浮遊都市', 'large')
 # 空の神殿：大きな神殿と柱の列
 try_build(L_TEMP, 21, 15, P_TEMPLE, rad=6, floors=2, fh=6, roof='gable', name='空の神殿', kind='sky_temple', interior='hall', chests=nch(2), rich=True)
-for i in range(3): try_build(L_TEMP, 9, 9, P_TEMPLE, floors=1, fh=5, roof='hip', name='神官の家', kind='priest_house', interior='house', chests=nch(1))
+for i in range(5): try_build(L_TEMP, 9, 9, P_TEMPLE, floors=1, fh=5, roof='hip', name='神官の家', kind='priest_house', interior='house', chests=nch(1))
+try_build(L_TEMP, 11, 11, P_TEMPLE, floors=1, fh=7, roof='flat', name='祈りの間', kind='prayer_hall', interior='hall', chests=nch(1))
+# 柱の列（神殿のまわりの石英の柱。間を通れる）
+for t in range(40):
+    a = rng.random() * 2 * math.pi; rr = L_TEMP['r'] * (0.45 + 0.35 * rng.random())
+    x, z = int(L_TEMP['c'][0] + rr * math.cos(a)), int(L_TEMP['c'][1] + rr * math.sin(a))
+    if not LAND[x + OFF, z + OFF] or EDGE[x + OFF, z + OFF] < 4 or kit.claimed[x - 1 + OFF:x + 2 + OFF, z - 1 + OFF:z + 2 + OFF].any(): continue
+    y = G.h(x, z); hgt = int(rng.integers(4, 8))
+    kit.col(x, z, y + 1, y + hgt, 'minecraft:quartz_pillar[axis=y]'); kit.put(x, y + hgt + 1, z, 'minecraft:chiseled_quartz_block')
+    kit.claimed[x + OFF, z + OFF] = True; kit.covers['pillar'] += 1
 place(L_TEMP['c'][0], L_TEMP['c'][1], '空の神殿', 'large')
 # 雲の農園：納屋・農家・畑・温室
-for i in range(4): try_build(L_FARM, [15, 11, 10, 13][i], [11, 9, 8, 9][i], P_HOUSE[(i + 2) % 6], floors=1 + (i == 1), fh=[6, 4, 4, 5][i], roof='gable', name=['納屋', '農家', '物置', '温室'][i], kind='farm',
-                    interior=['hall', 'house', 'factory', 'hall'][i], chests=nch(1))
+for i in range(7): try_build(L_FARM, [15, 11, 10, 13, 11, 10, 12][i], [11, 9, 8, 9, 9, 8, 9][i], P_HOUSE[(i + 2) % 6], floors=1 + (i in (1, 4)), fh=[6, 4, 4, 5, 4, 4, 5][i], roof='gable', name=['納屋', '農家', '物置', '温室', '農家', '物置', 'サイロ小屋'][i], kind='farm',
+                    interior=['hall', 'house', 'factory', 'hall', 'house', 'factory', 'hall'][i], chests=nch(1))
 place(L_FARM['c'][0], L_FARM['c'][1], '雲の農園', 'large')
 # 風車の高原：風車3基と家
 def windmill(I):
@@ -308,8 +386,8 @@ def windmill(I):
         for (dx, dy) in ((k, 0), (0, k)):
             x2, y2, z2 = f.at(4 + dx, yb + dy, 9 + 0)
             if cv.get(x2, y2, z2) == 'minecraft:air': kit.put(x2, y2, z2, 'minecraft:white_wool' if abs(k) > 1 else 'minecraft:stripped_oak_log')
-for i in range(3): windmill(L_MILL)
-for i in range(4): try_build(L_MILL, 10, 8, P_HOUSE[(i + 3) % 6], floors=1 + i % 2, roof='gable', name='家', kind='sky_house', interior='house', chests=nch(1))
+for i in range(4): windmill(L_MILL)
+for i in range(7): try_build(L_MILL, 10, 8, P_HOUSE[(i + 3) % 6], floors=1 + i % 2, roof='gable', name='家', kind='sky_house', interior='house', chests=nch(1))
 place(L_MILL['c'][0], L_MILL['c'][1], '風車の高原', 'large')
 place(S_BIG['c'][0], S_BIG['c'][1], '大型飛行船', 'large')
 # 中くらいの島
@@ -318,12 +396,19 @@ def light_house(I):
     if f: kit.put(*f.at(4, 17, 4), 'minecraft:sea_lantern') if cv.get(*f.at(4, 17, 4)) == 'minecraft:air' else None
 light_house(M_LIGHT); try_build(M_LIGHT, 8, 7, P_HOUSE[2], floors=1, roof='gable', name='灯台守の家', kind='keeper', interior='house', chests=nch(1))
 try_build(M_SMITH, 12, 9, P_STONE, rad=3, floors=1, fh=5, roof='gable', name='鍛冶場', kind='smithy', interior='factory', chests=nch(2))
+try_build(M_SMITH, 9, 7, P_HOUSE[0], floors=1, roof='gable', name='炭焼き小屋', kind='smithy_hut', interior='factory', chests=nch(1))
 try_build(M_GARD, 10, 8, P_HOUSE[3], rad=4, floors=1, fh=5, roof='hip', name='庭園の東屋', kind='pavilion', interior='hall', chests=nch(1))
+try_build(M_GARD, 8, 7, P_HOUSE[2], floors=1, roof='hip', name='庭師の家', kind='gardener', interior='house', chests=nch(1))
 try_build(M_BALL, 10, 8, P_HOUSE[5], rad=4, floors=2, roof='flat', roof_access=True, name='気球の待合所', kind='balloon_station', interior='shop', chests=nch(1))
+try_build(M_BALL, 8, 7, P_HOUSE[1], floors=1, roof='gable', name='整備小屋', kind='balloon_hut', interior='factory', chests=nch(1))
 try_build(M_RUIN, 11, 9, P_STONE, rad=3, floors=1, fh=5, roof='flat', name='崩れた見張り所', kind='ruin_post', interior='hall', chests=nch(1))
+try_build(M_RUIN, 8, 8, P_STONE, floors=2, fh=4, roof='flat', roof_access=True, name='古い塔', kind='ruin_tower', interior='none', chests=nch(1))
 try_build(M_SNOW, 9, 8, P_HOUSE[4], rad=3, floors=1, roof='gable', name='雪の小屋', kind='snow_hut', interior='house', chests=nch(1))
+try_build(M_SNOW, 8, 7, P_HOUSE[4], floors=1, roof='gable', name='薪小屋', kind='snow_hut2', interior='factory', chests=nch(1))
 try_build(M_SAND, 9, 8, P_HOUSE[1], rad=3, floors=1, roof='flat', name='砂の家', kind='sand_house', interior='house', chests=nch(1))
+try_build(M_SAND, 8, 8, P_HOUSE[1], floors=1, roof='flat', roof_access=True, name='市場の屋台小屋', kind='sand_shop', interior='shop', chests=nch(1))
 try_build(M_ROCK, 9, 9, P_STONE, rad=2, floors=3, fh=4, roof='terrace', roof_access=True, name='見張り塔', kind='watchtower', interior='none', chests=nch(1))
+try_build(M_ROCK, 8, 7, P_STONE, floors=1, roof='flat', name='番小屋', kind='guard_hut', interior='house', chests=nch(1))
 for I in ISLES:
     if I['size'] == 'medium': place(I['c'][0], I['c'][1], I['name'], 'medium')
 # 気球（気球の発着場の上：かごは乗れない高さに浮かぶ飾り）
@@ -338,7 +423,35 @@ for i, I in enumerate([I for I in ISLES if I['size'] == 'small' and I['biome'] !
     f = try_build(I, [7, 8, 7][i % 3], 7, [P_HOUSE[i % 6], P_STONE][i % 2], rad=2, tries=40, floors=1, fh=4, roof=['gable', 'flat', 'hip'][i % 3], name=I['name'], kind='islet_hut',
                   interior=['house', 'factory', 'hall'][i % 3], chests=nch(1), edge_isle=1)
     place(I['c'][0], I['c'][1], I['name'], 'small')
+    for t in range(30):   # 1.9.308：小さな島にも木を1〜2本
+        x, z = int(I['c'][0] + rng.integers(-I['r'] + 3, I['r'] - 2)), int(I['c'][1] + rng.integers(-I['r'] + 3, I['r'] - 2))
+        if LAND[x + OFF, z + OFF] and EDGE[x + OFF, z + OFF] >= 3 and not kit.claimed[x - 2 + OFF:x + 3 + OFF, z - 2 + OFF:z + 3 + OFF].any():
+            if I['biome'] in ('grass', 'snow'): mb.tree(kit, G, x, z, 'spruce' if I['biome'] == 'snow' else ['oak', 'birch', 'cherry'][int(rng.integers(0, 3))])
+            break
 for I in SHIPS[1:]: place(I['c'][0], I['c'][1], I['name'], 'small')
+
+# ====================================================================== 道（1.9.308）
+PATHB = {'grass': 'minecraft:dirt_path', 'stone': 'minecraft:polished_andesite', 'snow': 'minecraft:gravel', 'sand': 'minecraft:smooth_sandstone', 'quartz': 'minecraft:quartz_bricks'}
+def path_line(ax, az, bx, bz):
+    n = int(max(abs(bx - ax), abs(bz - az)))
+    for k in range(n + 1):
+        x = int(round(ax + (bx - ax) * k / max(1, n))); z = int(round(az + (bz - az) * k / max(1, n)))
+        for dx, dz in ((0, 0), (1, 0), (0, 1)):
+            X_, Z_ = x + dx, z + dz
+            if not cv.inb(X_, Z_) or not LAND[X_ + OFF, Z_ + OFF] or kit.claimed[X_ + OFF, Z_ + OFF]: continue
+            b = BIOME[X_ + OFF, Z_ + OFF]
+            if b not in PATHB: continue
+            y = G.h(X_, Z_); tb = cv.get(X_, y, Z_)
+            if any(k_ in tb for k_ in ('grass_block', 'stone', 'andesite', 'snow_block', 'sand', 'calcite', 'moss_block', 'packed_ice', 'smooth_quartz')) and cv.get(X_, y + 1, Z_) in ('minecraft:air', 'minecraft:short_grass') :
+                cv.put(X_, y, Z_, PATHB[b]); cv.put(X_, y + 1, Z_, 'minecraft:air')
+npath = 0
+for b_ in kit.bridges:
+    if b_.get('bad'): continue
+    for (ex, ez) in (b_['a'], b_['b']):
+        I = next((I for I in ISLES if I['mask'][ex + OFF, ez + OFF] and I['biome'] != 'ship'), None)
+        if I is None: continue
+        path_line(ex, ez, I['c'][0], I['c'][1]); npath += 1
+print('paths', npath)
 
 # ====================================================================== 遮蔽物・木・花
 def scatter(fn, n, area, tries=8000):
@@ -349,12 +462,12 @@ def scatter(fn, n, area, tries=8000):
         if fn(x, z): c += 1
     return c
 ISL = lambda x, z: BIOME[x + OFF, z + OFF] != ''
-scatter(lambda x, z: mb.boulder(kit, G, x, z, 1.3 + rng.random() * 1.2, ('stone', 'andesite', 'mossy_cobblestone', 'cobblestone'), 'rock', ore=((1 if rng.random() < .5 else 3), 2) if rng.random() < 0.35 else None), 230, ISL)
-scatter(lambda x, z: mb.crates(kit, G, x, z, None, 'minecraft:barrel[facing=up,open=false]', 'crates'), 110, ISL)
+scatter(lambda x, z: mb.boulder(kit, G, x, z, 1.3 + rng.random() * 1.2, ('stone', 'andesite', 'mossy_cobblestone', 'cobblestone'), 'rock', ore=((1 if rng.random() < .5 else 3), 2) if rng.random() < 0.35 else None), 380, ISL)
+scatter(lambda x, z: mb.crates(kit, G, x, z, None, 'minecraft:barrel[facing=up,open=false]', 'crates'), 180, ISL)
 scatter(lambda x, z: mb.low_wall(kit, G, x, z, int(rng.integers(3, 7)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:stone_bricks', 'minecraft:stone_brick_slab', 'low_wall'), 110, ISL)
 scatter(lambda x, z: mb.hay(kit, G, x, z), 40, lambda x, z: L_FARM['mask'][x + OFF, z + OFF] or L_MILL['mask'][x + OFF, z + OFF])
 scatter(lambda x, z: mb.fallen_log(kit, G, x, z, int(rng.integers(4, 7)), ['x', 'z'][int(rng.integers(0, 2))], 'minecraft:oak_log'), 50, lambda x, z: BIOME[x + OFF, z + OFF] == 'grass')
-for t in range(1400):
+for t in range(3600):   # 1.9.308：島が大きくなった分、木と草花を増やした（以前1400）
     x, z = int(rng.integers(-195, 196)), int(rng.integers(-195, 196))
     if not LAND[x + OFF, z + OFF] or EDGE[x + OFF, z + OFF] < 3: continue
     b = BIOME[x + OFF, z + OFF]
@@ -394,6 +507,8 @@ sp = kit.pick_spawns(cands, n=20, min_sep=28, center_avoid=42)   # 1.9.307：32�
 cv.spawns = [p for p in sp if mb.near_chest(cv, p, 40)]
 print('spawn candidates', len(cands), 'chosen', len(cv.spawns))
 
+# 1.9.308：到達の検査の起点は中心にいちばん近い開始地点（中心 (0,0) は旅客ターミナルの壁のことがある）
+START = min(((p_[0], p_[2]) for p_ in cv.spawns), key=lambda q: q[0] ** 2 + q[1] ** 2) if cv.spawns else (0, 0)
 # ====================================================================== 書き出し
 def extra(n, r):
     x1, z1, x2, z2 = r
@@ -402,7 +517,7 @@ def extra(n, r):
             f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:block_display,tag=oa.mdeco,{box_}]",
             f"execute positioned ~{x1} ~{Y0} ~{z1} run kill @e[type=minecraft:block_display,tag=oa.isle,{box_}]"]
 rep = mb.export(ROOT, 'sky', 'oa:br_sky', '天空島', cv, kit, PLACES, HEAD, Y0, TOP, SEED, f"{ROOT}/data/oa/function/maps/sky/tiles", 'oa:maps/sky/tiles',
-                supply_skip=(), png=PNG, t0=T0, extra=extra, check_kw=dict(spawns_min=16, border_continuous=False, start=(0, 0), void_ok=True))
+                supply_skip=(), png=PNG, t0=T0, extra=extra, check_kw=dict(spawns_min=16, border_continuous=False, start=START, void_ok=True))
 # 橋の両端（プラグインの橋の崩落が読む）を post に足す。以前の島の抽選の状態（sky_region）は消す
 D = f"{ROOT}/data/oa/function/maps/sky"
 post = open(f"{D}/post.mcfunction", encoding='utf-8').read().rstrip('\n').split('\n')

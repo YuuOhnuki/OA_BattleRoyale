@@ -145,6 +145,8 @@ if kit.reserve(-30, -30, 30, 30, 'altar', '竜の祭壇', 'area', 0, 0):
     place(0, 0, '竜の祭壇', 'large')
 for k in range(8):
     a = math.radians(22.5 + 45 * k); spike(int(round(24 * math.cos(a))), int(round(24 * math.sin(a))), 2.3 + (k % 3) * 0.6, (18, 26, 22, 30, 20, 28, 24, 32)[k], force=True)
+# 1.9.308：祭壇の北に「OA」のロゴ（床と同じ高さ）とビーコン
+mb.oa_logo_floor(kit, 0, -17, 1, back='minecraft:obsidian', rim='minecraft:purpur_block', beacon=True)
 kit.claimed[np.hypot(X, Z) < 31] = True
 
 # ====================================================================== 道（中央から各地点へ）
